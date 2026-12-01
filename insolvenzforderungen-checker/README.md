@@ -160,7 +160,7 @@ English: Complete list of all 12 skills in this plugin. Both links in each row d
 
 ## 1.8. Forderungs-PDFs und vierzehn Prüffälle
 
-Die Prüfung erfasst Eingang, Individualisierung, Belegprüfung, Teilbestreiten, Titelumfang, Schuldnerwiderspruch und tatsächlichen gerichtlichen Stand in sieben getrennten Bearbeitungsständen. Die [vierzehn Prüffälle und vier vollständigen Musterbriefe](references/prueffaelle-und-musterausgaben.md) zeigen die unterschiedlichen Tabellenfolgen. Der [ergänzende Quellenabgleich](references/sachbearbeitung-quellen-2026-10-21.md#417-aktuelle-bestätigung-2026-anmelden-prüfen-bestreiten-und-identität-wahren) dokumentiert die zusätzliche amtliche Prüfung vom 22.10.2026.
+Die Prüfung erfasst Eingang, Individualisierung, Belegprüfung, Teilbestreiten, Titelumfang, Schuldnerwiderspruch und tatsächlichen gerichtlichen Stand in sieben getrennten Bearbeitungsständen. Die [vierzehn Prüffälle und vier vollständigen Musterbriefe](references/prueffaelle-und-musterausgaben.md) zeigen die unterschiedlichen Tabellenfolgen. Der [Quellennachweis](references/sachbearbeitung-quellen-2026-10-21.md#417-aktuelle-bestätigung-2026-anmelden-prüfen-bestreiten-und-identität-wahren) nennt die amtlichen Belege und ihren Prüfstand vom 22.10.2026.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

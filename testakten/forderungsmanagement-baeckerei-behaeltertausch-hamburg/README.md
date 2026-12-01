@@ -30,7 +30,7 @@ Alle Unternehmen, Personen, Vorgänge und betrieblichen Daten sind erfunden. Kon
 
 Die Lesezeichen im Gesamt-PDF führen zu allen Aktenstücken. Das Originalformat-ZIP enthält weder Gesamt-PDF noch Musterlösung. Die ZIP-Links führen zur veröffentlichten Aktenfassung.
 
-English: Start with `Grundakte`, then open the court-intake folder. Keep the later delivery separate until the second review. Both ZIPs preserve these folders; the combined PDF provides bookmarks for the complete file. Choose the combined PDF for reading; it is deliberately excluded from the original-format ZIP. Choose the individual-PDF ZIP to review each document separately. These are practice documents, not an installable plugin. ZIP links refer to the case companion release for the stated marketplace version.
+English: Start with `Grundakte`, then open the court-intake folder. Keep the later delivery separate until the second review. Both ZIPs preserve these folders; the combined PDF provides bookmarks for the complete file. Choose the combined PDF for reading; it is deliberately excluded from the original-format ZIP. Choose the individual-PDF ZIP to review each document separately. These are practice documents, not an installable plugin. ZIP links point to the published case files.
 
 <!-- END gesamt-pdf-section (autogen) -->
 

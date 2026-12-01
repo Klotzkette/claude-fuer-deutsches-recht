@@ -391,6 +391,19 @@ def first_product(directory: Path, plugin_name: str) -> str:
 
 
 def quickstart_section(plugin_name: str, directory: Path) -> str:
+    if plugin_name == "fachanwalt-familienrecht":
+        from familienkurs_akten import bestandsakte_url
+
+        url = bestandsakte_url("familienrecht-zugewinn-kryptowerte-ferienwohnung-passau")
+        return f"""## In 30 Sekunden starten
+
+Kopieren Sie den Absatz in einen leeren Chat. Für den ersten Durchgang genügt der geschilderte Fall. Wenn die Gruppe anschließend mit Belegen arbeiten möchte, laden Sie die öffentliche Bestandsakte über den Link im Prompt herunter und wählen die Unterlagen selbst aus.
+
+{NOTICE_MARKDOWN}
+
+> Milena Krammer will wissen, ob ihr Mann Sebastian Bitcoin beiseitegeschafft hat. Auf seinem Konto erscheint eine Zahlung über 9.500 Euro an einen Zahlungsdienst für Kryptobörsen. Erkläre Milena, was sie aus dieser Buchung ableiten kann. Nenne zwei Belege, die ihr bei der Klärung helfen. Wenn ich anschließend Unterlagen hochlade, ergänze dieselbe Antwort um Fundstelle, gesicherte Erkenntnis und verbleibende Frage. GitHub-Download der Bestandsakte (ZIP) · [{url}]({url})
+
+Im [Kursführer](KURS.md) finden Sie entsprechende Einstiege zu allen zwölf Akten. Für ein eigenes Mandat verwenden Sie Ihren Sachverhalt und die dazugehörigen Belege."""
     if plugin_name == "betriebsvereinbarungen":
         return """## In 30 Sekunden starten
 
@@ -614,8 +627,8 @@ def testakten_section(plugin_name: str, directory: Path, akten_slugs: list[str])
         lines.append(
             f"| [{title}]({relative_link(directory, TESTAKTEN_DIR / slug / 'README.md')}) | "
             f"[Gesamt-PDF]({pdf_rel}) | "
-            f"[`testakte-{slug}.zip`]({case_asset_url(slug, root=REPO)}) | "
-            f"[`testakte-{slug}-einzelpdfs.zip`]({case_asset_url(slug, '-einzelpdfs', root=REPO)}) |"
+            f"[`testakte-{slug}.zip`]({case_asset_url(slug, root=REPO, from_directory=directory)}) | "
+            f"[`testakte-{slug}-einzelpdfs.zip`]({case_asset_url(slug, '-einzelpdfs', root=REPO, from_directory=directory)}) |"
         )
     testakten_overview = relative_link(directory, TESTAKTEN_DIR / "README.md")
     lines.extend(["", f"[Alle Testakten und Fachzuordnungen]({testakten_overview})"])
@@ -739,6 +752,16 @@ Starten Sie die lokale App nach der Anleitung in dieser README. Die Installation
     elif plugin_name == "bauwirtschaft":
         skill_note = "Zehn auswählbare Skills führen zu allen 29 vollständigen Fachmodulen: zwanzig für konkrete Projektaufgaben und neun für die HOAI-Leistungsphasen bei Gebäuden und Innenräumen. Wähle den Arbeitsweg nach dem verlangten Ergebnis; er lädt die passende Projekt- oder Phasenvertiefung. Die [Fachbibliothek](FACHMODULE.md) enthält sämtliche Fachtexte. Die neun zusätzlichen Phasen-Werkstätten und ihre eigenen Schulungsakten stehen in der [Phasenübersicht](../docs/bauwirtschaft-hoai-phasen.md). Technische Prüfungen und Freigaben bleiben bei den dafür zuständigen Fachleuten."
         skill_note_en = "Ten selectable skills cover all 29 complete specialist modules: twenty project tasks and nine building-planning phases. Choose the workflow for the requested result; it loads the relevant task or phase guidance. The [specialist library](FACHMODULE.md) retains every module. The [phase index](../docs/bauwirtschaft-hoai-phasen.md) links nine separate workshops and practice files. Technical inspections and approvals remain with the responsible professionals."
+    if plugin_name == "fachanwalt-familienrecht":
+        description = (
+            "Bearbeiten Sie ein familienrechtliches Mandat von der ersten E-Mail bis zur Berechnung, "
+            "zum Antrag oder zur Vertragsklausel. Für die Arbeit mit einer Gruppe stehen zwölf "
+            "gestufte Fälle zur Verfügung. Jeder Fallprompt beginnt mit einem kurzen Sachverhalt. "
+            "Er enthält einen Auftrag für den leeren Chat und den direkten GitHub-Download "
+            "für die anschließende Arbeit mit Belegen. "
+            "[Kursführer](KURS.md) · [Plugin für die Kursakten](../docs/downloads/familienrecht/fachanwalt-familienrecht.zip) "
+            "· [Kurs-Werkstatt](fachanwalt-familienrecht-werkstatt.md)"
+        )
     if plugin_name == "patentrecht":
         description = (
             "Für Patentanmelder, Patentabteilungen und ihre Vertretung. Prüfen Sie einen vorhandenen Anspruchssatz "

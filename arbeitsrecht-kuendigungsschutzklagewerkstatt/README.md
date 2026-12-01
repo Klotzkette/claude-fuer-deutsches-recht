@@ -101,7 +101,7 @@ Die Werkstatt arbeitet auch an einem einzelnen Vergleich, einer Replik oder eine
 
 Bei eigenständiger Verwendung genügt eine der drei Markdown-Dateien mit Ihrem Auftrag und Ihren Unterlagen. Die Datei installiert keine Werkzeuge. Bei Verwendung des Plugins den Hauptskill oder unmittelbar den passenden Fachskill wählen. Dateizugriff, Quellenrecherche und echte Office- oder PDF-Erzeugung hängen von der verwendeten Oberfläche ab. Eine reine Textausgabe wird als solche bezeichnet.
 
-Version 1.3.1. Änderungen stehen im [Paket-Changelog](CHANGELOG.md). Der Rechtsstand ist im [Quellenverzeichnis](references/rechtsprechung.md) erläutert.
+Der Rechtsstand ist im [Quellenverzeichnis](references/rechtsprechung.md) erläutert.
 
 ## 1.3. Zehn Fachskills und ein Hauptskill
 

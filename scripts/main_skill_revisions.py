@@ -108,7 +108,7 @@ def before_notariat_marketplace_count(root, path, current, *, plugin=None):
 
 def before_case_index_addition(root, path, current, addition):
     """Entfernt nur den belegten Falltabelleneintrag und setzt dessen Zähler zurück."""
-    from release_routing import RELEASE_BASE, case_asset_url
+    from release_routing import RELEASE_BASE, case_asset_url, scoped_asset_url
 
     slug = addition["slug"]
     count = addition["previous_count"]
@@ -122,6 +122,8 @@ def before_case_index_addition(root, path, current, addition):
                       for suffix in urls}
         if digest(current) == revision["after_sha256"]:
             for suffix, url in urls.items():
+                # Der geprüfte Release-Link bleibt auch bei einer lokalen Neuausgabe im Register.
+                url = scoped_asset_url(f"testakte-{slug}{suffix}.zip", root=root) or url
                 if current.count(url.encode()) != 1:
                     raise ValueError("Downloadlink der fortgeschriebenen Fallzeile nicht eindeutig")
                 current = current.replace(url.encode(), historical[suffix].encode(), 1)

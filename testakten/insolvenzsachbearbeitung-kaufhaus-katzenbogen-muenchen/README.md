@@ -84,4 +84,3 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 | `40_Posteingang_Pruefung.docx` | Posteingangsstand vor der Forderungsprüfung | 1 |
 | `41_Bankablehnung.eml` | Ihre Anfrage zur Überbrückungslinie | 1 |
 
-Komponentenrelease `insolvenzsachbearbeitung-v1.1.0`.

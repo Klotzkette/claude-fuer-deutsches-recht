@@ -120,7 +120,7 @@ Tragende Aussagen benötigen eine passende Normgrundlage und, soweit für die Au
 
 Mandatsbezogene Daten unterliegen der Verschwiegenheit nach Paragraf 43a Absatz 2 BRAO und Paragraf 203 StGB. Dienstleisterzugang nach Paragraf 43e BRAO, Datenschutzrolle und mögliche Drittlandübermittlung sind getrennt zu prüfen. Ein deutscher Zwischenanbieter oder eine Vereinbarung nach Artikel 28 DSGVO allein gewährleistet keine zulässige Verarbeitung. Der [Setup-Guide](../0_setup-cowork3p-eu-gateway/README.md) ist eine technische Orientierung, keine Freigabe eines konkreten Anbieters.
 
-Quellenstichprobe 16.10.2026: Der amtlich indexierte [Text von Paragraf 43e BRAO](https://www.gesetze-im-internet.de/brao/BJNR005650959.html#BJNR005650959BJNE017100000) wurde für Erforderlichkeit, Dienstleisterauswahl und vertragliche Verschwiegenheit ausgewertet; der direkte Einzelnormabruf scheiterte. Keine neue Gesamtprüfung des Datenschutz- oder Berufsrechts und keine Prüfung eines konkreten Dienstleistervertrags.
+Quellenstichprobe 16.10.2026: Der amtlich indexierte [Text von Paragraf 43e BRAO](https://www.gesetze-im-internet.de/brao/BJNR005650959.html#BJNR005650959BJNE017100000) wurde für Erforderlichkeit, Dienstleisterauswahl und vertragliche Verschwiegenheit ausgewertet; der direkte Einzelnormabruf scheiterte. Datenschutz, Berufsrecht und der konkrete Dienstleistervertrag erfordern eine eigene Prüfung.
 
 **Disclaimer:** technische, **keine juristische** Auskunft; die Tool-Landschaft entwickelt sich seit Frühjahr 2026 sehr dynamisch. Die berufsrechtlichen Pflichten nach § 203 StGB und § 43a BRAO bleiben in jedem Fall in der Verantwortung der jeweiligen Anwältin / des jeweiligen Anwalts.
 

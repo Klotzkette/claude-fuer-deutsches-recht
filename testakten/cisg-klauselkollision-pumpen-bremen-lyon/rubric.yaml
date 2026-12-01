@@ -1,0 +1,28 @@
+name: Pumpenlieferung Bremen Lyon
+plugin: un-kaufrecht-cisg
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/cisg-klauselkollision-pumpen-bremen-lyon_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 06_Vertragsversand.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 12_Antwort_Weserquell.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 06_Vertragsversand.eml
+  contains: WP26031 / RI26048 beiderseits unterzeichnete Fassung
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Welche Auslegung wurde für die sechs Prozesspumpen bestätigt?“ die entscheidenden
+    Tatsachen mit Fundstellen belegen und offene Punkte benennen.

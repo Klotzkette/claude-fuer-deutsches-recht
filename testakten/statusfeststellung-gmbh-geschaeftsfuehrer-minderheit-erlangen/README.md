@@ -1,6 +1,6 @@
 # Statusfeststellungsakte GmbH-Geschäftsführer Minderheitsbeteiligung Erlangen
 
-Für die Beratung vor einem zweiten Notartermin gibt es die [dreistufige Gestaltungsakte Neuralis](../neuralis-medtech-erlangen-gestaltungsakte/README.md). Sie beginnt vor dem Statusantrag. Erst danach folgen der Bescheid, eine eng begrenzte Satzungsänderung und die offenen Vorschläge der Berater. Die unten stehenden Downloads enthalten den historischen Verlauf bis zum sozialgerichtlichen Vergleich.
+Dieser Erlanger Fall folgt Dr. Henrik Vogt vom Statusantrag 2023 über die Satzungsänderung im September 2025 bis zum gerichtlichen Vergleich. Für die Beratung vor einem zweiten Notartermin und die Arbeit an einer offenen Klage gibt es die [Gestaltungsakte Neuralis mit Vertragsentwürfen und Registerunterlagen](../neuralis-medtech-erlangen-gestaltungsakte/README.md). Dort stellen Vogt und die GmbH den Statusantrag im Dezember 2025 und arbeiten mit einer eigenen Verfahrenschronologie.
 
 <!-- BEGIN gesamt-pdf-section (autogen) -->
 ## Akte komplett herunterladen
@@ -26,9 +26,13 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 
 <!-- END gesamt-pdf-section (autogen) -->
 
-Arbeitsakte zur Statusprüfung eines Minderheits-Gesellschafter-Geschäftsführers einer Medizintechnik-GmbH mit Vetorechten, Bürgschaften, Geschäftsführervertrag und faktischer Gründerautorität. Die Akte ist für `sozialversicherungsstatus-prüfer`, `rentenpruefer`, `fachanwalt-sozialrecht` und `gesellschaftsrecht` gedacht.
+Für die Arbeit am Fall eignen sich die Werkstätten für [Statusfeststellung](../../sozialversicherungsstatus-pruefer/README.md), [Rentenberatung](../../rentenpruefer/README.md), [Sozialrecht](../../fachanwalt-sozialrecht/README.md) und [Gesellschaftsrecht](../../gesellschaftsrecht/README.md).
 
-Enthalten sind ausformulierte Aktenstücke, Bescheide, Notarurkunden, Handelsregisterauszug, das komplette DRV-Verfahren von Antrag über Anhörung, Bescheid, Widerspruch und Widerspruchsbescheid bis zu Klage, Klageerwiderung und Vergleich, außerdem Betriebsprüfungsbericht, Beitragsberechnung, Gesellschafterprotokolle, ein Chat-Auszug zwischen den Gesellschaftern und Fristenmaterial. Die rechtliche Bewertung bleibt offen: Die Akte liefert Rohbelege wie Vertragsklauseln, Zahlungsflüsse und wörtliche Chat-Zitate, aus denen der sozialversicherungsrechtliche Status selbst abgeleitet werden muss, keine vorgefertigte Indizien-Matrix.
+## Drei Widersprüche in den Unterlagen prüfen
+
+1. Der Bescheid 17 stellt Beschäftigung fest, nennt einzelne Versicherungszweige und verlangt die Nachentrichtung von Beiträgen. Prüfen Sie den Tenor am Umfang der Statusentscheidung nach § 7a SGB IV in der seit April 2022 geltenden Fassung. Welche Fragen wären der Einzugsstelle oder der Betriebsprüfung zuzuordnen? [§ 7a SGB IV](https://www.gesetze-im-internet.de/sgb_4/__7a.html)
+2. In Klage, Erwiderung, Vergleich und Verfahrenskalender (21–24 und 33) steht „Sozialgericht Erlangen“. Prüfen Sie für beide Kläger die örtliche Zuständigkeit. Erlangen gehört zum Bezirk des Sozialgerichts Nürnberg. [§ 57 SGG](https://www.gesetze-im-internet.de/sgg/__57.html) · [Gerichtsbezirk des SG Nürnberg](https://www.lsg.bayern.de/gerichte/nuernberg/)
+3. Das Vergleichsprotokoll 24 nimmt Vogt ab dem 1. Januar 2026 von der Versicherungspflicht aus. Es verweist dazu auf einen Nachtrag vom 15. Oktober 2026 über das Jahresbudget und Vogts Vergütung. Ermitteln Sie anhand der Urkunden, des Registers und des Kalenders 33, welche Rechtsmacht Vogt im Januar hatte und ob er nach dem Nachtrag auch eine gewöhnliche Weisung hätte verhindern können. Prüfen Sie die Bindung durch den Vergleich gesondert von der gesellschaftsrechtlichen Wirksamkeit der Satzungsänderung. [§ 54 Abs. 3 GmbHG](https://www.gesetze-im-internet.de/gmbhg/__54.html)
 
 ## Aktenstücke
 

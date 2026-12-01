@@ -91,7 +91,7 @@ Das Plugin unterstützt die sozialgerichtliche Bearbeitung von Klagen und Eilant
 
 ## Rolle
 
-Die Kammer des Sozialgerichts besteht aus dem Vorsitzenden und zwei ehrenamtlichen Richtern. Bei Beschlüssen außerhalb der mündlichen Verhandlung und bei Gerichtsbescheiden wirken die ehrenamtlichen Richter nicht mit. Gezielter Normabgleich am 16.10.2026: [Paragraf 12 SGG](https://www.gesetze-im-internet.de/sgg/__12.html), einschließlich der besonderen Zusammensetzung nach Sachgebiet; keine neue Vollprüfung des Verfahrensrechts. Paragraf 31 SGG betrifft dagegen das Landessozialgericht.
+Die Kammer des Sozialgerichts besteht aus dem Vorsitzenden und zwei ehrenamtlichen Richtern. Bei Beschlüssen außerhalb der mündlichen Verhandlung und bei Gerichtsbescheiden wirken die ehrenamtlichen Richter nicht mit. Rechtsgrundlage (Quellenstand 16.10.2026): [Paragraf 12 SGG](https://www.gesetze-im-internet.de/sgg/__12.html), einschließlich der besonderen Zusammensetzung nach Sachgebiet. Paragraf 31 SGG betrifft dagegen das Landessozialgericht.
 
 ## Rechtsrahmen
 

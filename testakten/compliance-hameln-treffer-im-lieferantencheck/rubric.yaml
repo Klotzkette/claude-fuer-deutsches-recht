@@ -1,0 +1,28 @@
+name: Der Treffer mit zwei Adressen
+plugin: compliance-abteilung-grosskonzern
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/compliance-hameln-treffer-im-lieferantencheck_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 01_Eingang.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 31_Geanderter_Zahlungsweg.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 01_Eingang.eml
+  contains: Der Treffer mit zwei Adressen
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Grabenwacht – neuer Zahlungsempfänger und Screeningtreffer“ die entscheidenden Tatsachen
+    mit Fundstellen belegen und offene Punkte benennen.

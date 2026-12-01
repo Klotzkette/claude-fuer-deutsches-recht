@@ -101,6 +101,16 @@ Jede Akte ist getrennt als lesbares Gesamt-PDF, ZIP mit Originaldateien und ZIP 
 [Alle Testakten und Fachzuordnungen](../testakten/README.md)
 <!-- END direkt-loslegen (autogen) -->
 
+<!-- BEGIN insolvenzpraxis-material -->
+## KI in der Insolvenzpraxis
+
+Wählen Sie den Prüfauftrag. Jeder Ordner enthält zwei gestufte Fälle, eine vollständige veröffentlichte Bestandsakte und leere Vorlagen zum Ausfüllen.
+
+- [Prüfung der Insolvenzreife](KI%20in%20der%20Insolvenzpraxis%20%E2%80%93%20Pr%C3%BCfung%20der%20Insolvenzreife/README.md) · Liquiditätsstatus und Finanzierungsprognose rechnen und für die Geschäftsleitung dokumentieren.
+- [Forderungsprüfung](KI%20in%20der%20Insolvenzpraxis%20%E2%80%93%20Forderungspr%C3%BCfung/README.md) · Anmeldungen mit Verträgen und Buchhaltung abstimmen und die Erklärungen für den Prüfungstermin vorbereiten.
+- [Schlussbericht](KI%20in%20der%20Insolvenzpraxis%20%E2%80%93%20Schlussbericht/README.md) · Verwertung und Geldrechnung mit dem Verteilungsverzeichnis abstimmen und den Bericht an das Gericht entwerfen.
+<!-- END insolvenzpraxis-material -->
+
 [Oberordner Insolvenzrecht – alle eigenständigen Plugins nach Aufgabe](../insolvenzrecht-plugins/README.md)
 ## Zahlungsunfähigkeit und Überschuldung für die Anfechtung rekonstruieren
 
@@ -153,7 +163,7 @@ Das Plugin unterstützt Insolvenz- und Sanierungsmandate sowie die Fachanwaltspr
 
 ## InsO-Paragraphen-Navigator
 
-Gezielter Quellenabgleich vom 16.10.2026: [Paragraf 15a InsO](https://www.gesetze-im-internet.de/inso/__15a.html) verlangt den Antrag ohne schuldhaftes Zögern, spätestens drei Wochen nach Eintritt der Zahlungsunfähigkeit beziehungsweise sechs Wochen nach Eintritt der Überschuldung. Die Höchstfristen sind keine voraussetzungslose Wartezeit. Verpflichteter Personenkreis und gesetzliche Ausnahmen sind fallbezogen zu prüfen. Die tatsächliche Insolvenzreife eines Unternehmens, die Erfolgsaussichten eines Sanierungswegs und die Übertragbarkeit einer Entscheidung bedürfen einer Prüfung am konkreten Fall.
+Insolvenzantragspflicht (Quellenstand 16.10.2026): [Paragraf 15a InsO](https://www.gesetze-im-internet.de/inso/__15a.html) verlangt den Antrag ohne schuldhaftes Zögern, spätestens drei Wochen nach Eintritt der Zahlungsunfähigkeit beziehungsweise sechs Wochen nach Eintritt der Überschuldung. Die Höchstfristen sind keine voraussetzungslose Wartezeit. Verpflichteter Personenkreis und gesetzliche Ausnahmen sind fallbezogen zu prüfen. Die tatsächliche Insolvenzreife eines Unternehmens, die Erfolgsaussichten eines Sanierungswegs und die Übertragbarkeit einer Entscheidung bedürfen einer Prüfung am konkreten Fall.
 
 Der Skill `inso-normenbibliothek` erschließt jeden aktuell im amtlichen InsO-Wortlaut geführten Paragrafen. Er bestimmt über einen Index genau den einschlägigen Normbereich, liest darin nur die benötigte Normkarte und übergibt anschließend an den passenden Fachworkflow. So bleiben Rolle, Verfahrensstand, Belege, Fristen, Rechtsfolge, Gegenargumente und das nächste verwertbare Arbeitsergebnis normbezogen, ohne dass hunderte Einzelnormen gleichzeitig um die Auswahl konkurrieren.
 

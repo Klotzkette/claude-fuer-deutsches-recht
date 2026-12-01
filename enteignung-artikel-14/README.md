@@ -107,7 +107,7 @@ Die <a href="https://klotzkette.github.io/claude-fuer-deutsches-recht/download.h
 >
 > This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
 
-[Quellenordner und neutrales Dateiinventar](../testakten/enteignung-verkehrsflaeche-goettingen/README.md): elf Einzelunterlagen in PDF, DOCX, EML, TXT und CSV. Die Akte enthält Grundstücks-, Planungs-, Verhandlungs-, Bewertungs- und Behördenunterlagen. Sie enthält keine Musterlösung. Sammel-PDF und Downloadpakete werden zentral integriert; hier werden keine noch nicht vorhandenen Downloads verlinkt.
+[Quellenordner und neutrales Dateiinventar](../testakten/enteignung-verkehrsflaeche-goettingen/README.md): elf Einzelunterlagen in PDF, DOCX, EML, TXT und CSV. Die Akte enthält Grundstücks-, Planungs-, Verhandlungs-, Bewertungs- und Behördenunterlagen. Sie enthält keine Musterlösung.
 
 ## 1.5. Lokale Prüfung
 

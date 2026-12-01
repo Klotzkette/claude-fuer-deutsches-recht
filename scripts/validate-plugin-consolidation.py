@@ -8,9 +8,10 @@ import json
 from pathlib import Path
 import subprocess
 
-from akten_erhaltungsfassungen import register as aktenregister, vorher as vor_aktenausgabe
+from akten_erhaltungsfassungen import modefuchs_belegt, register as aktenregister, vorher as vor_aktenausgabe
 from akteneingang.verweise import central_row
 from consolidation_editions import archived, previous, register as edition_register, sha
+from familienkurs_akten import kursreadme_slug, vor_kursverweis
 from skill_limits import MAX_ACTIVE_SKILLS_PER_PLUGIN
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -77,9 +78,10 @@ def same_stored_blob(path: Path, expected: str, root: Path, name: str, baseline:
     proof = edition_register(root) if proof is None else proof
     content = None
     aktenfassung = aktenregister(root).get("dateien", {}).get(name)
-    if name in proof.get("edition", {}) or name in proof.get("preceding", {}) or aktenfassung:
+    if name in proof.get("edition", {}) or name in proof.get("preceding", {}) or aktenfassung or modefuchs_belegt(root, name) or kursreadme_slug(name):
         try:
-            content = previous(root, name, vor_aktenausgabe(root, name, path.read_bytes()))
+            original = vor_kursverweis(name, path.read_bytes())
+            content = previous(root, name, vor_aktenausgabe(root, name, original))
             content = previous(root, name, content, stage="preceding")
         except ValueError:
             return False

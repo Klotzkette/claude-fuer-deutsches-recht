@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import json
 import re
+from os.path import relpath
 from pathlib import Path
 
 PAKETPFLEGE_TAG = re.compile(r"paketpflege-(?:[0-9]{8})-v([0-9]+\.[0-9]+\.[0-9]+)\Z")
@@ -16,6 +17,11 @@ MAX_RELEASE_ASSETS = 1000
 CENTRAL_CASE_SCOPE = "all-central"
 CENTRAL_CASE_SKIP_DIRS = {"megaprompts"}
 RAW_MAIN = f"https://raw.githubusercontent.com/{REPOSITORY}/main"
+NEURALIS = "neuralis-medtech-erlangen-gestaltungsakte"
+REPO_CASE_DOWNLOADS = {
+    "inkasso-zahlungsklage-modefuchs": "docs/downloads/modefuchs",
+    NEURALIS: "docs/downloads/neuralis",
+}
 KUENDIGUNG_DOWNLOADS = "docs/downloads/kuendigungsschutz"
 KUENDIGUNG_PLUGIN_DOWNLOADS = "arbeitsrecht-kuendigungsschutzklagewerkstatt/testakte/downloads"
 KUENDIGUNG_ZENTRAL = frozenset({
@@ -64,6 +70,12 @@ def marketplace_version(root: Path = ROOT) -> str:
     return validate_version(data["version"])
 
 
+def primary_tag(version: str) -> str:
+    """The public 500.00.0 release uses the canonical 500.0.0 in package manifests."""
+    version = validate_version(version)
+    return "v500.00.0" if version == "500.0.0" else f"v{version}"
+
+
 def validate_companion_part(part: int) -> int:
     if type(part) is not int or part < 1:
         raise ValueError(f"Invalid companion release part: {part!r}")
@@ -73,7 +85,7 @@ def validate_companion_part(part: int) -> int:
 def companion_tag(version: str, part: int = 1) -> str:
     part = validate_companion_part(part)
     prefix = "akten" if part == 1 else f"akten-{part}"
-    return f"{prefix}-v{validate_version(version)}"
+    return f"{prefix}-{primary_tag(version)}"
 
 
 def companion_stage(part: int) -> str:
@@ -129,6 +141,11 @@ def plugin_asset_url(slug: str, *, root: Path = ROOT) -> str:
     return scoped_asset_url(asset, root=root) or f"{RELEASE_BASE}/latest/download/{asset}"
 
 
+def platform_plugin_asset_url(slug: str, version: str) -> str:
+    """The native ZIP built from the complete platform release's source tree."""
+    return f"{RELEASE_BASE}/download/{primary_tag(version)}/{slug}.zip"
+
+
 def verified_scoped_package_version(asset: str, tag: str, version: str, *, root: Path = ROOT) -> bool:
     """Accept a differing bundle tag only with an exact, recorded package proof."""
     path = root / "scripts/scoped-release-package-versions.json"
@@ -182,11 +199,14 @@ def validate_plugin_version(plugin: dict, version: str, *, root: Path = ROOT) ->
 
 
 def case_asset_url(slug: str, suffix: str = "", *, version: str | None = None,
-                   root: Path = ROOT, config: Path = CONFIG) -> str:
+                   root: Path = ROOT, config: Path = CONFIG, from_directory: Path | None = None) -> str:
     if suffix not in ("", "-einzelpdfs"):
         raise ValueError(f"Unsupported case ZIP suffix: {suffix!r}")
-    if slug == "inkasso-zahlungsklage-modefuchs":
-        return f"https://raw.githubusercontent.com/{REPOSITORY}/main/docs/downloads/modefuchs/testakte-{slug}{suffix}.zip"
+    if slug in REPO_CASE_DOWNLOADS:
+        asset = f"{REPO_CASE_DOWNLOADS[slug]}/testakte-{slug}{suffix}.zip"
+        if slug == NEURALIS and from_directory is not None:
+            return Path(relpath(root / asset, from_directory)).as_posix()
+        return f"{RAW_MAIN}/{asset}"
     if slug in KUENDIGUNG_ZENTRAL:
         directory = KUENDIGUNG_PLUGIN_DOWNLOADS if suffix else KUENDIGUNG_DOWNLOADS
         return f"{RAW_MAIN}/{directory}/testakte-{slug}{suffix}.zip"

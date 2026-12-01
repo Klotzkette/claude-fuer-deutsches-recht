@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 from pypdf import PdfReader, PdfWriter
+from release_routing import NEURALIS
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_FILENAME
 
 from .arbeitsfassungen import ergaenze
@@ -264,6 +265,23 @@ def build_from_documents(case, record, redaktion, native, printed):
     if record.get("nur_original"):
         return archive(native), None, None, len(native) - 1, len(added_native)
     printed = {**added_print, **{n.replace("/", "__"): b for n, b in printed.items()}}
+    if case == "testakten/" + NEURALIS and any(n.startswith("03_Sozialgerichtliches_Verfahren/") for n in native):
+        # Die Arbeitskopie wird aus A08 erzeugt und gehört noch vor die Nachträge.
+        def reading_order(name):
+            path = name.replace("__", "/")
+            if path.startswith("Grundakte/00_Posteingang/"):
+                group = 0
+            elif path.startswith("Grundakte/Arbeitsfassungen/"):
+                group = 2
+            elif path.startswith("Grundakte/"):
+                group = 1
+            else:
+                group = 3
+            return group, path
+
+        notice = native.pop(NOTICE_FILENAME)
+        native = {NOTICE_FILENAME: notice, **dict(sorted(native.items(), key=lambda item: reading_order(item[0])))}
+        printed = dict(sorted(printed.items(), key=lambda item: reading_order(item[0])))
     merged = PdfWriter()
     pages = 0
     for name, data in printed.items():

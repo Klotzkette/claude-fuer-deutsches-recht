@@ -1,0 +1,28 @@
+name: Kaufhaus Katzenbogen in München
+plugin: insolvenzsachbearbeitung
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/insolvenzsachbearbeitung-kaufhaus-katzenbogen-muenchen_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 08_Lieferantenblatt_2025.pdf
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 10_Lieferschein_Murr.pdf
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 05_Murr_Herausgabeverlangen.eml
+  contains: Bitte Katzenware am Donnerstag bereitstellen
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Welche Verkaufsständer gehören den Marken?“ die entscheidenden Tatsachen mit Fundstellen
+    belegen und offene Punkte benennen.

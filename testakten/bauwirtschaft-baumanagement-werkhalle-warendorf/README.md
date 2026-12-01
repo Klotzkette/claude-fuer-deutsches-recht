@@ -26,7 +26,7 @@ Die Downloadtabelle führt zu den Originaldateien und Lesefassungen. Für Entsch
 >
 > This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
 
-| Aktuelle vollständige Ausgabe | Download |
+| Vollständige Akte | Download |
 | --- | --- |
 | Originale mit Word, Excel, E-Mail und Gesamt-PDF | [Akten-ZIP – vertieft](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/bauwirtschaft-akten-2026-10-06/testakte-bauwirtschaft-baumanagement-werkhalle-warendorf-vertieft-20261006.zip) |
 | Jede Unterlage als eigene PDF | [Einzel-PDF-ZIP – vertieft](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/bauwirtschaft-akten-2026-10-06/testakte-bauwirtschaft-baumanagement-werkhalle-warendorf-vertieft-20261006-einzelpdfs.zip) |

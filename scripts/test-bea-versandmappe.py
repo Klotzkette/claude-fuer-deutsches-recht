@@ -73,9 +73,9 @@ def check_modefuchs_eval_inputs() -> None:
         path.relative_to(REPO).as_posix()
         for path, _ in working_dump_archive_pairs(case_dir, include_gesamt_pdf=False)
     }
-    if len(expected) != 47 or len(inputs) != 47 or set(inputs) != expected:
+    if len(expected) != 50 or len(inputs) != 50 or set(inputs) != expected:
         raise AssertionError(
-            "beA-Eval muss genau die 47 kanonischen ModeFuchs-Arbeitsdateien nutzen; "
+            "beA-Eval muss genau die 50 kanonischen ModeFuchs-Arbeitsdateien nutzen; "
             f"Arbeitsbestand={len(expected)}, Eingaben={len(inputs)}, "
             f"fehlend={sorted(expected - set(inputs))}, "
             f"unerwartet={sorted(set(inputs) - expected)}"
@@ -168,7 +168,7 @@ def main() -> int:
             raise AssertionError("Preflight enthält unerwartete Stop- oder Warnbefunde")
 
     print(
-        "test-bea-versandmappe OK (47 ModeFuchs-Arbeitsdateien, 28 Quellbeleg-Hashes; "
+        "test-bea-versandmappe OK (50 ModeFuchs-Arbeitsdateien, 28 Quellbeleg-Hashes; "
         "3 Versanddateien, 4 gestempelte Anlagenseiten)"
     )
     return 0

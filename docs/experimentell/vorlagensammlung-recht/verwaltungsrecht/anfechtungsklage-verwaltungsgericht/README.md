@@ -38,9 +38,9 @@ Abgrenzungen — die Vorlage passt nicht:
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Ein Nachschieben von Ermessenserwägungen im Prozess ist nur in den Grenzen des § 114 Satz 2 VwGO zulässig (Ergänzung, kein Austausch der wesentlichen Begründung); hierauf ggf. erwidern.
 

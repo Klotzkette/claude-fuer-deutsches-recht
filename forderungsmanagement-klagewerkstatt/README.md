@@ -70,7 +70,7 @@ Jede Akte ist getrennt als lesbares Gesamt-PDF, ZIP mit Originaldateien und ZIP 
 <!-- END direkt-loslegen (autogen) -->
 
 Wenn du das hier öffnest, willst du deinen Fall strukturieren, die einschlägigen Normen prüfen und ein verwertbares Arbeitsprodukt erhalten.
-**Generalisierter Klage-Assistent für Inkasso- und Forderungsmanagement-Klagen mit eigenem Plugin-Generator.** Aus eigenen Mustern eine hauseigene Standardvorlage destillieren, online die Zuständigkeit prüfen, die Klage erzeugen und als sofort installierbares Mini-Plugin verpacken. Beginnen Sie mit der Akte: Ordner, ZIP oder Dokumentenstapel zeigen, kurz auslesen lassen, dann mit Parteienhypothese, Forderungsmatrix, Mahnchronologie, Fristenampel und nur noch echten Rückfragen weiterarbeiten. Neu hinzu kommt ein direkter Inkasso-Zahlungsklage-Ersteller mit Mahnvorlauf, Anspruchs-Gatekeeper und der harten Regel: nur klare, fällige und belegte Ansprüche einklagen.
+**Generalisierter Klage-Assistent für Inkasso- und Forderungsmanagement-Klagen mit eigenem Plugin-Generator.** Aus eigenen Mustern eine hauseigene Standardvorlage destillieren, online die Zuständigkeit prüfen, die Klage erzeugen und als sofort installierbares Mini-Plugin verpacken. Beginnen Sie mit der Akte: Ordner, ZIP oder Dokumentenstapel zeigen, kurz auslesen lassen, dann mit Parteienhypothese, Forderungsmatrix, Mahnchronologie, Fristenampel und nur noch echten Rückfragen weiterarbeiten. Der Inkasso-Zahlungsklage-Ersteller wertet den Mahnvorlauf aus und prüft für jede Position, ob sie fällig und belegt ist.
 
 ---
 
@@ -104,7 +104,7 @@ Alle Klage-Skills führen **bei jedem Lauf** die Online-Zuständigkeitsprüfung 
 
 ## Inkasso-Zahlungsklage-Ersteller
 
-Der neue Direktlauf ist für Fälle gedacht, in denen eine Forderungsakte schon einen Mahn- oder Inkassoverlauf enthält. Er prüft vor der Klage:
+Der Inkasso-Zahlungsklage-Ersteller prüft bei Akten mit Mahn- oder Inkassoverlauf vor der Klage folgende Punkte.
 
 - Rechnung, Fälligkeit, Lieferung/Leistung und Abtretung.
 - Mahnvorlauf mit Zugang, Fristen und Beträgen.
@@ -112,7 +112,9 @@ Der neue Direktlauf ist für Fälle gedacht, in denen eine Forderungsakte schon 
 - Mahnkosten, Verzugszinsen, Inkassokosten und Mahnverfahrenskosten einzeln.
 - Gerichtsort mit aktueller ladungsfähiger Anschrift.
 
-Die [ModeFuchs-Akte](../testakten/inkasso-zahlungsklage-modefuchs/README.md) verbindet die ausführlichen PDF-Unterlagen mit nativen E-Mails und Anhängen, Scanableitungen, Belegfoto, Bildschirmfotos, Forderungskonto und Klagearbeitsfassung. Sie dient der aktenbasierten Forderungsprüfung und Anlagenzuordnung, ohne eine Falllösung vorzugeben.
+In der **ModeFuchs-Akte** macht die InkassoZentrale den Kaufpreis für einen Mantel und eine Tasche aus abgetretenem Recht geltend. Beginnen Sie in der Grundakte mit der Erklärung der Verkäuferin und ihrer Aufstellung zum 8. Juni. Vergleichen Sie den übernommenen Betrag mit der Zahlungsaufforderung der InkassoZentrale. Verfolgen Sie anschließend anhand der Buchungsunterlagen, wie der Kunde gezahlt hat.
+
+Für die Klägerin können Sie die Anträge im Word-Entwurf der Klage prüfen und überarbeiten. Für den Beklagten stehen der Teilwiderspruch und ein eigener Word-Entwurf der Klageerwiderung bereit. Gleichen Sie die einzelnen Kostenpositionen, den Vortrag zum Zugang und die Anlagen der vertretenen Partei mit den Belegen ab. [Grundakte und beide Word-Entwürfe öffnen](../testakten/inkasso-zahlungsklage-modefuchs/README.md#fall-und-bearbeitung)
 
 Die [FinTech-Akte Weserfunken aus Bremen](../testakten/fintech-darlehen-vertragsuebernahme-bremen/README.md) ergänzt die Forderungsprüfung um Kredit- und Übernahmeverträge, Buchungsunterlagen und grenzüberschreitende Korrespondenz. Für die eigene Bearbeitung zunächst nur `01_eingang` und `03_korrespondenz` laden. `02_klageerwiderung` enthält bereits einen Parteischriftsatz für die gesonderte technische Endfertigung mit der `schriftsatz-versandwerkstatt`. Beide Plugins greifen auf dieselbe zentrale Akte zu. Direktdownloads für beide Fälle stehen oben.
 

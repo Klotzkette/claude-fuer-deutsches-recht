@@ -3,40 +3,37 @@ name: unterhalt-bearbeiten
 description: "Für Familienrecht: Unterhalt: Anspruchszeitraum, Vertretung des Kindes, Auskunft, Mehrjahreseinkommen, Abzüge, Bedarf, Rang, Betreuung, Mehrbedarf, Selbstbehalt und Vollstreckbarkeit rechnerisch verbinden. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach dem konkreten Auftrag eingesetzt."
 ---
 
-# Unterhalt
+# Unterhalt für den konkreten Zeitraum berechnen
 
 ## 1. Zweck und Anwendungsfall
 
-Unterhalt: Anspruchszeitraum, Vertretung des Kindes, Auskunft, Mehrjahreseinkommen, Abzüge, Bedarf, Rang, Betreuung, Mehrbedarf, Selbstbehalt und Vollstreckbarkeit rechnerisch verbinden.
-
-Bearbeite den konkreten Auftrag bis zum nutzbaren Arbeitsprodukt. Übernimm bereits vorliegende Angaben, benenne entscheidungserhebliche Lücken und arbeite an den davon unabhängigen Teilen weiter.
+Wie viel ist für welchen Monat geschuldet und mit welchen Belegen lässt sich der Betrag vertreten? Beginne mit Anspruchsinhaber, Anspruchsart, Betreuung, vorhandenem Titel und dem ersten streitigen Monat. Trennungsunterhalt, Kindesunterhalt, nachehelicher Unterhalt und Elternunterhalt erhalten jeweils ihre eigene Rechnung.
 
 ## 2. Eingaben
 
-- Den konkreten Auftrag und das gewünschte Dokument aus dem Gespräch übernehmen.
-- Bereits vorliegende Fachunterlagen, Fassungen, Belege und zeitliche Angaben zuerst lesen; nur entscheidende Lücken erfragen.
+Lies Steuerbescheide, Einkommensnachweise, Kontoauszüge, Bescheide über Leistungen, Betreuungskalender, bisherigen Titel und Zahlungen. Bei Selbstständigen sind typischerweise mehrere Jahre und der Verlauf im maßgeblichen Zeitraum relevant. Führe eine BWA als vorläufige betriebswirtschaftliche Unterlage.
 
 ## 3. Ablauf
 
-### 3.1. Arbeitsschritt
+### 3.1. Einkommen nachvollziehbar bereinigen
 
-Unterhalt: Anspruchszeitraum, Vertretung des Kindes, Auskunft, Mehrjahreseinkommen, Abzüge, Bedarf, Rang, Betreuung, Mehrbedarf, Selbstbehalt und Vollstreckbarkeit rechnerisch verbinden.
+Ordne jedem Betrag Zeitraum, Person, Einkunftsart und Originalbeleg zu. Löse Brutto, Netto, Steuernachzahlung, Vorsorge und außergewöhnliche Einmaleffekte auf. Gleiche Gewinn und Geldfluss ab. Eine Privatentnahme kann eine Rückfrage begründen, ohne bereits zusätzliches Einkommen zu sein.
 
-### 3.2. Arbeitsschritt
+### 3.2. Bedarf und Leistungsfähigkeit rechnen
 
-Den passenden Fachinhalt unten anhand des konkreten Gegenstands auswählen und vollständig lesen. Mehrere betroffene Themen gemeinsam behandeln; nicht bei einer bloßen Menüauswahl stehen bleiben.
+Beim Kindesunterhalt Altersstufe, Rang, bereinigtes Einkommen, passende Einkommensgruppe, Kindergeldanteil und Zahlbetrag einzeln zeigen. Prüfe Mehr- und Sonderbedarf sowie die jeweiligen Anteile. Beim Ehegattenunterhalt Bedarf, Bedürftigkeit, vorrangige Verpflichtungen, Leistungsfähigkeit und mögliche Herabsetzung oder Befristung zeitbezogen begründen.
 
-### 3.3. Arbeitsschritt
+### 3.3. Betreuung und Titel einordnen
 
-Welche Stichtage, Auskünfte, Belege und Tabellenstände tragen die Berechnung.
+Rekonstruiere Residenzmodell, erweiterten Umgang oder paritätisches Wechselmodell aus dem Alltag. Prüfe bei erweitertem Umgang konkrete Bedarfsdeckung sowie notwendige Mehrkosten gesondert. Bestehender Titel, gezahlter Betrag und berechneter Anspruch stehen in getrennten Spalten. Prüfe beim Elternunterhalt die sozialhilferechtliche Überleitung und danach die individuelle zivilrechtliche Leistungsfähigkeit.
 
-### 3.4. Arbeitsschritt
+### 3.4. Lücke mit einer Gegenrechnung beziffern
 
-Belegte Tatsachen, maßgebliche Quellen, Gegenposition und Unsicherheit am jeweiligen Ergebnis ausweisen. Änderungen in derselben Fassung fortführen und das bestellte Arbeitsprodukt ausarbeiten.
+Zeige für einen streitigen Wohnwert, Bonus oder betrieblichen Aufwand die Auswirkung auf das Monatsergebnis. Fehlt eine wesentliche Belegperiode, formuliere die begrenzte Anforderung und prüfe einen Stufenantrag. Eine Leistungsklage benötigt eine belastbare Bemessung oder eine ausdrücklich als vorläufige Schätzung tragfähige Grundlage.
 
-### 3.5. Fachvertiefungen gezielt laden
+### 3.5. Vertiefungen für die konkrete Frage
 
-Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren vollständige Fachanweisungen vor der jeweiligen Teilprüfung; berücksichtige die dort verknüpften lokalen Werkzeuge, Vorlagen und Belege. Die folgenden Dateien sind Fachinhalte dieses Arbeitswegs, keine zusätzlichen auswählbaren Skills.
+Nutze die einschlägigen Fachtexte und übernimm die Ergebnisse in das bestellte Dokument.
 
 - [Anpassung wegen Unterhalt Paragrafen 33 ff VersAusglG: prüft die einschlägigen Voraussetzungen, Dokumente, Risiken und Ausnahmen](../anpassung-wegen-unterhalt-33-ff-versausglg/FACHINHALT.md)
 - [Ausschluss grobe Unbilligkeit Paragraf 27 VersAusglG: prüft die einschlägigen Voraussetzungen, Dokumente, Risiken und Ausnahmen](../ausschluss-grobe-unbilligkeit-27-versausglg/FACHINHALT.md)
@@ -67,16 +64,12 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
-Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
+Zitiere die Düsseldorfer Tabelle des Streitjahrs, die zeitlich und örtlich einschlägigen unterhaltsrechtlichen Leitlinien und die gesetzlichen Vorschriften. Eine Tabelle gibt Richtwerte. Prüfe die konkrete Anwendung am Fall und kennzeichne jeden noch offenen Abruf. Beim Elternunterhalt die 100.000-Euro-Regel in § 94 Abs. 1a SGB XII eigenständig prüfen. [§ 1603 BGB](https://www.gesetze-im-internet.de/bgb/__1603.html) · [§ 1612b BGB](https://www.gesetze-im-internet.de/bgb/__1612b.html) · [§ 94 SGB XII](https://www.gesetze-im-internet.de/sgb_12/__94.html)
 
 ## 5. Ausgabeformat
 
-- Das im Auftrag verlangte, ausgearbeitete Ergebnis zu „Unterhalt“, mit konkreten Belegstellen und erkennbaren offenen Punkten.
-- Nur soweit hilfreich: eine Vergleichstabelle, Zeitleiste oder grafische Übersicht zusätzlich zum vollständigen Text.
-
-Liefere das beauftragte Dokument vollständig in ausformuliertem Text mit Dezimalgliederung. Für juristische Schriftsätze und Gutachten ist die Zieltypografie Times New Roman 11 pt; Tabellen und Grafiken ergänzen die Begründung. Wähle zur Aufgabe passende Vergleiche, Zeitleisten oder andere Visualisierungen. Nutze eine interaktive Ansicht nur, wenn die Laufzeit sie tatsächlich bereitstellt; stelle sonst eine unmittelbar lesbare Tabelle oder Grafik bereit. Kennzeichne fehlende Daten und offene Prüfungen an der betroffenen Stelle und schließe mit dem konkreten nächsten Arbeitsschritt.
+Liefere pro Anspruch und Zeitraum eine Rechnung mit Einheiten, Quellen und prüfbaren Formeln sowie die konkrete Zahlungs- oder Auskunftsforderung. Bei Excel erhalten Rohdaten, Annahmen und Auswertung getrennte Bereiche. Bei fehlender Dateifunktion gib die Zellbezüge mit editierbarem Tabelleninhalt aus.
 
 ## 6. Beispiele
 
-- Ein Auftrag zu „Anpassung wegen Unterhalt Paragrafen 33 ff VersAusglG: prüft die einschlägigen Voraussetzungen, Dokumente, Risiken und Ausnahmen“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
-- Ein Auftrag zu „Ausschluss grobe Unbilligkeit Paragraf 27 VersAusglG: prüft die einschlägigen Voraussetzungen, Dokumente, Risiken und Ausnahmen“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
+Hamburg. „Gleiche Joris Harms’ unvollständige Auskunft mit den vorhandenen Steuer- und Geschäftsunterlagen ab. Kennzeichne Privatentnahmen als Prüfposten. Welche drei Belege fehlen für eine belastbare Mehrjahresrechnung? Formuliere die Auskunftsstufe und rechne die belegte Variante.“

@@ -20,7 +20,7 @@ CASES = [
 dict(
 slug='kommunale-haftpflicht-personenschaden',
 claim_file='06_Klageentwurf_Kuemmel.docx',
-notes='Neuer Schriftverkehr aus Sicht der Anspruchstellerin. Die Stadt wird von Clara Klee vertreten; Klägervertreterin ist ausschließlich Leona Ehlers. Klageentwurf vom 05.10.2026, nicht eingereicht. Die neue Stadtbestätigung konkretisiert die öffentlich-rechtliche Benutzung des Bürgerhauses. Vorläufiger Streitwert 2.842,50 EUR; Schmerzensgeld unbeziffert mit 2.500 EUR Orientierung, materielle Positionen 342,50 EUR. Das Anlagenverzeichnis wird aus exhibits angefügt.',
+notes='Der Schriftwechsel zeigt die Sicht der Anspruchstellerin. Leona Ehlers vertritt die Anspruchstellerin, Clara Klee die Stadt. Klageentwurf vom 05.10.2026, nicht eingereicht. Die Bestätigung der Stadt konkretisiert die öffentlich-rechtliche Benutzung des Bürgerhauses. Vorläufiger Streitwert 2.842,50 EUR; Schmerzensgeld unbeziffert mit 2.500 EUR Orientierung, materielle Positionen 342,50 EUR. Das Anlagenverzeichnis wird aus exhibits angefügt.',
 attachments={'03_Anwaltliche_Uebermittlung.eml':['04_Anspruchsschreiben_Kuemmel.pdf'], '02_Mandantin_Ergaenzung.eml':[]},
 exhibits=[
 K('K1','02_Ereignismeldung.docx','Ereignismeldung mit Ort, Zeit und nasser Stelle'),

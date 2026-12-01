@@ -148,7 +148,7 @@ Der Formmangel führt nicht nur zu einem Beweisproblem, sondern materiell zu § 
 
 ## Hinweis
 
-Gezielter Quellenabgleich vom 16.10.2026: [Paragraf 578 BGB](https://www.gesetze-im-internet.de/bgb/__578.html) und [Artikel 229 Paragraf 70 EGBGB](https://www.gesetze-im-internet.de/bgbeg/art_229__70.html) wurden für langfristige Grundstücks- und Gewerberaummiete sowie das Übergangsrecht gelesen. Für Altverträge endete die unveränderte Übergangsphase mit Ablauf des 01.01.2026; bei Landpacht mit Ablauf des 01.07.2026. Frühere Vertragsänderungen können den Wechsel bereits ausgelöst haben. Textformmängel bedeuten bei erfassten Mietverträgen grundsätzlich unbestimmte Laufzeit, nicht automatisch Vertragsnichtigkeit. Keine neue Prüfung aller arbeitsrechtlichen Sonderformen oder hier aufgeführten Gerichtsentscheidungen.
+Gezielter Quellenabgleich vom 16.10.2026: [Paragraf 578 BGB](https://www.gesetze-im-internet.de/bgb/__578.html) und [Artikel 229 Paragraf 70 EGBGB](https://www.gesetze-im-internet.de/bgbeg/art_229__70.html) wurden für langfristige Grundstücks- und Gewerberaummiete sowie das Übergangsrecht gelesen. Für Altverträge endete die unveränderte Übergangsphase mit Ablauf des 01.01.2026; bei Landpacht mit Ablauf des 01.07.2026. Frühere Vertragsänderungen können den Wechsel bereits ausgelöst haben. Textformmängel bedeuten bei erfassten Mietverträgen grundsätzlich unbestimmte Laufzeit, nicht automatisch Vertragsnichtigkeit. Arbeitsrechtliche Sonderformen und einzelne Gerichtsentscheidungen erfordern eine eigene Prüfung.
 
 Alle Skills sind kanzleitauglich formuliert und enthalten vollständige Klauseltexte, Mandantenmemos und Querverweise auf aktuelle BGH-Rechtsprechung. Das Plugin ersetzt keine individuelle Rechtsberatung.
 

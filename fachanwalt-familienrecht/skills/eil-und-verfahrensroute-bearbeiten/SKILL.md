@@ -3,40 +3,37 @@ name: eil-und-verfahrensroute-bearbeiten
 description: "Für Familienrecht: Eil- und Verfahrensroute: Gewalt, Kindeswohl, Entführung, Titel, Frist, Zuständigkeit, Anwaltszwang, Verbund und einstweilige Anordnung zuerst sichern. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach dem konkreten Auftrag eingesetzt."
 ---
 
-# Eil- und Verfahrensroute
+# Eilbedarf, Zuständigkeit und Antrag klären
 
 ## 1. Zweck und Anwendungsfall
 
-Eil- und Verfahrensroute: Gewalt, Kindeswohl, Entführung, Titel, Frist, Zuständigkeit, Anwaltszwang, Verbund und einstweilige Anordnung zuerst sichern.
-
-Bearbeite den konkreten Auftrag bis zum nutzbaren Arbeitsprodukt. Übernimm bereits vorliegende Angaben, benenne entscheidungserhebliche Lücken und arbeite an den davon unabhängigen Teilen weiter.
+Wenn eine Schulabholung bevorsteht oder ein Kontaktverbot im Raum steht, zählt der konkrete Schutzbedarf für diesen Tag. Bestimme, wer Schutz braucht, welche Regelung bereits gilt und welche vorläufige Entscheidung tatsächlich helfen kann.
 
 ## 2. Eingaben
 
-- Den konkreten Auftrag und das gewünschte Dokument aus dem Gespräch übernehmen.
-- Bereits vorliegende Fachunterlagen, Fassungen, Belege und zeitliche Angaben zuerst lesen; nur entscheidende Lücken erfragen.
+Ermittle Kind und Sorgeberechtigte, Aufenthaltsort, nächste Übergabe, bestehende Titel, Bekanntgabe und Laufzeit. Sichere die letzte gerichtliche Verfügung, Polizei- oder Schulnachricht, den zeitlich eingeordneten Bericht der Beteiligten und sichere Rückrufwege.
 
 ## 3. Ablauf
 
-### 3.1. Arbeitsschritt
+### 3.1. Gefährdung zeitlich einordnen
 
-Eil- und Verfahrensroute: Gewalt, Kindeswohl, Entführung, Titel, Frist, Zuständigkeit, Anwaltszwang, Verbund und einstweilige Anordnung zuerst sichern.
+Unterscheide eigene Wahrnehmung, berichteten Vorfall und noch offene Zuordnung. Nenne die konkrete Gefahr bis zur Hauptsacheentscheidung und die Handlung, die sofort ansteht. Bei gegenwärtiger Gefahr hat unmittelbare professionelle Hilfe Vorrang.
 
-### 3.2. Arbeitsschritt
+### 3.2. Verfahrensgegenstand bestimmen
 
-Den passenden Fachinhalt unten anhand des konkreten Gegenstands auswählen und vollständig lesen. Mehrere betroffene Themen gemeinsam behandeln; nicht bei einer bloßen Menüauswahl stehen bleiben.
+Prüfe eine einstweilige Anordnung nach § 49 FamFG und, falls einschlägig, die besondere Regelung für Gewaltschutzsachen nach § 214 FamFG. Trenne Schutz für den erwachsenen Betroffenen, elterliche Sorge, Umgang und Kindesschutz. Prüfe bei Minderjährigen insbesondere § 3 GewSchG und die Beziehung zur betroffenen Person.
 
-### 3.3. Arbeitsschritt
+### 3.3. Belege und Anhörung planen
 
-Welcher Verfahrensgegenstand, welche Rolle und welche Eilspur sind tatsächlich eröffnet.
+Ordne jedem Tatsachenkern ein Mittel der Glaubhaftmachung zu. Prüfe sichere Zustellung, Beteiligung des Jugendamts und Kindesanhörung. Bei einer vorherigen Entscheidung ohne Anhörung die Voraussetzungen und gegebenenfalls erforderliche Nachholung ausweisen.
 
-### 3.4. Arbeitsschritt
+### 3.4. Vorläufige Regelung formulieren
 
-Belegte Tatsachen, maßgebliche Quellen, Gegenposition und Unsicherheit am jeweiligen Ergebnis ausweisen. Änderungen in derselben Fassung fortführen und das bestellte Arbeitsprodukt ausarbeiten.
+Formuliere präzise Reichweite, Dauer, Übergabeorganisation und erforderliche Ausnahmen für das Kind. Benenne einen milderen tatsächlich verfügbaren Weg. Frist aus Bekanntgabe und Rechtsbehelfsbelehrung ermitteln. Für die Zustellung einen sicheren Kontaktweg prüfen. Befinden sich geschützte Anschriften in den Unterlagen, vor Akteneinsicht oder Weitergabe die verfahrensrechtlich zulässige vertrauliche Behandlung klären.
 
-### 3.5. Fachvertiefungen gezielt laden
+### 3.5. Vertiefungen für die konkrete Frage
 
-Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren vollständige Fachanweisungen vor der jeweiligen Teilprüfung; berücksichtige die dort verknüpften lokalen Werkzeuge, Vorlagen und Belege. Die folgenden Dateien sind Fachinhalte dieses Arbeitswegs, keine zusätzlichen auswählbaren Skills.
+Nutze die einschlägigen Fachtexte und übernimm die Ergebnisse in das bestellte Dokument.
 
 - [Kindeswohlgefährdung — Eilanordnung](../fachanwalt-familienrecht-kindeswohlgefaehrdung-eilantrag/FACHINHALT.md)
 - [Spezialfall Kindeswohlgefaehrdung und Eilantrag: Paragraf 1666 BGB, Anordnungen Familiengericht, einstweilige Anordnung Paragraf 49 FamFG, Inobhutnahme Jugendamt Paragraf 42 SGB VIII](../famr-kindeswohlgefaehrdung-eilantrag-spezial/FACHINHALT.md)
@@ -51,16 +48,12 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
-Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
+Verwende die einschlägige Verfahrensordnung und die konkreten Regelungen des bereits vorhandenen Titels. Die Eilbedürftigkeit muss durch Tatsachen bis zum Entscheidungstermin getragen sein. [§ 49 FamFG](https://www.gesetze-im-internet.de/famfg/__49.html) · [§ 214 FamFG](https://www.gesetze-im-internet.de/famfg/__214.html) · [§ 3 GewSchG](https://www.gesetze-im-internet.de/gewschg/__3.html)
 
 ## 5. Ausgabeformat
 
-- Das im Auftrag verlangte, ausgearbeitete Ergebnis zu „Eil- und Verfahrensroute“, mit konkreten Belegstellen und erkennbaren offenen Punkten.
-- Nur soweit hilfreich: eine Vergleichstabelle, Zeitleiste oder grafische Übersicht zusätzlich zum vollständigen Text.
-
-Liefere das beauftragte Dokument vollständig in ausformuliertem Text mit Dezimalgliederung. Für juristische Schriftsätze und Gutachten ist die Zieltypografie Times New Roman 11 pt; Tabellen und Grafiken ergänzen die Begründung. Wähle zur Aufgabe passende Vergleiche, Zeitleisten oder andere Visualisierungen. Nutze eine interaktive Ansicht nur, wenn die Laufzeit sie tatsächlich bereitstellt; stelle sonst eine unmittelbar lesbare Tabelle oder Grafik bereit. Kennzeichne fehlende Daten und offene Prüfungen an der betroffenen Stelle und schließe mit dem konkreten nächsten Arbeitsschritt.
+Liefere eine Fristennotiz und beim entsprechenden Auftrag den voll formulierten Eilantrag mit begründeter vorläufiger Regelung und zugeordneten Anlagen. Weise offene Tatsachen aus, die vor Einreichung von der vertretenden Person bestätigt werden müssen.
 
 ## 6. Beispiele
 
-- Ein Auftrag zu „Kindeswohlgefährdung — Eilanordnung“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
-- Ein Auftrag zu „Spezialfall Kindeswohlgefaehrdung und Eilantrag: Paragraf 1666 BGB, Anordnungen Familiengericht, einstweilige Anordnung Paragraf 49 FamFG, Inobhutnahme Jugendamt Paragraf 42 SGB VIII“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
+Essen. „Lies die E-Mail zur Schulabholung, den Hausbesuchsvermerk und den vorhandenen Titel. Welche Entscheidung muss vor der nächsten Übergabe fallen? Entwirf den dafür erforderlichen Antrag und ordne seine drei wichtigsten Tatsachen jeweils einem Beleg zu.“

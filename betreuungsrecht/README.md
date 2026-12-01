@@ -89,7 +89,7 @@ Der Ablauf sichert zuerst Auftrag, Zeitraum und Originalbelege. Danach folgen Bu
 
 In Fassung 445.33.3 heißt die betreute Person Adelheid Pfister; die Familiennamen, Unterlagen und Downloads sind entsprechend angepasst. Sachverhalt und Rechnungsdaten bleiben gleich.
 
-Die Akten Schmalfeld, Hildegard Sauer und Adelheid Pfister bieten unterschiedliche Einstiege in den Betreuungsalltag. Die Dreijahresabrechnung liegt im [Aktenrelease 445.33.3](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/tag/betreuungsrecht-v445.33.3). Das aktuelle Pluginpaket 445.35.4 ist oben verlinkt; allgemeine Sammelarchive können einen früheren Stand enthalten.
+Die Akten Schmalfeld, Hildegard Sauer und Adelheid Pfister bieten unterschiedliche Einstiege in den Betreuungsalltag. Die [Dreijahresabrechnung mit Belegen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/tag/betreuungsrecht-v445.33.3) dient der Prüfung der Rechnungslegung.
 
 Briefe werden als Entwürfe erstellt. Die rechtliche Prüfung entscheidet für jeden Vertrag gesondert zwischen Nachfrage, Bestreiten, Kündigung oder einem tatsächlich eröffneten Gestaltungsrecht. Eine betreute Person ist nicht allein wegen der Betreuung geschäftsunfähig. Verdachtsmomente sind keine festgestellte Ausnutzung. Die Entscheidung über eine Erklärung und deren Versand bleibt bei der hierzu befugten Person.
 Wenn du das hier öffnest, willst du deinen Fall strukturieren, die einschlägigen Normen prüfen und ein verwertbares Arbeitsprodukt erhalten.

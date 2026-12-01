@@ -17,6 +17,7 @@ from urllib.parse import urlencode
 
 from release_asset_common import expected_asset_metadata, release_assets
 from release_rate_limits import PacedReleaseClient
+from testakte_disclaimer import NOTICE_MARKDOWN
 
 
 PRINT_LOCK = threading.Lock()
@@ -88,7 +89,32 @@ def view_release(repo: str, tag: str) -> dict[str, Any] | None:
     return {"id": int(release_id), **data}
 
 
-def ensure_release(repo: str, tag: str) -> dict[str, Any]:
+def platform_notes(repo: str, tag: str, dist: Path) -> str:
+    marketplace = json.loads((dist / "marketplace.json").read_text(encoding="utf-8"))
+    downloads = f"https://github.com/{repo}/releases/download/{tag}"
+    source = f"https://github.com/{repo}/blob/{tag}"
+    products = (
+        ("Alle installierbaren Plugins", "alle-plugins-megazip.zip"),
+        ("Arbeitsakten in Originalformaten", "alle-testakten.zip"),
+        ("Lesefassungen als Einzel-PDFs", "alle-testakten-einzelpdfs.zip"),
+        ("Skills als Markdown", "alle-skills-markdown.zip"),
+        ("Komplettpaket", "alles-komplettpaket.zip"),
+    )
+    links = [f"- [{label}]({downloads}/{name})" for label, name in products if (dist / name).is_file()]
+    return (
+        f"Der Marketplace enthält {len(marketplace['plugins'])} Plugins für die Arbeit mit deutschem Recht. "
+        "Die Fachpakete verbinden Arbeitsabläufe, Prompts und Referenzen. "
+        "Die Testakten liefern fiktive Mandate mit bearbeitbaren Unterlagen.\n\n"
+        f"[Fachgebiete und einzelne Plugins]({source}/README.md) · "
+        f"[Installationsanleitung]({source}/INSTALLATION_EINFACH.md) · "
+        f"[Downloadverzeichnis]({source}/ASSET_INDEX.md)\n\n"
+        f"## Downloads\n\n{NOTICE_MARKDOWN}\n\n"
+        + "\n".join(links)
+        + f"\n- [SHA-256-Prüfsummen für die Dateien dieses Hauptreleases]({downloads}/checksums-sha256.txt)\n"
+    )
+
+
+def ensure_release(repo: str, tag: str, *, notes: str | None = None) -> dict[str, Any]:
     release = view_release(repo, tag)
     if release is not None:
         return release
@@ -102,8 +128,8 @@ def ensure_release(repo: str, tag: str) -> dict[str, Any]:
             "--repo",
             repo,
             "--title",
-            tag,
-            "--generate-notes",
+            f"Plattformrelease {tag.removeprefix('v')} · Deutsches Recht" if notes else tag,
+            *(["--notes", notes] if notes else ["--generate-notes"]),
             "--draft",
         ]
     )
@@ -251,6 +277,7 @@ def main() -> int:
     parser.add_argument("--attempts", type=int, default=6)
     parser.add_argument("--require-existing", action="store_true")
     parser.add_argument("--protect-published", action="store_true")
+    parser.add_argument("--platform-notes", action="store_true", help="Hauptrelease nach Inhalt und Downloads beschreiben")
     parser.add_argument("--paced-github-token", action="store_true",
                         help="Serielle Uploads, 8s Mutationsabstand und begrenzte RateLimit-/Resetwartezeiten")
     args = parser.parse_args()
@@ -265,7 +292,11 @@ def main() -> int:
     try:
         metadata = expected_asset_metadata(args.dist)
         paths = {path.name: path for path in release_assets(args.dist)}
-        release = view_release(args.repo, args.tag) if args.require_existing else ensure_release(args.repo, args.tag)
+        if args.require_existing:
+            release = view_release(args.repo, args.tag)
+        else:
+            notes = platform_notes(args.repo, args.tag, args.dist) if args.platform_notes else None
+            release = ensure_release(args.repo, args.tag, notes=notes)
         if release is None:
             raise RuntimeError(f"Release {args.tag} muss bereits existieren")
         remote = fetch_remote_assets(args.repo, int(release["id"]))

@@ -59,4 +59,4 @@ Beide ZIPs sind flach und enthalten eine UTF-8-README.txt mit dem zweisprachigen
 | `15_Zahlungsabgleich_Sensoren.docx` | Zahlungsabgleich und offene Positionen | 1 |
 | `16_Abstimmung_Besichtigung.eml` | KA26077 gemeinsamer Befund und weitere Vorgehensweise | 1 |
 
-Downloadstand für Pluginversion 1.0.0 und Release-Tag `un-kaufrecht-cisg-v1.0.0`. [Weitere CISG-Akten](../../un-kaufrecht-cisg/testakte/README.md).
+[Weitere CISG-Akten](../../un-kaufrecht-cisg/testakte/README.md).

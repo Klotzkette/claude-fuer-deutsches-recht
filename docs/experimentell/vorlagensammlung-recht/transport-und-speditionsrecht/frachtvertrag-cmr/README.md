@@ -41,9 +41,9 @@ Ungeeignet ist sie — mit folgenden Abgrenzungen:
 - Ohne die ausdrückliche Bestimmung, dass das Schiedsgericht die CMR anzuwenden hat, ist die Schiedsklausel nach Art. 33 CMR unwirksam. Schiedsverfahren empfehlen sich im CMR-Verkehr vor allem bei Rahmenverträgen mit hohem Volumen; für Einzeltransporte sind die staatlichen CMR-Gerichtsstände meist kostengünstiger.
 
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Beide Erklärungen sind nur wirksam, wenn sie in den Frachtbrief eingetragen werden.
 

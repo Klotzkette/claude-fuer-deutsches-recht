@@ -65,6 +65,61 @@
     "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A13_Rueckfrage_Privater_Kreditrahmen.pdf"
   },
   {
+    "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A14_Gesellschafterprotokoll_Berichtswesen.pdf",
+    "archive": "Grundakte/A14_Gesellschafterprotokoll_Berichtswesen.pdf",
+    "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A14_Gesellschafterprotokoll_Berichtswesen.pdf"
+  },
+  {
+    "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A15_Ruecklauf_Altvertrag_und_Dienstvertrag.eml",
+    "archive": "Grundakte/A15_Ruecklauf_Altvertrag_und_Dienstvertrag.eml",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A15_Ruecklauf_Altvertrag_und_Dienstvertrag.pdf"
+  },
+  {
+    "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A16_Beiratsordnung_2023.docx",
+    "archive": "Grundakte/A16_Beiratsordnung_2023.docx",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A16_Beiratsordnung_2023.pdf"
+  },
+  {
+    "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A17_Anstellungsvertrag_Arbeitsvorlage_Bestand.docx",
+    "archive": "Grundakte/A17_Anstellungsvertrag_Arbeitsvorlage_Bestand.docx",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A17_Anstellungsvertrag_Arbeitsvorlage_Bestand.pdf"
+  },
+  {
+    "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A18_Satzung_Arbeitsvorlage_2023.docx",
+    "archive": "Grundakte/A18_Satzung_Arbeitsvorlage_2023.docx",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A18_Satzung_Arbeitsvorlage_2023.pdf"
+  },
+  {
+    "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A19_Businessplan_2023.docx",
+    "archive": "Grundakte/A19_Businessplan_2023.docx",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A19_Businessplan_2023.pdf"
+  },
+  {
+    "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A20_Gesellschafterprotokoll_Planfreigabe.pdf",
+    "archive": "Grundakte/A20_Gesellschafterprotokoll_Planfreigabe.pdf",
+    "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A20_Gesellschafterprotokoll_Planfreigabe.pdf"
+  },
+  {
+    "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A21_Diskussion_Mittelabruf.eml",
+    "archive": "Grundakte/A21_Diskussion_Mittelabruf.eml",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A21_Diskussion_Mittelabruf.pdf"
+  },
+  {
+    "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A22_WhatsApp_Export.txt",
+    "archive": "Grundakte/A22_WhatsApp_Export.txt",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A22_WhatsApp_Export.pdf"
+  },
+  {
+    "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A23_WhatsApp_Bildschirmfoto.png",
+    "archive": "Grundakte/A23_WhatsApp_Bildschirmfoto.png",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A23_WhatsApp_Bildschirmfoto.pdf"
+  },
+  {
+    "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A24_Bestellung_und_Abschlussvollmacht_2023.pdf",
+    "archive": "Grundakte/A24_Bestellung_und_Abschlussvollmacht_2023.pdf",
+    "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A24_Bestellung_und_Abschlussvollmacht_2023.pdf"
+  },
+  {
     "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/01_Bescheid_und_erste_Aenderung/B01_Antrag_Erwerbsstatus.pdf",
     "archive": "01_Bescheid_und_erste_Aenderung/B01_Antrag_Erwerbsstatus.pdf",
     "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/01_Bescheid_und_erste_Aenderung/B01_Antrag_Erwerbsstatus.pdf"
@@ -133,5 +188,10 @@
     "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/01_Bescheid_und_erste_Aenderung/B13_Angebotsfrist_Uebersetzung.eml",
     "archive": "01_Bescheid_und_erste_Aenderung/B13_Angebotsfrist_Uebersetzung.eml",
     "pdf": "docs/workshops/status-notariat/lesefassungen/01_Bescheid_und_erste_Aenderung/B13_Angebotsfrist_Uebersetzung.pdf"
+  },
+  {
+    "source": "testakten/neuralis-medtech-erlangen-gestaltungsakte/01_Bescheid_und_erste_Aenderung/B14_Bildschirmfoto_Einkaufsfreigabe.png",
+    "archive": "01_Bescheid_und_erste_Aenderung/B14_Bildschirmfoto_Einkaufsfreigabe.png",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/01_Bescheid_und_erste_Aenderung/B14_Bildschirmfoto_Einkaufsfreigabe.pdf"
   }
 ]

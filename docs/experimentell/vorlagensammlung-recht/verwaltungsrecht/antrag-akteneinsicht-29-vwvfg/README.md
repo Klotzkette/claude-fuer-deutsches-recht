@@ -47,9 +47,9 @@ Nicht geeignet für:
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - (Hinweis: Ein Anspruch auf Versendung der Originalakten besteht grundsätzlich nicht; § 29 Abs. 1 Satz 2 VwVfG sieht Einsicht bei der Behörde vor. Die Kosten für Ablichtungen kann die Behörde nach der einschlägigen Gebührenordnung erheben.)
 

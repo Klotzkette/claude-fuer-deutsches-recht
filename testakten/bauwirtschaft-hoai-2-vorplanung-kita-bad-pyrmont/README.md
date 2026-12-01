@@ -72,7 +72,7 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 
 Gezielt live gelesen am 25.09.2026: [Anlage 10 HOAI, Nummer 10.1 Phase 2](https://www.gesetze-im-internet.de/hoai_2013/anlage_10.html), [Paragraf 34 HOAI](https://www.gesetze-im-internet.de/hoai_2013/__34.html), [Paragraf 3 HOAI](https://www.gesetze-im-internet.de/hoai_2013/__3.html) und [Paragraf 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html). Das [Quellenprotokoll Phase 2](../../bauwirtschaft/references/hoai-2-fachquellen.md) bezeichnet Abrufwege und genaue Reichweite.
 
-Es wurden keine einschlägigen Entscheidungen ergänzt und keine DIN-Volltexte als gelesen ausgegeben. Flächen und Kosten sind individuelle Projektansätze, keine behaupteten Mindestflächen oder aktuellen Marktpreise. Niedersächsisches Bau- und Kindertagesstättenrecht sowie örtliches Planungsrecht sind nicht vollständig geprüft. Zeichnungen sind keine Nachweise realer Betriebs- oder Genehmigungsfähigkeit.
+Die Quellenprüfung umfasst die aufgeführten Normen. Rechtsprechung und DIN-Volltexte liegen außerhalb ihres Umfangs. Flächen und Kosten sind individuelle Projektansätze, keine behaupteten Mindestflächen oder aktuellen Marktpreise. Niedersächsisches Bau- und Kindertagesstättenrecht sowie örtliches Planungsrecht sind nicht vollständig geprüft. Zeichnungen sind keine Nachweise realer Betriebs- oder Genehmigungsfähigkeit.
 
 <!-- decimal-anchor --> <a id="reproduktion-und-prüfung"></a>
 

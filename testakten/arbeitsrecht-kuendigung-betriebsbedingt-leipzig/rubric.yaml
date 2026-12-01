@@ -1,0 +1,28 @@
+name: Ottilie Riemenschneider und die Versanddisposition in Leipzig
+plugin: arbeitsrecht-kuendigungsschutzklagewerkstatt
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/arbeitsrecht-kuendigung-betriebsbedingt-leipzig_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 09_Mail_Stellenwechsel.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 12_Chat_Ottilie_Severin.txt
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 09_Mail_Stellenwechsel.eml
+  contains: Exportassistenz und mein Stundenumfang
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Ausschreibung für die Exportassistenz“ die entscheidenden Tatsachen mit Fundstellen
+    belegen und offene Punkte benennen.

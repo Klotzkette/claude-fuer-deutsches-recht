@@ -128,7 +128,7 @@ Bei Unsicherheit: Wenden Sie sich an eine Beratungsstelle (Sozialverband VdK, So
 
 Mai 2026. Hinweise zu Reformen sind eingebaut. Bei Unsicherheit prüfen Sie unter www.sozialgerichtsbarkeit.de oder im aktuellen Gesetz.
 
-Gezielter Abgleich vom 16.10.2026: [Paragraf 183 SGG](https://www.gesetze-im-internet.de/sgg/__183.html) wurde hinsichtlich des begünstigten Personenkreises, der Beteiligung in dieser Eigenschaft und der gesetzlichen Ausnahmen geprüft. Daraus folgt keine allgemeine Zusage eines vollständig kostenfreien Verfahrens. Der übrige Quellenstand wurde nicht pauschal aktualisiert.
+Gezielter Abgleich vom 16.10.2026: [Paragraf 183 SGG](https://www.gesetze-im-internet.de/sgg/__183.html) wurde hinsichtlich des begünstigten Personenkreises, der Beteiligung in dieser Eigenschaft und der gesetzlichen Ausnahmen geprüft. Daraus folgt keine allgemeine Zusage eines vollständig kostenfreien Verfahrens. Der Quellenstand weiterer Vorschriften ist im Einzelfall zu prüfen.
 
 ## Lizenz
 

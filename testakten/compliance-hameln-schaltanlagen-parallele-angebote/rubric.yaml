@@ -1,0 +1,28 @@
+name: Drei Angebotspreise in der Datei des Prüfdienstes
+plugin: compliance-abteilung-grosskonzern
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/compliance-hameln-schaltanlagen-parallele-angebote_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 05_Bogenpruef_Anhang.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 01_Netzauftrag_Los_DE34.pdf
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 05_Bogenpruef_Anhang.eml
+  contains: ME-40 | Reihenfolge für die beiden Lose
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Drei Preise in der Datei des Prüfdienstes“ die entscheidenden Tatsachen mit Fundstellen
+    belegen und offene Punkte benennen.

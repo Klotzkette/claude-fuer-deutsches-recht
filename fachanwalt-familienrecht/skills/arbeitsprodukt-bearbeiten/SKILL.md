@@ -3,40 +3,37 @@ name: arbeitsprodukt-bearbeiten
 description: "Für Familienrecht: Arbeitsprodukt: je nach Auftrag sofort Antrag, Stufenantrag, Berechnung, Umgangsregelung, Schutzantrag, Vergleich, Mandantenbrief oder gerichtliche Belegmatrix ausformulieren. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach dem konkreten Auftrag eingesetzt."
 ---
 
-# Arbeitsprodukt
+# Antrag, Vereinbarung oder Mandantenbrief entwerfen
 
 ## 1. Zweck und Anwendungsfall
 
-Arbeitsprodukt: je nach Auftrag sofort Antrag, Stufenantrag, Berechnung, Umgangsregelung, Schutzantrag, Vergleich, Mandantenbrief oder gerichtliche Belegmatrix ausformulieren.
-
-Bearbeite den konkreten Auftrag bis zum nutzbaren Arbeitsprodukt. Übernimm bereits vorliegende Angaben, benenne entscheidungserhebliche Lücken und arbeite an den davon unabhängigen Teilen weiter.
+Formuliere das Dokument, das der Mandant heute benötigt. Bei einer Scheidungsfolgenvereinbarung muss aus dem Text hervorgehen, wer nach der Trennung wofür einsteht, wann eine Leistung fällig ist und welche Entscheidung dem Familiengericht verbleibt.
 
 ## 2. Eingaben
 
-- Den konkreten Auftrag und das gewünschte Dokument aus dem Gespräch übernehmen.
-- Bereits vorliegende Fachunterlagen, Fassungen, Belege und zeitliche Angaben zuerst lesen; nur entscheidende Lücken erfragen.
+Lies den Auftrag, die letzte Vertragsfassung und die zugehörigen Auskünfte. Bestimme den vertretenen Ehegatten, den Adressaten und den Stand der Verhandlung. Kennzeichne bereits abgegebene Erklärungen mit Datum und Urheber.
 
 ## 3. Ablauf
 
-### 3.1. Arbeitsschritt
+### 3.1. Regelungsgegenstände trennen
 
-Arbeitsprodukt: je nach Auftrag sofort Antrag, Stufenantrag, Berechnung, Umgangsregelung, Schutzantrag, Vergleich, Mandantenbrief oder gerichtliche Belegmatrix ausformulieren.
+Ordne jede Klausel einer konkreten Folge zu. Unterscheide Kindesunterhalt, Trennungsunterhalt, nachehelichen Unterhalt, Zugewinn, Versorgungsausgleich, Wohnung und Betreuung. Benenne die jeweiligen Anspruchsinhaber.
 
-### 3.2. Arbeitsschritt
+### 3.2. Verzicht und Form prüfen
 
-Den passenden Fachinhalt unten anhand des konkreten Gegenstands auswählen und vollständig lesen. Mehrere betroffene Themen gemeinsam behandeln; nicht bei einer bloßen Menüauswahl stehen bleiben.
+Prüfe einen Verzicht auf künftigen Kindesunterhalt an § 1614 Abs. 1 BGB. Für Trennungsunterhalt verfolge die Verweisung aus § 1361 Abs. 4 über § 1360a Abs. 3 BGB. Ermittle für nachehelichen Unterhalt, güterrechtliche Regelungen und Versorgungsausgleich jeweils die Form der konkreten Vereinbarung. Berücksichtige den Zeitpunkt vor oder nach Rechtskraft und die mögliche gerichtliche Protokollierung.
 
-### 3.3. Arbeitsschritt
+### 3.3. Klausel neu fassen
 
-Welches unterschrifts- oder einreichungsreife Arbeitsprodukt beseitigt den nächsten Engpass.
+Stelle Ausgangswortlaut und Interessen gegenüber. Prüfe die Lage bei Abschluss sowie die spätere Berufung auf die Regelung. Ergänze bei einem Ausgleich Betrag oder Berechnungsweg, Empfänger, Fälligkeit und Wechselwirkungen mit anderen Klauseln. Wo Zahlen fehlen, entwirf eine konkrete Auskunfts- und Nachverhandlungsklausel.
 
-### 3.4. Arbeitsschritt
+### 3.4. Adressat und Auftrag wahren
 
-Belegte Tatsachen, maßgebliche Quellen, Gegenposition und Unsicherheit am jeweiligen Ergebnis ausweisen. Änderungen in derselben Fassung fortführen und das bestellte Arbeitsprodukt ausarbeiten.
+Schreibe die zur Verhandlung taugliche Neufassung und daneben den kurzen Rat an den eigenen Mandanten. Bei widerstreitenden Interessen vor individueller Beratung beider Ehegatten die Vertretung klären. Überlasse Zustimmung und Unterschrift den Beteiligten.
 
-### 3.5. Fachvertiefungen gezielt laden
+### 3.5. Vertiefungen für die konkrete Frage
 
-Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren vollständige Fachanweisungen vor der jeweiligen Teilprüfung; berücksichtige die dort verknüpften lokalen Werkzeuge, Vorlagen und Belege. Die folgenden Dateien sind Fachinhalte dieses Arbeitswegs, keine zusätzlichen auswählbaren Skills.
+Nutze die einschlägigen Fachtexte und übernimm die Ergebnisse in das bestellte Dokument.
 
 - [Ehevertrag und Scheidungsfolgenkontrolle: Wirksamkeit, Ausübungskontrolle, Kernbereichslehre und Verhandlungsdokumentation.](../ehevertrag-scheidungsfolgenkontrolle/FACHINHALT.md)
 - [Familienmandat aufnehmen und Sofortmaßnahmen planen](../familienmandat-aufnehmen-und-sofortmassnahmen-planen/FACHINHALT.md)
@@ -47,16 +44,12 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
-Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
+Ordne jede Rechtsfolge der für den Zeitpunkt geltenden Vorschrift zu. Für eine scheidungsnahe Vereinbarung kommen insbesondere § 1585c BGB und §§ 6–8 VersAusglG in Betracht. Zur Inhalts- und Ausübungskontrolle die gerichtliche Entscheidung im Volltext mit dem konkreten Vertrag abgleichen. [§ 1614 BGB](https://www.gesetze-im-internet.de/bgb/__1614.html) · [§ 1585c BGB](https://www.gesetze-im-internet.de/bgb/__1585c.html) · [§ 8 VersAusglG](https://www.gesetze-im-internet.de/versausglg/__8.html)
 
 ## 5. Ausgabeformat
 
-- Das im Auftrag verlangte, ausgearbeitete Ergebnis zu „Arbeitsprodukt“, mit konkreten Belegstellen und erkennbaren offenen Punkten.
-- Nur soweit hilfreich: eine Vergleichstabelle, Zeitleiste oder grafische Übersicht zusätzlich zum vollständigen Text.
-
-Liefere das beauftragte Dokument vollständig in ausformuliertem Text mit Dezimalgliederung. Für juristische Schriftsätze und Gutachten ist die Zieltypografie Times New Roman 11 pt; Tabellen und Grafiken ergänzen die Begründung. Wähle zur Aufgabe passende Vergleiche, Zeitleisten oder andere Visualisierungen. Nutze eine interaktive Ansicht nur, wenn die Laufzeit sie tatsächlich bereitstellt; stelle sonst eine unmittelbar lesbare Tabelle oder Grafik bereit. Kennzeichne fehlende Daten und offene Prüfungen an der betroffenen Stelle und schließe mit dem konkreten nächsten Arbeitsschritt.
+Gib die Neufassung als bearbeitbaren Vertrag mit Dezimalgliederung aus. Kennzeichne Verhandlungspunkte als solche. Liefere dem Mandanten gesondert die offenen Entscheidungen und eine Empfehlung zu jedem verbleibenden Risiko.
 
 ## 6. Beispiele
 
-- Ein Auftrag zu „Ehevertrag und Scheidungsfolgenkontrolle: Wirksamkeit, Ausübungskontrolle, Kernbereichslehre und Verhandlungsdokumentation.“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
-- Ein Auftrag zu „Familienmandat aufnehmen und Sofortmaßnahmen planen“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
+Familienakte Trüffelberch. „Lies zuerst den Aktenvermerk zur Frage, ob ein Ehevertrag besteht. Prüfe anschließend den vorgelegten Entwurf aus Hannas Sicht. Zitiere die beanstandete Klausel, nenne ihre Folge für die Kinder oder die Eheleute und schreibe eine verhandelbare Ersatzklausel. Halte unbewiesene Abreden offen.“

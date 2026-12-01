@@ -77,7 +77,7 @@ Allgemeine Geschäftsbedingungen für ein konkretes Geschäft entwerfen, prüfen
 
 Geben Sie Geschäftsmodell, vorhandene Bedingungen und den gewünschten Einsatz vor, beispielsweise: „Hier sind Shopablauf und Preislisten. Erstellen Sie ausgewogene AGB samt Kundeninformationen.“ Der Hauptskill liest zuerst die Unterlagen, klärt nur entscheidende Lücken und arbeitet anschließend bis zu AGB, gesonderten Pflichtinformationen und konkreten Einführungs- oder Bestelltexten weiter.
 
-Der bestehende AGB-Recht-Prüfer bleibt unverändert. Dieses kleinere Paket ist auf Gestaltung und Einführung ausgerichtet. Es braucht keinen dauerhaften Computerzugriff; Dateien, Recherche und Veröffentlichung stehen nur zur Verfügung, soweit die jeweilige Oberfläche diese Werkzeuge tatsächlich freigibt. Eine Veröffentlichung im Shop erfolgt nicht automatisch.
+Die Werkstatt unterstützt die Gestaltung und Einführung von AGB. Zur Prüfung vorgelegter Klauseln führt der [AGB-Recht-Prüfer](../agb-recht-pruefer/README.md). Es braucht keinen dauerhaften Computerzugriff; Dateien, Recherche und Veröffentlichung stehen nur zur Verfügung, soweit die jeweilige Oberfläche diese Werkzeuge tatsächlich freigibt. Eine Veröffentlichung im Shop erfolgt nicht automatisch.
 
 ## 2 Downloads
 

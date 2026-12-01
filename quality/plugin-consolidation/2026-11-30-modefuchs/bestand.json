@@ -1,0 +1,396 @@
+{
+  "quellstand": "3950cc90f7a8fa061a57deaa22312ef1c842dcb0",
+  "archiv_sha256": "f5c2f5792f16eff6547bae40350348b6c90ec13d07eb4c34bdac4e6904d623ba",
+  "dateien": {
+    "scripts/fixtures/modefuchs/korrespondenz.json": {
+      "nachher": "c638c9b290625f8c3fae39e7ec3b7eed21af8c133057e5ecf728520e99ca0748",
+      "vorher": "5a8810e69de98ab1f40a013ca7d6bfb2f4f85d0b4b484fb19517c5a682365f53",
+      "archivposition": [
+        0,
+        16384
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/10_email_zahlungseingang_modefuchs_inkasso.eml": {
+      "nachher": "77286310aea359f15cda858cbba900aa39db839f684eeb71894aa711bef46fab",
+      "vorher": "17cbf964f1ef7194948b105710d0bb4d92ca215d283ae486f1123e64cc937cf0",
+      "archivposition": [
+        16384,
+        8316
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/30_Klage_Arbeitsfassung_20250725.docx": {
+      "nachher": "ed1679ceffc9efe453ac0a3464707a3cb486207140dec13524de9970843eec1c",
+      "vorher": "7a8ed9922fdaa59d2b261f2e67c8fafe27c7cfcfa32833867ac0569a9f43363a",
+      "archivposition": [
+        24700,
+        59427
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/31_Forderungskonto_Arbeitsstand_20250705.xlsx": {
+      "nachher": "eb790b16c8465e2ca90f539c681a886b229e91960193ead97c3198ab70efcfa0",
+      "vorher": "45f6124539661fdfc2f0e91f63f0ac659cb9f3c326d4d870c71822573727b2aa",
+      "archivposition": [
+        84127,
+        7671
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/AW_Zahlungsnachweis_ModeFuchs.eml": {
+      "nachher": "2818398d52e2803dd49c34a5939ff564264f7135627d9fd94f182c6be242cb52",
+      "vorher": "786fa83b9b2fcc33bacf581cb96a90639d0c1196b0ebebd7c620dc4f9ff339db",
+      "archivposition": [
+        91798,
+        5990
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/Bildschirmfoto_Postausgang_20250701.png": {
+      "nachher": "58d66a06dc98f066634a2ff89461196d14ff91002dd3c8ef451f063018639a79",
+      "vorher": "cddeb2a79c0c6ab0aef35c7db76eea211b23bf285cf33cb2cc167e37a5f86d99",
+      "archivposition": [
+        97788,
+        193178
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/DRINGEND_Rechnung_3098.eml": {
+      "nachher": "fbd6746b4239f310a5b1628479615478fd5386b2687e60e8c395c570b6453884",
+      "vorher": "80977df1095653c105ef8823501378cf8b3cc951e667611085382589f3b1cbd3",
+      "archivposition": [
+        290966,
+        11871
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/Dokument1.pdf": {
+      "nachher": "c6240ea02dd18e7a63a7d4c0970278337e51302bf2708eda11f01ad5f4ced6aa",
+      "vorher": "a9be8a72000a9d911dd65dc05956482c1fa1652be582153f31adc881269a14ae",
+      "archivposition": [
+        302837,
+        219054
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/Forderungsuebergabe_1749.eml": {
+      "nachher": "59bf38b532b339c11c66e3c2225dbaebcb2c9416523c5346524f3f461d30f9bf",
+      "vorher": "20529b22176ac545c3bd193f21fc5fe068f08db58c3a30e9df24be3636fb2e96",
+      "archivposition": [
+        521891,
+        12593
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/Noch_das_Bild_vom_Postfach.eml": {
+      "nachher": "5015a46017cdb8441885fd01842c9b4e1f2f387fd554debf26d86f9b3ea3a7b6",
+      "vorher": "ec2c2447121b6db23c9341598c27ff7460c580f90430b1365e4f53bae44cc5f0",
+      "archivposition": [
+        534484,
+        151648
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/README.md": {
+      "nachher": "55d26e883f97e99c43a78569d3a93eff5eb350a7479343369c8847efa0078f49",
+      "vorher": "1058a3e3a4dfc7208a4ee8d09076956921b9bd831e89699a96a2f4910c267112",
+      "archivposition": [
+        686132,
+        9003
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/Rechnung_April.eml": {
+      "nachher": "b329d10179e373486bc208c4082f21bfef8bb2a00798a6805ce2b7147e762ad7",
+      "vorher": "9361fb1befa2dfd1493ed58d6f7eec6c809aa1b0f08167a0dcef6e12013a514f",
+      "archivposition": [
+        695135,
+        24548
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/Scan007.pdf": {
+      "nachher": "9a019e129d443fe40884283d9698c0d704b387d3efb5ffd12fa287d05c42f083",
+      "vorher": "0566482bec212ac4571b0cac5e2c520aeca1d6ebcdbf9d3990fc3923c7f7d396",
+      "archivposition": [
+        719683,
+        177149
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/Scan_20250610_113247.pdf": {
+      "nachher": "15fc36d8bfec07ea9a2d4cecc08f7e3128cb9aa2aa433e7bbea69baab3bae14e",
+      "vorher": "0af99c1d160dd156ebed5329d8a30a0626b336cc6918dfac521f1518a4536198",
+      "archivposition": [
+        896832,
+        144505
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/WG_Postbeleg_von_heute.eml": {
+      "nachher": "4ff829a101fe3cd69afc834340b45a2d6f006ead2761a71a5093f86c39e1ae6d",
+      "vorher": "96003d253fa09080e6216575a2d76959cd98efc6b1bc9207b75dd9317c7ccf0c",
+      "archivposition": [
+        1041337,
+        372292
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/Weiterleitung_Direktzahlung_1749.eml": {
+      "nachher": "e463afcb313191ef21304f6f44b5e275537701d474619ed32b1dd0c9d3e17cb7",
+      "vorher": "f814b7d728985c243fa728adc55396d98492d8aeb818cb3842258a687165ae00",
+      "archivposition": [
+        1413629,
+        271552
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/Zahlungsbestaetigung_3098.eml": {
+      "nachher": "fa0af5800fe45d08d75eb42011e50ff158f4736e44c39c4c9f46d8a196a72578",
+      "vorher": "85b865f4e8d6970e9309b90a9d43c92309185ac2009435ae6e2624a480fc20d0",
+      "archivposition": [
+        1685181,
+        6868
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/Zahlungserinnerung_20_04.eml": {
+      "nachher": "3a23f9037a1e4907bb1e29549e64e2e11503197fdcbef95047a48e6dd95cfc47",
+      "vorher": "d50649cd866856cfb7a05888347b999798cab919f48f94c051dc0af5a51a2b8f",
+      "archivposition": [
+        1692049,
+        17878
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/gesamt-pdf/inkasso-zahlungsklage-modefuchs_gesamt.pdf": {
+      "nachher": "160b087c748c4ddfba326fc8691da55b010628823cb13fb0a4fa249581bdee1e",
+      "vorher": "e8f8dcb6fb0ce9ce2d282819d4934adf8b496b976529e41336489df9ee9f0a67",
+      "archivposition": [
+        1709927,
+        1503022
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/mail_Bestellung_1749.eml": {
+      "nachher": "e305b0a88938e99f369e483d99bef82cc95c13699b82047af424d284bc7fabe3",
+      "vorher": "94cab9c6255f8dc997af3f79747375afd804963f1ffed75596db35d982770ebe",
+      "archivposition": [
+        3212949,
+        20275
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/00_Aktenverzeichnis_ModeFuchs.pdf": {
+      "nachher": "2bdd7f5a0c734d0c60173d53dec47fac63079de16afe2316f14562c4315e925b",
+      "vorher": "984ebe65842efea02acbd9f87fcf5e7636a3952cca8284391a5896399d6e6a9d",
+      "archivposition": [
+        3233224,
+        34022
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/01_Bestellbestaetigung_03-04-2025.pdf": {
+      "nachher": "62c65fbd07266bfc1f25c8d4fe24af7bfacdac92ab2d1910c49d3403d8abf5aa",
+      "vorher": "1671f220184b33d3f5cc0c87a08765227e6961587cbdb885f78944a5da16c4ed",
+      "archivposition": [
+        3267246,
+        4076
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/02_Versandbestaetigung_06-04-2025.pdf": {
+      "nachher": "dc67f29d81ab9269e4bcd1ea1e810765b4059e7be086fced7d8949291914744d",
+      "vorher": "9d823b2f71eb2bcc6f1e2e5cc6cc85abd0b074b96b38c276de5697b86ef02e70",
+      "archivposition": [
+        3271322,
+        3485
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/03_Zustellbestaetigung_08-04-2025.pdf": {
+      "nachher": "31b865ff34f69853f540696b303edec2dc1f5003e6be4d4520200f4b088033ce",
+      "vorher": "b11dcc6f5ee302b50cb433c67f2ec76e36af116e6e1edc41029dfd008001ce39",
+      "archivposition": [
+        3274807,
+        3285
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/04_Rechnung_R-20250406-3098.pdf": {
+      "nachher": "7062aa7314c2797f499c7c152d0675ff9120c3f556daf45faa5a868bc05e806f",
+      "vorher": "2bad25252e496bd87e4dc18ff1deb11265d89e4ccca9d4a6cc631ff5bebf6061",
+      "archivposition": [
+        3278092,
+        3811
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/05_Erste_Zahlungserinnerung_20-04-2025.pdf": {
+      "nachher": "8fbd527886f346756ff347fc116d5583103abbb8631822a35e221eb2131c5d1c",
+      "vorher": "38a8188d45fb196874002c7bf5e09b058dc46a1517165e5c7b3319de7579a907",
+      "archivposition": [
+        3281903,
+        3379
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/06_Zweite_Mahnung_E-Mail_04-05-2025.pdf": {
+      "nachher": "60c25a7aff7a75722a5de98b0f184929d9fb5b02bb338d2a6d01d09cc5e78c9d",
+      "vorher": "956b40a4f24d1b243874c21f4e1381e7631ae0dcea5e9d8cb18cb00a33830163",
+      "archivposition": [
+        3285282,
+        3486
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/07_Erste_Mahnung_Post_05-05-2025.pdf": {
+      "nachher": "9fc6cd4c4fe974726881a480a7357874bf207df1caf32e9d341998ca2a294736",
+      "vorher": "b17f10eb360bdb061e7fed59d8060dc2455b074c12f5bced6c3630bc009a2f5d",
+      "archivposition": [
+        3288768,
+        3324
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/08_Zweite_Mahnung_Post_22-05-2025.pdf": {
+      "nachher": "ed05a0bdb8bbd4455259c24f82357203322867fbe9f9169a896e73f66b1ed0cc",
+      "vorher": "9842c639b228fcc765ff420b819c81eb6cf20e00971674321c0cf801e2c82d7c",
+      "archivposition": [
+        3292092,
+        3522
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/09_Abtretungserklaerung_08-06-2025.pdf": {
+      "nachher": "1f9163f9dc52bbafa9f5aac275d61b31e517b0352c5006d18e9d2f2caa5af4a1",
+      "vorher": "2da4f3f76dc5e5217b49c960fc05b6d0de932916e7120155014eaf41fcb188cb",
+      "archivposition": [
+        3295614,
+        3676
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/10_Inkassoschreiben_10-06-2025.pdf": {
+      "nachher": "0d762f76c7a42262e685bfe259c7f69c21a444e3beb9cd6ca25585e86884781e",
+      "vorher": "de14febe2019b735c320dee3ee3927c90b6774a4c9215745d1ada0515385dbd9",
+      "archivposition": [
+        3299290,
+        3780
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/11_Letzte_Inkassoaufforderung_25-06-2025.pdf": {
+      "nachher": "28e5f9b9d0d75501f3a685de666496626492d8c4161c1534bea04e3d9be56c33",
+      "vorher": "c608a4b743a5683c4ae25dc26281e772a05c4ad7ecd1876bad851de2f05b319a",
+      "archivposition": [
+        3303070,
+        3723
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/12_Gebuehrenrechnung_Inkasso_10-06-2025.pdf": {
+      "nachher": "e81bd67dfa86f2179a30314d2a0ddc72bf933869491be0887c7779e83db5bf8d",
+      "vorher": "fde5f2240a41469b485705ea4f11e0a6629a72fc93ae74170d4ef6d62fd05e2c",
+      "archivposition": [
+        3306793,
+        3559
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/13_Interner_Eingangsvermerk_Inkasso_08-06-2025.pdf": {
+      "nachher": "2d37d64fc4af988a49ac684f822e959b3e1283e4948da600e7804e35385eab51",
+      "vorher": "e9966a91835585b61ad4fddc69d67154c94870db67e7fb6eecb6e58ab1af2ad9",
+      "archivposition": [
+        3310352,
+        4055
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/14_Sachstandsvermerk_Inkasso_18-06-2025.pdf": {
+      "nachher": "528607872d2dbf40346f275b642764e43a1c8ce87147f93a37c1aa2d40fd844d",
+      "vorher": "3298c79777ce594bae19eb0f4faa4f53311b2d9718c2368609e4109cd594f099",
+      "archivposition": [
+        3314407,
+        3801
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/15_Zahlungsnotiz_Inkasso_01-07-2025.pdf": {
+      "nachher": "3f03a28014be4d0044c9155b14ca0ed49267f1fc42c6fe89df7248c16f6ec08a",
+      "vorher": "87fab189076feab0f0fe4c81c8ff78e7fbd8585368970a88c2aef70499ac8a6f",
+      "archivposition": [
+        3318208,
+        3620
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/16_Aktenvermerk_RA_Brezelmann_27-06-2025.pdf": {
+      "nachher": "ba076d1eaaed4f01c145c302df295a82538d669cb973cb2f358792620fc6e200",
+      "vorher": "4e88edad562f3997698a65606918a550e0fb456a070011186a7c58102d47e4c0",
+      "archivposition": [
+        3321828,
+        6143
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/17_Mandatsblatt_BRZ-2025-447-MF.pdf": {
+      "nachher": "bf03061ff316b5e8f84fdf56455923f9390cf647f1b974125217bac00f854a41",
+      "vorher": "bdaf44e3fc5ea61403149d9bd765ec23f04571b1a323799076a2903577cce5a9",
+      "archivposition": [
+        3327971,
+        5413
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/18_E-Mail_Altenhausen_an_RA_Brezelmann_27-06-2025.pdf": {
+      "nachher": "3f399cf14b94e2fee96c4e6208aca5ff181085b77e31e1d5ce2b024842122938",
+      "vorher": "75733c1671d3f0cc07728af1df6253912baece5a897d456d92f609b89e6d3435",
+      "archivposition": [
+        3333384,
+        3212
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/19_Kontoauszug_Altenhausen_26-06-2025.pdf": {
+      "nachher": "473874f53e6818b867a54334e83d288e6b6636b868361e176cc3e83e399cd40f",
+      "vorher": "7a7ef7311eb6de98a0cc120dba1892516450e927293bbb3987658bced3c92205",
+      "archivposition": [
+        3336596,
+        2840
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/20_Anwaltsschreiben_RA_Brezelmann_an_InkassoZentrale_30-06-2025.pdf": {
+      "nachher": "cc1dbdfe8532508ce066630934100a2ac9b77b8cfe072e552820e51d7fd60c53",
+      "vorher": "420a2643a1baa5899f92c22167c840db0fdc5e5686653ad815b8a354db810c23",
+      "archivposition": [
+        3339436,
+        5760
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/21_Mahnbescheid_Antrag_InkassoZentrale_05-07-2025.pdf": {
+      "nachher": "56044a4075b780af3f014244d33d65f52b4f4b2b996b3e9e9269d00e9cbd3f03",
+      "vorher": "10cba3a870e8de4d99225c634179933bc5dbb267da292d6cc8c49c7a6274bc58",
+      "archivposition": [
+        3345196,
+        3487
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/22_Widerspruch_Mahnbescheid_RA_Brezelmann_18-07-2025.pdf": {
+      "nachher": "6f7102a43625cd912a145154eafb85ecfc2564f51caa27155ba67e94a036d263",
+      "vorher": "36638ccae000b69185b7699db1dcf383b9f28111878ac39b5f40a1fc44fad19d",
+      "archivposition": [
+        3348683,
+        3470
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/23_Klageschrift_InkassoZentrale_25-07-2025.pdf": {
+      "nachher": "e0c013c42ea0387a916a07e4c0ddc42bce907ccb85cd00abdfa9b9613e6da5d7",
+      "vorher": "cf9b532c86c5c74daeaac1f74e724485d21143d43904867e002034731aaae6a0",
+      "archivposition": [
+        3352153,
+        10031
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/24_Klageerwiderung_RA_Brezelmann_15-08-2025.pdf": {
+      "nachher": "50370811cf2d08c58b24295075cccc7b4c85adc00eeeb54f1deebf4687461114",
+      "vorher": "ca2acd715b42d3e802d473f9d186a9dac316208c429111318c734d81559304e5",
+      "archivposition": [
+        3362184,
+        8610
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/25_E-Mail_Zahlungserinnerung_ModeFuchs_20-04-2025.pdf": {
+      "nachher": "8c1de8856e32051ddef884c8a78b3557adb767eb6aa6d90df411bb632b4b815e",
+      "vorher": "de58f4814ed3d1f3da5d797e0122eb256b180773f004b6a941a611a51860304d",
+      "archivposition": [
+        3370794,
+        2864
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/26_E-Mail_Zweite_Mahnung_ModeFuchs_04-05-2025.pdf": {
+      "nachher": "0b973e0c600003335f1442ce802b74e202e498db55c964dbebf3ea3f307a9bc2",
+      "vorher": "6e27addc9f9c63a080df416f33dc70f549880692d0ba86f0ed4e9b69b957179e",
+      "archivposition": [
+        3373658,
+        2774
+      ]
+    },
+    "testakten/inkasso-zahlungsklage-modefuchs/originale/27_Zahlungsbestaetigung_ModeFuchs_30-06-2025.pdf": {
+      "nachher": "6b78b1d2442d648151bba6c8f547840e957b3d4b685bc63ecbc78f378110d2a5",
+      "vorher": "f8fd32594c4a3e15df15d9c13716d9c9e4cba85c139d0d52d215aedb04215194",
+      "archivposition": [
+        3376432,
+        3563
+      ]
+    }
+  },
+  "katalog": {
+    "nachher": "dcbd96a157010cd887a3eac553c0a65eb4ce4f06bd6331403d0aa42af6222652",
+    "vorher": "ac356662db8dded56eb2ab0716996aaba70d18f93ee0283496cbffc1d8f3215b",
+    "vorherige_fallzeile": "| [`inkasso-zahlungsklage-modefuchs/`](./inkasso-zahlungsklage-modefuchs/) | Die gemeinsame ModeFuchs-Akte enthält 28 PDF-Unterlagen von ModeFuchs, InkassoZentrale, Kanzlei, Bank und Beteiligten, drei daraus abgeleitete Scan-PDFs, ein Belegfoto, elf native E-Mails mit Anhängen, zwei Bildschirmfotos, ein Excel-Forderungskonto und eine bearbeitbare Klagearbeitsfassung. Rechnung, Mahnungen, Abtretung, Buchungen und Verfahrensunterlagen bilden den Bestand für Forderungsprüfung und Anlagenzuordnung. | `forderungsmanagement-klagewerkstatt`, `bea-versand` | [Gesamt-PDF](./inkasso-zahlungsklage-modefuchs/gesamt-pdf/inkasso-zahlungsklage-modefuchs_gesamt.pdf) · [`testakte-inkasso-zahlungsklage-modefuchs.zip`](https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/docs/downloads/modefuchs/testakte-inkasso-zahlungsklage-modefuchs.zip) · [`testakte-inkasso-zahlungsklage-modefuchs-einzelpdfs.zip`](https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/docs/downloads/modefuchs/testakte-inkasso-zahlungsklage-modefuchs-einzelpdfs.zip) |\n",
+    "fallzeile_sha256": "8b1918d6eda6820447ba06b77580b4ac322e158e62bd1d8b9bb1f3d35f4080da"
+  }
+}

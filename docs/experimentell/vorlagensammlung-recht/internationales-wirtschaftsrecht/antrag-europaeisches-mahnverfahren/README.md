@@ -31,9 +31,9 @@ Nicht geeignet für: rein nationale Sachverhalte (deutsches Mahnverfahren §§ 6
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Der eigentliche Antrag ist zwingend mit Formblatt A zu stellen (Art. 7 Abs. 1 EuMahnVO). Teil 1 ist das Begleitschreiben, Teil 2 das strukturierte Befüllungsgerüst für das Formblatt.
 

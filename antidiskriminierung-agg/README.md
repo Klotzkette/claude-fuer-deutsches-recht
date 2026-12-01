@@ -105,7 +105,7 @@ Genau zehn Skills sind enthalten. Werkstatt und Schnellstart sind eigenständige
 
 ## 1.8. Grenzen und respektvolle Bearbeitung
 
-Gezielter Rechtsprechungsabgleich am 16.10.2026: [BAG, Urteil vom 29.01.2026, 8 AZR 49/25](https://www.bundesarbeitsgericht.de/entscheidung/8-azr-49-25/), insbesondere Rn. 19 bis 26 und 31 bis 38, gelesen. Selektives Kopftuchverbot und allgemeine Neutralitätsregel unterscheiden; objektive Vermittlerhandlungen und konkrete Rechtfertigung prüfen. Der Fall entscheidet nicht pauschal über jede Bekleidungsvorschrift. Der vorhandene Prompt-Anker bleibt bestehen; keine neue Vollverifikation aller AGG-Fälle.
+Rechtsprechung zum Kopftuchverbot (Quellenstand 16.10.2026): [BAG, Urteil vom 29.01.2026, 8 AZR 49/25](https://www.bundesarbeitsgericht.de/entscheidung/8-azr-49-25/), insbesondere Rn. 19 bis 26 und 31 bis 38. Selektives Kopftuchverbot und allgemeine Neutralitätsregel unterscheiden; objektive Vermittlerhandlungen und konkrete Rechtfertigung prüfen. Der Fall entscheidet nicht pauschal über jede Bekleidungsvorschrift. Für andere AGG-Fälle ist die einschlägige Rechtsprechung gesondert zu prüfen.
 
 Eine Ungerechtigkeit ist nicht automatisch ein AGG-Verstoß. Das Paket trennt nachgewiesene Tatsachen, Angaben der Beteiligten und noch offene Fragen. Herkunft, Religion oder Sprachkenntnisse werden nicht aus Namen oder Aussehen abgeleitet. Es gibt keine Listen mit Beschimpfungen. Für den Fall wichtige Aussagen werden sachlich beschrieben; Originalbelege werden unverändert gesichert.
 

@@ -67,4 +67,3 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 | `23_Gutscheinkarte_G048.pdf` | Wertgutschein G 048 | 1 |
 | `24_Mehllieferung.pdf` | Lieferschein MB 2309 | 1 |
 
-Komponentenrelease `insolvenzsachbearbeitung-v1.1.0`.

@@ -73,7 +73,6 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 | `23_Anlagenverzeichnis.docx` | Anlagenverzeichnis zum Klageentwurf Quast | 1 |
 | `24_Klageerwiderung.docx` | Klageerwiderung Quast gegen Insolvenzverwalterin VeedelWende | 2 |
 
-Komponentenrelease `insolvenzanfechtung-v1.1.0`.
 
 <!-- BEGIN pruefmaterial-insolvenz -->
 ## Vorlagen und Vergleichsmaterial

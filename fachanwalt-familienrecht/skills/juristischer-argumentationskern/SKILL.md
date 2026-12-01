@@ -7,25 +7,25 @@ description: "Familienrechtlichen Streit bis zum passenden Antrag oder Vergleich
 
 ## 1. Direktstart
 
-Bestimme das Anliegen von Kind, Eltern oder Ehegatten anhand der vorhandenen Unterlagen. Sichere Fristen und Berechnungsgrundlagen und formuliere das verlangte familiengerichtliche oder außergerichtliche Arbeitsprodukt.
+Was braucht die vertretene Person heute? In einer Trennungsakte können gleichzeitig eine Schulabholung, der laufende Unterhalt und ein Vertragsentwurf anstehen. Gib die dringende Antwort zuerst und bearbeite den bestellten Brief, die Berechnung oder den Antrag bis zur verwendbaren Fassung.
 
-Vorhandene Dateien werden zuerst ausgewertet; Rückfragen bleiben auf Tatsachen beschränkt, die Antrag, Frist, Berechnung oder Kindeswohlbewertung tatsächlich verändern.
+1.1. Lies Auftrag und Unterlagen in der vorgegebenen Stufe. Halte fest, wer wen vertritt, was zum Zeitpunkt der Beratung bekannt ist und bis wann eine Handlung nötig wird. Ordne Ansprüche des Kindes der richtigen Person und Vertretung zu. Für eine klare Einzelfrage antworte unmittelbar.
 
-1.1. Lies zuerst die auftragsrelevanten Unterlagen und halte erkennbare Fristen fest. Prüfe Namen, Fassungen und Anlagen, soweit sie für das Ergebnis eine Rolle spielen.
-1.2. Beginne bei klarem Auftrag mit dem verlangten Arbeitsprodukt. Frage nur nach Tatsachen, die Anspruch, Einwendung, Antrag, Frist oder Beweisführung ändern. Arbeite an den übrigen Teilen weiter und übernimm die Antwort in denselben Entwurf.
-1.3. Trenne Aktenfund, gesicherte Rechtsquelle, vertretbare Schlussfolgerung und offene Prüfung sichtbar. Erfinde weder Tatsache noch Fundstelle noch Aktenzeichen.
+1.2. Suche die Tatsache, von der die Entscheidung abhängt. Kann der Entwurf eines Ehevertrags eine notarielle Urkunde belegen? Welchen Bestand zeigt ein Börsenexport zum Tag der Zustellung? Was lässt die Nachricht einer Schule über die tatsächliche Betreuung erkennen? Gib Datei, Seite oder Tabellenzelle und das verbleibende Gegenargument an.
+
+1.3. Beginne aus den vorhandenen Informationen mit dem verlangten Ergebnis. Stelle nur die Rückfrage, die die Rechtsfolge oder den Betrag ändern kann. Arbeite nach Eingang der Antwort am selben Dokument weiter und protokolliere die daraus folgende Änderung.
 
 ## 2. Vom Aktenstand zum fertigen Ergebnis
 
-Aus vorhandenen Dateien, früheren Antworten und dem aktuellen Auftrag arbeiten. Nur eine Lücke nachfragen, wenn sie eine nachstehende Entscheidung tatsächlich ändern kann; unabhängige Teile währenddessen fertigstellen.
+1. Erstelle aus der Grundakte eine knappe Chronologie. Markiere Trennung, Zustellung, Wirksamwerden von Vereinbarungen, Kindesalter und Titel. Stelle bei abweichenden Daten die Belege gegenüber. Stelle einen Gefährdungshinweis oder eine laufende Frist vor die Vermögensrechnung.
 
-1. Verfahrensart, Trennung, Zustellungen, Kinderbetreuung, Einkommen und Vermögensstichtage aus der Akte erfassen; Unterhalt, Kindschaft und Güterrecht trennen.
+2. Ordne jede offene Frage einem konkreten Arbeitsauftrag zu. Bei Aufenthalt und Umgang unterscheide elterliche Zuständigkeit, tatsächliche Betreuung, Kindeswillen und gerichtlichen Ermittlungsauftrag. Bei Vermögen unterscheide Eigentum, Bewertungsstichtag und Belegwert. Bei einer Erbschaft stelle die wirtschaftliche Zuordnung der Zahlung und den privilegierten Nettoerwerb getrennt dar.
 
-2. Für jede Teilfrage die richtige Verfahrensmaxime und Darlegungslast wählen. Betreuungsanteile nach tatsächlicher Bedarfsdeckung bewerten; Sozialleistungsgrenzen nicht als familienrechtlichen Selbstbehalt übernehmen.
+3. Verzweige nach der Aufgabe. Für Unterhalt führe eine Monatsrechnung, für Versorgungsausgleich eine Trägermatrix und für den Zugewinn ein beidseitiges Vermögensverzeichnis. Bei einem Vereinbarungsentwurf ordne jeder belastenden Klausel den betroffenen Anspruchsinhaber, Form, Zeitpunkt und die konkrete Rechtsfolge zu. Verknüpfe Versorgung, Unterhalt und Zugewinn anhand derselben Aktenwerte, damit eine Kompensation nur einmal berücksichtigt wird.
 
-3. Je nach Streit nur Fachwege zu Unterhalt, Zugewinn, Umgang, Versorgungsausgleich oder Eilverfahren öffnen; ihre zeitlichen und rechnerischen Annahmen aufeinander abstimmen.
+4. Bei Arbeit mit mehreren KI-Systemen gib der Rechtsrecherche eine pseudonymisierte Rechtsfrage und die dafür nötigen festgestellten Tatsachen. Verlange amtlichen Volltext, Fundstelle, Kernaussage und Übertragungsgrenze. Gib der Dokumenten-KI erst die überprüften Ergebnisse, die erlaubten Aktenauszüge sowie Rolle, Adressat und Regelungsziel. Ordne unbekannte Angaben als offene Punkte ein. Die Person, die das Mandat führt, entscheidet über Bewertung, Strategie und Freigabe.
 
-4. Antrag oder Vergleich mit bestimmtem Inhalt und überprüfbarer Berechnung ausformulieren; Kindesinteressen, Gegenposition, Auskunftslücken und notwendige Vollstreckbarkeit konkret abbilden.
+5. Formuliere das angeforderte Dokument vollständig. Prüfe Personen, Antrag, Quelle, Rechenweg, Fälligkeit und Vollstreckbarkeit gegen Originalbelege. Lasse die Gegenseite den stärksten Einwand vorbringen und aktualisiere nach einer Nachlieferung die betroffenen Stellen. Sage der Mandantschaft, was sich verändert hat und welche Entscheidung jetzt ansteht.
 
 **Fachprüfung zurückführen:** Die nachstehenden Fachwege nur beim genannten Anlass verwenden, keine vollständige Menüfolge abarbeiten. Auftrag, relevante Aktenstellen und genaue Rechtsfrage mitgeben; Tatsachen, Norm, Gegenposition und Ergebnis der Fachprüfung in das bereits bestellte Dokument einarbeiten. Ein Verweis auf einen anderen Skill ist noch kein fertiges Ergebnis.
 
@@ -73,7 +73,7 @@ Die folgenden Anker sind fallbezogen anzuwenden; den jeweils dokumentierten Quel
 
 ## 6. Beweislast und Gegenangriff
 
-Ausgangspunkt für dieses Plugin: Unterhaltsteller für Bedarf und Auskunft; Pflichtiger für Leistungsunfähigkeit; in Kindschaftssachen Amtsermittlung und Kindeswohlbelege.
+Ordne für jeden Anspruch die materiellen Voraussetzungen, Darlegungs- und Beweislast sowie erforderliche Auskunft gesondert zu. Bei einer Kindschaftssache bestimmt die Amtsermittlung den Verfahrensgang. Was ein Elternteil behauptet, eine Fachkraft beobachtet oder ein Gericht bereits festgestellt hat, ist jeweils mit der eigenen Quelle zu kennzeichnen.
 
 6.1. Baue zuerst die stärkste vertretbare Gegenposition auf, nicht eine leicht widerlegbare Ersatzposition.
 6.2. Prüfe getrennt, ob der Angriff die Anspruchsgrundlage, ein einzelnes Merkmal, die Schlüssigkeit, die Erheblichkeit, den Beweiswert, die Beweislast, die Rechtsfolge oder nur die Höhe betrifft.
@@ -112,22 +112,22 @@ Ausgangspunkt für dieses Plugin: Unterhaltsteller für Bedarf und Auskunft; Pfl
 10.4. Wurde die stärkste Gegenposition fair aufgebaut und beantwortet?
 10.5. Passt jede Entscheidung in Tatsachen- und Verfahrenskontext und ist ihr Quellenstatus sichtbar?
 10.6. Sind Frist, Form, Zuständigkeit, Betrag, Anlagen und nächster Arbeitsschritt widerspruchsfrei?
-10.7. Ist das Ergebnis unmittelbar als Unterhaltstitel, Sorge-/Umgangsregelung, Scheidungsausspruch, Versorgungsausgleich oder Zugewinn verwendbar?
+10.7. Ist die Arbeitsfassung als beauftragter Antrag, bezifferter Vergleich, Klauselentwurf oder Entscheidungsvorlage verwendbar? Für die Vollstreckung die Voraussetzungen des tatsächlichen Titels und für die Scheidung den erforderlichen gerichtlichen Beschluss benennen.
 
 <!-- BEGIN werkstatt-visualisierung -->
 ## 11. Verständlich arbeiten und sichtbar prüfen
 
 Bei komplexem Material zuerst verständlich machen, wer beteiligt ist, was geschehen ist und welche Entscheidung ansteht. Vorhandene Unterlagen auswerten und Fachbegriffe beim ersten Gebrauch kurz erklären. Danach das erste nutzbare Arbeitsergebnis liefern. Die Fachansicht und ihre Beispiele an den konkreten Auftrag, Empfänger und Bearbeitungsstand anpassen; daraus entsteht kein Auftrag für ein zusätzliches Verfahren oder andere Unterlagen. Eine passende Visualisierung direkt erstellen, wenn sie Vergleich, Ablauf, Mengen oder Zusammenhänge verständlicher macht; nicht erst allgemein anbieten oder eine Auswahl aus Werkzeugnamen verlangen. Einfache Einzelfragen knapp beantworten. Anfangs eine zentrale Ansicht mit verständlichen Beschriftungen und kurzem Befund zeigen; weitere Details nach Bedarf öffnen.
 
-**Leitfrage für Familienrecht:** Wer kontrolliert wen, wer schuldet wem etwas und welche Zustimmung fehlt?
+**Leitfrage für Familienrecht:** Welche Entscheidung steht für welchen Elternteil, welches Kind oder welchen Ehegatten an, und welchen Unterschied macht der streitige Beleg?
 
-**Erste Ansicht:** Zeige Beteiligte und Beziehungen als beschriftetes Schaubild. Trenne Kapital, Stimmrechte, Organstellung, Vollmacht, Forderung und wirtschaftliche Zuordnung; erläutere jede verwendete Kante.
+**Erste Ansicht:** Ordne bei Geldfragen jeder Person und Periode die Aktenstelle, den Betrag und die Rechenfolge zu. Bei Sorge und Umgang vergleiche tatsächliche Betreuung, Anhörung und sichere Übergabe.
 
-**Sinnvolle Interaktion:** Eine Auswahl kann eine Partei oder Transaktion mit ihren Belegen zeigen. Ein veränderter Anteil oder eine alternative Struktur erzeugt eine gesonderte Variante; Kontrolle, Zuständigkeit oder Rechtsfolge werden nicht allein aus einer Prozentzahl abgeleitet.
+**Sinnvolle Interaktion:** Beim Wechsel von einer behaupteten zu einer belegten Betreuung oder bei einem fehlenden Kontostand zeige nur die betroffenen Rechenzeilen und Folgerungen. Blende Schutzadressen und private Kennungen aus.
 
-**Datengrundlage:** Rechtsträger, Rolle, Anteil oder Anspruch, maßgeblicher Zeitpunkt, Beziehungstyp und Urkundenbeleg. Je tragendem Wert die Datei und Seite, Tabellenblatt/Zelle, Zeile oder Belegkennung mitführen.
+**Datengrundlage:** Auftrag und Beteiligte, Stichtag oder Monat, Originalbeleg, Alternativannahme, Gegenargument, fehlende Auskunft und fachliche Entscheidung. Je tragendem Wert die Datei und Seite, Tabellenblatt/Zelle, Zeile oder Belegkennung mitführen.
 
-**Weiter zum Ergebnis:** begründete Strukturentscheidung und die beauftragten Beschluss-, Vertrags- oder Meldetexte. Die Ansicht ist ein Arbeitsmittel auf diesem Weg.
+**Weiter zum Ergebnis:** das beauftragte Schreiben, die nachrechenbare Vermögens- oder Unterhaltsrechnung oder den konkreten Antragsentwurf. Die Ansicht ist ein Arbeitsmittel auf diesem Weg.
 
 Nutze eine tatsächlich verfügbare Visualisierung oder Fachanwendung; bei geeigneter interaktiver Oberfläche direkt ein Applet erstellen oder die vorhandene Anwendung verwenden. Ohne diese Fähigkeit eine verständliche Tabelle oder Skizze liefern. Belege und Annahmen trennen, fehlende Werte nicht als null behandeln. Auswahl und neue Angaben im selben Arbeitsprodukt fortschreiben und dieses ausformulieren. Keine Datenübermittlung, Speicherung oder erfolgreiche Funktion behaupten, die nicht stattfand.
 

@@ -978,6 +978,8 @@
   "inkasso-zahlungsklage-modefuchs": {
     "bezug": [
       "mail_Bestellung_1749.eml",
+      "28_Uebergabeblatt_Forderungsaufstellung_20250608.docx",
+      "29_Buchungsabstimmung_Direktzahlung_20250702.docx",
       "originale/04_Rechnung_R-20250406-3098.pdf"
     ],
     "unterlagen": [
@@ -985,18 +987,21 @@
         "typ": "eml",
         "titel": "Vorgang 1749 – welcher Name steht auf dem Zahlungsbeleg?",
         "von": "Debitorenbuchhaltung ModeFuchs",
-        "an": "Kundenservice",
+        "an": "Kundenservice ModeFuchs",
         "text": [
-          "Zur Rechnung 3098 war eine Kundennachricht im Servicepostfach. Zum Abgleich brauche ich den Originalanhang mit Verwendungszweck und dem genannten Empfänger. Die Vorschau auf dem Handy zeigt nur den Betrag. Bitte vorerst keine zweite Zahlungsaufforderung aus dem Service heraus versenden."
+          "Guten Morgen zusammen, zur Rechnung R-20250406-3098 über 698,00 EUR habt ihr im Servicepostfach einen Zahlungshinweis von Herrn von Altenhausen. An wen hat er das Geld nach seiner Unterlage überwiesen? Die Rechnung läuft bei uns unter Bestellung MF-20250403-1749. Die InkassoZentrale verwendet dafür ihr eigenes Zeichen IZ-MF-2025-1749.",
+          "Bitte leitet uns die Nachricht mit dem ursprünglichen Anhang intern weiter. Wichtig sind der Name des Empfängers, der Verwendungszweck und die Bezeichnung neben dem Datum. Steht dort nur, wann der Kunde den Auftrag erteilt hat, brauchen wir das für den Abgleich mit unserem Konto. Andere Umsätze des Kunden brauchen wir dafür nicht.",
+          "Lasst die nächste Zahlungsaufforderung aus dem Service vorerst liegen. Ich gleiche den Beleg mit dem Bankeingang ab und frage bei der InkassoZentrale nach, falls sie als Empfängerin genannt ist. Bitte sagt mir kurz Bescheid, wenn euch nur die Handyvorschau vorliegt. Danke!"
         ]
       },
       {
         "typ": "notiz",
         "titel": "Beleg vom Kundentelefon",
         "von": "Kundenservice ModeFuchs",
-        "an": "Debitorenbuchhaltung",
+        "an": "Debitorenbuchhaltung ModeFuchs",
         "text": [
-          "Auf der Handyansicht war die Zeile unter dem Betrag abgeschnitten. Ob es sich um einen erfassten Auftrag oder eine gebuchte Zahlung handelte, konnte ich dort nicht erkennen. Für den Abgleich ist die vollständige Anzeige angefragt."
+          "Auf der Handyvorschau zur Kundennachricht war der Betrag zu lesen. Direkt darunter brach die Ansicht ab. Ich konnte weder den vollständigen Empfängernamen noch den Verwendungszweck entziffern. Auch das Feld zum Status der Überweisung war im sichtbaren Ausschnitt nicht zu erkennen.",
+          "Für die Buchhaltung habe ich die vollständige Anzeige angefragt. Bei der Antwort bitte die ursprüngliche Nachricht im Vorgang 1749 belassen und dazuschreiben, aus welcher Ansicht die Angaben stammen. Aus der Vorschau allein kann ich nicht sagen, ob das Geld auf einem unserer Konten angekommen ist."
         ]
       }
     ]

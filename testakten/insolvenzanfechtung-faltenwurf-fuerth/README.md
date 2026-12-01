@@ -73,7 +73,6 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 | `23_Familienchat.txt` | Ausschnitt zur Rückzahlung | 1 |
 | `24_Anwaltsnotiz.docx` | Mandatsumfang und noch fehlende Unterlagen | 1 |
 
-Komponentenrelease `insolvenzanfechtung-v1.1.0`.
 
 <!-- BEGIN pruefmaterial-insolvenz -->
 ## Vorlagen und Vergleichsmaterial

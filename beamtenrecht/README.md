@@ -104,13 +104,13 @@ Vier Prüfpfade behandeln typische Fehlerquellen im Beamten- und Richterrecht.
 
 Vorhandene Unterlagen führen zum beauftragten Antrag, Vermerk oder Schreiben. Nach einer Antwort wird der begonnene Text vervollständigt. Ist eine tragende Fundstelle nicht überprüfbar, bleibt nur die davon abhängige Aussage vorläufig; unabhängige Arbeit läuft weiter. Eine Quellenlücke darf nicht als bestätigter Rechtsstand ausgegeben werden.
 
-## Spezialprobleme aus PR #205
+## Spezialfragen der beamtenrechtlichen Praxis
 
-Die 50 Spezial-Skills aus dem Seitenast `claude/review-german-law-skills-9LH3E` sind in dieses Plugin konsolidiert worden. Sie ergänzen die v60.0.1-Vertiefungen um neun Praxiscluster: Konkurrentenschutz und Beurteilung, Besoldung, Versorgung, Beihilfe/Heilfürsorge, Urlaub/Elternzeit, Dienstunfall/Krankheit, Disziplinarrecht, Nebenpflichten/Statusrecht und Richterrecht. Das frühere Seitenast-Plugin `beamten-richter-spezialprobleme` wird nicht als eigenes Marketplace-Plugin geführt, damit Nutzerinnen im Beamtenrecht nicht zwischen zwei fast gleichen Downloads wählen müssen.
+Die [Fachbibliothek](FACHMODULE.md) behandelt neun Praxisbereiche: Konkurrentenschutz und Beurteilung, Besoldung, Versorgung, Beihilfe und Heilfürsorge, Urlaub und Elternzeit, Dienstunfall und Krankheit, Disziplinarrecht, Nebenpflichten und Statusrecht sowie Richterrecht.
 
 ## Quellenanker
 
-Gezielter Normcheck am 16.10.2026: [44 BBG](https://www.gesetze-im-internet.de/bbg_2009/__44.html), [45 BBG](https://www.gesetze-im-internet.de/bbg_2009/__45.html), [46 BBG](https://www.gesetze-im-internet.de/bbg_2009/__46.html) und [29 BeamtStG](https://www.gesetze-im-internet.de/beamtstg/__29.html) gelesen. Beim Bund sind Dienstunfähigkeit, begrenzte Dienstfähigkeit und Reaktivierung in 44 bis 46 BBG geregelt. Die landesrechtlich auszufüllende Antragsfrist mit höchstens zehn Jahren aus 29 Absatz 1 BeamtStG ist keine allgemeine BBG-Frist und keine Frist für jede Reaktivierung von Amts wegen. Landesrecht, Besoldung und Rechtsprechung wurden nicht vollständig neu geprüft; technische Skillnamen bleiben unverändert.
+Maßgeblich für die Prüfung der Dienstfähigkeit sind [§ 44 BBG](https://www.gesetze-im-internet.de/bbg_2009/__44.html), [§ 45 BBG](https://www.gesetze-im-internet.de/bbg_2009/__45.html), [§ 46 BBG](https://www.gesetze-im-internet.de/bbg_2009/__46.html) und [§ 29 BeamtStG](https://www.gesetze-im-internet.de/beamtstg/__29.html) (Quellenstand 16.10.2026). Beim Bund sind Dienstunfähigkeit, begrenzte Dienstfähigkeit und Reaktivierung in 44 bis 46 BBG geregelt. Die landesrechtlich auszufüllende Antragsfrist mit höchstens zehn Jahren aus 29 Absatz 1 BeamtStG ist keine allgemeine BBG-Frist und keine Frist für jede Reaktivierung von Amts wegen. Für das konkrete Mandat sind Landesrecht, Besoldungsrecht und einschlägige Rechtsprechung gesondert zu prüfen.
 
 - Bundesbeamtengesetz (BBG), Beamtenstatusgesetz (BeamtStG), Bundesbesoldungsgesetz (BBesG), Beamtenversorgungsgesetz (BeamtVG), Bundesdisziplinargesetz (BDG), Verwaltungsgerichtsordnung (VwGO), Deutsches Richtergesetz (DRiG).
 - Landesbeamtengesetze, Landeslaufbahnrecht, Landesbesoldungsrecht, Landesdisziplinarrecht und Landesrichtergesetze immer über amtliche Landesquellen aktualisieren.

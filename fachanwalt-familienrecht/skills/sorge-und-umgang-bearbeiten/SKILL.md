@@ -3,40 +3,37 @@ name: sorge-und-umgang-bearbeiten
 description: "Für Familienrecht: Sorge und Umgang: jedes Kind gesondert nach Alltag, Bindungen, Wille, Kontinuität, Förderung, Schutzbedarf und tatsächlicher Durchführbarkeit bewerten; Anhörung und Beistand mitplanen. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach dem konkreten Auftrag eingesetzt."
 ---
 
-# Sorge und Umgang
+# Aufenthalt und Umgang aus Sicht des Kindes regeln
 
 ## 1. Zweck und Anwendungsfall
 
-Sorge und Umgang: jedes Kind gesondert nach Alltag, Bindungen, Wille, Kontinuität, Förderung, Schutzbedarf und tatsächlicher Durchführbarkeit bewerten; Anhörung und Beistand mitplanen.
-
-Bearbeite den konkreten Auftrag bis zum nutzbaren Arbeitsprodukt. Übernimm bereits vorliegende Angaben, benenne entscheidungserhebliche Lücken und arbeite an den davon unabhängigen Teilen weiter.
+Wer darf heute über den Aufenthalt entscheiden, und wie kann das Kind den nächsten Schulmorgen sicher und verlässlich beginnen? Eine geeignete Regelung folgt aus dem Alltag des konkreten Kindes und dem geltenden Sorgestatus.
 
 ## 2. Eingaben
 
-- Den konkreten Auftrag und das gewünschte Dokument aus dem Gespräch übernehmen.
-- Bereits vorliegende Fachunterlagen, Fassungen, Belege und zeitliche Angaben zuerst lesen; nur entscheidende Lücken erfragen.
+Lies Titel, letzte Absprachen und Wochenkalender. Erhebe für jedes Kind Alter, gewöhnlichen Aufenthalt, Bindungen, Schulwege, geäußerten Willen und beobachtete Belastungen. Unterscheide die Schilderung eines Elternteils, den wörtlichen Ausspruch des Kindes und eine eigene Beobachtung der Fachkraft.
 
 ## 3. Ablauf
 
-### 3.1. Arbeitsschritt
+### 3.1. Entscheidungsbefugnis abgrenzen
 
-Sorge und Umgang: jedes Kind gesondert nach Alltag, Bindungen, Wille, Kontinuität, Förderung, Schutzbedarf und tatsächlicher Durchführbarkeit bewerten; Anhörung und Beistand mitplanen.
+Prüfe, ob es um eine Alltagsfrage, eine einzelne Angelegenheit erheblicher Bedeutung (§ 1628 BGB), Übertragung eines Teils der Sorge (§ 1671 BGB) oder Umgang (§ 1684 BGB) geht. Bei einem Auslandsbezug gewöhnlichen Aufenthalt, internationale Zuständigkeit und mögliche Rückführungsfragen gesondert aufnehmen.
 
-### 3.2. Arbeitsschritt
+### 3.2. Betreuung rekonstruieren
 
-Den passenden Fachinhalt unten anhand des konkreten Gegenstands auswählen und vollständig lesen. Mehrere betroffene Themen gemeinsam behandeln; nicht bei einer bloßen Menüauswahl stehen bleiben.
+Stelle vereinbarte und tatsächlich wahrgenommene Betreuungstage für denselben Zeitraum gegenüber. Ermittle Schulwege, Ausfälle, Ferien und den Bedarf an Kommunikation. Behandle Nähe, Verfügbarkeit und tatsächliche Versorgung als unterschiedliche Punkte.
 
-### 3.3. Arbeitsschritt
+### 3.3. Kindeswohlentscheidung vorbereiten
 
-Welche Kindeswohlkriterien sind für jedes Kind durch welche konkrete Fundstelle belegt.
+Prüfe Kontinuität, Bindungen, Förderung, Kindeswillen und Schutz für jedes Kind an Belegen. Verweigere eine Diagnose aus Chatwortlaut. Prüfe Beteiligung, Anhörung, Verfahrensbeistand und bei gewichtigen Gefährdungsanzeichen erforderliche Schutzmaßnahmen.
 
-### 3.4. Arbeitsschritt
+### 3.4. Umsetzbare Optionen formulieren
 
-Belegte Tatsachen, maßgebliche Quellen, Gegenposition und Unsicherheit am jeweiligen Ergebnis ausweisen. Änderungen in derselben Fassung fortführen und das bestellte Arbeitsprodukt ausarbeiten.
+Entwirf zwei fallgerechte Regelungen für Übergabe, Wochenende, Ferien, Krankheit und kurzfristige Änderungen. Begründe die Wahl und ihr stärkstes Gegenargument. Bei hohem Konflikt eine belastungsarme Übergabe und einen zeitnahen Überprüfungstermin konkret benennen.
 
-### 3.5. Fachvertiefungen gezielt laden
+### 3.5. Vertiefungen für die konkrete Frage
 
-Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren vollständige Fachanweisungen vor der jeweiligen Teilprüfung; berücksichtige die dort verknüpften lokalen Werkzeuge, Vorlagen und Belege. Die folgenden Dateien sind Fachinhalte dieses Arbeitswegs, keine zusätzlichen auswählbaren Skills.
+Nutze die einschlägigen Fachtexte und übernimm die Ergebnisse in das bestellte Dokument.
 
 - [Gemeinsame Sorge und Kindeswohl prüfen](../gemeinsame-sorge-kindeswohlpruefung/FACHINHALT.md)
 - [Gewaltschutz und Umgang: Schutzanordnung, Näherungsverbot, Umgangsausschluss, begleiteter Umgang und Beweisführung.](../gewaltschutz-und-umgang-schnittstelle/FACHINHALT.md)
@@ -47,16 +44,12 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
-Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
+Prüfe die im Einzelfall einschlägigen Aufgaben und Beteiligungsrechte anhand des Gesetzes sowie vorhandener gerichtlicher Anordnungen. Begründe Schutzmaßnahmen und deren Reichweite am konkreten Risiko. [§ 1671 BGB](https://www.gesetze-im-internet.de/bgb/__1671.html) · [§ 1684 BGB](https://www.gesetze-im-internet.de/bgb/__1684.html) · [§ 159 FamFG](https://www.gesetze-im-internet.de/famfg/__159.html)
 
 ## 5. Ausgabeformat
 
-- Das im Auftrag verlangte, ausgearbeitete Ergebnis zu „Sorge und Umgang“, mit konkreten Belegstellen und erkennbaren offenen Punkten.
-- Nur soweit hilfreich: eine Vergleichstabelle, Zeitleiste oder grafische Übersicht zusätzlich zum vollständigen Text.
-
-Liefere das beauftragte Dokument vollständig in ausformuliertem Text mit Dezimalgliederung. Für juristische Schriftsätze und Gutachten ist die Zieltypografie Times New Roman 11 pt; Tabellen und Grafiken ergänzen die Begründung. Wähle zur Aufgabe passende Vergleiche, Zeitleisten oder andere Visualisierungen. Nutze eine interaktive Ansicht nur, wenn die Laufzeit sie tatsächlich bereitstellt; stelle sonst eine unmittelbar lesbare Tabelle oder Grafik bereit. Kennzeichne fehlende Daten und offene Prüfungen an der betroffenen Stelle und schließe mit dem konkreten nächsten Arbeitsschritt.
+Liefere eine kurze Entscheidungsvorlage und einen ausformulierten Regelungstext. Nenne die fehlende Tatsache, die die Empfehlung ändern könnte. Trenne die familiengerichtliche Frage des Kindesaufenthalts vom ausländerrechtlichen Aufenthaltstitel.
 
 ## 6. Beispiele
 
-- Ein Auftrag zu „Gemeinsame Sorge und Kindeswohl prüfen“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
-- Ein Auftrag zu „Gewaltschutz und Umgang: Schutzanordnung, Näherungsverbot, Umgangsausschluss, begleiteter Umgang und Beweisführung.“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
+Kiel. „Vergleiche Betreuungskalender und Schulstellungnahme für zwei typische Wochen. Entwirf eine praktisch umsetzbare Übergaberegelung. Benenne genau den Umstand, bei dessen anderer Bewertung du eine andere Lösung wählen würdest.“

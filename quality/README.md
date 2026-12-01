@@ -2,7 +2,7 @@
 
 Das [Prüfverzeichnis](../QUALITY.md) erfasst für jedes Marketplace-Plugin konkrete Auswahlfälle, einen fachlichen Arbeitsauftrag und mindestens drei Ergebniskriterien. Ein vorbereitetes Profil ist kein bestandener Modelltest. Die [Schwerpunkt-Prompts](../SCHWERPUNKTE.md) sind davon getrennte Arbeitsmittel für konkrete Mandatsprobleme.
 
-Quellen- und Textprüfungen sind gesondert dokumentiert: Die [Fachanwalts-Aktualisierung](source-audits/fachanwaltschaft-2026-10-01/README.md) erfasst 24 Fachbereiche; die [repo-weite Qualitätsrunde](qualitaetsrunde-2026-10-16/README.md) prüft Lesbarkeit und Einstieg; die [Rechtsprechungsvertiefung](rechtsprechung-vertiefung-2026-10-16/README.md) ergänzt 21 Entscheidungen in 31 Fachpaketen. Die Einzelberichte nennen gelesene Passagen, Anwendung und Grenzen. Dies sind keine neuen Modellbenchmarks.
+Die [Quellenprüfung der Fachanwaltschaften](source-audits/fachanwaltschaft-2026-10-01/README.md) deckt 24 Fachbereiche ab. Für Lesbarkeit und Einstieg gibt es eine [Prüfung der Texte](qualitaetsrunde-2026-10-16/README.md). Die [Auswertung der Rechtsprechung](rechtsprechung-vertiefung-2026-10-16/README.md) ordnet 21 Entscheidungen insgesamt 31 Fachpaketen zu. Die Einzelberichte nennen die geprüften Passagen, ihre Anwendung und die Grenzen der Prüfung.
 
 ## 1.1. Vier verschiedene Prüfaussagen
 

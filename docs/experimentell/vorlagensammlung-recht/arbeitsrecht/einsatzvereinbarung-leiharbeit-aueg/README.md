@@ -69,9 +69,9 @@ Fristen und Form: Der Überlassungsvertrag bedarf der Textform (§ 12 Abs. 1 Sat
 
 Abgrenzungen und Rechtsfolgen: Fehlende Erlaubnis, verdeckte Überlassung oder Überschreitung der Höchstdauer machen den Leiharbeitsvertrag unwirksam (§ 9 Abs. 1 Nr. 1, 1a, 1b AÜG) und fingieren ein Arbeitsverhältnis zum Entleiher (§ 10 Abs. 1 Satz 1 AÜG); nur die form- und fristgebundene Festhaltenserklärung der Einsatzperson (§ 9 Abs. 2 und 3 AÜG) wendet die Fiktion ab. Die Vorlage ist eine Einzeleinsatzvereinbarung und ersetzt weder den Rahmenvertrag (eigene Vorlage `arbeitsrecht/arbeitnehmerueberlassungsvertrag-aueg`) noch die Abgrenzung zu Werk- und Dienstverträgen, die sich nach der tatsächlichen Eingliederung und Weisungsstruktur richtet.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Der Einzeleinsatz ersetzt nicht die Erlaubnis- und Rahmenvertragsprüfung. Vor Einsatzbeginn müssen Person, Einsatz, Tätigkeit und Entleiher eindeutig konkretisiert sein.
 - Rechtsprechung, Behördenpraxis und Registerdaten werden nicht aus Modellwissen übernommen, sondern vor Mandatsverwendung anhand amtlicher oder primärer Quellen geprüft.

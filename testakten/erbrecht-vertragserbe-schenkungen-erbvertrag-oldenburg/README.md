@@ -55,4 +55,4 @@ erbrecht-vertragserbe-schenkungen-erbvertrag-oldenburg/
 
 ## Bearbeitungsziel
 
-Zu fertigen sind die Stellungnahme auf die Hinweisverfügung vom 16.07.2026 (Frist 14.08.2026), die Berufungserwiderung und die ergänzende Begründung der Anschlussberufung wegen der Hofstelle; Termin zur mündlichen Verhandlung ist der 29.09.2026. Die rechtliche Bewertung bleibt offen; die Unterlagen liefern Urkunden, Prozessgeschichte, Zahlenwerk und die neue BGH-Linie als Prüfstoff.
+Zu fertigen sind die Stellungnahme auf die Hinweisverfügung vom 16.07.2026 (Frist 14.08.2026), die Berufungserwiderung und die ergänzende Begründung der Anschlussberufung wegen der Hofstelle; Termin zur mündlichen Verhandlung ist der 29.09.2026. Die rechtliche Bewertung bleibt offen; die Unterlagen liefern Urkunden, Prozessgeschichte, Zahlenwerk und die in der Hinweisverfügung angeführte BGH-Entscheidung als Prüfstoff.

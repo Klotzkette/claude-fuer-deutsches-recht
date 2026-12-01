@@ -198,6 +198,13 @@ LABEL_OVERRIDES = {
 # Diese Mandate brauchen auch eine eigene Datengrundlage und ein passendes Ergebnis,
 # nicht nur eine andere Zeichnung innerhalb der allgemeinen Themenfamilie.
 ROUTE_OVERRIDES = {
+    "fachanwalt-familienrecht": (
+        "Welche Entscheidung steht für welchen Elternteil, welches Kind oder welchen Ehegatten an, und welchen Unterschied macht der streitige Beleg?",
+        "Ordne bei Geldfragen jeder Person und Periode die Aktenstelle, den Betrag und die Rechenfolge zu. Bei Sorge und Umgang vergleiche tatsächliche Betreuung, Anhörung und sichere Übergabe.",
+        "Beim Wechsel von einer behaupteten zu einer belegten Betreuung oder bei einem fehlenden Kontostand zeige nur die betroffenen Rechenzeilen und Folgerungen. Blende Schutzadressen und private Kennungen aus.",
+        "Auftrag und Beteiligte, Stichtag oder Monat, Originalbeleg, Alternativannahme, Gegenargument, fehlende Auskunft und fachliche Entscheidung",
+        "das beauftragte Schreiben, die nachrechenbare Vermögens- oder Unterhaltsrechnung oder den konkreten Antragsentwurf",
+    ),
     "betriebsvereinbarungen": (
         "Welche Formulierung schützt die Beschäftigten bei der vorgesehenen Funktion und unter welchen Voraussetzungen kann der Betrieb sie freigeben?",
         "Ordne jeder streitigen Klausel den Vorschlag von Arbeitgeber und Betriebsrat, die betroffenen Rollen, den konkreten Beleg und die noch erforderliche Abnahme zu.",

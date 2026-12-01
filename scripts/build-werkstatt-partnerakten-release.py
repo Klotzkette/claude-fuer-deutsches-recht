@@ -6,6 +6,7 @@ import importlib.util
 import io
 import json
 import shutil
+import tempfile
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -13,6 +14,7 @@ from pypdf import PdfReader
 
 from akteneingang.partnerakte import fachbestand, fachdateien, release_fachakte
 
+from release_routing import NEURALIS, REPO_CASE_DOWNLOADS
 from release_asset_common import read_checksums, sha256_file, write_checksums
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_FILENAME
 from testakte_einzelpdf_common import document_arcname_pairs
@@ -26,10 +28,12 @@ CASES = {
     },
     "autohaus-boeblingen": {"Grundakte": 18, "Nachlieferung": 6},
 }
-NEURALIS_TAG = "neuralis-rechtsmacht-v1.1.0"
+VORHERIGE_NEURALIS_AUSGABEN = ("neuralis-rechtsmacht-v1.1.0", "neuralis-rechtsmacht-v1.2.0")
+NEURALIS_TAG = "neuralis-rechtsmacht-v1.3.0"
 NEURALIS_CASES = {
-    "neuralis-medtech-erlangen-gestaltungsakte": {
-        "Grundakte": 13, "01_Bescheid_und_erste_Aenderung": 14, "02_Gestaltungsvorschlaege": 10,
+    NEURALIS: {
+        "Grundakte": 24, "01_Bescheid_und_erste_Aenderung": 15, "02_Gestaltungsvorschlaege": 11,
+        "03_Sozialgerichtliches_Verfahren": 4, "04_Registerarchiv_und_Nachreichung": 4,
     },
 }
 REPORT = "release-bestand.json"
@@ -142,6 +146,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
     mode = ap.add_mutually_exclusive_group(required=True)
     mode.add_argument("--dist", type=Path, help="Release in einem leeren Ordner bauen")
+    mode.add_argument("--downloads", action="store_true",
+                      help="Die vier geprüften Neuralis-ZIPs mit Bestandsnachweis im Checkout bereitstellen")
     mode.add_argument("--verify", type=Path, help="Vorhandenen oder heruntergeladenen Release gegen den Checkout prüfen")
     profile = ap.add_mutually_exclusive_group()
     profile.add_argument("--neuralis", dest="tag", action="store_const", const=NEURALIS_TAG,
@@ -155,6 +161,8 @@ if __name__ == "__main__":
             reported = json.loads((args.verify / REPORT).read_text(encoding="utf-8"))["release"]
         except (OSError, ValueError, KeyError, TypeError) as exc:
             ap.error(f"{args.verify / REPORT}: kein lesbarer Release-Nachweis ({exc})")
+        if reported in VORHERIGE_NEURALIS_AUSGABEN:
+            ap.error(f"Bitte {reported} mit dem Builder und dem Quellstand dieser Ausgabe prüfen.")
         if reported not in (TAG, NEURALIS_TAG) or (args.tag and args.tag != reported):
             ap.error(f"Unbekannter oder abweichender Release-Stand im Nachweis: {reported!r}")
         tag = reported
@@ -166,7 +174,18 @@ if __name__ == "__main__":
             ap.error("Der Partnerakten-Release enthält 28 Neuralis-Belege. "
                      f"Bitte im Checkout von Tag {TAG} den dortigen Builder mit "
                      f"{'--verify' if args.verify else '--dist'} aufrufen.")
-    if args.verify:
+    if args.downloads:
+        if tag != NEURALIS_TAG:
+            ap.error("--downloads ist nur für die aktuelle Neuralis-Einzelausgabe vorgesehen.")
+        folder = ROOT / REPO_CASE_DOWNLOADS[NEURALIS]
+        folder.mkdir(exist_ok=True, parents=True)
+        with tempfile.TemporaryDirectory(dir=folder.parent) as scratch:
+            dist = Path(scratch)
+            build(dist, cases, tag)
+            for name in (*filenames(NEURALIS)[:2], *fachdateien(NEURALIS)):
+                (dist / name).replace(folder / name)
+            (dist / REPORT).replace(folder / "bestand.json")
+    elif args.verify:
         verify(args.verify, cases, tag)
     else:
         build(args.dist, cases, tag)

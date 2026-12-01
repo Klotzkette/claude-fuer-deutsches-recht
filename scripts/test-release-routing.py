@@ -144,8 +144,12 @@ class RepositoryRoutingTests(unittest.TestCase):
                     part = expected.index(slug) // 499 + 1
                     tag = scoped.get(asset, TAG if part == 1 else f"akten-{part}-v{VERSION}")
                     url = f"{R.RELEASE_BASE}/download/{tag}/{asset}"
-                    if slug == "inkasso-zahlungsklage-modefuchs":
-                        url = f"https://raw.githubusercontent.com/{R.REPOSITORY}/main/docs/downloads/modefuchs/{asset}"
+                    case_folders = {
+                        "inkasso-zahlungsklage-modefuchs": "modefuchs",
+                        "neuralis-medtech-erlangen-gestaltungsakte": "neuralis",
+                    }
+                    if slug in case_folders:
+                        url = f"https://raw.githubusercontent.com/{R.REPOSITORY}/main/docs/downloads/{case_folders[slug]}/{asset}"
                     if slug in R.KUENDIGUNG_ZENTRAL:
                         folder = ("arbeitsrecht-kuendigungsschutzklagewerkstatt/testakte/downloads"
                                   if suffix else "docs/downloads/kuendigungsschutz")
@@ -538,6 +542,24 @@ class PublicationTests(Fixture):
             self.assertEqual(self.gh.refs[tag], {"type": "commit", "sha": SHA})
         self.assertNotIn("--force", sum(self.gh.commands + commands, []))
         self.assertNotIn("DELETE", sum(self.gh.commands + commands, []))
+
+    def test_platform_500_uses_public_tag_for_downloads_uploads_and_latest(self):
+        manifest = self.root / ".claude-plugin/marketplace.json"
+        manifest.write_text(json.dumps({"version": "500.0.0", "plugins": []}), encoding="utf-8")
+        self.gh.refs = {"v500.00.0": {"type": "commit", "sha": SHA}}
+        self.split_companions()
+        with self.assertRaisesRegex(ValueError, "marketplace"):
+            PUBLISH.publish(self.staging, "v500.0.0", "owner/repo", root=self.root, config=self.config)
+        self.assertEqual(self.gh.commands, [])
+        for slug, companion in zip((self.slugs[0], self.slugs[-1]), ("akten-v500.00.0", "akten-2-v500.00.0")):
+            url = R.case_asset_url(slug, root=self.root, config=self.config)
+            self.assertEqual(url, f"{R.RELEASE_BASE}/download/{companion}/testakte-{slug}.zip")
+        PUBLISH.publish(self.staging, "v500.00.0", "owner/repo", root=self.root, config=self.config)
+        commands = [call.args[0] for call in self.execute.call_args_list]
+        expected = ["akten-v500.00.0", "akten-2-v500.00.0", "v500.00.0"]
+        self.assertEqual([cmd[3] for cmd in commands[-3:]], expected)
+        self.assertIn("--latest=true", commands[-1])
+        self.assertEqual(R.primary_tag("500.0.1"), "v500.0.1")
 
     def test_mismatching_later_tag_blocks_all_remote_writes(self):
         self.split_companions()

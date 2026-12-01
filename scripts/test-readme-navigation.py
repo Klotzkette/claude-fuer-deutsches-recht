@@ -579,8 +579,11 @@ class NavigationTests(unittest.TestCase):
             old = NAV.RELEASE_BASE + "/download/frueher/demo.zip"
             latest = NAV.RELEASE_BASE + "/latest/download/demo.zip"
             current = NAV.RELEASE_BASE + "/download/neu/demo.zip"
+            platform = NAV.RELEASE_BASE + "/download/v500.00.0/demo.zip"
             sources = {
                 "plugin/skills/README.md": f'[Installieren]({latest})\n\n<a href="{old}">Paket</a>',
+                "skills-index/demo.md": f"[Plattformpaket]({platform})",
+                "SKILLS.md": f"[Paket]({current})",
                 "detail.md": f"[Plugin]({current}?download=1)\n\n[Belege]({old.replace('demo.zip', 'belege.zip')})",
                 "docs/releases/frueher.md": f"[Paket des damaligen Releases]({old})",
             }
@@ -590,8 +593,9 @@ class NavigationTests(unittest.TestCase):
                 path.write_text("# Downloads\n\n" + content)
             with patch.object(NAV, "REPO", root):
                 errors = []
-                NAV.validate_markdown_links(errors, {"demo.zip": current})
-            self.assertEqual(len(errors), 2)
+                NAV.validate_markdown_links(errors, {"demo.zip": current}, {"demo.zip": platform})
+            self.assertEqual(len(errors), 3)
+            self.assertTrue(any("SKILLS.md" in line and platform in line for line in errors))
             for destination in (old, latest):
                 self.assertTrue(any("plugin/skills/README.md" in line and destination in line for line in errors))
 

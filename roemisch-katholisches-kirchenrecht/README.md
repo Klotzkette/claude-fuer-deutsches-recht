@@ -99,7 +99,7 @@ Das Plugin ist maximal kirchentreu angelegt. Es prüft im Zweifel nach Norm, Leh
 
 ## CIC-Canon-Navigator
 
-Zusätzlich zu den thematischen Fachskills erschließt `cic-canones-normenbibliothek` **can. 1 bis can. 1752 CIC**. Der Zugangsskill bestimmt über einen Index genau den einschlägigen Bereich und liest darin nur die benötigte Normkarte; ein Nachbarbereich kommt erst bei einer Verweisung oder systematischen Anschlussfrage hinzu. Jede bisherige Normkarte bleibt in den Bereichsdateien vollständig erhalten, ohne als eigener Einstiegsweg mit den Fachskills zu konkurrieren. Amtlichen Canon-Text, Buch und Systemstelle, Tatbestand, Rechtsfolge, Zuständigkeit, Partikularrecht, Katechismusbezug und pastorale Ausgabe prüft der Workflow weiterhin getrennt.
+Zusätzlich zu den thematischen Fachskills erschließt `cic-canones-normenbibliothek` **can. 1 bis can. 1752 CIC**. Der Zugangsskill bestimmt über einen Index genau den einschlägigen Bereich und liest darin nur die benötigte Normkarte; ein Nachbarbereich kommt erst bei einer Verweisung oder systematischen Anschlussfrage hinzu. Die Bereichsdateien enthalten die vollständigen Normkarten. Amtlichen Canon-Text, Buch und Systemstelle, Tatbestand, Rechtsfolge, Zuständigkeit, Partikularrecht, Katechismusbezug und pastorale Ausgabe prüft der Workflow getrennt.
 
 ## Kaltstart
 

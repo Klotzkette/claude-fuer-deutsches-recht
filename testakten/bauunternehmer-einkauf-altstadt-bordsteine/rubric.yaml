@@ -1,0 +1,28 @@
+name: Bordsteine für den Rosenbogen in Goslar
+plugin: bauunternehmer-einkauf
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/bauunternehmer-einkauf-altstadt-bordsteine_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: Grundakte/01_Bedarf/03_Aufmass_und_Baustellenfunde.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: Grundakte/01_Bedarf/04_Aufmass_RB_M2.csv
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: Grundakte/01_Bedarf/03_Aufmass_und_Baustellenfunde.eml
+  contains: Aufmaß RB-M2 und Aussortierung am Bauhof
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Welche Kanten an den alten Bordsteinen sollen wir bemustern?“ die entscheidenden
+    Tatsachen mit Fundstellen belegen und offene Punkte benennen.

@@ -1,0 +1,496 @@
+{
+  "release": "neuralis-rechtsmacht-v1.3.0",
+  "akten": {
+    "neuralis-medtech-erlangen-gestaltungsakte": {
+      "aktenstaende": {
+        "Grundakte": 24,
+        "01_Bescheid_und_erste_Aenderung": 15,
+        "02_Gestaltungsvorschlaege": 11,
+        "03_Sozialgerichtliches_Verfahren": 4,
+        "04_Registerarchiv_und_Nachreichung": 4
+      },
+      "seiten": 122,
+      "dokumente": [
+        {
+          "original": "Grundakte/A01_Datenraum_Labor.eml",
+          "sha256": "7d0501ec2ebcf875b515d44385fb80e36418622eac7978765c40c288c76733fa",
+          "lesefassung": "Grundakte/A01_Datenraum_Labor.pdf",
+          "pdf_sha256": "fcdc464798ca41229b1853f2d7db661170178beeafcabd7ed8abc8180d81d8d1",
+          "erstes_blatt": 1,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A02_Gesellschaftsvertrag_2023.docx",
+          "sha256": "90e96f1d1788f4230b54da62fb686f340d82e0cb830e5f6e1def74eb04c58f6e",
+          "lesefassung": "Grundakte/A02_Gesellschaftsvertrag_2023.pdf",
+          "pdf_sha256": "6971042277b0e9636c81b7619bc2ef5324cc6356034fa22011bc2af77c6bc1a1",
+          "erstes_blatt": 2,
+          "seiten": 5
+        },
+        {
+          "original": "Grundakte/A03_Anstellungsvertrag_Vogt.docx",
+          "sha256": "e536ec13cc653d2d53c9b907e3256207843add44a480a5f87b773351aa28623e",
+          "lesefassung": "Grundakte/A03_Anstellungsvertrag_Vogt.pdf",
+          "pdf_sha256": "8f1c43fbbe492d0921efef43c4cf0813a00aacf2983fbbc2045b4afd985b0e74",
+          "erstes_blatt": 7,
+          "seiten": 2
+        },
+        {
+          "original": "Grundakte/A04_Anteilsstand_Maerz.pdf",
+          "sha256": "708714f39decac1927dd6a023ebbfcceaae31e45408749ee19606dd05dbab272",
+          "lesefassung": "Grundakte/A04_Anteilsstand_Maerz.pdf",
+          "pdf_sha256": "708714f39decac1927dd6a023ebbfcceaae31e45408749ee19606dd05dbab272",
+          "erstes_blatt": 9,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A05_Beirat_Investitionsfreigabe.pdf",
+          "sha256": "0e4c02b460025c2bdc523e08729338c57f673c877808f28f9ac28418abe1d1eb",
+          "lesefassung": "Grundakte/A05_Beirat_Investitionsfreigabe.pdf",
+          "pdf_sha256": "0e4c02b460025c2bdc523e08729338c57f673c877808f28f9ac28418abe1d1eb",
+          "erstes_blatt": 10,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A06_Einkauf_Freigabekette.eml",
+          "sha256": "408dfbe7429d91ea2a34a9b0723211f2302565c5d8012d1905b48638b7e82125",
+          "lesefassung": "Grundakte/A06_Einkauf_Freigabekette.pdf",
+          "pdf_sha256": "d9fa9b2dd707f720928996261b653121c45e4a3e8a36c3d485979601e60f78c8",
+          "erstes_blatt": 11,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A07_Einkaufsjournal.csv",
+          "sha256": "1fca6a9240ca1a08779ff886b0376c49434587e9a51129ea4cf0a7ffbeb583df",
+          "lesefassung": "Grundakte/A07_Einkaufsjournal.pdf",
+          "pdf_sha256": "c7cce761365bf91cfacf1470396d6566bea23aea4c0e111f60e5b65a482a08bf",
+          "erstes_blatt": 12,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A08_Lohnjournal_Fruehjahr.xlsx",
+          "sha256": "92f1c31d149bf8e93e17fb29569bff6d2d5d2859c1178f34fe143f327c75af17",
+          "lesefassung": "Grundakte/A08_Lohnjournal_Fruehjahr.pdf",
+          "pdf_sha256": "a01f77bd8248c471174a4e9e30e61c8a0744a4a194edfb68e152dab98f7b5d76",
+          "erstes_blatt": 13,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A09_Bank_Sicherheitenstand.pdf",
+          "sha256": "de9b5dbb759bd406e53b308c5ed717ec938aa9b9403b2bca4bca3c5b7e7aeac4",
+          "lesefassung": "Grundakte/A09_Bank_Sicherheitenstand.pdf",
+          "pdf_sha256": "de9b5dbb759bd406e53b308c5ed717ec938aa9b9403b2bca4bca3c5b7e7aeac4",
+          "erstes_blatt": 14,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A10_Abwesenheitsvertretung.eml",
+          "sha256": "5c950595205f5f3cef0ef8645d9fe2433566da0513fca859eee011972fa8e1e4",
+          "lesefassung": "Grundakte/A10_Abwesenheitsvertretung.pdf",
+          "pdf_sha256": "b8b3bd6b7d98962110f8a50909cb02e3b4e25e044ad39702094c93559841edf4",
+          "erstes_blatt": 15,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A11_Auftragsbestaetigung_Altmuehl.pdf",
+          "sha256": "c33b7feb330a951817de8838c248b850694477814eaf950e3deac3d8090572d2",
+          "lesefassung": "Grundakte/A11_Auftragsbestaetigung_Altmuehl.pdf",
+          "pdf_sha256": "c33b7feb330a951817de8838c248b850694477814eaf950e3deac3d8090572d2",
+          "erstes_blatt": 16,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A12_Reisekosten_Pruefzentrum.xlsx",
+          "sha256": "3c8a8ff02f4e1cd816b4c3ecde85ac0f7d38da85800f6d13ea14cc45d804e0b9",
+          "lesefassung": "Grundakte/A12_Reisekosten_Pruefzentrum.pdf",
+          "pdf_sha256": "71251a89ed6040e8fc131e271ea8e5f344c574b241363e768fc434ff8b791c4e",
+          "erstes_blatt": 17,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A13_Rueckfrage_Privater_Kreditrahmen.eml",
+          "sha256": "b0ba67d8312240037e22faaa90ebc1cbba4928f8716a9cf17188808b2815be89",
+          "lesefassung": "Grundakte/A13_Rueckfrage_Privater_Kreditrahmen.pdf",
+          "pdf_sha256": "44fecffc5829b16e502beb4cf64a544568f71e09e826b89187ae79983d5cea57",
+          "erstes_blatt": 18,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A14_Gesellschafterprotokoll_Berichtswesen.pdf",
+          "sha256": "8e200ae597fbca5f04f090ae55bca496a3dcb73532226be0d2ef543f9f4fec42",
+          "lesefassung": "Grundakte/A14_Gesellschafterprotokoll_Berichtswesen.pdf",
+          "pdf_sha256": "8e200ae597fbca5f04f090ae55bca496a3dcb73532226be0d2ef543f9f4fec42",
+          "erstes_blatt": 19,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A15_Ruecklauf_Altvertrag_und_Dienstvertrag.eml",
+          "sha256": "d520ba8069a674de0f499564f6b2109fc1bb6c9209ff298a0da2a857a4ba5f4c",
+          "lesefassung": "Grundakte/A15_Ruecklauf_Altvertrag_und_Dienstvertrag.pdf",
+          "pdf_sha256": "d07c16193b13f120441433efa3a75264651c7b7bf90eadc9d923f3641913e071",
+          "erstes_blatt": 20,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A16_Beiratsordnung_2023.docx",
+          "sha256": "b9c353184c127368d7649af40b47794b2a5b590ec20991b4697e023831e69314",
+          "lesefassung": "Grundakte/A16_Beiratsordnung_2023.pdf",
+          "pdf_sha256": "d300472d758a84c79521257c838bac551e49bd582e3dd95426f15268fba9fac7",
+          "erstes_blatt": 21,
+          "seiten": 4
+        },
+        {
+          "original": "Grundakte/A17_Anstellungsvertrag_Arbeitsvorlage_Bestand.docx",
+          "sha256": "238efd4b12fd93ff82d2535753763b67f12ab9c9dc86228dc0b9a4e2d961d1ec",
+          "lesefassung": "Grundakte/A17_Anstellungsvertrag_Arbeitsvorlage_Bestand.pdf",
+          "pdf_sha256": "d4825fef743724f9e4dfc57775459665a404d71fe35281797e06322c22eee471",
+          "erstes_blatt": 25,
+          "seiten": 4
+        },
+        {
+          "original": "Grundakte/A18_Satzung_Arbeitsvorlage_2023.docx",
+          "sha256": "d553e890971e2b9a3fa30775d7c3ee315ed243cbefa0bd56004bb8bc446b1bf1",
+          "lesefassung": "Grundakte/A18_Satzung_Arbeitsvorlage_2023.pdf",
+          "pdf_sha256": "86b01e2f036918111d46fd09968e7db6964bfe9e81fb7c35525fcad65f1ad621",
+          "erstes_blatt": 29,
+          "seiten": 7
+        },
+        {
+          "original": "Grundakte/A19_Businessplan_2023.docx",
+          "sha256": "d381771751bd0cabb08fe5001be68a5d5d60a7f0755ec5cf9e285ebe0d940e62",
+          "lesefassung": "Grundakte/A19_Businessplan_2023.pdf",
+          "pdf_sha256": "8f7a7dd34e7c8175a4c5e2ef091e5b8d9e41d1d916b2716dd2ed9b9e3c5a6a36",
+          "erstes_blatt": 36,
+          "seiten": 4
+        },
+        {
+          "original": "Grundakte/A20_Gesellschafterprotokoll_Planfreigabe.pdf",
+          "sha256": "7104a64da5013ca8fec124a3468f00db71bf8414a2f488881240da908f99da79",
+          "lesefassung": "Grundakte/A20_Gesellschafterprotokoll_Planfreigabe.pdf",
+          "pdf_sha256": "7104a64da5013ca8fec124a3468f00db71bf8414a2f488881240da908f99da79",
+          "erstes_blatt": 40,
+          "seiten": 2
+        },
+        {
+          "original": "Grundakte/A21_Diskussion_Mittelabruf.eml",
+          "sha256": "d1388ad73a3d1de65d689669fffcc035e29efd89144949294b253b3d17a8962d",
+          "lesefassung": "Grundakte/A21_Diskussion_Mittelabruf.pdf",
+          "pdf_sha256": "a0968da8801b0568c8efc5b9696fe2331816c50e5e502f2836a36a945438ad5e",
+          "erstes_blatt": 42,
+          "seiten": 2
+        },
+        {
+          "original": "Grundakte/A22_WhatsApp_Export.txt",
+          "sha256": "6937ad138f5f8ea07d2c74f41ae1bcd337602272c233285dce664b39474c3f10",
+          "lesefassung": "Grundakte/A22_WhatsApp_Export.pdf",
+          "pdf_sha256": "74a54f88e659b6894a3c3d6ebc76aec60fc6ad6132ef440dd75f151cf02b0111",
+          "erstes_blatt": 44,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A23_WhatsApp_Bildschirmfoto.png",
+          "sha256": "4c10921cfc3e3919be8070f6a3ef0e3c726cc6cd3ed4302ade45b7d55c9731b1",
+          "lesefassung": "Grundakte/A23_WhatsApp_Bildschirmfoto.pdf",
+          "pdf_sha256": "c05bad4a3f31bc4c810386a3091c77485d3931ef710296eab9ef4fe8cda22ace",
+          "erstes_blatt": 45,
+          "seiten": 1
+        },
+        {
+          "original": "Grundakte/A24_Bestellung_und_Abschlussvollmacht_2023.pdf",
+          "sha256": "41d8fc99565bfdadb5bdd1f911a1b1b5011b1e87cc1f67b77b5d1ee9e0a94584",
+          "lesefassung": "Grundakte/A24_Bestellung_und_Abschlussvollmacht_2023.pdf",
+          "pdf_sha256": "41d8fc99565bfdadb5bdd1f911a1b1b5011b1e87cc1f67b77b5d1ee9e0a94584",
+          "erstes_blatt": 46,
+          "seiten": 2
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B01_Antrag_Erwerbsstatus.pdf",
+          "sha256": "d066c69ab8b7b1c8830150cfc5d1e7ecf43f0e2398616983e0bb281fcdbf1367",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B01_Antrag_Erwerbsstatus.pdf",
+          "pdf_sha256": "d066c69ab8b7b1c8830150cfc5d1e7ecf43f0e2398616983e0bb281fcdbf1367",
+          "erstes_blatt": 48,
+          "seiten": 1
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B02_Anhoerung.pdf",
+          "sha256": "65ffbfe7af5633eda5ac30d8e9843f7dd9336e50f399f24b0c495403f98961ac",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B02_Anhoerung.pdf",
+          "pdf_sha256": "65ffbfe7af5633eda5ac30d8e9843f7dd9336e50f399f24b0c495403f98961ac",
+          "erstes_blatt": 49,
+          "seiten": 1
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B03_Aeusserung_der_Beteiligten.pdf",
+          "sha256": "8ba98b5cb585a91d9cc5e73f4a26a0ade7a2e8e0c8f3ee2ab28aeaa28c723b1b",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B03_Aeusserung_der_Beteiligten.pdf",
+          "pdf_sha256": "8ba98b5cb585a91d9cc5e73f4a26a0ade7a2e8e0c8f3ee2ab28aeaa28c723b1b",
+          "erstes_blatt": 50,
+          "seiten": 1
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B04_Bescheid_Erwerbsstatus.pdf",
+          "sha256": "366a357f27ecb9bd22eb7a3736de8a35efc8f42909eac46a564c4e4f2d891a5c",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B04_Bescheid_Erwerbsstatus.pdf",
+          "pdf_sha256": "366a357f27ecb9bd22eb7a3736de8a35efc8f42909eac46a564c4e4f2d891a5c",
+          "erstes_blatt": 51,
+          "seiten": 4
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B05_Post_und_Termin.eml",
+          "sha256": "f54c76f134ce589ba9bcdb6c7eae35f642a28cc8442b0ebf627ea932a1f0cf2f",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B05_Post_und_Termin.pdf",
+          "pdf_sha256": "ec3f8265f569697955124f57e9ac31d24c1b61707fa74de8b8c3efc253ed3146",
+          "erstes_blatt": 55,
+          "seiten": 1
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B05a_Eingang_Widerspruch.pdf",
+          "sha256": "02eea89e4790cbf8bbeff79ce8ddb712892db7b91256015d0efdb3efe1a35737",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B05a_Eingang_Widerspruch.pdf",
+          "pdf_sha256": "02eea89e4790cbf8bbeff79ce8ddb712892db7b91256015d0efdb3efe1a35737",
+          "erstes_blatt": 56,
+          "seiten": 1
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B06_Vertretungsnachweis_Fonds.pdf",
+          "sha256": "1b32dce0547d14e94ff8fe626403d8d2d0277f216fc8d7f872a29dc408225445",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B06_Vertretungsnachweis_Fonds.pdf",
+          "pdf_sha256": "1b32dce0547d14e94ff8fe626403d8d2d0277f216fc8d7f872a29dc408225445",
+          "erstes_blatt": 57,
+          "seiten": 1
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B07_Urkunde_126_2026.pdf",
+          "sha256": "9c027a9337a7b873d75bb66e440c84b475216249aec49cf0c34cbd61cf03c80e",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B07_Urkunde_126_2026.pdf",
+          "pdf_sha256": "9c027a9337a7b873d75bb66e440c84b475216249aec49cf0c34cbd61cf03c80e",
+          "erstes_blatt": 58,
+          "seiten": 2
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B08_Satzungswortlaut_mit_Bescheinigung.pdf",
+          "sha256": "0a845675eae97df72c0f790b23dcdd1bff3e8176a68714f71326b64fa44d8120",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B08_Satzungswortlaut_mit_Bescheinigung.pdf",
+          "pdf_sha256": "0a845675eae97df72c0f790b23dcdd1bff3e8176a68714f71326b64fa44d8120",
+          "erstes_blatt": 60,
+          "seiten": 5
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B09_Anmeldung_und_Eingang.pdf",
+          "sha256": "f9db19d5a21a3d61718951e7195f759b6d3e5e6ebf80a768dc36c90e49ced988",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B09_Anmeldung_und_Eingang.pdf",
+          "pdf_sha256": "f9db19d5a21a3d61718951e7195f759b6d3e5e6ebf80a768dc36c90e49ced988",
+          "erstes_blatt": 65,
+          "seiten": 1
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B10_Eintragungsmitteilung.pdf",
+          "sha256": "0c04509a34b77ba899de35c9b56b4d7a9d9b8340def11189b80a90c5d78f5fdb",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B10_Eintragungsmitteilung.pdf",
+          "pdf_sha256": "0c04509a34b77ba899de35c9b56b4d7a9d9b8340def11189b80a90c5d78f5fdb",
+          "erstes_blatt": 66,
+          "seiten": 1
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B11_Einkaufsweisung_Abstimmung.pdf",
+          "sha256": "323e8f3d82dca43b43f5df3b6b283727ea1e1ddcca3c8140c7434fd4cb09dcf4",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B11_Einkaufsweisung_Abstimmung.pdf",
+          "pdf_sha256": "323e8f3d82dca43b43f5df3b6b283727ea1e1ddcca3c8140c7434fd4cb09dcf4",
+          "erstes_blatt": 67,
+          "seiten": 1
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B12_Anforderung_Einzelfreigabe.eml",
+          "sha256": "015fc0b4ffadb267a9e02ec6bb44f964a3c4f3b2ed066b01aaa8c7d210d6b088",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B12_Anforderung_Einzelfreigabe.pdf",
+          "pdf_sha256": "6879310dc75b60e7c756fac41a2cc9e7ac61a8e37eeec88639f6ff5ac82dbe39",
+          "erstes_blatt": 68,
+          "seiten": 1
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B13_Angebotsfrist_Uebersetzung.eml",
+          "sha256": "c732827b20aa151561bcf6abe0e94ec91fcca37db06b8f4847f9ea0ce8acde42",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B13_Angebotsfrist_Uebersetzung.pdf",
+          "pdf_sha256": "d2ef9cdb5da13ad963bee6dcf63af534781ae01137d04774d8d8f9e5528154f4",
+          "erstes_blatt": 69,
+          "seiten": 1
+        },
+        {
+          "original": "01_Bescheid_und_erste_Aenderung/B14_Bildschirmfoto_Einkaufsfreigabe.png",
+          "sha256": "2d37e9ca13f7d47b767b55ca9e0301e10806b83eecc2ea9cac6268b2ee4a958c",
+          "lesefassung": "01_Bescheid_und_erste_Aenderung/B14_Bildschirmfoto_Einkaufsfreigabe.pdf",
+          "pdf_sha256": "4b5347fcf32c41c528c6b9e19b91bf8765fb4fa2c5de64c2f37ea28bc3840b7c",
+          "erstes_blatt": 70,
+          "seiten": 1
+        },
+        {
+          "original": "02_Gestaltungsvorschlaege/G01_Anwaltsbrief_an_Dr_Vogt.pdf",
+          "sha256": "2d290d405498d11f768bf950f976c368ce3d838fe49537ed5d4b4a6453e29aeb",
+          "lesefassung": "02_Gestaltungsvorschlaege/G01_Anwaltsbrief_an_Dr_Vogt.pdf",
+          "pdf_sha256": "2d290d405498d11f768bf950f976c368ce3d838fe49537ed5d4b4a6453e29aeb",
+          "erstes_blatt": 71,
+          "seiten": 2
+        },
+        {
+          "original": "02_Gestaltungsvorschlaege/G02_Arbeitsentwurf_Zustimmung_und_Beirat.docx",
+          "sha256": "6c0898381a8dfbd892e3d9fa63f0ab795eac9b287050ac6059064768ea396fef",
+          "lesefassung": "02_Gestaltungsvorschlaege/G02_Arbeitsentwurf_Zustimmung_und_Beirat.pdf",
+          "pdf_sha256": "dac85885749bd7f6ac80c47b856132cf9146bf2776ce20c1e7961b39a413a71a",
+          "erstes_blatt": 73,
+          "seiten": 2
+        },
+        {
+          "original": "02_Gestaltungsvorschlaege/G03_Anfrage_der_Fondsanwaeltin.eml",
+          "sha256": "fed5019a635435fcbde012c4b64f9bb1bb1d6a2d588a86279eb45cebcdcab92d",
+          "lesefassung": "02_Gestaltungsvorschlaege/G03_Anfrage_der_Fondsanwaeltin.pdf",
+          "pdf_sha256": "c6fe15dcf50b4c96e018c4dc0b7919031efbf99d6dba916455fa1cce2e0ed41a",
+          "erstes_blatt": 75,
+          "seiten": 1
+        },
+        {
+          "original": "02_Gestaltungsvorschlaege/G04_Vorschlag_Teilanteil_und_Vollzug.docx",
+          "sha256": "35dd5fa20a090ee9c862ef03d255ef538b4ef5cc7cf89e615a6b3ff177b8fd08",
+          "lesefassung": "02_Gestaltungsvorschlaege/G04_Vorschlag_Teilanteil_und_Vollzug.pdf",
+          "pdf_sha256": "9e426ccb3be2580e6d5e590d1bbacfd022cad19e64cd31d31d18f68d368ea29c",
+          "erstes_blatt": 76,
+          "seiten": 2
+        },
+        {
+          "original": "02_Gestaltungsvorschlaege/G05_Anfrage_zur_Entwurfsbesprechung.eml",
+          "sha256": "c0e6d2c68e6b2246df07b541c34858a0c686c68bc124254d1277c5f400f15fde",
+          "lesefassung": "02_Gestaltungsvorschlaege/G05_Anfrage_zur_Entwurfsbesprechung.pdf",
+          "pdf_sha256": "fab7f99410d78483f2710a4306e5c5f0b426428db9a98ea0fcdc9eb25bc3872b",
+          "erstes_blatt": 78,
+          "seiten": 1
+        },
+        {
+          "original": "02_Gestaltungsvorschlaege/G06_Satzungsfassung_Weisungen_und_Freigaben.docx",
+          "sha256": "a88ebb92583110042180cdf0e3a698555f83e068acab51eb596aa098528db72c",
+          "lesefassung": "02_Gestaltungsvorschlaege/G06_Satzungsfassung_Weisungen_und_Freigaben.pdf",
+          "pdf_sha256": "3ce44e8624c1034fb441e00c8d0d4c9eb8a1aa42c287f3a0c546d1db9817b4ed",
+          "erstes_blatt": 79,
+          "seiten": 2
+        },
+        {
+          "original": "02_Gestaltungsvorschlaege/G07_Stimmbindung_Fonds_und_Seidl.docx",
+          "sha256": "88b4d14583f7ee46d66699a8ab9836d3518a85e451f159188481dc288db75388",
+          "lesefassung": "02_Gestaltungsvorschlaege/G07_Stimmbindung_Fonds_und_Seidl.pdf",
+          "pdf_sha256": "9d584588d162a1dd812d3db385f188b132bff93814fde55214e903fb1f6a9de3",
+          "erstes_blatt": 81,
+          "seiten": 2
+        },
+        {
+          "original": "02_Gestaltungsvorschlaege/G08_Konditionen_Teilanteil_und_Finanzierung.docx",
+          "sha256": "c9d0773210105fec32b6c180d125bfded8030db38269f0bfd3f7ddc209df5bca",
+          "lesefassung": "02_Gestaltungsvorschlaege/G08_Konditionen_Teilanteil_und_Finanzierung.pdf",
+          "pdf_sha256": "74d8f737a2a7d9b4080d66037fcec0d84a130241b5afd309217b1d625b75dad7",
+          "erstes_blatt": 83,
+          "seiten": 2
+        },
+        {
+          "original": "02_Gestaltungsvorschlaege/G09_Rueckfragen_von_Dr_Seidl.eml",
+          "sha256": "a0e241740c9e6554cd4e917be1b68e9d6b17de240e69964117b1ced09c234be3",
+          "lesefassung": "02_Gestaltungsvorschlaege/G09_Rueckfragen_von_Dr_Seidl.pdf",
+          "pdf_sha256": "0a14c65503ecedef5917214b08202131c89a12ef368279c64378a4b8e3ff0e50",
+          "erstes_blatt": 85,
+          "seiten": 1
+        },
+        {
+          "original": "02_Gestaltungsvorschlaege/G10_Kapitalvarianten_zur_Finanzierungsrunde.xlsx",
+          "sha256": "d5a32dd046f14759cceae248c6ff8990d38077c81fa39cb8efe72252dbf58276",
+          "lesefassung": "02_Gestaltungsvorschlaege/G10_Kapitalvarianten_zur_Finanzierungsrunde.pdf",
+          "pdf_sha256": "1f74a3ccacd445d46ab2cd6a1519314b42535cbfe92dc78c500a5982cf9797e1",
+          "erstes_blatt": 86,
+          "seiten": 2
+        },
+        {
+          "original": "02_Gestaltungsvorschlaege/G11_Geschaeftsfuehreranstellungsvertrag_Neufassung_Entwurf.docx",
+          "sha256": "22162258752323b78935e0911a279dd4fe776e189e8d763ac3235deba111f2f6",
+          "lesefassung": "02_Gestaltungsvorschlaege/G11_Geschaeftsfuehreranstellungsvertrag_Neufassung_Entwurf.pdf",
+          "pdf_sha256": "bedb6c8edd045c9ad624243c7887bb4e99b0d8338fda7b925bbdf2d055526673",
+          "erstes_blatt": 88,
+          "seiten": 7
+        },
+        {
+          "original": "03_Sozialgerichtliches_Verfahren/P00_Ergaenzende_Widerspruchsbegruendung.docx",
+          "sha256": "4b2faa004e1aaa1c3e941f8f5fb15fa145dfce0001e8434b54bddc2ada4642eb",
+          "lesefassung": "03_Sozialgerichtliches_Verfahren/P00_Ergaenzende_Widerspruchsbegruendung.pdf",
+          "pdf_sha256": "abf845c76792d1bec61c0f96c39b411ff93d7c33272dcba103619dc7b92a35ff",
+          "erstes_blatt": 95,
+          "seiten": 3
+        },
+        {
+          "original": "03_Sozialgerichtliches_Verfahren/P01_Widerspruchsbescheid.pdf",
+          "sha256": "67d0210e42a1b2f3eb3cb7aeec959129ef63f453b254b7d84a824f3126fab998",
+          "lesefassung": "03_Sozialgerichtliches_Verfahren/P01_Widerspruchsbescheid.pdf",
+          "pdf_sha256": "67d0210e42a1b2f3eb3cb7aeec959129ef63f453b254b7d84a824f3126fab998",
+          "erstes_blatt": 98,
+          "seiten": 5
+        },
+        {
+          "original": "03_Sozialgerichtliches_Verfahren/P02_Klage_Entwurf.docx",
+          "sha256": "192aa5568de3fdcd333a31766bff08daf4ca0c2de1f1608ebb4aef855d9d0248",
+          "lesefassung": "03_Sozialgerichtliches_Verfahren/P02_Klage_Entwurf.pdf",
+          "pdf_sha256": "671b7168017893d3531058a989a12a45ef59118ed2d9cf40f6ff392e56fa6d1a",
+          "erstes_blatt": 103,
+          "seiten": 4
+        },
+        {
+          "original": "03_Sozialgerichtliches_Verfahren/P03_Klageerwiderung_DRV_Entwurf.docx",
+          "sha256": "3672f9f621a927fa22250a07372472507e85d2b2293c44211445754366b36e3b",
+          "lesefassung": "03_Sozialgerichtliches_Verfahren/P03_Klageerwiderung_DRV_Entwurf.pdf",
+          "pdf_sha256": "5d61763931b192ac9c334aee90c29d2fbc3ebdfe13fa8a3a3513a9949f633d1f",
+          "erstes_blatt": 107,
+          "seiten": 3
+        },
+        {
+          "original": "04_Registerarchiv_und_Nachreichung/R01_Archivnachricht_Registerordner.eml",
+          "sha256": "4f360bd06e2509e06bb1b1b8176799157ebb60cab3c20d60f4b97f61cfa7f0d9",
+          "lesefassung": "04_Registerarchiv_und_Nachreichung/R01_Archivnachricht_Registerordner.pdf",
+          "pdf_sha256": "1e736dca15fd55456440113f4d74943d54dcd4c78c30c572fba1db43a992cd71",
+          "erstes_blatt": 110,
+          "seiten": 2
+        },
+        {
+          "original": "04_Registerarchiv_und_Nachreichung/R02_Gesellschaftsvertrag_2021_Registerkopie.docx",
+          "sha256": "7898f620a76ecc9b2c0da43e4c3a9be80b93f9258e0cb1baeed7b004ebc82b81",
+          "lesefassung": "04_Registerarchiv_und_Nachreichung/R02_Gesellschaftsvertrag_2021_Registerkopie.pdf",
+          "pdf_sha256": "85b93128b90e5342c1d7c53fc04e8bde39a3bb75283a7ff229d7c08546ace9cb",
+          "erstes_blatt": 112,
+          "seiten": 6
+        },
+        {
+          "original": "04_Registerarchiv_und_Nachreichung/R03_Protokoll_Gesellschafterversammlung_2022.pdf",
+          "sha256": "b7543ee37e1b45c8cba24fb83a3f450f9ffe85fdd6c49f50579a82ee0266a068",
+          "lesefassung": "04_Registerarchiv_und_Nachreichung/R03_Protokoll_Gesellschafterversammlung_2022.pdf",
+          "pdf_sha256": "b7543ee37e1b45c8cba24fb83a3f450f9ffe85fdd6c49f50579a82ee0266a068",
+          "erstes_blatt": 118,
+          "seiten": 2
+        },
+        {
+          "original": "04_Registerarchiv_und_Nachreichung/R04_Protokoll_Gestaltungsverhandlung_Juli_2026.pdf",
+          "sha256": "ee0eaada95e9a7af9eb976143b88e4244d8607b2610f0d2d3b2d84ad07095f49",
+          "lesefassung": "04_Registerarchiv_und_Nachreichung/R04_Protokoll_Gestaltungsverhandlung_Juli_2026.pdf",
+          "pdf_sha256": "ee0eaada95e9a7af9eb976143b88e4244d8607b2610f0d2d3b2d84ad07095f49",
+          "erstes_blatt": 120,
+          "seiten": 3
+        }
+      ],
+      "downloads": {
+        "testakte-neuralis-medtech-erlangen-gestaltungsakte.zip": "b04d34cded1d1461401447ec039c6406c506e3a951af8642cd902c8db9e1b921",
+        "testakte-neuralis-medtech-erlangen-gestaltungsakte-einzelpdfs.zip": "23edaca2185fea869fa3718eead86d6e0c33dc678ab00ceaba6aa91d0b517bdc",
+        "neuralis-medtech-erlangen-gestaltungsakte_gesamt.pdf": "9829063a33e208304e807d89b98098baa6e6cd6eece3ed95852e20f86b2fd933"
+      },
+      "fachausgabe": {
+        "aktenstuecke": 64,
+        "eingangspost": 5,
+        "arbeitsfassungen": 1,
+        "druckseiten": 129,
+        "downloads": {
+          "lebensakte-neuralis-medtech-erlangen-gestaltungsakte.zip": "5fb57743b8fa597e2261cded3eeb173ce1b0f078989620a9ecd0c240d18645ea",
+          "druckakte-neuralis-medtech-erlangen-gestaltungsakte.zip": "db133be56a9f737f4f88c4daef077ae486387027a5ce550364618bc40b723695"
+        }
+      }
+    }
+  }
+}

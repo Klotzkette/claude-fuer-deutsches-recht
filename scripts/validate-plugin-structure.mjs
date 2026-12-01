@@ -257,14 +257,20 @@ function checkMarkdownLinks() {
       continue;
     }
     for (const context of contexts) {
-    for (const match of context.text.matchAll(linkPattern)) {
-      const target = match[1].trim();
-      if (/^(https?:|mailto:|#|\/)/.test(target)) continue;
-      const clean = target.split(/[?#]/, 1)[0].replaceAll('%20', ' ');
-      if (!clean || /^[A-Za-z]+:/.test(clean)) continue;
-      const resolved = path.resolve(path.dirname(context.file), clean);
-      if (!exists(resolved)) errors.push(`${rel(file)}: relative markdown link missing: ${target}`);
-    }
+      for (const match of context.text.matchAll(linkPattern)) {
+        const target = match[1].trim();
+        if (/^(https?:|mailto:|#|\/)/.test(target)) continue;
+        let clean;
+        try {
+          clean = decodeURIComponent(target.split(/[?#]/, 1)[0]);
+        } catch {
+          errors.push(`${rel(file)}: invalid URL encoding in markdown link: ${target}`);
+          continue;
+        }
+        if (!clean || /^[A-Za-z]+:/.test(clean)) continue;
+        const resolved = path.resolve(path.dirname(context.file), clean);
+        if (!exists(resolved)) errors.push(`${rel(file)}: relative markdown link missing: ${target}`);
+      }
     }
   }
 }

@@ -180,4 +180,4 @@ Die Bürgerinitiative „Lebenswerte Uckermark e.V." (247 Mitglieder, Sitz Templ
 
 ---
 
-*Testakte erstellt für Plugin `fachanwalt-verwaltungsrecht` | Branch `feat/v51.0.0-testakten-vollbestand`*
+Zugehöriges Plugin: `fachanwalt-verwaltungsrecht`.

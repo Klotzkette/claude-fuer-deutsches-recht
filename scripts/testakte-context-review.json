@@ -22,5 +22,21 @@
   "testakten/pruefungsrecht-drittversuch-ki-taeuschung-masterarbeit-mondsee/14-besprechungsunterlage.pdf": {
     "sha256": "b106ea0619bd92bd4a1ecaf309a8b26ee46a14d0bec4ffe5ae901b9e50bdf249",
     "reason": "Liste noch anzufordernder Bewertungsunterlagen; enthält keine Lösung der Prüfungsanfechtung."
+  },
+  "jugendmedienschutz-und-medienangebote/testakte/03_Vorlagen/V01_Leere_Sachverhalts_und_Belegmatrix.docx": {
+    "sha256": "e96ecfb303760c1b585e4754a35677b5b9f0c8659574259d86301030337fd1d1",
+    "reason": "„Keine Musterlösung“ steht im Kopf der leeren Sachverhalts- und Belegmatrix. Darauf folgen Fragen und freie Schreibzeilen."
+  },
+  "jugendmedienschutz-und-medienangebote/testakte/03_Vorlagen/V05_Leere_Arbeitsmatrix.xlsx": {
+    "sha256": "aa4996a2e78cf0aefc5f79da685cd4d2b976b17bd847409eab380c7c07f34c7b",
+    "reason": "Der einzelne Treffer steht im Ausfüllhinweis der leeren Arbeitsmappe. Die folgenden Zellen enthalten die Spaltenüberschriften für die eigene Prüfung."
+  },
+  "jugendmedienschutz-und-medienangebote/testakte/downloads/testakte-jugendmedien-wolkenwerft-gesamt.pdf": {
+    "sha256": "f2d5dd3f7f74eeb592f1ec1ebedb296399248b7b28fe3ed1643a96a72b158953",
+    "reason": "Der einzige Treffer der Lesefassung ist die Überschrift „Leere Arbeitsvorlage – keine Musterlösung“ im Formular V01. An dieser Stelle folgen Fragen und leere Antwortfelder."
+  },
+  "jugendmedienschutz-und-medienangebote/testakte/lesefassung/V01_Leere_Sachverhalts_und_Belegmatrix.pdf": {
+    "sha256": "a0d75d84677a69f78742633f976219c25e98fedf636f8f7e9e376e4c602be75e",
+    "reason": "Der einzige Treffer ist der Ausfüllhinweis auf der Druckfassung von V01. Die Antwortfelder unter den Fragen sind leer."
   }
 }

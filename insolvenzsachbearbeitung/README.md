@@ -82,7 +82,7 @@ Bearbeiten Sie Insolvenzakten vom Beschluss bis zum konkreten Prüfvermerk, Glä
 
 Beginnen Sie mit den vorhandenen Unterlagen und dem bestellten Dokument. Der Hauptskill führt in sechs Gesprächsphasen von Aktenlektüre und Auftragsklärung über gebündelte Entscheidungsfragen zum ersten vollständigen Arbeitsprodukt. Antworten und Nachreichungen werden unter derselben Produktkennung als Änderung fortgeschrieben. Vier Freigabestufen trennen interne Dateiarbeit, Registerstand, Versandvorbereitung und die konkrete Außenhandlung. Zehn Fachskills werden nach Bedarf verbunden. Für Verbraucherinsolvenz gibt es zusätzlich eine eigenständige Werkstatt und einen Mini-Prompt über dieselben Fachrouten; sie schaffen keine weiteren Skills.
 
-Version **1.1.0**, Quellenabgleich **22.10.2026**. Änderungen stehen im [Changelog](CHANGELOG.md). Die [Originalquellen](references/rechtsquellen.md) dokumentieren 22 Entscheidungsanker mit Aussage und Grenze sowie die amtlich geprüften Pfändungswerte 2026. Der [Quellennachtrag](../quality/insolvenzsachbearbeitung/quellenpruefung-nachtrag-2026-10-22.md) weist die ausgewerteten Randnummern und den Rechtsprechungsgang einzeln nach.
+Quellenstand: **22.10.2026**. Die [Originalquellen](references/rechtsquellen.md) dokumentieren 22 Entscheidungsanker mit Aussage und Grenze sowie die amtlich geprüften Pfändungswerte 2026. Der [Quellennachtrag](../quality/insolvenzsachbearbeitung/quellenpruefung-nachtrag-2026-10-22.md) weist die ausgewerteten Randnummern und den Rechtsprechungsgang einzeln nach.
 
 ## 1. Direkt beginnen
 

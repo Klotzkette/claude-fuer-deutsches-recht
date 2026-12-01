@@ -106,6 +106,21 @@ def main() -> int:
         require(release["id"] == 12345, "Entwurfsrelease muss über databaseId auffindbar sein")
         require(release["isDraft"] is True, "Entwurfsstatus muss erhalten bleiben")
 
+        with tempfile.TemporaryDirectory() as release_dir:
+            stage = Path(release_dir)
+            (stage / "marketplace.json").write_text('{"plugins":[{"name":"familienrecht"}]}')
+            (stage / "alle-testakten.zip").touch()
+            notes = U.platform_notes("example/repo", "v500.00.0", stage)
+            require("/v500.00.0/alle-testakten.zip" in notes, "Fallpaket-Link muss zum angeforderten Tag führen")
+            require("alles-komplettpaket.zip" not in notes, "Fehlende Pakete nicht als Download ausweisen")
+            with patch.object(U, "view_release", side_effect=[None, release]), patch.object(
+                U, "run", return_value=subprocess.CompletedProcess([], 0, "", ""),
+            ) as create:
+                U.ensure_release("example/repo", "v500.00.0", notes=notes)
+            command = create.call_args.args[0]
+            require("--generate-notes" not in command and command[command.index("--notes") + 1] == notes,
+                    "Hauptrelease muss die sachliche Beschreibung verwenden")
+
         uploaded = {"id": 91, "name": "plugin.zip", "state": "uploaded", **local}
         success = subprocess.CompletedProcess([], 0, json.dumps(uploaded), "")
         with patch.object(U, "run", return_value=success) as api, patch.object(

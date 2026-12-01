@@ -15,7 +15,7 @@ from urllib.parse import quote
 from release_asset_common import expected_asset_metadata
 from release_routing import (
     CONFIG, ROOT, companion_asset_names, companion_case_groups, companion_cases,
-    companion_stage, companion_tag, marketplace_version,
+    companion_stage, companion_tag, marketplace_version, primary_tag,
 )
 
 SCRIPTS = Path(__file__).resolve().parent
@@ -123,7 +123,7 @@ def publish(staging: Path, primary: str, repo: str, *, root: Path = ROOT,
     companions = []
     sha = None
     if case_groups:
-        if primary != f"v{marketplace_version(root)}":
+        if primary != primary_tag(marketplace_version(root)):
             raise ValueError("Primary tag must match the current marketplace version")
         routed = companion_asset_names(slugs)
         if main_assets & routed:
@@ -156,6 +156,8 @@ def publish(staging: Path, primary: str, repo: str, *, root: Path = ROOT,
             command.append("--protect-published")
         if release_tag != primary:
             command.append("--require-existing")
+        else:
+            command.append("--platform-notes")
         execute(command)
     for directory, release_tag in releases:
         execute([

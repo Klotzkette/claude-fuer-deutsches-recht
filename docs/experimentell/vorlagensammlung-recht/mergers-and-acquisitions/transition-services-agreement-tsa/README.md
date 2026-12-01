@@ -26,9 +26,9 @@ Transition Services dürfen keine verdeckte Fortführungskontrolle oder unzuläs
 
 Diese Vorlage ersetzt keine anwaltliche, notarielle, steuerliche, aufsichtsrechtliche oder ausländische Rechtsberatung. Bei Verbraucherbezug, grenzüberschreitendem Sachverhalt, Insolvenzbezug, regulierten Finanzinstrumenten, Token-/Krypto-Bezug, Arbeitnehmerüberlassung oder Eilvollziehung ist eine fachkundige Spezialprüfung zwingend.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Transition Services dürfen keine verdeckte Fortführungskontrolle oder unzulässigen Informationsaustausch schaffen; Clean-Team- und Datenschutzkonzept prüfen.
 - Rechtsprechung, Behördenpraxis und Registerdaten werden nicht aus Modellwissen übernommen, sondern vor Mandatsverwendung anhand amtlicher oder primärer Quellen geprüft.

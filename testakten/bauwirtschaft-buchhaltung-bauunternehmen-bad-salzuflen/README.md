@@ -8,7 +8,7 @@
 
 ## 1.1. Vorgang
 
-Rechnungs-, Leistungs- und Zahlungsabgleich eines regionalen Bauunternehmens mit 18 unterschiedlichen Lieferantenrechnungen und drei Rechnungskorrekturen. Der ursprüngliche Stapel enthält Skonto, Sicherheitseinbehalt und Augustlöhne. Der ergänzende Stapel ab Datei 31 bringt weitere Gewerke, Material, Miete, Entsorgung und Planung sowie ein getrenntes Projektkonto, Sammelzahlung, Teilzahlung und prüfbare Buchungsvorschläge. Stand: 25. September 2026, 16:00 Uhr.
+Rechnungs-, Leistungs- und Zahlungsabgleich eines regionalen Bauunternehmens mit 18 unterschiedlichen Lieferantenrechnungen und drei Rechnungskorrekturen. Die Dateien 1 bis 30 betreffen unter anderem Skonto, Sicherheitseinbehalt und Augustlöhne. Ab Datei 31 folgen Belege zu Gewerken, Material, Miete, Entsorgung und Planung sowie ein getrenntes Projektkonto, Sammel- und Teilzahlungen und Buchungsvorschläge. Stand: 25. September 2026, 16:00 Uhr.
 
 <!-- BEGIN vertiefte-ausgabe-20261006 -->
 
@@ -26,7 +26,7 @@ Die Downloadtabelle führt zu den Originaldateien und Lesefassungen. Für Entsch
 >
 > This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
 
-| Aktuelle vollständige Ausgabe | Download |
+| Vollständige Akte | Download |
 | --- | --- |
 | Originale mit Word, Excel, E-Mail und Gesamt-PDF | [Akten-ZIP – vertieft](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/bauwirtschaft-akten-2026-10-06/testakte-bauwirtschaft-buchhaltung-bauunternehmen-bad-salzuflen-vertieft-20261006.zip) |
 | Jede Unterlage als eigene PDF | [Einzel-PDF-ZIP – vertieft](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/bauwirtschaft-akten-2026-10-06/testakte-bauwirtschaft-buchhaltung-bauunternehmen-bad-salzuflen-vertieft-20261006-einzelpdfs.zip) |

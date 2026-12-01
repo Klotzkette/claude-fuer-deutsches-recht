@@ -11,7 +11,7 @@
 
 [Testakten-Übersicht](../README.md) · [Repository-Start](../../README.md) · [Plugin-Katalog](../../README.md#was-ist-drin) · [Download-Index](../../ASSET_INDEX.md)
 
-Öffnen Sie im Originalformat-ZIP zuerst `Grundakte`. Dort liegen die Rechnung über 698 Euro, die Mahnungen, die Abtretung und die Zahlungsbelege. Vergleichen Sie die Empfänger und Verwendungszwecke mit den E-Mails zur Weiterleitung. Die Schriftsätze und das bearbeitbare Forderungskonto finden Sie außerhalb der Grundakte.
+Beginnen Sie im Originalformat-ZIP mit `Grundakte`. Welche Forderung gibt ModeFuchs am 8. Juni an die InkassoZentrale ab? Vergleichen Sie Übergabeblatt, Abtretung und erste Zahlungsaufforderung. Verfolgen Sie die 698 Euro anschließend anhand der Bankbelege und der Buchungsabstimmung. Für die Prozessarbeit liegen die Word-Entwürfe von Klage und Klageerwiderung sowie das Excel-Forderungskonto außerhalb der Grundakte.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >
@@ -24,9 +24,9 @@
 | Akten-ZIP (alle Einzeldateien) | ZIP | [testakte-inkasso-zahlungsklage-modefuchs.zip](https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/docs/downloads/modefuchs/testakte-inkasso-zahlungsklage-modefuchs.zip) |
 | Einzel-PDF-ZIP (jede Unterlage als eigene PDF) | ZIP | [testakte-inkasso-zahlungsklage-modefuchs-einzelpdfs.zip](https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/docs/downloads/modefuchs/testakte-inkasso-zahlungsklage-modefuchs-einzelpdfs.zip) |
 
-Die ZIP-Links führen zu den veröffentlichten Aktenfassungen. Die Gesamt-PDF steht für die Nachbesprechung getrennt bereit.
+Das Arbeits-ZIP mit Eingangspost enthält auch das spätere Kontenblatt. Die separate Gesamt-PDF zeigt den Aktenstand vor diesem Nachtrag.
 
-English: Start with `Grundakte` in the original-format ZIP. Match the invoice for 698 euros to the reminders, assignment, payment records and forwarding emails. The pleadings and editable account are outside that folder. Choose the combined PDF for reading; it is deliberately excluded from the original-format ZIP. Choose the individual-PDF ZIP to review each document separately.
+Start with the `Grundakte` folder in the original-format ZIP. Use the handover sheet, assignment and first collection letter to establish what the retailer transferred. Trace the EUR 698 payment through the bank records and reconciliation. The editable statement of claim, defence and claim ledger are outside this folder. Choose the combined PDF for reading; it is deliberately excluded from the original-format ZIP. Choose the individual-PDF ZIP to review each document separately.
 
 <!-- END gesamt-pdf-section (autogen) -->
 
@@ -34,15 +34,28 @@ English: Start with `Grundakte` in the original-format ZIP. Match the invoice fo
 
 ## 1.2. Fall und Bearbeitung
 
-Arbeitsakte für das Plugin `forderungsmanagement-klagewerkstatt`, insbesondere für `aktenordner-erstlekture` und `inkasso-zahlungsklage-ersteller`.
+Gottlieb von Altenhausen kauft bei der ModeFuchs GmbH einen Mantel und eine Tasche für zusammen 698,00 Euro. Nach mehreren Mahnungen erklärt ModeFuchs die Abtretung an die InkassoZentrale GmbH. Als der Kunde eine Überweisung meldet, führen Händler und Inkassounternehmen jeweils ein eigenes Konto. Wer konnte zu welchem Zeitpunkt welchen Betrag verlangen?
 
-Dieselbe Akte ist zusätzlich dem Plugin `bea-versand` mit dem Skill `bea-anlagen-versand` zugeordnet. Für die technische Anlagenaufbereitung dient `30_Klage_Arbeitsfassung_20250725.docx` als Hauptdokument. Die Zuordnung verwendet den gemeinsamen Fallbestand und erzeugt keine gesonderte Nebenfallakte.
+Den Wechsel der Beteiligten können Sie an drei Schriftstücken verfolgen. Unter Nr. 09 erklärt ModeFuchs als bisherige Gläubigerin die Abtretung an die InkassoZentrale. Unter Nr. 10 schreibt die InkassoZentrale in eigenem Namen an den Kunden. Unter Nr. 20 antwortet die Kanzlei Brezelmann & Collegen für Herrn von Altenhausen.
 
-ModeFuchs GmbH verkauft Ware für 698,00 EUR an Gottlieb von Altenhausen. Die Unterlagen umfassen Bestellung, Lieferung, Rechnung, elektronische und postalische Mahnungen, Abtretung an die InkassoZentrale GmbH sowie das anschließende Verfahren. Kontoauszüge, Zahlungsbestätigungen, Buchungsunterlagen und Korrespondenz ergänzen den Verfahrensbestand. Weitere Themen sind Nebenforderungen, ein Anschriftenwechsel und der Zugang von Rechnungen und Mahnungen.
+> Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
+>
+> This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
 
-ModeFuchs, die InkassoZentrale, die Kanzlei Brezelmann & Collegen und die Musterbank treten mit eigenem Briefpapier auf. An den Geschäftszeichen lassen sich die Bestellung, die Inkassoakte und das Anwaltsmandat auch dann zuordnen, wenn ein Schreiben als Scan oder E-Mail-Anhang eingeht. Die bearbeitbare Klageschrift gibt den Vortrag der Klägerin wieder. Prüfen Sie ihn gegen die Belege, insbesondere gegen den Kontoauszug und die spätere Zahlungsbestätigung.
+[Abtretungserklärung](originale/09_Abtretungserklaerung_08-06-2025.pdf) · [Erstes Inkassoschreiben](originale/10_Inkassoschreiben_10-06-2025.pdf) · [Antwort der Kanzlei](originale/20_Anwaltsschreiben_RA_Brezelmann_an_InkassoZentrale_30-06-2025.pdf)
 
-Im [Ordner mit den Schriftstücken](originale/) finden Sie die Rechnung von ModeFuchs unter Nr. 04, die erste Zahlungsaufforderung der InkassoZentrale unter Nr. 10 und das Antwortschreiben der Kanzlei Brezelmann unter Nr. 20.
+**Erster Durchgang mit der Grundakte.** Stellen Sie für den 8. Juni 2025 den Kaufpreis, die bereits angesetzten Nebenforderungen und den Umfang der Abtretung zusammen. Prüfen Sie, wer die Abtretungserklärung unterschreibt, an wen sie gerichtet ist und welche Nebenforderungen ihr Wortlaut erfasst. Welche Unterlage belegt eine Mitteilung an den Kunden? Vergleichen Sie den Kontoauszug des Kunden mit der Bestätigung des Händlers und der Buchungsabstimmung der InkassoZentrale. Halten Sie fest, was der Kunde bei seiner Überweisung über die Abtretung wusste und welche Wirkung seine Zahlung an den Händler danach haben kann.
+
+**Zweiter Durchgang mit dem Prozessmaterial.** Wählen Sie je nach Mandat einen der beiden Word-Entwürfe. Ziehen Sie den Mahnantrag vom 5. Juli und den Widerspruch vom 18. Juli hinzu. Prüfen Sie die Zuständigkeit für das Mahnverfahren und für das streitige Verfahren getrennt.
+
+| Für wen arbeiten Sie? | Bearbeitbarer Schriftsatz | Arbeitsauftrag |
+| --- | --- | --- |
+| InkassoZentrale GmbH als Klägerin | [Klage vom 25. Juli in Word](30_Klage_Arbeitsfassung_20250725.docx) | Gleichen Sie die Anträge mit dem Kontostand ab. Prüfen Sie für jeden Zinszeitraum den angesetzten Basiszinssatz. Ordnen Sie den Tatsachenvortrag den Belegen K1 bis K12 zu. |
+| Gottlieb von Altenhausen als Beklagter | [Klageerwiderung vom 15. August in Word](32_Klageerwiderung_Arbeitsfassung_20250815.docx) | Vergleichen Sie den Umfang des Widerspruchs mit den Klageanträgen. Prüfen Sie Zahlungsempfänger, Zugang der Mahnungen und Gebührenansatz. Ordnen Sie die Beweismittel dem jeweiligen Einwand zu. |
+
+Bei der Anlagenkontrolle lässt sich B1 dem Kontoauszug der Musterbank Nürnberg zuordnen. Die für B2 bezeichnete Bestätigung des Nachsendeauftrags steht als Anlage aus. Für eine Rückfrage an den Mandanten ist entscheidend, welche seiner Angaben zur früheren Anschrift sich bereits aus der Akte belegen lassen.
+
+Für die Anlagenaufbereitung im Plugin beA-Versand wählen Sie den Schriftsatz der vertretenen Partei als Hauptdokument. Folgen Sie dessen Beweisangeboten und prüfen Sie jede Anlage anhand von Datum, Aussteller und Inhalt. [Forderungsmanagement – Klagewerkstatt](../../forderungsmanagement-klagewerkstatt/README.md) · [beA-Anlagenversand](../../bea-versand/skills/bea-anlagen-versand/SKILL.md)
 
 <!-- decimal-anchor --> <a id="unterlagenbestand"></a>
 
@@ -58,8 +71,10 @@ Im [Ordner mit den Schriftstücken](originale/) finden Sie die Rechnung von Mode
 | Native E-Mails | Elf EML mit vollständigen Nachrichtenköpfen und eingebetteten Anhängen; Einzelübersicht unten. |
 | `Bildschirmfoto_2025-06-27_1817.png` | Aufnahme der Postfach- und Filtereinstellungen vom 27.06.2025. |
 | `Bildschirmfoto_Postausgang_20250701.png` | Aufnahme der Ausgangsliste bei ModeFuchs vom 01.07.2025. |
-| `30_Klage_Arbeitsfassung_20250725.docx` | Bearbeitbare Klagearbeitsfassung mit Anlagen K1 bis K12, entsprechend `originale/23_Klageschrift_InkassoZentrale_25-07-2025.pdf`. |
-| `31_Forderungskonto_Arbeitsstand_20250705.xlsx` | Native Excel-Arbeitsmappe mit Vorbestand und Gutschrift; keine Zinsneuberechnung. |
+| [Übergabeblatt vom 8. Juni](28_Uebergabeblatt_Forderungsaufstellung_20250608.docx) | Sabine Wienecke, Buchhaltung ModeFuchs. Interne Aufstellung des Kaufpreises und der bei Übergabe erfassten Nebenforderungen. Im Originalformat-ZIP unter `Grundakte`. |
+| [Buchungsabstimmung vom 2. Juli](29_Buchungsabstimmung_Direktzahlung_20250702.docx) | Denise Radtke, InkassoZentrale. Die Zuordnung der Direktzahlung und ihrer Weiterleitung zum selben Vorgang. Im Originalformat-ZIP unter `Grundakte`. |
+| Klage und Klageerwiderung | Die Word-Entwürfe entsprechen den Aktenstücken Nr. 23 und 24. Beide liegen auf der obersten Ebene des Originalformat-ZIPs. |
+| [Forderungskonto vom 5. Juli](31_Forderungskonto_Arbeitsstand_20250705.xlsx) | Excel-Arbeitsmappe zum Abgleich der übernommenen Forderung mit den verbuchten Beträgen. |
 
 Die drei Scans bilden dieselben Schriftstücke ab wie die jeweils genannten PDFs. Wer die Gestaltung mit der zugrunde liegenden fiktiven Schulungsakte vergleichen möchte, findet deren 28 unveränderte [Quellbelege im Repository](../../scripts/fixtures/modefuchs/quellbelege/).
 

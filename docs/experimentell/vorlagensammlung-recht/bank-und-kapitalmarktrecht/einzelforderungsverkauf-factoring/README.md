@@ -87,9 +87,9 @@ Die Vorlage arbeitet mit einem abgestuften Fristengerüst, das vor Unterzeichnun
 - Rechtsprechungsanker (nur Suchanker, vor Mandatsverwendung live verifizieren): „BGH Globalzession verlängerter Eigentumsvorbehalt Vertragsbruchtheorie" für die Kollision der Abtretung mit Lieferantensicherheiten; die Vorlage löst die Kollision vertraglich über Offenlegung, Lieferantenerklärung und Veritätsgarantie (Abschnitte 6.1.2 und 10).
 - Datenschutz und Bankpraxis: Die Übergabe von Drittschuldnerdaten stützt sich regelmäßig auf Art. 6 Abs. 1 Unterabsatz 1 Buchstabe f DSGVO; bei natürlichen Personen als Drittschuldnern sind die Informationspflichten nach Art. 14 DSGVO zu bedienen. Laufen Drittschuldnerzahlungen zunächst über ein Konto der Verkäuferin, kann ein Pfandrecht der kontoführenden Bank aus deren Allgemeinen Geschäftsbedingungen an den Gutschriften mit dem Weiterleitungsanspruch kollidieren — deshalb sieht Abschnitt 10.4 der Vorlage den direkten Zahlweg auf das Konto der Käuferin vor.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Ein Einzelforderungsverkauf ist kein Freibrief für laufendes Factoring. Wiederholte, rahmenmäßige Forderungsankäufe können aufsichtsrechtlich erlaubnispflichtig sein.
 - Rechtsprechung, Behördenpraxis und Registerdaten werden nicht aus Modellwissen übernommen, sondern vor Mandatsverwendung anhand amtlicher oder primärer Quellen geprüft.

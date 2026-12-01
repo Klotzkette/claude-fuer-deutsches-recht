@@ -80,7 +80,7 @@ Im Ordner `schriftverkehr-und-klage` stehen drei E-Mails, zwei Briefe als PDF un
 
 Der Klageentwurf dient der Überarbeitung und Gegenprüfung. Für die Fallprüfung gelten Auftrag und Vertretungsumfang aus der Mandatsanfrage. Ein Entwurf aus Sicht der Gegenseite ist keine Übernahme ihres Mandats. Kein Schreiben und keine Klage wurden tatsächlich versandt oder eingereicht. Die Anlagen K1 ff. bezeichnen die konkreten, bereits vorhandenen Belege; dieselbe Datei wird dadurch kein zweiter Beweis oder weiterer Schaden.
 
-Neuer Schriftverkehr aus Sicht der Anspruchstellerin. Die Stadt wird von Clara Klee vertreten; Klägervertreterin ist ausschließlich Leona Ehlers. Klageentwurf vom 05.10.2026, nicht eingereicht. Die neue Stadtbestätigung konkretisiert die öffentlich-rechtliche Benutzung des Bürgerhauses. Vorläufiger Streitwert 2.842,50 EUR; Schmerzensgeld unbeziffert mit 2.500 EUR Orientierung, materielle Positionen 342,50 EUR. Das Word-Dokument enthält ein vollständiges Anlagenverzeichnis.
+Der Schriftwechsel zeigt die Sicht der Anspruchstellerin. Leona Ehlers vertritt die Anspruchstellerin, Clara Klee die Stadt. Klageentwurf vom 05.10.2026, nicht eingereicht. Die Bestätigung der Stadt konkretisiert die öffentlich-rechtliche Benutzung des Bürgerhauses. Vorläufiger Streitwert 2.842,50 EUR; Schmerzensgeld unbeziffert mit 2.500 EUR Orientierung, materielle Positionen 342,50 EUR. Das Word-Dokument enthält ein vollständiges Anlagenverzeichnis.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

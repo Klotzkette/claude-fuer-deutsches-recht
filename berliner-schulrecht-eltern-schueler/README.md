@@ -127,7 +127,7 @@ Dieses Plugin bearbeitet Berliner Kita- und Schulfragen aus Eltern-, Kinder- und
 
 ## 1.10. Quellen und Arbeitsgrenzen
 
-Die [Primärquellen und Entscheidungsanker](references/quellen-und-rechtsprechung.md) dokumentieren Abruf, tatsächlich gelesene Passagen und Grenzen. Die Recherche begann am 01.10.2026 und wurde am 02.10.2026 fortgeführt. Drei konkrete OVG-Entscheidungen aus 2026 betreffen Aufnahme, Noten und Gemeinschaftsschule; historische Quellen bleiben als solche gekennzeichnet. Amtliche Normpassagen, Fassungsmetadaten und bloße Quellenwege werden unterschieden. Die vollständige Kenntnis jeder Verordnung wird nicht behauptet.
+Die [Primärquellen und Entscheidungsanker](references/quellen-und-rechtsprechung.md) dokumentieren Abruf, tatsächlich gelesene Passagen und Grenzen. Der ausgewiesene Quellenstand ist der 02.10.2026. Drei konkrete OVG-Entscheidungen aus 2026 betreffen Aufnahme, Noten und Gemeinschaftsschule; historische Quellen bleiben als solche gekennzeichnet. Amtliche Normpassagen, Fassungsmetadaten und bloße Quellenwege werden unterschieden. Die vollständige Kenntnis jeder Verordnung wird nicht behauptet.
 
 Besondere Aktualitätsfragen sind die gymnasiale Eignungssumme, die abgeschaffte Probejahrregel nach Kohorte, § 13b Sek I-VO zum Praxislernen, § 64e SchulG zur schulischen KI-Verarbeitung und der Grundschulganztag ab der Erstklässlerkohorte 2026/2027. Jeder konkrete Vorgang benötigt die passende zeitliche Fassung. Der [Quellenbericht](../quality/source-audits/berlin-bildungsrecht-2026-10-01/schulrecht.md) und das [Prüfprofil](../quality/evals/berliner-schulrecht-eltern-schueler.json) enthalten eine redaktionelle Deskprüfung und definierte Prüfszenarien; sie behaupten keine neuen bestandenen Modelltests.
 

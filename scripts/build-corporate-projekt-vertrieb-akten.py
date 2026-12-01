@@ -1401,11 +1401,11 @@ def readme(folder, title, summary):
 
 ## 1 Vorgang
 
-{summary} Bearbeitungsstand: 22. September 2026. Zugeordnetes Plugin: `corporate-contract-law`. Veröffentlichung mit Version 445.1.0.
+{summary} Bearbeitungsstand: 22. September 2026. Zugeordnetes Plugin: `corporate-contract-law`.
 
 ## 2 Downloads
 
-Die drei Downloadfassungen werden im zentralen Release erstellt. Das Originalformat-Archiv enthält die nativen Quellen; das Einzel-PDF-Archiv enthält jede Unterlage separat. Die Links auf Release-Archive sind erst nach Veröffentlichung dieser Akte verfügbar.
+Das Akten-ZIP enthält die bearbeitbaren Quelldateien. Für die Durchsicht stehen ein Gesamt-PDF und ein ZIP mit den einzelnen PDF-Dokumenten bereit.
 
 > {NOTICE[0]}
 >

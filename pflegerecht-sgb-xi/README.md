@@ -72,7 +72,7 @@ Jede Akte ist getrennt als lesbares Gesamt-PDF, ZIP mit Originaldateien und ZIP 
 [Alle Testakten und Fachzuordnungen](../testakten/README.md)
 <!-- END direkt-loslegen (autogen) -->
 
-Pflegegrad prüfen, die Versorgung finanzieren und den nächsten Antrag oder Rechtsbehelf ausarbeiten. Dieses eigenständige Paket konzentriert sich auf Pflegeversicherung nach dem SGB XI. Vorhandene Pflegeinhalte anderer Plugins bleiben unverändert dort verfügbar.
+Pflegegrad prüfen, die Versorgung finanzieren und den nächsten Antrag oder Rechtsbehelf ausarbeiten. Dieses eigenständige Paket konzentriert sich auf Pflegeversicherung nach dem SGB XI.
 
 ### Fünf Arbeitsakten mit Grundakte
 

@@ -3,6 +3,7 @@
 
 from email import policy
 from email.message import EmailMessage
+from email.utils import parseaddr
 from html import escape
 from io import BytesIO
 from pathlib import Path
@@ -15,6 +16,7 @@ from pypdf import PdfReader
 from reportlab.pdfgen.canvas import Canvas
 
 from modefuchs_belege import build_originals
+from modefuchs_grundbelege import build_intake_documents
 
 from modefuchs_briefpapier import draw_signet
 
@@ -23,14 +25,28 @@ CASE = ROOT / 'testakten/inkasso-zahlungsklage-modefuchs'
 SOURCE = ROOT / 'scripts/fixtures/modefuchs/korrespondenz.json'
 
 
-def message_body(row, records):
+def own_message_body(row):
     body = row['body']
+    if number := row.get('printout'):
+        collection = 'verfahren' if number == '18' else 'handel'
+        source = SOURCE.with_name(f'belegtexte-{collection}.json')
+        sections = json.loads(source.read_text(encoding='utf-8'))[number]
+        paragraphs = body.rstrip('\n').split('\n\n')
+        signoff = next(i for i, paragraph in enumerate(paragraphs)
+                       if paragraph.startswith(('Mit verbindlichen Grüßen', 'Vielen Dank für Ihre Unterstützung')))
+        paragraphs[signoff:signoff] = ['\n'.join(section) for section in sections]
+        body = '\n\n'.join(paragraphs) + '\n'
+    return body
+
+
+def message_body(row, records):
+    body = own_message_body(row)
     if row.get('quote_message'):
         original = next(item for item in records if item['id'] == row['quote_message'])
         body += ('\n-----Ursprüngliche Nachricht-----\n'
                  f"Von: {original['from']}\nAn: {original['to']}\n"
                  f"Datum: {original['date']}\nBetreff: {original['subject']}\n\n"
-                 + original['body'])
+                 + own_message_body(original))
     return body
 
 
@@ -48,6 +64,8 @@ def shop_signet_png():
 
 def add_shop_mail_html(message, row, body, signet):
     # Der Shopmailer verschickt dieselbe Nachricht als Klartext und als Geschäfts-E-Mail.
+    if parseaddr(row['from'])[1].rpartition('@')[2].lower() != 'modefuchs.de':
+        raise ValueError(f"Fremder Absender im ModeFuchs-Shopmailer: {row['from']}")
     paragraphs = ''.join('<p>' + escape(part).replace('\n', '<br>') + '</p>'
                          for part in body.strip().split('\n\n'))
     mark_id = 'signet.' + row['id'].strip('<>')
@@ -97,6 +115,7 @@ def build_scans():
 
 def build():
     build_originals()
+    build_intake_documents(CASE)
     build_scans()
     records = json.loads(SOURCE.read_text(encoding='utf-8'))
     signet = shop_signet_png()

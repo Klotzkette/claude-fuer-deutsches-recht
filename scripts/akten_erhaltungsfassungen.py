@@ -7,8 +7,29 @@ import json
 import lzma
 from pathlib import Path
 
+import modefuchs_erhaltungsfassungen as modefuchs
+
 NACHWEIS = Path("quality/plugin-consolidation/2026-11-27")
 REGISTER_SHA256 = "c7dcc400b00a14849883f65b26515f5b3dafd40568d65049fb0671145ef9b910"
+NEURALIS = Path("scripts/data/neuralis-readme-vorfassungen.json")
+NEURALIS_SHA256 = "3f6bb5f3e4832012af6d3a26c71c6f44b492614adddaf321b3b9cc67f61ff6dd"
+# Die drei Verweise der Archivnachlieferung führen auf den bereits separat
+# belegten vierstufigen Stand zurück. Die vorher versiegelten Hashes gelten fort.
+NEURALIS_VERWEISE = {
+    "sozialversicherungspflicht-pruefer/README.md": (
+        "[Neuralis-Akte mit bearbeitbaren Verträgen]", "[Vierstufige Neuralis-Akte]",
+    ),
+    "testakten/README.md": (
+        "Die weiteren Unterlagen führen von den DRV-Bescheiden und Vertragsentwürfen über Klage und "
+        "Erwiderung bis zu den nachgereichten Urkunden aus dem Registerarchiv.",
+        "Vier Aktenstände führen vom Unternehmensalltag über den DRV-Bescheid und die Aprilentwürfe "
+        "für das Notariat zu Widerspruchsbescheid, Klageentwurf und Entwurf der Klageerwiderung.",
+    ),
+    "testakten/statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/README.md": (
+        "[Gestaltungsakte Neuralis mit Vertragsentwürfen und Registerunterlagen]",
+        "[vierstufige Gestaltungsakte Neuralis]",
+    ),
+}
 
 
 @lru_cache(maxsize=4)
@@ -18,7 +39,7 @@ def _lesen(pfad, groesse, mtime, ctime, erwartet):
         raise ValueError(f"Akten-Erhaltungsnachweis beschädigt: {pfad.name}")
     if pfad.suffix == ".xz":
         return lzma.decompress(data)
-    return json.loads(gzip.decompress(data))
+    return json.loads(gzip.decompress(data) if pfad.suffix == ".gz" else data)
 
 
 def geprueft(pfad, digest):
@@ -33,7 +54,56 @@ def register(root):
     return geprueft(ort / "bestand.json.gz", REGISTER_SHA256)
 
 
+def rueckweg(name, data, abschnitte):
+    teile = []
+    pos = 0
+    for start, ende, vormals in abschnitte:
+        if not pos <= start <= ende <= len(data):
+            raise ValueError(f"{name}: beschädigte Position im Nachweis")
+        teile.extend([data[pos:start], vormals.encode("utf-8")])
+        pos = ende
+    return b"".join([*teile, data[pos:]])
+
+
+def vor_neuralis(root, name, data):
+    """Rekonstruiert für die Bestandsprüfungen genau die drei belegten README-Vorfassungen."""
+    if name not in NEURALIS_VERWEISE or not (root / NEURALIS).is_file():
+        return data
+    neu, alt = (text.encode("utf-8") for text in NEURALIS_VERWEISE[name])
+    if data.count(neu) != 1:
+        raise ValueError(f"{name}: Verweis auf die Neuralis-Archivnachlieferung fehlt oder ist mehrdeutig")
+    data = data.replace(neu, alt, 1)
+    beleg = geprueft(root / NEURALIS, NEURALIS_SHA256)[name]
+    if name == "testakten/README.md":
+        # Der gemeinsame Katalog kann gleichzeitig Änderungen anderer Fälle enthalten.
+        # Nur die zwei belegten Fallzeilen zurückführen; alles Übrige prüft die Vorstufe.
+        zeilen = data.splitlines(keepends=True)
+        for kennung, zeile in beleg["fallzeilen"].items():
+            anfang = (kennung + " | ").encode()
+            treffer = [i for i, text in enumerate(zeilen) if text.startswith(anfang)]
+            if len(treffer) != 1 or sha256(zeilen[treffer[0]]).hexdigest() != zeile["nachher"]:
+                raise ValueError(f"{name}: Neuralis-Fallzeile fehlt oder weicht ab: {kennung}")
+            zeilen[treffer[0]] = zeile["vorher"].encode()
+        alt = b"".join(zeilen)
+        if sha256(data).hexdigest() == beleg["nachher"] and sha256(alt).hexdigest() != beleg["vorher"]:
+            raise ValueError(f"{name}: Neuralis-Indexstand nicht bytegleich erhalten")
+        return alt
+    if sha256(data).hexdigest() != beleg["nachher"]:
+        raise ValueError(f"{name}: Fassung weicht vom Neuralis-Nachweis ab")
+    alt = rueckweg(name, data, beleg["rueckweg"])
+    if sha256(alt).hexdigest() != beleg["vorher"]:
+        raise ValueError(f"{name}: Neuralis-Vorfassung nicht bytegleich erhalten")
+    return alt
+
+
+def modefuchs_belegt(root, name):
+    return modefuchs.eintrag(root, name, geprueft) is not None
+
+
 def vorher(root, name, data):
+    if name.startswith("testakten/"):
+        data = vor_neuralis(root, name, data)
+    data = modefuchs.vorher(root, name, data, geprueft)
     nachweis = register(root)
     zeile = nachweis.get("dateien", {}).get(name, {})
     for stufe in ("fallausgabe", "basis"):
@@ -43,14 +113,7 @@ def vorher(root, name, data):
         if sha256(data).hexdigest() != beleg["nachher"]:
             raise ValueError(f"{name}: Fassung von der freigegebenen Akte abweichend ({stufe})")
         if "rueckweg" in beleg:
-            teile = []
-            pos = 0
-            for start, ende, vormals in beleg["rueckweg"]:
-                if not pos <= start <= ende <= len(data):
-                    raise ValueError(f"{name}: beschädigte Position im Nachweis")
-                teile.extend([data[pos:start], vormals.encode("utf-8")])
-                pos = ende
-            data = b"".join([*teile, data[pos:]])
+            data = rueckweg(name, data, beleg["rueckweg"])
         elif "archivpfad" in beleg:
             pfad = (root / beleg["archivpfad"]).resolve()
             if not pfad.is_relative_to(root.resolve()):

@@ -85,7 +85,7 @@ Das Plugin prüft Shoptexte, Bestellabläufe und konkrete Kunden- oder Wettbewer
 
 ## Quellenanker
 
-Gezielte Nachprüfung vom 16.10.2026: [Paragraf 356a BGB](https://www.gesetze-im-internet.de/bgb/__356a.html) regelt die elektronische Widerrufsfunktion für über eine Online-Benutzeroberfläche geschlossene Fernabsatzverträge. Geprüft wurden Verfügbarkeit während der Widerrufsfrist, Bestätigungsschritt und unverzügliche Eingangsbestätigung auf einem dauerhaften Datenträger. Die Funktion ist vom Kündigungsbutton zu unterscheiden. Ob ein konkreter Vertrag ein Widerrufsrecht eröffnet und welche zeitliche Übergangsregel greift, ist damit nicht mitgeprüft.
+Elektronischer Widerruf (Quellenstand 16.10.2026): [Paragraf 356a BGB](https://www.gesetze-im-internet.de/bgb/__356a.html) regelt die elektronische Widerrufsfunktion für über eine Online-Benutzeroberfläche geschlossene Fernabsatzverträge. Die Prüfung erfasst Verfügbarkeit während der Widerrufsfrist, Bestätigungsschritt und unverzügliche Eingangsbestätigung auf einem dauerhaften Datenträger. Die Funktion ist vom Kündigungsbutton zu unterscheiden. Ob ein konkreter Vertrag ein Widerrufsrecht eröffnet und welche zeitliche Übergangsregel greift, ist gesondert zu prüfen.
 - Amtliche Gesetzestexte: gesetze-im-internet.de.
 - EU-Recht: EUR-Lex und amtliche Kommissionsseiten.
 - Behördenpraxis: zuständige Bundes-/Landesbehörden, Bundesnetzagentur, BaFin, BfArM, G-BA, BKartA oder Länderstellen je nach Thema.

@@ -1,0 +1,28 @@
+name: Fridolin Karg und das fehlende Messgerät in Bonn
+plugin: arbeitsrecht-kuendigungsschutzklagewerkstatt
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/arbeitsrecht-verdachtskuendigung-bonn_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 12_Telefonnotiz_Karg.txt
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 10_Mail_Werkstattbeleg.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 10_Mail_Werkstattbeleg.eml
+  contains: Abholschein zu unserem heutigen Gespräch
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Vorder- und Rückseite des Abholscheins“ die entscheidenden Tatsachen mit Fundstellen
+    belegen und offene Punkte benennen.

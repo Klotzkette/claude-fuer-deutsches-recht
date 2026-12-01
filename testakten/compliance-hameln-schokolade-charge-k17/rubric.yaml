@@ -1,0 +1,28 @@
+name: Die Tafel aus Charge K17
+plugin: compliance-abteilung-grosskonzern
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/compliance-hameln-schokolade-charge-k17_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: Grundakte/03_Haendler_erste_Reklamation.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: Grundakte/10_QS_Eskalation_und_Kundenhinweis.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: Grundakte/03_Haendler_erste_Reklamation.eml
+  contains: Herbstaktion Bruchkakao 64 / Reklamation Markt 014
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Originalverschlossene Tafel liegt an der Information“ die entscheidenden Tatsachen
+    mit Fundstellen belegen und offene Punkte benennen.

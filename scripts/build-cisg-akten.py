@@ -246,7 +246,7 @@ Beide ZIPs sind flach und enthalten eine UTF-8-README.txt mit dem zweisprachigen
 | --- | --- | ---: |
 {rows}
 
-Downloadstand für Pluginversion 1.0.0 und Release-Tag `{TAG}`. [Weitere CISG-Akten](../../un-kaufrecht-cisg/testakte/README.md).
+[Weitere CISG-Akten](../../un-kaufrecht-cisg/testakte/README.md).
 """
         (directory / "README.md").write_text(readme, encoding="utf-8")
         report.append({"slug": slug, "documents": 16, "pages": len(writer.pages), "files": documents})
@@ -258,7 +258,7 @@ Downloadstand für Pluginversion 1.0.0 und Release-Tag `{TAG}`. [Weitere CISG-Ak
 
 Drei internationale Warenkäufe für die anwaltliche Arbeit mit dem UN-Kaufrecht. Die Akten lassen sich als Gesamt-PDF lesen oder als einzelne Originaldateien bearbeiten. Jede Akte enthält 16 selbstständige Unterlagen, einschließlich mehrseitiger Verträge, echter E-Mail-Anhänge und betrieblicher Aufzeichnungen. Keine Lösung, keine Aufgabenmatrix und keine anwaltliche oder gerichtliche Ergebnisvorgabe.
 
-Aktenstand 18.10.2026. Downloadstand für Pluginversion 1.0.0; sämtliche Release-Downloads verwenden `{TAG}`. Lokale Release-Dateien liegen in `downloads/`. Die Veröffentlichung dieses Tags ist nicht Bestandteil des Aktenbuilds.
+Aktenstand 18.10.2026. Bearbeitbare Unterlagen und Lesefassungen finden Sie in der Downloadtabelle.
 
 <!-- reserved-example-contacts -->
 

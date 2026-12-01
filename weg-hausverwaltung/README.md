@@ -93,9 +93,9 @@ Jede Akte ist getrennt als lesbares Gesamt-PDF, ZIP mit Originaldateien und ZIP 
 
 ## 1.6. Abrechnungen und Alltagsfälle vollständig bearbeiten
 
-Die bestehende WEG-Werkstatt führt die Belegkette bis zum fertigen Ergebnis: Lieferantenrechnung, Leistungsnachweis, Bankbewegung, Verteilungsschlüssel, Einzelabrechnung, Beschluss und Antwort an den Eigentümer. Für vermietete Einheiten folgt eine eigene Prüfung der mietrechtlichen Umlage. Rücklagen, Verwaltungsvergütung, Reparaturen und Hausgeld werden nicht unverändert an Mieter weitergereicht.
+Die WEG-Werkstatt führt die Belegkette bis zum fertigen Ergebnis: Lieferantenrechnung, Leistungsnachweis, Bankbewegung, Verteilungsschlüssel, Einzelabrechnung, Beschluss und Antwort an den Eigentümer. Für vermietete Einheiten folgt eine eigene Prüfung der mietrechtlichen Umlage. Rücklagen, Verwaltungsvergütung, Reparaturen und Hausgeld werden nicht unverändert an Mieter weitergereicht.
 
-Die 93 vorhandenen Skills bleiben erhalten. Aktualisierte Fachrouten behandeln insbesondere Sollvorschüsse und Istzahlungen, Belegeinsicht, gemischte Hausmeisterkosten, notwendige Sicherungsmaßnahmen, Versicherungen und Bettwanzen. Der neue Hauptproblem-Prompt bündelt die Bearbeitung eines Abrechnungsvorgangs; Werkstatt und Mini führen auch durch die weiteren Verwaltungsaufgaben.
+Die Fachmodule behandeln Sollvorschüsse und Istzahlungen, Belegeinsicht, gemischte Hausmeisterkosten, notwendige Sicherungsmaßnahmen, Versicherungen und Bettwanzen. Der Hauptproblem-Prompt bündelt die Bearbeitung eines Abrechnungsvorgangs; Werkstatt und Mini führen auch durch die weiteren Verwaltungsaufgaben.
 
 | Arbeitsform | Passender Einstieg |
 | --- | --- |
@@ -116,13 +116,13 @@ Alle drei Prompts stehen zusätzlich als unveränderte UTF-8-Textdateien bereit.
 - [Kastanienhof](../testakten/weg-kastanienhof-kellerdiebstahl/README.md): Kellerdiebstahl, beschädigte Schließanlage, getrennte Versicherungsfragen und ein Kameraangebot.
 - [Sonnenwinkel](../testakten/weg-sonnenwinkel-bettwanzen/README.md): Befund, Behandlung, Nachkontrolle, Terminprobleme und streitige Kostenzuordnung ohne vorschnelle Verursacherbehauptung.
 
-Die bisherige große Akte Hohenzollernhof und die bereits zugeordneten Fälle bleiben verfügbar. Die neuen Arbeitsunterlagen enthalten keine Musterlösung; Nachweise, Entwürfe und Aussagen der Beteiligten sind selbst auszuwerten.
+In der Akte Hohenzollernhof und den zugeordneten Fällen werten Sie die Nachweise, Entwürfe und Aussagen der Beteiligten selbst aus.
 
 <!-- decimal-anchor --> <a id="quellenstand-und-überprüfte-grenzen"></a>
 
 ## 1.8. Quellenstand und überprüfte Grenzen
 
-Rechtsstand der Überarbeitung: 2. Oktober 2026. Die [WEG-Referenz](./references/rechtsstand-oktober-2026.md) ordnet amtlich geprüfte Entscheidungen nach ihrer konkreten Aussage und Reichweite ein. Aktuelle Anker betreffen unter anderem Handwerkerangebote, Kostenschlüssel und Schäden am Sondereigentum. Die Werkstatt unterscheidet die jeweils einschlägige Normfassung von erst später eintretenden Kostenfolgen.
+Rechtsstand: 2. Oktober 2026. Die [WEG-Referenz](./references/rechtsstand-oktober-2026.md) ordnet amtlich geprüfte Entscheidungen nach ihrer konkreten Aussage und Reichweite ein. Aktuelle Anker betreffen unter anderem Handwerkerangebote, Kostenschlüssel und Schäden am Sondereigentum. Die Werkstatt unterscheidet die jeweils einschlägige Normfassung von erst später eintretenden Kostenfolgen.
 
 [Prüfunterlagen](../quality/source-audits/weg-hausverwaltung-2026-10-02/) trennen Quellenlektüre, redaktionelle Gegenlese, technische Kontrollen und tatsächliche Anwendungsproben. Eine technische Prüfung ersetzt keine rechtliche Bewertung des späteren Einzelfalls. Historische Rechtsprechung wird mit WEMoG, DSGVO und der seit 2025 möglichen elektronischen Belegbereitstellung abgeglichen.
 

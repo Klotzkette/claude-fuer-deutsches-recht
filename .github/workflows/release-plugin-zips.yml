@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Release-Tag (z. B. v445.35.3). Ein neuer Tag entsteht erst nach bestandenen Paketprüfungen. Leer = nur bauen.'
+        description: 'Öffentlicher Hauptrelease-Tag (z. B. v500.00.0). Leer = nur bauen.'
         required: false
         default: ''
 
@@ -272,12 +272,16 @@ jobs:
               exit 1
             fi
             echo "Baue $plugin.zip"
+            separate_archives=()
+            if [[ "$plugin" == "fachanwalt-insolvenz-sanierungsrecht" ]]; then
+              mapfile -t separate_archives < <(python3 scripts/insolvenzpraxis_paket.py)
+            fi
             (cd "$source" && zip -rq "${GITHUB_WORKSPACE}/dist/${plugin}.zip" . \
               -x '*.DS_Store' '*__pycache__*' '*.pyc' 'CLAUDE.md' 'README.md' \
                  'testakte/*' 'testakten/*' \
                  '*-werkstatt.md' '*-schnellstart.md' '*-hauptproblem.md' \
                  '*-werkstatt.txt' '*-schnellstart.txt' '*-hauptproblem.txt' \
-                 '*-werkstatt.docx' '*-werkstatt.pdf')
+                 '*-werkstatt.docx' '*-werkstatt.pdf' "${separate_archives[@]}")
             python3 scripts/package_readme.py "dist/${plugin}.zip" "$source"
             ls -la "dist/${plugin}.zip"
           done < dist/plugin-map.tsv

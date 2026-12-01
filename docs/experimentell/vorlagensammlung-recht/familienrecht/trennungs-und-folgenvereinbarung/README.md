@@ -43,9 +43,9 @@ Ungeeignet bzw. abzugrenzen: Nicht geeignet, wenn vollstreckbare Titel benötigt
 - Die Sechs-Monats-Frist des § 1361b Abs. 4 BGB (endgültige Überlassungsvermutung nach Auszug) bei der Wohnungsregelung im Blick behalten.
 - Die Zusammenveranlagung ist letztmalig für das Kalenderjahr möglich, in dem die Ehegatten noch zeitweise zusammengelebt haben (§ 26 Abs. 1 EStG); der Lohnsteuerklassenwechsel wirkt ab dem auf die Trennung folgenden Jahressteuerzeitraum und verändert die Unterhaltsberechnungsgrundlagen.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Ein vollstreckbarer Titel erfordert eine notarielle Urkunde (§ 794 Abs. 1 Nr. 5 ZPO) oder einen gerichtlichen Vergleich.
 - Ein Verzicht auf künftigen Kindesunterhalt ist unwirksam (§ 1614 Abs. 1 BGB). Kindesunterhalt ist nicht abdingbar; die Eltern können nur die Modalitäten regeln.

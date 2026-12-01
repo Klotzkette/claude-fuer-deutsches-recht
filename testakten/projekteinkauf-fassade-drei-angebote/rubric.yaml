@@ -1,0 +1,28 @@
+name: Drei Fassadenangebote auf einer Leistungsbasis
+plugin: bauunternehmer-einkauf
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/projekteinkauf-fassade-drei-angebote_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 01_Anfrage_Fassade.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 02_Leistungsverzeichnis_R3.docx
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 01_Anfrage_Fassade.eml
+  contains: PE-01 · Leistungsanfrage Fassade R3
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Laibungen am Muster der Keramikfassade“ die entscheidenden Tatsachen mit Fundstellen
+    belegen und offene Punkte benennen.

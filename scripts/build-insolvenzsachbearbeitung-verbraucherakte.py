@@ -279,7 +279,6 @@ Die ZIPs sind flach und enthalten jeweils 36 Unterlagen sowie README.txt mit dem
 | --- | --- | ---: |
 {rows}
 
-Komponentenrelease `{TAG}`.
 """
         (directory/'README.md').write_text(readme)
         report={'slug':case['slug'],'documents':36,'pages':len(writer.pages),'formats':dict(counts),'font':font_label,'files':docs}

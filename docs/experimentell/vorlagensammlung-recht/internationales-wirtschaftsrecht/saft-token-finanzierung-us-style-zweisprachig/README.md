@@ -60,9 +60,9 @@ Diese Vorlage ersetzt keine anwaltliche, notarielle, steuerliche, aufsichtsrecht
 Apache-2.0 OR MIT.
 
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - | 7.3 Rechtsprechung, Behördenpraxis und Registerdaten werden nicht aus Modellwissen übernommen, sondern vor Mandatsverwendung anhand amtlicher oder primärer Quellen geprüft. | 7.3 Case law, official practice and register data are not adopted from model knowledge, but are checked against official or primary sources before use in the mandate. |
 

@@ -125,34 +125,11 @@ Verfügbarkeit, Dateizugriff, Quellenzugänge und der Export von DOCX, PDF oder 
 | **Skills (SKILL.md)** | 3179 im Quellbestand |
 | **Testakten** | 634 zentral / 711 gesamt |
 | **Fachanwaltsprofile** | 24 |
-| **Plugin-Version / Arbeitsstand** | `v445.35.3` als Basisversion des [Marketplace-Manifests](./.claude-plugin/marketplace.json). Die [Fachübersicht](./references/rechtsgebiete-uebersicht.md) nennt die jeweilige Version jedes Plugins. |
-
-<details>
-<summary>Sammelarchive und Prüfsummen vom 9. Oktober 2026</summary>
+| **Plugin-Version / Arbeitsstand** | `v500.0.0` als Basisversion des [Marketplace-Manifests](./.claude-plugin/marketplace.json). Die [Fachübersicht](./references/rechtsgebiete-uebersicht.md) nennt die jeweilige Version jedes Plugins. |
 
 ### Sammel-Downloads
 
-Das Sammelrelease `v445.35.3` vom 9. Oktober 2026 umfasst 297 Plugins. Im [Download-Index](./ASSET_INDEX.md) findest du das Paket für ein bestimmtes Plugin oder eine einzelne Akte. [Release-Zuordnung und Prüfsummen](./docs/release-routing.md)
-
-| Paket | Inhalt |
-| --- | --- |
-| [Plugin-Sammel-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v445.35.3/alle-plugins-megazip.zip) | Einzelne installierbare ZIPs des Sammelstands. Das Archiv zuerst entpacken und daraus das gewünschte Plugin auswählen. |
-| [Skill-Sammel-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v445.35.3/alle-skills-markdown.zip) | Skilltexte, Markdown-Referenzen und Plugin-READMEs. Eigenständige Werkstatt- und Mini-Prompts stehen in ihren Verzeichnissen als Einzeldateien. |
-| [Marketplace-Manifest des Sammelstands](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v445.35.3/marketplace.json) | Paketdefinition und relative Plugin-Pfade des Sammelstands. |
-| [SHA-256-Prüfsummen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v445.35.3/checksums-sha256.txt) | Prüfsummen der veröffentlichten Dateien. |
-
-> Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
->
-> This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
-
-| Paket | Inhalt |
-| --- | --- |
-| [Zentrale Akten in Originalformaten](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v445.35.3/alle-testakten.zip) | Originalformat-ZIPs des Sammelstands. |
-| [Zentrale Akten als Einzel-PDFs](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v445.35.3/alle-testakten-einzelpdfs.zip) | Einzel-PDF-ZIPs der zentralen Akten des Sammelstands. |
-| [Pluginlokale Akten in Originalformaten](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v445.35.3/alle-pluginlokalen-testakten.zip) · [als Einzel-PDFs](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v445.35.3/alle-pluginlokalen-testakten-einzelpdfs.zip) | Ergänzende Akten aus den Plugin-Ordnern des Sammelstands. |
-| [Komplettpaket des Sammelstands](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v445.35.3/alles-komplettpaket.zip) | Plugin-ZIPs, Skill-Markdown, Testakten, Marketplace-Manifest und Übersichten. |
-
-</details>
+Das [Plattformrelease v500.00.0](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/tag/v500.00.0) bezeichnet den gemeinsamen Stand des Marktplatzes. Für ein einzelnes Plugin oder eine Übungsakte führt der [Download-Index](./ASSET_INDEX.md) zum passenden Paket. Wie du eine Datei anhand der SHA-256-Prüfsumme ihres Releases prüfst, erklärt die [Anleitung zu den Downloads](./docs/release-routing.md).
 
 ## Berufsrecht, Datenschutz und technischer Einsatz
 
@@ -209,7 +186,7 @@ Plugins, focused skills and standalone prompts for working with German law. Use 
 - **Start with a prompt** if you want to work directly in a chat. Choose a [workshop prompt](./docs/werkstatt-und-schnellstart-coverage.md#werkstatt-prompts) for a detailed workflow or a [quick-start prompt](./docs/werkstatt-und-schnellstart-coverage.md#schnellstart-prompts) for a short entry point.
 - **Practise with a case file.** Open the [case index](./testakten/README.md) and choose one format. Use the combined PDF for reading, the individual-PDF ZIP to select documents, or the original-format ZIP for spreadsheets, emails and editable files. Where available, start with the `Grundakte` folder for the intake documents.
 
-The [download index](./ASSET_INDEX.md) identifies the release for each package. The aggregate archives cover the fixed collection dated 9 October 2026. File handling, source access and document export depend on your tools and workspace. Use fictitious material to test your setup and verify every substantive output before relying on it. The material is experimental and does not replace legal advice.
+The [download index](./ASSET_INDEX.md) identifies the release for each package. The [platform release and downloads section](#sammel-downloads) links to the marketplace snapshot on GitHub. File handling, source access and document export depend on your tools and workspace. Use fictitious material to test your setup and verify every substantive output before relying on it. The material is experimental and does not replace legal advice.
 
 <a id="was-ist-drin"></a>
 
@@ -359,7 +336,7 @@ Alphabetisch: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · 
 | [`fachanwalt-bank-kapitalmarktrecht`](./fachanwalt-bank-kapitalmarktrecht) | Plugin Fachanwalt für Bank- und Kapitalmarktrecht. KWG ZAG WpHG WpIG MiFID-II MAR MiCAR Verbraucherkredit Bürgschaft Aval Bankgarantie Vermögensanlage Beratungshaftung. Schnittstellen Plugin gesellschaftsrecht regulatorisches-recht. |
 | [`fachanwalt-bau-architektenrecht`](./fachanwalt-bau-architektenrecht) | Plugin Fachanwalt für Bau- und Architektenrecht. BGB Werkvertrag VOB-A VOB-B VOB-C HOAI Bauordnungsrecht. Bauvertrag Mängelhaftung Abnahme Vergaberecht. Schnittstellen Plugin fachanwalt-vergaberecht kanzlei-allgemein. |
 | [`fachanwalt-erbrecht`](./fachanwalt-erbrecht) | Plugin Fachanwalt für Erbrecht. BGB Erbrecht Paragrafen 1922 ff. Pflichtteil Testament Erbschein Erbauseinandersetzung Erbschaftsteuer EU-ErbVO. Schnittstellen Plugin steuerrecht-anwalt-und-berater kanzlei-allgemein. |
-| [`fachanwalt-familienrecht`](./fachanwalt-familienrecht) | Plugin Fachanwalt für Familienrecht. Orientierung Normen Mandate Fristen Literatur. Familiengericht FamFG Scheidung Sorge Umgang Unterhalt Zugewinn Ehevertrag eingetragene Lebenspartnerschaft. Ergänzend zum Plugin kanzlei-allgemein. |
+| [`fachanwalt-familienrecht`](./fachanwalt-familienrecht) | Bearbeiten Sie ein familienrechtliches Mandat von der ersten E-Mail bis zur Berechnung, zum Antrag oder zur Vertragsklausel. Für die Arbeit mit einer Gruppe stehen zwölf gestufte Fälle zur Verfügung. Jeder Fallprompt beginnt mit einem kurzen Sachverhalt. Er enthält einen Auftrag für den leeren Chat und den direkten GitHub-Download für die anschließende Arbeit mit Belegen. [Kursführer](KURS.md) · [Plugin für die Kursakten](../docs/downloads/familienrecht/fachanwalt-familienrecht.zip) · [Kurs-Werkstatt](fachanwalt-familienrecht-werkstatt.md) |
 | [`fachanwalt-gewerblicher-rechtsschutz`](./fachanwalt-gewerblicher-rechtsschutz) | Plugin Fachanwalt für gewerblichen Rechtsschutz nach FAO Paragraf 14k. MarkenG. DesignG. UWG. PatG GebrMG. UrhG-Bezüge. Markenanmeldung DPMA EUIPO. UWG-Abmahnung Paragrafen 8 ff. UWG. Designverletzung. Einstweilige Verfügung Verletzungsklage Lizenzanaloger Schadensersatz. |
 | [`fachanwalt-handels-gesellschaftsrecht`](./fachanwalt-handels-gesellschaftsrecht) | Plugin Fachanwalt für Handels- und Gesellschaftsrecht nach FAO Paragraf 14i. HGB. AktG. GmbHG. PartGG. UmwG. Geschäftsführerhaftung Paragrafen 43 GmbHG 93 AktG. Gesellschafterstreit Beschlussanfechtung. Handelsvertreterausgleich Paragraf 89b HGB. MoPeG GbR seit 2024. Schnittstellen kanzlei-allgemein. |
 | [`fachanwalt-insolvenz-sanierungsrecht`](./fachanwalt-insolvenz-sanierungsrecht) | Insolvenz- und Sanierungsmandate führen. Insolvenzgründe und Antragspflichten belegen, Gläubigeranträge vorbereiten, Verfahrenswege und Sanierungsinstrumente prüfen und den passenden Entwurf erstellen. |

@@ -73,7 +73,6 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 | `23_Klageeinreichung.eml` | Freigegebener Entwurf Klage Haderlein Anlagenkontrolle | 1 |
 | `24_Verteidigungsnotiz.docx` | Erste Einschätzung nach Erhalt des Klageentwurfs | 1 |
 
-Komponentenrelease `insolvenzanfechtung-v1.1.0`.
 
 <!-- BEGIN pruefmaterial-insolvenz -->
 ## Vorlagen und Vergleichsmaterial

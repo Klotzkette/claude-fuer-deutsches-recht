@@ -296,7 +296,6 @@ Die Aktenarchive enthalten jeweils 24 Unterlagen sowie README.txt mit dem zweisp
 | --- | --- | ---: |
 {rows}
 
-Komponentenrelease `{TAG}`.
 """
         (directory/'README.md').write_text(readme)
         sync_case_readme(directory)

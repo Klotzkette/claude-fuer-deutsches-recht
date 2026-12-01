@@ -32,6 +32,7 @@ from release_routing import PAKETPFLEGE_TAG, RELEASE_BASE, check_asset_limit, sc
 from release_rate_limits import require_download_budget
 from werkstatt_edition import preserved_in_release
 from skill_limits import MAX_ACTIVE_SKILLS_PER_PLUGIN
+from insolvenzpraxis_paket import PLUGIN as INSOLVENZPLUGIN, SEPARATE_ARCHIVE
 
 ROOT = Path(__file__).resolve().parents[1]
 SCOPE = ROOT / "scripts/data/skill-quality-release-scope.json"
@@ -289,7 +290,7 @@ def source_files(root: Path, directory: Path) -> dict[str, Path]:
     files = {}
     for path in sorted(directory.rglob("*")):
         name = path.relative_to(directory).as_posix()
-        if not package_path(name):
+        if not package_path(name) or (directory.name == INSOLVENZPLUGIN and name in SEPARATE_ARCHIVE):
             continue
         if path.is_symlink():
             raise ValueError(f"Symlink wird nicht paketiert: {path}")

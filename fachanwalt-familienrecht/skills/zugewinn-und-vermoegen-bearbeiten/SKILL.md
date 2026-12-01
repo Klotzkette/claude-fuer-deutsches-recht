@@ -3,40 +3,37 @@ name: zugewinn-und-vermoegen-bearbeiten
 description: "Für Familienrecht: Zugewinn und Vermögen: Anfangs-, Trennungs- und Endvermögensstichtag, privilegierten Erwerb, illoyale Minderungen, Unternehmens- und Digitalwerte sowie Belege positionsgenau ordnen. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach dem konkreten Auftrag eingesetzt."
 ---
 
-# Zugewinn und Vermögen
+# Vermögen, Erbschaft und Kryptowerte zuordnen
 
 ## 1. Zweck und Anwendungsfall
 
-Zugewinn und Vermögen: Anfangs-, Trennungs- und Endvermögensstichtag, privilegierten Erwerb, illoyale Minderungen, Unternehmens- und Digitalwerte sowie Belege positionsgenau ordnen.
-
-Bearbeite den konkreten Auftrag bis zum nutzbaren Arbeitsprodukt. Übernimm bereits vorliegende Angaben, benenne entscheidungserhebliche Lücken und arbeite an den davon unabhängigen Teilen weiter.
+Eine Überweisung an eine Kryptobörse und ein Foto einer Wallet sind Anhaltspunkte. Kläre, welches Wirtschaftsgut wem am maßgeblichen Tag gehörte, in welcher Menge es vorhanden war und durch welche Unterlage sich das belegen lässt.
 
 ## 2. Eingaben
 
-- Den konkreten Auftrag und das gewünschte Dokument aus dem Gespräch übernehmen.
-- Bereits vorliegende Fachunterlagen, Fassungen, Belege und zeitliche Angaben zuerst lesen; nur entscheidende Lücken erfragen.
+Lies Zustellungsnachweis, Trennungsauskunft, Konto- und Depotauszüge, verfügbaren Börsenexport, Erbnachweis, Kaufvertrag, Darlehenssaldo und Bewertungsunterlagen. Bearbeite nur rechtmäßig verfügbare Belege. Für offene Positionen kannst du konkrete Auskunft und Belege nach § 1379 BGB formulieren.
 
 ## 3. Ablauf
 
-### 3.1. Arbeitsschritt
+### 3.1. Stichtage und Inhaber bestimmen
 
-Zugewinn und Vermögen: Anfangs-, Trennungs- und Endvermögensstichtag, privilegierten Erwerb, illoyale Minderungen, Unternehmens- und Digitalwerte sowie Belege positionsgenau ordnen.
+Erfasse Beginn des Güterstands, Trennung, Rechtshängigkeit des Scheidungsantrags und den Zeitpunkt jedes gesonderten Erwerbs. Belege Kontoinhaber, Bruchteilseigentum und Darlehensvaluta. Eine unterjährige Momentaufnahme kann nur durch ausgewiesene Bewegungen auf einen anderen Tag übergeleitet werden.
 
-### 3.2. Arbeitsschritt
+### 3.2. Zufluss aus einem Erbfall verfolgen
 
-Den passenden Fachinhalt unten anhand des konkreten Gegenstands auswählen und vollständig lesen. Mehrere betroffene Themen gemeinsam behandeln; nicht bei einer bloßen Menüauswahl stehen bleiben.
+Ermittle Erwerbsgrund, Zeitpunkt, Wert und zugehörige Belastungen. Prüfe die Voraussetzungen von § 1374 Abs. 2 BGB einschließlich der Abgrenzung von Einkünften. Verknüpfe Auszahlung, Umschichtung und Gegenstand am Endstichtag. Unterscheide den privilegierten historischen Erwerb von einer späteren Wertsteigerung oder Verbindlichkeit.
 
-### 3.3. Arbeitsschritt
+### 3.3. Kryptowert beweisbar eingrenzen
 
-Welche Vertretungs-, Anwaltszwang- und Vollstreckungsfragen müssen vor dem Sachantrag geklärt werden.
+Ordne Euro-Ausgang, Handelsbeleg, Menge, Gebühren, Transfer und belegten Endbestand als einzelne Vorgänge. Ein Transfer zwischen eigenen Beständen kann denselben Wert betreffen. Halte einen alternativen Empfänger oder einen Verkauf als offene Variante fest. Fordere einen stichtagsbezogenen Bestandsnachweis an. Zugangsdaten, private Schlüssel und fremde Konten werden für diesen Belegweg nicht benötigt.
 
-### 3.4. Arbeitsschritt
+### 3.4. Vermögensverzeichnis und Berechnung liefern
 
-Belegte Tatsachen, maßgebliche Quellen, Gegenposition und Unsicherheit am jeweiligen Ergebnis ausweisen. Änderungen in derselben Fassung fortführen und das bestellte Arbeitsprodukt ausarbeiten.
+Trenne je Person Aktiva, Schulden, privilegierte Erwerbe und mögliche Hinzurechnungen. Verwende den Bewertungsstichtag sowie gegebenenfalls die amtliche Indexreihe. Rechne einen belegten Bestand und eine ausdrücklich begründete Alternativvariante. Fehlende Kurs-, Mengen- und Wertangaben bleiben offen. Zeige, wie sich jede Änderung auf die Ausgleichsforderung auswirkt.
 
-### 3.5. Fachvertiefungen gezielt laden
+### 3.5. Vertiefungen für die konkrete Frage
 
-Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren vollständige Fachanweisungen vor der jeweiligen Teilprüfung; berücksichtige die dort verknüpften lokalen Werkzeuge, Vorlagen und Belege. Die folgenden Dateien sind Fachinhalte dieses Arbeitswegs, keine zusätzlichen auswählbaren Skills.
+Nutze die einschlägigen Fachtexte und übernimm die Ergebnisse in das bestellte Dokument.
 
 - [Zugewinnausgleich berechnen](../fachanwalt-familienrecht-zugewinnausgleich-berechnen/FACHINHALT.md)
 - [Familienakte ordnen und Belege anfordern](../familienakte-ordnen-und-belege-anfordern/FACHINHALT.md)
@@ -53,16 +50,12 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
-Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
+Prüfe die gesetzlichen Voraussetzungen und die Werte zur maßgeblichen Zeit. Für einen Kryptokurs nenne Handelsplatz oder Kursquelle, Handelspaar, Zeit und Zeitzone. Für einen Immobilienwert die Bewertungsmethode und die tatsächliche Belastung bezeichnen. [§ 1374 BGB](https://www.gesetze-im-internet.de/bgb/__1374.html) · [§ 1375 BGB](https://www.gesetze-im-internet.de/bgb/__1375.html) · [§ 1379 BGB](https://www.gesetze-im-internet.de/bgb/__1379.html) · [§ 1384 BGB](https://www.gesetze-im-internet.de/bgb/__1384.html)
 
 ## 5. Ausgabeformat
 
-- Das im Auftrag verlangte, ausgearbeitete Ergebnis zu „Zugewinn und Vermögen“, mit konkreten Belegstellen und erkennbaren offenen Punkten.
-- Nur soweit hilfreich: eine Vergleichstabelle, Zeitleiste oder grafische Übersicht zusätzlich zum vollständigen Text.
-
-Liefere das beauftragte Dokument vollständig in ausformuliertem Text mit Dezimalgliederung. Für juristische Schriftsätze und Gutachten ist die Zieltypografie Times New Roman 11 pt; Tabellen und Grafiken ergänzen die Begründung. Wähle zur Aufgabe passende Vergleiche, Zeitleisten oder andere Visualisierungen. Nutze eine interaktive Ansicht nur, wenn die Laufzeit sie tatsächlich bereitstellt; stelle sonst eine unmittelbar lesbare Tabelle oder Grafik bereit. Kennzeichne fehlende Daten und offene Prüfungen an der betroffenen Stelle und schließe mit dem konkreten nächsten Arbeitsschritt.
+Liefere ein editierbares Verzeichnis mit Person, Position, Stichtag, Eigentumsquote, Betrag oder Menge, Bezugsgröße, Fundstelle und Belegstatus. Erstelle auf Wunsch ein Arbeitsbuch mit separaten Eingabe- und Formelzellen sowie eine rechtlich eingegrenzte Beleganforderung. Aus der stärkeren Indizienlage darf kein unbelegter Verheimlichungsvorwurf werden.
 
 ## 6. Beispiele
 
-- Ein Auftrag zu „Zugewinnausgleich berechnen“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
-- Ein Auftrag zu „Familienakte ordnen und Belege anfordern“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
+Passau. „Vergleiche die Kontoabgänge mit der Börsenauskunft. Zeige, ob zwei Belege denselben Wert beschreiben. Werte die Ferienwohnung einschließlich Darlehen in einer eigenen Position. Welche Angaben fehlen dir, um eine in Euro bezifferte Forderung zu vertreten?“

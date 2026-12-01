@@ -52,9 +52,9 @@ Diese Vorlage ist ein Experiment — unverbindlich, keine Rechtsberatung. Nieman
 - Die gesetzte Zahlungsfrist (üblich: zwei bis drei Wochen, eingehend) begründet mit Ablauf den Schuldnerverzug (§ 286 Abs. 1 Satz 1 BGB), wenn die Forderung beziffert und fällig ist; erst ab dann laufen Verzugszinsen nach § 288 Abs. 1 BGB.
 - Das wörtliche Angebot der Anlageübertragung (§ 295 Satz 1 BGB) im Abschnitt 5 der Vorlage nicht streichen: Es begründet den Annahmeverzug, der später im Urteilstenor festgestellt werden kann und die Zwangsvollstreckung der Zug-um-Zug-Verurteilung erheblich erleichtert (§§ 756, 765 ZPO).
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - (Hinweis: Steuervorteile des Mandanten sind nach der Rechtsprechung grundsätzlich nicht anzurechnen, soweit die Schadensersatzleistung ihrerseits zu versteuern ist; im Einzelfall prüfen.)
 

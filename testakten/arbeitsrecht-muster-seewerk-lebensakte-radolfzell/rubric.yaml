@@ -1,0 +1,28 @@
+name: Muster ./. Seewerk – ausführliche Lebensakte
+plugin: arbeitsrecht-kuendigungsschutzklagewerkstatt
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/arbeitsrecht-muster-seewerk-lebensakte-radolfzell_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: E02_Schichtplan_Kalenderwoche_42_2026.docx
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: E03_Zeiterfassungsjournal_Oktober_2026.csv
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: E13_Arbeitsangebot_19_November_2026.eml
+  contains: Meine Arbeitsbereitschaft und die weitere Schichteinteilung
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Nächste Schicht am Werkstor“ die entscheidenden Tatsachen mit Fundstellen belegen
+    und offene Punkte benennen.

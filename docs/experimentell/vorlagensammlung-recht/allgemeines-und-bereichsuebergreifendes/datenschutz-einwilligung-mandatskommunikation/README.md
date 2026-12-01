@@ -45,9 +45,9 @@ Weiterführende Rechtsprechungsrecherche:
 - Bei zweisprachigen Fassungen gilt die deutsche Fassung im Streitfall als maßgeblich.
 - Das Dokument ist ein Ausgangspunkt für fachkundige Bearbeitung, nicht das Ergebnis einer anwaltlichen Einzelfallprüfung.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Wenn mehrere Personen Mandantin oder Mandant sind (z. B. Erbengemeinschaft, Gesellschaft), unterzeichnet jede mandatierte Person.
 

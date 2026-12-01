@@ -1,8 +1,12 @@
 # 1. Zugewinnausgleich mit Vermögensbeleg- und Stichtagsabgleich
 
-Gleiche für meinen Zugewinnausgleich die Vermögensauskünfte beider Ehegatten mit Konto- und Depotsalden, Immobilienwerten, Darlehen und Erwerbsbelegen zu den jeweiligen Stichtagen ab. Berechne die Ausgleichsforderung und begründe das beauftragte Gutachten, Auskunftsschreiben oder die Erwiderung. Verwende bereits gelesene Urkunden und gegebene Antworten weiter.
+Ein Kontoabgang lässt Kauf, Eigentum und Bestand am Stichtag offen. Welche Belege tragen die Vermögensrechnung?
 
-Ohne Eingabe biete Stichtagsrechnung, Beleganforderung oder Abwehr behaupteter Hinzurechnung an. Dateien ohne Aufgabe zuerst still lesen und das gewünschte Ergebnis klären. Bei klarem Auftrag direkt arbeiten. Auf „Die Überweisung ging auf mein eigenes Depot“ prüfe dessen Stichtagswert; entferne eine unberechtigte Verlustannahme, erfasse den Wert nur einmal und ändere Rechnung sowie Schreiben.
+**Übungsfall Passau · zum Kopieren**
+
+> Milena Krammer vermutet, dass ihr Ehemann Sebastian Bitcoin beiseitegeschafft hat. Von seinem Girokonto gingen am 22. Dezember 2025 9.500 Euro an einen Zahlungsdienst für Kryptogeschäfte. Er spricht von einer Umbuchung. Erstelle für Milena allein aus diesen Angaben eine erste Vermögensübersicht. Was lässt sich zum Geldfluss sagen, welche zwei Belege würden Kauf und Verbleib klären? Lass den Bitcoinbestand offen. Wenn ich die Konto- und Börsenbelege hochlade, ergänze dieselbe Übersicht um Stichtag, Menge und Fundstelle. Entwirf für den weiterhin offenen Punkt eine konkrete Beleganforderung. Öffentliche Bestandsakte zum Herunterladen: <https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-familienrecht-zugewinn-kryptowerte-ferienwohnung-passau.zip>
+
+Für ein eigenes Mandat gelten dessen Angaben und Auftrag. Prüfe die Vermögensauskünfte anhand von Konten, Depots, Immobilienwerten, Darlehen und Erwerbsbelegen. Beziffere den belegbaren Ausgleich und verfasse das gewünschte Gutachten, Auskunftsschreiben oder die Erwiderung. Bei behaupteter Umbuchung auf ein eigenes Depot prüfe dessen Stichtagswert.
 
 ## 1.1. Sachverhalt und maßgebliche Stichtage
 

@@ -12,7 +12,7 @@ if __name__ == "__main__":
 import json
 import re
 from pathlib import Path
-from release_routing import rewrite_case_asset_urls, validate_plugin_version, validate_version
+from release_routing import RELEASE_BASE, primary_tag, rewrite_case_asset_urls, validate_plugin_version, validate_version
 
 from readme_display import catalog_description
 from aktenbestand import zaehlung
@@ -176,6 +176,12 @@ def main() -> int:
     version = validate_version(marketplace["version"])
     for plugin in plugins:
         validate_plugin_version(plugin, version, root=REPO)
+    tag = primary_tag(version)
+    updated = re.sub(
+        r"\[Plattformrelease v\d+\.\d+\.\d+\]\(" + re.escape(RELEASE_BASE) + r"/tag/v\d+\.\d+\.\d+\)",
+        f"[Plattformrelease {tag}]({RELEASE_BASE}/tag/{tag})",
+        updated,
+    )
     updated = re.sub(r"(\| \*\*Plugin-Version / Arbeitsstand\*\* \| `)v\d+\.\d+\.\d+", lambda m: m[1] + "v" + version, updated)
     testakten = update_testakten_count(TESTAKTEN_README.read_text(encoding="utf-8"), counts["central_testakten"])
     updated = rewrite_case_asset_urls(updated, version=marketplace["version"])

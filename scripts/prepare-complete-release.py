@@ -10,7 +10,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from release_routing import ROOT, marketplace_version
+from release_routing import ROOT, marketplace_version, primary_tag
 
 # Reuse the publisher's authenticated, fail-closed annotated-tag resolution.
 SPEC = importlib.util.spec_from_file_location(
@@ -42,7 +42,7 @@ def resolve_commit(repo: str, tag: str, fallback_sha: str) -> str:
 def ensure_tag(repo: str, tag: str, expected_sha: str, root: Path = ROOT) -> str:
     validate_tag(tag)
     validate_sha(expected_sha)
-    if tag != f"v{marketplace_version(root)}":
+    if tag != primary_tag(marketplace_version(root)):
         raise ValueError("Complete release tag must match the built marketplace version")
     head = PUBLISH.run(["git", "-C", str(root), "rev-parse", "HEAD"])
     if head.returncode or head.stdout.strip() != expected_sha:

@@ -13097,31 +13097,33 @@
           "pfad": "docs/downloads/aktenarbeit/inkasso-zahlungsklage-modefuchs/korrespondenz.docx",
           "typ": "korrespondenz",
           "format": "docx",
-          "sha256": "fe5ac04ed196e45cc7c34d861732321f1f7d2da5efe727eb192b472ac8d2493d"
+          "sha256": "b77550e30de292a95daef350855b791ea884b1e7935f7910df16d671afb1402d"
         },
         {
           "pfad": "docs/downloads/aktenarbeit/inkasso-zahlungsklage-modefuchs/korrespondenz.pdf",
           "typ": "korrespondenz",
           "format": "pdf",
-          "sha256": "12cd829a3404acc34563143a67a790665aad911d7742cedd1772da60f0eb6eaf"
+          "sha256": "d2624a8037bd287845ce7aa805362d53c11b31ab3f65e55d121e30e78e5513f7"
         },
         {
           "pfad": "docs/downloads/aktenarbeit/inkasso-zahlungsklage-modefuchs/arbeitsvermerk.docx",
           "typ": "arbeitsvermerk",
           "format": "docx",
-          "sha256": "12dcf31dbe2164beea9268d7d8ed383e29db14055ad399c045fb852878355ce7"
+          "sha256": "3f78c71dd80e7859131ad53f599e031952a5890633479fba8e6acc6bcd1d95d9"
         },
         {
           "pfad": "docs/downloads/aktenarbeit/inkasso-zahlungsklage-modefuchs/arbeitsvermerk.pdf",
           "typ": "arbeitsvermerk",
           "format": "pdf",
-          "sha256": "fdd64c2cd0cf4bd844f934b1369143357846a428a8373b7dac8af346cc56fbc3"
+          "sha256": "cb275bb4f97b63a2d9f17d89ff702aeca877beef3188db09458be0c6d5bb48a7"
         }
       ],
       "fundstellen": [
         "testakten/inkasso-zahlungsklage-modefuchs/mail_Bestellung_1749.eml",
         "scripts/data/grundakten-lebenswelt/g-q.json#/inkasso-zahlungsklage-modefuchs/unterlagen/0",
         "scripts/data/grundakten-lebenswelt/g-q.json#/inkasso-zahlungsklage-modefuchs/unterlagen/1",
+        "testakten/inkasso-zahlungsklage-modefuchs/28_Uebergabeblatt_Forderungsaufstellung_20250608.docx",
+        "testakten/inkasso-zahlungsklage-modefuchs/29_Buchungsabstimmung_Direktzahlung_20250702.docx",
         "testakten/inkasso-zahlungsklage-modefuchs/originale/04_Rechnung_R-20250406-3098.pdf"
       ]
     },
@@ -17977,13 +17979,13 @@
           "pfad": "docs/downloads/aktenarbeit/neuralis-medtech-erlangen-gestaltungsakte/arbeitsvermerk.docx",
           "typ": "arbeitsvermerk",
           "format": "docx",
-          "sha256": "9d049ef282a7e6c878b7e26305ac250f99965128c04affe7c9fbc3847f4c09ba"
+          "sha256": "8e1dc2dda6a41cbf783678997c7eae9c7ca510175e5c383edb9bf274e59ae8e6"
         },
         {
           "pfad": "docs/downloads/aktenarbeit/neuralis-medtech-erlangen-gestaltungsakte/arbeitsvermerk.pdf",
           "typ": "arbeitsvermerk",
           "format": "pdf",
-          "sha256": "f04056f1f5a13914559a01a692542bd560258a1d568f3e930a7e6201578ea78c"
+          "sha256": "aa3296180839587c95dc14f8e25e71bdcd35f9638212264f82f8d067c38ca64b"
         }
       ],
       "fundstellen": [
@@ -27644,19 +27646,20 @@
           "pfad": "docs/downloads/aktenarbeit/interstate-11-it-baupruefung/arbeitsvermerk.docx",
           "typ": "arbeitsvermerk",
           "format": "docx",
-          "sha256": "694d224cc0b077a1a72a7b083652b47175b48f5851ba1e118fb28086d569fa94"
+          "sha256": "e082da1e76be50227eac41afdc57d50787dd024dbfdd361fccb6ead11a67d525"
         },
         {
           "pfad": "docs/downloads/aktenarbeit/interstate-11-it-baupruefung/arbeitsvermerk.pdf",
           "typ": "arbeitsvermerk",
           "format": "pdf",
-          "sha256": "bf09ec4289b1d221bc69c725232cdd9d379c944f4292b1c1f5e80e265877c1fd"
+          "sha256": "4b66c6f2d0e89f13ca2af8e49cb12dc2ada60da52ff808d64e560a9d5fcd4929"
         }
       ],
       "fundstellen": [
         "vergaberecht-werkstatt/vergabestelle-behoerden/Interstate AG/11-it-baupruefung/Grundakte/00_wertungsunterlagen_export.eml",
         "vergaberecht-werkstatt/vergabestelle-behoerden/Interstate AG/11-it-baupruefung/Grundakte/04_bieterfrage_und_antwort.txt",
-        "vergaberecht-werkstatt/vergabestelle-behoerden/Interstate AG/11-it-baupruefung/Grundakte/06_wertungsbogen.xlsx"
+        "vergaberecht-werkstatt/vergabestelle-behoerden/Interstate AG/11-it-baupruefung/Grundakte/06_wertungsbogen.xlsx",
+        "vergaberecht-werkstatt/vergabestelle-behoerden/Interstate AG/11-it-baupruefung/Grundakte/05_eingereichte_preise.xlsx"
       ]
     },
     {

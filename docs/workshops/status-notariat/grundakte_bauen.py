@@ -4,12 +4,15 @@ Die zwei Vertragsoriginale und ihre gedruckten Fassungen liegen im Repository.
 Für den Neusatz der weiteren Belege verwendet NEURALIS_FONT_DIR die lokal
 lizenzierten TTF-Dateien von Times New Roman in Normal- und Fettschrift.
 """
+import argparse
 import csv
 import hashlib
 import io
 import json
 import os
 import re
+import shutil
+import subprocess
 from datetime import datetime
 from email import policy
 from email.message import EmailMessage
@@ -54,6 +57,11 @@ def font_setup():
         Path("/usr/share/fonts/truetype/msttcorefonts"),
         Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts",
     ]
+    if not explicit and shutil.which("fc-match"):
+        found = subprocess.run(["fc-match", "-f", "%{file}", "Times New Roman:style=Regular"],
+                               check=True, capture_output=True, text=True).stdout.strip()
+        if found:
+            directories.append(Path(found).parent)
     for directory in directories:
         for regular, bold in [
             ("Times New Roman.ttf", "Times New Roman Bold.ttf"),
@@ -141,6 +149,94 @@ def pdf(phase, stem, brand, heading, date, ref, blocks):
     record(phase, stem, path, path)
 
 
+def bescheid_drucken(path, *, title, date, desk, reference, dispatch, copies, pages,
+                     return_page=False):
+    """Satz der beiden Neuralis-Bescheide mit Anschriftenfenster und getrenntem Zustellrücklauf."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    c = Canvas(str(path), pagesize=A4, invariant=1)
+    c.setTitle(title)
+    c.setAuthor("Fiktive Testakte · Sozialverwaltungsverfahren Neuralis")
+    c.setSubject("Dr. Henrik Vogt und Neuralis MedTech GmbH · " + reference)
+    width, height = A4
+    left, right = 65, width - 60
+    content_width = right - left
+    navy, azure, ink, grey = "#193955", "#246485", "#1B2731", "#546672"
+
+    def label(x, y, value, font, size, colour):
+        c.setFillColor(colors.HexColor(colour))
+        c.setFont(font, size)
+        c.drawString(x, y, value)
+
+    def rule(y, colour, start=left, end=right, thickness=.65):
+        c.setStrokeColor(colors.HexColor(colour))
+        c.setLineWidth(thickness)
+        c.line(start, y, end, y)
+
+    for number, blocks in enumerate(pages, 1):
+        receipt = return_page and number == len(pages)
+        if number == 1:
+            label(left, height - 54, "Deutsche Rentenversicherung Bund", "Helvetica-Bold", 19, navy)
+            label(left, height - 72, desk, "Helvetica", 10.3, azure)
+            rule(height - 86, navy, thickness=1.4)
+            label(left, height - 114, "Deutsche Rentenversicherung Bund · 10704 Berlin",
+                  "Helvetica", 7.5, grey)
+            rule(height - 119, "#A8B7C1", end=left + 211, thickness=.45)
+            label(left, height - 140, dispatch, "Helvetica-Bold", 8.6, navy)
+            for i, line in enumerate(["Herrn Dr. Henrik Vogt", "Schuhstraße 12", "91052 Erlangen"]):
+                label(left, height - 161 - 16*i, line, "Helvetica", 11, ink)
+            for i, (key, value) in enumerate([
+                ("Geschäftszeichen · bitte stets angeben", reference),
+                ("Auskünfte zum Verfahren", "R. Brandel · Clearingstelle"),
+                ("Postanschrift", "10704 Berlin"), ("Datum", date),
+            ]):
+                y = height - 116 - 24*i
+                label(355, y, key, "Helvetica", 7.3, grey)
+                label(355, y - 10, value, "Helvetica-Bold" if i == 0 else "Helvetica", 9.25, ink)
+            label(left, height - 226, copies, "Helvetica", 8, grey)
+            label(left, height - 267, title, "NeuralisBold", 22, navy)
+            y = height - 284
+        else:
+            label(left, height - 44, "Deutsche Rentenversicherung Bund", "Helvetica-Bold", 12, navy)
+            label(left, height - 60, "Clearingstelle · Dokumentation des Postrücklaufs" if receipt
+                  else desk, "Helvetica", 9.1, azure)
+            c.setFont("Helvetica", 8.3)
+            c.setFillColor(colors.HexColor(grey))
+            c.drawRightString(right, height - 44, "Zustellnachweise · 26.05.2026" if receipt else date)
+            rule(height - 74, navy, thickness=1.1)
+            y = height - 94
+
+        for block in blocks:
+            heading = block.startswith("#")
+            decision = block.startswith("!")
+            value = block[1:] if heading or decision else block
+            face = "NeuralisBold" if heading or decision else "NeuralisSerif"
+            style = ParagraphStyle("Bescheid", fontName=face, fontSize=13 if heading else 11.2,
+                                   leading=16.4 if heading else 15.1,
+                                   textColor=colors.HexColor(navy if heading or decision else ink),
+                                   allowWidows=0, allowOrphans=0)
+            para = Paragraph(escape(value).replace("\n", "<br/>"), style)
+            inset = 12 if decision else 0
+            _, h = para.wrap(content_width - 2 * inset, height)
+            if heading:
+                y -= 6
+            if decision:
+                c.setFillColor(colors.HexColor("#EAF0F4"))
+                c.rect(left, y-h-2*inset, content_width, h+2*inset, stroke=0, fill=1)
+                c.setFillColor(colors.HexColor(azure))
+                c.rect(left, y-h-2*inset, 2.5, h+2*inset, stroke=0, fill=1)
+            para.drawOn(c, left+inset, y-h-inset)
+            y -= h + 2 * inset + (9 if heading else 8)
+        if y < 49:
+            raise ValueError(f"{path.name}: Text von Seite {number} reicht in den Fuß ({y:.1f} pt)")
+        rule(47, "#A8B7C1", thickness=.55)
+        label(left, 31, reference + "   ·   " + ("Verwaltungsakte" if receipt else title),
+              "Helvetica", 8, grey)
+        c.setFont("Helvetica", 8)
+        c.drawRightString(right, 31, f"Fiktive Testakte    |    {number} / {len(pages)}")
+        c.showPage()
+    c.save()
+
+
 def mail(phase, stem, date, sender, recipient, subject, body, attachment=None):
     target = CASE / phase / (stem + ".eml")
     m = EmailMessage(policy=policy.SMTP)
@@ -194,7 +290,7 @@ def spreadsheet(phase, stem, caption, date, fields, rows, formats):
            blocks=[ [fields]+[list(map(str,r)) for r in rows], "Abrechnungswerte in EUR. Das Feld SV-Abzug erfasst ausschließlich den in der Abrechnung einbehaltenen Arbeitnehmeranteil. Eine Gesamt-Nettolohnberechnung ist in diesem Auszug nicht enthalten."])
     record(phase, stem, target, reading)
 
-def first_contact():
+def eingang_und_registersuche():
     mail(BASE, "A01_Datenraum_Labor", "2023-07-21T10:38:00+02:00",
          "Caroline Benkert <c.benkert@neuralis.example>", "Henrik Vogt <h.vogt@neuralis.example>",
          "Montag kommt der Wirtschaftsprüfer ins Labor",
@@ -204,9 +300,48 @@ Frau Mahler möchte am Montag beim Rundgang vom Bedarf bis zur Unterschrift eine
 
 Für das Bankgespräch am Nachmittag würde ich gern wissen, wer während Deiner Abwesenheit die endgültige Fassung des Quartalsberichts freigibt. Miriam kann die Versuchsdaten erläutern. Das Kreditteam hat aber ausdrücklich nach dem Zeichnungsberechtigten gefragt. Ich lasse das Feld bis zu Deiner Rückmeldung offen.
 
+Kannst Du mir bis heute Mittag zwei Dinge für die Besprechung geben? Erstens den Weg von Deiner Geräteauswahl über die interne Freigabe zur Bestellung beim Lieferanten, möglichst mit den Daten aus dem Einkauf. Zweitens die Stelle im Vertrag, aus der sich ergibt, ob Du im Tagesgeschäft einer Vorgabe der Gesellschafter widersprechen und sie damit aufhalten kannst. Der Wirtschaftsprüfer will verstehen, wer tatsächlich entscheidet. Bitte nimm dafür auch die beiden Abstimmungen aus der Sitzung am Dienstag mit.
+
+Bei der Lohnabrechnung läuft Dein Festbezug seit dem 1. März über das Konto Geschäftsleitung. Auf der Satzung im Ordner steht als Registerdatum der 6. März. Ich möchte im Arbeitsbogen der Prüfung die ersten fünf Tage gesondert belegen können. Sag mir bitte auch, was wir noch im Notariat anfragen müssen.
+
 Caroline
 Finanzen · Neuralis MedTech GmbH""")
 
+    pdf(BASE, "A14_Gesellschafterprotokoll_Berichtswesen", "company",
+        "Jahresbudget und Mittelabruf der Entwicklung", "18.07.2023", "Gesellschafterversammlung  ·  GV 04/23", [
+        "Beschlussniederschrift · Erlangen, Henkestraße 91, Besprechungsraum 2. Beginn 09:00 Uhr, Ende 09:45 Uhr. Einladung mit beiden Tagesordnungspunkten am 30. Juni in Textform versandt. Vorsitz: Torben Aldenhoven für die FrankenHealth Ventures GmbH. Protokoll: Caroline Benkert.",
+        "Anteil 1 ist mit 51.000 Stimmen durch Herrn Aldenhoven vertreten. Dr. Henrik Vogt (32.000 Stimmen) und Dr. Miriam Seidl (17.000 Stimmen) nehmen persönlich teil. Der Vorsitz stellt fest, dass das gesamte Stammkapital von 100.000 Euro vertreten und die Versammlung nach Ziffer 5.3 der Satzung beschlussfähig ist.",
+        "#1 Ergänzung des Jahresbudgets 2023",
+        "Benkert beantragt, das Jahresbudget der Gesellschaft für 2023 von 280.000 auf 310.000 Euro anzuheben. Die 30.000 Euro sollen zusätzliche externe Labortage ermöglichen. Sie hat die Gesamtsumme und die Mehrbelastung im Beschlussantrag getrennt ausgewiesen. Abstimmung über das Jahresbudget als Ganzes gemäß Ziffer 6.2.4. Die im Juni freigegebene Gerätebestellung steht heute nicht zur Abstimmung.",
+        "Vogt möchte die Labortage erst nach Eingang des Angebots des zweiten Prüfzentrums einplanen. Fonds und Seidl stimmen für den Antrag. Vogt stimmt dagegen. Für den Beschluss wären 75.000 der 100.000 abgegebenen Stimmen erforderlich gewesen. Der Vorsitz stellt die Ablehnung fest und gibt das Zählergebnis zu Protokoll (siehe unten). Der bestehende Budgetansatz bleibt Grundlage der Mittelabrufe.",
+        "#2 Befristete Anweisung an die Geschäftsführung",
+        "Aldenhoven beantragt, dass Vogt für vier Freitage den bereits gebundenen und den noch verfügbaren Betrag aus dem Entwicklungsetat an alle drei Gesellschafter meldet. Erste Meldung am 21. Juli bis 12 Uhr, letzte am 11. August. Die Aufstellung soll Auftrag, Bestellwert und noch offene Verpflichtungen erkennen lassen. Der Beschluss gibt weder neue Ausgaben frei noch greift er in die Wahl der Versuchsreihe ein.",
+        "Vogt hält den bereits geschuldeten Monatsbericht an den Beirat für ausreichend. Seidl möchte erst einen Wochenbericht sehen und enthält sich. Der Fonds stimmt zu, Vogt dagegen. Die 17.000 Stimmen von Seidl zählen für die Mehrheit nach Ziffer 6.1 als nicht abgegeben. Von 83.000 abgegebenen Stimmen entfallen 51.000 auf Ja. Der Vorsitz stellt die Annahme nach Ziffern 4.3 und 6.1 fest. Vogt bittet um Aufnahme seiner Gegenstimme und kündigt die erste Liste aus dem Einkauf an.",
+        [["Tagesordnung", "Fonds", "Dr. Vogt", "Dr. Seidl"],
+         ["1 · Jahresbudget", "51.000 Ja", "32.000 Nein", "17.000 Ja"],
+         ["2 · Berichtsweisung", "51.000 Ja", "32.000 Nein", "17.000 Enthaltung"]],
+        "Zählvermerk: TOP 1 insgesamt 68.000 Ja-Stimmen und 32.000 Nein-Stimmen. TOP 2 insgesamt 51.000 Ja-Stimmen und 32.000 Nein-Stimmen bei 17.000 Enthaltungen.",
+        "Freigegeben und an alle drei Gesellschafter übermittelt am 19.07.2023.\nTorben Aldenhoven · Vorsitz    /    Caroline Benkert · Protokoll"])
+
+    mail(BASE, "A15_Ruecklauf_Altvertrag_und_Dienstvertrag", "2023-07-21T11:48:00+02:00",
+         "Dr. Henrik Vogt <h.vogt@neuralis.example>", "Caroline Benkert <c.benkert@neuralis.example>",
+         "Montag im Labor / Registerordner und mein Dienstvertrag",
+         """Hallo Caroline,
+
+hier mein Rücklauf für Frau Mahler. Im Fach „Gründerrunde“ habe ich die Fassung aus der Urkunde 214/2023 mit dem Vermerk über die Eintragung am 6. März gefunden. Die lose Seite mit der Überschrift „Abstimmung“ hat weder Datum noch Unterschriften. Ich kann sie keiner Fassung zuordnen. Bitte lass das Notariat den vor der Eintragung geltenden Wortlaut samt damaliger Gesellschafterliste heraussuchen. Für den 1. bis 5. März habe ich weder die damalige Regel für gewöhnliche Weisungen noch ein persönliches Vetorecht schwarz auf weiß. Die Übernahme des Ressorts zum 1. März und mein Dienstvertrag vom 27. Februar sind dagegen dokumentiert.
+
+Bei dem Klimaschrank lag die Auswahl bei mir. Ich konnte die beiden Angebote fachlich vergleichen und habe den Einbau mit Altmühl verhandelt. Das Gesamtangebot lag bei 62.400 Euro netto. Unter Nr. 5.1 meines Vertrags stehen 50.000 Euro für eigene Entwicklungsentscheidungen. Bei dieser Anschaffung greift schon oberhalb dieser Grenze Nr. 7.3.1 der Satzung. Die 75.000 Euro aus dem Vertragskatalog sind keine allgemeine Einkaufsfreigabe. Als die Einzelpreise vorlagen und die Zustimmung des Beirats im System stand, habe ich den Auftrag für die GmbH unterschrieben. Eva hat Dir den Export geschickt.
+
+Bei meinem Gehalt sind die 12.000 Euro brutto fest vereinbart. Ob der Beirat später einen der Jahresmeilensteine als erreicht anerkennt, ist noch offen. Die 40.000 Euro sind die Obergrenze der zusätzlichen Vergütung. Im Abrechnungsblatt bis Juni steht dafür bislang nichts. Für die Reise zum Prüfzentrum hat die Firma meine Auslage erstattet. Den Bürgschaftsbogen für die Hausbank habe ich Dir separat gegeben.
+
+Die Meldung zum Mittelabruf leite ich den Gesellschaftern vor Mittag zu. Ich erspare mir damit keine der ohnehin fälligen Monatszahlen an den Beirat. Den Quartalsbericht für die Bank zeichne ich am Montag vor dem Rundgang selbst. Miriam übernimmt am Freitagnachmittag nur die Übergabe im Labor.
+
+Viele Grüße
+Henrik""")
+
+
+def first_contact():
+    eingang_und_registersuche()
     for short, stem in [("02_gesellschaftsvertrag","A02_Gesellschaftsvertrag_2023"),
                         ("03_geschaeftsfuehrervertrag","A03_Anstellungsvertrag_Vogt")]:
         source = OLD / (short + ".docx")
@@ -302,24 +437,16 @@ AMEND_RESSORT = ("6.5 Solange Dr. Henrik Vogt der Gesellschaft als Geschäftsfü
 REF = "Status  ·  C 25/8146-NM"
 
 
-def decision_and_amendment():
-    pdf(FIRST,"B01_Antrag_Erwerbsstatus","company","Antrag auf Feststellung des Erwerbsstatus",
-        "15.12.2025", "Geschäftsleitung  ·  NMT / GF-04",[
-        "Deutsche Rentenversicherung Bund\nClearingstelle\n10704 Berlin",
-        "Sehr geehrte Damen und Herren,",
-        "wir bitten gemeinsam nach § 7a Abs. 1 SGB IV um Entscheidung über die Tätigkeit von Dr. Henrik Vogt als Geschäftsführer der Neuralis MedTech GmbH auf Grundlage des ab 1. März 2023 geltenden Anstellungsvertrags. Die Gesellschaft hat hierfür bislang keine Anmeldung als Beschäftigten abgegeben. Nach unserer Kenntnis ist weder bei einer Einzugsstelle noch bei einem anderen Versicherungsträger ein Verfahren zur Versicherungspflicht dieser Tätigkeit eingeleitet.",
-        "Herr Dr. Vogt hält 32.000 Euro am Stammkapital von 100.000 Euro. Das in der Satzung bezeichnete Entwicklungsressort prägt unsere Produkte. Die Geschäftsleitung ist auf seinen persönlichen Kontakt zu den Prüfkliniken angewiesen. Vogt hält sich deshalb für selbständig. Er vertritt die GmbH allein, haftet gegenüber der Hausbank aus einer Bürgschaft und stimmt bei den Gesellschafterversammlungen mit.",
-        "Der Fonds hat Ende November nach einer schriftlichen Entscheidung über diese Tätigkeit gefragt. Die beigefügte Satzung gilt im übersandten Wortlaut seit dem 6. März 2023. Es ist danach kein Änderungsbeschluss gefasst worden. Im Bereich großer Investitionen verlangt die Geschäftsleitung eine Freigabe des Beirats. Ein Originalvorgang ist unter E-2306-19 nachvollziehbar.",
-        "Anlagen aus dem Gesellschaftsordner: Satzung vom 24.02.2023, Anstellungsvertrag vom 27.02.2023, Anteilsstand und Beiratsprotokoll vom 23.06.2023. Um getrennte Bekanntgabe an den Geschäftsführer und die Gesellschaft wird gebeten.",
-        "Dr. Henrik Vogt · für die Gesellschaft als Geschäftsführer\nDr. Henrik Vogt · zugleich im eigenen Namen"])
-
+def anhoerung_und_entscheidung():
     pdf(FIRST,"B02_Anhoerung","drv","Anhörung im Anfrageverfahren",
         "16.01.2026",REF,[
         "Neuralis MedTech GmbH\nHenkestraße 91\n91054 Erlangen\nGleichlautendes Schreiben an Herrn Dr. Henrik Vogt",
         "Sehr geehrte Damen und Herren,",
-        "nach Auswertung der bisher vorgelegten Unterlagen beabsichtigen wir, die seit dem 1. März 2023 ausgeübte Geschäftsführertätigkeit als Beschäftigung einzuordnen. Wir geben Ihnen Gelegenheit, sich bis zum 30. Januar 2026 zu den für die Entscheidung erheblichen Tatsachen zu äußern.",
+        "gemäß § 7a Abs. 4 SGB IV teilen wir Ihnen und Herrn Dr. Vogt die beabsichtigte Entscheidung mit. Nach Auswertung der bisher vorgelegten Unterlagen beabsichtigen wir, die seit dem 1. März 2023 ausgeübte Geschäftsführertätigkeit als Beschäftigung einzuordnen. Wir geben Ihnen Gelegenheit, sich bis zum 30. Januar 2026 zu den für die Entscheidung erheblichen Tatsachen zu äußern.",
         "Bei vollständiger Teilnahme an der Gesellschafterversammlung verfügen die übrigen Gesellschafter über 68.000 von 100.000 Stimmen. Nach Ziffern 4.3 und 6.1 des vorgelegten Gesellschaftsvertrags können sie gemeinsam Weisungen in der gewöhnlichen Geschäftsführung beschließen. Bei einzelnen Geschäften reicht die einfache Mehrheit dagegen nicht aus.",
         "Bitte legen Sie etwaige weitere Bestimmungen vor, nach denen Herr Dr. Vogt auch andere Beschlüsse von seiner persönlichen Zustimmung abhängig machen kann. Teilen Sie uns mit, ob der Gesellschaftsvertrag seit dem 6. März 2023 geändert wurde. Für die Beurteilung sind der Beschluss und der jeweilige Zeitpunkt der Eintragung von Interesse.",
+        "Ihr Antrag erfasst auch die Tage vom 1. bis 5. März 2023. Der vorgelegte Wortlaut ist erst am 6. März eingetragen. Bitte übersenden Sie den unmittelbar zuvor gültigen Gesellschaftsvertrag mit der damals maßgeblichen Gesellschafterliste. Teilen Sie gegebenenfalls mit, bei wem die Unterlagen noch angefordert werden können. Wer konnte in diesen fünf Tagen über Weisungen an Herrn Dr. Vogt abstimmen und mit welcher Mehrheit?",
+        "Legen Sie bitte ein Beispiel aus einer tatsächlich durchgeführten Gesellschafterversammlung bei. Wir benötigen Gegenstand, vertretene Anteile, Ja- und Nein-Stimmen sowie Enthaltungen. Bitte erläutern Sie je ein Beispiel, in dem Herr Dr. Vogt einen Vorschlag verhindern oder trotz seines Widerspruchs an einen Beschluss gebunden sein konnte.",
         "Bitte erläutern Sie, wer in dem Vorgang E-2306-19 abgestimmt und wer den Auftrag rechtsverbindlich ausgelöst hat. Für Ihre Stellungnahme können Sie ergänzend auf den tatsächlichen Umgang mit Abwesenheiten und Reisekosten eingehen.",
         "Im Auftrag\nR. Brandel · Clearingstelle"])
 
@@ -331,25 +458,70 @@ def decision_and_amendment():
         "Wir haben die Urkundensammlung der Gesellschaft mit dem Registerordner verglichen. Zwischen der Eintragung vom 6. März 2023 und heute wurde keine Änderung des Gesellschaftsvertrags eingetragen. Ein gesonderter Stimmbindungsvertrag oder eine Vollmacht, mit der Vogt Stimmen des Fonds oder von Miriam Seidl ausüben könnte, ist uns nicht bekannt.",
         "Für Vogts Abwesenheiten orientieren wir uns am Kalender der klinischen Partner. Er verschiebt die eigenen Termine selbst und schuldet keine Zeiterfassung. Der bezahlte Jahresurlaub ist im Vertrag weiterhin vereinbart. Eine Vertretung durch einen von ihm ausgesuchten und bezahlten Dritten ist bislang nicht vorgekommen.",
         "Vogt meint, dass er durch die qualifizierten Beschlussmehrheiten das wichtigste Patent im Unternehmen halten könnte. Ohne sein Fachwissen wäre eine Verlagerung der Entwicklung sehr schwer. Wir bitten, die tatsächlichen Möglichkeiten des Geschäftsführers und sein persönliches Kreditrisiko bei Ihrer Würdigung zu berücksichtigen.",
+        "Beigefügt sind die Wochenberichts-Niederschrift GV 04/23 und der Mailwechsel vom 21. Juli. Im Juli ist das erhöhte Jahresbudget an Vogts Widerspruch gescheitert. Die befristeten Berichte ließen sich gegen ihn beschließen. Wir sehen einen praktischen Unterschied: Einen Bericht kann man mit einfacher Mehrheit anfordern. Neue Mittel für unsere Entwicklung gab es nach Vogts Nein zu dem Budgetbeschluss gerade nicht.",
+        "Benkert hat für die Zeit vor dem 6. März nochmals im Gesellschaftsordner gesucht. Der vollständige damals eingetragene Wortlaut fehlt weiter. Die auf der losen Seite behandelte Abstimmung können wir keinem Beschluss zuordnen. Für eine Abschrift kommt das Registergericht Fürth (HRB 18442) in Betracht. Wir bitten darum, die Rechtslage für die ersten fünf Kalendertage gesondert zu ermitteln. Den Tätigkeitsbeginn am 1. März stellen wir nicht in Frage.",
+        "Weitere Anlagen sind die Geschäftsordnung des Beirats vom 6. März 2023, der Lohnjournalauszug März bis Juni, Freigabekette und Bestellung E-2306-19, die E-Mail des Beiratsvorsitzenden vom 13. Juli, das Reisekostenblatt und die beiden Schreiben zur Kreditakte 2021-0417.",
         "Dr. Henrik Vogt · Geschäftsführer und Beteiligter\nCaroline Benkert · Finanzen, Auskunft zu den Unterlagen"])
 
-    pdf(FIRST,"B04_Bescheid_Erwerbsstatus","drv","Bescheid über den Erwerbsstatus",
-        "09.02.2026",REF,[
-        "An Herrn Dr. Henrik Vogt\nSchuhstraße 12\n91052 Erlangen\nDie Neuralis MedTech GmbH erhält eine gleichlautende Ausfertigung.",
+    stem = "B04_Bescheid_Erwerbsstatus"
+    path = CASE / FIRST / (stem + ".pdf")
+    pages = [[
         "Sehr geehrter Herr Dr. Vogt,",
-        "#1. Entscheidung",
-        "Wir stellen auf den gemeinsamen Antrag vom 15. Dezember 2025 fest, dass Sie die Tätigkeit als Geschäftsführer für die Neuralis MedTech GmbH auf Grundlage des seit 1. März 2023 bestehenden Anstellungsvertrags seit diesem Tag im Rahmen einer Beschäftigung ausüben.",
-        "#2. Tatsächliche Grundlagen",
-        "Sie halten 32.000 von 100.000 Stimmen, der Fonds 51.000 und Frau Dr. Seidl 17.000. Jede Stimme folgt dem Nennbetrag des Geschäftsanteils. Sie können die Gesellschaft nach außen allein vertreten. Intern verweist Ziffer 4.3 des am 6. März 2023 eingetragenen Gesellschaftsvertrags auf Weisungen der Gesellschafterversammlung. Für gewöhnliche Weisungen reicht nach Ziffer 6.1 die Mehrheit der abgegebenen Stimmen. Für die in Ziffer 6.2 aufgezählten Geschäfte gilt ein höheres Quorum.",
-        "Ihre Stellungnahme vom 29. Januar 2026, die Vertragsunterlagen, der Bestellauszug und der Schriftverkehr über die Abwesenheitsvertretung wurden berücksichtigt. Sie konnten das Prüfgerät auswählen und nach Freigabe die Bestellung unterschreiben. Die Zustimmung des Beirats fiel zuvor ohne Ihre Stimme. Sie beziehen eine feste monatliche Vergütung von 12.000 Euro. Sie haben der Hausbank für den Investitionskredit eine persönliche Bürgschaft gestellt.",
-        "---","#3. Würdigung",
-        "Nach §§ 7 Abs. 1, 7a Abs. 2 SGB IV würdigen wir die rechtlichen und tatsächlichen Umstände der konkret ausgeübten Geschäftsführertätigkeit. Bei der Leitung einer GmbH ist erheblich, ob ein mitarbeitender Gesellschafter aufgrund seiner gesellschaftsrechtlichen Stellung auch eine ihm unerwünschte Weisung aus der gewöhnlichen Geschäftsführung zuverlässig verhindern kann.",
-        "Ihre Beteiligung reicht bei Teilnahme aller drei Gesellschafter aus, einzelne Satzungs- und Strukturentscheidungen zu verhindern. Ihre Mitgesellschafter können Ihnen aber auch bei Ihrer ausdrücklichen Gegenstimme mit 68.000 Stimmen sachliche Vorgaben erteilen. Die Satzung enthält für diese Entscheidungen weder ein persönliches Zustimmungsrecht noch ein umfassendes erhöhtes Mehrheitserfordernis. Eine maßgebliche Einflussmöglichkeit auf einzelne grundsätzliche Geschäfte genügt dafür nicht. Vgl. Bundessozialgericht, Urteil vom 1. Februar 2022, B 12 KR 37/19 R, Rn. 13–17.",
-        "Die Außenvertretungsbefugnis erklärt Ihre Unterschrift unter der Bestellung. Fachliche Selbständigkeit bei der Auswahl von Messgeräten und die persönliche Bürgschaft begründen ein erhebliches wirtschaftliches Interesse. Keiner dieser Umstände verschafft Ihnen eine zusätzliche Stimme. Die feste Vergütung, die bezahlte Abwesenheit und der ausschließliche Einsatz für die Gesellschaft fügen sich in die gesellschaftsrechtliche Zuordnung ein.",
-        "#4. Gegenstand und Rechtsbehelf",
-        "Die Entscheidung betrifft den Erwerbsstatus in der bezeichneten Tätigkeit. Über konkrete Versicherungspflichten einzelner Zweige, Beitragsbeträge und deren Fälligkeit wird mit diesem Bescheid nicht entschieden.",
+        "#1 Entscheidung",
+        "!Wir stellen auf den gemeinsamen Antrag vom 15. Dezember 2025 fest, dass Sie die Tätigkeit als Geschäftsführer für die Neuralis MedTech GmbH auf Grundlage des seit 1. März 2023 bestehenden Anstellungsvertrags seit diesem Tag im Rahmen einer Beschäftigung ausüben.",
+        "#2 Antrag, Anhörung und Aktenstand",
+        "Die GmbH und Sie beantragen die Entscheidung für ein und dieselbe Tätigkeit. Nach Ihren Angaben hat die Einzugsstelle oder ein anderer Träger vor dem Antrag kein Verfahren zur Feststellung der Versicherungspflicht aufgrund dieser Tätigkeit eingeleitet. Wir entscheiden über den Erwerbsstatus nach § 7a Abs. 1 und 2 SGB IV.",
+        "Sie haben im gemeinsamen Antrag die maßgebliche Rolle Ihres Wissens für die Zulassung, Ihre Einzelvertretungsbefugnis und Ihr persönliches Kreditrisiko angeführt. Mit Schreiben vom 16. Januar haben wir beiden Beteiligten die beabsichtigte Entscheidung und ihre Grundlagen mitgeteilt. In Ihrer Stellungnahme vom 29. Januar verweisen Sie insbesondere auf Ihren Einfluss auf größere Investitionen und auf das Jahresbudget. Sie bitten um weitere Aufklärung für die Tage vor der Registereintragung. Die beigefügten Abrechnungen, E-Mails und Protokolle sind in die Entscheidung eingeflossen.",
+        "Der Antrag ging mehr als einen Monat nach Tätigkeitsbeginn ein. Der besondere Beginn am Tag der Bekanntgabe nach § 7a Abs. 5 SGB IV kommt damit nicht in Betracht.",
+    ], [
+        "#3 Tätigkeit vom 1. bis 5. März 2023",
+        "Ihr Vertrag vom 27. Februar nennt den 1. März als Beginn und verpflichtet Sie zur persönlichen Wahrnehmung des Entwicklungsressorts unter Beachtung der Beschlusslage. Das Lohnjournal erfasst für den März den vollen Festbezug. Die Anteilskartei vom 31. März führt die Nennbeträge seit 2021 unverändert. Das Datum des Arbeitsbeginns ist zwischen den Beteiligten unstreitig.",
+        "Der vorherige Satzungswortlaut und eine auf diesen Zeitraum bezogene Gesellschafterliste liegen uns trotz der Nachfrage bei den Beteiligten nicht vor. Die E-Mail vom 21. Juli beschreibt eine undatierte lose Seite. Aus ihr leiten wir keine Stimmregel ab. Die Neufassung vom 24. Februar wurde erst am 6. März eingetragen (§ 54 Abs. 3 GmbHG). Für die früheren Tage stützen wir uns auf den Dienstvertrag, die Anteilskartei und den bereits laufenden Festbezug. Daraus schließen wir auch für diese Tage auf eine Eingliederung in die GmbH. Welche konkreten Mehrheiten die damals geltende Satzung verlangte, lässt sich anhand dieser Unterlagen nicht feststellen.",
+        "#4 Gesellschaftsrechtliche Stellung ab 6. März 2023",
+        "Für Beschäftigung sprechen nach § 7 Abs. 1 SGB IV insbesondere Weisungsgebundenheit und Eingliederung. Wer eine GmbH als Gesellschafter führt, kann trotz eigener fachlicher Entscheidungsspielräume abhängig beschäftigt sein. Maßgeblich ist vor allem die verlässlich bestehende gesellschaftsrechtliche Macht, die Geschicke der Gesellschaft umfassend mitzubestimmen. Ein Minderheitsgesellschafter braucht dafür eine die gesamte Unternehmenstätigkeit erfassende Sperrminorität. Der Schutz einzelner Geschäftsbereiche oder der Organstellung reicht hierfür nicht aus (BSG, Urteil vom 1. Februar 2022, B 12 KR 37/19 R, Rn. 13–18).",
+        "Nach der Neufassung halten Sie 32.000 von 100.000 Stimmen. Auf den Fonds entfallen 51.000, auf Frau Dr. Seidl 17.000. Nach Ziffer 4.3 sind Sie an wirksame Weisungen der Gesellschafterversammlung gebunden. Für gewöhnliche Weisungen genügt nach Ziffer 6.1 die einfache Mehrheit der abgegebenen Stimmen. Die Beschlussfähigkeit der ersten Versammlung erfordert 75 Prozent des Kapitals. Ihr Fernbleiben kann eine erste Abstimmung verzögern. Nach ordnungsgemäßer zweiter Einladung mit gleicher Tagesordnung ist nach Ziffer 5.3 das Quorum entbehrlich.",
+        "Die Niederschrift GV 04/23 zeigt, was dies bei Ihrer persönlichen Teilnahme bedeutet. Am 18. Juli waren alle 100.000 Stimmen vertreten. Der Versuch, das Jahresbudget auf 310.000 Euro anzuheben, scheiterte mit 68.000 Ja- und 32.000 Nein-Stimmen. Für das Gesamtbudget über 250.000 Euro verlangt Ziffer 6.2.4 drei Viertel der abgegebenen Stimmen. Ihre Gegenstimme war deshalb entscheidend. Die für vier Wochen befristete Anweisung zum Mittelabruf unterfiel dagegen Ziffer 6.1. Sie stimmten auch hier mit Nein. Nach Seidls Enthaltung genügten 51.000 von 83.000 abgegebenen Stimmen. Die Fondsstimmen allein trugen den Beschluss.",
+        "Auch beim Verkauf wesentlicher Patente oder bei der Abberufung ohne wichtigen Grund kann Ihre Gegenstimme bei voller Stimmabgabe ausschlaggebend sein (Ziffern 6.2.3 und 6.2.6). Daraus folgt kein Recht, jeder Weisung zur Geschäftsführung Ihre Zustimmung zu versagen. Ihre Bestellung zum Organ, das Abstimmen als Anteilseigner und das Zustandekommen eines Beschlusses des dreiköpfigen Beirats sind jeweils eigenständig zu beurteilen.",
+    ], [
+        "#5 Durchführung und wirtschaftliches Risiko",
+        "Sie haben das Entwicklungsressort tatsächlich fachlich geleitet. Ihre Kontakte zu den Prüfzentren und die Freiheit, Geräte auszuwählen, zu verhandeln und eigene Termine festzulegen, sprechen für eine unternehmerisch geprägte Verantwortung. Im Bestellvorgang E-2306-19 haben Sie den Bedarf angemeldet. Maßgeblich war für diese Anschaffung die Grenze von 50.000 Euro aus Ziffer 7.3.1 der Satzung. Die 75.000-Euro-Schwelle für andere Vertragsgeschäfte ersetzte diesen Vorbehalt nicht. Die Bestellung über 62.400 Euro netto wurde erst ausgelöst, nachdem der Beirat am 23. Juni mit zwei zu einer Stimme zugestimmt hatte und die Preise aufgeschlüsselt waren. Sie hatten im Beirat keine Stimme. Ihre Unterschrift vom 27. Juni belegt die Vertretung nach außen. Sie ersetzte die vorherige interne Freigabe nicht.",
+        "Die am 29. Januar übersandte Geschäftsordnung des Beirats trennt die Vorstellung eines Vorhabens durch die Geschäftsführung von der Abstimmung durch die Mitglieder (Ziffern 2.1, 2.2, 3.2 und 4.1). Der Beirat setzte einen Höchstbetrag für den gesamten Auftrag fest und verlangte getrennte Preisangaben für Schrank, Einbau und Abnahme. Die Bestellbestätigung vom 27. Juni weist den Gesamtauftrag aus. Die Gesellschaft hat diesen Freigabeweg auch tatsächlich eingehalten.",
+        "Nach Ziffer 5.1 Ihres Anstellungsvertrags dürfen Sie Entwicklungsentscheidungen bis 50.000 Euro im Einzelfall selbst treffen. Ziffern 1.2, 1.3 und 5.2 lassen die Rangordnung der Organbeschlüsse bestehen. Sie können eine Freigabe beantragen und Ihre Empfehlung vertreten. Weder diese Befugnis noch Ihre eigene Unterschrift heben eine entgegenstehende Weisung der Gesellschafter auf.",
+        "Sie setzen eigenes Vermögen ein. Die Bank führt eine persönliche Bürgschaft bis 400.000 Euro. Bis 30. Juni wurde daraus keine Zahlung von Ihnen verlangt. Die spätere Rückfrage zeigt, dass die Bindung auch für Ihren privaten Kreditrahmen von Belang ist. Wir berücksichtigen das reale Verlustrisiko. Es betrifft die Finanzierung der GmbH und verleiht Ihnen keine zusätzliche Stimme über die Geschäftsführung. Nach dem Vertrag hängt ein Teil der Vergütung von Zielen ab (jährlich bis zu 40.000 Euro). Der feste Monatsbezug von 12.000 Euro hängt weder vom Absatz noch von der Erreichung der Meilensteine ab. Den Aufwand von 76,40 Euro für die Dienstreise trug nach der Erstattung die GmbH.",
+        "Sie gestalten Ihren Arbeitstag ohne Stechuhr und können mit den Kliniken selbst disponieren. Dem stehen die Bindung Ihrer vollen Arbeitskraft, der vertragliche Urlaub von 30 Arbeitstagen und die sechswöchige Fortzahlung bei Verhinderung gegenüber. Die E-Mail vom 13. Juli belegt die praktische Abstimmung über einen halben freien Tag. Wir verstehen die bloße Kalendereintragung nicht als Beleg einer täglichen persönlichen Einzelanweisung. In der Gesamtschau bestimmen die gesicherte Weisungsmacht der Gesellschafter und die Einbindung in die Organisation den Status ab dem 6. März. Die Feststellung für die vorausgehenden Tage beruht auf der unter Nr. 3 dargestellten Tatsachengrundlage.",
+    ], [
+        "#6 Ergebnis für die bezeichnete Tätigkeit",
+        "Wir haben das Gründerrisiko, Ihre persönliche Haftung gegenüber der Bank und Ihre tatsächliche Fachautonomie gewichtet. Sie können erhebliche wirtschaftliche Folgen eines Beschlusses tragen, ohne ihn verhindern zu können. Das ist im Juli bei der Berichtsweisung konkret geworden. Die Stellung im Entwicklungsressort wird Ihnen durch Bestellung und Anstellungsvertrag übertragen. Über die laufenden Grenzen dieser Verantwortung entscheiden gesellschaftsrechtlich auch andere Personen gegen Ihren Willen.",
+        "Die Gesellschafter können Ihnen auch zukünftig einzelne Entscheidungen überlassen. Maßgeblich bleibt, ob Sie eine verbindliche Weisung im Konfliktfall aus eigenem gesellschaftsrechtlichem Recht abwenden könnten. Eine auf den Katalog qualifizierter Entscheidungen beschränkte Rechtsmacht leistet das für das Tagesgeschäft nicht.",
+        "#7 Reichweite der Entscheidung",
+        "Diese Entscheidung betrifft Ihren Erwerbsstatus in der bezeichneten Tätigkeit. Über konkrete Versicherungspflichten in den einzelnen Zweigen, Beitragsbeträge und deren Fälligkeit ergeht hier keine Entscheidung.",
+        "Die jeweilige Einzugsstelle oder der sonst zuständige Träger beurteilt die weiteren Voraussetzungen für den jeweiligen Versicherungszweig. Die Angabe eines SV-Abzugs von null im Lohnjournal ist ein Abrechnungsbefund und bindet den Träger bei der rechtlichen Prüfung nicht.",
+        "#8 Rechtsbehelfsbelehrung",
         "Sie können innerhalb eines Monats nach Bekanntgabe Widerspruch bei der Deutschen Rentenversicherung Bund in Berlin einlegen. Der Widerspruch kann schriftlich, zur Niederschrift, in elektronischer Form nach § 36a Abs. 2 SGB I oder schriftformersetzend nach § 36a Abs. 2a SGB I und § 9a Abs. 5 OZG eingereicht werden. Postanschrift: Deutsche Rentenversicherung Bund, 10704 Berlin.",
-        "Im Auftrag\nR. Brandel · Clearingstelle"])
+        "Ein Widerspruch gegen die Statusentscheidung hat nach § 7a Abs. 6 Satz 1 SGB IV aufschiebende Wirkung. Bitte geben Sie das Geschäftszeichen C 25/8146-NM und den Tag dieses Bescheids an.",
+        "Im Auftrag\nR. Brandel · Clearingstelle"
+    ]]
+    bescheid_drucken(path, title="Bescheid über den Erwerbsstatus", date="09.02.2026",
+                     desk="Clearingstelle · Feststellung des Erwerbsstatus", reference="C 25/8146-NM",
+                     dispatch="Förmliche Zustellung",
+                     copies="Gleichlautende Ausfertigung an die Neuralis MedTech GmbH, Erlangen.",
+                     pages=pages)
+    record(FIRST, stem, path, path)
+
+
+
+def decision_and_amendment():
+    pdf(FIRST,"B01_Antrag_Erwerbsstatus","company","Antrag auf Feststellung des Erwerbsstatus",
+        "15.12.2025", "Geschäftsleitung  ·  NMT / GF-04",[
+        "Deutsche Rentenversicherung Bund\nClearingstelle\n10704 Berlin",
+        "Sehr geehrte Damen und Herren,",
+        "wir bitten gemeinsam nach § 7a Abs. 1 SGB IV um Entscheidung über die Tätigkeit von Dr. Henrik Vogt als Geschäftsführer der Neuralis MedTech GmbH auf Grundlage des ab 1. März 2023 geltenden Anstellungsvertrags. Die Gesellschaft hat hierfür bislang keine Anmeldung als Beschäftigten abgegeben. Nach unserer Kenntnis ist weder bei einer Einzugsstelle noch bei einem anderen Versicherungsträger ein Verfahren zur Versicherungspflicht dieser Tätigkeit eingeleitet.",
+        "Herr Dr. Vogt hält 32.000 Euro am Stammkapital von 100.000 Euro. Das in der Satzung bezeichnete Entwicklungsressort prägt unsere Produkte. Die Geschäftsleitung ist auf seinen persönlichen Kontakt zu den Prüfkliniken angewiesen. Vogt hält sich deshalb für selbständig. Er vertritt die GmbH allein, haftet gegenüber der Hausbank aus einer Bürgschaft und stimmt bei den Gesellschafterversammlungen mit.",
+        "Der Fonds hat Ende November nach einer schriftlichen Entscheidung über diese Tätigkeit gefragt. Die beigefügte Satzung gilt im übersandten Wortlaut seit dem 6. März 2023. Es ist danach kein Änderungsbeschluss gefasst worden. Im Bereich großer Investitionen verlangt die Geschäftsleitung eine Freigabe des Beirats. Ein Originalvorgang ist unter E-2306-19 nachvollziehbar.",
+        "Anlagen aus dem Gesellschaftsordner: Satzung vom 24.02.2023, Anstellungsvertrag vom 27.02.2023, Anteilsstand und Beiratsprotokoll vom 23.06.2023. Um getrennte Bekanntgabe an den Geschäftsführer und die Gesellschaft wird gebeten.",
+        "Dr. Henrik Vogt · für die Gesellschaft als Geschäftsführer\nDr. Henrik Vogt · zugleich im eigenen Namen"])
+
+    anhoerung_und_entscheidung()
 
     mail(FIRST,"B05_Post_und_Termin","2026-02-11T15:23:00+01:00",
          "Dr. Henrik Vogt <h.vogt@neuralis.example>","Caroline Benkert <c.benkert@neuralis.example>",
@@ -461,19 +633,33 @@ def save_receipt():
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--pruefvorgang", action="store_true",
+                        help="Nur Auftakt, Registerrückfrage, Abstimmungsprotokoll und B02–B04 setzen.")
+    args = parser.parse_args()
     font_setup()
     for phase in (BASE,FIRST):
         (CASE/phase).mkdir(parents=True,exist_ok=True)
-    first_contact()
-    decision_and_amendment()
-    save_receipt()
-    from praxisbelege_bauen import build as build_praxisbelege
-    MANIFEST.extend(build_praxisbelege())
-    records=sorted(MANIFEST,key=lambda r:(r["archive"].split("/")[0]!=BASE,r["archive"]))
+    manifest_path = HERE / "manifest-grund.json"
+    if args.pruefvorgang:
+        eingang_und_registersuche()
+        anhoerung_und_entscheidung()
+    else:
+        first_contact()
+        decision_and_amendment()
+        save_receipt()
+        from praxisbelege_bauen import build as build_praxisbelege
+        MANIFEST.extend(build_praxisbelege())
+    # Verträge, Beirats- und Geschäftsunterlagen haben eigene Generatoren.
+    # Auch ein vollständiger Neubau dieses Teils erhält deren Zuordnungen.
+    existing = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else []
+    rows = {row["archive"]: row for row in existing}
+    rows.update((row["archive"], row) for row in MANIFEST)
+    records = sorted(rows.values(), key=lambda r: (r["archive"].split("/")[0] != BASE, r["archive"]))
     for r in records:
         if not (ROOT/r["pdf"]).is_file() or not (ROOT/r["source"]).is_file():
             raise FileNotFoundError(r)
-    (HERE/"manifest-grund.json").write_text(json.dumps(records,ensure_ascii=False,indent=2)+"\n")
+    manifest_path.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{len(records)} Unterlagen mit zugeordneter Lesefassung")
 
 

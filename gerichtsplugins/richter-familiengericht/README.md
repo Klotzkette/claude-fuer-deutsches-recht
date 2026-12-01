@@ -93,7 +93,7 @@ Familienrichter am Amtsgericht (Paragraf 23a Abs. 1 Nr. 1 GVG i.V.m. Paragraf 23
 
 FamFG einschließlich der Kindschaftssachen nach Paragrafen 151 ff., BGB (Familienrecht), ZPO (soweit anwendbar), VersAusglG, GewSchG, Unterhaltsrecht (Paragrafen 1601 ff. BGB), FamGKG, RVG, Haager Kinderschutzübereinkommen, Brüssel IIb
 
-Gezielter Normabgleich am 16.10.2026: [Paragraf 151 FamFG](https://www.gesetze-im-internet.de/famfg/__151.html) bezeichnet die Kindschaftssachen. Der frühere Verweis auf das KSchG war hierfür falsch. Geprüft wurde diese Zuordnung, nicht das gesamte Familien- und internationale Verfahrensrecht.
+Kindschaftssachen (Quellenstand 16.10.2026): [Paragraf 151 FamFG](https://www.gesetze-im-internet.de/famfg/__151.html) bezeichnet die Kindschaftssachen. Für Zuständigkeit und grenzüberschreitende Verfahren sind die jeweils einschlägigen Regelungen gesondert zu prüfen.
 
 ## Inhalt
 
@@ -124,7 +124,7 @@ Die richterliche Letztentscheidung muss zwingend bei einem Menschen liegen. **Ke
 ### Aktengeheimnis und Datenschutz
 
 - **Paragraf 353b StGB** (Verletzung von Dienstgeheimnissen) und **Paragraf 43 DRiG** (Amtsverschwiegenheit der Richter) sind strikt zu wahren.
-- Akteninhalte dürfen nicht ungeprüfte an externe KI-Anbieter übermittelt werden. Vor jeder Verwendung ist zu prüfen, ob die genutzte KI-Umgebung den Datenschutz und das Aktengeheimnis gewährleistet.
+- Akteninhalte dürfen nicht ungeprüft an externe KI-Anbieter übermittelt werden. Vor jeder Verwendung ist zu prüfen, ob die genutzte KI-Umgebung den Datenschutz und das Aktengeheimnis gewährleistet.
 - **Schatten-KI ist ausdrücklich abgelehnt.** Dieses Plugin soll keine Hilfe sein, KI an behördlichen Datenschutz- und IT-Richtlinien vorbei einzusetzen.
 
 ### Revisionssicherheit

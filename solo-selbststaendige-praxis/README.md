@@ -91,7 +91,7 @@ Für eine offene Ausgangslage starte mit `kaltstart-routing`. Liegt der Auftrag 
 
 ## Amtliche Startquellen
 
-Gezielte Aktualitätsprüfung am 16.10.2026 für Lehrtätigkeiten: [Paragraf 127 SGB IV](https://www.gesetze-im-internet.de/sgb_4/__127.html) wurde vollständig gelesen. Die Übergangsregel bis Ende 2027 setzt insbesondere die gemeinsame Annahme der Selbständigkeit und die erforderliche Zustimmung voraus. Sie erklärt Unterricht nicht generell zur selbständigen Tätigkeit und beseitigt nicht sämtliche Rentenversicherungs- oder KSVG-Pflichten. Andere Steuergrenzen, Förderbedingungen und Berufsgruppen wurden dabei nicht neu verifiziert.
+Gezielte Aktualitätsprüfung am 16.10.2026 für Lehrtätigkeiten: [Paragraf 127 SGB IV](https://www.gesetze-im-internet.de/sgb_4/__127.html) wurde vollständig gelesen. Die Übergangsregel bis Ende 2027 setzt insbesondere die gemeinsame Annahme der Selbständigkeit und die erforderliche Zustimmung voraus. Sie erklärt Unterricht nicht generell zur selbständigen Tätigkeit und beseitigt nicht sämtliche Rentenversicherungs- oder KSVG-Pflichten. Für andere Berufsgruppen, steuerliche Grenzen und Förderbedingungen sind eigene Quellen erforderlich.
 
 - GewO § 14 Gewerbeanzeige
 - ELSTER Fragebogen steuerliche Erfassung Einzelunternehmen

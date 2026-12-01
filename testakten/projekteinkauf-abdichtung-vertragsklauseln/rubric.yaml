@@ -1,0 +1,28 @@
+name: Dachabdichtung mit zwei Preiswegen und klaren Schnittstellen
+plugin: bauunternehmer-einkauf
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/projekteinkauf-abdichtung-vertragsklauseln_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 07_Baufeld_und_Planstand.csv
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 09_Bauleitung_Schnittstellen.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 09_Bauleitung_Schnittstellen.eml
+  contains: PE-03 · R4 und abschnittsweise Dachübergabe
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Zwölf Dachabläufe – wer gibt das Detail D1 frei?“ die entscheidenden Tatsachen mit
+    Fundstellen belegen und offene Punkte benennen.

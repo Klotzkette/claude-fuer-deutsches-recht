@@ -1,0 +1,28 @@
+name: 'Testakte VeedelWende: alte Abtretung eines Gesellschafterdarlehens an einen Dritten'
+plugin: insolvenzanfechtung
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/insolvenzanfechtung-veedelwende-zession-koeln_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 05_Darlehensvertrag_Zech.docx
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 09_Abtretungsanzeige.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 09_Abtretungsanzeige.eml
+  contains: Abtretung Darlehen an Rocco Quast
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Quast steht auf der Zahlungsanforderung, Zech im Vertrag“ die entscheidenden Tatsachen
+    mit Fundstellen belegen und offene Punkte benennen.

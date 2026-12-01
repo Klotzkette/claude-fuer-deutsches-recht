@@ -41,9 +41,9 @@ Nicht geeignet für:
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - (Hinweis: Bei Naturalteilung, die Grundstücke oder grundstücksgleiche Rechte umfasst, ist notarielle Beurkundung und Grundbucheintragung zwingend, § 311b BGB. Diese Klausel ist dann gesondert zu beurkunden.)
 

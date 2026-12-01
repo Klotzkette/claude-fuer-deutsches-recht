@@ -13,9 +13,9 @@ import re
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
-from openpyxl import load_workbook
 from pypdf import PdfReader
 
+from aktenarbeit_excel import excel_auszuege
 from akteneingang.quellen import safe_member
 
 
@@ -130,18 +130,12 @@ def extract(data, address):
                 result += [(para, f"Seite {n}") for para in paragraphs(page.extract_text(extraction_mode="layout") or "")]
         return result
     if suffix == ".xlsx":
-        result = []
-        with BytesIO(data) as source:
-            workbook = load_workbook(source, read_only=True, data_only=True)
-            try:
-                for sheet in workbook.worksheets[:4]:
-                    for row in sheet.iter_rows(max_row=45, max_col=10):
-                        for cell in row:
-                            if isinstance(cell.value, str) and len(cell.value) >= 42:
-                                result.append((plain(cell.value), f"{sheet.title}!{cell.coordinate}"))
-            finally:
-                workbook.close()
-        return result
+        texte, tabellen = excel_auszuege(data)
+        return texte + [
+            ("\n".join(" · ".join(zeile) for zeile in [tabelle.headers, *tabelle.rows]),
+             tabelle.fundstelle(len(tabelle.rows)))
+            for tabelle in tabellen
+        ]
     if suffix in (".txt", ".md", ".csv"):
         if b"\0" in data[:4000]:
             return []

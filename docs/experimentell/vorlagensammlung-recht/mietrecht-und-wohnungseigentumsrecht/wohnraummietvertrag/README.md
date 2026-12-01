@@ -44,9 +44,9 @@ Nicht geeignet für (Abgrenzungen):
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - (Achtung: Ein formularvertraglicher Kündigungsausschluss von mehr als vier Jahren ab Vertragsschluss ist nach der BGH-Rechtsprechung unwirksam; einseitige Verzichte nur zulasten des Mieters sind unzulässig.)
 - (Achtung: Ohne schriftliche Mitteilung des Befristungsgrundes bei Vertragsschluss gilt der Vertrag als unbefristet, § 575 Abs. 1 Satz 2 BGB.)

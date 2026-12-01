@@ -33,9 +33,9 @@ Nicht geeignet für: Honorarschlussrechnungen von Architekten und Ingenieuren (�
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Aufmaßblätter (Anlage 1) und Mengenberechnungen sind dieser Schlussrechnung als Prüfungsunterlage beigefügt.
 

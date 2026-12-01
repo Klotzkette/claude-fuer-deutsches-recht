@@ -170,7 +170,7 @@ Die Tabellen zeigen fachliche Aufgaben. Die [Fachbibliothek](FACHMODULE.md) ordn
 
 ## Bedienungshinweis
 
-Quellenabgleich vom 16.10.2026: [Paragraf 47 VwGO](https://www.gesetze-im-internet.de/vwgo/__47.html) und [BVerwG, Urteil vom 31.01.2013, 4 CN 1.12, Leitsätze und Randnummern 9 bis 10](https://www.bverwg.de/310113U4CN1.12.0) wurden im amtlichen Text gelesen. Die Entscheidung begrenzt den analogen Zugang auf die Ausschlusswirkung nach Paragraf 35 Absatz 3 Satz 3 BauGB, nicht auf alle Darstellungen innerhalb einer Konzentrationsfläche. Das ist kein allgemeiner Beleg für heutige Windenergieplanungen: Anwendbarkeit und Übergangsrecht sind für den konkreten Plan gesondert zu prüfen. Andere hier aufgeführte Entscheidungen wurden nicht neu vollverifiziert.
+Quellenabgleich vom 16.10.2026: [Paragraf 47 VwGO](https://www.gesetze-im-internet.de/vwgo/__47.html) und [BVerwG, Urteil vom 31.01.2013, 4 CN 1.12, Leitsätze und Randnummern 9 bis 10](https://www.bverwg.de/310113U4CN1.12.0) wurden im amtlichen Text gelesen. Die Entscheidung begrenzt den analogen Zugang auf die Ausschlusswirkung nach Paragraf 35 Absatz 3 Satz 3 BauGB, nicht auf alle Darstellungen innerhalb einer Konzentrationsfläche. Das ist kein allgemeiner Beleg für heutige Windenergieplanungen: Anwendbarkeit und Übergangsrecht sind für den konkreten Plan gesondert zu prüfen. Andere Entscheidungen sind anhand ihrer jeweiligen Primärquelle zu prüfen.
 
 Das Plugin ist freistehend nutzbar und benötigt keine anderen Plugins des Marketplaces. Für umweltrechtliche Querfragen (FFH, saP, UVP) kann das Plugin `umweltrecht` ergänzend geladen werden, für allgemeine Verwaltungsverfahrensfragen das Plugin `verwaltungsrecht`.
 

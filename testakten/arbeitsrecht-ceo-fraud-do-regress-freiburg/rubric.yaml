@@ -1,0 +1,28 @@
+name: Fünf Freigaben · Arbeitnehmerhaftung und D&O in Freiburg
+plugin: fachanwalt-arbeitsrecht
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/arbeitsrecht-ceo-fraud-do-regress-freiburg_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 12_Bank_Rueckrufauftrag.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 19_Schadenanzeige_06_10.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 12_Bank_Rueckrufauftrag.eml
+  contains: Zahlungsrückruf T01 bis T05 · TK-2026-0918
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Referenzen der fünf Überweisungen“ die entscheidenden Tatsachen mit Fundstellen belegen
+    und offene Punkte benennen.

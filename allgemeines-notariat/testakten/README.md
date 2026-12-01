@@ -1,10 +1,10 @@
 # Notariatsakten für den Kurs
 
-Für die erste Runde öffnen Sie die Originalunterlagen und geben nur den Ordner `Grundakte` in die Bearbeitung. Die sieben Amtsgeschäfte enthalten jeweils gesonderte Nachreichungen und bearbeitbare Vorlagen. Die dreizehn weiteren Fälle bringen ihre ursprüngliche Ablage mit.
+Für die erste Runde öffnen Sie die Originalunterlagen und geben nur den Ordner `Grundakte` in die Bearbeitung. Die sieben Amtsgeschäfte enthalten jeweils gesonderte Nachreichungen und bearbeitbare Vorlagen. Die dreizehn weiteren Fälle haben jeweils eine eigene Aktenstruktur.
 
 ## Kursmappe
 
-Die Kursmappe enthält die Originalunterlagen aller zwanzig Fälle aus dem Release `allgemeines-notariat-v1.0.0`. Im Ordner `Amtsgeschaefte` hat jedes der sieben Amtsgeschäfte einen eigenen Fallordner. Der Ordner `Weitere_Notariatsakten` enthält die vollständigen Arbeitsakten aus der Sammlung. Für die Neuralis-Akte mit Geschäftsunterlagen und Kapitalvarianten verwenden Sie die [Fallausgabe zu Neuralis](../../testakten/neuralis-medtech-erlangen-gestaltungsakte/README.md). Für Ausdrucke führen die Tabellen zu den Lesefassungen.
+Die Kursmappe enthält Originalunterlagen zu zwanzig Fällen. Im Ordner `Amtsgeschaefte` hat jedes der sieben Amtsgeschäfte einen eigenen Fallordner. Der Ordner `Weitere_Notariatsakten` enthält die dreizehn weiteren Fälle. Für den Neuralis-Notartermin vergleichen Sie die eingetragene Satzung, die Abstimmung über eine Einkaufsweisung und die Aprilentwürfe. Die gesonderte Fallausgabe enthält auch die Entwürfe für den anschließenden Sozialrechtsstreit. [Neuralis – Auftrag für das Notariat](../../testakten/neuralis-medtech-erlangen-gestaltungsakte/README.md#auftrag-für-das-notariat)
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >
@@ -37,7 +37,7 @@ Die Fallseiten führen auch zur jeweiligen Lesefassung. Bei den beiden Auslandsi
 | [1. Kaufpreisbelege und Drittzahlung in Münster](../../testakten/aml-notariat-kaufpreis-drittzahlung-muenster/README.md) | [Arbeits-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-aml-notariat-kaufpreis-drittzahlung-muenster.zip) |
 | [Würzburg Die Quittung in der Keksdose](../../testakten/aml-notariat-kaufpreis-wuerzburg/README.md) | [Arbeits-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-aml-notariat-kaufpreis-wuerzburg.zip) |
 | [Zwei Blätter, ein falscher Name · Kontorwerft eGbR](../../testakten/gesellschaftsrecht-egbr-grundbuch-register-bremen/README.md) | [Arbeits-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-fachakten-v1.1.0/lebensakte-gesellschaftsrecht-egbr-grundbuch-register-bremen.zip) |
-| [Neuralis MedTech in Erlangen – Wer kann die Geschäftsführung anweisen?](../../testakten/neuralis-medtech-erlangen-gestaltungsakte/README.md) | [Arbeits-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/neuralis-rechtsmacht-v1.1.0/lebensakte-neuralis-medtech-erlangen-gestaltungsakte.zip) |
+| [Neuralis MedTech in Erlangen – Wer kann die Geschäftsführung anweisen?](../../testakten/neuralis-medtech-erlangen-gestaltungsakte/README.md) | [Arbeits-ZIP](../../docs/downloads/neuralis/lebensakte-neuralis-medtech-erlangen-gestaltungsakte.zip) |
 | [Akte Waldwinkel: GmbH-Anteile, Hofgrundstück, Erbfolge und drei Registerrückfragen](../../testakten/notariat-alltag-waldwinkel-gmbh-immobilien-erbfall/README.md) | [Arbeits-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-fachakten-v1.1.0/lebensakte-notariat-alltag-waldwinkel-gmbh-immobilien-erbfall.zip) |
 | [Anteilsverkauf und Bankverpfändung in Bremen](../../testakten/notariat-anteilsuebertragung-verpfaendung-bremen/README.md) | [Arbeits-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-fachakten-v1.1.0/lebensakte-notariat-anteilsuebertragung-verpfaendung-bremen.zip) |
 | [Bauträgerkauf Parkhof in Potsdam](../../testakten/notariat-bautraegerkauf-parkhof-potsdam/README.md) | [Arbeits-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-notariat-bautraegerkauf-parkhof-potsdam.zip) |

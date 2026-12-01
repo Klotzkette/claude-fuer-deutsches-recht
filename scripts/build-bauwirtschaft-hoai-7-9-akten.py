@@ -714,7 +714,7 @@ Sämtliche Personen, Firmen, Anschriften, Grundstücke, Verträge, Verwaltungs- 
 
 ## Quellen und Grenzen
 
-Am 25.09.2026 wurden [HOAI Anlage 10](https://www.gesetze-im-internet.de/hoai_2013/anlage_10.html), [Paragraf 34 HOAI](https://www.gesetze-im-internet.de/hoai_2013/__34.html) und [Paragraf 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html) gezielt gelesen. Die letzten beiden Einzeltexte waren nach Webabruffehlern per direktem amtlichem HTTP-Abruf lesbar. Die [phasebezogenen Quellen](../../bauwirtschaft/references/hoai-{phase}-fachquellen.md) dokumentieren weitere tatsächlich gelesene Normen und Grenzen. Historische Fassungen, Landesrecht, einzelne Sicherungsklauseln und technische Normvolltexte sind damit nicht vollständig geprüft. Es werden keine neuen Rechtsprechungsanker behauptet. Projektmaße und Materialwerte sind erfundene Vertragsvorgaben, keine wörtliche DIN-Wiedergabe.
+Grundlagen der Akte sind [HOAI Anlage 10](https://www.gesetze-im-internet.de/hoai_2013/anlage_10.html), [Paragraf 34 HOAI](https://www.gesetze-im-internet.de/hoai_2013/__34.html) und [Paragraf 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html). Die [phasebezogenen Quellen](../../bauwirtschaft/references/hoai-{phase}-fachquellen.md) dokumentieren die geprüften Normen und den Quellenstand vom 25.09.2026. Gesondert zu prüfen sind Rechtsprechung, historische Gesetzesfassungen, Landesrecht, einzelne Sicherungsklauseln und technische Normvolltexte. Projektmaße und Materialwerte sind erfundene Vertragsvorgaben, keine wörtliche DIN-Wiedergabe.
 
 ## Reproduktion und Prüfung
 

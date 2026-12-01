@@ -1,0 +1,58 @@
+{
+  "00": [
+    ["Zuordnung der Unterlagen", "Die Bestellnummer MF-20250403-1749 führt zu den Warenunterlagen. Auf Rechnung und Mahnungen erscheint die Rechnungsnummer R-20250406-3098. Die Inkassokorrespondenz trägt das Zeichen IZ-MF-2025-1749. Die Kanzlei Brezelmann & Collegen führt die Unterlagen ihres Mandanten unter BRZ-2025-447-MF."],
+    ["Nachrichten und Anlagen", "Die Nummern 05 und 06 bezeichnen die der jeweiligen E-Mail beigefügten Schreiben. Unter 25 und 26 sind die zugehörigen Nachrichten mit Absender, Empfänger, Versandzeit und Betreff abgelegt. Für die Zuordnung eines Ausdrucks zu einer Anlage sind das Datum und die Rechnungsnummer maßgeblich."],
+    ["Weitere Arbeitsunterlagen", "Zu den Belegen 01 bis 27 gehören zwei Arbeitsblätter. Nr. 28 hält den Forderungsstand bei der Übergabe fest, Nr. 29 den späteren Zahlungsabgleich. Im Verfahrensbestand liegen der Klageentwurf (30), das Forderungskonto (31) und der Entwurf der Klageerwiderung (32). Die Anlagenzeichen K und B richten sich nach dem Verzeichnis des jeweiligen Schriftsatzes."]
+  ],
+  "01": [
+    ["Ihre Lieferung", "Wir versenden den Mantel in Größe 52 und die Tasche gemeinsam. Für diese Bestellung kommen zu den in der Übersicht genannten Artikelpreisen keine Versandkosten hinzu. Bitte sehen Sie die Lieferanschrift noch einmal durch. Falls Hausnummer oder Name am Klingelschild abweichen, antworten Sie uns möglichst vor dem Versand unter Angabe Ihrer Bestellnummer."],
+    ["Unterlagen zur Bestellung", "Die Rechnung erhalten Sie gesondert mit der Versandnachricht. Sie finden dort die Rechnungsnummer für den Überweisungsvermerk. Für eine Frage zum Schnitt des Mantels, zur Tasche oder zum Stand der Lieferung genügt zunächst die Bestellnummer. Unser Kundenservice kann damit beide Artikel aufrufen."]
+  ],
+  "02": [
+    ["Ein Paket für beide Artikel", "Der Versandauftrag umfasst den Mantel in Größe 52 und die Tasche Modell Luca. Für beide Artikel gilt die oben genannte Sendungsnummer. Wenn bei der Anlieferung nur ein Artikel im Paket liegt, teilen Sie unserem Kundenservice bitte mit, welcher fehlt. Geben Sie dafür die Bestellnummer und die Nummer auf dem Versandetikett an."],
+    ["Rückfragen zur Zustellung", "Den 8. April hat uns der Versanddienst als erwarteten Zustelltag genannt. Über die Sendungsverfolgung können Sie sehen, ob sich die Ankunft verschiebt. Eine Rückfrage zu Ihrer Zahlung richten Sie bitte mit der Rechnungsnummer aus der Versandnachricht an unser Rechnungswesen."]
+  ],
+  "03": [
+    ["Rückmeldung aus der Sendungsverfolgung", "Wir haben die Zustellmeldung für die Sendung MF-SND-987654321 Ihrer Bestellung zugeordnet. Die Uhrzeit ist die vom Versanddienst gemeldete Zeit. Als Lieferanschrift ist bei uns die Kaiserstraße 47 in Nürnberg hinterlegt. Bitte nennen Sie uns die Sendungsnummer, wenn Sie eine Auskunft zur Übergabe des Pakets benötigen."],
+    ["Falls das Paket bei Ihnen fehlt", "Antworten Sie uns bitte unter Angabe der Bestellnummer, falls Sie Mantel und Tasche noch nicht erhalten haben. Teilen Sie uns mit, ob Sie eine Benachrichtigung im Briefkasten gefunden haben. Mit der Sendungsnummer können wir beim Versanddienst nachfragen, wo das Paket abgegeben wurde."]
+  ],
+  "04": [
+    ["Zuordnung im Kundenkonto", "Diese Rechnung gehört zu Ihrer Bestellung MF-20250403-1749. Beide Artikel sind zusammen berechnet. Der ausgewiesene Gesamtbetrag enthält die Umsatzsteuer, Versandkosten kommen bei diesem Auftrag nicht hinzu. Sie können die beiden Positionen anhand von Artikelname, Größe und Modell mit Ihrer Bestellbestätigung abgleichen."],
+    ["Überweisung und Rückfragen", "Bitte übernehmen Sie die Rechnungsnummer auch dann in den Verwendungszweck, wenn die Überweisung von einem Konto unter einem anderen Namen erfolgt. Bei einer Rückfrage zu einem Artikel nennen Sie uns bitte zusätzlich die betreffende Positionsnummer. Bei einer Frage zu einer bereits veranlassten Zahlung genügen uns für die Suche zunächst Betrag, Überweisungsdatum und Verwendungszweck."]
+  ],
+  "05": [
+    ["Rechnung im Kundenkonto", "Im Kundenkonto KD-0047-ALT sind der Mantel mit 499,00 EUR und die Tasche mit 199,00 EUR unter derselben Rechnung erfasst. Falls Sie die Rechnung beim Durchsehen Ihrer Unterlagen suchen, finden Sie sie in unserer Versandnachricht vom 6. April."],
+    ["Angaben für die Überweisung", "Zahlungsempfängerin ist die ModeFuchs GmbH bei der Musterbank AG. Übernehmen Sie als Verwendungszweck bitte R-20250406-3098. Haben Sie stattdessen Ihre Bestellnummer eingetragen, teilen Sie das unserem Rechnungswesen bitte mit. Wir suchen die Buchung dann auch unter MF-20250403-1749."]
+  ],
+  "06": [
+    ["Stand zu Ihrer Rechnung", "Unsere erste Erinnerung vom 20. April betraf die Warenrechnung mit beiden Positionen. Die dort gesetzte Zahlungsfrist lief am 27. April ab. Die Mahnpauschale erscheint erstmals in der vorliegenden zweiten Mahnung. Für Rückfragen führen wir den Vorgang weiterhin unter der Rechnungsnummer R-20250406-3098."],
+    ["Abgleich mit Ihrem Konto", "Prüfen Sie bei einer bereits veranlassten Zahlung bitte auch den Empfängernamen und den Überweisungsvermerk. Das gilt insbesondere, wenn eine andere Person für Sie überwiesen hat. Unser Forderungsmanagement kann Ihre Angaben dann zusammen mit dem Rechnungswesen mit den Zahlungseingängen abgleichen."]
+  ],
+  "07": [
+    ["Ihre Warenrechnung", "Dieses Schreiben senden wir an die Lieferanschrift aus Ihrem Auftrag vom 3. April. Die 698,00 EUR setzen sich aus 499,00 EUR für den Mantel und 199,00 EUR für die Tasche zusammen. Bitte verwenden Sie bei der Überweisung die oben genannte Rechnungsnummer, damit der Betrag beiden Positionen zugeordnet werden kann."],
+    ["So erreichen Sie uns", "Wenn Sie die Rechnung aus der Versandnachricht nicht mehr zur Hand haben, können Sie bei unserem Kundenservice eine Kopie anfordern. Sollten Sie die Lieferanschrift inzwischen aufgegeben haben, geben Sie uns bei Ihrer Antwort bitte auch die Anschrift an, unter der wir Sie künftig erreichen."]
+  ],
+  "08": [
+    ["Stand der Aufstellung", "Die mit unserer Nachricht vom 4. Mai angesetzten 5,50 EUR sind in der heutigen Aufstellung bereits enthalten. Hinzu kommen die in diesem Schreiben ausgewiesenen 6,80 EUR Zinsen. Bitte geben Sie bei einer Überweisung weiterhin die Rechnungsnummer an, auch wenn Sie nur einen Teil des von uns geforderten Betrags zahlen."],
+    ["Vor der Weitergabe", "Falls Sie den Kaufpreis bereits überwiesen haben, helfen uns das Buchungsdatum und der Verwendungszweck bei der Suche. Bei einer Beanstandung teilen Sie uns bitte mit, ob sie die Warenrechnung, die Mahngebühr oder die Zinsen betrifft. Wir können Ihre Nachricht dann zusammen mit der betreffenden Position zur Rechnung nehmen."]
+  ],
+  "09": [
+    ["Gegenstand der Abtretung", "Herr von Altenhausen hat am 3. April 2025 unter der Kundennummer KD-0047-ALT auf Rechnung bestellt. Der Auftrag MF-20250403-1749 umfasst einen Cashmere-Mantel „Aurelia“, Größe 52, für 499,00 EUR und eine Lederhandtasche „Noa“, Modell „Luca“, für 199,00 EUR. Beide Waren sind in der Rechnung vom 6. April zusammengefasst. Etwaige Forderungen aus anderen Bestellungen des Kunden verbleiben bei uns."],
+    ["Übernahmestand am 8. Juni", "Die Mahngebühr von 5,50 EUR haben wir erstmals am 4. Mai zur Rechnung gebucht. Für die späteren Briefe ist kein weiterer Gebührenbetrag in unserer Aufstellung enthalten. Im Brief vom 22. Mai waren daneben 6,80 EUR Zinsen ausgewiesen. In der heutigen Aufstellung führen wir die Zinsen mit insgesamt 10,80 EUR. Der frühere Zinsbetrag ist darin enthalten. Die 16,30 EUR in der Urkunde sind damit der Nebenforderungssaldo am Tag der Übergabe. Die Differenz zum Gesamtbetrag von 710,30 EUR im letzten Mahnbrief beträgt 4,00 EUR."],
+    ["Einziehung im eigenen Namen", "Sie sollen gegenüber Herrn von Altenhausen unter Ihrer eigenen Firma als Inhaberin der bezeichneten Forderung auftreten und die Zahlung auf Ihr Konto verlangen. Sie tragen das wirtschaftliche Risiko, wenn sich der Kaufpreisanspruch ganz oder teilweise als unbegründet erweist oder beim Kunden nicht beigetrieben werden kann. Spätere Zinsen und Kosten erfassen Sie unter ihrem jeweiligen Entstehungsgrund. Der hier bezifferte Saldo enthält ausschließlich die bis zur Übergabe von uns geführten Positionen."],
+    ["Rechnung und Versandunterlagen", "Frau Wienecke fügt der Übersendung dieser Erklärung die Rechnung bei. Die Anschrift in der Kaiserstraße entspricht dem Kundenstamm bei Übergabe. Für Rückfragen zu den Mahnungen halten wir die Schreiben vom 5. und 22. Mai bereit. Zu dem zweiten Brief liegt das Foto des Einlieferungsbelegs mit der Sendungsnummer RE 4471 2233 887 DE vor. Das Foto dokumentiert die Einlieferung in der Filiale. Wann der Brief dem Kunden ausgehändigt wurde, können wir daraus nicht entnehmen."],
+    ["Eingehende Zahlungen und Einwendungen", "Geht nach der Übergabe noch Geld auf unserem in der Rechnung genannten Geschäftskonto ein, ordnet Frau Wienecke den Eingang anhand der Rechnungsnummer zu. Sie teilt Ihnen Betrag, Buchungstag und Verwendungszweck mit und veranlasst die Weiterleitung unter Ihrem Bearbeitungszeichen. Geht stattdessen eine Beanstandung der Waren oder der Abrechnung bei uns ein, erhalten Sie die Nachricht mit dem Datum des Eingangs, damit Sie den aktuellen Betrag vor einer weiteren Zahlungsaufforderung mit uns abgleichen können."]
+  ],
+  "25": [
+    ["Welche Bestellung ist gemeint?", "Es geht um den Mantel Aurelia und die Tasche Noa aus Ihrer Bestellung MF-20250403-1749. Unser Rechnungswesen führt die beiden Artikel unter einer Rechnungsnummer. Für diese Erinnerung haben wir nur den Kaufpreis angesetzt."],
+    ["Falls sich die Zahlung überschnitten hat", "Finden Sie die Überweisung auf Ihrem Konto, schicken Sie uns bitte das Datum und den eingetragenen Verwendungszweck. Damit können wir auch nach einer Buchung suchen, die unter einem abweichenden Namen eingegangen ist. Für diesen Abgleich brauchen Sie uns keinen vollständigen Kontoauszug zu schicken."]
+  ],
+  "26": [
+    ["Wie sich der offene Betrag zusammensetzt", "Von der genannten Summe entfallen 698,00 EUR auf Mantel und Tasche aus Bestellung MF-20250403-1749. Die weiteren 5,50 EUR setzen wir für die Mahnung an. Die ursprüngliche Warenrechnung finden Sie im Anhang. Deren Endbetrag bleibt derselbe wie bei Ihrer Bestellung."],
+    ["Ihre Rückmeldung", "Wenn Sie uns eine bereits veranlasste Überweisung zuordnen lassen möchten, geben Sie bitte Datum, Betrag und den verwendeten Überweisungsvermerk an. Wenn sich Ihr Einwand nur auf die 5,50 EUR bezieht, schreiben Sie das bitte ausdrücklich dazu, damit die Buchhaltung Ihre Nachricht der richtigen Position zuordnen kann."]
+  ],
+  "27": [
+    ["Buchung zur Warenrechnung", "Der unter Ihrer Rechnungsnummer gefundene Eingang deckt beide Artikel aus der Bestellung vom 3. April ab. Bitte veranlassen Sie wegen einer früheren Zahlungserinnerung keine weitere Überweisung des Kaufpreises. Sie können dieses Schreiben zusammen mit Ihrem eigenen Überweisungsbeleg ablegen."],
+    ["Rückfragen zum Inkassovorgang", "Wir melden die zugeordnete Zahlung der InkassoZentrale. Wenn Sie deren Forderungsaufstellung mit unseren Angaben abgleichen möchten, geben Sie dort das Zeichen IZ-MF-2025-1749 an. Für eine Rückfrage zur Buchung auf unserem Konto ist weiterhin unser Rechnungswesen unter Angabe der Rechnungsnummer erreichbar."]
+  ]
+}

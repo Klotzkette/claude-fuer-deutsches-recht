@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -28,7 +29,39 @@ def schreiben(ziel, inhalt):
             tmp.unlink(missing_ok=True)
 
 
+def arbeitsvermerk_aktualisieren(ident):
+    """Setzt genau einen Arbeitsvermerk aus dem bestehenden Fallbestand neu."""
+    inventar = ROOT / ZIEL / "bestand.json"
+    manifest = json.loads(inventar.read_text(encoding="utf-8"))
+    fall = next((eintrag for eintrag in manifest["faelle"] if eintrag["id"] == ident), None)
+    if fall is None:
+        raise ValueError(f"Unbekannte Aktenkennung: {ident}")
+    key = fall["fallpfad"]
+    quelle = fallquellen()[key]
+    titel, _, vermerk, familie, belege = akte(ROOT, key, quelle, postquellen(ROOT))
+    if (quelle["id"], quelle["seite"], titel, familie) != (ident, fall["quelle"], fall["titel"], fall["familie"]):
+        raise ValueError(f"Aktendaten weichen vom Bestandsverzeichnis ab: {ident}")
+    dateien = {d["format"]: d for d in fall["dateien"] if d["typ"] == "arbeitsvermerk"}
+    ziel = ZIEL / ident
+    for ext in ("docx", "pdf"):
+        if dateien.get(ext, {}).get("pfad") != (ziel / f"arbeitsvermerk.{ext}").as_posix():
+            raise ValueError(f"Arbeitsvermerk fehlt im Bestandsverzeichnis: {ident} ({ext})")
+    for ext, payload in zip(("docx", "pdf"), render_pair(vermerk)):
+        schreiben(ROOT / dateien[ext]["pfad"], payload)
+        dateien[ext]["sha256"] = hashlib.sha256(payload).hexdigest()
+    fall["fundstellen"] = belege
+    schreiben(inventar, (json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode())
+    print(f"{ident}: Word- und PDF-Arbeitsvermerk aktualisiert.")
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--arbeitsvermerk", metavar="AKTENKENNUNG",
+                        help="Nur den Word- und PDF-Arbeitsvermerk dieses Falls aktualisieren.")
+    args = parser.parse_args()
+    if args.arbeitsvermerk:
+        arbeitsvermerk_aktualisieren(args.arbeitsvermerk)
+        return
     faelle = []
     posts = postquellen(ROOT)
     for key, quelle in fallquellen().items():

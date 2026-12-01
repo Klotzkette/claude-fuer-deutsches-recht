@@ -59,4 +59,4 @@ Beide ZIPs sind flach und enthalten eine UTF-8-README.txt mit dem zweisprachigen
 | `15_Betriebsnotiz_CuveEst.docx` | Schichtausfälle und Ersatzbetrieb bis 14 Oktober | 1 |
 | `16_Rueckmeldung_Labor_und_Termin.eml` | RI26048 Laborbericht und weiterer gemeinsamer Lauf | 1 |
 
-Downloadstand für Pluginversion 1.0.0 und Release-Tag `un-kaufrecht-cisg-v1.0.0`. [Weitere CISG-Akten](../../un-kaufrecht-cisg/testakte/README.md).
+[Weitere CISG-Akten](../../un-kaufrecht-cisg/testakte/README.md).

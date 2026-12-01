@@ -148,6 +148,89 @@ class PreservationTests(unittest.TestCase):
 
 
 class ConsolidationEditionTests(unittest.TestCase):
+    def test_insolvenzpraxis_links_restore_only_the_two_reviewed_readmes(self):
+        from consolidation_editions import PRAXIS_READMES, before_praxismaterial, register, sha
+
+        root = Path(__file__).resolve().parents[1]
+        for name in PRAXIS_READMES:
+            with self.subTest(name=name):
+                current = (root / name).read_bytes()
+                original = before_praxismaterial(root, name, current)
+                self.assertNotEqual(current, original)
+                self.assertEqual(sha(original), register(root)["edition"][name]["after_sha256"])
+                self.assertEqual(before_praxismaterial(root, name, original), original)
+                for altered in (current + b"X", current.replace(b"<!-- END insolvenzpraxis-material -->",
+                                                                b"Fremder Link\n<!-- END insolvenzpraxis-material -->")):
+                    with self.assertRaises(ValueError):
+                        before_praxismaterial(root, name, altered)
+
+    def test_modefuchs_matches_protected_blobs_without_git_and_rejects_substitution(self):
+        from unittest.mock import patch
+
+        from akten_erhaltungsfassungen import geprueft
+        import modefuchs_erhaltungsfassungen as modefuchs
+
+        root = Path(__file__).resolve().parents[1]
+        manifest = geprueft(root / modefuchs.ORDNER / "bestand.json", modefuchs.REGISTER_SHA256)
+        inventory = json.loads((root / V["INVENTORY"]).read_bytes())
+        blobs = {row["path"]: row["git_blob"] for row in inventory["protected_files"]}
+        self.assertEqual(len(manifest["dateien"]), 48)
+        with tempfile.TemporaryDirectory() as tmp, patch("subprocess.run", side_effect=AssertionError("Git-Aufruf")):
+            datei = Path(tmp) / "probe"
+            for name in [*manifest["dateien"], modefuchs.KATALOG]:
+                with self.subTest(name=name):
+                    self.assertTrue(V["same_stored_blob"](root / name, blobs[name], root, name, None))
+            for name in (modefuchs.KORRESPONDENZ, modefuchs.FALL + "originale/09_Abtretungserklaerung_08-06-2025.pdf"):
+                aktuell = (root / name).read_bytes()
+                rollback = modefuchs.vorher(root, name, aktuell, geprueft)
+                for falsche_bytes in (aktuell + b"X", rollback, (root / modefuchs.FALL / "Dokument1.pdf").read_bytes()):
+                    datei.write_bytes(falsche_bytes)
+                    self.assertFalse(V["same_stored_blob"](datei, blobs[name], root, name, None), name)
+            name = modefuchs.KATALOG
+            katalog = (root / name).read_bytes()
+            zeile, = [s for s in katalog.splitlines(keepends=True) if s.startswith(modefuchs.ZEILENANFANG)]
+            for falsch in (katalog + zeile, katalog.replace(zeile, b""), b"Fremde Fallzeile\n" + katalog):
+                datei.write_bytes(falsch)
+                self.assertFalse(V["same_stored_blob"](datei, blobs[name], root, name, None))
+
+    def test_neuralis_readmes_reach_the_previously_recorded_editions(self):
+        from akten_erhaltungsfassungen import register as aktenregister, vor_neuralis
+        from consolidation_editions import register, sha
+
+        root = Path(__file__).resolve().parents[1]
+        plugin = "sozialversicherungspflicht-pruefer/README.md"
+        fall = "testakten/statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/README.md"
+        fruehere_hashes = {
+            plugin: register(root)["edition"][plugin]["after_sha256"],
+            fall: aktenregister(root)["dateien"][fall]["fallausgabe"]["nachher"],
+        }
+        for name, erwartet in fruehere_hashes.items():
+            with self.subTest(name=name):
+                aktuell = (root / name).read_bytes()
+                frueher = vor_neuralis(root, name, aktuell)
+                self.assertEqual(sha(frueher), erwartet)
+                for unzulaessig in (aktuell + b"Fremder Zusatz", frueher):
+                    with self.assertRaises(ValueError):
+                        vor_neuralis(root, name, unzulaessig)
+
+    def test_neuralis_index_preserves_unrelated_edits_for_the_historical_check(self):
+        from akten_erhaltungsfassungen import vorher, vor_neuralis
+
+        root = Path(__file__).resolve().parents[1]
+        name = "testakten/README.md"
+        aktuell = (root / name).read_bytes()
+        zurueck = vor_neuralis(root, name, aktuell)
+        zusatz = b"Separater Dokumentationsstand\n"
+        self.assertEqual(vor_neuralis(root, name, zusatz + aktuell), zusatz + zurueck)
+        with self.assertRaises(ValueError):
+            vorher(root, name, zusatz + aktuell)
+        fall = next(row for row in aktuell.splitlines(keepends=True)
+                    if row.startswith(b"| [`neuralis-medtech-erlangen-gestaltungsakte/`"))
+        for geaendert in (aktuell.replace(fall, b""), aktuell + fall,
+                          aktuell.replace(fall, fall.replace(b"32 Prozent", b"50 Prozent"))):
+            with self.assertRaises(ValueError):
+                vor_neuralis(root, name, geaendert)
+
     def test_historisches_register_ist_bytegleich_und_reproduzierbar_gepackt(self):
         import gzip
         from hashlib import sha256

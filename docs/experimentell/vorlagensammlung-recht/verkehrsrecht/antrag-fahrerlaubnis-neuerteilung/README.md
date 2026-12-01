@@ -45,9 +45,9 @@ Fristen und Voraussetzungen:
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Seit dem 1. April 2024 enthält § 13a FeV die eigenständigen Begutachtungstatbestände für Cannabis. § 14 FeV betrifft weiterhin andere Betäubungsmittel und psychoaktiv wirkende Arzneimittel. Eine Gutachtenaufforderung ist regelmäßig nicht isoliert anfechtbar; amtlicher Prüfanker zur Verfahrensstellung und zu § 11 Abs. 6 FeV ist [BVerwG, Urteil vom 17. November 2016 — 3 C 20.15](https://www.bverwg.de/171116U3C20.15.0).
 

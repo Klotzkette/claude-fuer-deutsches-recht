@@ -1,0 +1,195 @@
+{
+  "00": [
+    ["bezug", "InkassoZentrale GmbH ./. Gottlieb von Altenhausen\nKaufvertrag: ModeFuchs GmbH\nAktenzeichen: IZ-MF-2025-1749 / BRZ-2025-447-MF"],
+    ["tabelle", [
+      ["Nr.", "Dokument", "Datum", "Urheber"],
+      ["01", "Bestellbestätigung", "03.04.2025", "ModeFuchs GmbH"],
+      ["02", "Versandbestätigung", "06.04.2025", "ModeFuchs GmbH"],
+      ["03", "Zustellbestätigung", "08.04.2025", "ModeFuchs GmbH"],
+      ["04", "Rechnung R-20250406-3098", "06.04.2025", "ModeFuchs GmbH"],
+      ["05", "Erste Zahlungserinnerung (E-Mail)", "20.04.2025", "ModeFuchs GmbH"],
+      ["06", "Zweite Mahnung (E-Mail)", "04.05.2025", "ModeFuchs GmbH"],
+      ["07", "Erste Mahnung per Post", "05.05.2025", "ModeFuchs GmbH"],
+      ["08", "Zweite Mahnung per Post", "22.05.2025", "ModeFuchs GmbH"],
+      ["09", "Abtretungserklärung", "08.06.2025", "ModeFuchs GmbH"],
+      ["10", "Inkassoschreiben", "10.06.2025", "InkassoZentrale GmbH"],
+      ["11", "Letzte Inkassoaufforderung", "25.06.2025", "InkassoZentrale GmbH"],
+      ["12", "Gebührenrechnung Inkasso", "10.06.2025", "InkassoZentrale GmbH"],
+      ["13", "Interner Eingangsvermerk Inkasso", "08.06.2025", "InkassoZentrale GmbH"],
+      ["14", "Interner Sachstandsvermerk Inkasso", "18.06.2025", "InkassoZentrale GmbH"],
+      ["15", "Zahlungsnotiz Inkasso", "01.07.2025", "InkassoZentrale GmbH"],
+      ["16", "Aktenvermerk RA Brezelmann", "27.06.2025", "RA Brezelmann"],
+      ["17", "Mandatsblatt BRZ-2025-447-MF", "27.06.2025", "Kanzlei Brezelmann"],
+      ["18", "E-Mail Altenhausen an RA Brezelmann", "27.06.2025", "Gottlieb von Altenhausen"],
+      ["19", "Kontoauszug Altenhausen", "26.06.2025", "Musterbank Nürnberg"],
+      ["20", "Anwaltsschreiben an InkassoZentrale", "30.06.2025", "RA Brezelmann"],
+      ["21", "Mahnbescheid-Antrag InkassoZentrale", "05.07.2025", "InkassoZentrale GmbH"],
+      ["22", "Widerspruch Mahnbescheid", "18.07.2025", "RA Brezelmann"],
+      ["23", "Klageschrift InkassoZentrale", "25.07.2025", "InkassoZentrale GmbH"],
+      ["24", "Klageerwiderung RA Brezelmann", "15.08.2025", "RA Brezelmann"],
+      ["25", "E-Mail Zahlungserinnerung ModeFuchs", "20.04.2025", "ModeFuchs GmbH"],
+      ["26", "E-Mail Zweite Mahnung ModeFuchs", "04.05.2025", "ModeFuchs GmbH"],
+      ["27", "Zahlungsbestätigung ModeFuchs", "30.06.2025", "ModeFuchs GmbH"]
+    ]],
+    ["text", "Hinweis: Das Verzeichnis bildet den Eingangsstapel der Inkasso- und Zahlungsklageakte ab. Originale und Kanzleinotizen sind in der Reihenfolge der laufenden Nummern abgelegt."],
+    ["ergaenzung", null]
+  ],
+  "01": [
+    ["anschrift", "Herrn\nGottlieb von Altenhausen\nKaiserstraße 47\n90403 Nürnberg"],
+    ["bezug", "Auftragsnr.: MF-20250403-1749\nMusterstadt, den 03.04.2025"],
+    ["titel", "Bestellbestätigung"],
+    ["text", "Hochgeehrter Herr von Altenhausen,"],
+    ["text", "wir bestätigen hiermit den Eingang Ihrer Bestellung vom 03.04.2025 mit der Auftragsnummer MF-20250403-1749. Sie haben bei uns die folgenden Artikel verbindlich geordert:"],
+    ["tabelle", [
+      ["Pos.", "Artikel", "Größe", "Einzelpreis"],
+      ["1", "Cashmere-Mantel „Aurelia“", "52", "€ 499,00"],
+      ["2", "Lederhandtasche „Noa“, Modell „Luca“", "–", "€ 199,00"],
+      ["", "Gesamtbetrag:", "", "€ 698,00"]
+    ]],
+    ["text", "Sie haben die Zahlungsart „Kauf auf Rechnung“ gewählt. Damit ist der Rechnungsbetrag innerhalb von 14 Tagen nach Zugang der Rechnung fällig. Wir bitten um Überweisung bis spätestens zum 17.04.2025."],
+    ["text", "Die Lieferung erfolgt an Ihre Anschrift, Kaiserstraße 47, 90403 Nürnberg. Es gelten unsere Allgemeinen Geschäftsbedingungen sowie die gesetzlichen Bestimmungen zum Widerrufsrecht."],
+    ["text", "Wir danken für Ihr Vertrauen in unser Unternehmen und versichern Ihnen die ordnungsgemäße Abwicklung Ihrer Bestellung."],
+    ["ergaenzung", null],
+    ["gruss", "Mit vorzüglicher Hochachtung\nModeFuchs GmbH — Kundenservice"]
+  ],
+  "02": [
+    ["anschrift", "Herrn\nGottlieb von Altenhausen\nKaiserstraße 47\n90403 Nürnberg"],
+    ["bezug", "Bestellnr.: MF-20250403-1749\nMusterstadt, den 06.04.2025"],
+    ["titel", "Versandbestätigung"],
+    ["text", "Sehr geehrter Herr von Altenhausen,"],
+    ["text", "wir informieren Sie hiermit, dass Ihre Bestellung MF-20250403-1749 am 06.04.2025 an unseren Versanddienstleister übergeben wurde."],
+    ["text", "Die Sendungsnummer lautet: MF-SND-987654321"],
+    ["text", "Voraussichtlicher Zustelltermin: 08.04.2025"],
+    ["text", "Ihr Paket enthält den Cashmere-Mantel „Aurelia“ sowie die Lederhandtasche „Noa“. Während des Transports besteht Versicherungsschutz."],
+    ["text", "Sie können die Sendung jederzeit online unter www.modefuchs.de/tracking nachverfolgen. Wir danken für Ihr Vertrauen."],
+    ["ergaenzung", null],
+    ["gruss", "Mit verbindlichen Grüßen\nIhr ModeFuchs Versandteam"]
+  ],
+  "03": [
+    ["anschrift", "Herrn\nGottlieb von Altenhausen\nKaiserstraße 47\n90403 Nürnberg"],
+    ["bezug", "Bestellnr.: MF-20250403-1749\nMusterstadt, den 08.04.2025"],
+    ["titel", "Zustellbestätigung"],
+    ["text", "Sehr geehrter Herr von Altenhausen,"],
+    ["text", "Ihre Bestellung MF-20250403-1749 wurde am 08.04.2025 um 11:58 Uhr an Ihrer Anschrift zugestellt. Die ordnungsgemäße Übergabe wurde vom Zustelldienst bestätigt."],
+    ["text", "Wir hoffen, dass die Waren Ihren Erwartungen entsprechen. Sollten Sie Fragen haben, stehen wir Ihnen gerne zur Verfügung."],
+    ["ergaenzung", null],
+    ["gruss", "Mit verbindlichen Grüßen\nModeFuchs GmbH"]
+  ],
+  "04": [
+    ["anschrift", "Herrn\nGottlieb von Altenhausen\nKaiserstraße 47\n90403 Nürnberg"],
+    ["titel", "Rechnung"],
+    ["bezug", "Rechnungsnr.: R-20250406-3098\nRechnungsdatum: 06.04.2025\nFälligkeitsdatum: 17.04.2025\nLieferdatum: 06.04.2025\nKundennr.: KD-0047-ALT"],
+    ["tabelle", [
+      ["Pos.", "Bezeichnung", "Menge", "Einzelpreis", "Gesamtpreis"],
+      ["1", "Cashmere-Mantel „Aurelia“, Gr. 52", "1", "€ 499,00", "€ 499,00"],
+      ["2", "Lederhandtasche „Noa“, Mod. „Luca“", "1", "€ 199,00", "€ 199,00"]
+    ]],
+    ["tabelle", [
+      ["Nettobetrag:", "€ 586,55"],
+      ["zzgl. 19% USt:", "€ 111,45"],
+      ["Gesamtbetrag:", "€ 698,00"]
+    ]],
+    ["text", "Zahlungsbedingungen: Wir bitten um Überweisung binnen 14 Tagen ohne Abzug auf das oben genannte Konto. Bitte geben Sie stets die Rechnungsnummer R-20250406-3098 an."],
+    ["ergaenzung", null],
+    ["gruss", "Mit verbindlichen Grüßen\nModeFuchs GmbH — Rechnungswesen"]
+  ],
+  "05": [
+    ["anschrift", "Herrn\nGottlieb von Altenhausen\nKaiserstraße 47\n90403 Nürnberg"],
+    ["bezug", "Rechnung Nr.: R-20250406-3098\nMusterstadt, den 20.04.2025"],
+    ["titel", "Erste Zahlungserinnerung"],
+    ["text", "Sehr geehrter Herr von Altenhausen,"],
+    ["text", "unsere Buchhaltung hat festgestellt, dass die Rechnung R-20250406-3098 in Höhe von € 698,00 trotz Fälligkeit am 17.04.2025 noch nicht ausgeglichen wurde."],
+    ["text", "Wir bitten Sie, den Betrag binnen sieben Tagen, also bis zum 27.04.2025, auf unser Konto zu überweisen."],
+    ["text", "Sollten Sie die Zahlung bereits veranlasst haben, betrachten Sie dieses Schreiben als erledigt."],
+    ["ergaenzung", null],
+    ["gruss", "Mit verbindlichen Grüßen\nModeFuchs GmbH — Rechnungswesen"]
+  ],
+  "06": [
+    ["anschrift", "Herrn\nGottlieb von Altenhausen\nKaiserstraße 47\n90403 Nürnberg"],
+    ["bezug", "Rechnung Nr.: R-20250406-3098\nMusterstadt, den 04.05.2025"],
+    ["titel", "Zweite Mahnung"],
+    ["text", "Sehr geehrter Herr von Altenhausen,"],
+    ["text", "unsere Rechnung R-20250406-3098 ist trotz erster Erinnerung weiterhin offen. Damit befinden Sie sich gemäß § 286 BGB im Zahlungsverzug."],
+    ["text", "Wir sehen uns daher veranlasst, eine Mahnpauschale von € 5,50 hinzuzurechnen. Der aktuelle Forderungsstand beträgt € 703,50. Wir setzen Ihnen hiermit eine letzte Frist zur Zahlung bis zum 11.05.2025."],
+    ["text", "Sollten wir bis zu diesem Zeitpunkt keinen Zahlungseingang verzeichnen, werden wir ohne weitere Ankündigung rechtliche Schritte einleiten."],
+    ["ergaenzung", null],
+    ["gruss", "Mit verbindlichen Grüßen\nModeFuchs GmbH — Forderungsmanagement"]
+  ],
+  "07": [
+    ["anschrift", "Herrn\nGottlieb von Altenhausen\nKaiserstraße 47\n90403 Nürnberg"],
+    ["bezug", "Rechnung Nr.: R-20250406-3098\nMusterstadt, den 05.05.2025"],
+    ["titel", "Mahnung"],
+    ["text", "Sehr geehrter Herr von Altenhausen,"],
+    ["text", "trotz wiederholter Hinweise ist die Rechnung R-20250406-3098 bislang nicht beglichen worden. Wir mahnen Sie hiermit förmlich ab und fordern Sie auf, den Betrag von € 698,00 bis spätestens 12.05.2025 zu begleichen."],
+    ["text", "Für den Fall, dass die Zahlung bereits erfolgt ist, betrachten Sie dieses Schreiben als gegenstandslos."],
+    ["ergaenzung", null],
+    ["gruss", "Mit verbindlichen Grüßen\nModeFuchs GmbH"]
+  ],
+  "08": [
+    ["anschrift", "Herrn\nGottlieb von Altenhausen\nKaiserstraße 47\n90403 Nürnberg"],
+    ["bezug", "Rechnung Nr.: R-20250406-3098\nMusterstadt, den 22.05.2025"],
+    ["titel", "Letzte Mahnung vor Inkassoübergabe"],
+    ["text", "Sehr geehrter Herr von Altenhausen,"],
+    ["text", "da Sie unsere Forderung trotz mehrfacher Erinnerung nicht ausgeglichen haben, setzen wir Ihnen hiermit eine letzte Frist bis zum 02.06.2025."],
+    ["text", "Der aktuelle Forderungsstand beträgt € 710,30 (bestehend aus dem Ursprungsbetrag von € 698,00, einer Mahngebühr von € 5,50 sowie Verzugszinsen gemäß § 288 BGB in Höhe von € 6,80)."],
+    ["text", "Sollten wir bis dahin keinen Zahlungseingang feststellen, übergeben wir die Forderung an ein Inkassounternehmen. Die dadurch entstehenden zusätzlichen Kosten gehen zu Ihren Lasten."],
+    ["ergaenzung", null],
+    ["gruss", "Mit verbindlichen Grüßen\nModeFuchs GmbH — Forderungsmanagement"]
+  ],
+  "09": [
+    ["anschrift", "InkassoZentrale GmbH\nFriedrich-Krause-Ufer 42\n13353 Berlin"],
+    ["bezug", "Musterstadt, den 08.06.2025"],
+    ["text", "Sehr geehrte Damen und Herren,"],
+    ["text", "hiermit treten wir, die ModeFuchs GmbH, Kaiserplatz 12, 10002 Musterstadt, die nachfolgend bezeichnete Forderung an die InkassoZentrale GmbH, Friedrich-Krause-Ufer 42, 13353 Berlin, ab:"],
+    ["abschnitt", "Forderung aus Rechnung Nr. R-20250406-3098"],
+    ["tabelle", [
+      ["Schuldner:", "Herr Gottlieb von Altenhausen, Kaiserstraße 47, 90403 Nürnberg"],
+      ["Hauptforderung:", "€ 698,00"],
+      ["Nebenforderungen (Mahngebühren, Verzugszinsen):", "€ 16,30"],
+      ["Gesamtforderung:", "€ 714,30"]
+    ]],
+    ["text", "Die Abtretung umfasst die Hauptforderung nebst sämtlicher Nebenforderungen, einschließlich künftiger Zinsen und Kosten. Mit der Abtretung gehen sowohl Bonitäts- als auch Veritätsrisiko auf die Zessionarin über."],
+    ["text", "Wir bestätigen, dass die Forderung besteht und fällig ist. Der Schuldner wurde mehrfach schriftlich (per E-Mail und per Post) gemahnt. Ein Zahlungseingang ist bislang nicht erfolgt."],
+    ["ergaenzung", null],
+    ["gruss", "Mit verbindlichen Grüßen\nModeFuchs GmbH\nFriedrich-Heinrich von Streithofen, Geschäftsführer"]
+  ],
+  "25": [
+    ["tabelle", [
+      ["Von:", "rechnungswesen@modefuchs.de"],
+      ["An:", "gottlieb.altenhausen@mustermail.de"],
+      ["Datum:", "20.04.2025, 09:00 Uhr (automatisch versendet)"],
+      ["Betreff:", "Zahlungserinnerung – Rechnung R-20250406-3098"]
+    ]],
+    ["text", "Sehr geehrter Herr von Altenhausen,"],
+    ["text", "unsere Buchhaltung hat festgestellt, dass die Rechnung R-20250406-3098 in Höhe von € 698,00 trotz Fälligkeit am 17.04.2025 noch nicht ausgeglichen wurde. Wir bitten Sie, den Betrag binnen sieben Tagen, also bis zum 27.04.2025, auf unser Konto zu überweisen."],
+    ["text", "Sollten Sie die Zahlung bereits veranlasst haben, betrachten Sie diese E-Mail als gegenstandslos."],
+    ["ergaenzung", null],
+    ["gruss", "Mit verbindlichen Grüßen\nModeFuchs GmbH — Rechnungswesen\nDies ist eine automatisch generierte Nachricht."]
+  ],
+  "26": [
+    ["tabelle", [
+      ["Von:", "forderungsmanagement@modefuchs.de"],
+      ["An:", "gottlieb.altenhausen@mustermail.de"],
+      ["Datum:", "04.05.2025, 10:15 Uhr"],
+      ["Betreff:", "DRINGEND: Zweite Mahnung – Rechnung R-20250406-3098"]
+    ]],
+    ["text", "Sehr geehrter Herr von Altenhausen,"],
+    ["text", "unsere Rechnung R-20250406-3098 ist trotz erster Erinnerung weiterhin offen. Damit befinden Sie sich gemäß § 286 BGB im Zahlungsverzug."],
+    ["text", "Wir sehen uns daher veranlasst, eine Mahnpauschale von € 5,50 hinzuzurechnen. Der aktuelle Forderungsstand beträgt € 703,50. Wir setzen Ihnen hiermit eine letzte Frist zur Zahlung bis zum 11.05.2025."],
+    ["text", "Sollten wir bis zu diesem Zeitpunkt keinen Zahlungseingang verzeichnen, werden wir ohne weitere Ankündigung rechtliche Schritte einleiten."],
+    ["ergaenzung", null],
+    ["gruss", "Mit verbindlichen Grüßen\nModeFuchs GmbH — Forderungsmanagement"]
+  ],
+  "27": [
+    ["anschrift", "Herrn\nGottlieb von Altenhausen\nLorenzer Straße 3\n90402 Nürnberg"],
+    ["bezug", "Rechnung Nr.: R-20250406-3098\nMusterstadt, den 30.06.2025"],
+    ["titel", "Zahlungsbestätigung"],
+    ["text", "Sehr geehrter Herr von Altenhausen,"],
+    ["text", "wir bestätigen hiermit den Eingang Ihrer Zahlung in Höhe von € 698,00 am 28.06.2025 auf unserem Konto. Die Zahlung wurde der Rechnung R-20250406-3098 zugeordnet."],
+    ["text", "Damit ist die Hauptforderung aus der o.g. Rechnung vollständig beglichen."],
+    ["text", "Hinweis: Wir weisen darauf hin, dass die Forderung zwischenzeitlich an die InkassoZentrale GmbH abgetreten wurde. Etwaige Nebenforderungen (Mahngebühren, Verzugszinsen, Inkassokosten) werden unmittelbar von der InkassoZentrale GmbH geltend gemacht. Wir bitten Sie, sich hierzu direkt an die InkassoZentrale GmbH zu wenden."],
+    ["text", "Wir danken für die Begleichung der Rechnung."],
+    ["ergaenzung", null],
+    ["gruss", "Mit verbindlichen Grüßen\nModeFuchs GmbH — Rechnungswesen"]
+  ]
+}

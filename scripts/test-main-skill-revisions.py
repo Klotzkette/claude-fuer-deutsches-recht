@@ -37,6 +37,32 @@ class WerkstattRevisionTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             workshop.previous(root, name, current, plugin="anderes-plugin")
 
+    def test_family_course_proves_each_path_owner_and_new_bytes(self):
+        root = Path(__file__).resolve().parents[1]
+        rows = workshop.proof(root, workshop.FAMILY_PIN)["files"]
+        self.assertEqual(len(rows), 16)
+        self.assertIn("fachanwalt-familienrecht/fachanwalt-familienrecht-hauptproblem.md", rows)
+        self.assertEqual(sum(name.endswith("/SKILL.md") for name in rows), 10)
+        with tempfile.TemporaryDirectory() as directory:
+            fixture = Path(directory)
+            archive = Path(workshop.FAMILY_PIN["path"])
+            put(fixture, archive, (root / archive).read_bytes())
+            for name, row in rows.items():
+                with self.subTest(name=name):
+                    current = (root / name).read_bytes()
+                    old = workshop.previous(fixture, name, current, plugin=workshop.FAMILY_PLUGIN)
+                    self.assertNotEqual(old, current)
+                    self.assertEqual(workshop.digest(old), row["before_sha256"])
+                    with self.assertRaises(ValueError):
+                        workshop.previous(fixture, name, current + b"X")
+                    with self.assertRaises(ValueError):
+                        workshop.previous(fixture, name, current, plugin="anderes-plugin")
+            self.assertEqual(workshop.previous(fixture, "fremdes-plugin/README.md", b"X"), b"X")
+            import gzip
+            (fixture / archive).write_bytes(gzip.compress(b"{}"))
+            with self.assertRaises(ValueError):
+                workshop.proof(fixture, workshop.FAMILY_PIN)
+
     def test_activated_links_restore_the_same_historical_bytes(self):
         root = Path(__file__).resolve().parents[1]
         found = False

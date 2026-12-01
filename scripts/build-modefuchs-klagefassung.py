@@ -1,113 +1,34 @@
 #!/usr/bin/env python3
-"""Build the editable pleading and check its text against the retained PDF."""
+"""Setzt Klage und Klageerwiderung als bearbeitbare Entwürfe aus den Aktenbelegen."""
 
 import difflib
 import io
-import re
+import json
 from pathlib import Path
 
-import pypdfium2
 from docx import Document
 from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT, WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
-from PIL import ImageOps
-from pypdf import PdfReader
-from reportlab.pdfgen.canvas import Canvas
 
 from akteneingang.dokumente import office_bytes
-from modefuchs_briefpapier import draw_brand
+from modefuchs_briefpapier import BRANDS, CONTACTS, STATIONERY, brand_logo_png
 
 
 ROOT = Path(__file__).resolve().parents[1]
 CASE = ROOT / "testakten/inkasso-zahlungsklage-modefuchs"
-SOURCE = CASE / "originale/23_Klageschrift_InkassoZentrale_25-07-2025.pdf"
-OUTPUT = CASE / "30_Klage_Arbeitsfassung_20250725.docx"
+FIXTURES = ROOT / "scripts/fixtures/modefuchs"
+FILES = {
+    "23": CASE / "30_Klage_Arbeitsfassung_20250725.docx",
+    "24": CASE / "32_Klageerwiderung_Arbeitsfassung_20250815.docx",
+}
 FONT = "Times New Roman"
-INK = RGBColor.from_string("17394D")
 MUTED = RGBColor.from_string("435965")
 
-LETTERHEAD = (
-    "InkassoZentrale GmbH",
-    "Friedrich-Krause-Ufer 42 · 13353 Berlin · HRB 227771 B · AG Charlottenburg",
-    "Geschäftsführer: Dr. Marvin Rüter, Constanze Lehnhardt",
-    "Bank: Musterbank Nord AG · IBAN: DE55 2222 5555 0000 9988 12 · BIC: MNORDEHH",
-    "Tel.: 030 88 71 22 990 · Fax: 030 88 71 22 991 · kontakt@inkassozentrale-gmbh.de",
-)
 
-REQUESTS = (
-    "€ 698,00 nebst Zinsen in Höhe von 5 Prozentpunkten über dem jeweiligen Basiszinssatz seit dem 18.04.2025 zu zahlen,",
-    "Mahngebühren in Höhe von € 5,50 zu zahlen,",
-    "vorgerichtliche Inkassokosten in Höhe von € 83,54 nebst Zinsen in Höhe von 5 Prozentpunkten über dem jeweiligen Basiszinssatz seit Rechtshängigkeit zu zahlen,",
-    "Verzugszinsen in Höhe von € 10,80 zu zahlen.",
-)
-
-SECTIONS = (
-    ("Aktivlegitimation", (
-        ("body", "Die Klägerin ist aufgrund Abtretungserklärung vom 08.06.2025 Inhaberin der streitgegenständlichen Forderung. Die ModeFuchs GmbH, Kaiserplatz 12, 10002 Musterstadt, hat die Forderung aus der Rechnung R-20250406-3098 samt sämtlicher Nebenforderungen an die Klägerin abgetreten."),
-        ("evidence", "Beweis: Abtretungserklärung vom 08.06.2025 (Anlage K 1)"),
-    )),
-    ("Kaufvertrag und Lieferung", (
-        ("body", "Der Beklagte bestellte am 03.04.2025 über den Online-Shop der ModeFuchs GmbH unter der Auftragsnummer MF-20250403-1749 folgende Waren:"),
-        ("item", "– 1 Stück Cashmere-Mantel „Aurelia“, Größe 52, Preis: € 499,00"),
-        ("item", "– 1 Stück Lederhandtasche „Noa“, Modell „Luca“, Preis: € 199,00"),
-        ("body", "Der Gesamtkaufpreis beträgt € 698,00. Der Beklagte wählte die Zahlungsart „Kauf auf Rechnung“ mit einer Zahlungsfrist von 14 Tagen nach Rechnungszugang."),
-        ("evidence", "Beweis: Bestellbestätigung vom 03.04.2025 (Anlage K 2)"),
-        ("body", "Die Waren wurden am 06.04.2025 versandt und am 08.04.2025 an der Anschrift des Beklagten zugestellt. Die ordnungsgemäße Zustellung wurde vom Zustelldienst bestätigt."),
-        ("evidence", "Beweis: Versandbestätigung vom 06.04.2025 (Anlage K 3), Zustellbestätigung vom 08.04.2025 (Anlage K 4)"),
-    )),
-    ("Rechnung und Fälligkeit", (
-        ("body", "Die ModeFuchs GmbH stellte am 06.04.2025 die Rechnung R-20250406-3098 über € 698,00 aus. Die Rechnung wurde dem Beklagten zusammen mit der Versandbestätigung per E-Mail übermittelt. Das Fälligkeitsdatum wurde entsprechend der vereinbarten Zahlungsbedingungen auf den 17.04.2025 bestimmt."),
-        ("evidence", "Beweis: Rechnung R-20250406-3098 vom 06.04.2025 (Anlage K 5)"),
-    )),
-    ("Verzug des Beklagten", (
-        ("body", "Der Beklagte hat den Kaufpreis trotz Fälligkeit am 17.04.2025 nicht gezahlt. Der Verzug ist gemäß Paragraf 286 Abs. 2 Nr. 1 BGB automatisch eingetreten, da für die Leistung eine Zeit nach dem Kalender bestimmt war. Einer Mahnung bedurfte es daher nicht."),
-        ("body", "Gleichwohl wurde der Beklagte mehrfach gemahnt:"),
-        ("item", "– Erste Zahlungserinnerung per E-Mail am 20.04.2025"),
-        ("item", "– Zweite Mahnung per E-Mail am 04.05.2025"),
-        ("item", "– Erste Mahnung per Post am 05.05.2025"),
-        ("item", "– Zweite Mahnung per Post am 22.05.2025 mit letzter Frist zum 02.06.2025"),
-        ("evidence", "Beweis: Mahnschreiben (Anlagen K 6 bis K 9)"),
-    )),
-    ("Inkassotätigkeit", (
-        ("body", "Nach fruchtlosem Ablauf sämtlicher Zahlungsfristen hat die ModeFuchs GmbH die Forderung am 08.06.2025 an die Klägerin abgetreten. Die Klägerin hat den Beklagten mit Schreiben vom 10.06.2025 und erneut mit Schreiben vom 25.06.2025 außergerichtlich zur Zahlung aufgefordert."),
-        ("evidence", "Beweis: Inkassoschreiben vom 10.06.2025 (Anlage K 10), letzte Inkassoaufforderung vom 25.06.2025 (Anlage K 11)"),
-    )),
-    ("Anspruch auf Verzugszinsen", (
-        ("body", "Der Beklagte schuldet gemäß Paragrafen 288 Abs. 1, 286 BGB Verzugszinsen in Höhe von 5 Prozentpunkten über dem jeweiligen Basiszinssatz seit dem 18.04.2025 (Tag nach Eintritt der Fälligkeit). Der Basiszinssatz beträgt zum maßgeblichen Zeitpunkt 3,37 %, sodass sich ein Verzugszinssatz von 8,37 % ergibt. Die bis zum Tag der Klageeinreichung aufgelaufenen Verzugszinsen betragen € 10,80."),
-    )),
-    ("Anspruch auf Erstattung der Inkassokosten", (
-        ("body", "Die Klägerin macht zudem Inkassokosten als Verzugsschaden gemäß Paragrafen 280 Abs. 1, Abs. 2, 286 BGB geltend. Die Erstattungsfähigkeit von Inkassokosten bei berechtigter Forderung und Schuldnerverzug ist in der Rechtsprechung des Bundesgerichtshofs anerkannt (vgl. BGH, Urt. v. 22.10.2019 – VIII ZR 95/18)."),
-        ("body", "Die Inkassokosten sind gemäß Paragraf 13e RVG auf die Höhe einer entsprechenden anwaltlichen Geschäftsgebühr gedeckelt. Die hier geltend gemachte 1,3-Geschäftsgebühr nach Nr. 2300 VV RVG bei einem Gegenstandswert von € 698,00 beläuft sich auf € 58,50 zuzüglich Auslagenpauschale (€ 11,70, Nr. 7002 VV RVG) und 19 % USt (€ 13,34), mithin insgesamt € 83,54."),
-        ("evidence", "Beweis: Gebührenrechnung der Klägerin vom 10.06.2025 (Anlage K 12)"),
-    )),
-    ("Mahngebühren", (
-        ("body", "Ferner macht die Klägerin Mahngebühren in Höhe von € 5,50 geltend. Diese wurden von der Ursprungsgläubigerin ModeFuchs GmbH im Rahmen der zweiten Mahnung (04.05.2025) berechnet und sind als Verzugsschaden gemäß Paragrafen 280, 286 BGB erstattungsfähig."),
-    )),
-    ("Zuständigkeit", (
-        ("body", "Das Amtsgericht Nürnberg ist sachlich zuständig gemäß Paragrafen 23 Nr. 1, 71 Abs. 1 GVG, da der Streitwert € 5.000,00 nicht übersteigt. Die örtliche Zuständigkeit ergibt sich aus Paragraf 13 ZPO (allgemeiner Gerichtsstand des Beklagten am Wohnsitz Nürnberg)."),
-    )),
-)
-
-ATTACHMENTS = (
-    "Abtretungserklärung vom 08.06.2025",
-    "Bestellbestätigung vom 03.04.2025",
-    "Versandbestätigung vom 06.04.2025",
-    "Zustellbestätigung vom 08.04.2025",
-    "Rechnung R-20250406-3098 vom 06.04.2025",
-    "Erste Zahlungserinnerung vom 20.04.2025",
-    "Zweite Mahnung (E-Mail) vom 04.05.2025",
-    "Erste Mahnung per Post vom 05.05.2025",
-    "Zweite Mahnung per Post vom 22.05.2025",
-    "Inkassoschreiben vom 10.06.2025",
-    "Letzte Inkassoaufforderung vom 25.06.2025",
-    "Gebührenrechnung der Klägerin vom 10.06.2025",
-)
-
-
-def configure_styles(doc):
+def configure_styles(doc, ink):
     for border in doc.styles.element.xpath(".//w:pBdr"):
         border.getparent().remove(border)
     for style in doc.styles:
@@ -135,7 +56,7 @@ def configure_styles(doc):
         style.paragraph_format.space_after = Pt(11)
     for name, size in (("Title", 20), ("Heading 1", 14), ("Heading 2", 11.5)):
         doc.styles[name].font.size = Pt(size)
-        doc.styles[name].font.color.rgb = INK
+        doc.styles[name].font.color.rgb = ink
     language = OxmlElement("w:lang")
     language.set(qn("w:val"), "de-DE")
     doc.styles["Normal"].element.get_or_add_rPr().append(language)
@@ -158,23 +79,6 @@ def heading(doc, text, level, *, new_page=False):
     return p
 
 
-def logo_png():
-    pdf = io.BytesIO()
-    canvas = Canvas(pdf, pagesize=(248, 48), invariant=1)
-    draw_brand(canvas, "inkasso", 4, 3)
-    canvas.save()
-    with pypdfium2.PdfDocument(pdf.getvalue()) as source:
-        page = source[0]
-        image = page.render(scale=4).to_pil().convert("RGB")
-    bounds = ImageOps.invert(image.convert("L")).getbbox()
-    if not bounds:
-        raise ValueError("Inkasso-Wortbildmarke ist leer")
-    output = io.BytesIO()
-    image.crop(bounds).save(output, format="PNG")
-    output.seek(0)
-    return output
-
-
 def stationery_text(p, text="", *, size=8, bold=False):
     p.paragraph_format.space_before = Pt(0)
     p.paragraph_format.space_after = Pt(0)
@@ -195,43 +99,46 @@ def page_number_field(p, instruction):
     p._p.append(field)
 
 
-def rule(p, side):
+def rule(p, side, accent):
     edges = OxmlElement("w:pBdr")
     edge = OxmlElement(f"w:{side}")
-    for key, value in (("val", "single"), ("sz", "5"), ("color", "397F80"), ("space", "5")):
+    for key, value in (("val", "single"), ("sz", "5"), ("color", accent), ("space", "5")):
         edge.set(qn(f"w:{key}"), value)
     edges.append(edge)
     p._p.get_or_add_pPr().append(edges)
 
 
-def add_letterhead(section):
+def add_letterhead(section, sender, reference):
+    name, _, accent = BRANDS[sender]
+    contact = CONTACTS[sender]
+    width = section.page_width - section.left_margin - section.right_margin
     section.different_first_page_header_footer = True
     first = section.first_page_header.paragraphs[0]
     first.style = "Normal"
-    first.paragraph_format.space_after = Pt(0)
-    shape = first.add_run().add_picture(logo_png(), width=Cm(6.8))
-    shape._inline.docPr.set("descr", LETTERHEAD[0])
-    rule(first, "bottom")
+    first.paragraph_format.tab_stops.add_tab_stop(width, WD_TAB_ALIGNMENT.RIGHT)
+    shape = first.add_run().add_picture(brand_logo_png(sender), width=Cm(6.8))
+    shape._inline.docPr.set("descr", name)
+    stationery_text(first, "\tEntwurf", size=10, bold=True)
+    rule(first, "bottom", accent.lstrip("#"))
     address = section.first_page_header.add_paragraph()
-    stationery_text(address, LETTERHEAD[1])
+    stationery_text(address, contact[0])
     address.paragraph_format.space_before = Pt(6)
 
-    width = section.page_width - section.left_margin - section.right_margin
     follow = section.header.paragraphs[0]
     follow.style = "Normal"
     follow.paragraph_format.tab_stops.add_tab_stop(width, WD_TAB_ALIGNMENT.RIGHT)
-    stationery_text(follow, LETTERHEAD[0], size=9, bold=True)
-    stationery_text(follow, "\tIZ-MF-2025-1749")
-    rule(follow, "bottom")
+    stationery_text(follow, name, size=9, bold=True)
+    stationery_text(follow, f"\tEntwurf · {reference}")
+    rule(follow, "bottom", accent.lstrip("#"))
 
     legal = section.first_page_footer
     line = legal.paragraphs[0]
     line.style = "Normal"
-    rule(line, "top")
+    rule(line, "top", accent.lstrip("#"))
     line.paragraph_format.tab_stops.add_tab_stop(width, WD_TAB_ALIGNMENT.RIGHT)
-    stationery_text(line, LETTERHEAD[2], size=7.5)
+    stationery_text(line, contact[1], size=7.5)
     stationery_text(line, "\t")
-    for text in LETTERHEAD[3:]:
+    for text in contact[2:]:
         stationery_text(legal.add_paragraph(), text, size=7.5)
     for p in (line, section.footer.paragraphs[0]):
         if p is not line:
@@ -242,7 +149,7 @@ def add_letterhead(section):
         page_number_field(p, "NUMPAGES")
 
 
-def add_attachments(doc):
+def add_attachments(doc, rows, sender):
     table = doc.add_table(rows=0, cols=2)
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
     table.autofit = False
@@ -255,12 +162,10 @@ def add_attachments(doc):
             border.set(qn(f"w:{key}"), value)
         borders.append(border)
     table._tbl.tblPr.append(borders)
-    for number, description in enumerate(ATTACHMENTS, 1):
+    for number, values in enumerate(rows, 1):
         row = table.add_row()
         row._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
-        for cell, text, width in zip(
-            row.cells, (f"Anlage K {number}", description), (2.7, 13.5)
-        ):
+        for col, (cell, text, width) in enumerate(zip(row.cells, values, (2.7, 13.5), strict=True)):
             cell.width = Cm(width)
             cell.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.CENTER
             margins = OxmlElement("w:tcMar")
@@ -270,53 +175,97 @@ def add_attachments(doc):
                 margin.set(qn("w:type"), "dxa")
                 margins.append(margin)
             cell._tc.get_or_add_tcPr().append(margins)
-            if text.startswith("Anlage K "):
+            if col == 0:
                 shade = OxmlElement("w:shd")
-                shade.set(qn("w:fill"), "E4EEF0")
+                shade.set(qn("w:fill"), "E4EEF0" if sender == "inkasso" else "F4EDEB")
                 cell._tc.get_or_add_tcPr().append(shade)
             p = cell.paragraphs[0]
             run = p.add_run(text)
-            if text.startswith("Anlage K "):
+            if col == 0:
                 run.bold = True
-                run.font.color.rgb = INK
+                run.font.color.rgb = RGBColor.from_string(BRANDS[sender][1][1:])
             p.paragraph_format.space_after = Pt(0)
             p.paragraph_format.keep_together = True
-            p.paragraph_format.keep_with_next = number < len(ATTACHMENTS)
+            p.paragraph_format.keep_with_next = number < len(rows)
     return table
 
 
-def normalized(text):
-    return " ".join(text.replace("§§", "Paragrafen").replace("§", "Paragraf").split())
+def pleading_blocks(number):
+    layout = json.loads((FIXTURES / "satz-verfahren.json").read_text(encoding="utf-8"))[number]
+    additions = json.loads((FIXTURES / "belegtexte-verfahren.json").read_text(encoding="utf-8"))[number]
+    if sum(kind == "ergaenzung" for kind, _ in layout) != 1:
+        raise ValueError(f"Einfügestelle für ergänzenden Vortrag in Beleg {number} prüfen")
+    blocks = []
+    for kind, value in layout:
+        if kind == "ergaenzung":
+            for index, (title, content) in enumerate(additions, 10):
+                heading = f"2.{index} {title}" if number == "23" else title
+                blocks.extend([("abschnitt", heading), ("text", content)])
+        else:
+            blocks.append((kind, value))
+    return blocks
 
 
-def verify_content(doc):
-    # Only heading/list numbering and spelled-out legal symbols may differ.
-    pages = PdfReader(SOURCE).pages
-    body = []
-    printed = []
-    for number, page in enumerate(pages, 1):
-        lines = [line.strip() for line in page.extract_text().splitlines()]
-        printed.extend(lines)
-        if number > 1 and lines[0] == LETTERHEAD[0]:
-            lines.pop(0)
-        footer = {*LETTERHEAD[1:], f"Seite {number} von {len(pages)}"}
-        body.extend(line for line in lines if line not in footer)
-    body_start = "Unser Zeichen: IZ-MF-2025-1749"
-    if any(line not in printed for line in LETTERHEAD) or body_start not in body:
-        raise ValueError("Briefkopf oder Aktenzeichen in der PDF-Klage unvollständig")
-    text = "\n".join(body[body.index(body_start):])
+def write_block(doc, kind, value, sender):
+    if kind == "tabelle":
+        add_attachments(doc, value, sender)
+        return
+    text = value.replace("§§", "Paragrafen").replace("§", "Paragraf")
+    if kind == "titel":
+        doc.add_paragraph(text, style="Title").alignment = WD_ALIGN_PARAGRAPH.CENTER
+    elif kind == "abschnitt":
+        number = text.split()[0]
+        new_page = number in {"2", "2.5", "2.10"} if sender == "inkasso" else text == "Umfang des Teilwiderspruchs"
+        heading(doc, text, 2 if "." in number or not number.isnumeric() else 1, new_page=new_page)
+    elif kind == "bezug" and text.startswith("Unser Zeichen:"):
+        reference, date = text.split("\n")
+        p = paragraph(doc, reference, after=1, keep=True, align=WD_ALIGN_PARAGRAPH.RIGHT)
+        p.runs[0].font.color.rgb = MUTED
+        paragraph(doc, date, after=10, keep=True, align=WD_ALIGN_PARAGRAPH.RIGHT)
+    elif kind == "anschrift":
+        paragraph(doc, text, after=0, keep=True)
+    elif kind == "gruss":
+        paragraph(doc, text, before=18)
+    elif kind in ("text", "bezug"):
+        if text in {"– Klägerin –", "– Beklagter –", "gegen"}:
+            align = WD_ALIGN_PARAGRAPH.CENTER if text == "gegen" else WD_ALIGN_PARAGRAPH.RIGHT
+            paragraph(doc, text, align=align, keep=True)
+        elif text.startswith("1."):
+            number, request = text.split(" ", 1)
+            p = paragraph(doc, f"{number}\t{request}")
+            p.paragraph_format.left_indent = Cm(0.8)
+            p.paragraph_format.first_line_indent = Cm(-0.8)
+            p.paragraph_format.tab_stops.add_tab_stop(Cm(0.8))
+        elif text.startswith("Beweis: "):
+            p = paragraph(doc, "")
+            p.add_run("Beweis: ").bold = True
+            p.add_run(text.removeprefix("Beweis: "))
+        else:
+            p = paragraph(doc, text)
+            if text.startswith("– "):
+                p.paragraph_format.left_indent = Cm(0.3)
+                p.paragraph_format.first_line_indent = Cm(-0.3)
+                p.paragraph_format.space_after = Pt(2)
+    else:
+        raise ValueError(f"Unbekannter Satzblock im Schriftsatz: {kind}")
+
+
+def verify_content(doc, blocks, sender, reference):
     section = doc.sections[0]
     names = section.first_page_header._element.xpath(".//wp:docPr/@descr")
     address = section.first_page_header.paragraphs[1].text
     details = [p.text.split("\t")[0] for p in section.first_page_footer.paragraphs]
-    if [*names, address, *details] != list(LETTERHEAD):
+    if [*names, address, *details] != [BRANDS[sender][0], *CONTACTS[sender]]:
         raise ValueError("Geschäftsangaben im Word-Briefpapier unvollständig")
-    for old, new in (("I. Anträge", "1 Anträge"), ("II. Sachverhalt", "2 Sachverhalt"), ("III. Anlagenverzeichnis", "3 Anlagenverzeichnis")):
-        text = text.replace(old, new)
-    for number, (title, _) in enumerate(SECTIONS, 1):
-        text = text.replace(f"{number}. {title}", f"2.{number} {title}")
-    for number in range(1, len(REQUESTS) + 1):
-        text = re.sub(rf"(?m)^{number}\. ", f"1.{number} ", text)
+    first_label = section.first_page_header.paragraphs[0].text.strip()
+    if first_label != "Entwurf" or section.header.paragraphs[0].text != f"{BRANDS[sender][0]}\tEntwurf · {reference}":
+        raise ValueError("Entwurfsstatus, Absender oder Geschäftszeichen im Kopf prüfen")
+    expected = []
+    for kind, value in blocks:
+        if kind == "tabelle":
+            expected.extend(cell for row in value for cell in row)
+        else:
+            expected.append(value.replace("§§", "Paragrafen").replace("§", "Paragraf"))
     actual = []
     for block in doc.iter_inner_content():
         if hasattr(block, "rows"):
@@ -326,72 +275,46 @@ def verify_content(doc):
     actual_text = "\n".join(actual)
     if "§" in actual_text:
         raise ValueError("Legal symbols must be spelled out")
-    expected, actual = normalized(text), normalized(actual_text)
-    if expected != actual:
-        diff = "\n".join(difflib.unified_diff(expected.split(), actual.split(), fromfile="source", tofile="docx", lineterm=""))
-        raise ValueError(f"Content differs from the original PDF:\n{diff}")
+    expected_words = " ".join(expected).split()
+    if expected_words != actual_text.split():
+        diff = "\n".join(difflib.unified_diff(expected_words, actual_text.split(), fromfile="Belegtext", tofile="DOCX", lineterm=""))
+        raise ValueError(f"Textabweichung beim Setzen des Schriftsatzes:\n{diff}")
 
 
-def build():
+def build_pleading(number, path):
+    sender, _ = STATIONERY[number]
+    blocks = pleading_blocks(number)
+    reference_line = next(value for kind, value in blocks if kind == "bezug" and value.startswith("Unser Zeichen:"))
+    reference = reference_line.splitlines()[0].removeprefix("Unser Zeichen:").strip()
     doc = Document()
-    configure_styles(doc)
+    configure_styles(doc, RGBColor.from_string(BRANDS[sender][1][1:]))
     section = doc.sections[0]
     section.page_width, section.page_height = Cm(21), Cm(29.7)
     section.top_margin, section.bottom_margin = Cm(3.25), Cm(2.5)
     section.left_margin, section.right_margin = Cm(2.4), Cm(2.4)
     section.header_distance, section.footer_distance = Cm(1.05), Cm(0.85)
-    add_letterhead(section)
+    add_letterhead(section, sender, reference)
     props = doc.core_properties
-    props.title = "Klage InkassoZentrale GmbH gegen Gottlieb von Altenhausen"
+    title = next(value for kind, value in blocks if kind == "titel")
+    props.title = f"Entwurf {title} · InkassoZentrale GmbH gegen Gottlieb von Altenhausen"
     props.subject = "Kaufpreisforderung nebst Nebenforderungen"
-    props.author = ""
+    props.author = BRANDS[sender][0]
     props.last_modified_by = ""
     props.comments = ""
 
-    p = paragraph(doc, "Unser Zeichen: IZ-MF-2025-1749", after=1, keep=True, align=WD_ALIGN_PARAGRAPH.RIGHT)
-    p.runs[0].font.color.rgb = MUTED
-    paragraph(doc, "Berlin, den 25.07.2025", after=10, keep=True, align=WD_ALIGN_PARAGRAPH.RIGHT)
-    paragraph(doc, "An das\nAmtsgericht Nürnberg\nFlaschenhofstraße 35\n90402 Nürnberg", after=0, keep=True)
-    title = doc.add_paragraph("Klage", style="Title")
-    title.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    paragraph(doc, "der InkassoZentrale GmbH, vertreten durch die Geschäftsführer Dr. Marvin Rüter und Constanze Lehnhardt,\nFriedrich-Krause-Ufer 42, 13353 Berlin,", keep=True)
-    paragraph(doc, "– Klägerin –", align=WD_ALIGN_PARAGRAPH.RIGHT, keep=True)
-    paragraph(doc, "gegen", align=WD_ALIGN_PARAGRAPH.CENTER, keep=True)
-    paragraph(doc, "Herrn Gottlieb von Altenhausen,\nKaiserstraße 47, 90403 Nürnberg,", keep=True)
-    paragraph(doc, "– Beklagter –", align=WD_ALIGN_PARAGRAPH.RIGHT, keep=True)
-    paragraph(doc, "wegen: Kaufpreisforderung nebst Nebenforderungen\nStreitwert: € 797,84", keep=True)
-    heading(doc, "1 Anträge", 1)
-    paragraph(doc, "Die Klägerin beantragt,", after=0, keep=True)
-    paragraph(doc, "den Beklagten zu verurteilen, an die Klägerin", keep=True)
-    for number, text in enumerate(REQUESTS, 1):
-        p = paragraph(doc, f"1.{number}\t{text}")
-        p.paragraph_format.left_indent = Cm(0.8)
-        p.paragraph_format.first_line_indent = Cm(-0.8)
-        p.paragraph_format.tab_stops.add_tab_stop(Cm(0.8))
+    for kind, value in blocks:
+        write_block(doc, kind, value, sender)
 
-    heading(doc, "2 Sachverhalt", 1, new_page=True)
-    for number, (title, blocks) in enumerate(SECTIONS, 1):
-        heading(doc, f"2.{number} {title}", 2, new_page=number == 5)
-        for index, (kind, text) in enumerate(blocks):
-            next_kind = blocks[index + 1][0] if index + 1 < len(blocks) else None
-            p = paragraph(doc, text, keep=next_kind in ("evidence", "item"))
-            if kind == "item":
-                p.paragraph_format.left_indent = Cm(0.3)
-                p.paragraph_format.first_line_indent = Cm(-0.3)
-                p.paragraph_format.space_after = Pt(2)
-            elif kind == "evidence":
-                p.clear()
-                p.add_run("Beweis: ").bold = True
-                p.add_run(text.removeprefix("Beweis: "))
+    payload = office_bytes(doc)
+    verify_content(Document(io.BytesIO(payload)), blocks, sender, reference)
+    path.write_bytes(payload)
+    print(path)
 
-    heading(doc, "3 Anlagenverzeichnis", 1, new_page=True)
-    add_attachments(doc)
-    paragraph(doc, "InkassoZentrale GmbH", before=18)
-    verify_content(doc)
-    OUTPUT.write_bytes(office_bytes(doc))
-    verify_content(Document(OUTPUT))
-    print(OUTPUT)
-    print("Inhalt vollständig gegen das Original geprüft.")
+
+def build():
+    for number, path in FILES.items():
+        build_pleading(number, path)
+    print("Anträge, Vortrag, Ergänzungen, Anlagen und Absender geprüft.")
 
 
 if __name__ == "__main__":

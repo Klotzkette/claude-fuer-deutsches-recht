@@ -6,6 +6,23 @@ import path from 'node:path';
 // werden im Nachher-Text und nochmals in der wirklichen Quelldatei geprüft.
 export function auditLinkContexts(file, text, root) {
   const relative = path.relative(root, file).split(path.sep).join('/');
+  if (relative === 'scripts/data/neuralis-readme-vorfassungen.json') {
+    return Object.entries(JSON.parse(text)).map(([name, entry]) => {
+      const source = path.resolve(root, name);
+      if (path.basename(name) !== 'README.md' || path.isAbsolute(name)
+          || !source.startsWith(path.resolve(root) + path.sep)) {
+        throw new Error('Ungültiger README-Pfad im Neuralis-Erhaltungsnachweis');
+      }
+      return { file: source, text: JSON.stringify(entry) };
+    });
+  }
+  if (relative === 'quality/plugin-consolidation/2026-11-30-modefuchs/bestand.json') {
+    const data = JSON.parse(text);
+    const oldRow = data.katalog.vorherige_fallzeile;
+    if (typeof oldRow !== 'string') throw new Error('ModeFuchs-Katalogzeile fehlt');
+    delete data.katalog.vorherige_fallzeile;
+    return [{ file, text: JSON.stringify(data) }, { file: path.join(root, 'testakten/README.md'), text: oldRow }];
+  }
   if (relative === 'scripts/data/skill-cap-registry.json') {
     const data = JSON.parse(text);
     if (data.schema_version !== 1 || !Array.isArray(data.plugins)) throw new Error('Ungültige Skill-Registry');

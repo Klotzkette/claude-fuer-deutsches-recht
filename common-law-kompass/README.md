@@ -120,7 +120,7 @@ Dieses Plugin ist **vollständig freistehend**. Es benötigt keine anderen Plugi
 
 ## Offizielle Startquellen
 
-Gezielter Abgleich vom 16.10.2026 für die Mandantenübersicht: [Paragraf 142 ZPO](https://www.gesetze-im-internet.de/zpo/__142.html) und [Paragraf 144 ZPO](https://www.gesetze-im-internet.de/zpo/__144.html) betreffen gerichtliche Vorlage- und Beweisanordnungen, keine allgemeine vorprozessuale Discovery. Im [amtlichen FRCP-Text vom 01.12.2025](https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf) wurden Rule 26(d) und Rule 27(a) gelesen: Discovery im anhängigen Bundesprozess vor dem Trial ist von begrenzter Beweissicherung vor Klage zu unterscheiden. Das ist keine US-Vollrecherche; einzelstaatliches Recht, englische Disclosure-Regeln und andere Vergleichsbegriffe wurden nicht neu verifiziert.
+Beweisanordnungen und Discovery (Quellenstand 16.10.2026): [Paragraf 142 ZPO](https://www.gesetze-im-internet.de/zpo/__142.html) und [Paragraf 144 ZPO](https://www.gesetze-im-internet.de/zpo/__144.html) betreffen gerichtliche Vorlage- und Beweisanordnungen, keine allgemeine vorprozessuale Discovery. Im [amtlichen FRCP-Text vom 01.12.2025](https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf) wurden Rule 26(d) und Rule 27(a) gelesen: Discovery im anhängigen Bundesprozess vor dem Trial ist von begrenzter Beweissicherung vor Klage zu unterscheiden. Einzelstaatliches US-Recht und englische Disclosure-Regeln erfordern eine eigene Prüfung.
 
 - UK Supreme Court
 - Arnold v Britton, UKSC contract interpretation

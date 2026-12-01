@@ -21,7 +21,7 @@ import re
 import sys
 from pathlib import Path
 
-from release_routing import KUENDIGUNG_PLUGIN_DOWNLOADS, KUENDIGUNG_ZENTRAL, RAW_MAIN, case_asset_url, companion_cases, rewrite_case_asset_urls
+from release_routing import KUENDIGUNG_PLUGIN_DOWNLOADS, KUENDIGUNG_ZENTRAL, RAW_MAIN, case_asset_url, rewrite_case_asset_urls
 from testakte_einzelpdf_common import expected_arcnames
 from testakte_disclaimer import NOTICE_MARKDOWN
 from testakte_grundakte import selection
@@ -70,8 +70,8 @@ def editable_template_rows(slug: str) -> str:
 
 
 def section_block(slug: str, pdf_rel: str | None, has_einzelpdf: bool = False) -> str:
-    zip_url = case_asset_url(slug, root=REPO_ROOT)
-    einzel_url = case_asset_url(slug, "-einzelpdfs", root=REPO_ROOT)
+    zip_url = case_asset_url(slug, root=REPO_ROOT, from_directory=TESTAKTEN_DIR / slug)
+    einzel_url = case_asset_url(slug, "-einzelpdfs", root=REPO_ROOT, from_directory=TESTAKTEN_DIR / slug)
     einzel_row = (
         f"\n| Einzel-PDF-ZIP (jede Unterlage als eigene PDF) | ZIP | [testakte-{slug}-einzelpdfs.zip]({einzel_url}) |"
         if has_einzelpdf
@@ -175,13 +175,17 @@ def section_block(slug: str, pdf_rel: str | None, has_einzelpdf: bool = False) -
         english = ("English: Start with the `Grundakte` folder in the original-format ZIP. It contains "
                    "the selected intake records. Later procedural documents are outside that folder.")
     if slug == 'inkasso-zahlungsklage-modefuchs':
-        intro = ('Öffnen Sie im Originalformat-ZIP zuerst `Grundakte`. Dort liegen die Rechnung über '
-                 '698 Euro, die Mahnungen, die Abtretung und die Zahlungsbelege. Vergleichen Sie die '
-                 'Empfänger und Verwendungszwecke mit den E-Mails zur Weiterleitung. Die Schriftsätze '
-                 'und das bearbeitbare Forderungskonto finden Sie außerhalb der Grundakte.')
-        english = ('English: Start with `Grundakte` in the original-format ZIP. Match the invoice for '
-                   '698 euros to the reminders, assignment, payment records and forwarding emails. '
-                   'The pleadings and editable account are outside that folder.')
+        intro = ('Beginnen Sie im Originalformat-ZIP mit `Grundakte`. Welche Forderung gibt ModeFuchs '
+                 'am 8. Juni an die InkassoZentrale ab? Vergleichen Sie Übergabeblatt, Abtretung und '
+                 'erste Zahlungsaufforderung. Verfolgen Sie die 698 Euro anschließend anhand der '
+                 'Bankbelege und der Buchungsabstimmung. Für die Prozessarbeit liegen die Word-Entwürfe '
+                 'von Klage und Klageerwiderung sowie das Excel-Forderungskonto außerhalb der Grundakte.')
+        trailer = ('Das Arbeits-ZIP mit Eingangspost enthält auch das spätere Kontenblatt. '
+                   'Die separate Gesamt-PDF zeigt den Aktenstand vor diesem Nachtrag.')
+        english = ('Start with the `Grundakte` folder in the original-format ZIP. Use the handover sheet, '
+                   'assignment and first collection letter to establish what the retailer transferred. '
+                   'Trace the EUR 698 payment through the bank records and reconciliation. '
+                   'The editable statement of claim, defence and claim ledger are outside this folder.')
     if slug == 'bauunternehmer-einkauf-brandschutztueren-krimpfort':
         intro = ('Öffnen Sie im Originalformat-ZIP zuerst `Grundakte`. Unter `00_LV_Entstehung` liegen '
                  'Planung, Markterkundung und LV-Freigabe. In der Grundakte finden Sie außerdem das gemeinsame '
@@ -201,15 +205,6 @@ def section_block(slug: str, pdf_rel: str | None, has_einzelpdf: bool = False) -
         english += " Choose the individual-PDF ZIP to review each document separately."
     if slug not in selection()["central"]:
         english += " These are practice documents, not an installable plugin. ZIP links point to the published case files."
-    if slug in companion_cases():
-        trailer = trailer.replace(
-            "Die ZIP-Links führen zur veröffentlichten Aktenfassung.",
-            "Die ZIP-Links laden den zur angegebenen Marketplace-Version gehörenden Akten-Begleitrelease.",
-        )
-        english = english.replace(
-            "ZIP links point to the published case files.",
-            "ZIP links refer to the case companion release for the stated marketplace version.",
-        )
     if slug == 'autohaus-boeblingen':
         intro = ('Öffnen Sie im Akten-ZIP zuerst den Ordner `Grundakte`. Geben Sie die weiteren '
                  'Ordner erst für den nächsten Arbeitsauftrag hinzu. Das Einzel-PDF-ZIP bewahrt '
@@ -219,21 +214,27 @@ def section_block(slug: str, pdf_rel: str | None, has_einzelpdf: bool = False) -
         english = ('English: Begin with the initial records in `Grundakte`. Both ZIP editions retain '
                    'the separate stages. The combined PDF includes bookmarks for individual documents.')
     if slug == 'neuralis-medtech-erlangen-gestaltungsakte':
-        intro = ('Die Kernakte enthält 37 Belege. Für den Workshop mit zusätzlicher Korrespondenz '
-                 'und einer fortgeschriebenen Arbeitsfassung gibt es die Vollakte mit 43 Belegen. '
-                 'Beginnen Sie bei den Originalunterlagen jeweils im Ordner `Grundakte`.')
+        download_dir = "../../docs/downloads/neuralis"
+        inventory = json.loads((REPO_ROOT / "docs/downloads/neuralis/bestand.json").read_text(encoding="utf-8"))
+        case = inventory["akten"][slug]
+        core_count = len(case["dokumente"])
+        full = case["fachausgabe"]
+        intro = ('Öffnen Sie zuerst die `Grundakte`. Prüfen Sie an Satzung, Beiratsordnung und Anstellungsvertrag, '
+                 'welche Weisungen Vogt mit seinen 32 Prozent verhindern kann. In den Folgeordnern liegen '
+                 'die Bescheide, die Vertrags- und Klageentwürfe und die später nachgereichten Registerakten.')
         core_rows = []
         if pdf_rel is not None:
-            core_rows.append(f"| Gesamt-PDF der Kernakte | PDF | [37 Belege mit Lesezeichen auf 55 Seiten]({pdf_rel}) |")
-        core_rows.append(f"| Akten-ZIP der Kernakte | ZIP | [37 Originalunterlagen in drei Aktenständen]({zip_url}) |")
+            core_rows.append(f"| Gesamt-PDF der Kernakte | PDF | [{core_count} Belege mit Lesezeichen auf {case['seiten']} Seiten]({pdf_rel}) |")
+        core_rows.append(f"| Akten-ZIP der Kernakte | ZIP | [{core_count} Originalunterlagen nach Aktenstand]({zip_url}) |")
         if has_einzelpdf:
-            core_rows.append(f"| Einzel-PDF-ZIP der Kernakte | ZIP | [37 Einzel-PDFs in denselben Ordnern]({einzel_url}) |")
+            core_rows.append(f"| Einzel-PDF-ZIP der Kernakte | ZIP | [{core_count} Einzel-PDFs in denselben Ordnern]({einzel_url}) |")
         rows = "\n".join(core_rows)
-        trailer = ('Das Druckpaket der Vollakte enthält eine Gesamtfassung mit 62 Seiten und ein ZIP mit '
-                   '43 Einzel-PDFs. Die Dateinamen der Einzel-PDFs nennen den Aktenstand.')
-        english = ('The core file contains 37 records in three stages. Choose the combined PDF to read them '
-                   'in order or one of the two core ZIPs to work through the folders. The extended case '
-                   'contains 43 records, available as original files or as a print package.')
+        trailer = (f"Die Vollakte ergänzt die Eingangspost und eine Arbeitskopie des Lohnjournals. "
+                   f"Ihr Druckpaket enthält eine Gesamtfassung mit {full['druckseiten']} Seiten und ein ZIP mit "
+                   f"{full['aktenstuecke']} Einzel-PDFs. [Bestand und Prüfsummen]({download_dir}/bestand.json)")
+        english = ('Start with the July 2023 records and the agreements in force at the time. '
+                   'The subsequent folders contain the status decisions, editable contracts and court papers. '
+                   'Read the material from the register archive last to see what each party knew at the time.')
     if slug == "betriebsvereinbarung-copilot-maschinenbau-kassel":
         intro = ("Beginnen Sie mit der `Grundakte`. Ziehen Sie die `Nachreichungen` für den weiteren "
                  "Verhandlungsverlauf heran. Im Originalformat-ZIP finden Sie außerdem die bearbeitbaren "

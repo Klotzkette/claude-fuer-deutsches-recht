@@ -36,9 +36,9 @@ Abgrenzungen: Bestellung (Organverhältnis, §§ 6, 35, 38, 46 Nr. 5 GmbHG) und 
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - (Hinweis: Der Pflichtselbstbehalt des § 93 Abs. 2 Satz 3 Aktiengesetz (AktG) gilt unmittelbar nur für Vorstände der AG; für die GmbH ist er dispositiv und reine Verhandlungssache. Der Selbstbehalt kann durch eine vom Geschäftsführer selbst finanzierte Selbstbehaltsversicherung abgedeckt werden.)
 - (Hinweis: Claims-made-Prinzip — maßgeblich ist die Anspruchserhebung innerhalb der versicherten Zeit; Deckungslücken bei Versichererwechsel und bei Insolvenz der Gesellschaft prüfen.)

@@ -20,6 +20,7 @@ from reportlab.platypus import SimpleDocTemplate
 
 from prompt_profiles import PROMPT_SUFFIXES
 from release_routing import RELEASE_BASE, scoped_asset_url, validate_plugin_version, verified_scoped_package_version
+from insolvenzpraxis_paket import BESTAND, SEPARATE_ARCHIVE
 
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "insolvenzanfechtung"
@@ -63,7 +64,7 @@ def asset_names():
     } | {name for slug in CASES for name in (f"testakte-{slug}.zip", f"testakte-{slug}-einzelpdfs.zip", f"{slug}_gesamt.pdf")} | {"quellenabgleich.json", "checksums-sha256.txt"}
 
 
-def plugin_sources(name):
+def plugin_sources(name, *, candidate=False):
     directory = ROOT / name
     files = {}
     for path in sorted(directory.rglob("*")):
@@ -75,7 +76,10 @@ def plugin_sources(name):
         if path.suffix == ".pyc" or path.name.endswith(PROMPT_SUFFIXES):
             continue
         if path.is_file():
-            if path.suffix.lower() in {".pdf", ".docx", ".xlsx", ".eml"}:
+            praxis = candidate and name == PARENT and relative.parts[0] in BESTAND
+            if praxis and relative.as_posix() in SEPARATE_ARCHIVE:
+                continue
+            if not praxis and path.suffix.lower() in {".pdf", ".docx", ".xlsx", ".eml"}:
                 raise ValueError(f"Akten- oder Lesefassungsdatei im Plugin: {path}")
             files[relative.as_posix()] = path
     for filename in ("LICENSE", "LICENSE-APACHE", "LICENSE-MIT", "NOTICE"):
@@ -264,7 +268,7 @@ def build(dist, case_assets, write_proof=False, candidate=False):
                 raise ValueError(f"Manifeststand falsch: {name}/{relative}")
         if name == NAME and len(list((directory / "skills").glob("*/SKILL.md"))) != 11:
             raise ValueError("Zehn Fachskills und ein Hauptskill erforderlich.")
-        files = plugin_sources(name)
+        files = plugin_sources(name, candidate=candidate)
         report["plugins"][name] = {"version": version, "files": {rel: sha(path) for rel, path in files.items()}}
         for portable in (False, True):
             prefix = f"{name}/" if portable else ""
