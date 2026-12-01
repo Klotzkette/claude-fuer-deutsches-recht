@@ -68,7 +68,7 @@ Prüfen Sie zuerst die am Stichtag frei verfügbaren Mittel und fälligen Verpfl
 
 [Stichtagskontrolle und Recheneingaben herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/zahlungsunfaehigkeits-und-ueberschuldungspruefer-v1.2.0/Stichtagskontrolle_Nachbesprechung.zip)
 
-[Rechtsquellen und Aussagegrenzen](references/insolvenzreife-quellen.md) · [Versionshinweise](../docs/releases/zahlungsunfaehigkeits-und-ueberschuldungspruefer-v1.2.0.md)
+[Rechtsquellen und Aussagegrenzen](references/insolvenzreife-quellen.md)
 
 [Insolvenzrecht](../insolvenzrecht/README.md) · [Insolvenzanfechtung](../insolvenzanfechtung/README.md) · [Testakten](../testakten/README.md) · [Download-Index](../ASSET_INDEX.md) · [Alle Skills im Repository](../SKILLS.md) · [Plugin-Dateien](.) · [Repository](../README.md)
 

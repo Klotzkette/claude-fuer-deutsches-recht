@@ -314,10 +314,9 @@ class BerichtserstellerTest(unittest.TestCase):
             narrative_titles = case_builder.narrative_section_titles(index)
             self.assertEqual([title for title, _ in expected_entries[:10]], list(narrative_titles))
             for title, page_number in expected_entries:
-                self.assertIn(title, toc_lines, f"Bericht {index + 1:02d}: {title}")
-                position = toc_lines.index(title)
-                self.assertLess(position + 1, len(toc_lines), f"Bericht {index + 1:02d}: {title}")
-                self.assertEqual(toc_lines[position + 1], str(page_number), f"Bericht {index + 1:02d}: {title}")
+                # PDF-Leser liefern die rechte Spalte in derselben oder der nächsten Zeile.
+                self.assertRegex("\n".join(toc_lines), rf"(?m)^{re.escape(title)}(?:[ \t]+|\n){page_number}$",
+                                 f"Bericht {index + 1:02d}: {title}")
             for title, page_number in expected_entries[:10]:
                 target_text = " ".join((reader.pages[page_number - 1].extract_text() or "").split())
                 self.assertIn(" ".join(title.split()), target_text, f"Bericht {index + 1:02d}: {title}")

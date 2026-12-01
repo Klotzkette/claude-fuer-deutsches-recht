@@ -157,7 +157,9 @@ The standalone workshop covers a complete matter; the compact prompt prioritises
 
 German rules applicable in September 2026 are kept separate from the EU regulation generally applicable from July 2027. Reports, filings and releases require an authorised human decision. The plugin does not provide live screening or portal access.
 
-<!-- decimal-anchor --> <a id="umstieg-von-früheren-versionen"></a>
+<a id="umstieg-von-früheren-versionen"></a>
+
+<!-- decimal-anchor --> <a id="gespeicherte-skillaufrufe-zuordnen"></a>
 
 ## 1.11. Gespeicherte Skillaufrufe zuordnen
 

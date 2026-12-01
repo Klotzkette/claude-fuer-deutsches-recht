@@ -1,5 +1,8 @@
 # Akte: Nachehelicher Unterhalt Voßkamp — Herabsetzung und Befristung nach Paragraf 1578b BGB
 
+<!-- reserved-example-contacts -->
+E-Mail-Adressen mit der Endung `.example` gehören zu den fiktiven Beteiligten dieser Akte.
+
 
 <!-- BEGIN familienrecht-kursakte -->
 ## Diese Akte im Familienrechtskurs

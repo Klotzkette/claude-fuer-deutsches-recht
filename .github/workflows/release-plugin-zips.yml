@@ -243,50 +243,13 @@ jobs:
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, pathlib
           m = json.loads(pathlib.Path('.claude-plugin/marketplace.json').read_text())
-          plugins = [
-              {"name": p["name"], "source": p.get("source") or f"./{p['name']}"}
-              for p in m["plugins"]
-          ]
-          names = [p["name"] for p in plugins]
-          print('names=' + ' '.join(names))
-          print('plugins_json=' + json.dumps(plugins, ensure_ascii=False, separators=(',', ':')))
+          print('names=' + ' '.join(plugin["name"] for plugin in m["plugins"]))
           PY
 
       - name: ZIPs bauen
-        env:
-          PLUGINS_JSON: ${{ steps.plugins.outputs.plugins_json }}
         run: |
           rm -rf dist
-          mkdir -p dist
-          python3 - <<'PY' > dist/plugin-map.tsv
-          import json
-          import os
-
-          for plugin in json.loads(os.environ["PLUGINS_JSON"]):
-              print(f"{plugin['name']}\t{plugin['source']}")
-          PY
-          while IFS=$'\t' read -r plugin source; do
-            source="${source#./}"
-            if [ ! -d "$source" ]; then
-              echo "Plugin-Quelle fehlt: $plugin -> $source" >&2
-              exit 1
-            fi
-            echo "Baue $plugin.zip"
-            separate_archives=()
-            if [[ "$plugin" == "fachanwalt-insolvenz-sanierungsrecht" ]]; then
-              mapfile -t separate_archives < <(python3 scripts/insolvenzpraxis_paket.py)
-            fi
-            (cd "$source" && zip -rq "${GITHUB_WORKSPACE}/dist/${plugin}.zip" . \
-              -x '*.DS_Store' '*__pycache__*' '*.pyc' 'CLAUDE.md' 'README.md' \
-                 'testakte/*' 'testakten/*' \
-                 '*-werkstatt.md' '*-schnellstart.md' '*-hauptproblem.md' \
-                 '*-werkstatt.txt' '*-schnellstart.txt' '*-hauptproblem.txt' \
-                 '*-werkstatt.docx' '*-werkstatt.pdf' "${separate_archives[@]}")
-            python3 scripts/package_readme.py "dist/${plugin}.zip" "$source"
-            ls -la "dist/${plugin}.zip"
-          done < dist/plugin-map.tsv
-          # Manifest fuer Marketplace-Komfort
-          cp .claude-plugin/marketplace.json dist/marketplace.json
+          python3 scripts/plugin_package.py dist
 
       - name: Release-ZIPs validieren
         run: python3 scripts/validate-release-zips.py dist .claude-plugin/marketplace.json
@@ -300,7 +263,7 @@ jobs:
           # Namespace klar von Plugin-ZIPs unterscheiden und niemals versehentlich
           # über 'Install from .zip' als Plugin geladen werden können.
           python3 scripts/build-testakten-release-zips.py dist
-          ls -la dist/testakte-*.zip | head
+          ls -la dist/testakte-*.zip | sed -n '1,10p'
 
       - name: Testakten-Release-ZIPs validieren
         run: python3 scripts/validate-testakten-release-zips.py dist
@@ -311,9 +274,9 @@ jobs:
           # (im Gegensatz zum Gesamt-PDF, das alle Stücke in ein Dokument fasst).
           mkdir -p dist/testakten-einzelpdfs
           python3 scripts/build-testakten-einzelpdf-zips.py dist/testakten-einzelpdfs
-          cp dist/testakten-einzelpdfs/alle-testakten-einzelpdfs.zip dist/alle-testakten-einzelpdfs.zip
-          cp dist/testakten-einzelpdfs/testakte-*-einzelpdfs.zip dist/
-          ls -la dist/testakten-einzelpdfs/testakte-*-einzelpdfs.zip | head
+          ln dist/testakten-einzelpdfs/alle-testakten-einzelpdfs.zip dist/alle-testakten-einzelpdfs.zip
+          ln dist/testakten-einzelpdfs/testakte-*-einzelpdfs.zip dist/
+          ls -la dist/testakten-einzelpdfs/testakte-*-einzelpdfs.zip | sed -n '1,10p'
           ls -lh dist/alle-testakten-einzelpdfs.zip
 
       - name: Einzel-PDF-ZIPs validieren
@@ -348,7 +311,7 @@ jobs:
           # Grenze bleibt.
           mkdir -p dist/skills-markdown
           python3 scripts/build-skills-markdown-bundles.py dist/skills-markdown
-          cp dist/skills-markdown/alle-skills-markdown.zip dist/alle-skills-markdown.zip
+          ln dist/skills-markdown/alle-skills-markdown.zip dist/alle-skills-markdown.zip
           ls dist/skills-markdown/*-skills-markdown.zip | wc -l
           ls -lh dist/alle-skills-markdown.zip
 
@@ -371,9 +334,9 @@ jobs:
           # alle-plugins-megazip.zip enthaelt die installierbaren Einzel-ZIPs
           # plus marketplace.json, nicht die Rohordner.
           mkdir -p dist/mega-plugins
-          cp dist/marketplace.json dist/mega-plugins/marketplace.json
+          ln dist/marketplace.json dist/mega-plugins/marketplace.json
           for plugin in ${{ steps.plugins.outputs.names }}; do
-            cp "dist/${plugin}.zip" "dist/mega-plugins/${plugin}.zip"
+            ln "dist/${plugin}.zip" "dist/mega-plugins/${plugin}.zip"
           done
           (cd dist/mega-plugins && zip -rq "../alle-plugins-megazip.zip" . -x '*.DS_Store')
           rm -rf dist/mega-plugins

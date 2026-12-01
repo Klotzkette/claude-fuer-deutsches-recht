@@ -102,7 +102,7 @@ Startsatz:
 
 > Prüfen Sie die Rückforderung anhand der beigefügten Verträge, Kontoauszüge und Nachrichten aus Sicht des Empfängers. Ordnen Sie jede Zahlung, prüfen Sie Gegenleistung und Kenntnis und erstellen Sie eine ausformulierte Antwort. Fragen Sie nur nach den für das Ergebnis entscheidenden fehlenden Unterlagen.
 
-Version: **1.1.0**. Rechtsquellenprüfung: **22.10.2026**. Änderungen stehen im [Changelog](CHANGELOG.md); die [Originalquellenreferenz](references/rechtsquellen.md) erläutert Aussage und Grenze jedes Entscheidungsankers.
+Quellenstand: **22.10.2026**. Die [Originalquellenreferenz](references/rechtsquellen.md) erläutert Aussage und Grenze jedes Entscheidungsankers.
 
 | Bestandteil | Zweck | Zugang |
 | --- | --- | --- |

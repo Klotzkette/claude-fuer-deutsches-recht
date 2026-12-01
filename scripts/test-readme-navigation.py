@@ -177,6 +177,28 @@ class CatalogVersionTests(unittest.TestCase):
             self.assertEqual(PLUGINS.description_with_current_count(result, root), expected)
             self.assertEqual(PLUGINS.description_with_current_count(text, root / "fehlt"), text)
 
+    def test_plugin_intro_links_resolve_from_each_catalog(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            plugin = {"name": "familie", "source": "./fach/familie", "version": "1.0.0"}
+            directory = root / plugin["source"]
+            directory.mkdir(parents=True)
+            intro = ('[Kurs](KURS.md#fall) · [Paket](../../downloads/paket.zip?raw=1) · '
+                     '[Einstieg](#start) · [Vertrag](<Akte mit Leerzeichen.md>) · [Extern](https://example.org/a)')
+            (directory / "README.md").write_text(
+                "<!-- BEGIN direkt-loslegen (autogen) -->\n## Was ist das hier?\n\n" + intro + "\n\n",
+                encoding="utf-8",
+            )
+            with patch.object(CATALOG, "REPO", root):
+                catalogs = [(CATALOG.build_catalog([plugin]), ""),
+                            (CATALOG.build_subject_index([plugin], "1.0.0"), "../")]
+            for contents, prefix in catalogs:
+                self.assertIn(f"[Kurs]({prefix}fach/familie/KURS.md#fall)", contents)
+                self.assertIn(f"[Paket]({prefix}downloads/paket.zip?raw=1)", contents)
+                self.assertIn(f"[Einstieg]({prefix}fach/familie/README.md#start)", contents)
+                self.assertIn(f"[Vertrag](<{prefix}fach/familie/Akte mit Leerzeichen.md>)", contents)
+                self.assertIn("[Extern](https://example.org/a)", contents)
+
     def test_subject_index_checks_nested_sources_counts_versions_and_order(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

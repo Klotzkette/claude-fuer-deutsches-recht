@@ -20,6 +20,39 @@ FAMILIENAKTEN = (
     "versausgleich-haerte-bgh-schaefer-nuernberg",
     "zugewinnausgleich-familie-bergmann-potsdam",
 )
+# Identische Originale, die auch unter ihrer Einordnung im gestuften Kurs vorliegen.
+ORIGINALKOPIEN = {
+    "elternunterhalt-pflegeheim-sozialamtsregress-aachen": {
+        "Grundakte/02_Steuerbescheid_2024.docx":
+            "01f_einkommensteuerbescheid_2024.docx",
+        "Grundakte/03_Rueckfrage_Staedteregion.eml":
+            "emails/2026-02-24_sozialamt_rueckfrage_schenkungen.eml",
+        "Grundakte/04_Heimabrechnung_Dezember.docx":
+            "01e_heimkosten_dezemberabrechnung_2025.docx",
+    },
+    "nachehelicher-unterhalt-befristung-1578b-muenster": {
+        "Grundakte/02_Vergleich_2021_Abschrift.docx":
+            "13_vergleichsprotokoll_2021_abschrift.docx",
+        "Grundakte/03_Schreiben_der_Gegenseite.eml":
+            "emails/2026-07-06_ra_wittenbrink_antwort_auskunftsaufforderung.eml",
+    },
+    "unterhalt-berechnungsakte-vollstaendig-rosenheim": {
+        "Grundakte/03_Anwaltsmail_Dienstwagen_Hauskonto.eml":
+            "emails/2026-06-09_ra_tobias_dienstwagen_hauskonto.eml",
+        "Grundakte/04_Hauskonto_Buchungen.csv":
+            "csv/hauskonto_umsaetze_februar_juni_2026.csv",
+    },
+    "unterhalt-stufenklage-selbststaendiger-hamburg": {
+        "Grundakte/02_Kontoumsaetze_Unterhalt.csv":
+            "csv/kontoauszug_unterhalt_zahlungen.csv",
+        "Grundakte/03_Quartalsauswertung_GmbH.pdf":
+            "pdfs/bwa_auszug_harms_lichtbau_q1_2026.pdf",
+        "Grundakte/05_Chatverlauf_April.docx":
+            "12_whatsapp_elternchat_unterhalt.docx",
+        "Nachlieferung/06_Teilantwort_Steuerkanzlei.eml":
+            "emails/2026-06-25_steuerkanzlei_rehwoldt_an_kanzlei_unterlagen.eml",
+    },
+}
 KURSORDNER = {"Grundakte", "Nachlieferung"}
 DOWNLOADS = "docs/downloads/familienrecht"
 PAKET = "familienrecht-einfuehrungskurs.zip"

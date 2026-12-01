@@ -120,7 +120,7 @@ Die <a href="https://klotzkette.github.io/claude-fuer-deutsches-recht/download.h
 
 ## 1.9. Die fünf Übungsgeschichten
 
-Die folgenden Zuordnungen benennen nur die Aufgaben. Sachverhalt, Dokumenttitel, Zahlen, Fehler und Lösungen werden nicht vorweggenommen. Erst die bereitgestellten Akten lesen. Eine fehlende oder noch nicht veröffentlichte Übungsakte darf nicht durch behauptete Aktenkenntnis ersetzt werden.
+Die folgenden Zuordnungen benennen nur die Aufgaben. Sachverhalt, Dokumenttitel, Zahlen, Fehler und Lösungen werden nicht vorweggenommen. Erst die bereitgestellten Akten lesen. Beziehen Sie Aussagen zum Fall auf die tatsächlich bereitgestellten Unterlagen.
 
 | Übungskennung unter `testakten/` | Aufgabe |
 |---|---|
@@ -130,7 +130,7 @@ Die folgenden Zuordnungen benennen nur die Aufgaben. Sachverhalt, Dokumenttitel,
 | `bau-rundum-behinderung-soest` | Eine Behinderungsanzeige aus konkreten Fakten entwerfen. |
 | `bau-rundum-baugrund-verden` | Gutachten und Ergänzung in Anforderungen überführen. |
 
-Die Übungsakten werden getrennt gepflegt. Downloadblöcke werden zentral ergänzt; diese Fassung behauptet keine bereits erzeugten PDF-/ZIP-Pakete.
+Die fünf Akten finden Sie auch im [Verzeichnis der Testakten](../../testakten/README.md).
 
 <!-- decimal-anchor --> <a id="verantwortung-und-quellen"></a>
 

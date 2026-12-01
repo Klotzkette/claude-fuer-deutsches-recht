@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 from zipfile import ZipFile
 
+from readme_editions_500 import before_platform500
 from werkstatt_edition import previous as before_workshop
 from vergabestelle_revision import previous as before_vergabestelle
 from akten_erhaltungsfassungen import vor_neuralis
@@ -67,6 +68,7 @@ PRAXIS_READMES = {
 
 def before_praxismaterial(root, name, content):
     """Löst nur den belegten Themenverweis bis zur registrierten Fachbereichsfassung zurück."""
+    content = before_platform500(root, name, content)
     begin = b"<!-- BEGIN insolvenzpraxis-material -->\n"
     end = b"<!-- END insolvenzpraxis-material -->\n\n"
     if name not in PRAXIS_READMES or (begin not in content and end not in content):

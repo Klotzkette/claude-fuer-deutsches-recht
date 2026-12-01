@@ -90,7 +90,7 @@ Juristische Endprodukte werden vollständig ausformuliert. Formatierte Dokumente
 
 ## 5. Paketstruktur
 
-Die Claude- und Codex-Manifeste tragen dieselbe Version. Das Plugin enthält genau elf SKILL.md-Dateien. Die zehn Fachskills können einzeln eingesetzt werden; der Hauptskill koordiniert nur die für das konkrete Arbeitsprodukt benötigten Schritte. Für Testakten-Downloads wird der vorgeschriebene zweisprachige Hinweis unmittelbar vor der jeweiligen Downloadgruppe ergänzt.
+Die Claude- und Codex-Manifeste tragen dieselbe Version. Das Plugin enthält genau elf SKILL.md-Dateien. Die zehn Fachskills können einzeln eingesetzt werden; der Hauptskill koordiniert nur die für das konkrete Arbeitsprodukt benötigten Schritte.
 
 
 <!-- BEGIN SKILLS-LOGIC (auto-generated) -->

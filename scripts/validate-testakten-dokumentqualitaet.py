@@ -18,6 +18,7 @@ from docx import Document
 from openpyxl import load_workbook
 from pypdf import PdfReader
 
+from familienkurs_akten import ORIGINALKOPIEN
 from testakte_file_filter import META_EXACT_NAMES, include_in_working_dump
 from testakte_disclaimer import NOTICE_DE, NOTICE_EN
 
@@ -190,7 +191,10 @@ REVIEWED_INTERNAL_TEST_CONTEXT = {
     ),
 }
 RESERVED_DOMAIN = re.compile(
-    r"(?<![a-z0-9.-])(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?[.])+example"
+    r"(?<![a-z0-9.-])(?:"
+    r"(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?[.])+example(?:[.]invalid)?"
+    r"|(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?[.])+test[.]invalid"
+    r"|example[.](?:com|net|org))"
     r"(?![a-z0-9-]|[.][a-z0-9-])", re.IGNORECASE,
 )
 REMOVED_AGGREGATES = {
@@ -515,6 +519,23 @@ def eml_quality_errors(path: Path) -> list[str]:
     return errors
 
 
+def duplicate_errors(case: Path, hashes: dict) -> list[str]:
+    """Kurskopien müssen genau ihrer ausgewiesenen Originalquelle entsprechen."""
+    label = case.relative_to(REPO) if case.is_relative_to(REPO) else case
+    copy_to_source = ORIGINALKOPIEN.get(case.name, {})
+    errors = []
+    by_path = {path: digest for digest, paths in hashes.items() for path in paths}
+    for copy, source in copy_to_source.items():
+        if case / source not in by_path or by_path.get(case / copy) != by_path[case / source]:
+            errors.append(f"{label}/{copy}: Kurskopie fehlt oder weicht von {source} ab")
+    for group in hashes.values():
+        originals = [path for path in group if path.relative_to(case).as_posix() not in copy_to_source]
+        if len(originals) > 1:
+            joined = ", ".join(str(path.relative_to(case)) for path in originals)
+            errors.append(f"{label}: identische Dubletten: {joined}")
+    return errors
+
+
 def main() -> int:
     errors: list[str] = []
     checked_files = 0
@@ -685,10 +706,7 @@ def main() -> int:
                     errors.append(
                         f"{path.relative_to(REPO)}: verräterischer Metahinweis {marker!r}"
                     )
-        for duplicates in hashes.values():
-            if len(duplicates) > 1:
-                joined = ", ".join(str(path.relative_to(case)) for path in duplicates)
-                errors.append(f"{case.relative_to(REPO)}: identische Dubletten: {joined}")
+        errors.extend(duplicate_errors(case, hashes))
 
     if errors:
         print("Dokumentqualitätsprüfung fehlgeschlagen:")

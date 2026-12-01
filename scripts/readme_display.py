@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import re
+from os.path import relpath
 from pathlib import Path
 from runpy import run_path
+from urllib.parse import urlsplit
 
 
 _REPAIR_SCRIPT = Path(__file__).with_name("fix-readmes-umlaute-und-zip.py")
@@ -495,7 +497,7 @@ _STEM_REPLACEMENTS = (
 )
 
 
-def catalog_description(plugin: dict, directory: Path) -> str:
+def catalog_description(plugin: dict, directory: Path, catalog_directory: Path) -> str:
     readme = directory / "README.md"
     description = str(plugin.get("description", ""))
     if readme.is_file():
@@ -508,7 +510,22 @@ def catalog_description(plugin: dict, directory: Path) -> str:
         if match:
             description = match.group(1)
     text = re.sub(r"\s+", " ", description).strip()
-    return display_plugin_description(text, directory).replace("|", "\\|")
+    text = display_plugin_description(text, directory).replace("|", "\\|")
+
+    def catalog_link(match: re.Match[str]) -> str:
+        value = match[0]
+        bracketed = value.startswith("<")
+        url = urlsplit(value[1:-1] if bracketed else value)
+        if url.scheme or url.netloc or url.path.startswith("/"):
+            return value
+        target = directory / (url.path or "README.md")
+        path = Path(relpath(target, catalog_directory)).as_posix()
+        if url.path.endswith("/"):
+            path += "/"
+        relative = url._replace(path=path).geturl()
+        return f"<{relative}>" if bracketed else relative
+
+    return re.sub(r"(?<=\]\()(<[^>\n]+>|(?:[^()<>\s]|\([^()\s]*\))+)(?=\s|\))", catalog_link, text)
 
 
 def display_plugin_description(text: str, directory: Path) -> str:

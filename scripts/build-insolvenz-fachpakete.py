@@ -7,6 +7,7 @@ import io
 from pathlib import Path
 from zipfile import ZIP_STORED, ZipFile, ZipInfo
 
+from readme_editions_500 import before_platform500
 from package_readme import render_readme
 from consolidation_editions import before_praxismaterial
 from insolvenzpraxis_paket import BESTAND, PLUGIN
@@ -26,7 +27,8 @@ def package(plugin, root=ROOT, *, portable=False):
         files = {name: path for name, path in files.items() if name.split("/", 1)[0] not in BESTAND}
         notice = files.get("README.txt")
         if notice is not None:
-            if hashlib.sha256(notice.read_bytes()).hexdigest() != "71780231755d9aa92f021a41bfc8b51df9acf2fd5a1502a0d9c1b3f2e89c8165":
+            previous_notice = before_platform500(root, notice.relative_to(root).as_posix(), notice.read_bytes())
+            if hashlib.sha256(previous_notice).hexdigest() != "71780231755d9aa92f021a41bfc8b51df9acf2fd5a1502a0d9c1b3f2e89c8165":
                 raise ValueError(f"{notice}: Arbeitsausgabe hat einen unbekannten Wurzelhinweis")
             del files["README.txt"]
     builder.check_manifests(files, plugin, VERSION)

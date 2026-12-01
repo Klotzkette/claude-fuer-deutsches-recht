@@ -13,6 +13,5 @@ SEPARATE_ARCHIVE = frozenset(f"{thema}/Testakten/{fall}/{datei}" for thema, (fal
 
 
 if __name__ == "__main__":
-    # Der normale Shell-Paketbau verwendet dieselben exakten Pfade wie der Python-Builder.
     for path in sorted(SEPARATE_ARCHIVE):
         print(path)

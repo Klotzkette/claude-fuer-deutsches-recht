@@ -112,7 +112,7 @@ def build_catalog(plugins: list[dict]) -> str:
         )
         for plugin in groups[label]:
             name = plugin["name"]
-            description = catalog_description(plugin, REPO / source_rel(plugin))
+            description = catalog_description(plugin, REPO / source_rel(plugin), REPO)
             lines.append(f"| [`{name}`](./{source_rel(plugin)}) | {description} |")
         lines.extend(["", "</details>", ""])
     lines.append(END)
@@ -159,7 +159,7 @@ def build_subject_index(plugins: list[dict], version: str) -> str:
     for plugin in sorted(plugins, key=lambda p: p["name"]):
         source = source_rel(plugin)
         count = sum(1 for _ in (REPO / source / "skills").glob("*/SKILL.md"))
-        description = catalog_description(plugin, REPO / source_rel(plugin))
+        description = catalog_description(plugin, REPO / source_rel(plugin), REPO / "references")
         lines.append(f"| [`{plugin['name']}`](../{source}/) | {description} | `{plugin['version']}` | {count} |")
     return "\n".join(lines) + "\n"
 

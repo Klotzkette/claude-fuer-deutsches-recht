@@ -10,6 +10,7 @@ import main_skill_revisions as rev
 import quality_lab as lab
 import vergabestelle_revision as vergabe
 import werkstatt_edition as workshop
+from readme_editions_500 import REGISTER as README_REGISTER
 from release_routing import RELEASE_BASE, plugin_asset_url
 
 
@@ -45,6 +46,7 @@ class WerkstattRevisionTests(unittest.TestCase):
         self.assertEqual(sum(name.endswith("/SKILL.md") for name in rows), 10)
         with tempfile.TemporaryDirectory() as directory:
             fixture = Path(directory)
+            put(fixture, README_REGISTER, (root / README_REGISTER).read_bytes())
             archive = Path(workshop.FAMILY_PIN["path"])
             put(fixture, archive, (root / archive).read_bytes())
             for name, row in rows.items():

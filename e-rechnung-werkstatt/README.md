@@ -39,7 +39,7 @@ Ein bereits ausgestelltes Dokument wird vor einer Neuerstellung auf Berichtigung
 
 ## 5 Quellen und Prüfstand
 
-[Standards und Rechtsquellen](references/standards-und-rechtsquellen.md) · [Zitierweise](references/zitierweise.md) · [Qualitätsprofil](../quality/evals/e-rechnung-werkstatt.json) · [Versionshinweise](../docs/releases/e-rechnung-v445.35.6.md)
+[Standards und Rechtsquellen](references/standards-und-rechtsquellen.md) · [Zitierweise](references/zitierweise.md) · [Qualitätsprofil](../quality/evals/e-rechnung-werkstatt.json)
 
 Die Textprüfung und automatischen Generatorprüfungen sind von einer Modellbewertung in einer bestimmten Arbeitsoberfläche und vom erfolgreichen Empfang einer Rechnung durch ein konkretes Portal zu unterscheiden.
 

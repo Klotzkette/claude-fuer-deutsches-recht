@@ -11,6 +11,7 @@ import re
 import subprocess
 import sys
 import unittest
+from urllib.parse import unquote, urlsplit
 
 import yaml
 
@@ -124,7 +125,12 @@ class PaketTests(unittest.TestCase):
     def test_local_resources_resolve(self):
         for path in (PLUGIN / "skills").glob("*/SKILL.md"):
             for link in re.findall(r"\]\(([^)]+)\)", path.read_text()):
-                target = (path.parent / link).resolve()
+                url = urlsplit(link)
+                if url.scheme in {"http", "https"}:
+                    self.assertTrue(url.hostname, (path, link))
+                    continue
+                self.assertFalse(url.scheme or url.netloc, (path, link))
+                target = (path.parent / unquote(url.path)).resolve() if url.path else path
                 self.assertTrue(target.is_relative_to(PLUGIN.resolve()))
                 self.assertTrue(target.is_file(), (path, link))
 

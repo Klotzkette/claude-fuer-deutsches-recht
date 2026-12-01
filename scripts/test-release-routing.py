@@ -218,7 +218,7 @@ class RoutingTests(Fixture):
         super().setUp()
         # Die Generatoren importieren eigene Aliase; die echten Helfer lesen die Fixture.
         for module, helpers in (
-            (CASES, ("case_asset_url", "companion_cases", "rewrite_case_asset_urls")),
+            (CASES, ("case_asset_url", "rewrite_case_asset_urls")),
             (PLUGINS, ("case_asset_url", "rewrite_case_asset_urls")),
             (INDEX, ("case_asset_url", "companion_cases")),
             (CATALOG, ("rewrite_case_asset_urls",)),

@@ -65,7 +65,7 @@ Starten Sie mit: **„Prüfen Sie sämtliche Fundstellen dieses Textes. Belegen 
 
 [Startseite](../README.md) · [Alle Skills](../SKILLS.md) · [Skills dieses Plugins](../skills-index/ki-halluzinationsreduzierer.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten aller Themen](../testakten/README.md) · [Plugin-Dateien](.)
 
-Version 1.1.0 · zehn Fachskills und ein Hauptskill · Prüfstand 19.10.2026. [Änderungsverzeichnis](CHANGELOG.md).
+Zehn Fachskills und ein Hauptskill. Prüfstand: 19.10.2026.
 
 ## 1. Was genau geprüft wird
 

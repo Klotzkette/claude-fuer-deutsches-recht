@@ -17,11 +17,19 @@ if __name__ == "__main__":
 import html
 import json
 from pathlib import Path
-from release_routing import RELEASE_BASE, case_asset_url, companion_case_groups, companion_cases, companion_tag, platform_plugin_asset_url, primary_tag
-from prompt_profiles import enabled, formats
 from urllib.parse import quote
 
+from prompt_profiles import enabled, formats
 from readme_display import display_plugin_description
+from release_routing import (
+    RELEASE_BASE,
+    case_asset_url,
+    companion_case_groups,
+    companion_cases,
+    companion_tag,
+    platform_plugin_asset_url,
+    primary_tag,
+)
 from testakte_download_notices import ensure_download_notices
 
 REPO = Path(__file__).resolve().parent.parent

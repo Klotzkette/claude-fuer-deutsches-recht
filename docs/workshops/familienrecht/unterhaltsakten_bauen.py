@@ -23,6 +23,7 @@ from unterhalt_rechenblatt import build as rechner
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "scripts"))
 from akteneingang.dokumente import office_bytes
+from familienkurs_akten import ORIGINALKOPIEN
 
 AC = "elternunterhalt-pflegeheim-sozialamtsregress-aachen"
 MS = "nachehelicher-unterhalt-befristung-1578b-muenster"
@@ -35,6 +36,8 @@ def ablage(slug):
     g, n = b / "Grundakte", b / "Nachlieferung"
     g.mkdir(exist_ok=True)
     n.mkdir(exist_ok=True)
+    for kursdatei, quelle in ORIGINALKOPIEN[slug].items():
+        shutil.copyfile(b / quelle, b / kursdatei)
     return b, g, n
 
 
@@ -162,10 +165,6 @@ def start(folder, title, role, files, prompt, after, follow_up, check):
     )
 
 
-def original(base, folder, src, dst):
-    shutil.copyfile(base / src, folder / dst)
-
-
 def aachen():
     b, g, n = ablage(AC)
     mail(
@@ -187,21 +186,6 @@ Können Sie mir sagen, was ich bis 20. März beibringen muss, was die Behörde s
 
 Freundliche Grüße
 Markus Reinhold""",
-    )
-    original(
-        b, g, "01f_einkommensteuerbescheid_2024.docx", "02_Steuerbescheid_2024.docx"
-    )
-    original(
-        b,
-        g,
-        "emails/2026-02-24_sozialamt_rueckfrage_schenkungen.eml",
-        "03_Rueckfrage_Staedteregion.eml",
-    )
-    original(
-        b,
-        g,
-        "01e_heimkosten_dezemberabrechnung_2025.docx",
-        "04_Heimabrechnung_Dezember.docx",
     )
     doc(
         g / "05_Entgeltkontenabgleich.docx",
@@ -302,18 +286,6 @@ Bitte legen Sie für den Termin den Stand von 2021 neben das, was heute bewiesen
 
 Andreas Voßkamp""",
     )
-    original(
-        b,
-        g,
-        "13_vergleichsprotokoll_2021_abschrift.docx",
-        "02_Vergleich_2021_Abschrift.docx",
-    )
-    original(
-        b,
-        g,
-        "emails/2026-07-06_ra_wittenbrink_antwort_auskunftsaufforderung.eml",
-        "03_Schreiben_der_Gegenseite.eml",
-    )
     doc(
         g / "04_Zahlungsvermerk_Dauerauftrag.docx",
         "Andreas Voßkamp",
@@ -407,18 +379,6 @@ Viele Grüße
 Mira Aiblinger""",
     )
     rechner(g / "02_Monatsrechnung_Aiblinger.xlsx")
-    original(
-        b,
-        g,
-        "emails/2026-06-09_ra_tobias_dienstwagen_hauskonto.eml",
-        "03_Anwaltsmail_Dienstwagen_Hauskonto.eml",
-    )
-    original(
-        b,
-        g,
-        "csv/hauskonto_umsaetze_februar_juni_2026.csv",
-        "04_Hauskonto_Buchungen.csv",
-    )
     doc(
         g / "05_Terminblatt_Kinder.docx",
         "Mira Aiblinger",
@@ -532,18 +492,6 @@ Ich möchte eine konkrete Anforderung, mit der klar ist, was bis zum 28. Juni fe
 Beste Grüße
 Lene Harms""",
     )
-    original(
-        b,
-        g,
-        "csv/kontoauszug_unterhalt_zahlungen.csv",
-        "02_Kontoumsaetze_Unterhalt.csv",
-    )
-    original(
-        b,
-        g,
-        "pdfs/bwa_auszug_harms_lichtbau_q1_2026.pdf",
-        "03_Quartalsauswertung_GmbH.pdf",
-    )
     doc(
         g / "04_Beleguebergabe_Harms.docx",
         "Lene Harms",
@@ -577,15 +525,8 @@ Lene Harms""",
             "Lene Harms",
         ],
     )
-    original(b, g, "12_whatsapp_elternchat_unterhalt.docx", "05_Chatverlauf_April.docx")
     chatbild(
         g / "05_Chatverlauf_April.docx", g / "05a_Chat_April_Bildrekonstruktion.png"
-    )
-    original(
-        b,
-        n,
-        "emails/2026-06-25_steuerkanzlei_rehwoldt_an_kanzlei_unterlagen.eml",
-        "06_Teilantwort_Steuerkanzlei.eml",
     )
     doc(
         n / "07_Buchungshinweis_Verrechnungskonto.docx",

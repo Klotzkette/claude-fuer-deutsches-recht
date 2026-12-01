@@ -151,7 +151,7 @@ Ottilie Kühnle, Eberhard Demir, Kunigunde Nguyen, Nepomuk Huber, Wilhelmine Oka
 
 [Zur vollständigen Aktenbeschreibung und den Downloads](../testakten/startup-gruender-schnittflug-berlin/README.md)
 
-Die **133 nativen Arbeitsdateien** umfassen 42 bearbeitbare Word-Dokumente, fünf Excel-Arbeitsmappen mit 16 Blättern, 48 E-Mails, sechs Chat-Exporte, sieben gestaltete Bildschirmabbildungen, 23 Rechnungs-, Korrektur- und Zahlungs-PDFs sowie zwei CSV-Verzeichnisse. 20 Mails enthalten zusammen 31 echte Anhänge. Die Erweiterung erhält alle 68 früheren Originale und ergänzt nachvollziehbare Nachreichungen, Vertragsgegenfassungen, Rechtefragen und Zahlungsabgleiche. Vertragsentwürfe sind Verhandlungsunterlagen der Beteiligten. Die drei Finanzierungsrunden bleiben datierte Rechen- und Verhandlungsoptionen.
+Die **133 nativen Arbeitsdateien** umfassen 42 bearbeitbare Word-Dokumente, fünf Excel-Arbeitsmappen mit 16 Blättern, 48 E-Mails, sechs Chat-Exporte, sieben gestaltete Bildschirmabbildungen, 23 Rechnungs-, Korrektur- und Zahlungs-PDFs sowie zwei CSV-Verzeichnisse. 20 Mails enthalten zusammen 31 echte Anhänge. Anhand der ursprünglichen Geschäftskorrespondenz und der Nachreichungen lassen sich Vertragsgegenfassungen vergleichen, Rechte verhandeln und Zahlungen abgleichen. Vertragsentwürfe sind Verhandlungsunterlagen der Beteiligten. Die drei Finanzierungsrunden bleiben datierte Rechen- und Verhandlungsoptionen.
 
 <!-- decimal-anchor --> <a id="quellen-und-prüfgrenzen"></a>
 

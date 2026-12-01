@@ -4,10 +4,12 @@
 from __future__ import annotations
 
 import json
+import subprocess
 import sys
 import zipfile
 from pathlib import Path
 
+from plugin_package import package_readmes, source_files, verify_zip
 from prompt_profiles import PROMPT_SUFFIXES
 from release_routing import validate_plugin_version
 
@@ -140,10 +142,14 @@ def main() -> None:
     for plugin in plugins:
         validate_plugin_version(plugin, marketplace["version"], root=root)
         validate_plugin_zip(dist_dir, plugin["name"], plugin["version"])
-    for plugin in marketplace["plugins"]:
-        validate_skill_sources(dist_dir / f"{plugin['name']}.zip", root / plugin["source"])
-        validate_focus_skill(dist_dir / f"{plugin['name']}.zip", root / plugin["source"],
-                             root / "quality/evals" / f"{plugin['name']}.json")
+    commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+    for plugin in plugins:
+        directory = root / plugin["source"]
+        archive = dist_dir / (plugin["name"] + ".zip")
+        files = source_files(root, directory)
+        documents = package_readmes(root, directory, files, commit)
+        verify_zip(archive, files, documents=documents)
+        validate_focus_skill(archive, directory, root / "quality/evals" / f"{plugin['name']}.json")
 
     marketplace_zip_copy = dist_dir / "marketplace.json"
     if not marketplace_zip_copy.exists():

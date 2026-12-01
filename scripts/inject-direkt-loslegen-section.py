@@ -738,7 +738,7 @@ Starten Sie die lokale App nach der Anleitung in dieser README. Die Installation
         skill_note = f"Alle {count} Skills sind unmittelbar enthalten. Werkstatt und Mini-Prompt sind separate eigenständige Markdown-Downloads. Einzelne Skill-Downloads benötigen ihre verlinkten Referenzen zusätzlich. Die Sprachbearbeitung orientiert sich an Einfacher Sprache, ist aber nicht zertifiziert. Das Paket ist ein Experiment und keine Rechtsberatung."
         skill_note_en = f"All {count} skills are directly included. Workshop and mini prompt are separate standalone Markdown downloads. Individual skill downloads need their linked references. The language workflow aims at plain language without certified conformity. This is an experiment, not legal advice."
     elif plugin_name == "pflegerecht-sgb-xi":
-        skill_note = "Alle zehn Skills sind unmittelbar enthalten, einschließlich des Hauptskills pflegefall-bearbeiten. Werkstatt und Mini-Prompt sind separate eigenständige Downloads. Vorhandene Pflegeakten bleiben an ihren bisherigen Orten verlinkt. Einzelne Skill-Downloads benötigen ihre verlinkten Referenzen zusätzlich."
+        skill_note = "Alle zehn Skills sind unmittelbar enthalten, einschließlich des Hauptskills pflegefall-bearbeiten. Werkstatt und Mini-Prompt sind separate eigenständige Downloads. Über die Aktenübersicht gelangen Sie zu den Pflegefällen. Einzelne Skill-Downloads benötigen ihre verlinkten Referenzen zusätzlich."
         skill_note_en = "All ten skills are directly included, including the main care-case workflow. Workshop and mini prompt are separate standalone downloads. Existing care cases remain linked at their original locations. Individual skill downloads need their supporting references."
     elif plugin_name == "sozialversicherungspflicht-pruefer":
         skills_total = len(list((directory / "skills").glob("*/SKILL.md")))
@@ -760,7 +760,7 @@ Starten Sie die lokale App nach der Anleitung in dieser README. Die Installation
             "Er enthält einen Auftrag für den leeren Chat und den direkten GitHub-Download "
             "für die anschließende Arbeit mit Belegen. "
             "[Kursführer](KURS.md) · [Plugin für die Kursakten](../docs/downloads/familienrecht/fachanwalt-familienrecht.zip) "
-            "· [Kurs-Werkstatt](fachanwalt-familienrecht-werkstatt.md)"
+            "· [Kurs-Werkstatt](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-familienrecht/fachanwalt-familienrecht-werkstatt.md)"
         )
     if plugin_name == "patentrecht":
         description = (

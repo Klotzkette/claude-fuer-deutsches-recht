@@ -5,6 +5,8 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
+from readme_editions_500 import before_platform500
+
 PIN = json.loads((Path(__file__).parent / "data/werkstatt-vorfassungen-20261127.json").read_bytes())
 PROOF = Path(PIN["path"])
 PROOF_SHA256 = PIN["sha256"]
@@ -94,6 +96,7 @@ def family_source(name):
 
 
 def previous(root, name, content, *, plugin=None):
+    content = before_platform500(root, name, content)
     if family_source(name):
         record = proof(root, FAMILY_PIN).get("files", {}).get(name)
         if record is not None:
@@ -147,7 +150,8 @@ def validate_family(root):
     for name, row in family.items():
         if not family_source(name) or row["plugin"] != FAMILY_PLUGIN:
             raise ValueError(f"{name}: kein zulässiger Nachweis für den Familienrechtskurs")
-        restore_reviewed(name, (root / name).read_bytes(), row, FAMILY_PLUGIN)
+        current = before_platform500(root, name, (root / name).read_bytes())
+        restore_reviewed(name, current, row, FAMILY_PLUGIN)
     return len(family)
 
 

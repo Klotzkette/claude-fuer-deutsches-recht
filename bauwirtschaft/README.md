@@ -115,7 +115,9 @@ Der Hauptskill führt vorhandene Tabellen, Kennungen und Dokumentfassungen fort.
 
 With a clear task, work starts on the requested document or calculation. Follow-up answers update the same record. The main skill carries out the work; specialist skills address the current bottleneck without restarting the project. Technical approval, budget approval and authority to place an order remain distinct.
 
-<!-- decimal-anchor --> <a id="projektaufgaben-und-erweiterte-lebensakte--project-cases-and-extended-file"></a>
+<a id="projektaufgaben-und-erweiterte-lebensakte--project-cases-and-extended-file"></a>
+
+<!-- decimal-anchor --> <a id="projektaufgaben-und-hildesheimer-lebensakte--project-tasks-and-hildesheim-case-file"></a>
 
 ## 1.7. Projektaufgaben und Hildesheimer Lebensakte / Project tasks and Hildesheim case file
 

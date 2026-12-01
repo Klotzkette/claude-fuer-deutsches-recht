@@ -44,5 +44,6 @@ Für die Gegenprobe vor der Werkzeugwahl dieselbe fiktive Quelle in der vorgeseh
 
 Für die Text- und Tabellenanalyse kommen beispielsweise ChatGPT mit Datenanalyse oder Claude mit Dateiupload in Betracht. Testen Sie an derselben fiktiven Akte, ob das gewählte System Bildseiten und Tabellenblätter erfasst, Quellenstellen ausgibt und eine bearbeitbare Datei exportiert. Version, Tarif und aktivierte Funktionen beeinflussen das Ergebnis. [Datenanalyse in ChatGPT](https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt) · [Dateiupload in Claude](https://support.claude.com/en/articles/8241126-upload-files-to-claude)
 
-**Amtliche Rechtsgrundlagen**  
+**Amtliche Rechtsgrundlagen**
+
 [§ 66 InsO](https://www.gesetze-im-internet.de/inso/__66.html) · [§ 188 InsO](https://www.gesetze-im-internet.de/inso/__188.html) · [§ 189 InsO](https://www.gesetze-im-internet.de/inso/__189.html) · [§ 196 InsO](https://www.gesetze-im-internet.de/inso/__196.html) · [§ 197 InsO](https://www.gesetze-im-internet.de/inso/__197.html) · [§ 198 InsO](https://www.gesetze-im-internet.de/inso/__198.html) · [§ 203 InsO](https://www.gesetze-im-internet.de/inso/__203.html) · [§ 205 InsO](https://www.gesetze-im-internet.de/inso/__205.html)

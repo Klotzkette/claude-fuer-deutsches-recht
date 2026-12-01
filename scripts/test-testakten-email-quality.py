@@ -30,6 +30,14 @@ def require(condition: bool, message: str) -> None:
 def main() -> int:
     with tempfile.TemporaryDirectory(prefix="eml-qualitaet-") as tmp:
         root = Path(tmp)
+        kurs = root / "akten" / "unterhalt"
+        quelle, kopie, fremd = (kurs / name for name in ("brief.csv", "Grundakte/brief.csv", "ungeplant.csv"))
+        with patch.object(V, "ORIGINALKOPIEN", {kurs.name: {"Grundakte/brief.csv": "brief.csv"}}):
+            require(not V.duplicate_errors(kurs, {"gleich": [quelle, kopie]}), "Belegte Kurskopie")
+            require(bool(V.duplicate_errors(kurs, {"a": [quelle], "b": [kopie]})), "Abweichende Kopie")
+            require(bool(V.duplicate_errors(kurs, {"a": [quelle]})), "Fehlende Kurskopie")
+            require(bool(V.duplicate_errors(kurs, {"a": [kopie]})), "Fehlende Originalquelle")
+            require(bool(V.duplicate_errors(kurs, {"a": [quelle, kopie, fremd]})), "Drittes Duplikat")
         for relative, (digest, phrases) in V.REVIEWED_INTERNAL_TEST_CONTEXT.items():
             source = V.TESTAKTEN / relative
             require(hashlib.sha256(source.read_bytes()).hexdigest() == digest,
@@ -182,7 +190,10 @@ def main() -> int:
             nested = case / "unterlagen" / "vertrag.pdf"
             for text in ("Kontakt: bank@planung.example.", "Portal: https://portal.planung.example.\nWeitere Angaben"):
                 require(not V.has_unexplained_synthetic_contact(text, nested), "Satzpunkt und Unterordner dürfen reservierte Kontakte nicht sperren")
-            for domain in ("planung.example.de", "planung.example-firma.de"):
+            for domain in ("ashcombe.example.invalid", "klangbogen.test.invalid", "example.org"):
+                require(not V.has_unexplained_synthetic_contact("info@" + domain, nested), "deklarierter reservierter Kontakt")
+            for domain in ("planung.example.de", "planung.example-firma.de", "example.org.betrieb.de",
+                           "ashcombe.example.invalid.de", "klangbogen.test.invalid.de"):
                 require(V.has_unexplained_synthetic_contact("info@" + domain + ".", nested), "Satzpunkt darf reale Domains nicht freigeben")
             sibling = case.parent / "andere-akte" / "vertrag.pdf"
             require(V.has_unexplained_synthetic_contact("info@planung.example.", sibling), "Herkunftshinweis gilt nur für die eigene Akte")

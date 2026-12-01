@@ -1,5 +1,8 @@
 # Akte: Neumann ./. Neumann - Unterhalt, Betreuung, Wohnwert und Zugewinn
 
+<!-- reserved-example-contacts -->
+E-Mail-Adressen mit der Endung `.example` gehören zu den fiktiven Beteiligten dieser Akte.
+
 
 <!-- BEGIN familienrecht-kursakte -->
 ## Diese Akte im Familienrechtskurs
