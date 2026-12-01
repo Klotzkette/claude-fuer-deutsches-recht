@@ -220,13 +220,8 @@ def _render_office_group(candidates: list[Path], binary: str) -> dict[Path, byte
         try:
             returncode, details = run_office(command, env=env, timeout=timeout)
         except subprocess.TimeoutExpired as exc:
-            if len(candidates) > 1:
-                middle = len(candidates) // 2
-                first = _render_office_group(candidates[:middle], binary)
-                first.update(_render_office_group(candidates[middle:], binary))
-                return first
             raise OfficeRenderError(
-                f"{candidates[0].name}: LibreOffice-Konvertierung nach {timeout} Sekunden abgebrochen"
+                f"LibreOffice-Konvertierung nach {timeout} Sekunden abgebrochen"
             ) from exc
 
         rendered: dict[Path, bytes] = {}

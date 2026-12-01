@@ -87,34 +87,6 @@ class OfficeResilience(unittest.TestCase):
             path.write_bytes(b"x" * (1024 * 1024 - 4) + b"/JavaScript" + b"/Launch")
             self.assertEqual(pdf_markers(path, (b"/JavaScript", b"/Launch", b"/JS")), {b"/JavaScript", b"/Launch"})
 
-    def test_timed_out_office_batch_retries_smaller_groups_with_fresh_outputs(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            sources = [Path(tmp) / name for name in ("Vertrag.docx", "Nachtrag.docx")]
-            for path in sources:
-                path.write_bytes(b"fixture")
-            groups = []
-
-            def convert(command, *, timeout, env):
-                index = command.index("--outdir")
-                out = Path(command[index + 1])
-                files = command[index + 2:]
-                groups.append(len(files))
-                if len(files) > 1:
-                    (out / (Path(files[0]).stem + ".pdf")).write_bytes(b"partial output")
-                    raise subprocess.TimeoutExpired(command, timeout)
-                (out / (Path(files[0]).stem + ".pdf")).write_bytes(pdf_bytes())
-                return 0, ""
-
-            with patch.object(office, "run_office", side_effect=convert):
-                pdfs = office._render_office_group(sources, "office")
-            self.assertEqual(groups, [2, 1, 1])
-            self.assertEqual(set(pdfs), set(sources))
-            self.assertTrue(all(data.startswith(b"%PDF") for data in pdfs.values()))
-            with patch.object(office, "run_office", side_effect=subprocess.TimeoutExpired("office", 90)) as run:
-                with self.assertRaisesRegex(office.OfficeRenderError, "Vertrag.docx.*90 Sekunden"):
-                    office._render_office_group(sources, "office")
-            self.assertEqual(run.call_count, 2)
-
     def test_isolated_output_and_old_pdf_not_accepted(self):
         for tool in TOOLS:
             with self.subTest(tool=tool.__name__), tempfile.TemporaryDirectory() as tmp:
