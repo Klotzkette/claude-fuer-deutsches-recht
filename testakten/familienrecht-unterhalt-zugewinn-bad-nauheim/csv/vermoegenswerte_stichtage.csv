@@ -1,8 +1,0 @@
-Person;Position;Stichtag;Wert_EUR;Schuld_EUR;Beleg;Bewertungsstatus;Offener Punkt
-beide;Familienhaus Hainerweg 18;2026-06-18 Arbeitsstand;790000;Darlehenssaldo offen;Maklerkurzbewertung;Spanne 760000-820000;Kellerfeuchte und Stichtag
-Elena;Depot;2026-06-18;18400;0;Depotauszug;belegt;Stichtag später anpassen
-Elena;Schenkung Tante;2018-08-14;35000;0;Kontoauszug fehlt;behauptet;Empfänger und Verwendung
-Martin;TradePort-Depot;2025-12-31;126840.22;0;Jahresauszug;belegt;Verkauf 42000 im Juni
-Martin;Lebensversicherung;2026-06-18;offen;0;alte Standmitteilung;offen;aktueller Rückkaufswert
-Martin;Anteil Grundstück Ober-Mörlen;2026-06-18;12000;0;Grundbuch 2022;Eigenangabe;Verkehrswert
-Martin;CNC-Fräse;2026-06-18;offen;Leasing offen;Foto und Kinderaussage;offen;Leasingnehmer und Standort

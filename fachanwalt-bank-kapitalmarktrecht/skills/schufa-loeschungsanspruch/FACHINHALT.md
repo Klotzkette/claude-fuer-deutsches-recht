@@ -29,12 +29,16 @@ description: "Für Schufa Löschungsanspruch: ordnet Norm, Beweislast und Gegena
 
 ## 2) Voraussetzungen Negativeintrag
 
-### Schutzgesetz-Vorgaben § 31 BDSG / Art. 6 DSGVO
+### Einmeldevoraussetzungen (Art. 6 Abs. 1 lit. f DSGVO; Kriterien des § 37a Abs. 3 BDSG, bis 19.11.2026 § 31 Abs. 2 BDSG)
+
+Hinweis: § 31 BDSG ist mit Wirkung zum 20.11.2026 aufgehoben und durch § 37a BDSG ersetzt (Art. 3 des Gesetzes vom 12.05.2026, BGBl. 2026 I Nr. 139). § 37a Abs. 3 BDSG regelt unmittelbar, welche offenen Forderungen eine Auskunftei bei Wahrscheinlichkeitswerten berücksichtigen darf (Nr. 1 Titel, Nr. 2 Insolvenztabelle, Nr. 3 Anerkenntnis, Nr. 4 Mahnungen, Nr. 5 kündbares Vertragsverhältnis). Für Übermittlung und Speicherung werden diese Kriterien als Maßstab der Abwägung nach Art. 6 Abs. 1 lit. f DSGVO herangezogen (vgl. BGH, Urt. v. 14.10.2025, VI ZR 431/24).
 
 - **Unstreitig**: Forderung darf nicht im Streit stehen
-- **Faellig**: Mahn-Datum + 4 Wochen
-- **Zwei Mahnungen** mit 4-Wochen-Abstand
-- **Vorab-Hinweis** der Eintragung (mind. 4 Wochen vor)
+- **Fällig**: Forderung trotz Fälligkeit nicht erbracht
+- **Zwei schriftliche Mahnungen** nach Eintritt der Fälligkeit
+- **Vier Wochen**: Die erste Mahnung muss mindestens vier Wochen zurückliegen (§ 37a Abs. 3 Nr. 4 BDSG). Ein Abstand von vier Wochen zwischen den beiden Mahnungen ist nicht vorgeschrieben.
+- **Vorab-Hinweis** auf eine mögliche Berücksichtigung durch eine Auskunftei: vorher, jedoch frühestens mit der ersten Mahnung (§ 37a Abs. 3 Nr. 4 BDSG). Eine eigene Vier-Wochen-Frist für den Hinweis gibt es nicht. Bei der Kündigungsvariante (Nr. 5) ist ebenfalls ein vorheriger Hinweis nötig.
+- **Zugang**: Den Zugang der Mahnungen und des Hinweises muss die einmeldende Stelle beweisen. Absendung mit einfacher Post und fehlende Postrückläufer genügen nicht (OLG Köln, Urt. v. 21.10.2014, 15 U 107/14, VuR 2015, 428; LG Darmstadt, Urt. v. 19.11.2019, 13 O 116/19; LG Mainz, Urt. v. 12.11.2021, 3 O 12/20). Allgemein: kein Anscheinsbeweis für den Zugang einfacher Briefe (BVerfG, Beschl. v. 15.05.1991, 1 BvR 1441/90; BGH, Urt. v. 24.04.1996, VIII ZR 150/95).
 
 ### Bei Insolvenz
 
@@ -52,7 +56,7 @@ description: "Für Schufa Löschungsanspruch: ordnet Norm, Beweislast und Gegena
 
 ### Konstellation B: Verfristet
 
-- Eintrag nach 4 Jahren noch da (sollte nach 3 Jahren geloescht)
+- Erledigte Forderung länger gespeichert, als es die Verhaltensregeln der Wirtschaftsauskunfteien vorsehen: Ziffer IV.1 b grundsätzlich drei Jahre ab Erledigung, 18 Monate bei Ausgleich binnen 100 Tagen nach Einmeldung und ohne weitere Negativdaten (geltend seit 01.01.2025). Die Frist folgt aus den Verhaltensregeln, nicht aus dem BDSG; der BGH zieht sie als Orientierung der Abwägung heran (BGH, Urt. v. 18.12.2025, I ZR 97/25).
 - Löschungs-Anspruch
 
 ### Konstellation C: Insolvenz-Bezug
@@ -81,11 +85,12 @@ description: "Für Schufa Löschungsanspruch: ordnet Norm, Beweislast und Gegena
 ### Schritt 3 — Bei Ablehnung Beschwerde
 
 - BfDI / Landes-Datenschutzbehoerde
-- Beschwerde kostenlos, Frist 1 Monat
+- Beschwerde kostenlos und an keine Frist gebunden (Art. 77 DSGVO)
+- Gegen die Entscheidung der Aufsichtsbehörde: Klage zum Verwaltungsgericht am Sitz der Behörde, Monatsfrist ab Bekanntgabe, kein Vorverfahren (Art. 78 DSGVO, § 20 Abs. 1, 3, 6 BDSG, § 74 VwGO); Beklagte ist die Aufsichtsbehörde selbst (§ 20 Abs. 5 BDSG)
 
 ### Schritt 4 — Klage
 
-- LG Sitz SCHUFA (Wiesbaden)
+- Zivilgericht am Sitz der SCHUFA (Wiesbaden) oder am gewöhnlichen Aufenthaltsort der betroffenen Person (Art. 79 Abs. 2 DSGVO, § 44 Abs. 1 BDSG); Amts- oder Landgericht je nach Streitwert
 - Klage auf Löschung + Schadensersatz Art. 82 DSGVO
 - Streitwert: bei reinem Löschungsanspruch 500-2.000 EUR; bei Schadensersatz aufschlagen
 
@@ -144,8 +149,8 @@ Verifizierte Aktenzeichen mit offener Quelle (Volltext vor Versand aufrufen):
 ### Triage — Bevor losgelegt wird, klaere:
 
 1. Ist die Forderung unbestritten oder war sie jemals bestritten? → Bestrittene Forderung = rechtswidriger Eintrag.
-2. Wurden zwei qualifizierte Mahnungen mit 4-Wochen-Abstand und SCHUFA-Hinweis versandt? → Fehler = rechtswidrig.
-3. Liegt der Eintrag mehr als 3 Jahre zurueck? → Loeschungspflicht nach § 31 BDSG.
+2. Sind zwei schriftliche Mahnungen und der Hinweis auf die Auskunftei nachweislich zugegangen, und lag die erste Mahnung mindestens vier Wochen zurück? → Fehlt eine Voraussetzung oder ist der Zugang nicht beweisbar = rechtswidrig.
+3. Ist die Speicherfrist nach den Verhaltensregeln (Ziffer IV.1 b) abgelaufen? → Löschung nach Art. 17 DSGVO.
 4. Besteht Restschuldbefreiung? → Pflicht zur Loeschung (BGH 2024).
 5. Gibt es konkrete Schaeden (Kreditablehnung, erhoehter Zinssatz)? → Art. 82 DSGVO Schadensersatz prüfen.
 
@@ -163,7 +168,8 @@ Verifiziert mit offener Quelle:
 - Art. 16, 17 DSGVO — Berichtigung und Loeschung
 - Art. 22 DSGVO — Automatisierte Einzelentscheidung (Score)
 - Art. 82 DSGVO — Schadensersatz bei DSGVO-Verstoss
-- § 31 BDSG — Scoring-Regelung (Auskunfteien)
+- § 37a BDSG — Scoring (seit 20.11.2026; ersetzt § 31 BDSG, BGBl. 2026 I Nr. 139)
+- § 20 BDSG — Rechtsschutz gegen Aufsichtsbehörden; § 44 BDSG — Gerichtsstand bei Klagen gegen Verantwortliche
 - Art. 77, 79 DSGVO — Beschwerde / Klage
 
 ### Quellenregel

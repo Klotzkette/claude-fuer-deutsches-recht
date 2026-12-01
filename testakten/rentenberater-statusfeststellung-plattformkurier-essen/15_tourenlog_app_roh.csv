@@ -1,6 +1,0 @@
-﻿Tour_ID;Datum;Block;Annahme;Fahrzeug;Stopps;Abweichung_Min;Systemhinweis
-RK-260511-18;2026-05-11;08:00-12:00;ja;eigenes E-Rad;19;12;Route geändert
-RK-260518-07;2026-05-18;07:00-11:00;ja;eigenes E-Rad;17;48;drei offen
-RK-260518-19;2026-05-18;14:00-18:00;automatisch entzogen;;;;Profil gesperrt
-RK-260602-22;2026-06-02;12:00-16:00;ja;RK-14;21;5;Depotfahrzeug
-RK-260604-22;2026-06-04;12:00-16:00;nein;;;;Ablehnung 09:14

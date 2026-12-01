@@ -1,7 +1,0 @@
-﻿Datum;Uhrzeit;Fahrzeug;Gewicht_t;Durchbiegung_mm;Begegnung;Wetter;Quelle
-25.06.2026;09:17;Bus 204;17.4;8.4;nein;feucht;Sonderprüfung
-25.06.2026;10:06;Bus 219;16.8;6.5;nein;trocken;Sonderprüfung
-25.06.2026;11:42;Bus 204;17.1;6.8;nein;trocken;Sonderprüfung
-27.06.2026;07:33;Bus 204;17.6;6.2;Ampel;trocken;Kontrollmessung
-29.06.2026;08:32;Bus 204;15.9;6.1;Ampel;bewölkt;Ortstermin
-30.06.2026;07:41;Bus 219;17.0;6.4;Ampel;trocken;Busunternehmen

@@ -1,8 +1,0 @@
-Beleg,Lieferant,Kategorie,Rechnungsdatum,Leistungszeitraum,Netto,USt-Satz,USt,Brutto,Zahlung,Vorsteuer,Besonderheit
-ER-2026-041,Musterhaus GmbH,Miete,2026-05-01,2026-05,1200.00,19,228.00,1428.00,bezahlt,ja,Gewerbemiete
-ER-2026-042,Stadtstrom Berlin,Strom,2026-05-03,2026-04,86.40,19,16.42,102.82,offen,ja,Abschlag
-ER-2026-043,CloudWerk AG,Cloud,2026-05-05,2026-05,249.00,19,47.31,296.31,bezahlt,ja,DMS-Hosting
-ER-2026-044,AI Vendor Ireland Ltd.,KI-Anbieter,2026-05-06,2026-05,180.00,0,0.00,180.00,bezahlt,unklar,EU-Ausland Reverse-Charge prüfen
-ER-2026-045,beA Service Partner GmbH,beA-Token,2026-05-08,2026-05,39.00,19,7.41,46.41,bezahlt,ja,Software-Token Gebühr
-ER-2026-046,E-Akte Nord GmbH,E-Akte,2026-05-10,2026-05,95.00,19,18.05,113.05,offen,ja,Kanzleisoftware
-ER-2026-047,JurBuch Verlag,Fachliteratur,2026-05-12,2026-05,64.49,7,4.51,69.00,bezahlt,ja,Fachbuch Mietrecht

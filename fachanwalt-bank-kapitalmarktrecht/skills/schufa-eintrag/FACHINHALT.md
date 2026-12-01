@@ -28,8 +28,9 @@ description: "Für Schufa Eintrag: ordnet Norm, Beweislast und Gegenargument; Er
 
 ## Anspruchsgrundlagen
 
-- Datenverarbeitung durch Auskunfteien zulässig nach Art. 6 Abs. 1 lit. f DSGVO i.V.m. § 31 BDSG (Scoring) bei berechtigtem Interesse.
-- Übermittlung durch Gläubiger nur bei: 1) Vorliegen einer fälligen, unbestrittenen Forderung; 2) zwei qualifizierten Mahnungen im Abstand von mindestens vier Wochen; 3) Hinweis auf Übermittlung in der Mahnung; 4) keine Bestreitung der Forderung.
+- Datenverarbeitung durch Auskunfteien zulässig nach Art. 6 Abs. 1 lit. f DSGVO bei berechtigtem Interesse; für das Scoring gilt seit 20.11.2026 § 37a BDSG (zuvor § 31 BDSG, aufgehoben durch BGBl. 2026 I Nr. 139).
+- Übermittlung offener Forderungen durch Gläubiger nur bei: 1) fälliger, nicht erbrachter Forderung; 2) mindestens zwei schriftlichen Mahnungen nach Fälligkeit, wobei die erste Mahnung mindestens vier Wochen zurückliegt (kein Vier-Wochen-Abstand zwischen den Mahnungen erforderlich); 3) vorherigem Hinweis auf eine mögliche Berücksichtigung durch eine Auskunftei, frühestens mit der ersten Mahnung; 4) kein Bestreiten der Forderung. Maßstab: § 37a Abs. 3 Nr. 4 BDSG (alternativ Nr. 1 bis 3 und 5), bis 19.11.2026 § 31 Abs. 2 BDSG.
+- Zugang von Mahnungen und Hinweis muss die einmeldende Stelle beweisen; Absendung und fehlende Rückläufer genügen nicht (OLG Köln, Urt. v. 21.10.2014, 15 U 107/14; LG Darmstadt, Urt. v. 19.11.2019, 13 O 116/19).
 - Berichtigung unrichtiger Daten: Art. 16 DSGVO.
 - Löschung: Art. 17 DSGVO bei unrechtmäßiger Verarbeitung.
 - Speicherung Restschuldbefreiung: maximal sechs Monate nach Beendigung des Insolvenzbekanntmachungsportals (EuGH, Urt. v. 7.12.2023, C-26/22 und C-64/22 — curia.europa.eu).
@@ -49,9 +50,9 @@ description: "Für Schufa Eintrag: ordnet Norm, Beweislast und Gegenargument; Er
 2. Eintragstyp und Datenquelle identifizieren
 3. Rechtmaessigkeitspruefung Glaeubigerseite
  - Forderung faellig und unbestritten
- - Zwei qualifizierte Mahnungen mit Hinweis
- - Vier Wochen Abstand
-4. Verarbeitungsgrundlage Art. 6 DSGVO § 31 BDSG
+ - Zwei schriftliche Mahnungen und Hinweis auf Übermittlung, Zugang nachweisbar
+ - Erste Mahnung mindestens vier Wochen alt
+4. Verarbeitungsgrundlage Art. 6 Abs. 1 lit. f DSGVO (Maßstab § 37a Abs. 3 BDSG, bis 19.11.2026 § 31 Abs. 2 BDSG)
 5. Loeschungsverlangen Art. 17 DSGVO an Glaeubiger und SCHUFA
 6. Bei Verweigerung Beschwerde Art. 77 DSGVO + Klage Art. 79 DSGVO
 7. Schadensersatz Art. 82 DSGVO mit konkretem Schadensnachweis
@@ -74,9 +75,9 @@ Forderung [Az/Bezeichnung] in Hoehe von EUR [Betrag].
 
 Der Eintrag ist rechtswidrig:
 1. Die Forderung ist bestritten und nicht tituliert.
-2. Die nach § 31 BDSG geforderten zwei qualifizierten Mahnungen mit
- Hinweis auf die SCHUFA-Uebermittlung und Vier-Wochen-Abstand wurden
- nicht ausgesprochen.
+2. Die erforderlichen zwei schriftlichen Mahnungen und der Hinweis auf
+ die SCHUFA-Uebermittlung sind nicht nachweislich zugegangen (Massstab
+ § 37a Abs. 3 BDSG, bis 19.11.2026 § 31 Abs. 2 BDSG).
 3. Damit fehlt die Rechtsgrundlage nach Art. 6 Abs. 1 lit. f DSGVO.
 
 Wir fordern Loeschung innerhalb der Monatsfrist des Art. 12 Abs. 3
