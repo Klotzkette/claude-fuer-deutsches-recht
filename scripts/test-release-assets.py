@@ -107,11 +107,20 @@ def main() -> int:
         require(release["isDraft"] is True, "Entwurfsstatus muss erhalten bleiben")
 
         with tempfile.TemporaryDirectory() as release_dir:
-            stage = Path(release_dir)
-            (stage / "marketplace.json").write_text('{"plugins":[{"name":"familienrecht"}]}')
+            root = Path(release_dir)
+            stage = root / "main"
+            stage.mkdir()
+            (stage / "marketplace.json").write_text('{"version":"500.0.0","plugins":[{"name":"familienrecht"}]}')
             (stage / "alle-testakten.zip").touch()
+            for group in ("companion", "companion-2"):
+                (root / group).mkdir()
+                for name in ("testakte-fall.zip", "testakte-fall-einzelpdfs.zip"):
+                    (root / group / name).touch()
             notes = U.platform_notes("example/repo", "v500.00.0", stage)
             require("/v500.00.0/alle-testakten.zip" in notes, "Fallpaket-Link muss zum angeforderten Tag führen")
+            for number, tag in enumerate(("akten-v500.00.0", "akten-2-v500.00.0"), start=1):
+                require(f"Teil {number} (1)](https://github.com/example/repo/releases/tag/{tag})" in notes,
+                        "Jeder Aktenteil muss mit dem richtigen Fallumfang erreichbar sein")
             require("alles-komplettpaket.zip" not in notes, "Fehlende Pakete nicht als Download ausweisen")
             with patch.object(U, "view_release", side_effect=[None, release]), patch.object(
                 U, "run", return_value=subprocess.CompletedProcess([], 0, "", ""),

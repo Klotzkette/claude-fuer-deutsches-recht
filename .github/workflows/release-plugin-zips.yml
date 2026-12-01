@@ -26,6 +26,8 @@ concurrency:
 jobs:
   build-and-release:
     runs-on: ubuntu-latest
+    env:
+      PIP_CONSTRAINT: ${{ github.workspace }}/scripts/fachbereiche-render-constraints.txt
     outputs:
       sha: ${{ steps.release_target.outputs.sha }}
       tag: ${{ steps.tagref.outputs.tag }}
@@ -58,6 +60,10 @@ jobs:
         run: |
           node --test scripts/test-skill-map-references.mjs
           node scripts/validate-plugin-structure.mjs
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
 
       - name: Python-Abhängigkeiten installieren
         run: python3 -m pip install -r requirements.txt

@@ -18,6 +18,7 @@ from urllib.parse import urlencode
 from release_asset_common import expected_asset_metadata, release_assets
 from release_rate_limits import PacedReleaseClient
 from testakte_disclaimer import NOTICE_MARKDOWN
+from release_routing import companion_stage, companion_tag
 
 
 PRINT_LOCK = threading.Lock()
@@ -101,8 +102,16 @@ def platform_notes(repo: str, tag: str, dist: Path) -> str:
         ("Komplettpaket", "alles-komplettpaket.zip"),
     )
     links = [f"- [{label}]({downloads}/{name})" for label, name in products if (dist / name).is_file()]
+    part = 1
+    while (group := dist.parent / companion_stage(part)).is_dir():
+        count = sum(1 for path in group.glob("testakte-*.zip") if not path.name.endswith("-einzelpdfs.zip"))
+        url = f"https://github.com/{repo}/releases/tag/{companion_tag(marketplace['version'], part)}"
+        links.append(f"- [Einzelne Testakten herunterladen · Teil {part} ({count})]({url})")
+        part += 1
+    plugin_count = len(marketplace["plugins"])
+    plugin_noun = "Plugin" if plugin_count == 1 else "Plugins"
     return (
-        f"Der Marketplace enthält {len(marketplace['plugins'])} Plugins für die Arbeit mit deutschem Recht. "
+        f"Der Marketplace enthält {plugin_count} {plugin_noun} für die Arbeit mit deutschem Recht. "
         "Die Fachpakete verbinden Arbeitsabläufe, Prompts und Referenzen. "
         "Die Testakten liefern fiktive Mandate mit bearbeitbaren Unterlagen.\n\n"
         f"[Fachgebiete und einzelne Plugins]({source}/README.md) · "
