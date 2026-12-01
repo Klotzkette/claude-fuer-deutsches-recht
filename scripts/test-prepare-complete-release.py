@@ -122,6 +122,12 @@ class PreparationTests(unittest.TestCase):
         self.assertEqual(self.ensure(tag="v500.00.0"), SHA)
         self.assertEqual(self.refs, {"v500.00.0": {"type": "commit", "sha": SHA}})
 
+    def test_primary_ref_can_become_visible_after_creation_without_a_second_write(self):
+        with patch.object(PREPARE.PUBLISH, "tag_commit", side_effect=[None, None, None, SHA]), patch("time.sleep") as wait:
+            self.assertEqual(self.ensure(), SHA)
+        self.assertEqual(wait.call_count, 2)
+        self.assertEqual(sum("POST" in command for command in self.commands), 1)
+
     def test_existing_other_commit_is_never_moved(self):
         self.refs[TAG] = {"type": "commit", "sha": OTHER}
         with self.assertRaisesRegex(ValueError, "not changed"):
@@ -149,8 +155,9 @@ class PreparationTests(unittest.TestCase):
     def test_failed_creation_never_claims_success(self):
         self.creation_error = "HTTP 403"
         self.created_sha = None
-        with self.assertRaisesRegex(RuntimeError, "Could not create"):
+        with patch("time.sleep") as wait, self.assertRaisesRegex(RuntimeError, "Could not confirm"):
             self.ensure()
+        self.assertEqual(wait.call_count, 4)
         self.assertNotIn(TAG, self.refs)
 
     def test_cli_success_prints_only_sha_and_error_has_no_sha_output(self):

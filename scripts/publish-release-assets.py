@@ -68,28 +68,33 @@ def companion_release(repo: str, tag: str) -> dict | None:
     return release
 
 
+def create_visible_tag(repo: str, tag: str, sha: str) -> str:
+    try:
+        created = run([
+            "gh", "api", f"repos/{repo}/git/refs", "--method", "POST",
+            "-f", f"ref=refs/tags/{tag}", "-f", f"sha={sha}",
+        ])
+        detail = created.stderr.strip()
+    except subprocess.TimeoutExpired:
+        detail = "tag creation response timed out"
+    # A successful POST can precede the ref becoming visible to GET. Do not
+    # repeat the mutation, including after a lost response. Only a confirmed
+    # ref at the exact commit is safe; permission and network errors propagate.
+    for attempt in range(5):
+        actual = tag_commit(repo, tag, allow_missing=True)
+        if actual is not None:
+            break
+        if attempt < 4:
+            time.sleep(2 ** (attempt + 1))
+    if actual is None:
+        raise RuntimeError(f"Could not confirm {tag} after 5 visibility checks: {detail or 'tag still not visible'}")
+    return actual
+
+
 def ensure_companion(repo: str, tag: str, primary: str, sha: str) -> None:
     actual = tag_commit(repo, tag, allow_missing=True)
     if actual is None:
-        try:
-            created = run([
-                "gh", "api", f"repos/{repo}/git/refs", "--method", "POST",
-                "-f", f"ref=refs/tags/{tag}", "-f", f"sha={sha}",
-            ])
-            detail = created.stderr.strip()
-        except subprocess.TimeoutExpired:
-            detail = "tag creation response timed out"
-        # A successful POST can precede the ref becoming visible to GET. Do not
-        # repeat the mutation, including after a lost response. Only a confirmed
-        # ref at the exact commit is safe; permission and network errors propagate.
-        for attempt in range(5):
-            actual = tag_commit(repo, tag, allow_missing=True)
-            if actual is not None:
-                break
-            if attempt < 4:
-                time.sleep(2 ** (attempt + 1))
-        if actual is None:
-            raise RuntimeError(f"Could not confirm {tag} after 5 visibility checks: {detail or 'tag still not visible'}")
+        actual = create_visible_tag(repo, tag, sha)
     if actual != sha:
         raise ValueError(f"Companion tag {tag} points to {actual}, expected {sha}; not changed")
 
@@ -162,7 +167,7 @@ def publish(staging: Path, primary: str, repo: str, *, root: Path = ROOT,
     for directory, release_tag in releases:
         execute([
             sys.executable, str(SCRIPTS / "validate-release-assets.py"), str(directory), release_tag,
-            "--repo", repo, "--timeout-seconds", "900", "--poll-seconds", "10",
+            "--repo", repo, "--timeout-seconds", "900", "--poll-seconds", "10", "--paced-github-token",
         ])
     if companions:
         if any(tag_commit(repo, tag) != sha for _, tag in releases):

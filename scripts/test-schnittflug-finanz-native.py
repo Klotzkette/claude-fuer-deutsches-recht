@@ -22,6 +22,8 @@ from tempfile import TemporaryDirectory
 import xml.etree.ElementTree as ET
 import zipfile
 
+from office_process import run_office
+
 
 ROOT = Path(__file__).resolve().parents[1]
 CASE = ROOT / 'testakten/startup-gruender-schnittflug-berlin'
@@ -193,12 +195,11 @@ def run() -> list[dict]:
         command = [
             soffice, '-env:UserInstallation=' + (folder / 'lo-profile').as_uri(),
             '--headless', '--convert-to', 'xlsx:Calc MS Excel 2007 XML',
-            '--outdir', str(outputs), *[str(inputs / name) for _, name, _ in prepared],
+            '--outdir', str(outputs),
         ]
-        completed = subprocess.run(command, text=True, capture_output=True, timeout=180)
-        require(completed.returncode == 0,
-                f'LibreOffice-Konvertierung fehlgeschlagen (Exit {completed.returncode}).')
         for case, filename, count in prepared:
+            status, details = run_office([*command, str(inputs / filename)], timeout=180)
+            require(status == 0, f'{filename}: LibreOffice-Konvertierung fehlgeschlagen (Exit {status}). {details}')
             output = outputs / filename
             require(output.is_file(), f'LibreOffice hat keine Ergebnisdatei erzeugt: {filename}')
             actual, errors = read_results(output)

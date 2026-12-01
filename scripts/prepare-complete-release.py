@@ -49,14 +49,7 @@ def ensure_tag(repo: str, tag: str, expected_sha: str, root: Path = ROOT) -> str
         raise ValueError("Build checkout does not match the resolved build commit")
     actual = PUBLISH.tag_commit(repo, tag, allow_missing=True)
     if actual is None:
-        result = PUBLISH.run([
-            "gh", "api", f"repos/{repo}/git/refs", "--method", "POST",
-            "-f", f"ref=refs/tags/{tag}", "-f", f"sha={expected_sha}",
-        ])
-        # A lost creation response or concurrent run is safe only at the same SHA.
-        actual = PUBLISH.tag_commit(repo, tag, allow_missing=True)
-        if actual is None:
-            raise RuntimeError(f"Could not create {tag}: {result.stderr.strip()}")
+        actual = PUBLISH.create_visible_tag(repo, tag, expected_sha)
     if actual != expected_sha:
         raise ValueError(f"Release tag {tag} points to {actual}, expected {expected_sha}; not changed")
     return actual

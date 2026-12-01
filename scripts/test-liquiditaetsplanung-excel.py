@@ -14,6 +14,8 @@ import tempfile
 import xml.etree.ElementTree as ET
 import zipfile
 
+from office_process import run_office
+
 ROOT = Path(__file__).resolve().parents[1]
 BUILDER = ROOT / 'liquiditaetsplanung/skills/liquiditaetsvorschau-3-6-12-monate/werkzeuge/build_liquiditaetsplan.py'
 NS = {'s': 'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
@@ -76,11 +78,14 @@ def run():
             source = folder / f'{name}.json'
             source.write_text(json.dumps(data), encoding='utf-8')
             subprocess.run([sys.executable, str(BUILDER), '--eingabe', str(source), '--ausgabe', str(folder / f'{name}.xlsx')], check=True, capture_output=True, text=True)
-        result = subprocess.run([soffice, f'-env:UserInstallation={folder.as_uri()}/profile', '--headless', '--convert-to', 'xlsx', '--outdir', str(native), *[str(p) for p in folder.glob('*.xlsx')]], check=True, capture_output=True, text=True, timeout=120)
         for name, (_, expected) in cases.items():
             target = native / f'{name}.xlsx'
-            if not target.exists():
-                raise AssertionError(f'Keine native Ausgabe für {name}: {result.stdout} {result.stderr}')
+            command = [soffice, f'-env:UserInstallation={folder.as_uri()}/profile',
+                       '--headless', '--convert-to', 'xlsx', '--outdir', str(native),
+                       str(folder / target.name)]
+            status, details = run_office(command, timeout=120)
+            if status or not target.is_file():
+                raise AssertionError(f'Keine native Ausgabe für {name} (Exit {status}): {details}')
             cells = cell_values(target)
             actual = tuple(cells.get(c) for c in ('C42', 'C43', 'C44'))
             assert actual == expected, (name, actual, expected)
