@@ -29,6 +29,7 @@ SLUG = 'fintech-darlehen-vertragsuebernahme-bremen'
 CASE = ROOT/'testakten'/SLUG
 FIXTURES = ROOT/'scripts/fixtures/fintech-bremen'
 ASSETS = None
+WITH_WORKING_FORMS = False
 
 
 class FintechCase(unittest.TestCase):
@@ -271,8 +272,16 @@ class FintechCase(unittest.TestCase):
         if ASSETS is None:
             self.skipTest('--assets für den zusätzlichen Archivvergleich angeben')
         expected = working_dump_archive_pairs(CASE, include_gesamt_pdf=source_zip_includes_gesamt_pdf(CASE))
+        if WITH_WORKING_FORMS:
+            for filename in (
+                'asset-purchase-agreement-blanko.docx',
+                'darlehenszahlungen-und-kenntnis.xlsx',
+                'nachforderung-zahlungswege.docx',
+            ):
+                form = CASE / 'Arbeitsvorlagen' / filename
+                expected.append((form, form.relative_to(CASE).as_posix()))
         with zipfile.ZipFile(ASSETS/('testakte-'+SLUG+'.zip')) as archive:
-            self.assertEqual(set(archive.namelist()), {'README.txt', *(name for _,name in expected)})
+            self.assertCountEqual(archive.namelist(), ['README.txt', *(name for _, name in expected)])
             self.assertEqual(archive.read('README.txt'), NOTICE_BYTES)
             for path, name in expected:
                 self.assertEqual(archive.read(name), path.read_bytes())
@@ -326,6 +335,9 @@ class FintechCase(unittest.TestCase):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--assets', type=Path)
+    parser.add_argument('--with-working-forms', action='store_true',
+                        help='Die drei bearbeitbaren Vorlagen im Original-ZIP der Plattformausgabe mitprüfen.')
     args, remaining = parser.parse_known_args()
     ASSETS = args.assets
+    WITH_WORKING_FORMS = args.with_working_forms
     unittest.main(argv=[__file__, *remaining])
