@@ -304,7 +304,7 @@ jobs:
           python3 scripts/test-bauwirtschaft-hoai-7-9.py --assets dist
           python3 scripts/test-bauwirtschaft-hildesheim.py --assets dist
           python3 scripts/test-bauwirtschaft-hildesheim-lebensakte.py --assets dist
-          python3 scripts/test-fintech-bremen.py --assets dist
+          python3 scripts/test-fintech-bremen.py --assets dist --with-working-forms
           python3 scripts/test-modefuchs-lebensakte.py --assets dist
           VORFUEHRAKTEN_ZIPS=dist python3 scripts/test-gesellschafter-vorfuehrakten.py
           KOMMUNALE_HAFTPFLICHT_ZIPS=dist python3 scripts/test-kommunale-haftpflicht.py
