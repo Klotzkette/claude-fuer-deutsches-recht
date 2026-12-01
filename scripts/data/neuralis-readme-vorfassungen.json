@@ -1,0 +1,53 @@
+{
+  "sozialversicherungspflicht-pruefer/README.md": {
+    "vorher": "9b9e50ed5c7f32b9a7a5738fee9ac388ce5bc9806aa3ee333b6dda28f913fa25",
+    "nachher": "970e9e084f1cd4f99010aafca0f937c48db9fa6cbf101b5da2cb75ff8ba5407c",
+    "rueckweg": [
+      [
+        7832,
+        8424,
+        "| [Neuralis MedTech in Erlangen – Wer kann die Geschäftsführung anweisen?](../testakten/neuralis-medtech-erlangen-gestaltungsakte/README.md) | [Gesamt-PDF](../testakten/neuralis-medtech-erlangen-gestaltungsakte/gesamt-pdf/neuralis-medtech-erlangen-gestaltungsakte_gesamt.pdf) | [`testakte-neuralis-medtech-erlangen-gestaltungsakte.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/neuralis-rechtsmacht-v1.1.0/testakte-neuralis-medtech-erlangen-gestaltungsakte.zip) | [`testakte-neuralis-medtech-erlangen-gestaltungsakte-einzelpdfs.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/neuralis-rechtsmacht-v1.1.0/testakte-neuralis-medtech-erlangen-gestaltungsakte-einzelpdfs.zip) |\n"
+      ],
+      [
+        18919,
+        19647,
+        ""
+      ]
+    ]
+  },
+  "testakten/README.md": {
+    "vorher": "ac356662db8dded56eb2ab0716996aaba70d18f93ee0283496cbffc1d8f3215b",
+    "nachher": "26c0549f32f1632de0d65aba3687e3b6e65f631b511adc5bf52667d04fbced16",
+    "fallzeilen": {
+      "| [`neuralis-medtech-erlangen-gestaltungsakte/`](./neuralis-medtech-erlangen-gestaltungsakte/)": {
+        "nachher": "a0f7eabe194ed2fdcdf0c462174741b39d2cfc2d03cf01d1570a9a0606ffd6cb",
+        "vorher": "| [`neuralis-medtech-erlangen-gestaltungsakte/`](./neuralis-medtech-erlangen-gestaltungsakte/) | Ein Entwicklungsleiter hält 32 Prozent. Auf den DRV-Bescheid folgt ein begrenztes Ressortveto. Nach einer Weisung gegen seine Stimme liegen konkurrierende Vorschläge für einen weiteren Notartermin vor. | `sozialversicherungspflicht-pruefer`, `notariat-alltag` | [Gesamt-PDF](./neuralis-medtech-erlangen-gestaltungsakte/gesamt-pdf/neuralis-medtech-erlangen-gestaltungsakte_gesamt.pdf), [Akten-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/neuralis-rechtsmacht-v1.1.0/testakte-neuralis-medtech-erlangen-gestaltungsakte.zip), [Einzel-PDF-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/neuralis-rechtsmacht-v1.1.0/testakte-neuralis-medtech-erlangen-gestaltungsakte-einzelpdfs.zip) |\n"
+      },
+      "| [`statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/`](./statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/)": {
+        "nachher": "4e29bae82a50de1912387e0f0c56c6629e7cb314661169cd3bc838d6755fee55",
+        "vorher": "| [`statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/`](./statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/) | GmbH-Geschäftsführer Erlangen: Minderheitsgesellschafter mit 32 Prozent, Ressortmacht, Bürgschaft und Vetoklauseln streitet mit der DRV über Sozialversicherungspflicht. Enthält Satzungsauszug, Geschäftsführervertrag, Gesellschafterprotokolle, C0032-Matrix und Beitragsrisiko. | `sozialversicherungsstatus-pruefer`, `rentenpruefer`, `fachanwalt-sozialrecht`, `gesellschaftsrecht` | [Gesamt-PDF](./statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/gesamt-pdf/statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen_gesamt.pdf) · [`testakte-statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-pflegerecht-v1.0.0/testakte-statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen.zip) · [`testakte-statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen-einzelpdfs.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/akten-v445.35.3/testakte-statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen-einzelpdfs.zip) |\n"
+      }
+    }
+  },
+  "testakten/statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/README.md": {
+    "vorher": "e609b427b519f6b0581a0961a215b63a8f7effbd1866d8f6302ff402f223b20b",
+    "nachher": "6734d1f6678290ae6ad5589e73f84d161f78945a917fed9b6e063be8525eee2d",
+    "rueckweg": [
+      [
+        82,
+        539,
+        "Für die Beratung vor einem zweiten Notartermin gibt es die [dreistufige Gestaltungsakte Neuralis](../neuralis-medtech-erlangen-gestaltungsakte/README.md). Sie beginnt vor dem Statusantrag. Erst danach folgen der Bescheid, eine eng begrenzte Satzungsänderung und die offenen Vorschläge der Berater. Die unten stehenden Downloads enthalten den historischen Verlauf bis zum sozialgerichtlichen Vergleich.\n"
+      ],
+      [
+        3455,
+        3751,
+        "Arbeitsakte zur Statusprüfung eines Minderheits-Gesellschafter-Geschäftsführers einer Medizintechnik-GmbH mit Vetorechten, Bürgschaften, Geschäftsführervertrag und faktischer Gründerautorität. Die Akte ist für `sozialversicherungsstatus-prüfer`, `rentenpruefer`, `fachanwalt-sozialrecht` und `gesellschaftsrecht` gedacht.\n"
+      ],
+      [
+        3752,
+        5158,
+        "Enthalten sind ausformulierte Aktenstücke, Bescheide, Notarurkunden, Handelsregisterauszug, das komplette DRV-Verfahren von Antrag über Anhörung, Bescheid, Widerspruch und Widerspruchsbescheid bis zu Klage, Klageerwiderung und Vergleich, außerdem Betriebsprüfungsbericht, Beitragsberechnung, Gesellschafterprotokolle, ein Chat-Auszug zwischen den Gesellschaftern und Fristenmaterial. Die rechtliche Bewertung bleibt offen: Die Akte liefert Rohbelege wie Vertragsklauseln, Zahlungsflüsse und wörtliche Chat-Zitate, aus denen der sozialversicherungsrechtliche Status selbst abgeleitet werden muss, keine vorgefertigte Indizien-Matrix.\n"
+      ]
+    ]
+  }
+}

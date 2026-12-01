@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "documents": {
+    "testakten/insolvenzreife-keramikfabrik-cottbus/03_Korrespondenz/CB-DEB-06.eml": {
+      "sha256": "d9c4b443c0f633258f1e54a0ee9a596514c1dc1f056d2b86ec2e012c5186b590",
+      "min_chars": 197,
+      "allow_without_umlaut": false,
+      "reason": "Der Debitor benennt die zwei CT-Befunde, verweigert die Abnahme und bestätigt den erwarteten Zahlungstermin nicht. Die Ungewissheit ist Teil des Liquiditätsfalls."
+    },
+    "testakten/insolvenzverwaltung-klangbogen-buehnentechnik-bamberg/korrespondenz/01_uebersendung_zwischenbericht_01.eml": {
+      "sha256": "c439b574d67770f08a720484d0006d36e2a61bc29e91ecaf757a6ceca14b1f13",
+      "min_chars": 182,
+      "allow_without_umlaut": false,
+      "reason": "Die Nachricht übersendet den beigefügten ersten Zwischenbericht und bittet um Eingangsbestätigung. Zeitraum und Verfahrenszeichen stehen in Betreff und Anlage."
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/eml/01_zwischenbericht_2021_-_rückfragen.eml": {
+      "sha256": "d35cfb1419f91a1649f6ac04b93ac31bdd81174c3d11bc868850c93b4d3512c9",
+      "min_chars": 131,
+      "allow_without_umlaut": false,
+      "reason": "Das Gericht benennt drei Rückfragen zum Forderungseinzug, Asset Deal und Steuerstand. Der zugehörige Zwischenbericht 2021 liegt als MIME-Anlage bei."
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/eml/02_kontenabgleich_zum_abschlussstichtag.eml": {
+      "sha256": "e6236ef6bbac88e5826a52bfc84e7ea7310b8e013e2927d2201e592796f2bb3c",
+      "min_chars": 134,
+      "allow_without_umlaut": false,
+      "reason": "Die Buchhaltung bestätigt den Hauptbuchabgleich und grenzt Rückstellungen ab. Schlussrechnung und Bankbestätigung sind dieser Nachricht beigefügt."
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/eml/03_stellungnahme_zur_schlussrechnung.eml": {
+      "sha256": "66afb5caeea71321a71093168784e9e89e0e42fe0447d77b5860a0183731b649",
+      "min_chars": 139,
+      "allow_without_umlaut": false,
+      "reason": "Die kurze Freigaberückfrage verweist auf drei noch ausstehende Nachweise. Die Stellungnahme des Gläubigerausschusses liegt dieser Nachricht vollständig bei."
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/eml/04_steuererstattung_und_bestandskraft.eml": {
+      "sha256": "5b7158d1c3f27f012f99f6b560673037a0f8ecbe43dbb53f5d1afb813a9e05d5",
+      "min_chars": 152,
+      "allow_without_umlaut": false,
+      "reason": "Zahlungseingang und offener Rechtsbehelfsstatus werden ausdrücklich getrennt. Der zugehörige Steuerbescheid liegt als Anlage der Nachricht vor."
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/eml/05_schlussverzeichnis_-_freigabelauf.eml": {
+      "sha256": "b7515e04893532bc9207a56d670e659704338c4cd900b8fbda2e1dd7c5d840e8",
+      "min_chars": 133,
+      "allow_without_umlaut": false,
+      "reason": "Dem rechnerisch fertigen Quotenvorschlag fehlen Zustimmung und namentliche Endfreigabe. Die E-Mail führt Schlussverzeichnis und Quotenberechnung mit."
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/eml/06_schlussbericht_und_antrag_-_entwurf.eml": {
+      "sha256": "2fbd1eb1aa13869c3ede105b0e5dd68ed474e01b3e3d712ee66ac860e93a89c5",
+      "min_chars": 152,
+      "allow_without_umlaut": false,
+      "reason": "Der Absender übermittelt den ausdrücklich noch nicht eingereichten Bericht und den Antragsentwurf als zwei Anlagen. Beide Dokumente sind vorhanden."
+    },
+    "testakten/arbeitsrecht-ceo-fraud-do-regress-freiburg/05_Fingierte_Projektmail.eml": {
+      "sha256": "410b76f252b664f3bbce49ba1f03d1717f7cbe7ac8b5382bdaed2564befc40f6",
+      "min_chars": 531,
+      "allow_without_umlaut": false,
+      "reason": "Die vermeintliche Projektnachricht ordnet die Vorauszahlung über 480.000 Euro an und verweist auf die beigefügte Pro-forma-Rechnung. Der irreführende Kontext gehört zum Streitstoff."
+    },
+    "testakten/arbeitsrecht-ceo-fraud-do-regress-freiburg/06_Proforma_Pruefstand_Bergfink.pdf": {
+      "sha256": "9b8da2d3bed643314467c4870bb2dfe9e54556580d257f4b88609226d2b7bf97",
+      "min_chars": 600,
+      "allow_without_umlaut": true,
+      "reason": "Die Pro-forma-Rechnung der Veldorn Calibration Ltd. ist auf Englisch abgefasst. Der Originalbeleg nennt Projektreferenz, Betrag, Zahlungsempfänger und beabsichtigte Umleitung."
+    },
+    "testakten/arbeitsrecht-ceo-fraud-do-regress-freiburg/10_Weiterleitung_an_CFO_Vertretung.eml": {
+      "sha256": "04799d2a5f81a43f574a203c740e82be3a6e37e37f36c77e9b3d16f359d2ee03",
+      "min_chars": 526,
+      "allow_without_umlaut": false,
+      "reason": "Die interne Weiterleitung meldet zwei Beträge, den fehlenden ERP-Vorgang und den erfolglosen Rückruf. Sie bittet den zuständigen Empfänger um eine konkrete Sperrentscheidung."
+    },
+    "testakten/arbeitsrecht-ceo-fraud-do-regress-freiburg/25_Mail_Geltendmachung_05_10.eml": {
+      "sha256": "4e0e05a4a0f2146e4317d8f7fb46f3e85655fa34f0ca55fe02f6d1f8033302ff",
+      "min_chars": 448,
+      "allow_without_umlaut": false,
+      "reason": "Die anwaltliche Begleitmail nennt Zahlungsfrist und Lesebestätigung. Das eigentliche Schadensersatzverlangen liegt als PDF-Anlage bei."
+    },
+    "testakten/arbeitsrecht-ki-betriebsaenderung-und-sozialplan/08_Arbeitsauftrag.pdf": {
+      "sha256": "2f6434170cc27ccb6135ef51033ade38d136167ab4f7a74db1b03cb9cb00dedb",
+      "min_chars": 478,
+      "allow_without_umlaut": false,
+      "reason": "Der Arbeitsauftrag AR-06 bestellt einen Verhandlungsentwurf zu Interessenausgleich und Sozialplan mit konkreten Punkten für die Qualifizierungsanlage."
+    },
+    "testakten/arbeitsrecht-ki-betriebsaenderung-und-sozialplan/10_Beleg_10.pdf": {
+      "sha256": "81eff50713b74961b631c1e638de5c66f6bd3020792692b49d82d17c0b85762a",
+      "min_chars": 463,
+      "allow_without_umlaut": false,
+      "reason": "Der gezeichnete Abnahmeplan belegt die Bereitstellung zweier Prüfstationen und den Abtransport der vier Prüftische mit Datum und Kostentragung."
+    },
+    "testakten/arbeitsrecht-ki-betriebsaenderung-und-sozialplan/11_Beleg_11.pdf": {
+      "sha256": "9d0544506e4315b4a14b38b7fc21e1fdca9f81cc8a6317f09272d5f932f4363e",
+      "min_chars": 486,
+      "allow_without_umlaut": false,
+      "reason": "Der datierte Betriebsratsbeschluss hält die Aufnahme von Verhandlungen und die konkret verlangten Informationen zur Planung und Qualifizierung fest."
+    },
+    "testakten/arbeitsrecht-ki-freigabeprotokoll-und-abmahnung/08_Arbeitsauftrag.pdf": {
+      "sha256": "36bf79bdbd35d63799c24e38e6e773bac2ce17269b4fdfd99bb0cb135b42cce5",
+      "min_chars": 465,
+      "allow_without_umlaut": false,
+      "reason": "Der Arbeitsauftrag AR-02 verlangt eine Klageskizze und die Gegenüberstellung von Vorwürfen, Beweisantritten, Prognose und milderen Mitteln."
+    },
+    "testakten/arbeitsrecht-ki-freigabeprotokoll-und-abmahnung/10_Beleg_10.pdf": {
+      "sha256": "d04edcc759307af4ff7d90356cd07b54fce1c3788ffff5fca39b865f56a936e9",
+      "min_chars": 538,
+      "allow_without_umlaut": false,
+      "reason": "Die Abmahnung bezeichnet Vorgang Z-311, beide abweichenden Liefertermine, das verlangte Verhalten und die angekündigte Folge einer Wiederholung."
+    },
+    "testakten/arbeitsrecht-ki-freigabeprotokoll-und-abmahnung/11_Beleg_11.pdf": {
+      "sha256": "f24f8d55796bcc4c1fdb1efc752d7c7856f169775e5561d5ec4b061093af0112",
+      "min_chars": 490,
+      "allow_without_umlaut": false,
+      "reason": "Das Kündigungsschreiben nennt Beginn, Endtermin, Hilfstermin, Unterschrift sowie die mit Datum und Uhrzeit bestätigte persönliche Übergabe."
+    },
+    "testakten/arbeitsrecht-ki-gaestekonto-und-geheimnis/08_Arbeitsauftrag.pdf": {
+      "sha256": "bfe27fee5f5e46b7b4fd3cc92f3a81c522b68840925d3ef6b95de48ea47ff1ea",
+      "min_chars": 442,
+      "allow_without_umlaut": false,
+      "reason": "Der Arbeitsauftrag AR-03 verlangt getrennte Anträge gegen die beiden Kündigungen und eine Frist- und Beweismatrix für die Beschäftigte."
+    },
+    "testakten/arbeitsrecht-ki-gaestekonto-und-geheimnis/10_Beleg_10.pdf": {
+      "sha256": "2e814123cbcc1f73d27f6b55c1a101ae321b0b2c25720b61ab58b1b29fcda541",
+      "min_chars": 439,
+      "allow_without_umlaut": false,
+      "reason": "Die schriftliche Vorgabe erlaubt die interne Fachübersetzung, sperrt Gastkonten und regelt die Meldung bei einem Wechsel des Anmeldewegs."
+    },
+    "testakten/arbeitsrecht-ki-gaestekonto-und-geheimnis/11_Beleg_11.pdf": {
+      "sha256": "abcc29b95e9ba083a37a4cba54a1b715bbfcebca33cf974a2435e8f14a48bd78",
+      "min_chars": 483,
+      "allow_without_umlaut": false,
+      "reason": "Das Schreiben enthält eine fristlose und hilfsweise ordentliche Kündigung mit Endtermin sowie die dokumentierte Empfangszeit der Durchschrift."
+    },
+    "testakten/arbeitsrecht-ki-kuendigung-und-qualifizierung/08_Arbeitsauftrag.pdf": {
+      "sha256": "7a78f448f630e037ab957b6d355999ee310fa9893e8ce26ac7e8980d9fc78773",
+      "min_chars": 425,
+      "allow_without_umlaut": false,
+      "reason": "Der Arbeitsauftrag AR-05 benennt Restarbeit, freie Stellen, Vergleichsgruppen und Qualifizierungsfragen als Bestandteile des Kündigungsschutzentwurfs."
+    },
+    "testakten/arbeitsrecht-ki-kuendigung-und-qualifizierung/10_Beleg_10.pdf": {
+      "sha256": "18de4aa41fbaed913a983aad69c60a6d515a7bd087c477464a96dba159bc6e02",
+      "min_chars": 454,
+      "allow_without_umlaut": false,
+      "reason": "Die betriebsbedingte Kündigung nennt ordentlichen und hilfsweisen Termin. Die benannte Empfängerin bestätigt den Zugang des unterzeichneten Originals."
+    },
+    "testakten/arbeitsrecht-ki-kuendigung-und-qualifizierung/11_Beleg_11.pdf": {
+      "sha256": "2e24e11ce3a008fc6305ee4cc334ce7c0afb2cf54941020aad1cd0267924f23e",
+      "min_chars": 488,
+      "allow_without_umlaut": false,
+      "reason": "Der Betriebsrat nennt die Stelle FP-17, den Zeitpunkt ihres Freiwerdens und die vorgesehene Einarbeitung als konkrete Gründe für seinen Widerspruch."
+    },
+    "testakten/arbeitsrecht-ki-pflichtsystem-und-schulung/08_Arbeitsauftrag.pdf": {
+      "sha256": "265c1d738028207d169eaedfebc62bc8781da742bcd415775ac92327d07d172c",
+      "min_chars": 443,
+      "allow_without_umlaut": false,
+      "reason": "Der Arbeitsauftrag AR-04 bestellt die Stellungnahme zur Abmahnung und einen Vermerk über die Wiederherstellung richtiger Zeitaufzeichnungen."
+    },
+    "testakten/arbeitsrecht-ki-pflichtsystem-und-schulung/10_Beleg_10.pdf": {
+      "sha256": "c471a322592423bf546fc43d3da6ecdc6ba006b3279eed3f59ab5a4d5d1a96de",
+      "min_chars": 409,
+      "allow_without_umlaut": false,
+      "reason": "Die unterzeichnete Umstellungsmitteilung setzt den Beginn des neuen Verfahrens, den Umgang mit Unstimmigkeiten und die Schließung des Altzugangs fest."
+    },
+    "testakten/arbeitsrecht-ki-pflichtsystem-und-schulung/11_Beleg_11.pdf": {
+      "sha256": "3ff01a5704d4659647260bdd32a1b71ecef57ac25c9d3256b7d89d1c2aaa1dd5",
+      "min_chars": 420,
+      "allow_without_umlaut": false,
+      "reason": "Der Service bestätigt die abweichende Schichtsumme, fordert die Freigabe und erläutert, wann kontrolliert werden soll und wer lokal nicht ändern kann."
+    },
+    "testakten/arbeitsrecht-ki-scoring-und-beteiligung/08_Arbeitsauftrag.pdf": {
+      "sha256": "ae870305cde868b103d922a3e0a5e26fb94d2a781752190c432f6f76f95d3009",
+      "min_chars": 497,
+      "allow_without_umlaut": false,
+      "reason": "Der Arbeitsauftrag AR-07 verlangt unterschiedliche Schreiben für Beschäftigte und Betriebsrat sowie die belegte menschliche Neubewertung."
+    },
+    "testakten/arbeitsrecht-ki-scoring-und-beteiligung/10_Beleg_10.pdf": {
+      "sha256": "b196e1fe01227c72cc1377e9bd86d6a6c37edfddd07e3a8ec72e1d567aecaebe",
+      "min_chars": 497,
+      "allow_without_umlaut": false,
+      "reason": "Der unterzeichnete Richtlinienauszug belegt die Kriterien für Prüfproben, Erfahrung und Reklamationen sowie die Dokumentation vor der Einladung."
+    },
+    "testakten/arbeitsrecht-ki-scoring-und-beteiligung/11_Beleg_11.pdf": {
+      "sha256": "48df09e9f6887bb2522ffe9bb4ff9f9f4f41ebd68e79162c8e8e0a203f656327",
+      "min_chars": 496,
+      "allow_without_umlaut": false,
+      "reason": "Die Absage im Beschäftigtenportal belegt den Zugang am 7. Dezember, die versagte Einladung und die Zuständigkeit für Rückfragen."
+    },
+    "testakten/arbeitsrecht-ki-weisung-und-quellen/08_Arbeitsauftrag.pdf": {
+      "sha256": "39581030c3dbaa1b644f2aac75d9bb00694c13e1c29cfe821d47a49a1efc0938",
+      "min_chars": 478,
+      "allow_without_umlaut": false,
+      "reason": "Der Arbeitsauftrag AR-01 verlangt ein Antwortschreiben zur KI-Weisung und einen Vermerk zu Kontrollzeit, Weisungsgrenzen und Arbeitsangebot."
+    },
+    "testakten/arbeitsrecht-ki-weisung-und-quellen/11_Beleg_11.pdf": {
+      "sha256": "139a4423ab21409f1d36e7ede88176ba81961971ba445c9b9361c3c8381fd50f",
+      "min_chars": 542,
+      "allow_without_umlaut": false,
+      "reason": "Die Teamweisung bestimmt das zu verwendende Konto, die Vorgangsbearbeitung mit Formspur und das Erfassungsmerkmal in der Wochenübersicht."
+    }
+  }
+}

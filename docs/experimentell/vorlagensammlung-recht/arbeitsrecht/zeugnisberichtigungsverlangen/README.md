@@ -39,9 +39,9 @@ Fristen — zwingend vor Versand prüfen:
 
 Fristen und Form: Vor Versand die arbeits- oder tarifvertragliche Ausschlussfrist prüfen (häufig drei Monate ab Fälligkeit; Fälligkeit des Endzeugnisses ist die rechtliche Beendigung) — der optionale Baustein in Abschnitt 5 der Vorlage macht die Geltendmachung zugleich fristwahrend in Textform; bei zweistufigen Klauseln den Klagetermin für die zweite Stufe notieren. Das Zeugnis ist Holschuld am Betriebsort; die erbetene Übersendung ist ein Entgegenkommen und ersetzt bei Streit keinen Erfüllungsort. Zugang des Schreibens dokumentieren: Das Einwurf-Einschreiben belegt nur Einlieferung und Einwurf eines Umschlags, nicht dessen Inhalt — deshalb kombiniert der Briefkopf der Vorlage die Vorab-E-Mail mit dem zusätzlichen Postweg; bei laufender Ausschlussfrist ist die persönliche Übergabe gegen Empfangsbestätigung oder der Bote mit Inhaltskenntnis vorzuziehen. Die Suchanker zur Beweislast- und Bindungswirkungs-Rechtsprechung sind Rechercheanker; vor gerichtlicher Verwendung live prüfen.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - (Hinweis: Auf die Reihenfolge der genannten Personengruppen achten — eine Auslassung oder Umstellung kann als Entwertung gelesen werden.)
 ## Taktische Hinweise

@@ -40,9 +40,9 @@ Nicht geeignet für (Abgrenzungen):
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - (Hinweis: Die Verweigerung des Zutritts kann den Auftraggeber in Annahmeverzug setzen und Mängelrechte gefährden.)
 

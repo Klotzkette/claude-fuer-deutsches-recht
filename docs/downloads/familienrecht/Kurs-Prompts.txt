@@ -1,0 +1,91 @@
+Familienrecht · Prompts für den Einführungskurs
+
+Kopieren Sie jeweils den vollständigen Absatz unter der Überschrift in einen Chat. Für den Einstieg genügt der Text. Der GitHub-Link führt zur öffentlichen Bestandsakte. Die zusätzlichen Kursunterlagen finden Sie in der Offline-Kursmappe.
+
+
+1. Passau – Hat Sebastian Krammer Bitcoin verschoben?
+
+Milena Krammer vermutet, ihr Mann Sebastian habe Bitcoin beiseitegeschafft. Am 22. Dezember 2025 gingen 9.500 Euro von seinem Konto an einen Zahlungsdienst für Kryptobörsen. Den Eheleuten gehört außerdem je die Hälfte einer finanzierten Ferienwohnung. Erkläre Milena anhand dieser Angaben, was der Geldabgang zeigt und welche zwei anderen Erklärungen offenbleiben. Lege eine erste Zeile für ihr Vermögensverzeichnis an. Sobald ich Aktenstücke hochlade, erstelle daraus die Excel-Tabelle je Ehegatte und Stichtag. Weise bei BTC und ETH Menge, Kurs, Zuordnung und Fundstelle aus. Verfolge Einzahlung, Kauf und Transfer ohne Doppelzählung. Formuliere drei Auskunftsfragen für die Lücken. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-familienrecht-zugewinn-kryptowerte-ferienwohnung-passau.zip
+
+
+2. Potsdam – Welcher Teil des Nachlasses gehört Jonas Bergmann?
+
+Mara Bergmann will den Zugewinn klären. Ihr Mann Jonas erbte von seinem Vater ein Grundstück und Bankguthaben. Beim Erbfall bestand ein Kredit, den Jonas später ablöste. Das Grundstück könnte inzwischen an Wert gewonnen haben. Erkläre Mara anhand dieser Angaben, wann derselbe Kredit doppelt abgezogen würde. Skizziere eine Tabelle mit Erwerb, Schulden und Endbestand. Sobald ich Aktenstücke hochlade, ergänze Erbquote, Nachlasswerte, Bestattungskosten und Zahlungen jeweils mit Betrag, Stichtag und Fundstelle. Weise beim heutigen Grundstückswert aus, wie belastbar die Bewertung ist. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-zugewinnausgleich-familie-bergmann-potsdam.zip
+
+
+3. Hannover – Die Scheidungsfolgenvereinbarung der Familie Trüffelberch
+
+Hanna Trüffelberch betreut überwiegend drei Kinder. Franz legt ihr einen ununterzeichneten Vertragsentwurf vor. Eine Klausel lautet „Hanna verzichtet im Namen der Kinder auf jeden darüber hinausgehenden künftigen Barunterhalt.“ Die Eheleute sollen außerdem per Unterschrift die Haftung für das Hausdarlehen neu verteilen. Erkläre Hanna schon anhand dieses Satzes, wessen Ansprüche betroffen sind und was sie vor dem Unterschreiben klären sollte. Sobald ich Aktenstücke hochlade, prüfe Kindes-, Trennungs- und nachehelichen Unterhalt, Versorgung, Form und Bankzustimmung getrennt. Zitiere nur vorliegenden Wortlaut. Formuliere zwei Ersatzklauseln und eine Frage an die Bank. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-scheidungsdrama.zip
+
+
+4. Bad Nauheim – Familie Neumann zwischen Förderrechnung und Vermögensbildung
+
+Elena Neumann soll für Tochter Paulas Lernförderung ein Paket über 780 Euro buchen. Ein Teil der Termine könnte durch schulische Förderung entfallen. Vater Martin will wissen, was Dritte übernehmen. Soll Elena ihm jetzt 390 Euro in Rechnung stellen? Antworte aus den Angaben in drei Sätzen und zeige, was vor einer Quote fehlt. Sobald ich Belege hochlade, rechne in einer Tabelle vom Leistungsumfang über Erstattung und geleistete Zahlung zum offenen Betrag. Prüfe Mehr- oder Sonderbedarf und Haftungsquote. Bearbeite Martins Bonus, den Depotverkauf und die Zuwendung der Tante getrennt davon. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-familienrecht-unterhalt-zugewinn-bad-nauheim.zip
+
+
+5. Essen – Wer darf Leila und Emir heute abholen?
+
+Derya und Cem Aydin streiten in Essen über die Übergaben von Leila und Emir. Cem will Emir abholen, die Schule bittet bis Montag um Nachricht. Derya hat bisher keinen gerichtlichen Beschluss in der Hand und möchte eine Begegnung im Schulflur vermeiden. Entwirf für Derya schon jetzt eine kurze Antwort ans Sekretariat und benenne die zwei dringendsten Rückfragen. Sobald ich die Akte hochlade, prüfe für jedes Kind Abholregel, Schutzanordnung und Umgang anhand der vorhandenen Stücke. Ordne einen möglichen Umzug und das Aufenthaltsbestimmungsrecht gesondert ein. Begründe jeden beantragten Eilschritt mit einem konkreten Beleg. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-familienrecht-sorge-umgang-gewaltschutz-essen.zip
+
+
+6. Hannover – Kontaktverbot für Clara Wienholt
+
+Clara Wienholt berichtet von einem gerichtlichen Kontaktverbot und 100 Metern Mindestabstand zu Wohnung und Arbeitsstelle. Ihr Telefon zeigt Anrufe an. Wer gewählt und wer einen Zettel abgelegt hat, hat sie nicht beobachtet. Trenne aus dieser Schilderung eigene Wahrnehmung, Vermutung und sofort klärbare Beweisfrage. Sobald ich die Akte hochlade, erstelle aus Tenor, Zustellnachweis und Ereignisbelegen eine Chronologie. Formuliere getrennt einen nächsten Schritt für das Familiengericht und eine sachliche Mitteilung für die Strafverfolgung. Prüfe § 4 GewSchG. Halte geschützte Anschriften aus den Entwürfen heraus. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-strafrecht-stalking-digitales-kontaktverbot-hannover.zip
+
+
+7. Kiel – Wie viele Nächte lebte das Kind bei welchem Elternteil?
+
+Rieke Henning zählt für Juni neun Übernachtungen der Kinder bei Malte, er nennt zwölf, eine Büroliste vierzehn. Die zwölfjährige Nora und der achtjährige Jasper übernachten teils an verschiedenen Orten. Zeige an einem einzigen strittigen Abend, wie du Planung, tatsächliche Betreuung und Nachweislücke je Kind erfassen würdest. Erkläre, welche Alltagsaufgabe neben den Nächten für den Unterhalt wichtig sein kann. Sobald ich die Akte hochlade, baue den Monatskalender in Excel, rechne zwei Betreuungsszenarien und ordne Zahlungen mit Fundstellen zu. Halte Praxisgewinn, Entnahmen und verfügbares Nettoeinkommen auseinander. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-familienrecht-wechselmodell-unterhalt-selbststaendige-kiel.zip
+
+
+8. Rosenheim – Kindergeld, Geburtstag und Hausrate in Excel
+
+Mira und Tobias Aiblinger haben drei Kinder. Nino wird am 28. August 2026 sechs. Vom Hauskonto gehen monatlich 1.480 Euro für das Darlehen ab. Tobias zahlt 900 Euro auf dieses Konto. Erkläre Mira mit diesen Angaben, in welchem Monat Ninos Altersstufe wechselt und welche Geldflüsse eine gesonderte Zuordnung brauchen. Sobald ich die Akte hochlade, berechne Juli und August in Excel je Kind mit Tabellenjahr, Einkommensgruppe, Bedarf und Kindergeldanteil. Prüfe Dienstwagen und Wohnwert an den Belegen. Zeige die Formel und rechne einen Monat von Hand gegen. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-unterhalt-berechnungsakte-vollstaendig-rosenheim.zip
+
+
+9. Hamburg – Einkommen aus einem selbstständigen Betrieb
+
+Lene Harms erhielt von Joris im März 1.500 Euro und im April 900 Euro. Eine Quartalsauswertung seiner GmbH enthält eine weitere Buchung über 9.500 Euro auf einem Verrechnungskonto. Der Grund der Buchung ist streitig. Erkläre Lene anhand dieser Angaben zwei plausible Buchungsgründe und stelle je eine Frage, die zwischen ihnen unterscheidet. Sobald ich die Akte hochlade, gleiche die privaten Zahlungseingänge mit den Firmenunterlagen ab. Entwirf die Auskunfts- und Belegstufe mit Adressat, Zeitraum und einzeln bezeichneten Unterlagen. Halte offen, welche Leistungsforderung wir erst nach der Auskunft beziffern können. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-unterhalt-stufenklage-selbststaendiger-hamburg.zip
+
+
+10. Münster – Wann trägt eine Befristung des nachehelichen Unterhalts?
+
+Andreas Voßkamp zahlt seiner geschiedenen Frau Carola aus einem Vergleich vom 9. März 2021 monatlich 1.350 Euro. Ein Enddatum ist ihm nicht bekannt. Carola kann möglicherweise ihre Arbeitszeit ausweiten. Andreas fragt, ob er den Dauerauftrag kürzen darf. Gib ihm anhand der Schilderung eine erste Antwort und benenne zwei Tatsachen, die einen Abänderungsantrag tragen könnten. Sobald ich die Akte hochlade, vergleiche damalige Grundlagen, tatsächliche Arbeitszeit und hypothetische Erwerbsbiografie. Erstelle zu § 1578b BGB und § 239 FamFG eine Beweismatrix mit Hauptargument, Gegenargument und Darlegungslast. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-nachehelicher-unterhalt-befristung-1578b-muenster.zip
+
+
+11. Aachen – Heimrechnung, Auskunft und die 100.000-Euro-Grenze
+
+Markus Reinholds Mutter Hildegard lebt im Pflegeheim. Das Sozialamt fragt nach seinem Einkommen und nach einer Zahlung von 30.000 Euro. Der Steuerbescheid nennt Markus und seine Ehefrau gemeinsam. Der Arbeitgeber zahlt den Bonus für 2025 erst im März 2026 aus. Erkläre Markus schon aus diesen Angaben, wessen Einkommen in welchem Jahr für die 100.000-Euro-Grenze zu prüfen ist und welche Vertragsangabe klärt, wer die Heimrechnung schuldet. Sobald ich die Akte hochlade, erstelle eine belegte Einkunftstabelle und eine begrenzte Auskunftsantwort. Unterscheide Heimvertrag, Anspruchsübergang nach § 94 SGB XII und mögliche Schenkungsrückforderung. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-fachakten-v1.1.0/lebensakte-elternunterhalt-pflegeheim-sozialamtsregress-aachen.zip
+
+
+12. Nürnberg – Welche Anrechte und welche Rechtsbeschwerde?
+
+Leonie Schäfer erhielt am 18. November 2022 einen OLG-Beschluss zum Versorgungsausgleich. Der Beschluss lässt die Rechtsbeschwerde zu. Trägerauskünfte nennen Monatsrenten, Kapital und Entgeltpunkte. Es geht auch um den Einwand grober Unbilligkeit. Erkläre Leonie anhand der Schilderung, welcher Schritt fristlich vorrangig ist und warum eine Summe aus diesen Werten irreführt. Sobald ich die Akte hochlade, erstelle je Anrecht ein Blatt mit Ehezeitanteil, Bezugsgröße, Ausgleichswert, Teilungsweg und Beleg. Prüfe § 27 VersAusglG am Sachverhalt und schreibe eine Frist- und Übergabenotiz für die BGH-Anwaltschaft. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-versausgleich-haerte-bgh-schaefer-nuernberg.zip
+
+
+Fünf Arbeitsaufträge mit derselben Akte
+
+
+1. Akte sichten
+
+Milena Krammer sagt, am 22. Dezember 2025 seien 9.500 Euro von Sebastians Konto an einen Börsen-Zahlungsdienst geflossen. Sie vermutet einen Bitcoin-Kauf. Ordne beides allein anhand der Schilderung in eine Zeitleiste ein und nenne zwei entscheidende Rückfragen. Sobald ich Aktenstücke hochlade, ergänze Datum, Aussage, Dateiname und Fundstelle. Kennzeichne Parteibehauptung, eigene Wahrnehmung und nachprüfbaren Zahlungsvorgang. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-familienrecht-zugewinn-kryptowerte-ferienwohnung-passau.zip
+
+
+2. Die Rechtslage recherchieren
+
+Milena Krammer will für den Zugewinnausgleich wissen, was aus einer Überweisung ihres Mannes von 9.500 Euro an einen Börsen-Zahlungsdienst wurde. Prüfe anhand dieser Schilderung, welche stichtagsbezogenen Auskünfte und Belege sie nach § 1379 BGB verlangen kann. Belege die tragende Aussage mit Normfassung oder genauer Randnummer aus einem amtlichen Volltext. Benenne Einwand und Recherchegrenze. Sobald ich Aktenstücke hochlade, ordne jede Anforderung einem konkreten Vorgang und Stichtag zu. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-familienrecht-zugewinn-kryptowerte-ferienwohnung-passau.zip
+
+
+3. Den Produktionsauftrag formulieren
+
+Wir vertreten Milena Krammer. Sie berichtet von 9.500 Euro, die Sebastian an einen Börsen-Zahlungsdienst überwies. Kauf und Stichtagsbestand sind offen. Schreibe mit diesen Angaben eine Übergabe an eine zweite KI, die ein Auskunftsschreiben entwerfen soll. Halte Schilderung, offene Tatsachen, gewünschtes Ergebnis und Entscheidung der Anwältin auseinander. Sobald ich Akte und geprüften Recherchevermerk hochlade, ergänze Belegstellen und ausschließlich die tatsächlich freigegebenen Rechtsquellen. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-familienrecht-zugewinn-kryptowerte-ferienwohnung-passau.zip
+
+
+4. Word oder Excel produzieren
+
+Milena Krammer fragt nach einem möglichen Bitcoin-Bestand ihres Mannes. Ihr Anhaltspunkt ist eine Überweisung über 9.500 Euro an einen Börsen-Zahlungsdienst. Erstelle zunächst mit diesen Angaben ein bearbeitbares Tabellenblatt für die Vermögensprüfung und einen kurzen Word-Briefentwurf zur Auskunft. Lass Menge und Stichtagskurs offen. Sobald ich Aktenstücke und freigegebene Recherche hochlade, ergänze nur belegte Werte, Quellen und Zellformeln. Prüfe eine Zeile von Hand. Ohne Dateiexport liefere kopierbaren Brieftext und Tabellenformeln. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-familienrecht-zugewinn-kryptowerte-ferienwohnung-passau.zip
+
+
+5. Nachlieferung und Gegenprüfung
+
+Milena Krammer ordnet eine Zahlung ihres Mannes über 9.500 Euro einem möglichen Bitcoin-Kauf zu. Sebastian erklärt, er habe Guthaben zwischen eigenen Konten umgebucht. Nenne anhand beider Schilderungen den einen Beleg, der diese Erklärungen am ehesten unterscheiden kann, und skizziere die zwei möglichen Auswirkungen auf das Verzeichnis. Sobald ich den neuen Beleg aus der Akte hochlade, aktualisiere nur die betroffenen Zeilen mit altem Wert, neuem Befund und Fundstelle. Sage Milena, was weiterhin ungeklärt ist. Hier ist die Bestandsakte als ZIP auf GitHub. https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-familienrecht-zugewinn-kryptowerte-ferienwohnung-passau.zip

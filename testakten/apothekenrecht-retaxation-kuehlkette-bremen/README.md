@@ -1,5 +1,8 @@
 # Apothekenrecht: Retaxation und Kühlkette in Bremen
 
+<!-- reserved-example-contacts -->
+E-Mail-Adressen mit der Endung `.example` gehören zu den fiktiven Beteiligten dieser Akte.
+
 <!-- BEGIN gesamt-pdf-section (autogen) -->
 ## Akte komplett herunterladen
 

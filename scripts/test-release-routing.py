@@ -17,6 +17,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from release_asset_common import expected_asset_metadata, read_checksums, sha256_file, write_checksums
+import release_handoff
 import release_routing as R
 from testakte_download_notices import ensure_download_notices, missing_notice_positions
 
@@ -144,8 +145,12 @@ class RepositoryRoutingTests(unittest.TestCase):
                     part = expected.index(slug) // 499 + 1
                     tag = scoped.get(asset, TAG if part == 1 else f"akten-{part}-v{VERSION}")
                     url = f"{R.RELEASE_BASE}/download/{tag}/{asset}"
-                    if slug == "inkasso-zahlungsklage-modefuchs":
-                        url = f"https://raw.githubusercontent.com/{R.REPOSITORY}/main/docs/downloads/modefuchs/{asset}"
+                    case_folders = {
+                        "inkasso-zahlungsklage-modefuchs": "modefuchs",
+                        "neuralis-medtech-erlangen-gestaltungsakte": "neuralis",
+                    }
+                    if slug in case_folders:
+                        url = f"https://raw.githubusercontent.com/{R.REPOSITORY}/main/docs/downloads/{case_folders[slug]}/{asset}"
                     if slug in R.KUENDIGUNG_ZENTRAL:
                         folder = ("arbeitsrecht-kuendigungsschutzklagewerkstatt/testakte/downloads"
                                   if suffix else "docs/downloads/kuendigungsschutz")
@@ -214,7 +219,7 @@ class RoutingTests(Fixture):
         super().setUp()
         # Die Generatoren importieren eigene Aliase; die echten Helfer lesen die Fixture.
         for module, helpers in (
-            (CASES, ("case_asset_url", "companion_cases", "rewrite_case_asset_urls")),
+            (CASES, ("case_asset_url", "rewrite_case_asset_urls")),
             (PLUGINS, ("case_asset_url", "rewrite_case_asset_urls")),
             (INDEX, ("case_asset_url", "companion_cases")),
             (CATALOG, ("rewrite_case_asset_urls",)),
@@ -383,6 +388,30 @@ class RoutingTests(Fixture):
 
 
 class StagingTests(Fixture):
+    def test_artifact_handoff_binds_group_names_manifest_bytes_and_each_file(self):
+        self.build()
+        STAGE.stage_assets(self.dist, self.staging, self.slugs)
+        fingerprint = release_handoff.fingerprint(self.staging)
+        release_handoff.verify(self.staging, fingerprint)
+        group = self.staging / "main"
+        asset = group / "existing-0.zip"
+        original = asset.read_bytes()
+        asset.write_bytes(b"X" * len(original))
+        with self.assertRaisesRegex(ValueError, "downloaded bytes"):
+            release_handoff.verify(self.staging, fingerprint)
+        write_checksums(group)
+        with self.assertRaisesRegex(ValueError, "manifests differ"):
+            release_handoff.verify(self.staging, fingerprint)
+        asset.write_bytes(original)
+        write_checksums(group)
+        (group / "untracked.bin").touch()
+        with self.assertRaisesRegex(ValueError, "unexpected release files"):
+            release_handoff.verify(self.staging, fingerprint)
+        (group / "untracked.bin").unlink()
+        group.rename(self.staging / "different")
+        with self.assertRaisesRegex(ValueError, "manifests differ"):
+            release_handoff.verify(self.staging, fingerprint)
+
     def test_1003_assets_split_into_995_and_9_with_complete_aggregates(self):
         self.build(ordinary=991)
         before = {path.name: sha256_file(path) for path in self.dist.iterdir()}
@@ -530,6 +559,8 @@ class PublicationTests(Fixture):
         self.assertEqual([cmd[3] for cmd in commands[6:]], tags[1:] + tags[:1])
         for cmd in commands[:3]:
             self.assertIn("--protect-published", cmd)
+            self.assertIn("--paced-github-token", cmd)
+            self.assertEqual(cmd[cmd.index("--workers") + 1], "1")
             self.assertEqual("--require-existing" in cmd, cmd[3] != tags[0])
         for cmd in commands[6:-1]:
             self.assertIn("--latest=false", cmd)
@@ -538,6 +569,24 @@ class PublicationTests(Fixture):
             self.assertEqual(self.gh.refs[tag], {"type": "commit", "sha": SHA})
         self.assertNotIn("--force", sum(self.gh.commands + commands, []))
         self.assertNotIn("DELETE", sum(self.gh.commands + commands, []))
+
+    def test_platform_500_uses_public_tag_for_downloads_uploads_and_latest(self):
+        manifest = self.root / ".claude-plugin/marketplace.json"
+        manifest.write_text(json.dumps({"version": "500.0.0", "plugins": []}), encoding="utf-8")
+        self.gh.refs = {"v500.00.0": {"type": "commit", "sha": SHA}}
+        self.split_companions()
+        with self.assertRaisesRegex(ValueError, "marketplace"):
+            PUBLISH.publish(self.staging, "v500.0.0", "owner/repo", root=self.root, config=self.config)
+        self.assertEqual(self.gh.commands, [])
+        for slug, companion in zip((self.slugs[0], self.slugs[-1]), ("akten-v500.00.0", "akten-2-v500.00.0")):
+            url = R.case_asset_url(slug, root=self.root, config=self.config)
+            self.assertEqual(url, f"{R.RELEASE_BASE}/download/{companion}/testakte-{slug}.zip")
+        PUBLISH.publish(self.staging, "v500.00.0", "owner/repo", root=self.root, config=self.config)
+        commands = [call.args[0] for call in self.execute.call_args_list]
+        expected = ["akten-v500.00.0", "akten-2-v500.00.0", "v500.00.0"]
+        self.assertEqual([cmd[3] for cmd in commands[-3:]], expected)
+        self.assertIn("--latest=true", commands[-1])
+        self.assertEqual(R.primary_tag("500.0.1"), "v500.0.1")
 
     def test_mismatching_later_tag_blocks_all_remote_writes(self):
         self.split_companions()
@@ -868,7 +917,13 @@ class WorkflowTests(unittest.TestCase):
         self.assertLess(checkout, text.index("scripts/validate-root-readme-overview.py"))
         self.assertIn('--fallback-sha "$GITHUB_SHA"', text)
         self.assertIn('--expected-sha "$BUILD_SHA"', text)
-        self.assertIn('BUILD_SHA: ${{ steps.release_target.outputs.sha }}', text)
+        self.assertIn('BUILD_SHA: ${{ needs.build-and-release.outputs.sha }}', text)
+        self.assertIn('artifact-ids: ${{ needs.build-and-release.outputs.artifact_id }}', text)
+        self.assertIn('BUILD_DIGEST: ${{ needs.build-and-release.outputs.manifest_digest }}', text)
+        self.assertIn('ref: ${{ needs.build-and-release.outputs.sha }}', text)
+        handoff = text.index('python3 scripts/release_handoff.py release-staging --verify "$BUILD_DIGEST"')
+        self.assertLess(text.index('needs: build-and-release'), handoff)
+        self.assertLess(handoff, create_tag)
         self.assertLess(text.index("scripts/stage-release-assets.py"), create_tag)
         self.assertLess(create_tag, text.index("scripts/publish-release-assets.py"))
         self.assertNotIn("git tag ", text)

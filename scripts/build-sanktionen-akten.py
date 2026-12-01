@@ -245,7 +245,7 @@ Beide ZIPs sind flach. Im Original-ZIP liegen nur die zwölf Originalunterlagen 
 
 Twelve separate business records, four email messages with actual attachments, two data tables and a conversation extract. All parties, countries and designations are invented. The conspicuously marked designation records are not EU or US legal acts. Do not import them into real screening systems. Choose the combined reading PDF or either flat archive; there is no answer key.
 
-[Zum Plugin](../../{plugin}/README.md) · [Weitere Akten dieses Plugins](../../{plugin}/testakte/README.md). Downloadstand `{TAG}`.
+[Zum Plugin](../../{plugin}/README.md) · [Weitere Akten dieses Plugins](../../{plugin}/testakte/README.md).
 """, encoding="utf-8")
         report.append({"slug": slug, "documents": len(paths), "pages": len(writer.pages), "files": documents})
         print(f"{slug}: {len(paths)} Originale, {len(writer.pages)} Seiten", flush=True)

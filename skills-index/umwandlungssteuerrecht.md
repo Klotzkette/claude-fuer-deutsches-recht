@@ -13,7 +13,7 @@
 | **Kleiner Prompt (Schnellstart)** | Markdown | [`umwandlungssteuerrecht-schnellstart.md` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=umwandlungssteuerrecht/umwandlungssteuerrecht-schnellstart.md) |
 | **Derselbe Schnellstart-Prompt als Text** | TXT | [`umwandlungssteuerrecht-schnellstart.txt` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=umwandlungssteuerrecht/umwandlungssteuerrecht-schnellstart.txt) |
 | **Alle Skills als Markdown** | ZIP | [alle-skills-markdown.zip](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/alle-skills-markdown.zip) |
-| **Plugin (installierbar)** | ZIP | [umwandlungssteuerrecht.zip](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/fachaufnahme-v445.36.10/umwandlungssteuerrecht.zip) |
+| **Plugin (installierbar)** | ZIP | [umwandlungssteuerrecht.zip](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v500.00.0/umwandlungssteuerrecht.zip) |
 
 ## So benutzt man einen Skill
 

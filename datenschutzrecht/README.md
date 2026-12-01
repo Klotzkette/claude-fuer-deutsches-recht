@@ -266,8 +266,6 @@ datenschutzrecht/
 
 <a id="changelog"></a>
 
-[Versionshinweise zum Datenschutzrecht](CHANGELOG.md)
-
 <!-- BEGIN FACHMODULE-NAVIGATION -->
 
 Das Plugin bietet **14 auswählbare Skills**. Die **285 vollständigen Fachmodule** und ihre Hilfsdateien stehen in der [Fachbibliothek](FACHMODULE.md). Wählen Sie den Arbeitsweg nach dem gewünschten Ergebnis; er führt zu den passenden Vertiefungen.

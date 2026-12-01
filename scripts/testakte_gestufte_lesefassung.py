@@ -13,15 +13,18 @@ from pathlib import Path
 
 from pypdf import PdfReader, PdfWriter
 
+from release_routing import NEURALIS
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_FILENAME
 from testakte_einzelpdf_common import document_arcname_pairs
 
-NEURALIS = "neuralis-medtech-erlangen-gestaltungsakte"
+PROZESS = "03_Sozialgerichtliches_Verfahren"
 STAGES = {
     NEURALIS: {
         "Grundakte": "Grundakte · Juli 2023",
         "01_Bescheid_und_erste_Aenderung": "Bescheid und erste Satzungsänderung",
         "02_Gestaltungsvorschlaege": "Anwaltliche Gestaltungsvorschläge",
+        PROZESS: "Widerspruchsabschluss und sozialgerichtliches Verfahren",
+        "04_Registerarchiv_und_Nachreichung": "Registerarchiv und Nachreichung",
     },
     "autohaus-boeblingen": {
         "Grundakte": "Grundakte",

@@ -28,9 +28,9 @@ Die Vorlage erstellt eine Nachhaltigkeitserklärung als klar abgegrenzten Teil d
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Scope-3-Emissionen dürfen gemäß ESRS 1 Appendix C Übergangsbestimmung für die GJ 2024 und 2025 ausgelassen werden; Berichterstattung ab GJ 2026 verpflichtend.
 - Gemäß ESRS 1 Appendix C darf die vollständige ESRS S1-Berichterstattung für die Geschäftsjahre 2024 und 2025 ausgelassen werden. Das Unternehmen macht von dieser Übergangsbestimmung [Gebrauch / keinen Gebrauch].

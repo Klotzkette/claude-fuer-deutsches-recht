@@ -15,6 +15,8 @@ from pypdf import PdfReader
 
 from testakte_disclaimer import NOTICE_BYTES, pdf_content_errors
 from testakte_einzelpdf_common import expected_arcnames
+from testakte_grundakte import FOLDER, selection
+from testakte_zip_common import safe_archive_name
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -45,7 +47,8 @@ class SchadensregulierungTests(unittest.TestCase):
             with self.subTest(skill=slug):
                 self.assertEqual(re.findall(r"^### 3\.(\d+)\. .+$", text, re.M), [str(i) for i in range(1, 9)])
                 self.assertEqual(len(re.findall(r"\n\n### 3\.\d+\. [^\n]+\n\n\S", text)), 8)
-                self.assertNotRegex(text, r"(?m)^\d+\. \S")
+                workflow = text.split("## 3. Ablauf\n", 1)[1].split("\n## ", 1)[0]
+                self.assertNotRegex(workflow, r"(?m)^\d+\. \S")
 
     def test_ten_focused_skills_and_independent_prompts(self):
         paths = list((PLUGIN / "skills").glob("*/SKILL.md"))
@@ -79,7 +82,18 @@ class SchadensregulierungTests(unittest.TestCase):
                 with self.subTest(source=source.name):
                     self.assertIn(source.name, text)
 
-    def test_flat_archives_preserve_native_sources_and_separate_pdfs(self):
+    def assert_native_archive(self, archive, case, sources):
+        intake = set(selection()["central"][case.name])
+        self.assertTrue(intake)
+        self.assertLess(intake, sources.keys())
+        paths = {f"{FOLDER}/{name}" if name in intake else name: source
+                 for name, source in sources.items()}
+        self.assertEqual(set(archive.namelist()), paths.keys() | {"README.txt"})
+        for name, source in paths.items():
+            self.assertTrue(safe_archive_name(name, allow_directories=True), name)
+            self.assertEqual(archive.read(name), source.read_bytes(), name)
+
+    def test_archives_preserve_intake_native_sources_and_separate_pdfs(self):
         expected = set(expected_arcnames(CASE))
         self.assertEqual(len(expected), 15)
         sources = [path for path in CASE.iterdir() if path.is_file() and path.name[:2].isdigit()]
@@ -91,21 +105,18 @@ class SchadensregulierungTests(unittest.TestCase):
                 with zipfile.ZipFile(path) as archive:
                     names = archive.namelist()
                     self.assertEqual(len(names), len(set(names)))
-                    self.assertTrue(all("/" not in name and "\\" not in name for name in names))
                     self.assertFalse(any(name.endswith(".md") for name in names))
                     self.assertEqual(archive.read("README.txt"), NOTICE_BYTES)
                     self.assertIsNone(archive.testzip())
                     if "einzelpdf" in filename:
+                        self.assertTrue(all(safe_archive_name(name, allow_directories=False) for name in names))
                         self.assertEqual(set(names), expected | {"README.txt"})
                         for name in expected:
                             data = archive.read(name)
                             self.assertEqual(pdf_content_errors(data), [], name)
                             self.assertGreater(len(PdfReader(io.BytesIO(data)).pages), 0, name)
                     else:
-                        self.assertEqual(set(names), {source.name for source in sources} | {"README.txt", f"{SLUG}_gesamt.pdf"})
-                        self.assertEqual(archive.read(f"{SLUG}_gesamt.pdf"), (CASE / "gesamt-pdf" / f"{SLUG}_gesamt.pdf").read_bytes())
-                        for source in sources:
-                            self.assertEqual(archive.read(source.name), source.read_bytes(), source.name)
+                        self.assert_native_archive(archive, CASE, {p.name: p for p in sources})
 
     def test_case_is_reachable_from_plugin_and_index(self):
         for path in (PLUGIN / "README.md", ROOT / "testakten" / "README.md"):
@@ -144,18 +155,15 @@ class SchadensregulierungTests(unittest.TestCase):
                     names = archive.namelist()
                     self.assertIsNone(archive.testzip())
                     self.assertEqual(len(names), len(set(names)))
-                    self.assertTrue(all("/" not in name and "\\" not in name for name in names))
                     self.assertFalse(any(name.endswith(".md") for name in names))
                     self.assertEqual(archive.read("README.txt"), NOTICE_BYTES)
                     if "einzelpdf" in filename:
+                        self.assertTrue(all(safe_archive_name(name, allow_directories=False) for name in names))
                         self.assertEqual(set(names), expected | {"README.txt"})
                         for name in expected:
                             self.assertEqual(pdf_content_errors(archive.read(name)), [], name)
                     else:
-                        self.assertEqual(set(names), set(sources) | {"README.txt", combined.name})
-                        self.assertEqual(archive.read(combined.name), combined.read_bytes())
-                        for name, source in sources.items():
-                            self.assertEqual(archive.read(name), source.read_bytes(), name)
+                        self.assert_native_archive(archive, TOW_CASE, sources)
 
 
 if __name__ == "__main__":

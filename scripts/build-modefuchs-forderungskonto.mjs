@@ -21,6 +21,7 @@ const python = await executable(process.env.PYTHON, path.join(runtime, 'python/b
 const office = await executable(process.env.SOFFICE,
   path.join(runtime, 'native/libreoffice-headless/libreoffice/LibreOfficeDev.app/Contents/MacOS/soffice'), 'soffice');
 const caseDir = path.join(root, 'testakten/inkasso-zahlungsklage-modefuchs');
+const sourceDir = path.join(root, 'scripts/fixtures/modefuchs/quellbelege');
 const filename = '31_Forderungskonto_Arbeitsstand_20250705.xlsx';
 const target = path.join(caseDir, filename);
 const qaOnly = process.argv.includes('--qa-only');
@@ -45,7 +46,7 @@ const pdfNames = [
 ];
 const { stdout: pdfJson } = await run(python, ['-B', '-c',
   'import json,sys; from pypdf import PdfReader; print(json.dumps(["\\n".join(p.extract_text() or "" for p in PdfReader(f).pages) for f in sys.argv[1:]]))',
-  ...pdfNames.map(name => path.join(caseDir, 'originale', name)),
+  ...pdfNames.map(name => path.join(sourceDir, name)),
 ]);
 const pdfTexts = JSON.parse(pdfJson);
 for (const [index, marker] of [[0, 'MF-20250403-1749'], [1, '698,00'], [2, '5,50'], [3, '714,30'],
@@ -117,7 +118,7 @@ for (const [address, value] of Object.entries({
   A5: 'Stand', B5: date('2025-07-05'), C5: 'Vorgang', D5: 'IZ-MF-2025-1749',
   A6: 'Kundenkonto', B6: 'KD-0047-ALT', C6: 'Schuldner', D6: facts.debtor.name,
   A7: 'Rechnung', B7: facts.invoice.number, C7: 'Bestellung', D7: 'MF-20250403-1749',
-  A8: 'Auftraggeberin', B8: facts.original_creditor.name, C8: 'Bearbeitung', D8: 'Denise Radtke',
+  A8: 'Zedentin', B8: facts.original_creditor.name, C8: 'Bearbeitung', D8: 'Denise Radtke',
   A10: 'Übernommene Belastungen und eingegangene Gutschriften. Zahlung unaufgeteilt gebucht.',
 })) cell(ledger, address, value);
 ledger.getRange('B5').setNumberFormat('dd.mm.yyyy');

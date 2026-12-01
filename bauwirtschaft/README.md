@@ -115,13 +115,15 @@ Der Hauptskill führt vorhandene Tabellen, Kennungen und Dokumentfassungen fort.
 
 With a clear task, work starts on the requested document or calculation. Follow-up answers update the same record. The main skill carries out the work; specialist skills address the current bottleneck without restarting the project. Technical approval, budget approval and authority to place an order remain distinct.
 
-<!-- decimal-anchor --> <a id="projektaufgaben-und-erweiterte-lebensakte--project-cases-and-extended-file"></a>
+<a id="projektaufgaben-und-erweiterte-lebensakte--project-cases-and-extended-file"></a>
 
-## 1.7. Projektaufgaben und erweiterte Lebensakte / Project Cases and Extended File
+<!-- decimal-anchor --> <a id="projektaufgaben-und-hildesheimer-lebensakte--project-tasks-and-hildesheim-case-file"></a>
+
+## 1.7. Projektaufgaben und Hildesheimer Lebensakte / Project tasks and Hildesheim case file
 
 Der [Achtfamilienhaus-Fall Hildesheim](../testakten/bauwirtschaft-neubau-achtfamilienhaus-hildesheim/README.md) führt ein vermietetes Wohnhaus vom Grundstückserwerb durch alle neun Gebäude-Leistungsphasen bis zum Abschluss der Objektbetreuung. Eigene Planungen, Erwerbs- und Bauverträge, technische Übergaben, acht Mietverhältnisse, strukturierte Rechnungen und drei berechnende Excel-Arbeitsmappen gehören zur Akte. Der simulierte Projektverlauf ist ausdrücklich vom geprüften Quellenstand getrennt.
 
-Die [erweiterte Hildesheimer Lebensakte](../testakten/bauwirtschaft-hildesheim-lebensakte/README.md) führt denselben Vermietungsfall in vollständigen Projektordnern mit 304 täglichen Bauaufzeichnungen, 134 LV-Unterpositionen, Lieferungen, Begehungen, Mängelverfolgung und Wordvorlagen weiter. Acht Bauträgervertragsentwürfe bilden nur eine noch unbeschlossene Verkaufsoption. Die 100-stationige [Werkstatt als Word](materialien/bauwirtschaft-werkstatt-100-seiten.docx) und [Werkstatt als PDF](materialien/bauwirtschaft-werkstatt-100-seiten.pdf) umfasst 100 Seiten mit auftragsabhängigen Wegen, gezielten Rückfragen und geprüften Rechtsprechungsankern. Die Word- und PDF-Handbuchfassungen liegen im Plugin unter `materialien`; der eigenständige Markdown-Prompt bleibt ein separater Download.
+Die [Hildesheimer Lebensakte](../testakten/bauwirtschaft-hildesheim-lebensakte/README.md) dokumentiert den Vermietungsfall in Projektordnern mit 304 täglichen Bauaufzeichnungen, 134 LV-Unterpositionen, Lieferungen, Begehungen, Mängelverfolgung und Wordvorlagen. Acht Bauträgervertragsentwürfe bilden nur eine noch unbeschlossene Verkaufsoption. Die 100-stationige [Werkstatt als Word](materialien/bauwirtschaft-werkstatt-100-seiten.docx) und [Werkstatt als PDF](materialien/bauwirtschaft-werkstatt-100-seiten.pdf) umfasst 100 Seiten mit auftragsabhängigen Wegen, gezielten Rückfragen und geprüften Rechtsprechungsankern. Die Word- und PDF-Handbuchfassungen liegen im Plugin unter `materialien`; der eigenständige Markdown-Prompt bleibt ein separater Download.
 
 Die Lebensakte enthält 410 Originale. Elf Alltagsvorgänge führen durch Lieferabsprachen, Nachbarrückfragen, Klingelschilder, Umzugstermine und Rechnungszuordnungen. 35 E-Mails und neun Wordvermerke bilden konkrete Rückfragen und ihre Fortsetzung ab; ein Workshop kann die Nachrichten nacheinander freigeben und den jeweiligen Kenntnisstand bearbeiten.
 

@@ -5,7 +5,7 @@ from __future__ import annotations
 from functools import lru_cache
 
 from aktenarbeit_katalog import verweise as schriftstuecke
-from release_routing import KUENDIGUNG_DOWNLOADS, KUENDIGUNG_ZENTRAL, RAW_MAIN, UFERWERK, scoped_asset_url
+from release_routing import KUENDIGUNG_DOWNLOADS, KUENDIGUNG_ZENTRAL, NEURALIS, RAW_MAIN, REPO_CASE_DOWNLOADS, UFERWERK, scoped_asset_url
 
 from .quellen import URL, catalogs
 from .vertiefung import TAG as FACHTAG
@@ -36,11 +36,11 @@ def fachpfade():
     return frozenset(fachredaktion())
 
 
-def links(key, historisch=False):
+def links(key, historisch=False, *, neuralis_dir=None):
     slug, group = all_routes()[key]
-    if not historisch and (slug in KUENDIGUNG_ZENTRAL or slug in (UFERWERK, "inkasso-zahlungsklage-modefuchs")):
-        folder = "docs/downloads/modefuchs" if slug == "inkasso-zahlungsklage-modefuchs" else KUENDIGUNG_DOWNLOADS
-        base = f"{RAW_MAIN}/{folder}/"
+    if not historisch and (slug in REPO_CASE_DOWNLOADS or slug in KUENDIGUNG_ZENTRAL or slug == UFERWERK):
+        folder = REPO_CASE_DOWNLOADS.get(slug, KUENDIGUNG_DOWNLOADS)
+        base = neuralis_dir + "/" if slug == NEURALIS and neuralis_dir else f"{RAW_MAIN}/{folder}/"
         return (
             f"[Arbeits-ZIP mit Eingangspost]({base}lebensakte-{slug}.zip)",
             f"[Druckfassungen dieses Falls]({base}druckakte-{slug}.zip)",
@@ -64,7 +64,7 @@ def central_row(slug, columns=3, historisch=False):
     key = "testakten/" + slug
     if key not in all_routes():
         return ""
-    native, group = links(key, historisch)
+    native, group = links(key, historisch, neuralis_dir="../../docs/downloads/neuralis")
     if not historisch and key in schriftstuecke():
         ziel = schriftstuecke()[key]
         group += f" · [Schriftstücke zum Fall](../../docs/downloads/aktenarbeit/{ziel})"

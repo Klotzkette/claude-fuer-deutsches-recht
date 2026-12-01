@@ -47,9 +47,9 @@ Die Vollmacht hilft im Ernstfall nur, wenn sie auffindbar und vorlegbar ist. Die
 
 Allgemeine Wendungen — etwa der bloße Wunsch, es sollten „keine lebenserhaltenden Maßnahmen" erfolgen — genügen nach der Rechtsprechung des Bundesgerichtshofs für eine bindende Festlegung nicht; erforderlich ist die Verknüpfung konkreter Behandlungssituationen mit konkreten ärztlichen Maßnahmen, wie sie die Abschnitte 2.2 und 2.3 der Vorlage umsetzen. Rechercheanker für die Live-Prüfung: „BGH Patientenverfügung Bestimmtheit konkrete Behandlungssituationen" — die Entscheidungen vor Übernahme in eine Mandatsfassung in der amtlichen Quelle verifizieren; die Vorlage zitiert bewusst kein Aktenzeichen. Das ärztliche Beratungsgespräch und jede Bestätigung in Anlage 2 dokumentieren: Beides ist keine Wirksamkeitsvoraussetzung, erhöht aber die Akzeptanz im Behandlungsfall erheblich. Der Widerruf der Patientenverfügung ist jederzeit formlos möglich (§ 1827 Abs. 1 Satz 3 BGB); der Widerruf der Vollmacht sollte schriftlich erfolgen und mit der Rückforderung der Urkunde (§ 175 BGB) sowie der Löschungsmeldung an das Vorsorgeregister verbunden werden.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Die Maßnahmen nach den Abschnitten 1.2.2 bis 1.2.4 der Vorlage bedürfen teilweise zusätzlich der Genehmigung des Betreuungsgerichts (§ 1829 Abs. 1, § 1831 Abs. 2, § 1832 Abs. 2 BGB); besteht zwischen bevollmächtigter Person und behandelnder Ärztin oder behandelndem Arzt Einvernehmen über den Patientenwillen, entfällt die Genehmigung nach § 1829 Abs. 4 und 5 BGB.
 - Bedingte Außenvollmachten („nur bei ärztlich festgestellter Geschäftsunfähigkeit") sind im Rechtsverkehr kaum verwendbar, weil Dritte den Bedingungseintritt nicht prüfen können — Bedingungen deshalb in das Innenverhältnis verlagern; die Vorlage trennt beides in den Abschnitten 1.5.4 und 1.6.

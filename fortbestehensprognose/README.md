@@ -106,7 +106,7 @@ Apache-2.0 OR MIT — Auswahl beim Empfänger.
 
 ## Quellen-Disclaimer
 
-Punktueller Normabgleich vom 16.10.2026: [Paragraf 15a Absatz 1 InsO](https://www.gesetze-im-internet.de/inso/__15a.html) im amtlichen Text gelesen. Die Drei- und Sechswochenfristen sind keine freien Wartezeiten. Die übrigen Prognose-, Patronats- und Haftungsfragen wurden in dieser Runde nicht vollständig neu verifiziert.
+Insolvenzantragspflicht (Quellenstand 16.10.2026): [Paragraf 15a Absatz 1 InsO](https://www.gesetze-im-internet.de/inso/__15a.html). Die Drei- und Sechswochenfristen sind keine freien Wartezeiten. Prognose-, Patronats- und Haftungsfragen bedürfen einer eigenständigen Prüfung.
 
 Quellenregel: Keine Kommentar-, Handbuch- oder Aufsatzfundstellen aus Modellwissen; Literatur nur mit Nutzerquelle oder lizenziertem Live-Zugriff.
 

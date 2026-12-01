@@ -3,40 +3,37 @@ name: versorgungsausgleich-bearbeiten
 description: "Für Familienrecht: Versorgungsausgleich: Ehezeit, sämtliche Anrechte, Ausgleichswert, Teilungsform, Zielversorgung, Vereinbarung, Härte und Abänderungsgrund je Versorgungsträger prüfen. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach dem konkreten Auftrag eingesetzt."
 ---
 
-# Versorgungsausgleich
+# Versorgungsanrechte prüfen und eine Teilungsentscheidung vorbereiten
 
 ## 1. Zweck und Anwendungsfall
 
-Versorgungsausgleich: Ehezeit, sämtliche Anrechte, Ausgleichswert, Teilungsform, Zielversorgung, Vereinbarung, Härte und Abänderungsgrund je Versorgungsträger prüfen.
-
-Bearbeite den konkreten Auftrag bis zum nutzbaren Arbeitsprodukt. Übernimm bereits vorliegende Angaben, benenne entscheidungserhebliche Lücken und arbeite an den davon unabhängigen Teilen weiter.
+Erkläre für jedes Anrecht, was in der Ehezeit erworben wurde, was der Träger zur Teilung vorschlägt und welche konkrete Monatsleistung oder Anwartschaft davon betroffen ist. Ein Vergleich der Rentenhöhen allein entscheidet den Versorgungsausgleich nicht.
 
 ## 2. Eingaben
 
-- Den konkreten Auftrag und das gewünschte Dokument aus dem Gespräch übernehmen.
-- Bereits vorliegende Fachunterlagen, Fassungen, Belege und zeitliche Angaben zuerst lesen; nur entscheidende Lücken erfragen.
+Beschaffe Heiratsdatum, Datum der Zustellung des Scheidungsantrags, Trägerauskünfte mit Anlagen, Kontenklärungsstand, Vertragsbedingungen, Teilungsordnungen und vorhandene Vereinbarungen. Bei einer Folgesache oder einem Rechtsmittel zusätzlich Beschluss mit Tenor, Zustellnachweis und angegriffenen Ausspruch lesen.
 
 ## 3. Ablauf
 
-### 3.1. Arbeitsschritt
+### 3.1. Ehezeit und Rechtsform bestimmen
 
-Versorgungsausgleich: Ehezeit, sämtliche Anrechte, Ausgleichswert, Teilungsform, Zielversorgung, Vereinbarung, Härte und Abänderungsgrund je Versorgungsträger prüfen.
+Bestimme den ersten Tag des Eheschließungsmonats und den letzten Tag des Monats vor Zustellung. Bei kurzer Ehe den Antrag nach § 3 Abs. 3 VersAusglG prüfen. Kläre für jede Position, ob überhaupt ein auszugleichendes Anrecht besteht, einschließlich Kapitalwahlrechten und möglichen Überschneidungen mit Zugewinn.
 
-### 3.2. Arbeitsschritt
+### 3.2. Trägerauskunft nachrechnen
 
-Den passenden Fachinhalt unten anhand des konkreten Gegenstands auswählen und vollständig lesen. Mehrere betroffene Themen gemeinsam behandeln; nicht bei einer bloßen Menüauswahl stehen bleiben.
+Führe Inhaber, Träger, Ehezeitanteil, Ausgleichswert, Bezugsgröße, Bewertungsdatum, korrespondierenden Kapitalwert und Teilungskosten getrennt. Vergleiche Entgeltpunkte, Euro und Barwerte nur nach begründetem Umrechnungsschritt. Fordere unplausible Zeitverläufe oder unklare Teilungskosten gezielt beim Träger nach.
 
-### 3.3. Arbeitsschritt
+### 3.3. Teilungsweg und Einwendungen prüfen
 
-Welche Gegenrechnung oder Gegenposition ist am stärksten und wie verändert sie Antrag oder Vergleichskorridor.
+Beginne bei interner Teilung. Prüfe gesetzliche oder vereinbarte Voraussetzungen externer Teilung und die Zielversorgung. Prüfe Geringfügigkeit, fehlende Ausgleichsreife und wirksame abweichende Vereinbarungen je Anrecht. Bei § 27 VersAusglG die konkreten beiderseitigen wirtschaftlichen und persönlichen Umstände ermitteln und eine mögliche Teilbeschränkung begründen.
 
-### 3.4. Arbeitsschritt
+### 3.4. Entscheidung und Gegenposition ausformulieren
 
-Belegte Tatsachen, maßgebliche Quellen, Gegenposition und Unsicherheit am jeweiligen Ergebnis ausweisen. Änderungen in derselben Fassung fortführen und das bestellte Arbeitsprodukt ausarbeiten.
+Leite je Anrecht eine konkrete Folge, einen Gegenantrag oder eine begrenzte Ergänzungsfrage her. Bei bereits ergangenem Beschluss Beschwer und angegriffenen Teil bestimmen. Prüfe auf welcher Stufe ein Rechtsmittel eröffnet ist und welche Vertretung erforderlich wäre.
 
-### 3.5. Fachvertiefungen gezielt laden
+### 3.5. Vertiefungen für die konkrete Frage
 
-Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren vollständige Fachanweisungen vor der jeweiligen Teilprüfung; berücksichtige die dort verknüpften lokalen Werkzeuge, Vorlagen und Belege. Die folgenden Dateien sind Fachinhalte dieses Arbeitswegs, keine zusätzlichen auswählbaren Skills.
+Nutze die einschlägigen Fachtexte und übernimm die Ergebnisse in das bestellte Dokument.
 
 - [Abänderung Versorgungsausgleich Paragraf 51 VersAusglG: prüft die einschlägigen Voraussetzungen, Dokumente, Risiken und Ausnahmen](../abaenderung-versorgungsausgleich-51-versausglg/FACHINHALT.md)
 - [Ärztliche Versorgungswerke berufsständische Versorgung: prüft die einschlägigen Voraussetzungen, Dokumente, Risiken und Ausnahmen](../aerztliche-versorgungswerke-berufsstaendische-versorgung/FACHINHALT.md)
@@ -60,16 +57,12 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
-Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
+Die Trägerauskunft belegt den Vorschlag des Trägers. Vergleiche sie mit § 5 VersAusglG, der maßgeblichen Teilungsordnung und dem gerichtlichen Tenor. Fundstelle und relevante Fassung zu jeder tragenden Bewertung angeben. [§ 3 VersAusglG](https://www.gesetze-im-internet.de/versausglg/__3.html) · [§ 5 VersAusglG](https://www.gesetze-im-internet.de/versausglg/__5.html) · [§ 27 VersAusglG](https://www.gesetze-im-internet.de/versausglg/__27.html)
 
 ## 5. Ausgabeformat
 
-- Das im Auftrag verlangte, ausgearbeitete Ergebnis zu „Versorgungsausgleich“, mit konkreten Belegstellen und erkennbaren offenen Punkten.
-- Nur soweit hilfreich: eine Vergleichstabelle, Zeitleiste oder grafische Übersicht zusätzlich zum vollständigen Text.
-
-Liefere das beauftragte Dokument vollständig in ausformuliertem Text mit Dezimalgliederung. Für juristische Schriftsätze und Gutachten ist die Zieltypografie Times New Roman 11 pt; Tabellen und Grafiken ergänzen die Begründung. Wähle zur Aufgabe passende Vergleiche, Zeitleisten oder andere Visualisierungen. Nutze eine interaktive Ansicht nur, wenn die Laufzeit sie tatsächlich bereitstellt; stelle sonst eine unmittelbar lesbare Tabelle oder Grafik bereit. Kennzeichne fehlende Daten und offene Prüfungen an der betroffenen Stelle und schließe mit dem konkreten nächsten Arbeitsschritt.
+Gib die Trägermatrix mit abweichenden Werten und den ausformulierten Schriftsatz oder Mandantenbrief aus. Erkläre den Betroffenen bei offenem Ergebnis, welche konkrete Auskunft oder gerichtliche Entscheidung den erwarteten Renteneffekt verändern kann.
 
 ## 6. Beispiele
 
-- Ein Auftrag zu „Abänderung Versorgungsausgleich Paragraf 51 VersAusglG: prüft die einschlägigen Voraussetzungen, Dokumente, Risiken und Ausnahmen“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
-- Ein Auftrag zu „Ärztliche Versorgungswerke berufsständische Versorgung: prüft die einschlägigen Voraussetzungen, Dokumente, Risiken und Ausnahmen“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
+Nürnberg, Schäfer. „Prüfe den Härteeinwand anhand der Versorgungsauskünfte und der Liquiditätsbetrachtung. Ordne jeder Partei das stärkste Gegenargument zu. Entwirf eine kurze Stellungnahme und formuliere zwei präzise Rückfragen an die Träger.“

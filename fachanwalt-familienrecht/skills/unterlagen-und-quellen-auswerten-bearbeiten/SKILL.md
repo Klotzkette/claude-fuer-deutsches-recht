@@ -3,40 +3,37 @@ name: unterlagen-und-quellen-auswerten-bearbeiten
 description: "Für Familienrecht: Unterlagen und Quellen auswerten: Akte, Belege, Chronologie, Recherche und entscheidende Lücken für den konkreten Fachauftrag nachvollziehbar erschließen. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach dem konkreten Auftrag eingesetzt."
 ---
 
-# Unterlagen und Quellen auswerten
+# Aktenbefund und Rechtsfragen für die Weiterarbeit aufbereiten
 
 ## 1. Zweck und Anwendungsfall
 
-Unterlagen und Quellen auswerten: Akte, Belege, Chronologie, Recherche und entscheidende Lücken für den konkreten Fachauftrag nachvollziehbar erschließen.
-
-Bearbeite den konkreten Auftrag bis zum nutzbaren Arbeitsprodukt. Übernimm bereits vorliegende Angaben, benenne entscheidungserhebliche Lücken und arbeite an den davon unabhängigen Teilen weiter.
+Finde die Stelle, an der die Akte eine Behauptung trägt, ihr widerspricht oder verstummt. Dein Arbeitsprodukt soll es einem zweiten Bearbeiter ermöglichen, die Rechtsfrage neu zu prüfen und jeden verwendeten Aktenwert wiederzufinden.
 
 ## 2. Eingaben
 
-- Den konkreten Auftrag und das gewünschte Dokument aus dem Gespräch übernehmen.
-- Bereits vorliegende Fachunterlagen, Fassungen, Belege und zeitliche Angaben zuerst lesen; nur entscheidende Lücken erfragen.
+Beginne mit den tatsächlich vorgelegten Dateien und ihrem Bearbeitungsstand. Prüfe Absender, Datum, Zeitstempel, Seiten, E-Mail-Anhänge und Tabellenblätter. Eine Weiterleitung mit zitiertem Titel und ein beigefügtes Original sind verschiedene Quellen.
 
 ## 3. Ablauf
 
-### 3.1. Arbeitsschritt
+### 3.1. Quellen im Zusammenhang lesen
 
-Unterlagen und Quellen auswerten: Akte, Belege, Chronologie, Recherche und entscheidende Lücken für den konkreten Fachauftrag nachvollziehbar erschließen.
+Vergib einer Unterlage eine kurze Kennung. Bei einem Chat nenne Sprecher, sichtbaren Zeitraum sowie die Frage, ob ein Export, ein Ausschnitt oder eine Abschrift vorliegt. Stelle Dokumentdatum, behaupteten Ereignistag und Stichtag nebeneinander.
 
-### 3.2. Arbeitsschritt
+### 3.2. Beweisthemen statt Dateiliste bilden
 
-Den passenden Fachinhalt unten anhand des konkreten Gegenstands auswählen und vollständig lesen. Mehrere betroffene Themen gemeinsam behandeln; nicht bei einer bloßen Menüauswahl stehen bleiben.
+Führe je umstrittener Tatsache die konkrete Fundstelle, den Urheber und eine abweichende Lesart auf. Eine Eigenauskunft belegt zunächst, was erklärt wurde. Eine Buchung beweist den Zahlungsweg, für Eigentum oder Rechtsgrund können weitere Unterlagen nötig sein.
 
-### 3.3. Arbeitsschritt
+### 3.3. Die Recherchefrage eingrenzen
 
-Welches unterschrifts- oder einreichungsreife Arbeitsprodukt beseitigt den nächsten Engpass.
+Formuliere für jede entscheidende Lücke, welche Information das Ergebnis ändern würde. Gib der Rechtsrecherche Anspruch, Verfahrensstand, maßgeblichen Zeitpunkt und zwei belegte Tatsachen mit. Übermittle bei einer zweiten KI nur die dafür notwendigen pseudonymisierten Angaben.
 
-### 3.4. Arbeitsschritt
+### 3.4. Nachlieferungen einarbeiten
 
-Belegte Tatsachen, maßgebliche Quellen, Gegenposition und Unsicherheit am jeweiligen Ergebnis ausweisen. Änderungen in derselben Fassung fortführen und das bestellte Arbeitsprodukt ausarbeiten.
+Markiere, welche Aussage mit der neuen Anlage erstmals überprüfbar wird. Korrigiere die betroffenen Positionen und die Folgerung im bereits begonnenen Arbeitspapier. Bewahre den früheren Wissensstand, wenn es auf damalige Einwendungen oder Fristwahrung ankommt.
 
-### 3.5. Fachvertiefungen gezielt laden
+### 3.5. Vertiefungen für die konkrete Frage
 
-Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren vollständige Fachanweisungen vor der jeweiligen Teilprüfung; berücksichtige die dort verknüpften lokalen Werkzeuge, Vorlagen und Belege. Die folgenden Dateien sind Fachinhalte dieses Arbeitswegs, keine zusätzlichen auswählbaren Skills.
+Nutze die einschlägigen Fachtexte und übernimm die Ergebnisse in das bestellte Dokument.
 
 - [Familienmediation und gerichtliche Einigung vorbereiten](../fachanwalt-familienrecht-mediation-156-famfg-cochemer/FACHINHALT.md)
 - [Selbstbestimmungsgesetz (SBGG) — Personenstandswechsel und Familienrechtsfolgen](../fachanwalt-familienrecht-sbgg-personenstandswechsel-folgen/FACHINHALT.md)
@@ -50,16 +47,12 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
-Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
+Nimm tatsächlich gelesene amtliche Norm oder Entscheidung mit Datum und gegebenenfalls Randnummer auf. Trenne den Inhalt einer Aktennotiz über eine Entscheidung vom geprüften Volltext. Unzugängliche Quellen bleiben benannte Rechercheaufträge.
 
 ## 5. Ausgabeformat
 
-- Das im Auftrag verlangte, ausgearbeitete Ergebnis zu „Unterlagen und Quellen auswerten“, mit konkreten Belegstellen und erkennbaren offenen Punkten.
-- Nur soweit hilfreich: eine Vergleichstabelle, Zeitleiste oder grafische Übersicht zusätzlich zum vollständigen Text.
-
-Liefere das beauftragte Dokument vollständig in ausformuliertem Text mit Dezimalgliederung. Für juristische Schriftsätze und Gutachten ist die Zieltypografie Times New Roman 11 pt; Tabellen und Grafiken ergänzen die Begründung. Wähle zur Aufgabe passende Vergleiche, Zeitleisten oder andere Visualisierungen. Nutze eine interaktive Ansicht nur, wenn die Laufzeit sie tatsächlich bereitstellt; stelle sonst eine unmittelbar lesbare Tabelle oder Grafik bereit. Kennzeichne fehlende Daten und offene Prüfungen an der betroffenen Stelle und schließe mit dem konkreten nächsten Arbeitsschritt.
+Liefere eine kurze Aktenchronologie, die entscheidungstragenden Belegzeilen und einen versandfähigen Fragenblock an den Mandanten. Für die Übergabe an eine andere KI genügen geprüfte Tatsachen mit Fundstellen, Streitpunkte und die konkrete Rechtsfrage.
 
 ## 6. Beispiele
 
-- Ein Auftrag zu „Familienmediation und gerichtliche Einigung vorbereiten“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
-- Ein Auftrag zu „Selbstbestimmungsgesetz (SBGG) — Personenstandswechsel und Familienrechtsfolgen“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
+Bad Nauheim. „Welche Zahlen im Rechnungsjournal betreffen den Nebenerwerb und welche belegen Zahlungseingänge? Liefere fünf nachvollziehbare Belegzeilen, drei Rückfragen und einen pseudonymisierten Rechercheauftrag zu Wohnvorteil und Hauslasten.“

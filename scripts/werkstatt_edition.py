@@ -5,9 +5,14 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
+from readme_editions_500 import before_platform500
+
 PIN = json.loads((Path(__file__).parent / "data/werkstatt-vorfassungen-20261127.json").read_bytes())
 PROOF = Path(PIN["path"])
 PROOF_SHA256 = PIN["sha256"]
+FAMILY_PIN = json.loads((Path(__file__).parent / "data/familienrecht-kurs-vorfassungen.json").read_bytes())
+FAMILY_PLUGIN = "fachanwalt-familienrecht"
+FAMILY_MEGAPROMPT = f"testakten/megaprompts/{FAMILY_PLUGIN}.md"
 
 
 def digest(content):
@@ -23,19 +28,19 @@ def is_workshop(name):
 
 
 @lru_cache(maxsize=4)
-def _load(path, size, mtime, ctime):
+def _load(path, size, mtime, ctime, expected):
     data = gzip.decompress(path.read_bytes())
-    if digest(data) != PROOF_SHA256:
+    if digest(data) != expected:
         raise ValueError("Prüfbeleg der Werkstatttexte verändert")
     return json.loads(data)
 
 
-def proof(root):
-    path = root / PROOF
+def proof(root, pin=PIN):
+    path = root / pin["path"]
     if not path.exists() and not path.parent.exists():
         return {}
     stat = path.stat()
-    return _load(path, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
+    return _load(path, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns, pin["sha256"])
 
 
 # Die eigenständigen Vergabe-Rollenprompts liegen außerhalb der drei Plugin-Verzeichnisse.
@@ -86,16 +91,29 @@ def edition_links(name, content, *, activating):
     return content
 
 
+def family_source(name):
+    return name.startswith(FAMILY_PLUGIN + "/") or name == FAMILY_MEGAPROMPT
+
+
 def previous(root, name, content, *, plugin=None):
+    content = before_platform500(root, name, content)
+    if family_source(name):
+        record = proof(root, FAMILY_PIN).get("files", {}).get(name)
+        if record is not None:
+            content = restore_reviewed(name, content, record, plugin)
     if not is_reviewed_source(name):
         return content
     row = proof(root).get("files", {}).get(name)
     if row is None:
         return content
-    if plugin is not None and plugin != row["plugin"]:
-        raise ValueError(f"{name}: Werkstatttext gehört zu anderem Plugin")
     if "activated_sha256" in row and digest(content) == row["activated_sha256"]:
         content = edition_links(name, content, activating=False)
+    return restore_reviewed(name, content, row, plugin)
+
+
+def restore_reviewed(name, content, row, plugin):
+    if plugin is not None and plugin != row["plugin"]:
+        raise ValueError(f"{name}: Werkstatttext gehört zu anderem Plugin")
     if digest(content) != row["after_sha256"]:
         raise ValueError(f"{name}: Werkstatttext seit der dokumentierten Prüfung verändert")
     pieces = []
@@ -127,7 +145,18 @@ def preserved_in_release(root, scope, source, expected, plugin):
     return digest(previous(root, name, source.read_bytes(), plugin=plugin)) == expected
 
 
+def validate_family(root):
+    family = proof(root, FAMILY_PIN).get("files", {})
+    for name, row in family.items():
+        if not family_source(name) or row["plugin"] != FAMILY_PLUGIN:
+            raise ValueError(f"{name}: kein zulässiger Nachweis für den Familienrechtskurs")
+        current = before_platform500(root, name, (root / name).read_bytes())
+        restore_reviewed(name, current, row, FAMILY_PLUGIN)
+    return len(family)
+
+
 def validate_all(root):
+    validate_family(root)
     rows = proof(root).get("files", {})
     for name, row in rows.items():
         if not is_reviewed_source(name):
@@ -138,4 +167,4 @@ def validate_all(root):
 
 if __name__ == "__main__":
     root = Path(__file__).resolve().parents[1]
-    print(f"{validate_all(root)} Werkstatt-Vorfassungen geprüft.")
+    print(f"{validate_all(root)} Werkstatt-Vorfassungen und {validate_family(root)} Familienkurs-Fassungen geprüft.")

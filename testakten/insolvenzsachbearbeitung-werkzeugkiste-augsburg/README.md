@@ -64,5 +64,3 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 | `20_Bestands_und_Belegliste.xlsx` | Betriebsbelege und Betragsabgleich | 1 |
 | `21_Telefonnotiz_Ruecksendung.docx` | Telefonat mit Kilian Rupprecht | 1 |
 | `22_Antwort_Lohn_Entwurf.docx` | Entwurf einer Auskunft zu Entgeltunterlagen | 1 |
-
-Komponentenrelease `insolvenzsachbearbeitung-v1.1.0`.

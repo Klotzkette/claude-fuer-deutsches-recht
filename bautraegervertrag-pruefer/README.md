@@ -101,7 +101,7 @@ Die [Rollen- und Quellenregeln](references/rechtsprechung-und-rollen.md) dokumen
 
 ## 5. Vorhandene Einstiege und Fachbestände
 
-Der [Wegweiser zu den Vertragsakten](../bautraegervertragspruefer/README.md) führt zum gemeinsamen Plugin. In der [Fachbibliothek](FACHMODULE.md) stehen beide vollständigen Vertiefungsbestände; ihre Detailanweisungen wurden nicht durch eine bloße Kurzfassung ersetzt.
+Der [Wegweiser zu den Vertragsakten](../bautraegervertragspruefer/README.md) führt zum gemeinsamen Plugin. Die [Fachbibliothek](FACHMODULE.md) enthält die vollständigen Arbeitsanweisungen zur Prüfung und Gestaltung von Bauträgerverträgen.
 
 [Repository-Start](../README.md) · [Plugin-Katalog](../README.md#was-ist-drin) · [Download-Index](../ASSET_INDEX.md) · [Installation](../INSTALLATION_EINFACH.md)
 

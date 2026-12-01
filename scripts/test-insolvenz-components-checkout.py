@@ -21,6 +21,25 @@ spec.loader.exec_module(C)
 
 
 class CheckoutTests(unittest.TestCase):
+    def test_only_the_three_separately_available_archives_leave_the_current_plugin(self):
+        from insolvenzpraxis_paket import PLUGIN, SEPARATE_ARCHIVE
+
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            for name in (PLUGIN, "anderes-plugin"):
+                directory = root / name
+                expected = set()
+                for archive in SEPARATE_ARCHIVE:
+                    case = Path(archive).parent
+                    for member in (Path(archive), case / "weitere.zip", case / "Einstieg" / "Beleg.pdf",
+                                   Path(archive).parts[0] + "/Vorlagen/Tabelle.xlsx"):
+                        path = directory / member
+                        path.parent.mkdir(parents=True, exist_ok=True)
+                        path.write_bytes(b"Quelle")
+                        if name != PLUGIN or str(member) != archive:
+                            expected.add(str(member))
+                self.assertEqual(set(C.Q.source_files(root, directory)), expected)
+
     def test_all_current_plugin_packages_bind_exact_current_bytes(self):
         for component in C.COMPONENTS:
             with self.subTest(component=component), tempfile.TemporaryDirectory() as folder:

@@ -8,6 +8,7 @@ import csv
 import json
 from functools import lru_cache
 import re
+import subprocess
 import sys
 from collections import defaultdict
 from email import policy
@@ -18,6 +19,7 @@ from docx import Document
 from openpyxl import load_workbook
 from pypdf import PdfReader
 
+from familienkurs_akten import ORIGINALKOPIEN
 from testakte_file_filter import META_EXACT_NAMES, include_in_working_dump
 from testakte_disclaimer import NOTICE_DE, NOTICE_EN
 
@@ -75,23 +77,50 @@ EXPORT_TEXT_EXTS = {
 MIN_FORMAL_TEXT = 600
 
 
-@lru_cache(maxsize=1)
+def read_review_registry(root: Path, filename: str) -> dict:
+    """Einzelakten ohne Register behalten sämtliche regulären Prüfmaßstäbe."""
+    path = root / "quality" / filename
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        if (root / ".git").exists():
+            entry = subprocess.run(
+                ["git", "-C", str(root), "ls-files", "-t", "--", f"quality/{filename}"],
+                capture_output=True, check=True, text=True,
+            ).stdout
+            if entry.startswith("S "):  # von Git ausdrücklich aus der Arbeitskopie ausgelassen
+                return {"schema_version": 1, "documents": {}}
+            if entry:
+                raise
+        if (root / ".claude-plugin/marketplace.json").is_file():
+            raise
+        return {"schema_version": 1, "documents": {}}
+
+
 def reviewed_source_documents():
     """Nur einzeln geprüfte unveränderte Quellbelege, keine Ausnahme nach Dateityp."""
-    path = REPO / "quality/seewerk-quellenauszuege.json"
-    if not path.is_file():
-        return {}
-    data = json.loads(path.read_text(encoding="utf-8"))
-    if data.get("schema_version") != 1 or set(data) != {"schema_version", "documents"}:
-        raise ValueError("Ungültiges Register geprüfter Quellbelege")
-    for relative, rule in data["documents"].items():
-        if not relative.startswith("testakten/arbeitsrecht-muster-seewerk-") or ".." in Path(relative).parts \
-                or set(rule) != {"sha256", "min_chars", "allow_without_umlaut", "reason"} \
-                or not re.fullmatch(r"[a-f0-9]{64}", rule["sha256"]) \
-                or type(rule["min_chars"]) is not int or rule["min_chars"] < 50 \
-                or type(rule["allow_without_umlaut"]) is not bool or len(rule["reason"]) < 50:
-            raise ValueError("Unzureichend begrenzte Quellbeleg-Ausnahme")
-    return data["documents"]
+    return source_documents_for_root(REPO)
+
+
+@lru_cache(maxsize=8)
+def source_documents_for_root(root: Path):
+    rules = {}
+    for filename, prefix in (
+        ("seewerk-quellenauszuege.json", "testakten/arbeitsrecht-muster-seewerk-"),
+        ("testakten-einzelbelege.json", "testakten/"),
+    ):
+        data = read_review_registry(root, filename)
+        if data.get("schema_version") != 1 or set(data) != {"schema_version", "documents"}:
+            raise ValueError(f"{filename}: Ungültiges Register geprüfter Quellbelege")
+        for relative, rule in data["documents"].items():
+            if (not relative.startswith(prefix) or ".." in Path(relative).parts or relative in rules
+                or set(rule) != {"sha256", "min_chars", "allow_without_umlaut", "reason"}
+                or not re.fullmatch(r"[a-f0-9]{64}", rule["sha256"])
+                or type(rule["min_chars"]) is not int or rule["min_chars"] < 50
+                or type(rule["allow_without_umlaut"]) is not bool or len(rule["reason"]) < 50):
+                raise ValueError(f"{filename}: Unzureichend begrenzte Quellbeleg-Ausnahme")
+            rules[relative] = rule
+    return rules
 
 
 def reviewed_source_rule(path):
@@ -103,6 +132,39 @@ def reviewed_source_rule(path):
     if rule and hashlib.sha256(path.read_bytes()).hexdigest() != rule["sha256"]:
         return {}
     return rule
+
+
+def reviewed_passages():
+    """Bindet einzeln gelesene Originalwortlaute an den Fundort und die Prüfart."""
+    return passages_for_root(REPO)
+
+
+@lru_cache(maxsize=8)
+def passages_for_root(root: Path):
+    data = read_review_registry(root, "testakten-gepruefte-fundstellen.json")
+    if data.get("schema_version") != 1 or set(data) != {"schema_version", "documents"}:
+        raise ValueError("Ungültiges Register für geprüfte Fundstellen")
+    for name, row in data["documents"].items():
+        if (not name.startswith("testakten/") or ".." in Path(name).parts
+            or set(row) != {"sha256", "reason", "checks"}
+            or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"]) or len(row["reason"]) < 50
+            or not row["checks"] or set(row["checks"]) - {"herkunft", "schreibweise", "normzitat"}
+            or any(not isinstance(phrases, list) or not phrases or len(set(phrases)) != len(phrases)
+                   or any(not isinstance(p, str) or len(p) < 6 for p in phrases)
+                   for phrases in row["checks"].values())):
+            raise ValueError(f"{name}: ungültiger Fundstellenbeleg")
+    return data["documents"]
+
+
+def without_reviewed_passages(path: Path, text: str, check: str) -> str:
+    if not path.is_relative_to(REPO):
+        return text
+    review = reviewed_passages().get(path.relative_to(REPO).as_posix(), {})
+    phrases = review.get("checks", {}).get(check, [])
+    if phrases and hashlib.sha256(path.read_bytes()).hexdigest() == review["sha256"]:
+        for phrase in phrases:
+            text = text.replace(phrase, "", 1)
+    return text
 
 
 def minimum_document_text(path, default=MIN_FORMAL_TEXT):
@@ -190,7 +252,10 @@ REVIEWED_INTERNAL_TEST_CONTEXT = {
     ),
 }
 RESERVED_DOMAIN = re.compile(
-    r"(?<![a-z0-9.-])(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?[.])+example"
+    r"(?<![a-z0-9.-])(?:"
+    r"(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?[.])+example(?:[.]invalid)?"
+    r"|(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?[.])+test[.]invalid"
+    r"|example[.](?:com|net|org))"
     r"(?![a-z0-9-]|[.][a-z0-9-])", re.IGNORECASE,
 )
 REMOVED_AGGREGATES = {
@@ -327,7 +392,7 @@ TRANSLITERATION = re.compile(
 
 
 def prose_without_technical_names(text: str, path: Path) -> str:
-    prose = PROTECTED_PROSE.sub("", text)
+    prose = PROTECTED_PROSE.sub("", without_reviewed_passages(path, text, "schreibweise"))
     return re.sub(re.escape(path.stem), "", prose, flags=re.IGNORECASE)
 
 
@@ -430,6 +495,7 @@ def has_unexplained_synthetic_contact(text: str, path: Path) -> bool:
 
 
 def export_meta_errors(text: str, path: Path) -> list[str]:
+    text = without_reviewed_passages(path, text, "herkunft")
     if path.is_relative_to(TESTAKTEN):
         reviewed = REVIEWED_INTERNAL_TEST_CONTEXT.get(path.relative_to(TESTAKTEN).as_posix())
         if reviewed and hashlib.sha256(path.read_bytes()).hexdigest() == reviewed[0]:
@@ -506,12 +572,29 @@ def eml_quality_errors(path: Path) -> list[str]:
             )
     body = message.get_body(preferencelist=("plain", "html"))
     rendered = body.get_content() if body is not None else str(message)
-    if len(rendered.strip()) < 200:
+    if len(rendered.strip()) < min(200, minimum_document_text(path, 200)):
         errors.append(
             f"{label}: E-Mail-Inhalt ist mit {len(rendered.strip())} Zeichen zu knapp"
         )
     if any(marker in rendered for marker in BROKEN_ENCODING_MARKERS):
         errors.append(f"{label}: E-Mail-Inhalt wird fehlerhaft dekodiert")
+    return errors
+
+
+def duplicate_errors(case: Path, hashes: dict) -> list[str]:
+    """Kurskopien müssen genau ihrer ausgewiesenen Originalquelle entsprechen."""
+    label = case.relative_to(REPO) if case.is_relative_to(REPO) else case
+    copy_to_source = ORIGINALKOPIEN.get(case.name, {})
+    errors = []
+    by_path = {path: digest for digest, paths in hashes.items() for path in paths}
+    for copy, source in copy_to_source.items():
+        if case / source not in by_path or by_path.get(case / copy) != by_path[case / source]:
+            errors.append(f"{label}/{copy}: Kurskopie fehlt oder weicht von {source} ab")
+    for group in hashes.values():
+        originals = [path for path in group if path.relative_to(case).as_posix() not in copy_to_source]
+        if len(originals) > 1:
+            joined = ", ".join(str(path.relative_to(case)) for path in originals)
+            errors.append(f"{label}: identische Dubletten: {joined}")
     return errors
 
 
@@ -578,7 +661,7 @@ def main() -> int:
                     errors.append(
                         f"{path.relative_to(REPO)}: nur {len(text.strip())} Textzeichen"
                     )
-                if "§" in text:
+                if "§" in without_reviewed_passages(path, text, "normzitat"):
                     errors.append(f"{path.relative_to(REPO)}: Paragrafenzeichen vorhanden")
                 if re.search(r"\bParagraph(?:en|e|s)?\b", text, re.IGNORECASE):
                     errors.append(f"{path.relative_to(REPO)}: 'Paragraf' nicht ausgeschrieben")
@@ -597,7 +680,7 @@ def main() -> int:
                         f"{path.relative_to(REPO)}: nur {len(nonempty)} befüllte CSV-Zeilen"
                     )
                 text = "\n".join(" ".join(row) for row in nonempty)
-                if "§" in text:
+                if "§" in without_reviewed_passages(path, text, "normzitat"):
                     errors.append(f"{path.relative_to(REPO)}: Paragrafenzeichen vorhanden")
                 if re.search(r"\bParagraph(?:en|e|s)?\b", text, re.IGNORECASE):
                     errors.append(f"{path.relative_to(REPO)}: 'Paragraf' nicht ausgeschrieben")
@@ -628,7 +711,7 @@ def main() -> int:
                         f"{path.relative_to(REPO)}: nur {filled_rows} befüllte Tabellenzeilen"
                     )
                 text = "\n".join(values)
-                if "§" in text:
+                if "§" in without_reviewed_passages(path, text, "normzitat"):
                     errors.append(f"{path.relative_to(REPO)}: Paragrafenzeichen vorhanden")
                 if re.search(r"\bParagraph(?:en|e|s)?\b", text, re.IGNORECASE):
                     errors.append(f"{path.relative_to(REPO)}: 'Paragraf' nicht ausgeschrieben")
@@ -671,7 +754,7 @@ def main() -> int:
                 )
             if "\ufffd" in text or any(marker in text for marker in ("Ã", "Â", "â€", "ðŸ")):
                 errors.append(f"{path.relative_to(REPO)}: fehlerhafte Zeichenkodierung")
-            if "§" in text:
+            if "§" in without_reviewed_passages(path, text, "normzitat"):
                 errors.append(f"{path.relative_to(REPO)}: Paragrafenzeichen vorhanden")
             if re.search(r"\bParagraph(?:en|e|s)?\b", text, re.IGNORECASE):
                 errors.append(f"{path.relative_to(REPO)}: 'Paragraf' nicht ausgeschrieben")
@@ -679,16 +762,13 @@ def main() -> int:
                 f"{path.relative_to(REPO)}: {error}"
                 for error in language_prose_errors(text, path, language)
             )
-            lowered = text.lower()
+            lowered = without_reviewed_passages(path, text, "herkunft").lower()
             for marker in META_MARKERS:
                 if marker in lowered:
                     errors.append(
                         f"{path.relative_to(REPO)}: verräterischer Metahinweis {marker!r}"
                     )
-        for duplicates in hashes.values():
-            if len(duplicates) > 1:
-                joined = ", ".join(str(path.relative_to(case)) for path in duplicates)
-                errors.append(f"{case.relative_to(REPO)}: identische Dubletten: {joined}")
+        errors.extend(duplicate_errors(case, hashes))
 
     if errors:
         print("Dokumentqualitätsprüfung fehlgeschlagen:")

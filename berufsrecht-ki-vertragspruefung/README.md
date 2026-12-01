@@ -136,7 +136,7 @@ Die Dienstleisterregelungen sind nahezu wortgleich aufgebaut. Das Plugin abstrah
 
 ## Quellenpolitik
 
-Gezielter Normcheck am 16.10.2026: [Paragraf 203 StGB](https://www.gesetze-im-internet.de/stgb/__203.html), Absätze 1, 3, 4 und 6, gelesen. Notare gehören zu Absatz 1 Nummer 3. Absatz 3 begrenzt den zulässigen Geheimniszugang; Absatz 4 regelt Strafbarkeit, keine allgemeine Rechtfertigung durch förmliche Verpflichtung. Die fehlende Verpflichtung allein erfüllt Absatz 4 Satz 2 Nummer 1 nicht: Hinzukommen muss die dort beschriebene unbefugte Offenbarung durch die mitwirkende Person. Absatz 6 nennt Entgelt sowie Bereicherungs- oder Schädigungsabsicht, nicht Gewerbsmäßigkeit. Die übrigen Berufsordnungen und Anbieterbedingungen wurden nicht vollständig neu verifiziert.
+Geheimnisschutz (Quellenstand 16.10.2026): [Paragraf 203 StGB](https://www.gesetze-im-internet.de/stgb/__203.html), Absätze 1, 3, 4 und 6. Notare gehören zu Absatz 1 Nummer 3. Absatz 3 begrenzt den zulässigen Geheimniszugang; Absatz 4 regelt Strafbarkeit, keine allgemeine Rechtfertigung durch förmliche Verpflichtung. Die fehlende Verpflichtung allein erfüllt Absatz 4 Satz 2 Nummer 1 nicht: Hinzukommen muss die dort beschriebene unbefugte Offenbarung durch die mitwirkende Person. Absatz 6 nennt Entgelt sowie Bereicherungs- oder Schädigungsabsicht, nicht Gewerbsmäßigkeit. Berufsordnungen und Anbieterbedingungen sind für das jeweilige Mandat gesondert zu prüfen.
 
 - Gesetze zuerst: § 43e BRAO, § 43a Abs. 2 BRAO, § 2 BORA, § 203 StGB, Parallelnormen der anderen Berufsgeheimnisträger, DSGVO, KI-Verordnung
 - BT-Drs. 18/12940 für die Genese der Dienstleisterregelungen

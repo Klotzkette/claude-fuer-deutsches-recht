@@ -80,7 +80,8 @@ def check():
         (fixture / "testakte/Original.docx").write_bytes((ROOT / "testakten" / builder.SLUGS[0] / "K01_Arbeitsvertrag.docx").read_bytes())
         require(injector.has_plugin_local_testakte(fixture), "Echtes lokales Original wird nicht erkannt")
     quality = builder.module("validate-testakten-dokumentqualitaet")
-    exceptions = quality.reviewed_source_documents()
+    exceptions = {path: rule for path, rule in quality.reviewed_source_documents().items()
+                  if Path(path).parts[:2] in {("testakten", slug) for slug in builder.SLUGS}}
     require(len(exceptions) == 16, "Einzeln begrenzte Quellbeleg-Ausnahmen")
     for relative, rule in exceptions.items():
         path = ROOT / relative

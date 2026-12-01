@@ -77,7 +77,7 @@ Für streitige Lebensunterhaltsnachweise: Familienbedarf, schwankenden Verdienst
 Wenn du das hier öffnest, willst du deinen Fall strukturieren, die einschlägigen Normen prüfen und ein verwertbares Arbeitsprodukt erhalten.
 Plugin Fachanwalt für Migrationsrecht als großer Praxis-Kompass mit Fachworkflows für Aufenthaltstitel, Blaue Karte EU, Fachkräfte, Chancenkarte, Studium/Ausbildung, Familiennachzug, Asyl, Dublin/GEAS, Einbürgerung, Duldung, Abschiebungsabwehr, Ausweisung, Visumverfahren, Staatenlosigkeit, Gebietsstatus, Länderquellen und ein Staaten-/Gebietscheck für nahezu jeden relevanten Herkunfts-, Transit- oder Zielstaat einschließlich Palästina, Nordzypern und Westsahara. Der Einstiegsskill kann auf Wunsch auch spanisch und in einfacher Sprache erklären.
 
-Die 226 Staaten- und Gebietskarten werden über `staaten-und-gebiete-migrationscheck` gezielt erschlossen. Der Navigator öffnet anhand des bisherigen Staatenslugs nur einen kleinen Bibliotheksbereich und darin genau die benötigte Karte. Aktuelle Länder-, Sicherheits-, Botschafts- und Behördenangaben werden weiterhin anhand datierter Primärquellen geprüft; die hinterlegte Karte dient ausschließlich als migrationsrechtliches Prüfraster.
+Die 226 Staaten- und Gebietskarten werden über `staaten-und-gebiete-migrationscheck` gezielt erschlossen. Der Navigator öffnet anhand der Kennung des Staates oder Gebiets nur einen kleinen Bibliotheksbereich und darin genau die benötigte Karte. Aktuelle Länder-, Sicherheits-, Botschafts- und Behördenangaben werden anhand datierter Primärquellen geprüft; die hinterlegte Karte dient ausschließlich als migrationsrechtliches Prüfraster.
 
 ## Installation in der Plugin-Umgebung
 

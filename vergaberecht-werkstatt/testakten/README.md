@@ -19,7 +19,7 @@ Die sieben Verfahrensakten mit insgesamt 115 nummerierten Aktenstücken bilden v
 
 ## Sieben Prüfaufträge für die Vergabestelle
 
-Für jeden der sieben Fälle können Sie eine interne E-Mail mit ihren Originalanhängen als einzelne `.eml`-Datei herunterladen. Öffnen Sie die Nachricht im Mailprogramm oder stellen Sie sie mit den entpackten Anhängen Ihrem Arbeitsbereich bereit. Diese Mails erteilen den Auftrag aus Sicht der Vergabestelle. Für die Bewerber- oder Bieterrolle verwenden Sie die oben genannten eigenen Unterlagen. Die Startmails stehen hier separat zum Download. Die Archiv-ZIPs der Ausgabe 445.33.1 enthalten den damaligen Aktenbestand.
+Für jeden der sieben Fälle können Sie eine interne E-Mail mit ihren Originalanhängen als einzelne `.eml`-Datei herunterladen. Öffnen Sie die Nachricht im Mailprogramm oder stellen Sie sie mit den entpackten Anhängen Ihrem Arbeitsbereich bereit. Diese Mails erteilen den Auftrag aus Sicht der Vergabestelle. Für die Bewerber- oder Bieterrolle verwenden Sie die oben genannten eigenen Unterlagen. Laden Sie die Startmail mit ihren Anhängen über die Tabelle getrennt vom Akten-ZIP herunter.
 
 | Verfahrensakte | Startmail mit Anhängen |
 | --- | --- |

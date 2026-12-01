@@ -109,7 +109,7 @@ def check_sorted_inventories(marketplace: dict) -> list[str]:
         for name, source, description in root_rows:
             if name in by_name:
                 directory = plugin_source(by_name[name])
-                if source != directory.relative_to(REPO).as_posix() or description != catalog_description(by_name[name], directory):
+                if source != directory.relative_to(REPO).as_posix() or description != catalog_description(by_name[name], directory, REPO):
                     errors.append(f"README Plugin-Katalog: Pfad oder Beschreibung für {name} veraltet")
 
     skills = (REPO / "SKILLS.md").read_text(encoding="utf-8")
@@ -199,7 +199,7 @@ def check_subject_index(marketplace: dict) -> list[str]:
         directory = plugin_source(plugin)
         count = sum(1 for _ in (directory / "skills").glob("*/SKILL.md"))
         source = directory.relative_to(REPO).as_posix()
-        expected_rows.append((plugin["name"], source, catalog_description(plugin, directory), plugin["version"], count))
+        expected_rows.append((plugin["name"], source, catalog_description(plugin, directory, path.parent), plugin["version"], count))
     actual_rows = [
         (name, source, description, version, int(count))
         for name, source, description, version, count in re.findall(

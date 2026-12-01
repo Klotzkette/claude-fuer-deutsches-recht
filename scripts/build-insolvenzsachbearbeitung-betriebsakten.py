@@ -157,7 +157,6 @@ Die ZIPs sind flach und enthalten jeweils {len(paths)} Unterlagen sowie README.t
 | --- | --- | ---: |
 {rows}
 
-Komponentenrelease `{TAG}`.
 """
   (directory/'README.md').write_text(readme)
   report={'slug':c['slug'],'documents':len(paths),'pages':len(writer.pages),'formats':dict(counts),'font':font,'originals_unchanged_by_packaging':True,'files':docs}

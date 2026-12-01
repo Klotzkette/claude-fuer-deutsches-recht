@@ -63,9 +63,9 @@ Fristen und Form: Der Antrag der Arbeitnehmerseite muss in Textform gestellt wer
 
 Abgrenzungen: Die Brückenteilzeit nach § 9a TzBfG ist von der unbefristeten Verringerung nach § 8 TzBfG (eigene Vorlage `arbeitsrecht/teilzeitverlangen-tzbfg`), von der Elternteilzeit nach § 15 BEEG und von Pflege- und Familienpflegezeit zu unterscheiden; diese Ansprüche haben eigene Schwellenwerte, Fristen und Rückkehrmechaniken. Der Schwellenwert von in der Regel mehr als 45 Beschäftigten und die Zumutbarkeitsgrenze bei 46 bis 200 Beschäftigten sind vor Unterzeichnung zu dokumentieren. Von § 9a TzBfG darf nicht zuungunsten der Arbeitnehmerseite abgewichen werden (§ 22 Abs. 1 TzBfG); die Vereinbarung kann den gesetzlichen Anspruch daher nur nachzeichnen oder übertreffen.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Brückenteilzeit ist fristen- und betriebsgrößenabhängig. Ablehnungsgründe, Sperrzeiten und Rückkehrzeitpunkt müssen vor Unterzeichnung geprüft werden.
 - Rechtsprechung, Behördenpraxis und Registerdaten werden nicht aus Modellwissen übernommen, sondern vor Mandatsverwendung anhand amtlicher oder primärer Quellen geprüft.

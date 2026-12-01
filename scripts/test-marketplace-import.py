@@ -51,9 +51,16 @@ class CodexManifestAbgleich(unittest.TestCase):
                               capture_output=True, text=True, timeout=15)
 
     def test_werkstatt_mit_vorpruefung_bindet_auch_den_heutigen_text(self):
+        from werkstatt_edition import PROOF
+        self.assert_reviewed_workshop('aktenaufbereiter-strafrecht', PROOF)
+
+    def test_werkstatt_des_familienkurses_bindet_die_kursfassung(self):
+        from werkstatt_edition import FAMILY_PIN, FAMILY_PLUGIN
+        self.assert_reviewed_workshop(FAMILY_PLUGIN, Path(FAMILY_PIN['path']))
+
+    def assert_reviewed_workshop(self, slug, proof):
         import hashlib
-        from werkstatt_edition import PROOF, previous
-        slug = 'aktenaufbereiter-strafrecht'
+        from werkstatt_edition import previous
         for file in self.root.rglob('*'):
             if file.is_file():
                 file.write_text(file.read_text().replace(SLUG, slug))
@@ -64,9 +71,9 @@ class CodexManifestAbgleich(unittest.TestCase):
         content = (ROOT / relative).read_bytes()
         target = self.root / relative
         target.write_bytes(content)
-        archived = self.root / PROOF
+        archived = self.root / proof
         archived.parent.mkdir(parents=True)
-        shutil.copyfile(ROOT / PROOF, archived)
+        shutil.copyfile(ROOT / proof, archived)
         profile = json.loads((ROOT / 'quality/evals' / f'{slug}.json').read_text())
         self.schreiben(self.root / 'quality/evals' / f'{slug}.json', json.dumps(profile))
         result = self.pruefen()

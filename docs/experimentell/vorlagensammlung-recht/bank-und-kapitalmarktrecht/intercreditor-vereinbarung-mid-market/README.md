@@ -62,9 +62,9 @@ Die Vorlage kombiniert drei Rangebenen, die sauber zu trennen sind: den vertragl
 
 Fristkritisch sind die Zahlungssperrfrist (marktüblich bis zu 179 Tage je Sperrfall, begrenzt auf eine Sperre je Zwölfmonatszeitraum bei bloßen Covenant-Verstößen), die gestaffelten Stillhaltefristen vor Durchsetzungsmaßnahmen der Nachranggläubigerin (in der Vorlage 90/120/150 Tage nach Auslösertyp, ab Zugang der Durchsetzungsanzeige), die Turnover-Auskehrfrist (fünf Bankarbeitstage) sowie die insolvenzrechtlichen Anfechtungsfenster von einem Jahr (§ 135 Abs. 1 Nr. 2 InsO) und zehn Jahren (§ 135 Abs. 1 Nr. 1 InsO). Alle Sperr-, Durchsetzungs- und Beanstandungsfristen laufen ab dokumentiertem Zugang; Zugangsnachweise (Empfangsbestätigung, Einschreiben, dokumentierter Serverzugang) sind aufzubewahren. Die Vereinbarung selbst ist formfrei; Textform ist vereinbart. Werden Grundpfandrechte oder GmbH-Geschäftsanteile in den Pool einbezogen, sind Beurkundungs- und Registerformen der Sicherheitendokumente gesondert zu wahren.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Rang, Stillhalten, Gesellschafterdarlehen, Insolvenzanfechtung und Zahlungsverbote sind mandatskritisch und müssen insolvenzrechtlich gegengeprüft werden.
 - Rechtsprechung, Behördenpraxis und Registerdaten werden nicht aus Modellwissen übernommen, sondern vor Mandatsverwendung anhand amtlicher oder primärer Quellen geprüft.

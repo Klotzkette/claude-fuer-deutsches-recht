@@ -1,0 +1,28 @@
+name: C frei, aber wer hat bestellt?
+plugin: bauunternehmer-einkauf
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/projekteinkauf-innenausbau-mailakte_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 01_Vertrag_A225.pdf
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 03_Planstand_A_Uebergabe.docx
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 02_Bestaetigung_Grundauftrag.eml
+  contains: LB-A225 | Bestätigung des Grundauftrags
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Akustikdecke – Start im Foyer West“ die entscheidenden Tatsachen mit Fundstellen
+    belegen und offene Punkte benennen.

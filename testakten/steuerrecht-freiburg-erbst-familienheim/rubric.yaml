@@ -1,0 +1,23 @@
+name: Sieben Monate bis zum Einzug
+plugin: steuerrecht-anwalt-und-berater
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/steuerrecht-freiburg-erbst-familienheim_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 02_Kuendigung.pdf
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 01_Mandatsaufnahme.pdf
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Wann kann ich in das Haus meines Vaters einziehen?“ die entscheidenden Tatsachen
+    mit Fundstellen belegen und offene Punkte benennen.

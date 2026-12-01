@@ -193,10 +193,11 @@ class CompatibilityRelease(unittest.TestCase):
         dist = self.root / "dist"
         dist.mkdir()
         (dist / "marketplace.json").write_bytes(market.read_bytes())
+        R.write_zip(dist / "example.zip", self.files)
         with patch.object(sys, "argv", ["validate", str(dist), str(market)]), \
              patch.object(R.CHECKS, "validate_plugin_version") as pin, \
              patch.object(R.CHECKS, "validate_plugin_zip") as validate, \
-             patch.object(R.CHECKS, "validate_skill_sources"), \
+             patch.object(R.CHECKS.subprocess, "check_output", return_value="a" * 40), \
              patch.object(R.CHECKS, "validate_focus_skill"), contextlib.redirect_stdout(io.StringIO()):
             R.CHECKS.main()
         validate.assert_called_once_with(dist, "example", "1.0.1")

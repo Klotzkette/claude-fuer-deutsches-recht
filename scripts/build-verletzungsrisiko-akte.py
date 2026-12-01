@@ -3,13 +3,13 @@
 import argparse
 import csv
 import importlib.util
-import json
 from pathlib import Path
 import subprocess
 import sys
 
 import yaml
 from pypdf import PdfReader
+from release_routing import case_asset_url
 
 from verletzungsrisiko_akte_daten import SLUG, TITLE, DOCUMENTS, TEXTS, CSV_NAME, CSV_HEADERS, CSV_ROWS, ATTACHMENTS, CORE
 from testakte_disclaimer import NOTICE_MARKDOWN
@@ -24,7 +24,6 @@ def metadata(directory):
     names = sorted([d['file'] for d in DOCUMENTS] + list(TEXTS) + [CSV_NAME])
     titles = {d['file']: d['title'] for d in DOCUMENTS}
     titles.update({'13_Chat_Insassen.txt': 'Zeitnaher Nachrichtenverlauf zwischen den Insassen', '16_Zahlung_Fahrzeug.txt': 'Getrennte Sachschadenzahlung', CSV_NAME: 'Gebuchte Leistungen der Krankenkasse je Person'})
-    version = json.loads((ROOT/'.claude-plugin/marketplace.json').read_text())['version']
     pdf = directory/'gesamt-pdf'/f'{SLUG}_gesamt.pdf'
     extent = f'Das Gesamt-PDF enthält {len(PdfReader(pdf).pages)} Seiten. ' if pdf.exists() else ''
     rows = '\n'.join(f'| [{n}]({n}) | {titles[n]} |' for n in names)
@@ -54,8 +53,8 @@ Die weiteren Belege dienen der anschließenden Bearbeitung und gezielten Rückfr
 | Format | Download |
 | --- | --- |
 | Gesamt-PDF | [Vollständige Lesefassung](gesamt-pdf/{SLUG}_gesamt.pdf) |
-| Gemischte Originaldateien und Gesamt-PDF | [Akten-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/akten-v{version}/testakte-{SLUG}.zip) |
-| Jede Unterlage als eigenes PDF | [Einzel-PDF-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/akten-v{version}/testakte-{SLUG}-einzelpdfs.zip) |
+| Gemischte Originaldateien und Gesamt-PDF | [Akten-ZIP]({case_asset_url(SLUG)}) |
+| Jede Unterlage als eigenes PDF | [Einzel-PDF-ZIP]({case_asset_url(SLUG, "-einzelpdfs")}) |
 
 <!-- END gesamt-pdf-section (autogen) -->
 

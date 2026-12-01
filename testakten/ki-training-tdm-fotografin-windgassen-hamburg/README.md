@@ -1,7 +1,6 @@
 # KI-Training TDM Fotografin Windgassen Hamburg
 
 **Plugin:** `fachanwalt-urheber-medienrecht`
-**Branch:** `feat/v51.0.0-testakten-vollbestand`
 **Aktenordner:** `testakten/ki-training-tdm-fotografin-windgassen-hamburg/`
 
 <!-- BEGIN gesamt-pdf-section (autogen) -->

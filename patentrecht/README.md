@@ -82,7 +82,7 @@ Eine Beispielfrage aus der Werkstatt lautet „Verkauft die Wettbewerberin das G
 | [Gewächshausbeschattung](Patentanmelder/02-gewaechshaus-beschattung/README.md) | Welche Entscheidung fällt am Antrieb, welche außerhalb, und was lässt sich bei unterbrochener Verbindung beobachten? |
 | [Prüfstand für Mehrweg-Fruchtkisten](Patentanmelder/03-fruchtkisten-pruefstand/README.md) | Welche Merkmalskombination trägt die frühere Anmeldung und welchen Zeitrang hat die spätere Ausführung? |
 
-Die [Aktenübersicht](Patentanmelder/README.md) führt zu den Originalen, den Einzel-PDFs und den Gesamt-PDFs. Die bisherigen Mandatsakten der Kanzlei Ravenstein & Moll und die Akte S-14 zum Gebrauchsmuster finden Sie in der [zentralen Aktenauswahl](#zugeordnete-testakten).
+Die [Aktenübersicht](Patentanmelder/README.md) führt zu den Originalen, den Einzel-PDFs und den Gesamt-PDFs. Die Mandatsakten der Kanzlei Ravenstein & Moll und die Akte S-14 zum Gebrauchsmuster finden Sie in der [zentralen Aktenauswahl](#zugeordnete-testakten).
 
 ## Weitere Patentmandate
 

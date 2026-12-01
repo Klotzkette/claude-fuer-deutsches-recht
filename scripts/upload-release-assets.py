@@ -17,6 +17,8 @@ from urllib.parse import urlencode
 
 from release_asset_common import expected_asset_metadata, release_assets
 from release_rate_limits import PacedReleaseClient
+from testakte_disclaimer import NOTICE_MARKDOWN
+from release_routing import companion_stage, companion_tag
 
 
 PRINT_LOCK = threading.Lock()
@@ -88,7 +90,40 @@ def view_release(repo: str, tag: str) -> dict[str, Any] | None:
     return {"id": int(release_id), **data}
 
 
-def ensure_release(repo: str, tag: str) -> dict[str, Any]:
+def platform_notes(repo: str, tag: str, dist: Path) -> str:
+    marketplace = json.loads((dist / "marketplace.json").read_text(encoding="utf-8"))
+    downloads = f"https://github.com/{repo}/releases/download/{tag}"
+    source = f"https://github.com/{repo}/blob/{tag}"
+    products = (
+        ("Alle installierbaren Plugins", "alle-plugins-megazip.zip"),
+        ("Arbeitsakten in Originalformaten", "alle-testakten.zip"),
+        ("Lesefassungen als Einzel-PDFs", "alle-testakten-einzelpdfs.zip"),
+        ("Skills als Markdown", "alle-skills-markdown.zip"),
+        ("Komplettpaket", "alles-komplettpaket.zip"),
+    )
+    links = [f"- [{label}]({downloads}/{name})" for label, name in products if (dist / name).is_file()]
+    part = 1
+    while (group := dist.parent / companion_stage(part)).is_dir():
+        count = sum(1 for path in group.glob("testakte-*.zip") if not path.name.endswith("-einzelpdfs.zip"))
+        url = f"https://github.com/{repo}/releases/tag/{companion_tag(marketplace['version'], part)}"
+        links.append(f"- [Einzelne Testakten herunterladen · Teil {part} ({count})]({url})")
+        part += 1
+    plugin_count = len(marketplace["plugins"])
+    plugin_noun = "Plugin" if plugin_count == 1 else "Plugins"
+    return (
+        f"Der Marketplace enthält {plugin_count} {plugin_noun} für die Arbeit mit deutschem Recht. "
+        "Die Fachpakete verbinden Arbeitsabläufe, Prompts und Referenzen. "
+        "Die Testakten liefern fiktive Mandate mit bearbeitbaren Unterlagen.\n\n"
+        f"[Fachgebiete und einzelne Plugins]({source}/README.md) · "
+        f"[Installationsanleitung]({source}/INSTALLATION_EINFACH.md) · "
+        f"[Downloadverzeichnis]({source}/ASSET_INDEX.md)\n\n"
+        f"## Downloads\n\n{NOTICE_MARKDOWN}\n\n"
+        + "\n".join(links)
+        + f"\n- [SHA-256-Prüfsummen für die Dateien dieses Hauptreleases]({downloads}/checksums-sha256.txt)\n"
+    )
+
+
+def ensure_release(repo: str, tag: str, *, notes: str | None = None) -> dict[str, Any]:
     release = view_release(repo, tag)
     if release is not None:
         return release
@@ -102,8 +137,8 @@ def ensure_release(repo: str, tag: str) -> dict[str, Any]:
             "--repo",
             repo,
             "--title",
-            tag,
-            "--generate-notes",
+            f"Plattformrelease {tag.removeprefix('v')} · Deutsches Recht" if notes else tag,
+            *(["--notes", notes] if notes else ["--generate-notes"]),
             "--draft",
         ]
     )
@@ -251,6 +286,7 @@ def main() -> int:
     parser.add_argument("--attempts", type=int, default=6)
     parser.add_argument("--require-existing", action="store_true")
     parser.add_argument("--protect-published", action="store_true")
+    parser.add_argument("--platform-notes", action="store_true", help="Hauptrelease nach Inhalt und Downloads beschreiben")
     parser.add_argument("--paced-github-token", action="store_true",
                         help="Serielle Uploads, 8s Mutationsabstand und begrenzte RateLimit-/Resetwartezeiten")
     args = parser.parse_args()
@@ -260,12 +296,19 @@ def main() -> int:
         parser.error("--attempts muss zwischen 1 und 10 liegen")
     if args.paced_github_token and args.workers != 1:
         parser.error("--paced-github-token benötigt --workers 1")
-    PACED_CLIENT = PacedReleaseClient() if args.paced_github_token else None
-
+    PACED_CLIENT = None
     try:
         metadata = expected_asset_metadata(args.dist)
+        if args.paced_github_token:
+            # At most 999 assets in the largest stage. Allow normal pacing and
+            # two full primary-budget reset windows within the independent job.
+            PACED_CLIENT = PacedReleaseClient(max_seconds=max(10800, len(metadata) * 8 + 2 * 3900))
         paths = {path.name: path for path in release_assets(args.dist)}
-        release = view_release(args.repo, args.tag) if args.require_existing else ensure_release(args.repo, args.tag)
+        if args.require_existing:
+            release = view_release(args.repo, args.tag)
+        else:
+            notes = platform_notes(args.repo, args.tag, args.dist) if args.platform_notes else None
+            release = ensure_release(args.repo, args.tag, notes=notes)
         if release is None:
             raise RuntimeError(f"Release {args.tag} muss bereits existieren")
         remote = fetch_remote_assets(args.repo, int(release["id"]))

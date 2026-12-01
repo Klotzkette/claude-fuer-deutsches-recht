@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "documents": {
+    "testakten/arbeitsrecht-ceo-fraud-do-regress-freiburg/27_Zahlungsklage_ArbG_Freiburg.pdf": {
+      "sha256": "ce1bbf37ff9ec0f0232ddc87f8f99fb43b3ebd27309325632fce497bd09dbd7f",
+      "reason": "Die Zahlungsklage zitiert die Anspruchsgrundlage, die Beweislast und die Zinsen im Wortlaut der Klägerin. Die Entscheidung über diese Positionen bleibt Gegenstand der Prüfung.",
+      "checks": {
+        "normzitat": [
+          "§§ 280 Abs. 1, 241 Abs. 2 BGB",
+          "§ 619a BGB",
+          "§§ 286, 288 Abs. 1 BGB"
+        ]
+      }
+    },
+    "testakten/arbeitsrecht-ceo-fraud-do-regress-freiburg/29_Klageerwiderung_Falk.docx": {
+      "sha256": "c8a5845c92c3732f0e32b22220696b408d1160bacf48dc630473ccb33acd416f",
+      "reason": "Die Klageerwiderung stellt die Beweislast und den Mitverschuldenseinwand mit den im Schriftsatz angegebenen BGB-Stellen gegenüber.",
+      "checks": {
+        "normzitat": [
+          "§ 619a BGB",
+          "§ 254 BGB"
+        ]
+      }
+    },
+    "testakten/arbeitsrecht-ceo-fraud-do-regress-freiburg/31_Verfuegung_Kammertermin_und_Auflagen.pdf": {
+      "sha256": "5ceb47a9a5ff563687f7be2243f64c1c6705d2544ef78dfcffb4f0e2bbef6a23",
+      "reason": "Die gerichtliche Terminverfügung führt die Norm für die weitere Vorbereitung der streitigen Verhandlung an.",
+      "checks": {
+        "normzitat": [
+          "§\n56 ArbGG"
+        ]
+      }
+    },
+    "testakten/arbeitsrecht-ki-gaestekonto-und-geheimnis/04_Datenregister.xlsx": {
+      "sha256": "42b4076370836065eb419681f555fd20a119f7c84280efedd02281fe6424260b",
+      "reason": "Die Original-Tabellenzeile bezeichnet die Prüfposition mit „Fristbeginn § 626“. Diese Position bleibt im Datenregister und in den dazugehörigen CSV-Rohdaten wortgleich.",
+      "checks": {
+        "normzitat": [
+          "Fristbeginn § 626"
+        ]
+      }
+    },
+    "testakten/arbeitsrecht-ki-gaestekonto-und-geheimnis/04a_Rohdaten.csv": {
+      "sha256": "48a55beed0731f9de7af1a42027e1ca707c87feae5546aafc3d6c276bbd746ea",
+      "reason": "Die Original-Tabellenzeile bezeichnet die Prüfposition mit „Fristbeginn § 626“. Diese Position bleibt im Datenregister und in den dazugehörigen CSV-Rohdaten wortgleich.",
+      "checks": {
+        "normzitat": [
+          "Fristbeginn § 626"
+        ]
+      }
+    },
+    "testakten/arbeitsrecht-ki-kuendigung-und-qualifizierung/02_Sachgrundlage.docx": {
+      "sha256": "b089b2918d8bfcdbbc897a2def04bd3a3f4142274cfc61a1cfbf59b9d3e9051a",
+      "reason": "Testdatenpflege bezeichnet die Tätigkeit einer möglichen Weiterbeschäftigung, deren Verfügbarkeit und Befristung im Kündigungsfall streitig sind.",
+      "checks": {
+        "herkunft": [
+          "in der Testdatenpflege."
+        ]
+      }
+    },
+    "testakten/arbeitsrecht-ki-kuendigung-und-qualifizierung/06_Nachtrag.pdf": {
+      "sha256": "721cd7dc42ee5ae0fbd9db75260f0bb637ff3799d60134f97cabcb496e85f56b",
+      "reason": "Testdatenpflege bezeichnet die Tätigkeit einer möglichen Weiterbeschäftigung, deren Verfügbarkeit und Befristung im Kündigungsfall streitig sind.",
+      "checks": {
+        "herkunft": [
+          "Die Testdatenpflege bleibt bis 30. Juni 2027 befristet besetzt."
+        ]
+      }
+    },
+    "testakten/compliance-hameln-vertraulicher-testtenant/07_Besprechungsvermerk.docx": {
+      "sha256": "5c275aafc2cfc391116d406617fa051e8a84ae274c92e7f2b6ff86a9851c9a1e",
+      "reason": "Der Vermerk fragt nach einer Datenminimierung beim Test im getrennten Mandantenbereich. Testmaterial bezeichnet die zu übertragenden Daten im beschriebenen Vorgang.",
+      "checks": {
+        "herkunft": [
+          "eine praktikable Alternative mit minimiertem Testmaterial"
+        ]
+      }
+    },
+    "testakten/insolvenzanfechtung-veedelwende-direktrueckzahlung-koeln/06_Auszahlung_Darlehen.pdf": {
+      "sha256": "65656bcc0088549dbbde6f4efd636ed3756724782484afeacc9723ee13debb41",
+      "reason": "Der Auszahlungsbeleg weist auf verkürzte Kontonummern hin. Höhe und Zeitpunkt der Darlehensauszahlung bleiben für die Beweiswürdigung verfügbar.",
+      "checks": {
+        "herkunft": [
+          "Kontonummern sind in dieser Testakte verkürzt."
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/01_Verfahrensuebersicht.docx": {
+      "sha256": "4acd1f917f12084be69b34c2ff27b319a7f6f1d1310dc7f7c866f279f4fb5bb1",
+      "reason": "Die Fußzeile von 01_Verfahrensuebersicht.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/02_Eroeffnungsbeschluss.docx": {
+      "sha256": "326bbdf67918825ea21e105edf070372718bdbfb4395048ffc78800d249b3b8a",
+      "reason": "Die Fußzeile von 02_Eroeffnungsbeschluss.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/03_Anlagenverzeichnis.docx": {
+      "sha256": "9a57b3a4685c9d833e73f197eed641358412284e7c3ba76d5b4eafba4965e83e",
+      "reason": "Die Fußzeile von 03_Anlagenverzeichnis.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/04_Zwischenbericht_2019.docx": {
+      "sha256": "37cc9236a28c45711ee7526017ff983813c26b88b43cf5c8eb4d4bf416dc13b9",
+      "reason": "Die Fußzeile von 04_Zwischenbericht_2019.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/05_Zwischenbericht_2021.docx": {
+      "sha256": "e2a092305eadcffadde13004bc2671235890e83c199248b61d188a6754edcbcf",
+      "reason": "Die Fußzeile von 05_Zwischenbericht_2021.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/06_Zwischenbericht_2023.docx": {
+      "sha256": "2fd45e42cb979e021e2010d11ef19eba713c1ee115bdfb12d93b7493fd56814c",
+      "reason": "Die Fußzeile von 06_Zwischenbericht_2023.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/07_Zwischenbericht_2025.docx": {
+      "sha256": "c154579c5a330462c090ede57a1efedb18a40ee5434166eaf12d56f5d6520901",
+      "reason": "Die Fußzeile von 07_Zwischenbericht_2025.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/08_Schlussbericht_Arbeitsentwurf.docx": {
+      "sha256": "3a4e68233e55fb8e2be6c3dc9ee49520eb43758282289d656bf3a1f12fdf6a8e",
+      "reason": "Die Fußzeile von 08_Schlussbericht_Arbeitsentwurf.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/08a_Schlussbericht_Referenzfassung.docx": {
+      "sha256": "7168e3f3c8187ee7bffcf7b5bca0bc5384287e3e5ef2390c711b33ce744b0be0",
+      "reason": "Die Fußzeile von 08a_Schlussbericht_Referenzfassung.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/15_Asset_Deal_Vertrag_Auszug.docx": {
+      "sha256": "b6f9a49c71786645242d339b7dab5ec3bdeba9755c809ea381e4eb63d12b553f",
+      "reason": "Die Fußzeile von 15_Asset_Deal_Vertrag_Auszug.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/16_Anfechtungsvergleich.docx": {
+      "sha256": "4280f22bfb0a2e4dd48ae164a189b1aa673d5374652fef4bc06e382bc1faa7e4",
+      "reason": "Die Fußzeile von 16_Anfechtungsvergleich.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/17_DuO_Organhaftungsvergleich.docx": {
+      "sha256": "21591b17d248a7ff2540d20ccf49db48603f632006fa193ff1fe67f4e46e22bf",
+      "reason": "Die Fußzeile von 17_DuO_Organhaftungsvergleich.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/18_Steuerbescheid_Erstattung.pdf": {
+      "sha256": "36363d1a76085101cc6ca70bac319662f30e9f40892ff2c4db9576aecfad5797",
+      "reason": "Der simulierte Steuerbescheid erläutert, dass keine echte Steuernummer vorliegt und die Wiedergabe keine behördliche Regelung trifft.",
+      "checks": {
+        "herkunft": [
+          "Der Bescheid enthält in dieser Übungsakte keine echte Steuernummer und entfaltet keine\nRechtswirkung."
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/19_Glaeubigerausschuss_Stellungnahme.docx": {
+      "sha256": "fceab4ddabc7ecae6fe9485a9298e82d1aeedcb459cfe2ff914829102adec504",
+      "reason": "Die Fußzeile von 19_Glaeubigerausschuss_Stellungnahme.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/20_Verguetungsantrag_Arbeitsauszug.docx": {
+      "sha256": "b0bfb5464a134a115e99a4c3e4a9a09dfaf9c2afd7749e4e1551c54480fb43e9",
+      "reason": "Die Fußzeile von 20_Verguetungsantrag_Arbeitsauszug.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/21_Antrag_Zustimmung_Schlussverteilung.docx": {
+      "sha256": "44416c255b4864a91f380a522a7a062e4f099d62049017c5af0d5d70a1d60bf7",
+      "reason": "Die Fußzeile von 21_Antrag_Zustimmung_Schlussverteilung.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/23_Vollzugsnachweis_Schlussverteilung_Muster.docx": {
+      "sha256": "19abaa4de254b1df4dfa517ed35f43c59e6ed5343e607a6efc33a935fe65553f",
+      "reason": "Die Fußzeile von 23_Vollzugsnachweis_Schlussverteilung_Muster.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/24_Aufhebungsbeschluss_Muster.pdf": {
+      "sha256": "75c8dda3e75819018ce70f97cc38f53e758b7f5071766fec5f7d9806b2589021",
+      "reason": "Das als Beschlussmuster geführte Dokument grenzt den bislang ausstehenden Aufhebungsbeschluss ausdrücklich von einem tatsächlich ergangenen Beschluss ab.",
+      "checks": {
+        "herkunft": [
+          "darf nicht als in der Testakte bereits eingetretener Verfahrensschritt behandelt werden."
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/25_Nachtragsverteilung_Sachstandsnotiz.docx": {
+      "sha256": "d7489b49afe42027d17ab2cdfa3c9cee755c45edeb29eec2f929c08e410b2dd1",
+      "reason": "Die Fußzeile von 25_Nachtragsverteilung_Sachstandsnotiz.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/26_Neutralvorlage_Zwischenbericht.docx": {
+      "sha256": "bf960da1bb8e3beec9a9bdb7ef5ebeb2b76ea379915f644c0dc017210fa7233a",
+      "reason": "Die Fußzeile von 26_Neutralvorlage_Zwischenbericht.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/27_Neutralvorlage_Schlussbericht.docx": {
+      "sha256": "d5cf2b532185d59a1f753ae5bd0645f12b71dd51a53e8b1e5574ad83d875dd8c",
+      "reason": "Die Fußzeile von 27_Neutralvorlage_Schlussbericht.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/29_Buchhaltungsuebergabe.docx": {
+      "sha256": "f259d4c9ac59b2ba3115865e4584922517b20d892cc49a13d9c2c1b2d6ae81ad",
+      "reason": "Die Fußzeile von 29_Buchhaltungsuebergabe.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg/30_Offene_Punkte_und_Gates.docx": {
+      "sha256": "d007bd5b47c0c24926d454182bffa11bab35e57ec145e7840081ba19fe3eb61b",
+      "reason": "Die Fußzeile von 30_Offene_Punkte_und_Gates.docx kennzeichnet die simulierte Mainbogen-Akte und die Seite. Der Fallgenerator setzt sie ausschließlich in die Fußzeile der Word-Unterlage.",
+      "checks": {
+        "herkunft": [
+          "Testakte insolvenzverwaltung-mainbogen-laborsoftware-wuerzburg | fiktiv | Seite"
+        ]
+      }
+    },
+    "testakten/jva-bw-schutzmassnahmen-finkbeiner/19_Rechnung_Kappel_10_Oktober.pdf": {
+      "sha256": "50ea94bcc999bf7917aa1a538428b5a242fa0d5a78230873e4f57c0d0420763e",
+      "reason": "Die Anwaltsrechnung zur Kostenprüfung dokumentiert das bewusste Fehlen einer verwendbaren Bankverbindung. Sie eignet sich nicht als echter Zahlungsauftrag.",
+      "checks": {
+        "herkunft": [
+          "Auf der Rechnung ist für diese Übungsakte bewusst keine echte Bankverbindung abgebildet."
+        ]
+      }
+    },
+    "testakten/jva-hessen-absonderung-hagedorn/16_Beschluss_24_September.pdf": {
+      "sha256": "6b7b78333d5eb20956a0e513d365c5cb8e27542fdd51967a37b7584c1ab86d74",
+      "reason": "Das Gerichtsdokument nennt ein eigens als Übung gekennzeichnetes Aktenzeichen. Die Kennzeichnung betrifft die Herkunft des nachgestellten Beschlusses.",
+      "checks": {
+        "herkunft": [
+          "Aktenzeichen ausschließlich für\ndie Übungsakte: ÜBUNG 7 StVK 214/26."
+        ]
+      }
+    },
+    "testakten/jva-hessen-absonderung-hagedorn/19_Rechnung_und_Zahlungsnotiz.pdf": {
+      "sha256": "5d996370b83fc9bf5e8ed8205dd16cb49894e00beeb263f466d7377bbed50390",
+      "reason": "Die Zahlungsnotiz grenzt die verfahrensbezogene Kostenprüfung von einer Überweisung auf ein nutzbares Kanzleikonto ab.",
+      "checks": {
+        "herkunft": [
+          "Die Kanzlei verwendet in dieser Übungsakte keine echte Kontoverbindung."
+        ]
+      }
+    },
+    "testakten/neuralis-medtech-erlangen-gestaltungsakte/01_Bescheid_und_erste_Aenderung/B04_Bescheid_Erwerbsstatus.pdf": {
+      "sha256": "366a357f27ecb9bd22eb7a3736de8a35efc8f42909eac46a564c4e4f2d891a5c",
+      "reason": "Die erzeugte Fußzeile jeder Seite verbindet das Fallaktenzeichen und den Dokumenttitel mit dem Fiktionshinweis und der Blattzählung. Der sichtbare Hinweis schützt auch beim Einzelblattausdruck vor Verwechslung mit einer echten DRV-Entscheidung.",
+      "checks": {
+        "herkunft": [
+          "C 25/8146-NM   ·   Bescheid über den Erwerbsstatus\nFiktive Testakte    |    1 / 4",
+          "C 25/8146-NM   ·   Bescheid über den Erwerbsstatus\nFiktive Testakte    |    2 / 4",
+          "C 25/8146-NM   ·   Bescheid über den Erwerbsstatus\nFiktive Testakte    |    3 / 4",
+          "C 25/8146-NM   ·   Bescheid über den Erwerbsstatus\nFiktive Testakte    |    4 / 4"
+        ]
+      }
+    },
+    "testakten/neuralis-medtech-erlangen-gestaltungsakte/03_Sozialgerichtliches_Verfahren/P01_Widerspruchsbescheid.pdf": {
+      "sha256": "67d0210e42a1b2f3eb3cb7aeec959129ef63f453b254b7d84a824f3126fab998",
+      "reason": "Die erzeugte Fußzeile jeder Seite verbindet das Fallaktenzeichen und den Dokumenttitel mit dem Fiktionshinweis und der Blattzählung. Der sichtbare Hinweis schützt auch beim Einzelblattausdruck vor Verwechslung mit einer echten DRV-Entscheidung.",
+      "checks": {
+        "herkunft": [
+          "C 25/8146-NM   ·   Widerspruchsbescheid\nFiktive Testakte    |    1 / 5",
+          "C 25/8146-NM   ·   Widerspruchsbescheid\nFiktive Testakte    |    2 / 5",
+          "C 25/8146-NM   ·   Widerspruchsbescheid\nFiktive Testakte    |    3 / 5",
+          "C 25/8146-NM   ·   Widerspruchsbescheid\nFiktive Testakte    |    4 / 5",
+          "C 25/8146-NM   ·   Verwaltungsakte\nFiktive Testakte    |    5 / 5"
+        ]
+      }
+    },
+    "testakten/sanktionen-eu-faltenfels-mandat/04_Lagerangebot.docx": {
+      "sha256": "f6d8b524f288b3d81b15e06002b4f1e31cd4a6c9c9c3fc4edf3d9dc17931e008",
+      "reason": "Das Lagerangebot zu LH-26106 enthält einen benannten Anbieter, eine konkrete Halle und eine Anlagenkartei für die Hilfslieferung. Der Satz kennzeichnet diese geschäftlichen Angaben im einzeln lesbaren Angebot.",
+      "checks": {
+        "herkunft": [
+          "Alle Beteiligten, die Anlagenkartei und der Vorgang sind erfunden."
+        ]
+      }
+    },
+    "testakten/sanktionen-eu-zwirnmark-beteiligung/01_Listungsbeschluss.docx": {
+      "sha256": "9ac81dca1ca44c0d3e26d1eca07584f2ed646be18ffe8f313c614d009ca2777a",
+      "reason": "Die nachgebildete EU-Eintragung TRAIN-EU-ZW-01 bezeichnet eine Person und ihre angebliche Listung. Der Herkunftssatz ordnet Person, Staat und Entscheidungsangaben der Übung zu. Zusätzlich trägt die erste PDF-Seite den zweisprachigen Hinweis auf den fehlenden Rechtsakt.",
+      "checks": {
+        "herkunft": [
+          "Alle Angaben einschließlich des Fantasiestaats und der angeblichen Entscheidung sind erfunden."
+        ]
+      }
+    },
+    "testakten/sanktionen-eu-zwirnmark-beteiligung/04_Verwaltungsrat_Protokoll.docx": {
+      "sha256": "13f9e266e19544122aa93580a7ce67b9fce1c386297fe4e32fce08bb8a231817",
+      "reason": "Die Sitzungsniederschrift zu KQ-26091 ordnet namentlich bezeichneten Personen einen Sitzungsort und eine Abstimmung zu. Der Satz kennzeichnet die Herkunft dieses als Beweis für Unternehmensentscheidungen verwendeten Auszugs.",
+      "checks": {
+        "herkunft": [
+          "Dieser Sitzungsort und sämtliche Beteiligten sind erfunden."
+        ]
+      }
+    },
+    "testakten/sanktionen-eu-zwirnmark-beteiligung/05_Bank_Zahlungsnachfrage.docx": {
+      "sha256": "f888232962fa12ed1127f985628a444552e2cff8248e5c4553a321e04b67a670",
+      "reason": "Der aufgemachte Bankbrief zu TRAIN-ZAHL-ZW-05 nennt eine Geschäftsbank, Kontoreferenzen und einen Zahlungsweg. Der Herkunftssatz gehört zu dieser konkreten Zahlungsanfrage.",
+      "checks": {
+        "herkunft": [
+          "Die Faltenbogen Geschäftsbank, alle Kontoreferenzen und der Zahlungsweg sind erfunden."
+        ]
+      }
+    },
+    "testakten/sanktionen-eu-zwirnmark-beteiligung/12_Telefon_Versand.txt": {
+      "sha256": "2b6860ae55cd7623484732e4d3127b3f356139ee17fcd17abb505a8ef2f3e3a7",
+      "reason": "Der Versandvermerk gibt Telefonäußerungen von Beteiligten zur Auslieferung im Geschäft KQ-26091 wieder. Sein Herkunftssatz kennzeichnet die Zuschreibung an die Gesprächspartner.",
+      "checks": {
+        "herkunft": [
+          "Alle Personen und Vorgänge sind erfunden."
+        ]
+      }
+    },
+    "testakten/sanktionen-us-klingelgau-eigentum/12_Chat_Disposition.txt": {
+      "sha256": "6670eec7395aaa2a84ace4360c23a052fb3d7e73546ad010bda2dc4929186ef1",
+      "reason": "Der Chatexport ordnet namentlichen Disponenten Aufträge und einen offenen USD-Betrag zu. Der Herkunftssatz kennzeichnet Personen und Aufträge im separat auswertbaren Kommunikationsbeleg.",
+      "checks": {
+        "herkunft": [
+          "Sämtliche Personen und Aufträge sind erfunden."
+        ]
+      }
+    },
+    "testakten/sanktionen-us-sonnenquast-namensgleichheit/02_Spender_Identitaetsangaben.docx": {
+      "sha256": "cbe209f600fdc524e63693dde0ea2128a02127fa0ffca4de4dfcb565d3ccad9c",
+      "reason": "Der Spender teilt zum Vorgang FS-26092 persönliche Identitäts- und Dokumentdaten zur Prüfung der Namensgleichheit mit. Der Satz kennzeichnet diese Identifikatoren im Spenderschreiben.",
+      "checks": {
+        "herkunft": [
+          "Sämtliche Personen, Identitätsangaben und Dokumentkennungen dieser Unterlage sind erfunden."
+        ]
+      }
+    },
+    "testakten/sanktionen-us-sonnenquast-namensgleichheit/04_Bank_Zahlungsstand.docx": {
+      "sha256": "6bd548d08b2b0b54769b0a5d9af26330ddbf4f96d7b3356e33fd6e8e2b9b65e9",
+      "reason": "Die Bankstatusauskunft zum Auftrag TRAIN-OUT-SQ-6000 schildert Konten und die Verarbeitung der Zuwendung. Der Satz kennzeichnet die Herkunft der angegebenen Bank- und Vorgangsdaten.",
+      "checks": {
+        "herkunft": [
+          "Die Bank, alle Konten und die Verarbeitung dieses Vorgangs sind erfunden."
+        ]
+      }
+    },
+    "testakten/sanktionen-us-sonnenquast-namensgleichheit/05_Spendenbuch_Auszug.docx": {
+      "sha256": "b2c56af0ea7d5a312c050a7b0181b9f687ba70b61de401f642f7afa3563215bd",
+      "reason": "Der für den Vorstand aufbereitete Auszug zu FS-26092 ordnet Zahlungen einzelnen Spendern zu. Der Satz kennzeichnet die Herkunft der Stiftungs- und Spenderangaben im exportierten Beleg.",
+      "checks": {
+        "herkunft": [
+          "Die Stiftung und alle Spender sind erfunden."
+        ]
+      }
+    },
+    "testakten/unterhalt-berechnungsakte-vollstaendig-rosenheim/Grundakte/05_Terminblatt_Kinder.docx": {
+      "sha256": "73d4275f378d46cd0602d3c625d1ba4a03de7bff53ac8c97e4b04fa64c36d10c",
+      "reason": "Die Ortsangabe des Familienkalenders gibt die Adresse Innstraße 44 in Versalien wieder. In Großbuchstaben ist die Wiedergabe von ß als SS zulässig.",
+      "checks": {
+        "schreibweise": [
+          "FAMILIENKALENDER  /  INNSTRASSE 44"
+        ]
+      }
+    }
+  }
+}

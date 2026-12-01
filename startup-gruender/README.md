@@ -92,7 +92,7 @@ Von den ersten Gründerangaben zu einer vollständigen Satzung und Gesellschafte
 
 Der Hauptsache-Skill [Gründung begleiten](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=startup-gruender/skills/gruendung-begleiten/SKILL.md) liest vorhandene Unterlagen zuerst, fragt nur nach entscheidenden Lücken und erstellt früh ausformulierte Entwürfe. Offene Beirats- oder Finanzierungsfragen verhindern nicht die bereits mögliche Satzungsarbeit. Antworten und nachgereichte Dokumente werden in derselben Arbeitsfassung weitergeführt.
 
-Für den leichten Einstieg gibt es die [neue Testakte Topf & Tacheles](../testakten/gesellschaftsgruender-topf-tacheles-berlin/README.md): sieben Personen, ein Berliner Pflanzenverleih mit Gießservice und 15 überschaubare Originaldateien. Ein geeigneter Auftrag lautet: „Lesen Sie die Akte Topf & Tacheles. Ergänzen Sie die belegten Personendaten in den beiden Vertragsentwürfen und prüfen Sie die vorgeschlagenen Stimmrechte und Mehrheiten. Stellen Sie nur die entscheidenden Rückfragen und erstellen Sie kurze, abgestimmte Entwürfe auf Deutsch.“
+Für den leichten Einstieg gibt es die [Testakte Topf & Tacheles](../testakten/gesellschaftsgruender-topf-tacheles-berlin/README.md): sieben Personen, ein Berliner Pflanzenverleih mit Gießservice und 15 überschaubare Originaldateien. Ein geeigneter Auftrag lautet: „Lesen Sie die Akte Topf & Tacheles. Ergänzen Sie die belegten Personendaten in den beiden Vertragsentwürfen und prüfen Sie die vorgeschlagenen Stimmrechte und Mehrheiten. Stellen Sie nur die entscheidenden Rückfragen und erstellen Sie kurze, abgestimmte Entwürfe auf Deutsch.“
 
 Die Unterlagen umfassen bei Bedarf die Bestellung der ersten Geschäftsführung, Dienstvertrag und Geschäftsordnung, ein passendes Beiratsmodell, Rechte am Produkt und den Vollzug von Notariat über Konto und Kapital bis zu den notwendigen Anmeldungen. Gesellschaftsgründung und rechtmäßiger Produktbetrieb werden getrennt geprüft.
 
@@ -151,7 +151,7 @@ Ottilie Kühnle, Eberhard Demir, Kunigunde Nguyen, Nepomuk Huber, Wilhelmine Oka
 
 [Zur vollständigen Aktenbeschreibung und den Downloads](../testakten/startup-gruender-schnittflug-berlin/README.md)
 
-Die **133 nativen Arbeitsdateien** umfassen 42 bearbeitbare Word-Dokumente, fünf Excel-Arbeitsmappen mit 16 Blättern, 48 E-Mails, sechs Chat-Exporte, sieben gestaltete Bildschirmabbildungen, 23 Rechnungs-, Korrektur- und Zahlungs-PDFs sowie zwei CSV-Verzeichnisse. 20 Mails enthalten zusammen 31 echte Anhänge. Die Erweiterung erhält alle 68 früheren Originale und ergänzt nachvollziehbare Nachreichungen, Vertragsgegenfassungen, Rechtefragen und Zahlungsabgleiche. Vertragsentwürfe sind Verhandlungsunterlagen der Beteiligten. Die drei Finanzierungsrunden bleiben datierte Rechen- und Verhandlungsoptionen.
+Die **133 nativen Arbeitsdateien** umfassen 42 bearbeitbare Word-Dokumente, fünf Excel-Arbeitsmappen mit 16 Blättern, 48 E-Mails, sechs Chat-Exporte, sieben gestaltete Bildschirmabbildungen, 23 Rechnungs-, Korrektur- und Zahlungs-PDFs sowie zwei CSV-Verzeichnisse. 20 Mails enthalten zusammen 31 echte Anhänge. Anhand der ursprünglichen Geschäftskorrespondenz und der Nachreichungen lassen sich Vertragsgegenfassungen vergleichen, Rechte verhandeln und Zahlungen abgleichen. Vertragsentwürfe sind Verhandlungsunterlagen der Beteiligten. Die drei Finanzierungsrunden bleiben datierte Rechen- und Verhandlungsoptionen.
 
 <!-- decimal-anchor --> <a id="quellen-und-prüfgrenzen"></a>
 

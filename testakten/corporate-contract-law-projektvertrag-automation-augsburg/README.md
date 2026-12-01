@@ -26,11 +26,11 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 
 ## 1 Vorgang
 
-Wertau Lebensmittel GmbH und Helix Prozessautomation GmbH verhandeln über die Integration der Linie 3 zum angebotenen Preis von 675.000 EUR netto. Vorplanung, Leistungsumfang, Anschlussdaten und Vertragsfassungen liegen getrennt vor. Bearbeitungsstand: 22. September 2026. Zugeordnetes Plugin: `corporate-contract-law`. Veröffentlichung mit Version 445.1.0.
+Wertau Lebensmittel GmbH und Helix Prozessautomation GmbH verhandeln über die Integration der Linie 3 zum angebotenen Preis von 675.000 EUR netto. Vorplanung, Leistungsumfang, Anschlussdaten und Vertragsfassungen liegen getrennt vor. Bearbeitungsstand: 22. September 2026. Zugeordnetes Plugin: `corporate-contract-law`.
 
 ## 2 Downloads
 
-Die drei Downloadfassungen werden im zentralen Release erstellt. Das Originalformat-Archiv enthält die nativen Quellen; das Einzel-PDF-Archiv enthält jede Unterlage separat. Die Links auf Release-Archive sind erst nach Veröffentlichung dieser Akte verfügbar.
+Das Akten-ZIP enthält die bearbeitbaren Quelldateien. Für die Durchsicht stehen ein Gesamt-PDF und ein ZIP mit den einzelnen PDF-Dokumenten bereit.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

@@ -40,6 +40,20 @@ PLUGIN_NAMES = {
     plugin["name"]
     for plugin in json.loads(MARKETPLACE.read_text(encoding="utf-8"))["plugins"]
 }
+# Some preserved rubrics still refer to the plugin that owned this case at intake.
+CONSOLIDATED_CASES = {
+    (slug, record["legacy"]): record["canonical"]
+    for record in json.loads(
+        (REPO / "scripts/plugin-consolidations.json").read_text(encoding="utf-8")
+    )["consolidations"]
+    for slug in record["case_entries"]
+}
+IP_CASE_DOCUMENTS = {
+    slug: [document["path"] for document in case["documents"]]
+    for slug, case in json.loads(
+        (REPO / "quality/legal/urheberrecht-ip-insolvenz-artifact-manifest.json").read_text(encoding="utf-8")
+    )["cases"].items()
+}
 RUBRIC_EXEMPT_SLUGS = {"formatvorlagen-paradebeispiele", "megaprompts"}
 SUPPORTED_CHECK_TYPES = {
     "file_exists",
@@ -337,6 +351,48 @@ def rubric_schema_checks(rubric: dict) -> list[CheckResult]:
     return problems
 
 
+def normalized_rubric(slug: str, rubric: dict) -> dict:
+    """Liest erhaltene Aktenrubriken neben dem aktuellen Checkformat."""
+    rubric = dict(rubric)
+    plugin = rubric.get("plugin")
+    if isinstance(plugin, str):
+        rubric["plugin"] = CONSOLIDATED_CASES.get((slug, plugin), plugin)
+
+    # IP-Insolvenzakten dokumentieren ihre fachlichen Kriterien als Klartext.
+    if (slug not in IP_CASE_DOCUMENTS or "checks" in rubric
+            or rubric.get("schema_version") != 1 or rubric.get("id") != slug):
+        return rubric
+    artifacts = rubric.get("artifacts")
+    criteria = rubric.get("criteria")
+    exclusions = rubric.get("must_not_contain")
+    if not (
+        isinstance(artifacts, dict)
+        and isinstance(artifacts.get("combined_pdf"), str)
+        and isinstance(criteria, list) and criteria
+        and isinstance(exclusions, list) and exclusions
+        and all(isinstance(item, str) and item.strip() for item in [*criteria, *exclusions])
+    ):
+        return rubric
+    rubric["name"] = rubric.get("title")
+    rubric["checks"] = [
+        {"id": "lesefassung", "check_type": "file_exists",
+         "path": artifacts["combined_pdf"], "description": "Die vollständige Lesefassung ist vorhanden."},
+        *[
+            {"id": f"original-{index}", "check_type": "file_exists", "path": path,
+             "description": "Die im IP-Fallregister bezeichnete Originalunterlage liegt vor."}
+            for index, path in enumerate(IP_CASE_DOCUMENTS[slug], start=1)
+        ],
+        *[
+            {"id": f"fachkriterium-{index}", "check_type": "human_review", "description": criterion}
+            for index, criterion in enumerate(criteria, start=1)
+        ],
+        {"id": "offene-bearbeitung", "check_type": "human_review",
+         "description": "Die Arbeitsunterlagen auf vorweggenommene Ergebnisse prüfen.",
+         "note": ", ".join(exclusions)},
+    ]
+    return rubric
+
+
 def evaluate_akte(slug: str) -> AktenResult:
     akte_dir = TESTAKTEN / slug
     result = AktenResult(slug=slug, has_rubric=False)
@@ -356,6 +412,7 @@ def evaluate_akte(slug: str) -> AktenResult:
             )
         )
         return result
+    rubric = normalized_rubric(slug, rubric)
     result.checks.extend(rubric_schema_checks(rubric))
     checks = rubric.get("checks", [])
     if not isinstance(checks, list) or not checks:

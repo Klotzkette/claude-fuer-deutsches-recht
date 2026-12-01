@@ -198,6 +198,29 @@ def draw_brand(canvas, sender, x, y, scale=1.0, label=None):
     canvas.restoreState()
 
 
+def brand_logo_png(sender):
+    """Gibt die Wortbildmarke als zugeschnittene PNG für Office-Dokumente zurück."""
+    from io import BytesIO
+
+    import pypdfium2
+    from PIL import ImageOps
+    from reportlab.pdfgen.canvas import Canvas
+
+    pdf = BytesIO()
+    canvas = Canvas(pdf, pagesize=(248, 48), invariant=1)
+    draw_brand(canvas, sender, 4, 3)
+    canvas.save()
+    with pypdfium2.PdfDocument(pdf.getvalue()) as source:
+        image = source[0].render(scale=4).to_pil().convert("RGB")
+    bounds = ImageOps.invert(image.convert("L")).getbbox()
+    if not bounds:
+        raise ValueError(f"Wortbildmarke fehlt: {sender}")
+    output = BytesIO()
+    image.crop(bounds).save(output, format="PNG")
+    output.seek(0)
+    return output
+
+
 def _write(canvas, x, y, text, font, size, color):
     _ink(canvas, color)
     canvas.setFont(font, size)
@@ -224,83 +247,95 @@ def _fold_marks(canvas, height):
         _rule(canvas, 16, 16 + length, height - from_top, "#A7AEAD", 0.5)
 
 
-def draw_letterhead(canvas, *, sender, page_number, page_count, page_size, document_kind, header_lines,
-                    address_window=False):
-    """Setzt Register, Korrespondenz, Kanzleibogen oder internen Formularbogen."""
-    width, height = page_size
-    left, right = 77, width - 77
-    lines = tuple(header_lines)
-    canvas.saveState()
-    if page_number > 1:
-        name, ink, accent = BRANDS[sender]
-        draw_signet(canvas, sender, left - 1, height - 51, 0.47)
-        _write(canvas, left + 27, height - 42, name, "Helvetica", 9, ink)
-        _rule(canvas, left, right, height - 58, PALE)
-        _rule(canvas, right - 44, right, height - 58, accent, 1.4)
-    elif document_kind == "email":
-        y = height - 72
-        _block(canvas, left, y - 13, right - left, 46, "#F0F3F5")
-        _block(canvas, left, y - 13, 3, 46, "#587486")
-        canvas.setLineWidth(0.9)
-        canvas.setStrokeColor(colors.HexColor("#465C6B"))
-        canvas.roundRect(left + 13, y + 3, 19, 13, 1.2)
-        fold = canvas.beginPath()
-        fold.moveTo(left + 13, y + 16)
-        fold.lineTo(left + 22.5, y + 8.5)
-        fold.lineTo(left + 32, y + 16)
-        canvas.drawPath(fold)
-        _write(canvas, left + 45, y + 2, lines[0], "Helvetica-Bold", 15, DARK)
-    elif document_kind == "register":
-        _block(canvas, 42, height - 108, width - 84, 68, "#F0F3F4")
-        _block(canvas, 42, height - 108, 4, 68, "#375361")
-        _write(canvas, 59, height - 69, lines[0], "Times-Bold", 18, DARK)
-        _write(canvas, 59, height - 90, lines[1], "Helvetica", 9.3, GREY)
-    else:
-        _, ink, accent = BRANDS[sender]
-        if document_kind == "intern":
-            # Der schmale Ablagekopf lässt die fallbezogenen Felder des Vermerks dominieren.
-            tint = "#EAF0F2" if sender == "inkasso" else "#F4EFEC"
-            _block(canvas, left - 10, height - 92, right - left + 20, 52, tint)
-            _block(canvas, left - 10, height - 92, 3, 52, accent)
-            draw_brand(canvas, sender, left + 2, height - 83, 0.88, lines[0])
-        elif sender == "modefuchs":
-            # Briefpapier des Modehauses mit der Nahtlinie der Wortbildmarke.
-            _block(canvas, 0, height - 98, width, 98, "#F8F2E9")
-            _rule(canvas, 0, width, height - 98, "#D3AB92", 0.55)
-            canvas.saveState()
-            canvas.setDash(3, 3)
-            _rule(canvas, 0, width, height - 94, "#DFC8B7", 0.45)
-            canvas.restoreState()
-            draw_brand(canvas, sender, left - 5, height - 80, 1.29, lines[0])
-        elif sender == "inkasso":
-            _block(canvas, left, height - 84, 4, 45, accent)
-            draw_brand(canvas, sender, left + 12, height - 84, 1.05, lines[0])
-            _rule(canvas, left, right, height - 96, "#C5D4D8")
-        elif sender == "kanzlei":
-            # Klassischer zweifarbig gesetzter Kanzleibogen.
-            draw_brand(canvas, sender, left - 2, height - 85, 1.11, lines[0])
-            _rule(canvas, left, right, height - 96, accent, 0.9)
-            _rule(canvas, left, right, height - 99, "#BEB0A8", 0.35)
-        else:
-            _block(canvas, left, height - 89, right - left, 51, "#EAF2ED")
-            _block(canvas, left, height - 89, right - left, 2.3, accent)
-            draw_brand(canvas, sender, left + 10, height - 83, 0.96, lines[0])
+# Die Zuordnung folgt der Urheberschaft des einzelnen Aktenstücks. Der Aktenname
+# und die im Rumpf zuerst genannte Partei sind keine Absenderangaben.
+STATIONERY = {
+    "01": ("modefuchs", "Kundenservice"), "02": ("modefuchs", "Versand"),
+    "03": ("modefuchs", "Versand"), "04": ("modefuchs", "Rechnungswesen"),
+    "05": ("modefuchs", "Rechnungswesen"), "06": ("modefuchs", "Forderungsmanagement"),
+    "07": ("modefuchs", "Mahnwesen"), "08": ("modefuchs", "Forderungsmanagement"),
+    "10": ("inkasso", "Forderungseinzug"), "11": ("inkasso", "Rechtsabteilung"),
+    "12": ("inkasso", "Gebührenrechnung"), "13": ("inkasso", "Interne Aktenführung"),
+    "14": ("inkasso", "Interne Aktenführung"), "15": ("inkasso", "Zahlungsverkehr"),
+    "16": ("kanzlei", "Interner Vermerk"), "17": ("kanzlei", "Mandatsaufnahme"),
+    "19": ("bank", "Kontoführung"), "20": ("kanzlei", "Vertretung von Herrn von Altenhausen"),
+    "21": ("inkasso", "Antragstellerin"), "22": ("kanzlei", "Vertretung des Antragsgegners"),
+    "23": ("inkasso", "Klägerin"), "24": ("kanzlei", "Vertretung des Beklagten"),
+    "27": ("modefuchs", "Rechnungswesen"),
+}
+# Register, Urkunde und E-Mail-Ausdrucke haben kein Firmenbriefpapier.
+SPECIAL = {
+    "00": ("Aktenverzeichnis", "Inkasso- und Zahlungsklageakte"),
+    "09": ("Abtretungserklärung", "Zedentin: ModeFuchs GmbH   ·   Zessionarin: InkassoZentrale GmbH"),
+    "18": ("Gottlieb von Altenhausen", "E-Mail-Ausdruck"),
+    "25": ("ModeFuchs GmbH · Rechnungswesen", "E-Mail-Ausdruck"),
+    "26": ("ModeFuchs GmbH · Forderungsmanagement", "E-Mail-Ausdruck"),
+}
+CONTACTS = {
+    "modefuchs": (
+        "Kaiserplatz 12 · 10002 Musterstadt · HRB 012345 · AG Musterstadt",
+        "Geschäftsführer: Friedrich-Heinrich von Streithofen",
+        "Bank: Musterbank AG · IBAN: DE12 3456 7890 1234 5678 90 · BIC: MUSWDEFF",
+        "Tel.: 030 1234567 · E-Mail: service@modefuchs.de · www.modefuchs.de",
+    ),
+    "inkasso": (
+        "Friedrich-Krause-Ufer 42 · 13353 Berlin · HRB 227771 B · AG Charlottenburg",
+        "Geschäftsführer: Dr. Marvin Rüter, Constanze Lehnhardt",
+        "Bank: Musterbank Nord AG · IBAN: DE55 2222 5555 0000 9988 12 · BIC: MNORDEHH",
+        "Tel.: 030 88 71 22 990 · Fax: 030 88 71 22 991 · kontakt@inkassozentrale-gmbh.de",
+    ),
+    "kanzlei": (
+        "Maximilianstraße 28 · 90402 Nürnberg",
+        "Rechtsanwälte · Zivilrecht",
+        "Tel.: 0911 2244 680 · Fax: 0911 2244 681 · kanzlei@brezelmann-collegen.de",
+        "Steuernr.: 241/127/55678 · USt-IdNr.: DE298877112",
+    ),
+    "bank": ("Filiale Nürnberg-Mitte · Hauptmarkt 15 · 90403 Nürnberg",),
+}
 
-        header_count = 3 if sender == "kanzlei" else 2
-        # Die unveränderte Adress-/Registerzeile sitzt beim Geschäftsbrief direkt
-        # über dem Empfängerfenster. Sie ist zugleich die Rücksendeangabe.
-        for index, line in enumerate(lines[1:header_count], start=1):
-            if address_window and index == header_count - 1:
-                size = 7.6
-                _write(canvas, left, height - 146, line, "Helvetica", size, ink)
-                _rule(canvas, left, left + canvas.stringWidth(line, "Helvetica", size), height - 150, PALE)
-            else:
-                _write(canvas, left, height - 114 - 12 * (index - 1), line, "Helvetica", 8.6, ink)
-        if document_kind in ("brief", "prozess"):
-            _fold_marks(canvas, height)
-        _footer(canvas, lines[header_count:], left, right, accent, "#CDD2D0")
-    if page_count > 1:
-        canvas.setFont("Helvetica", 7.5)
-        _ink(canvas, GREY)
-        canvas.drawRightString(right, 24, f"Seite {page_number} von {page_count}")
+
+def draw_letterhead(canvas, number, page_size):
+    width, height = page_size
+    left, right = 54, width - 54
+    first = canvas.getPageNumber() == 1
+    canvas.saveState()
+    if number in SPECIAL:
+        title, subtitle = SPECIAL[number]
+        top = height - (50 if first else 36)
+        if first:
+            _block(canvas, left - 8, top - 28, right - left + 16, 55, "#F0F3F4")
+            _block(canvas, left - 8, top - 28, 3, 55, "#456370")
+        _write(canvas, left + 4, top + 3, title, "Times-Bold", 18 if first else 12, DARK)
+        _write(canvas, left + 4, (height - 94) if number == "09" and first else top - 14, subtitle, "Helvetica", 9, GREY)
+        if number == "09" and first:
+            _footer(canvas, CONTACTS["modefuchs"][:2], left, right, "#456370", PALE)
+    else:
+        sender, role = STATIONERY[number]
+        name, ink, accent = BRANDS[sender]
+        contact = CONTACTS[sender]
+        if first:
+            if sender == "modefuchs":
+                _block(canvas, 0, height - 85, width, 85, "#F8F2E9")
+            elif sender == "bank":
+                _block(canvas, left - 8, height - 85, right - left + 16, 56, "#EAF2ED")
+            elif sender == "inkasso":
+                _block(canvas, left - 9, height - 78, 3, 45, accent)
+            draw_brand(canvas, sender, left, height - 78, 1.05)
+            canvas.setFillColor(colors.HexColor(ink))
+            canvas.setFont("Helvetica", 9)
+            canvas.drawRightString(right, height - 61, role)
+            _rule(canvas, left, right, height - 86, accent, 0.8)
+            _write(canvas, left, height - 101, contact[0], "Helvetica", 8.5, ink)
+            _footer(canvas, contact[1:], left, right, accent, PALE)
+            if sender != "bank" and number not in {"12", "13", "14", "15", "16", "17"}:
+                _fold_marks(canvas, height)
+        else:
+            draw_signet(canvas, sender, left, height - 50, 0.53)
+            _write(canvas, left + 31, height - 39, name, "Helvetica-Bold", 11, ink)
+            canvas.setFont("Helvetica", 9)
+            canvas.drawRightString(right, height - 39, role)
+            _rule(canvas, left, right, height - 60, accent)
+    canvas.setFillColor(colors.HexColor(GREY))
+    canvas.setFont("Helvetica", 8)
+    canvas.drawRightString(right, 32, f"Seite {canvas.getPageNumber()}")
     canvas.restoreState()

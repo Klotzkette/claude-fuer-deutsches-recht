@@ -19,14 +19,13 @@ from pathlib import Path
 from urllib.parse import unquote
 import re
 import shutil
-import stat
 import subprocess
 import tempfile
 import zipfile
 
 from package_edition import EDITION, edition_routes, planned_links
 from package_readme import render_readme
-from prompt_profiles import PROMPT_SUFFIXES
+from plugin_package import source_files, write_zip, verify_zip
 from release_asset_common import expected_asset_metadata, read_checksums, sha256_file, write_checksums
 from release_routing import PAKETPFLEGE_TAG, RELEASE_BASE, check_asset_limit, scoped_asset_url, validate_plugin_version
 from release_rate_limits import require_download_budget
@@ -36,8 +35,6 @@ from skill_limits import MAX_ACTIVE_SKILLS_PER_PLUGIN
 ROOT = Path(__file__).resolve().parents[1]
 SCOPE = ROOT / "scripts/data/skill-quality-release-scope.json"
 MANIFESTS = (".claude-plugin/plugin.json", ".codex-plugin/plugin.json", "plugin.json")
-SKIP_PARTS = {".git", ".venv", "node_modules", "__pycache__", "testakte", "testakten"}
-STAMP = (2026, 11, 14, 0, 0, 0)
 SLUG = re.compile(r"[a-z0-9-]{1,64}\Z")
 SKILL = re.compile(r"skills/[^/]+/SKILL\.md\Z")
 LINK = re.compile(r"\]\(([^)\s]+)\)")
@@ -55,13 +52,6 @@ def load_module(filename: str):
 
 
 CHECKS = load_module("validate-release-zips.py")
-
-
-def package_path(name: str) -> bool:
-    path = Path(name)
-    return (not SKIP_PARTS.intersection(path.parts) and name != "CLAUDE.md"
-            and path.name != ".DS_Store" and path.suffix != ".pyc"
-            and not path.name.endswith(PROMPT_SUFFIXES))
 
 
 def inventory(root: Path, names: list[str]) -> dict:
@@ -285,22 +275,6 @@ def verify_handbooks(scope: dict, root: Path, asset_directory: Path | None = Non
                            "evidence_sha256": hashlib.sha256(evidence_bytes).hexdigest()} for row in extras}
 
 
-def source_files(root: Path, directory: Path) -> dict[str, Path]:
-    files = {}
-    for path in sorted(directory.rglob("*")):
-        name = path.relative_to(directory).as_posix()
-        if not package_path(name):
-            continue
-        if path.is_symlink():
-            raise ValueError(f"Symlink wird nicht paketiert: {path}")
-        if path.is_file():
-            files[name] = path
-    for name in ("LICENSE", "LICENSE-APACHE", "LICENSE-MIT", "NOTICE"):
-        if name not in files and (root / name).is_file() and not (root / name).is_symlink():
-            files[name] = root / name
-    return files
-
-
 def check_manifests(files: dict[str, Path], name: str, version: str) -> list[str]:
     if ".claude-plugin/plugin.json" not in files:
         raise ValueError(f"{name}: natives Manifest fehlt")
@@ -395,36 +369,6 @@ def package_contents(root, directory, files, entry, plugin, scope, commit, route
             raise ValueError(f"{entry['name']}/{name}: Manifest stimmt nicht mit dem Vorgängernachweis überein")
         rendered[name] = versioned_manifest(manifest, scope["version"])
     return manifests, rendered
-
-
-def write_zip(target: Path, files: dict[str, Path], prefix: str = "", *, readme: bytes | None = None, documents=None) -> None:
-    rendered = dict(documents or {})
-    if readme is not None:
-        rendered["README.md"] = readme
-    with zipfile.ZipFile(target, "x", compression=zipfile.ZIP_DEFLATED) as archive:
-        for name, path in sorted(files.items()):
-            item = zipfile.ZipInfo(prefix + name, STAMP)
-            item.compress_type = zipfile.ZIP_DEFLATED
-            item.external_attr = (stat.S_IFREG | stat.S_IMODE(path.stat().st_mode)) << 16
-            archive.writestr(item, rendered[name] if name in rendered else path.read_bytes())
-
-
-def verify_zip(target: Path, files: dict[str, Path], prefix: str = "", *, readme: bytes | None = None, documents=None) -> dict[str, str]:
-    rendered = dict(documents or {})
-    if readme is not None:
-        rendered["README.md"] = readme
-    with zipfile.ZipFile(target) as archive:
-        expected = {prefix + name: path for name, path in files.items()}
-        names = archive.namelist()
-        if len(names) != len(set(names)) or set(names) != set(expected):
-            raise ValueError(f"{target.name}: Dateiliste weicht vom Quellstand ab")
-        hashes = {}
-        for name, path in sorted(expected.items()):
-            data = archive.read(name)
-            if data != (rendered[name[len(prefix):]] if name[len(prefix):] in rendered else path.read_bytes()):
-                raise ValueError(f"{target.name}/{name}: Inhalt weicht vom Quellstand ab")
-            hashes[name] = hashlib.sha256(data).hexdigest()
-        return hashes
 
 
 def checkout_state(root: Path, expected_commit: str | None = None) -> dict:

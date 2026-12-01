@@ -1,0 +1,32 @@
+name: Copilot im Maschinenbau – Pilotvereinbarung bei der Antriebswerk Fuldaaue GmbH, Kassel
+plugin: betriebsvereinbarungen
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/betriebsvereinbarung-copilot-maschinenbau-kassel_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: Grundakte/01_auftrag-geschaeftsfuehrung.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: Grundakte/04_funktionsstand.xlsx
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-3
+  check_type: file_exists
+  path: Grundakte/06_auskunftsersuchen-betriebsrat.docx
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: Grundakte/01_auftrag-geschaeftsfuehrung.eml
+  contains: Pilotauftrag für die Instandhaltungs- und Angebotsbüros
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Befugnisse im Copilot-Pilotbetrieb und Auskunftsersuchen des Betriebsrats“ die entscheidenden
+    Tatsachen mit Fundstellen belegen und offene Punkte benennen.

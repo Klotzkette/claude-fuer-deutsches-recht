@@ -37,9 +37,9 @@ Abgrenzungen: Das Versammlungsprotokoll (Variante A) dokumentiert Beschlüsse, e
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - (Hinweis: Die förmliche Feststellung durch den Versammlungsleiter gibt dem Beschluss vorläufige Verbindlichkeit; ein überstimmter Gesellschafter muss dann binnen der Anfechtungsfrist — Leitbild: Monatsfrist des § 246 Abs. 1 Aktiengesetz (AktG) — Anfechtungsklage erheben.)
 

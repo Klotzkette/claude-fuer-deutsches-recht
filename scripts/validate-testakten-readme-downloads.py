@@ -88,8 +88,8 @@ def read_text(path: Path) -> str:
     return fs_path(path).read_text(encoding="utf-8", errors="replace")
 
 
-def release_url(slug: str, suffix: str = "") -> str:
-    return case_asset_url(slug, suffix, root=ROOT)
+def release_url(slug: str, suffix: str = "", *, directory: Path | None = None) -> str:
+    return case_asset_url(slug, suffix, root=ROOT, from_directory=directory)
 
 
 def validate_release_routes(label: str, text: str, errors: list[str]) -> None:
@@ -134,8 +134,8 @@ def validate_html_release_routes(root: Path, errors: list[str]) -> int:
 def expected_targets(slug: str) -> tuple[str, str, str]:
     return (
         f"gesamt-pdf/{slug}_gesamt.pdf",
-        release_url(slug),
-        release_url(slug, "-einzelpdfs"),
+        release_url(slug, directory=TESTAKTEN / slug),
+        release_url(slug, "-einzelpdfs", directory=TESTAKTEN / slug),
     )
 
 
@@ -250,8 +250,8 @@ def validate_overview(slug: str, overview: str, errors: list[str]) -> int:
     hits = 0
     overview_targets = (
         f"./{slug}/gesamt-pdf/{slug}_gesamt.pdf",
-        release_url(slug),
-        release_url(slug, "-einzelpdfs"),
+        release_url(slug, directory=TESTAKTEN),
+        release_url(slug, "-einzelpdfs", directory=TESTAKTEN),
     )
     for target in overview_targets:
         if target not in overview:

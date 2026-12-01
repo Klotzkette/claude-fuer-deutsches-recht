@@ -17,12 +17,19 @@ if __name__ == "__main__":
 import html
 import json
 from pathlib import Path
-from release_routing import RELEASE_BASE, case_asset_url, companion_case_groups, companion_cases, companion_tag, plugin_asset_url
-
-from prompt_profiles import enabled, formats
 from urllib.parse import quote
 
+from prompt_profiles import enabled, formats
 from readme_display import display_plugin_description
+from release_routing import (
+    RELEASE_BASE,
+    case_asset_url,
+    companion_case_groups,
+    companion_cases,
+    companion_tag,
+    platform_plugin_asset_url,
+    primary_tag,
+)
 from testakte_download_notices import ensure_download_notices
 
 REPO = Path(__file__).resolve().parent.parent
@@ -77,8 +84,8 @@ def companion_section(version: str) -> list[str]:
     for slug in slugs:
         lines.append(
             f"| [{slug}](testakten/{slug}/README.md) | "
-            f"[Akten-ZIP]({case_asset_url(slug, version=version)}) | "
-            f"[Einzel-PDF-ZIP]({case_asset_url(slug, '-einzelpdfs', version=version)}) |"
+            f"[Akten-ZIP]({case_asset_url(slug, version=version, from_directory=REPO)}) | "
+            f"[Einzel-PDF-ZIP]({case_asset_url(slug, '-einzelpdfs', version=version, from_directory=REPO)}) |"
         )
     lines.extend([
         "",
@@ -92,6 +99,7 @@ def companion_section(version: str) -> list[str]:
 def main() -> int:
     marketplace = json.loads((REPO / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))
     version = f"v{marketplace['version']}"
+    platform_tag = primary_tag(marketplace["version"])
     plugins = sorted(marketplace["plugins"], key=lambda plugin: plugin["name"].lower())
     groups = plugin_groups(plugins)
 
@@ -100,11 +108,13 @@ def main() -> int:
         "",
         f"Stand: {version}, Basisversion des Marktplatzes. Hier findest du die Downloads für Plugins, Prompts und Übungsakten.",
         "",
-        "[Repository-Start](README.md) · [Plugin-Katalog](README.md#was-ist-drin) · [Skill-Gesamtübersicht](SKILLS.md) · [Schwerpunkt-Prompts](SCHWERPUNKTE.md) · [HOAI-Phasen-Werkstätten](docs/bauwirtschaft-hoai-phasen.md) · [Qualitätslabor](QUALITY.md) · [Testakten](testakten/README.md) · [Sammelrelease](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest)",
+        f"[Repository-Start](README.md) · [Plugin-Katalog](README.md#was-ist-drin) · [Skill-Gesamtübersicht](SKILLS.md) · [Schwerpunkt-Prompts](SCHWERPUNKTE.md) · [HOAI-Phasen-Werkstätten](docs/bauwirtschaft-hoai-phasen.md) · [Qualitätslabor](QUALITY.md) · [Testakten](testakten/README.md) · [Plattformrelease {platform_tag}]({RELEASE_BASE}/tag/{platform_tag})",
         "",
         "## Sammel-Assets",
         "",
-        "Das Sammelrelease v445.35.3 vom 9. Oktober 2026 umfasst 297 Plugins. Die [Rechtsabteilung Forderungsmanagement Immobilienunternehmen](./projekte/rechtsabteilung-forderungsmanagement-immobilienunternehmen/README.md) enthält ein Rollen-Plugin, Testakten und eine vollständige Projektkopie. Das Rollen-Plugin ist auch im Plugin-Sammelpaket enthalten.",
+        "Die Tabelle führt zu den Sammelarchiven des als [Latest gekennzeichneten Plattformreleases](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest). Die Prüfsummen gehören zu den Dateien desselben Releases.",
+        "",
+        "Die [Rechtsabteilung Forderungsmanagement Immobilienunternehmen](./projekte/rechtsabteilung-forderungsmanagement-immobilienunternehmen/README.md) enthält ein Rollen-Plugin, Testakten und eine vollständige Projektkopie.",
         "",
         "Eigene Komponentenreleases mit Direktdownloads gibt es für [Due Diligence](./due-diligence/README.md), [GVB-Reinigungsvergabe](./gvb-reinigungsvergabe/README.md), [Verarbeitungsverzeichnis](./verarbeitungsverzeichnis/README.md), [Strafvollzug in der JVA](./strafvollzug-jva/README.md), [UN-Kaufrecht](./un-kaufrecht-cisg/README.md), [Untersuchungshaft](./untersuchungshaft/README.md), [EU-Sanktionsprüfer](./eu-sanktionspruefer/README.md) und [US-Sanktionsprüfer](./us-sanktionspruefer/README.md).",
         "",
@@ -114,19 +124,19 @@ def main() -> int:
         "",
         "Der [Fachbereich Insolvenzrecht](./Fachbereiche/Insolvenzrecht/README.md) enthält 16 einzeln installierbare Pakete nach Aufgabe und Rolle. Die [Arbeitsvorlagen für Insolvenz- und Sanierungsrecht](./fachanwalt-insolvenz-sanierungsrecht/README.md#arbeitsvorlagen) enthalten den leeren Asset-Deal-Vertrag mit acht Anlagen und die Word- und Excel-Vorlagen der Testakten.",
         "",
-        "Die [Vergaberecht-Werkstatt](./vergaberecht-werkstatt/README.md) bietet drei Rollen-Plugins im Plugin-Sammelpaket. Über die Werkstattseite sind die Einzelpakete, die sieben Akten und die Projektkopie erreichbar.",
+        "Die [Vergaberecht-Werkstatt](./vergaberecht-werkstatt/README.md) führt zu den drei Rollen-Plugins, ihren Akten und der Projektkopie.",
         "",
-        f"[Betreuungsrecht](./betreuungsrecht/README.md) enthält den Unterlagen-Auswerter, eine [eigenständige Unterlagen-Werkstatt]({DOWNLOAD_BASE}betreuungsrecht/betreuungsrecht-unterlagen-werkstatt.md), eine [Excel-Vorlage](./betreuungsrecht/templates/unterlagen-abrechnung.xlsx) und die Dreijahresakte Adelheid Pfister. Das Sammelrelease v445.35.3 enthält das Plugin und die Akte. Die Werkstatt ist einzeln abrufbar.",
-        "Die Berliner Testakte zum [Gesellschafterstreit](./gesellschafterstreit/README.md) enthält eine Klage mit den Anlagen K1–K9 und einen Vergleichsnachtrag mit Vertragsentwurf und E-Mails. Das Sammelrelease v445.35.3 enthält Plugin und Akten.",
-        "[Geldwäschebeauftragter](./geldwaeschebeauftragter/README.md) bietet elf Fachskills, drei eigenständige Prompts und je eine Akte für Unternehmen, Kanzlei und Notariat. Plugin und Akten gehören zum Sammelrelease v445.35.3.",
-        "Der [Prüfer zur KI-Verordnung](./ki-vo-ai-act-pruefer/README.md) führt durch die Prüfung von KI-Systemen. Für verbotene Praktiken, Hochrisikosysteme, Register und Meldungen sowie Konformität gibt es vier Fachwege. Das Sammelrelease v445.35.3 enthält die 80 zugehörigen Pluginpakete und die zentralen Fallakten.",
+        f"[Betreuungsrecht](./betreuungsrecht/README.md) enthält den Unterlagen-Auswerter, eine [eigenständige Unterlagen-Werkstatt]({DOWNLOAD_BASE}betreuungsrecht/betreuungsrecht-unterlagen-werkstatt.md), eine [Excel-Vorlage](./betreuungsrecht/templates/unterlagen-abrechnung.xlsx) und die Dreijahresakte Adelheid Pfister.",
+        "Die Berliner Testakte zum [Gesellschafterstreit](./gesellschafterstreit/README.md) enthält eine Klage mit den Anlagen K1–K9 und einen Vergleichsnachtrag mit Vertragsentwurf und E-Mails.",
+        "[Geldwäschebeauftragter](./geldwaeschebeauftragter/README.md) bietet elf Fachskills, drei eigenständige Prompts und je eine Akte für Unternehmen, Kanzlei und Notariat.",
+        "Der [Prüfer zur KI-Verordnung](./ki-vo-ai-act-pruefer/README.md) führt durch die Prüfung von KI-Systemen. Für verbotene Praktiken, Hochrisikosysteme, Register und Meldungen sowie Konformität gibt es vier Fachwege.",
         "",
         "",
         "| Asset | Verwendung |",
         "| --- | --- |",
-        f"| [`marketplace.json`]({RELEASE}/marketplace.json) | Marketplace-Manifest des Sammelreleases vom 9. Oktober 2026. Die installierbaren Quellen im Repository verzeichnet das [Marketplace-Manifest](.claude-plugin/marketplace.json). |",
-        f"| [`alle-plugins-megazip.zip`]({RELEASE}/alle-plugins-megazip.zip) | Die 297 installierbaren Plugin-ZIPs des Sammelreleases vom 9. Oktober 2026 plus dessen `marketplace.json`. |",
-        f"| [`alle-skills-markdown.zip`]({RELEASE}/alle-skills-markdown.zip) | Skills des Sammelstands vom 9. Oktober 2026 samt zugehörigen Markdown-Referenzen als Markdown-Bundles, zusätzlich pro Plugin einzeln im Komplettpaket. |",
+        f"| [`marketplace.json`]({RELEASE}/marketplace.json) | Plugin-Namen, Versionen und Installationspfade des Plattformreleases. Das [Manifest im Repository](.claude-plugin/marketplace.json) beschreibt den Quellbestand. |",
+        f"| [`alle-plugins-megazip.zip`]({RELEASE}/alle-plugins-megazip.zip) | Installierbare Plugin-ZIPs und zugehörige `marketplace.json`. Entpacke das Archiv und wähle das gewünschte Plugin-ZIP. |",
+        f"| [`alle-skills-markdown.zip`]({RELEASE}/alle-skills-markdown.zip) | Skilltexte und zugehörige Markdown-Referenzen. Das Komplettpaket enthält auch die Skilltexte nach Plugin. |",
         f"| [`alle-testakten.zip`]({RELEASE}/alle-testakten.zip) | Sammelpaket der zentralen Akten-ZIPs mit Originalformaten und zugehörigem Gesamt-PDF. Ausdrücklich strukturierte Projektakten behalten ihre Unterordner. |",
         f"| [`alle-testakten-einzelpdfs.zip`]({RELEASE}/alle-testakten-einzelpdfs.zip) | Sammelpaket der zentralen Einzel-PDF-ZIPs; jede auswertbare Unterlage liegt als eigene A4-PDF vor. Strukturierte Projektakten behalten ihre Unterordner. |",
         f"| [`alle-pluginlokalen-testakten.zip`]({RELEASE}/alle-pluginlokalen-testakten.zip) | Ergänzende Sammlung der Akten aus den `testakte/`-Ordnern einzelner Plugins in Originalformaten und mit zugehörigem Gesamt-PDF. |",
@@ -176,7 +186,7 @@ def main() -> int:
             focus_download = " · ".join(markdown_download(f"{rel}/{name}-hauptproblem.{ext}", f"{name}-hauptproblem.{ext}") for ext in formats(name) if (REPO / f"{rel}/{name}-hauptproblem.{ext}").is_file()) if (REPO / focus_path).is_file() else "Nicht vorgesehen"
             workshop_download = " · ".join(markdown_download(f"{rel}/{name}-werkstatt.{ext}", f"{name}-werkstatt.{ext}") for ext in formats(name)) if enabled(name, "werkstatt") else "Nicht vorgesehen"
             quickstart_download = " · ".join(markdown_download(f"{rel}/{name}-schnellstart.{ext}", f"{name}-schnellstart.{ext}") for ext in formats(name)) if enabled(name, "schnellstart") else "Nicht vorgesehen"
-            zip_url = plugin_asset_url(name, root=REPO)
+            zip_url = platform_plugin_asset_url(name, marketplace["version"])
             navigation = f"[README]({rel}/README.md) · [Skills](skills-index/{name}.md)"
             lines.append(
                 "| "

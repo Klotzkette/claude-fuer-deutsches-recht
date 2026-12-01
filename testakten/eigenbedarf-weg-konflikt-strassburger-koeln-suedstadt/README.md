@@ -25,8 +25,6 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 <!-- END gesamt-pdf-section (autogen) -->
 
 **Plugin:** `fachanwalt-miet-wohnungseigentumsrecht`
-**Branch:** `feat/v51.0.0-testakten-vollbestand`
-**Angelegt:** Mai 2026
 **Mandanten (Vermieter):** Dr. Cornelia Straßburger + Dr. Boris Straßburger-Möhren
 **Mieter:** WG Albrecht / van Drosten / Sonnenfeld
 **Objekt:** Rolandstraße 27a, DG-Wohnung 110 m², 50677 Köln-Südstadt (WEG, 6 Einheiten)

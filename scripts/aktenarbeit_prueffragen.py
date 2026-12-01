@@ -77,9 +77,12 @@ PRUEFFRAGEN = {
         "Entwerfen Sie eine überprüfbare Pilotklausel zu Empfängern, Auswertung und Abschaltung."
     ),
     "inkasso-zahlungsklage-modefuchs": (
-        "Rechnen Sie von der Rechnung über 698,00 Euro bis zur Klagefassung vom 25. Juli 2025. "
-        "Welche Buchung belegt die Gutschrift, wann lag die Zahlungsbestätigung vor und welche "
-        "Haupt- und Nebenforderung konnte die InkassoZentrale im jeweiligen Zeitpunkt geltend machen?"
+        "Gleichen Sie die Abtretung vom 8. Juni mit dem Übergabeblatt und der Buchungsabstimmung ab. "
+        "Welcher Betrag wurde übertragen, an wen zahlte der Kunde und welche Positionen waren vor "
+        "dem Mahnantrag noch streitig? Bearbeiten Sie anschließend die beiden Word-Entwürfe. "
+        "Begründen Sie jeden Klageantrag aus Sicht der InkassoZentrale. Formulieren Sie für Herrn "
+        "von Altenhausen den Gegenantrag und ordnen Sie jeder bestrittenen Tatsache ein Beweismittel "
+        "oder eine konkrete Beleglücke zu. Prüfen Sie dabei den Umfang des Teilwiderspruchs."
     ),
     "arbeitsrecht-muster-seewerk-konzept-radolfzell": (
         "Die Kündigung ist am 6. November 2026 zugegangen. Welcher Vorgang bis zu diesem Datum "
@@ -97,8 +100,13 @@ PRUEFFRAGEN = {
         "Urkunde, Registerstand, erforderliche Stimmen und Ergebnis einer Beispielabstimmung nebeneinander."
     ),
     "neuralis-medtech-erlangen-gestaltungsakte": (
-        "Rechnen Sie die Abstimmung vom 19. März nach. Prüfen Sie anschließend Patentlizenz und "
-        "gewöhnliche Weisung getrennt. Welche Rechtsmacht ergäbe sich aus G06, welche Bindung aus G07, "
-        "wenn jemand entgegen der Absprache stimmt? Halten Sie die Auswirkung auf den Status fest."
+        "Wer wählte den Klimaschrank aus, wer durfte den Kauf freigeben und wer unterschrieb? "
+        "Prüfen Sie an A02 und A14, ob Vogt bei voller Stimmabgabe mit 32.000 Stimmen ein Budget "
+        "und eine gewöhnliche Weisung jeweils verhindern konnte. Welche Urkunde fehlt für den "
+        "1. bis 5. März 2023? Prüfen Sie beim Übergang von A17 zu G11, wer den Vertrag für die "
+        "GmbH schließen darf und wer über gewöhnliche Weisungen entscheidet. Legen Sie die "
+        "Prozessentwürfe erst neben R01 und R02, wenn die Registerlieferung vorliegt. Welche "
+        "Tatsachen lassen sich damit für die ersten fünf Tage belegen? Konnte Vogt nach R04 "
+        "den Auftrag aus B11 allein freigeben?"
     ),
 }

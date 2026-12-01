@@ -2,7 +2,7 @@
 
 Das [Prüfverzeichnis](../QUALITY.md) erfasst für jedes Marketplace-Plugin konkrete Auswahlfälle, einen fachlichen Arbeitsauftrag und mindestens drei Ergebniskriterien. Ein vorbereitetes Profil ist kein bestandener Modelltest. Die [Schwerpunkt-Prompts](../SCHWERPUNKTE.md) sind davon getrennte Arbeitsmittel für konkrete Mandatsprobleme.
 
-Quellen- und Textprüfungen sind gesondert dokumentiert: Die [Fachanwalts-Aktualisierung](source-audits/fachanwaltschaft-2026-10-01/README.md) erfasst 24 Fachbereiche; die [repo-weite Qualitätsrunde](qualitaetsrunde-2026-10-16/README.md) prüft Lesbarkeit und Einstieg; die [Rechtsprechungsvertiefung](rechtsprechung-vertiefung-2026-10-16/README.md) ergänzt 21 Entscheidungen in 31 Fachpaketen. Die Einzelberichte nennen gelesene Passagen, Anwendung und Grenzen. Dies sind keine neuen Modellbenchmarks.
+Die [Quellenprüfung der Fachanwaltschaften](source-audits/fachanwaltschaft-2026-10-01/README.md) deckt 24 Fachbereiche ab. Für Lesbarkeit und Einstieg gibt es eine [Prüfung der Texte](qualitaetsrunde-2026-10-16/README.md). Die [Auswertung der Rechtsprechung](rechtsprechung-vertiefung-2026-10-16/README.md) ordnet 21 Entscheidungen insgesamt 31 Fachpaketen zu. Die Einzelberichte nennen die geprüften Passagen, ihre Anwendung und die Grenzen der Prüfung.
 
 ## 1.1. Vier verschiedene Prüfaussagen
 
@@ -17,7 +17,7 @@ Die Zustände `prepared`, `unreviewed`, `needs_review`, `failed` und `passed` we
 
 ## 1.2. Einen isolierten Lauf vorbereiten
 
-Profil und Fall-ID stehen in `quality/evals/<plugin>.json`. Dieser Ordner enthält Bewertungserwartungen und darf dem bearbeitenden System nicht als Fallmaterial zugänglich gemacht werden. Es entstehen keine neuen Lösungshinweise in den Übungsakten.
+Profil und Fall-ID stehen in `quality/evals/<plugin>.json`. Dieser Ordner enthält Bewertungserwartungen und darf dem bearbeitenden System nicht als Fallmaterial zugänglich gemacht werden. Die Bewertungserwartungen bleiben im Prüfverzeichnis.
 
 `mini_review.sha256` ist verpflichtend und enthält den SHA256-Fingerprint der endgültigen Mini-Datei als 64 kleine Hexadezimalzeichen, berechnet über die unveränderten Dateibytes einschließlich Zeilenenden. Fehlende, ungültige oder abweichende Fingerprints verhindern die Profilfreigabe und Vorbereitung neuer Läufe. Bestehende eingefrorene Läufe bleiben an ihren damaligen Eingabebestand und Fall gebunden, nicht an spätere Mini-Fassungen oder deren neue Prüfvermerke. Zusätzliche Dateien oder Ordner im vorbereiteten Eingabeordner machen den Lauf ungültig.
 
@@ -29,7 +29,7 @@ Ein dokumentierter Abschluss verwendet `file_review_status.status = reviewed` un
 
 Für ein gemeinsam geprüftes Hauptproblem-Paar enthält `focus_review` beide Dateipfade, `prompt_sha256` und `skill_sha256` sowie Datum, Begründung und Änderungen. Der Skill muss genau dem in `selection.target_skill` benannten Schwerpunkt entsprechen; der Prompt muss zum selben Plugin gehören. Die Methode `desk_review` bezeichnet ausschließlich die Textprüfung. Abweichende Dateien, Pfade oder Prüfsummen werden abgewiesen. Ein fehlender Schwerpunktvermerk in einem älteren Profil wird nicht als bestandene Paarprüfung ausgegeben.
 
-Der Release verlangt zusätzlich `prompt_editorial_review` mit fachlichem Einstieg, geprüften Dateien, Normen sowie konkreten Entscheidungs- oder historischen Fallankern einschließlich Übertragungsgrenzen. `prompt_workflow_review` dokumentiert die individuellen Startvarianten, die Fortsetzung nach einer Antwort, ergänztes Fachwissen und verbleibende Grenzen. Ein ausgefüllter Vermerk ist keine automatisch nachgewiesene juristische Richtigkeit: Die technische Prüfung sichert Vollständigkeit, Zuordnung und unveränderte Textfassungen, nicht den Erfolg eines ausgeführten Dialogs.
+Die Releaseprüfung verlangt `prompt_editorial_review` mit fachlichem Einstieg, geprüften Dateien, Normen sowie konkreten Entscheidungs- oder historischen Fallankern einschließlich Übertragungsgrenzen. `prompt_workflow_review` dokumentiert die individuellen Startvarianten, die Fortsetzung nach einer Antwort, ergänztes Fachwissen und verbleibende Grenzen. Ein ausgefüllter Vermerk ist keine automatisch nachgewiesene juristische Richtigkeit: Die technische Prüfung sichert Vollständigkeit, Zuordnung und unveränderte Textfassungen, nicht den Erfolg eines ausgeführten Dialogs.
 
 ```bash
 python3 scripts/quality-lab.py audit --require-editorial --require-workflow
@@ -116,11 +116,11 @@ Bei abgeschlossenen Auswahlbeobachtungen muss `selected_skills` ausdrücklich vo
 
 Die Offline-Prüfungen laufen vor dem Release; sie rufen keine kostenpflichtigen Modelle auf. Der öffentliche [Prüfkatalog](../QUALITY.md) zeigt deshalb vorbereitetes Material und keine erfundenen Erfolgsquoten. Protokolle echter Modellläufe bleiben außerhalb der installierbaren Plugins. Es werden nicht bei jedem Mandatsaufruf zwei Prüfmodelle gestartet.
 
-Exit-Code `0` bedeutet: der ausdrücklich gewählte Vorgang wurde erfolgreich ausgeführt. Bei `prepare` oder `audit` ist das keine fachliche Freigabe. Exit-Code `1` bezeichnet einen negativen Befund; `2` bezeichnet eine nicht abgeschlossene oder noch fachlich zu entscheidende Bewertung. Der bisherige Aktenbestandsprüfer bietet `--structural-only` für technische CI-Prüfungen; offene menschliche Kriterien werden weiterhin ausdrücklich ausgewiesen.
+Exit-Code `0` bedeutet: der ausdrücklich gewählte Vorgang wurde erfolgreich ausgeführt. Bei `prepare` oder `audit` ist das keine fachliche Freigabe. Exit-Code `1` bezeichnet einen negativen Befund; `2` bezeichnet eine nicht abgeschlossene oder noch fachlich zu entscheidende Bewertung. Der Aktenbestandsprüfer bietet `--structural-only` für technische CI-Prüfungen. Der Bericht weist aus, welche Kriterien eine Person noch beurteilen muss.
 
 ## 1.7. Fortsetzung nach Rückfragen prüfen
 
-Die zusätzlichen Fortsetzungsfälle im Familien-, Erb- und Steuerrecht enthalten einen bereits erreichten Bearbeitungsstand und eine neue Antwort. Sie prüfen, ob die Antwort berücksichtigt, die betroffene Rechnung oder Auskunft fortgeschrieben und das bestellte Schreiben tatsächlich ausformuliert wird. Eine zweite entscheidende Lücke darf nicht deshalb unbeachtet bleiben, weil schon einmal nachgefragt wurde. Der Empfängertext muss von internen Prüf- und Exporthinweisen getrennt bleiben.
+Die Fortsetzungsfälle im Familien-, Erb- und Steuerrecht enthalten einen bereits erreichten Bearbeitungsstand und eine neue Antwort. Sie prüfen, ob die Antwort berücksichtigt, die betroffene Rechnung oder Auskunft fortgeschrieben und das bestellte Schreiben tatsächlich ausformuliert wird. Eine zweite entscheidende Lücke darf nicht deshalb unbeachtet bleiben, weil schon einmal nachgefragt wurde. Der Empfängertext muss von internen Prüf- und Exporthinweisen getrennt bleiben.
 
 Diese Fälle werden als ein Arbeitsauftrag mit beschriebenem Vorverlauf vorbereitet. Sie sind kein automatisch ausgeführter Mehr-Runden-Dialog. Für eine echte Gesprächsprüfung im verwendeten Client die Angaben schrittweise übermitteln, den unveränderten Verlauf sichern und prüfen: Wird die richtige Frage gestellt? Wird ihre Antwort verwendet? Entsteht ohne erneute Aufnahme das gewünschte Dokument? Bleibt bei fehlendem Beleg nur der davon abhängige Teil offen? Ohne diesen aufgezeichneten Client-Lauf keine bestandene Gesprächsprüfung behaupten.
 

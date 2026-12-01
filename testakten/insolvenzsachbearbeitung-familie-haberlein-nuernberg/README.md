@@ -78,5 +78,3 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 | `34_Familienchat.txt` | Nachrichten vom 13. Oktober | 1 |
 | `35_Versicherungsuebersicht.pdf` | Versicherungsbestand und Beitrag | 1 |
 | `36_Verwaltung_Unterlagen.docx` | Bitte um ergänzende Unterlagen im Verfahren Fridolin Haberlein | 1 |
-
-Komponentenrelease `insolvenzsachbearbeitung-v1.1.0`.

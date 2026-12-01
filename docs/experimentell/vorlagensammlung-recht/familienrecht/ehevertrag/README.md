@@ -43,9 +43,9 @@ Ungeeignet bzw. abzugrenzen: Für die rein außergerichtliche Regelung von Trenn
 - **Zweistufige Kontrolle:** Die Wirksamkeitskontrolle (§ 138 Abs. 1 BGB) beurteilt den Vertrag nach den Verhältnissen im Zeitpunkt des Vertragsschlusses (Gesamtwürdigung, subjektive Imparität, einseitige Lastenverteilung); die Ausübungskontrolle (§ 242 BGB) fragt im Zeitpunkt des Scheiterns der Ehe, ob sich der begünstigte Ehegatte auf die Regelung berufen darf, und führt gegebenenfalls zur richterlichen Vertragsanpassung. Suchbegriffe für die Live-Recherche: „BGH Ehevertrag Kernbereichslehre Wirksamkeitskontrolle Ausübungskontrolle", „BGH Versorgungsausgleich ehevertraglicher Ausschluss § 8 VersAusglG".
 - **Vorlauf:** Der beurkundungsreife Entwurf soll beiden Teilen mit angemessener Vorlaufzeit — in der Praxis mindestens zwei Wochen vor dem Termin — vorliegen; eine Beurkundung „auf dem Weg zum Standesamt" ist ein klassisches Indiz für eine Störung der Vertragsparität.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Diese Vorlage muss vor der notariellen Beurkundung durch den beurkundenden Notar überarbeitet, auf Vermögen, Güterstand, Versorgungsausgleich, Unterhalt und internationale Bezüge der Beteiligten abgestimmt und den Beteiligten mit angemessener Vorlaufzeit (mindestens 2 Wochen vor dem Beurkundungstermin) zur Prüfung übersandt werden. Beide Beteiligte sollten anwaltlich beraten sein.
 ## Taktische Hinweise

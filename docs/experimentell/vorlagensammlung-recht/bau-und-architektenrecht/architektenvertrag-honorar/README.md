@@ -41,9 +41,9 @@ Nicht geeignet für (Abgrenzungen):
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Ab 01.01.2021 sind Honorare nach HOAI 2021 frei vereinbar (§ 7 Abs. 1 HOAI 2021: Textform). Die Basishonorarsätze (frühere Mindestsätze) gelten nur subsidiär (§ 7 Abs. 2 HOAI 2021).
 

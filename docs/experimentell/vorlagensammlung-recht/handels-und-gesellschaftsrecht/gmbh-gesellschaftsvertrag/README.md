@@ -35,9 +35,9 @@ Abgrenzungen: Schuldrechtliche Gesellschaftervereinbarungen (Side Letter) neben 
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - (Achtung: Verdeckte Sacheinlagen führen zur Anrechnungslösung des § 19 Abs. 4 GmbHG; ein Hin- und Herzahlen ist nur unter den Voraussetzungen des § 19 Abs. 5 GmbHG einlagebefreiend.)
 - (Hinweis: Diese satzungsmäßige Ermächtigungsklausel ist registerfest und vermeidet eine beurkundungspflichtige Satzungsänderung bei jedem Geschäftsführerwechsel; die konkrete Vertretungsregelung je Geschäftsführer ist gleichwohl zur Eintragung in das Handelsregister anzumelden.)

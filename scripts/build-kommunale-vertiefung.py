@@ -17,6 +17,7 @@ import subprocess
 import sys
 import yaml
 from pypdf import PdfReader
+from release_routing import case_asset_url
 from kommunale_vertiefung_daten import cases, FOLDER, native_names
 from kommunale_schriftverkehr_daten import cases as old_cases
 from readme_decimal_headings import normalize_decimal_headings
@@ -71,7 +72,6 @@ def email(case, item, directory):
 
 def metadata(case, directory):
     path = directory/'README.md'
-    version = json.loads((ROOT/'.claude-plugin/marketplace.json').read_text())['version']
     if case['is_new']:
         core = '\n'.join(f'- [{Path(p).name}]({p})' for p in case['core'])
         if any(Path(p).suffix.lower() == '.pdf' for p in case['core']):
@@ -107,8 +107,8 @@ Versicherungsscheine, Selbstbehalte, Meldegrenzen und R√ºckversicherungspriorit√
 | Was | Quelle |
 | --- | --- |
 | Gesamt-PDF | [Gesamte Akte](gesamt-pdf/{case['slug']}_gesamt.pdf) |
-| Originalformate | [Akten-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/akten-v{version}/testakte-{case['slug']}.zip) |
-| Einzel-PDFs | [PDF-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/akten-v{version}/testakte-{case['slug']}-einzelpdfs.zip) |
+| Originalformate | [Akten-ZIP]({case_asset_url(case['slug'])}) |
+| Einzel-PDFs | [PDF-ZIP]({case_asset_url(case['slug'], "-einzelpdfs")}) |
 '''
     else:
         text = path.read_text()

@@ -272,7 +272,16 @@ class ZugewinnTests(unittest.TestCase):
         for skill in skills:
             text = skill.read_text()
             self.assertGreater(len(text), 1800)
+            begin, end = ("<!-- BEGIN werkstatt-visualisierung -->", "<!-- END werkstatt-visualisierung -->")
+            if skill.parent.name == "vermoegensbelege-bis-zur-gesamtberechnung":
+                self.assertEqual(text.count(begin), 1)
+                self.assertEqual(text.count(end), 1)
+                before, block = text.split(begin)
+                visual, after = block.split(end)
+                self.assertIn("## 7. Verständlich arbeiten und sichtbar prüfen", visual)
+                text = before + visual + after
             self.assertNotIn("BEGIN", text)
+            self.assertNotIn("<!-- END", text)
 
     def test_readme_keeps_decimal_sections_and_stable_download_anchors(self):
         text = (ROOT / "zugewinnausgleich/README.md").read_text()

@@ -46,9 +46,9 @@ Amtliche oder primäre Startpunkte:
 
 Diese Vorlage ersetzt keine anwaltliche, notarielle, steuerliche, aufsichtsrechtliche oder ausländische Rechtsberatung. Bei Verbraucherbezug, grenzüberschreitendem Sachverhalt, Insolvenzbezug, regulierten Finanzinstrumenten, Token-/Krypto-Bezug, Arbeitnehmerüberlassung oder Eilvollziehung ist eine fachkundige Spezialprüfung zwingend.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Gerichtsvollzieheraufträge sind formular- und portalgebunden. Die Vorlage ist nur eine Befüllungs- und Prüfstruktur neben dem amtlichen Auftrag.
 - Rechtsprechung und Behördenpraxis werden nicht aus Modellwissen übernommen; konkrete Zitate werden erst nach Live-Prüfung ergänzt.

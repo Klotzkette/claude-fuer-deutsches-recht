@@ -41,9 +41,9 @@ Nicht geeignet für (Abgrenzungen):
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - [Hinweis: Eine Befreiung von der persönlichen Haftung gegenüber Nachlassgläubigern ist ohne deren Zustimmung nicht möglich; §§ 1967, 2058 BGB. Der Erwerber haftet den Nachlassgläubigern ab der Übertragung entsprechend §§ 2382, 2383 BGB (§ 2036 BGB); die Haftung des Veräußerers dauert daneben fort — die vertragliche Freistellung wirkt nur im Innenverhältnis.]
 - [Hinweis: Beim Verkauf an einen Dritten ist den übrigen Miterben der Vertragsinhalt unverzüglich mitzuteilen (§ 469 Abs. 1 BGB); erst der Zugang der Mitteilung setzt die zweimonatige Ausübungsfrist des Vorkaufsrechts in Lauf (§ 2034 Abs. 2 Satz 1 BGB). Beim Verkauf an eine Miterbin oder einen Miterben besteht kein Vorkaufsrecht (§ 2034 Abs. 1 BGB). Es empfiehlt sich, die Kaufpreisfälligkeit an den Ablauf der Frist oder den Verzicht aller Miterben zu knüpfen.]

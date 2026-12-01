@@ -29,9 +29,9 @@ Die Vorlage erfasst einen konkreten gefährlichen Abfallstrom vom Erzeuger über
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Das Nachweisverfahren für gefährliche Abfälle ist gemäß § 10 Abs. 1 NachwV grundsätzlich elektronisch über das System eANV (elektronisches Abfallnachweisverfahren) / ZEDAL durchzuführen. Die vorstehenden Angaben sind in das eANV-System zu übertragen. Papierbasierte Nachweise sind nur zulässig bei technischem Ausfall (§ 10 Abs. 5 NachwV) oder Ausnahmeregelungen.
 

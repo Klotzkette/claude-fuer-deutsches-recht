@@ -3,40 +3,37 @@ name: arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten
 description: "Für Familienrecht: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach dem konkreten Auftrag eingesetzt."
 ---
 
-# Arbeitsprodukt ausarbeiten und kontrollieren
+# Familienrechtlichen Entwurf gegen die Akte prüfen
 
 ## 1. Zweck und Anwendungsfall
 
-Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären.
-
-Bearbeite den konkreten Auftrag bis zum nutzbaren Arbeitsprodukt. Übernimm bereits vorliegende Angaben, benenne entscheidungserhebliche Lücken und arbeite an den davon unabhängigen Teilen weiter.
+Kann die Gegenseite eine entscheidende Zahl, eine Tatsachenbehauptung oder den beantragten Tenor mit dem eigenen Anlagenbestand widerlegen? Prüfe den fertigen Entwurf aus dieser Perspektive und arbeite belegte Korrekturen unmittelbar ein.
 
 ## 2. Eingaben
 
-- Den konkreten Auftrag und das gewünschte Dokument aus dem Gespräch übernehmen.
-- Bereits vorliegende Fachunterlagen, Fassungen, Belege und zeitliche Angaben zuerst lesen; nur entscheidende Lücken erfragen.
+Benötigt werden die genau bezeichnete Entwurfsfassung, Anlagen, verwendete Tabelle und der letzte Auftrag des Mandanten. Prüfe, an wen der Text geht und ob frühere Fassungen mit abweichenden Beträgen im Ordner liegen.
 
 ## 3. Ablauf
 
-### 3.1. Arbeitsschritt
+### 3.1. Tragende Sätze auffinden
 
-Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären.
+Markiere Anträge, Fristen, Beträge und die für das Ergebnis tragenden Tatsachen. Suche zu jeder Aussage die Originalstelle. Bei verkürztem Screenshot oder zitiertem Chat lies den überlieferten Kontext.
 
-### 3.2. Arbeitsschritt
+### 3.2. Den Gegenentwurf rechnen
 
-Den passenden Fachinhalt unten anhand des konkreten Gegenstands auswählen und vollständig lesen. Mehrere betroffene Themen gemeinsam behandeln; nicht bei einer bloßen Menüauswahl stehen bleiben.
+Rechne eine entscheidende Position unabhängig nach. Verschiebe genau eine streitige Annahme, etwa den noch offenen Wohnvorteil. Weise aus, welche Tabellenzelle, welcher Monatsbetrag und welcher Antrag davon abhängen.
 
-### 3.3. Arbeitsschritt
+### 3.3. Durchsetzbarkeit prüfen
 
-Welches unterschrifts- oder einreichungsreife Arbeitsprodukt beseitigt den nächsten Engpass.
+Lies den Antrag oder Vergleich wie die zuständige Stelle. Wer schuldet wem welche Leistung, wann und nach welcher Berechnung? Prüfe Vertretung, bestehende Titel, Stufenverhältnis, verwendete Anlagenbezeichnungen und sensible Adressen.
 
-### 3.4. Arbeitsschritt
+### 3.4. Korrekturen übernehmen
 
-Belegte Tatsachen, maßgebliche Quellen, Gegenposition und Unsicherheit am jeweiligen Ergebnis ausweisen. Änderungen in derselben Fassung fortführen und das bestellte Arbeitsprodukt ausarbeiten.
+Korrigiere belegte Fehler im Gesamtentwurf und in dessen Anlagenverweisen. Stelle echte Ermessens- und Verhandlungsfragen dem Mandanten mit Konsequenz und sinnvoller Alternative vor. Formuliere die verbleibende Beweislücke im Text als offenen Punkt.
 
-### 3.5. Fachvertiefungen gezielt laden
+### 3.5. Vertiefungen für die konkrete Frage
 
-Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren vollständige Fachanweisungen vor der jeweiligen Teilprüfung; berücksichtige die dort verknüpften lokalen Werkzeuge, Vorlagen und Belege. Die folgenden Dateien sind Fachinhalte dieses Arbeitswegs, keine zusätzlichen auswählbaren Skills.
+Nutze die einschlägigen Fachtexte und übernimm die Ergebnisse in das bestellte Dokument.
 
 - [Fachanwalt Familienrecht — Allgemein im Familienrecht: fachlich vertieftes Modul mit Normenradar (BGB/FamFG/VersAusglG), Tatbestands-/Beweislastmatrix, Fristen- und Formcheck, Gegenargumenten, Fehlerbremse und direkt nutzbarem Arbeitsprodukt.](../allgemein-familienrecht-normenradar/FACHINHALT.md)
 - [Duesseldorfer: Abschlussprodukt und Übergabe im Familienrecht: fachlich vertieftes Modul mit Normenradar (BGB/FamFG/VersAusglG), Tatbestands-/Beweislastmatrix, Fristen- und Formcheck, Gegenargumenten, Fehlerbremse und direkt nutzbarem Arbeitsprodukt.](../duesseldorfer-abschlussprodukt-und-uebergabe/FACHINHALT.md)
@@ -59,16 +56,12 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
-Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
+Für jeden streitigen Rechtssatz die tragende Norm oder den Volltext der Entscheidung mit Datum und Anwendungsgrenze nachschlagen. Bei Unterhaltsrechnungen Tabellenjahr, regional einschlägige Leitlinien und Altersstufe zusammen mit der Fundstelle zur Eingabe prüfen.
 
 ## 5. Ausgabeformat
 
-- Das im Auftrag verlangte, ausgearbeitete Ergebnis zu „Arbeitsprodukt ausarbeiten und kontrollieren“, mit konkreten Belegstellen und erkennbaren offenen Punkten.
-- Nur soweit hilfreich: eine Vergleichstabelle, Zeitleiste oder grafische Übersicht zusätzlich zum vollständigen Text.
-
-Liefere das beauftragte Dokument vollständig in ausformuliertem Text mit Dezimalgliederung. Für juristische Schriftsätze und Gutachten ist die Zieltypografie Times New Roman 11 pt; Tabellen und Grafiken ergänzen die Begründung. Wähle zur Aufgabe passende Vergleiche, Zeitleisten oder andere Visualisierungen. Nutze eine interaktive Ansicht nur, wenn die Laufzeit sie tatsächlich bereitstellt; stelle sonst eine unmittelbar lesbare Tabelle oder Grafik bereit. Kennzeichne fehlende Daten und offene Prüfungen an der betroffenen Stelle und schließe mit dem konkreten nächsten Arbeitsschritt.
+Liefere die bereinigte Fassung und einen kurzen Prüfvermerk mit Fundstelle, Korrektur und Auswirkung. In einem Schriftsatz genügen die Anlagen und Beweisangebote für die tatsächlich vertretenen Tatsachen. Die interne Risikobewertung bleibt beim Mandanten.
 
 ## 6. Beispiele
 
-- Ein Auftrag zu „Fachanwalt Familienrecht — Allgemein im Familienrecht: fachlich vertieftes Modul mit Normenradar (BGB/FamFG/VersAusglG), Tatbestands-/Beweislastmatrix, Fristen- und Formcheck, Gegenargumenten, Fehlerbremse und direkt nutzbarem Arbeitsprodukt.“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
-- Ein Auftrag zu „Duesseldorfer: Abschlussprodukt und Übergabe im Familienrecht: fachlich vertieftes Modul mit Normenradar (BGB/FamFG/VersAusglG), Tatbestands-/Beweislastmatrix, Fristen- und Formcheck, Gegenargumenten, Fehlerbremse und direkt nutzbarem Arbeitsprodukt.“: die zugehörige Fachvertiefung lesen, vorhandene Belege auswerten und das verlangte Ergebnis ausarbeiten.
+Rosenheim. „Prüfe den Unterhaltsentwurf wie die Gegenseite. Rechne die Position Wohnwert gegen die Hauskontoumsätze, finde eine mögliche Doppelberücksichtigung und beziffere den Effekt auf eine Monatsrechnung. Gib mir anschließend den korrigierten Absatz.“

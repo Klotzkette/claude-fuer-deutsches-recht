@@ -54,7 +54,7 @@ class EinfacheSpracheTests(unittest.TestCase):
                 self.assertNotIn("§", text)
                 for line in text.splitlines():
                     if line.startswith("##"):
-                        self.assertRegex(line, r"^#{1,3} \d+\.(?:\d+)? ")
+                        self.assertRegex(line, r"^#{2,3} \d+\.(?:\d+\.?)? \S")
 
     def test_profiles_cover_every_skill(self):
         for plugin in PACKAGES:
@@ -107,10 +107,15 @@ class EinfacheSpracheTests(unittest.TestCase):
 
     def test_repository_disclaimer(self):
         text = (ROOT / "README.md").read_text()
-        self.assertIn("keine Rechtsberatung", text)
-        self.assertIn("zwingende gesetzliche Haftung bleibt unberührt", text)
+        disclaimer = re.search(
+            r"^## Berufsrecht, Datenschutz und technischer Einsatz\s*(.*?)(?=^#{1,2} |\Z)",
+            text, re.M | re.S,
+        )
+        self.assertIsNotNone(disclaimer)
+        self.assertIn("keine rechtsberatung", disclaimer.group(1).casefold())
+        self.assertIn("zwingende gesetzliche haftung bleibt unberührt", disclaimer.group(1).casefold())
         for plugin in PACKAGES:
-            self.assertIn(f"./{plugin}/README.md", text)
+            self.assertRegex(text, rf"\[`{re.escape(plugin)}`\]\(\./{re.escape(plugin)}(?:/README\.md|/)?\)")
 
     def test_reverse_transfer_contract(self):
         plugin = ROOT / "jura-in-einfacher-sprache"
@@ -120,7 +125,8 @@ class EinfacheSpracheTests(unittest.TestCase):
         for path in paths:
             with self.subTest(path=path):
                 text = path.read_text()
-                for phrase in ("juristische Standardsprache", "Rückübertragung", "Zusammenfassung",
+                self.assertRegex(text, r"\bjuristische(?:r|n)? Standardsprache\b")
+                for phrase in ("Rückübertragung", "Zusammenfassung",
                                "Wiederherstellung", "Anerkenntnis"):
                     self.assertIn(phrase, text)
         review = (plugin / "skills/bedeutung-und-verstaendlichkeit-pruefen/SKILL.md").read_text()

@@ -1,170 +1,154 @@
 #!/usr/bin/env python3
-"""Gestaltet die 28 ModeFuchs-Belege aus ihren byteversiegelten Quell-PDFs."""
+"""Setzt die 28 Aktenstücke mit dem Briefpapier ihres jeweiligen Ausstellers."""
 
 import argparse
 import hashlib
 import json
 from io import BytesIO
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 from pypdf import PdfReader, PdfWriter
-from pypdf.generic import ContentStream, FloatObject
-from reportlab.pdfgen.canvas import Canvas
+from reportlab.lib import colors
+from reportlab.lib.enums import TA_RIGHT
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.platypus import BaseDocTemplate, Frame, PageTemplate, Paragraph, Table, TableStyle
 
-from modefuchs_briefpapier import draw_letterhead
+from modefuchs_briefpapier import BRANDS, SPECIAL, STATIONERY, draw_letterhead
 
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURE = ROOT / 'scripts/fixtures/modefuchs'
 ORIGINALE = ROOT / 'testakten/inkasso-zahlungsklage-modefuchs/originale'
+PAGE_WIDTH, PAGE_HEIGHT = A4
+MARGIN = 54
+TEXT_WIDTH = PAGE_WIDTH - 2 * MARGIN
 
-# Jeder alte ReportLab-Kopf ist ein abgeschlossener Block oberhalb des Rumpfs.
-# Zahl der Originalzeilen und unterer Rand inklusive der alten Trennlinie (pt).
-KOPF = {
-    'ModeFuchs GmbH': ('modefuchs', 5, 693),
-    'InkassoZentrale GmbH': ('inkasso', 5, 693),
-    'Kanzlei Brezelmann & Collegen': ('kanzlei', 5, 693),
-    'Musterbank Nürnberg': ('bank', 2, 725),
-    'E-Mail-Ausdruck': ('mail', 1, 735),
-    'Akte ModeFuchs GmbH ./. Gottlieb von Altenhausen': ('register', 2, 718),
+BODY = ParagraphStyle("Text", fontName="Times-Roman", fontSize=11, leading=14,
+                      textColor="#273237", spaceAfter=6, allowWidows=0, allowOrphans=0)
+STYLES = {
+    "text": BODY,
+    "anschrift": ParagraphStyle("Anschrift", parent=BODY, fontName="Helvetica", fontSize=10,
+                                leading=12.5, spaceAfter=8),
+    "bezug": ParagraphStyle("Bezug", parent=BODY, fontName="Helvetica", fontSize=9,
+                            leading=11.5, textColor="#394E59", spaceAfter=8),
+    "titel": ParagraphStyle("Titel", parent=BODY, fontName="Times-Bold", fontSize=17,
+                            leading=19.5, spaceBefore=4, spaceAfter=9, keepWithNext=True),
+    "abschnitt": ParagraphStyle("Abschnitt", parent=BODY, fontName="Times-Bold", fontSize=11.5,
+                                spaceBefore=3, spaceAfter=3, keepWithNext=True),
+    "gruss": ParagraphStyle("Zeichnung", parent=BODY, spaceBefore=6),
 }
 
 
-def remove_letterhead(page, writer, lower_edge, expected_body):
-    """Entfernt die gesetzten Kopfobjekte samt Linie auf der ersten Seite."""
-    # Die Textoperanden sind Fontcodes, keine Unicode-Zeichenketten. Ihre
-    # Originalbytes erhalten insbesondere den Euro sowie die eingebetteten Fonts.
-    content = ContentStream(page.get_contents(), writer, forced_encoding='bytes')
-    ops = content.operations
-    depth = 0
-    first = None
-    for index, (_, operator) in enumerate(ops):
-        if operator == b'q':
-            if depth == 0:
-                matrix, move = ops[index + 1]
-                if move != b'cm':
-                    raise ValueError('Unbekannter Koordinatenursprung im Quellkopf')
-                if float(matrix[5]) < lower_edge:
-                    break
-                if first is None:
-                    first = index
-            depth += 1
-        elif operator == b'Q':
-            depth -= 1
-    else:
-        raise ValueError('Beginn des Belegtexts fehlt')
-    if first is None:
-        raise ValueError('Erwarteter Quellkopf fehlt')
-
-    content.operations = ops[:first] + ops[index:]
-    page.replace_contents(content)
-    if ''.join(page.extract_text().split()) != ''.join(expected_body.split()):
-        raise ValueError('Beim Abtrennen des Briefkopfs wurde der Belegtext verändert')
+def paragraph(value, style):
+    return Paragraph(escape(value).replace("\n", "<br/>"), style)
 
 
-def document_kind(sender, number):
-    if sender in ('mail', 'bank', 'register'):
-        return {'mail': 'email', 'bank': 'kontoauszug', 'register': 'register'}[sender]
-    if 13 <= number <= 17:
-        return 'intern'
-    if 21 <= number <= 24:
-        return 'prozess'
-    return 'brief'
+def document_table(rows, number, accent):
+    first = rows[0][0]
+    is_register = first == "Nr."
+    widths = {
+        "Nr.": (.07, .44, .16, .33), "Buchungstag": (.17, .17, .48, .18),
+        "Pos.": (.07, .48, .15, .30) if number == "01" else (.07, .42, .11, .19, .21),
+    }
+    has_header = first in widths
+    amounts = len(rows[0]) == 2 and rows[0][-1].startswith("€")
+    fractions = widths.get(first, (.77, .23) if amounts else (.27, .73))
+    if any(len(row) != len(fractions) for row in rows):
+        raise ValueError(f"Ungleiche Tabellenspalten im Beleg {number}")
+    cell = ParagraphStyle("Zelle", fontName="Helvetica", fontSize=8.5 if is_register else 9.3,
+                          leading=10 if is_register else 12, textColor="#203039")
+    col_heading = ParagraphStyle("Spaltentitel", parent=cell, fontName="Helvetica-Bold", textColor="white")
+    numeric = ParagraphStyle("Zahl", parent=cell, alignment=TA_RIGHT)
+    data = []
+    for index, row in enumerate(rows):
+        cells = []
+        for value in row:
+            style = col_heading if has_header and index == 0 else cell
+            if "€" in value and len(value) < 16:
+                style = numeric
+            cells.append(paragraph(value, style))
+        data.append(cells)
+    padding = 1.5 if is_register else 4
+    if amounts:
+        padding = 3
+    table = Table(data, colWidths=[TEXT_WIDTH * fraction for fraction in fractions],
+                  repeatRows=int(has_header), hAlign="LEFT", spaceBefore=2, spaceAfter=8)
+    commands = [
+        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+        ("TOPPADDING", (0, 0), (-1, -1), padding),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), padding),
+        ("ROWBACKGROUNDS", (0, 0), (-1, -1), [colors.HexColor("#F0F3F3"), colors.white]),
+        ("LINEBELOW", (0, -1), (-1, -1), .6, colors.HexColor(accent)),
+    ]
+    if has_header:
+        commands.append(("BACKGROUND", (0, 0), (-1, 0), colors.HexColor(accent)))
+    table.setStyle(TableStyle(commands))
+    return table
 
 
-def style_table(page, writer, number):
-    """Lesbare Spaltenköpfe, mit unveränderten Schriftcodes und Zellwerten."""
-    content = ContentStream(page.get_contents(), writer, forced_encoding='bytes')
-    ops = content.operations
-    heading = (0.86, 0.91, 0.89) if number == 19 else (0.94, 0.88, 0.82)
-    for i, (color, operator) in enumerate(ops):
-        if (operator == b'rg' and tuple(color) == (0.176471,) * 3
-                and [op for _, op in ops[i + 1:i + 4]] == [b'n', b're', b'f*']):
-            ops[i] = ([FloatObject(v) for v in heading], b'rg')
-            break
-    else:
-        raise ValueError(f'Tabellenkopf im Beleg {number} nicht gefunden')
-
-    if number in (1, 4):
-        # Freie Fläche der Summenzeile im ursprünglichen Tabellenkoordinatensystem.
-        x, width, height = (250, 150, 34) if number == 1 else (265, 160, 22)
-        ops[i + 4:i + 4] = [
-            ([], b'q'), ([FloatObject(v) for v in (0.98, 0.95, 0.91)], b'rg'),
-            ([], b'n'), ([FloatObject(v) for v in (x, 0, width, height)], b're'),
-            ([], b'f*'), ([], b'Q'),
-        ]
-        # In den beiden schmalen Zellen steht nur der Punkt bzw. das Wortende
-        # auf der zweiten Zeile. Beide Fragmente passen auf die normale Grundlinie.
-        for j, (text, op) in enumerate(ops[:-2]):
-            if (op == b'Tj' and text in ([b'Pos'], [b'Gesamtbetra'])
-                    and ops[j + 1][1] == b'T*' and ops[j + 2][1] == b'Tj'
-                    and ops[j + 2][0] in ([b'.'], [b'g:'])):
-                ops[j], ops[j + 1] = ops[j + 1], ops[j]
-    content.operations = ops
-    page.replace_contents(content)
-
-
-# Ausschließlich die vorhandenen Flächen der Tabelle umfärben. Farben des
-# Schriftinhalts (z. B. Dezimalbeträge und Kontostand) werden nicht ersetzt.
-TABLE_FILLS = {
-    "register": {(0.913725, 0.933333, 0.960784): "CFDCE0", (0.972549, 0.980392, 0.988235): "F2F6F6"},
-    "modefuchs": {(0.960784,) * 3: "F7F1EB"},
-    "kanzlei": {(0.960784,) * 3: "EEE8E4"},
-    "bank": {(0.960784,) * 3: "F0F5F2", (1, 0.952941, 0.803922): "DFEEE7"},
-    "mail": {(0.960784,) * 3: "EFF3F5"},
-}
-
-
-def style_existing_fields(page, writer, sender):
-    palette = TABLE_FILLS.get(sender)
-    if palette is None:
-        return
-    content = ContentStream(page.get_contents(), writer, forced_encoding="bytes")
-    operations = content.operations
-    for index, (values, op) in enumerate(operations[:-3]):
-        if op != b"rg" or tuple(values) not in palette:
-            continue
-        if [command for _, command in operations[index + 1:index + 4]] != [b"n", b"re", b"f*"]:
-            continue
-        tone = palette[tuple(values)]
-        operations[index] = ([FloatObject(int(tone[pos:pos + 2], 16) / 255) for pos in (0, 2, 4)], b"rg")
-    content.operations = operations
-    page.replace_contents(content)
-
-
-def render(source, digest):
-    reader = PdfReader(source)
-    original_lines = reader.pages[0].extract_text().splitlines()
-    sender, count, edge = KOPF[original_lines[0]]
-    header = tuple(original_lines[:count])
-    # Die FAO kennt keinen Fachanwalt für Zivilrecht. Im gestalteten Briefkopf
-    # ist Zivilrecht das Tätigkeitsgebiet. Die gehashte Quelle bleibt unverändert.
-    if sender == 'kanzlei' and header[1] == 'Rechtsanwälte · Fachanwalt für Zivilrecht':
-        header = (header[0], 'Rechtsanwälte · Zivilrecht', *header[2:])
-    document_number = int(source.name[:2])
-    kind = document_kind(sender, document_number)
-    writer = PdfWriter()
-    for number, original in enumerate(reader.pages, start=1):
-        page = writer.add_page(original)
-        if number == 1:
-            remove_letterhead(page, writer, edge, '\n'.join(original_lines[count:]))
-            if document_number in (1, 4, 19):
-                style_table(page, writer, document_number)
-            style_existing_fields(page, writer, sender)
-        size = float(page.mediabox.width), float(page.mediabox.height)
-        overlay = BytesIO()
-        canvas = Canvas(overlay, pagesize=size, invariant=1)
-        draw_letterhead(canvas, sender=sender, page_number=number, page_count=len(reader.pages),
-                        page_size=size, document_kind=kind, header_lines=header if number == 1 else (),
-                        address_window=document_number in {*range(1, 12), 20, 22, 27})
-        canvas.showPage()
-        canvas.save()
-        page.merge_page(PdfReader(overlay).pages[0], over=False)
-        page.compress_content_streams()
-
-    writer.add_metadata({'/Title': source.stem, '/SourceFile': source.name, '/SourceSHA256': digest})
+def render(source, digest, blocks, additions):
+    number = source.name[:2]
+    branded = STATIONERY.get(number)
+    author, accent = (BRANDS[branded[0]][0], BRANDS[branded[0]][1]) if branded else (SPECIAL[number][0], "#435D67")
+    if number == "09":
+        author = "ModeFuchs GmbH"
     out = BytesIO()
-    writer.write(out)
-    return out.getvalue()
+    doc = BaseDocTemplate(out, pagesize=A4, invariant=True, title=source.stem, author=author)
+    for first in (True, False):
+        top = (107 if number in SPECIAL else 123) if first else 78
+        frame = Frame(MARGIN, 63, TEXT_WIDTH, PAGE_HEIGHT - top - 63,
+                      leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
+        doc.addPageTemplates(PageTemplate(
+            id="Erste" if first else "Weitere", frames=[frame], autoNextPageTemplate="Weitere",
+            onPage=lambda canvas, _: draw_letterhead(canvas, number, A4),
+        ))
+    if sum(kind == "ergaenzung" for kind, _ in blocks) != 1:
+        raise ValueError(f"Einfügestelle der Ergänzungen im Beleg {number} prüfen")
+    story = []
+    indexed = iter(enumerate(blocks))
+    for position, (kind, value) in indexed:
+        next_kind, next_value = blocks[position + 1] if position + 1 < len(blocks) else (None, None)
+        if kind == "anschrift" and next_kind == "bezug":
+            address, reference = value, next_value
+            next(indexed)
+            info = Table([[paragraph(address, STYLES["anschrift"]), paragraph(reference, STYLES["bezug"])]],
+                         colWidths=[TEXT_WIDTH * .53, TEXT_WIDTH * .47], hAlign="LEFT", spaceAfter=9,
+                         style=[("VALIGN", (0, 0), (-1, -1), "TOP"),
+                                ("LEFTPADDING", (0, 0), (-1, -1), 0)])
+            story.append(info)
+            continue
+        if kind == "ergaenzung":
+            for index, (heading, body) in enumerate(additions):
+                if number == "23":
+                    heading = f"2.{10 + index} {heading}"
+                group = [paragraph(heading, STYLES["abschnitt"])] if heading else []
+                passage = paragraph(body, BODY)
+                if index == len(additions) - 1:
+                    # Gruß und Anlagenverzeichnis sollen nicht allein auf die Folgeseite rutschen.
+                    if next_kind == "gruss" or (next_kind == "abschnitt" and "Anlagenverzeichnis" in next_value):
+                        passage.keepWithNext = True
+                story.extend([*group, passage])
+        elif kind == "tabelle":
+            story.append(document_table(value, number, accent))
+        else:
+            story.append(paragraph(value, STYLES[kind]))
+    doc.build(story)
+    writer = PdfWriter(clone_from=PdfReader(out))
+    writer.add_metadata({"/SourceFile": source.name, "/SourceSHA256": digest})
+    result = BytesIO()
+    writer.write(result)
+    return result.getvalue()
+
+
+def load_parts(prefix):
+    result = {}
+    for group in ("handel", "verfahren"):
+        items = json.loads((FIXTURE / f"{prefix}-{group}.json").read_text(encoding="utf-8"))
+        if items.keys() & result.keys():
+            raise ValueError(f"Belegnummer doppelt vergeben: {prefix}")
+        result.update(items)
+    return result
 
 
 def build_originals(*, check=False):
@@ -172,12 +156,18 @@ def build_originals(*, check=False):
     sources = sorted((FIXTURE / 'quellbelege').glob('*.pdf'))
     if {p.name for p in sources} != set(manifest):
         raise ValueError('Der Bestand an Quellbelegen weicht vom SHA-256-Verzeichnis ab')
+    numbers = {path.name[:2] for path in sources}
+    texts = load_parts("satz")
+    additions = load_parts("belegtexte")
+    if not numbers == texts.keys() == additions.keys() == (STATIONERY.keys() | SPECIAL.keys()):
+        raise ValueError("Satzvorlagen, Absender und Belegnummern sind unvollständig")
     generated = {}
     for path in sources:
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
         if digest != manifest[path.name]:
             raise ValueError(f'Veränderter Quellbeleg: {path.name}')
-        generated[ORIGINALE / path.name] = render(path, digest)
+        nr = path.name[:2]
+        generated[ORIGINALE / path.name] = render(path, digest, texts[nr], additions[nr])
     if check:
         changed = [p.name for p, data in generated.items() if not p.is_file() or p.read_bytes() != data]
         if changed:

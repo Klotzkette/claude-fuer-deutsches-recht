@@ -1,9 +1,9 @@
 [
   {
     "source": "Grundakte/A01_Datenraum_Labor.eml",
-    "source_sha256": "7d1d438f733d0f73141654409b8aac792d342282c58f04453a0bb87dbcef2d0a",
+    "source_sha256": "7d0501ec2ebcf875b515d44385fb80e36418622eac7978765c40c288c76733fa",
     "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A01_Datenraum_Labor.pdf",
-    "pdf_sha256": "4553f77f64abb6fe7382b4bf57a7e71dc09c85483550abc34ca5add9055c57e3"
+    "pdf_sha256": "fcdc464798ca41229b1853f2d7db661170178beeafcabd7ed8abc8180d81d8d1"
   },
   {
     "source": "Grundakte/A02_Gesellschaftsvertrag_2023.docx",
@@ -78,6 +78,72 @@
     "pdf_sha256": "44fecffc5829b16e502beb4cf64a544568f71e09e826b89187ae79983d5cea57"
   },
   {
+    "source": "Grundakte/A14_Gesellschafterprotokoll_Berichtswesen.pdf",
+    "source_sha256": "8e200ae597fbca5f04f090ae55bca496a3dcb73532226be0d2ef543f9f4fec42",
+    "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A14_Gesellschafterprotokoll_Berichtswesen.pdf",
+    "pdf_sha256": "8e200ae597fbca5f04f090ae55bca496a3dcb73532226be0d2ef543f9f4fec42"
+  },
+  {
+    "source": "Grundakte/A15_Ruecklauf_Altvertrag_und_Dienstvertrag.eml",
+    "source_sha256": "d520ba8069a674de0f499564f6b2109fc1bb6c9209ff298a0da2a857a4ba5f4c",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A15_Ruecklauf_Altvertrag_und_Dienstvertrag.pdf",
+    "pdf_sha256": "d07c16193b13f120441433efa3a75264651c7b7bf90eadc9d923f3641913e071"
+  },
+  {
+    "source": "Grundakte/A16_Beiratsordnung_2023.docx",
+    "source_sha256": "b9c353184c127368d7649af40b47794b2a5b590ec20991b4697e023831e69314",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A16_Beiratsordnung_2023.pdf",
+    "pdf_sha256": "d300472d758a84c79521257c838bac551e49bd582e3dd95426f15268fba9fac7"
+  },
+  {
+    "source": "Grundakte/A17_Anstellungsvertrag_Arbeitsvorlage_Bestand.docx",
+    "source_sha256": "238efd4b12fd93ff82d2535753763b67f12ab9c9dc86228dc0b9a4e2d961d1ec",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A17_Anstellungsvertrag_Arbeitsvorlage_Bestand.pdf",
+    "pdf_sha256": "d4825fef743724f9e4dfc57775459665a404d71fe35281797e06322c22eee471"
+  },
+  {
+    "source": "Grundakte/A18_Satzung_Arbeitsvorlage_2023.docx",
+    "source_sha256": "d553e890971e2b9a3fa30775d7c3ee315ed243cbefa0bd56004bb8bc446b1bf1",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A18_Satzung_Arbeitsvorlage_2023.pdf",
+    "pdf_sha256": "86b01e2f036918111d46fd09968e7db6964bfe9e81fb7c35525fcad65f1ad621"
+  },
+  {
+    "source": "Grundakte/A19_Businessplan_2023.docx",
+    "source_sha256": "d381771751bd0cabb08fe5001be68a5d5d60a7f0755ec5cf9e285ebe0d940e62",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A19_Businessplan_2023.pdf",
+    "pdf_sha256": "8f7a7dd34e7c8175a4c5e2ef091e5b8d9e41d1d916b2716dd2ed9b9e3c5a6a36"
+  },
+  {
+    "source": "Grundakte/A20_Gesellschafterprotokoll_Planfreigabe.pdf",
+    "source_sha256": "7104a64da5013ca8fec124a3468f00db71bf8414a2f488881240da908f99da79",
+    "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A20_Gesellschafterprotokoll_Planfreigabe.pdf",
+    "pdf_sha256": "7104a64da5013ca8fec124a3468f00db71bf8414a2f488881240da908f99da79"
+  },
+  {
+    "source": "Grundakte/A21_Diskussion_Mittelabruf.eml",
+    "source_sha256": "d1388ad73a3d1de65d689669fffcc035e29efd89144949294b253b3d17a8962d",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A21_Diskussion_Mittelabruf.pdf",
+    "pdf_sha256": "a0968da8801b0568c8efc5b9696fe2331816c50e5e502f2836a36a945438ad5e"
+  },
+  {
+    "source": "Grundakte/A22_WhatsApp_Export.txt",
+    "source_sha256": "6937ad138f5f8ea07d2c74f41ae1bcd337602272c233285dce664b39474c3f10",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A22_WhatsApp_Export.pdf",
+    "pdf_sha256": "74a54f88e659b6894a3c3d6ebc76aec60fc6ad6132ef440dd75f151cf02b0111"
+  },
+  {
+    "source": "Grundakte/A23_WhatsApp_Bildschirmfoto.png",
+    "source_sha256": "4c10921cfc3e3919be8070f6a3ef0e3c726cc6cd3ed4302ade45b7d55c9731b1",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/Grundakte/A23_WhatsApp_Bildschirmfoto.pdf",
+    "pdf_sha256": "c05bad4a3f31bc4c810386a3091c77485d3931ef710296eab9ef4fe8cda22ace"
+  },
+  {
+    "source": "Grundakte/A24_Bestellung_und_Abschlussvollmacht_2023.pdf",
+    "source_sha256": "41d8fc99565bfdadb5bdd1f911a1b1b5011b1e87cc1f67b77b5d1ee9e0a94584",
+    "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/Grundakte/A24_Bestellung_und_Abschlussvollmacht_2023.pdf",
+    "pdf_sha256": "41d8fc99565bfdadb5bdd1f911a1b1b5011b1e87cc1f67b77b5d1ee9e0a94584"
+  },
+  {
     "source": "01_Bescheid_und_erste_Aenderung/B01_Antrag_Erwerbsstatus.pdf",
     "source_sha256": "d066c69ab8b7b1c8830150cfc5d1e7ecf43f0e2398616983e0bb281fcdbf1367",
     "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/01_Bescheid_und_erste_Aenderung/B01_Antrag_Erwerbsstatus.pdf",
@@ -85,21 +151,21 @@
   },
   {
     "source": "01_Bescheid_und_erste_Aenderung/B02_Anhoerung.pdf",
-    "source_sha256": "0236ac4ab80a80cadbede7b1815fa6f7d1163bc646e69915b0019d6559407522",
+    "source_sha256": "65ffbfe7af5633eda5ac30d8e9843f7dd9336e50f399f24b0c495403f98961ac",
     "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/01_Bescheid_und_erste_Aenderung/B02_Anhoerung.pdf",
-    "pdf_sha256": "0236ac4ab80a80cadbede7b1815fa6f7d1163bc646e69915b0019d6559407522"
+    "pdf_sha256": "65ffbfe7af5633eda5ac30d8e9843f7dd9336e50f399f24b0c495403f98961ac"
   },
   {
     "source": "01_Bescheid_und_erste_Aenderung/B03_Aeusserung_der_Beteiligten.pdf",
-    "source_sha256": "9df3ab0dc4cd282dcf49cad9073b84c17494375848cfce69c81b234cd448fcb3",
+    "source_sha256": "8ba98b5cb585a91d9cc5e73f4a26a0ade7a2e8e0c8f3ee2ab28aeaa28c723b1b",
     "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/01_Bescheid_und_erste_Aenderung/B03_Aeusserung_der_Beteiligten.pdf",
-    "pdf_sha256": "9df3ab0dc4cd282dcf49cad9073b84c17494375848cfce69c81b234cd448fcb3"
+    "pdf_sha256": "8ba98b5cb585a91d9cc5e73f4a26a0ade7a2e8e0c8f3ee2ab28aeaa28c723b1b"
   },
   {
     "source": "01_Bescheid_und_erste_Aenderung/B04_Bescheid_Erwerbsstatus.pdf",
-    "source_sha256": "febadc5fb48311ad32453e2f5c121acf0852640967b963e864036887a0be6b0b",
+    "source_sha256": "366a357f27ecb9bd22eb7a3736de8a35efc8f42909eac46a564c4e4f2d891a5c",
     "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/01_Bescheid_und_erste_Aenderung/B04_Bescheid_Erwerbsstatus.pdf",
-    "pdf_sha256": "febadc5fb48311ad32453e2f5c121acf0852640967b963e864036887a0be6b0b"
+    "pdf_sha256": "366a357f27ecb9bd22eb7a3736de8a35efc8f42909eac46a564c4e4f2d891a5c"
   },
   {
     "source": "01_Bescheid_und_erste_Aenderung/B05_Post_und_Termin.eml",
@@ -162,6 +228,12 @@
     "pdf_sha256": "d2ef9cdb5da13ad963bee6dcf63af534781ae01137d04774d8d8f9e5528154f4"
   },
   {
+    "source": "01_Bescheid_und_erste_Aenderung/B14_Bildschirmfoto_Einkaufsfreigabe.png",
+    "source_sha256": "2d37e9ca13f7d47b767b55ca9e0301e10806b83eecc2ea9cac6268b2ee4a958c",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/01_Bescheid_und_erste_Aenderung/B14_Bildschirmfoto_Einkaufsfreigabe.pdf",
+    "pdf_sha256": "4b5347fcf32c41c528c6b9e19b91bf8765fb4fa2c5de64c2f37ea28bc3840b7c"
+  },
+  {
     "source": "02_Gestaltungsvorschlaege/G01_Anwaltsbrief_an_Dr_Vogt.pdf",
     "source_sha256": "2d290d405498d11f768bf950f976c368ce3d838fe49537ed5d4b4a6453e29aeb",
     "pdf": "docs/workshops/status-notariat/lesefassungen/gestaltung/G01_Anwaltsbrief_an_Dr_Vogt.pdf",
@@ -220,5 +292,59 @@
     "source_sha256": "d5a32dd046f14759cceae248c6ff8990d38077c81fa39cb8efe72252dbf58276",
     "pdf": "docs/workshops/status-notariat/lesefassungen/gestaltung/G10_Kapitalvarianten_zur_Finanzierungsrunde.pdf",
     "pdf_sha256": "1f74a3ccacd445d46ab2cd6a1519314b42535cbfe92dc78c500a5982cf9797e1"
+  },
+  {
+    "source": "02_Gestaltungsvorschlaege/G11_Geschaeftsfuehreranstellungsvertrag_Neufassung_Entwurf.docx",
+    "source_sha256": "22162258752323b78935e0911a279dd4fe776e189e8d763ac3235deba111f2f6",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/gestaltung/G11_Geschaeftsfuehreranstellungsvertrag_Neufassung_Entwurf.pdf",
+    "pdf_sha256": "bedb6c8edd045c9ad624243c7887bb4e99b0d8338fda7b925bbdf2d055526673"
+  },
+  {
+    "source": "03_Sozialgerichtliches_Verfahren/P00_Ergaenzende_Widerspruchsbegruendung.docx",
+    "source_sha256": "4b2faa004e1aaa1c3e941f8f5fb15fa145dfce0001e8434b54bddc2ada4642eb",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/03_Sozialgerichtliches_Verfahren/P00_Ergaenzende_Widerspruchsbegruendung.pdf",
+    "pdf_sha256": "abf845c76792d1bec61c0f96c39b411ff93d7c33272dcba103619dc7b92a35ff"
+  },
+  {
+    "source": "03_Sozialgerichtliches_Verfahren/P01_Widerspruchsbescheid.pdf",
+    "source_sha256": "67d0210e42a1b2f3eb3cb7aeec959129ef63f453b254b7d84a824f3126fab998",
+    "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/03_Sozialgerichtliches_Verfahren/P01_Widerspruchsbescheid.pdf",
+    "pdf_sha256": "67d0210e42a1b2f3eb3cb7aeec959129ef63f453b254b7d84a824f3126fab998"
+  },
+  {
+    "source": "03_Sozialgerichtliches_Verfahren/P02_Klage_Entwurf.docx",
+    "source_sha256": "192aa5568de3fdcd333a31766bff08daf4ca0c2de1f1608ebb4aef855d9d0248",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/03_Sozialgerichtliches_Verfahren/P02_Klage_Entwurf.pdf",
+    "pdf_sha256": "671b7168017893d3531058a989a12a45ef59118ed2d9cf40f6ff392e56fa6d1a"
+  },
+  {
+    "source": "03_Sozialgerichtliches_Verfahren/P03_Klageerwiderung_DRV_Entwurf.docx",
+    "source_sha256": "3672f9f621a927fa22250a07372472507e85d2b2293c44211445754366b36e3b",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/03_Sozialgerichtliches_Verfahren/P03_Klageerwiderung_DRV_Entwurf.pdf",
+    "pdf_sha256": "5d61763931b192ac9c334aee90c29d2fbc3ebdfe13fa8a3a3513a9949f633d1f"
+  },
+  {
+    "source": "04_Registerarchiv_und_Nachreichung/R01_Archivnachricht_Registerordner.eml",
+    "source_sha256": "4f360bd06e2509e06bb1b1b8176799157ebb60cab3c20d60f4b97f61cfa7f0d9",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/04_Registerarchiv_und_Nachreichung/R01_Archivnachricht_Registerordner.pdf",
+    "pdf_sha256": "1e736dca15fd55456440113f4d74943d54dcd4c78c30c572fba1db43a992cd71"
+  },
+  {
+    "source": "04_Registerarchiv_und_Nachreichung/R02_Gesellschaftsvertrag_2021_Registerkopie.docx",
+    "source_sha256": "7898f620a76ecc9b2c0da43e4c3a9be80b93f9258e0cb1baeed7b004ebc82b81",
+    "pdf": "docs/workshops/status-notariat/lesefassungen/04_Registerarchiv_und_Nachreichung/R02_Gesellschaftsvertrag_2021_Registerkopie.pdf",
+    "pdf_sha256": "85b93128b90e5342c1d7c53fc04e8bde39a3bb75283a7ff229d7c08546ace9cb"
+  },
+  {
+    "source": "04_Registerarchiv_und_Nachreichung/R03_Protokoll_Gesellschafterversammlung_2022.pdf",
+    "source_sha256": "b7543ee37e1b45c8cba24fb83a3f450f9ffe85fdd6c49f50579a82ee0266a068",
+    "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/04_Registerarchiv_und_Nachreichung/R03_Protokoll_Gesellschafterversammlung_2022.pdf",
+    "pdf_sha256": "b7543ee37e1b45c8cba24fb83a3f450f9ffe85fdd6c49f50579a82ee0266a068"
+  },
+  {
+    "source": "04_Registerarchiv_und_Nachreichung/R04_Protokoll_Gestaltungsverhandlung_Juli_2026.pdf",
+    "source_sha256": "ee0eaada95e9a7af9eb976143b88e4244d8607b2610f0d2d3b2d84ad07095f49",
+    "pdf": "testakten/neuralis-medtech-erlangen-gestaltungsakte/04_Registerarchiv_und_Nachreichung/R04_Protokoll_Gestaltungsverhandlung_Juli_2026.pdf",
+    "pdf_sha256": "ee0eaada95e9a7af9eb976143b88e4244d8607b2610f0d2d3b2d84ad07095f49"
   }
 ]

@@ -1,5 +1,21 @@
 # Familienrecht — Wechselmodell, Unterhalt und selbstständiges Einkommen in Kiel
 
+<!-- reserved-example-contacts -->
+E-Mail-Adressen mit der Endung `.example` gehören zu den fiktiven Beteiligten dieser Akte.
+
+
+<!-- BEGIN familienrecht-kursakte -->
+## Diese Akte im Familienrechtskurs
+
+Kopieren Sie den Prompt aus dem [Kursstart](Grundakte/Kursstart.md) in einen leeren Chat. Der kurze Sachverhalt reicht für die erste Antwort. Für die Arbeit mit Unterlagen enthält derselbe Prompt den GitHub-Download der Bestandsakte. Das Kurspaket bietet zusätzlich eine ausgewählte Grundakte und eine getrennte Nachlieferung. Darin liegt `Kursstart.md` direkt im Hauptordner.
+
+> Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
+>
+> This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
+
+[Kursakte mit Grundakte und Nachlieferung (ZIP)](../../docs/downloads/familienrecht/kursakte-familienrecht-wechselmodell-unterhalt-selbststaendige-kiel.zip)
+<!-- END familienrecht-kursakte -->
+
 <!-- BEGIN gesamt-pdf-section (autogen) -->
 ## Akte komplett herunterladen
 

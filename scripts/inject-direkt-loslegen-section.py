@@ -23,7 +23,7 @@ from release_routing import case_asset_url, rewrite_case_asset_urls, plugin_asse
 from prompt_profiles import enabled, formats, standalone_kinds
 from urllib.parse import quote
 
-from testakte_zip_common import working_dump_flat_pairs
+from plugin_case_files import has_plugin_local_testakte, combined_pdf
 from testakte_disclaimer import NOTICE_MARKDOWN
 from testakte_download_notices import ensure_download_notices
 from readme_decimal_headings import OPT_IN, normalize_decimal_headings, title_text
@@ -391,6 +391,19 @@ def first_product(directory: Path, plugin_name: str) -> str:
 
 
 def quickstart_section(plugin_name: str, directory: Path) -> str:
+    if plugin_name == "fachanwalt-familienrecht":
+        from familienkurs_akten import bestandsakte_url
+
+        url = bestandsakte_url("familienrecht-zugewinn-kryptowerte-ferienwohnung-passau")
+        return f"""## In 30 Sekunden starten
+
+Kopieren Sie den Absatz in einen leeren Chat. Für den ersten Durchgang genügt der geschilderte Fall. Wenn die Gruppe anschließend mit Belegen arbeiten möchte, laden Sie die öffentliche Bestandsakte über den Link im Prompt herunter und wählen die Unterlagen selbst aus.
+
+{NOTICE_MARKDOWN}
+
+> Milena Krammer will wissen, ob ihr Mann Sebastian Bitcoin beiseitegeschafft hat. Auf seinem Konto erscheint eine Zahlung über 9.500 Euro an einen Zahlungsdienst für Kryptobörsen. Erkläre Milena, was sie aus dieser Buchung ableiten kann. Nenne zwei Belege, die ihr bei der Klärung helfen. Wenn ich anschließend Unterlagen hochlade, ergänze dieselbe Antwort um Fundstelle, gesicherte Erkenntnis und verbleibende Frage. GitHub-Download der Bestandsakte (ZIP) · [{url}]({url})
+
+Im [Kursführer](KURS.md) finden Sie entsprechende Einstiege zu allen zwölf Akten. Für ein eigenes Mandat verwenden Sie Ihren Sachverhalt und die dazugehörigen Belege."""
     if plugin_name == "betriebsvereinbarungen":
         return """## In 30 Sekunden starten
 
@@ -548,16 +561,6 @@ Startsatz für {title}:
 Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen."""
 
 
-def has_plugin_local_testakte(directory: Path) -> bool:
-    testakte = directory / "testakte"
-    if not testakte.is_dir():
-        return False
-    return any(
-        not {"downloads", "pruefung"} & set(path.relative_to(testakte).parts)
-        for path, _ in working_dump_flat_pairs(testakte, include_gesamt_pdf=False)
-    )
-
-
 def testakte_count(directory: Path, akten_slugs: list[str]) -> int:
     return len(akten_slugs) + int(has_plugin_local_testakte(directory))
 
@@ -597,8 +600,8 @@ def testakten_section(plugin_name: str, directory: Path, akten_slugs: list[str])
             "",
         ]
     if has_plugin_local_testakte(directory):
-        pdf = directory / "testakte" / "gesamt-pdf" / "testakte_gesamt.pdf"
-        pdf_link = "[Gesamt-PDF](testakte/gesamt-pdf/testakte_gesamt.pdf)" if pdf.is_file() else "nicht vorhanden"
+        pdf = combined_pdf(directory / "testakte")
+        pdf_link = f"[Gesamt-PDF]({pdf.relative_to(directory).as_posix()})" if pdf.is_file() else "nicht vorhanden"
         lines.append(
             "| Pluginlokale Akte | "
             f"{pdf_link} | "
@@ -614,8 +617,8 @@ def testakten_section(plugin_name: str, directory: Path, akten_slugs: list[str])
         lines.append(
             f"| [{title}]({relative_link(directory, TESTAKTEN_DIR / slug / 'README.md')}) | "
             f"[Gesamt-PDF]({pdf_rel}) | "
-            f"[`testakte-{slug}.zip`]({case_asset_url(slug, root=REPO)}) | "
-            f"[`testakte-{slug}-einzelpdfs.zip`]({case_asset_url(slug, '-einzelpdfs', root=REPO)}) |"
+            f"[`testakte-{slug}.zip`]({case_asset_url(slug, root=REPO, from_directory=directory)}) | "
+            f"[`testakte-{slug}-einzelpdfs.zip`]({case_asset_url(slug, '-einzelpdfs', root=REPO, from_directory=directory)}) |"
         )
     testakten_overview = relative_link(directory, TESTAKTEN_DIR / "README.md")
     lines.extend(["", f"[Alle Testakten und Fachzuordnungen]({testakten_overview})"])
@@ -725,7 +728,7 @@ Starten Sie die lokale App nach der Anleitung in dieser README. Die Installation
         skill_note = f"Alle {count} Skills sind unmittelbar enthalten. Werkstatt und Mini-Prompt sind separate eigenständige Markdown-Downloads. Einzelne Skill-Downloads benötigen ihre verlinkten Referenzen zusätzlich. Die Sprachbearbeitung orientiert sich an Einfacher Sprache, ist aber nicht zertifiziert. Das Paket ist ein Experiment und keine Rechtsberatung."
         skill_note_en = f"All {count} skills are directly included. Workshop and mini prompt are separate standalone Markdown downloads. Individual skill downloads need their linked references. The language workflow aims at plain language without certified conformity. This is an experiment, not legal advice."
     elif plugin_name == "pflegerecht-sgb-xi":
-        skill_note = "Alle zehn Skills sind unmittelbar enthalten, einschließlich des Hauptskills pflegefall-bearbeiten. Werkstatt und Mini-Prompt sind separate eigenständige Downloads. Vorhandene Pflegeakten bleiben an ihren bisherigen Orten verlinkt. Einzelne Skill-Downloads benötigen ihre verlinkten Referenzen zusätzlich."
+        skill_note = "Alle zehn Skills sind unmittelbar enthalten, einschließlich des Hauptskills pflegefall-bearbeiten. Werkstatt und Mini-Prompt sind separate eigenständige Downloads. Über die Aktenübersicht gelangen Sie zu den Pflegefällen. Einzelne Skill-Downloads benötigen ihre verlinkten Referenzen zusätzlich."
         skill_note_en = "All ten skills are directly included, including the main care-case workflow. Workshop and mini prompt are separate standalone downloads. Existing care cases remain linked at their original locations. Individual skill downloads need their supporting references."
     elif plugin_name == "sozialversicherungspflicht-pruefer":
         skills_total = len(list((directory / "skills").glob("*/SKILL.md")))
@@ -739,6 +742,16 @@ Starten Sie die lokale App nach der Anleitung in dieser README. Die Installation
     elif plugin_name == "bauwirtschaft":
         skill_note = "Zehn auswählbare Skills führen zu allen 29 vollständigen Fachmodulen: zwanzig für konkrete Projektaufgaben und neun für die HOAI-Leistungsphasen bei Gebäuden und Innenräumen. Wähle den Arbeitsweg nach dem verlangten Ergebnis; er lädt die passende Projekt- oder Phasenvertiefung. Die [Fachbibliothek](FACHMODULE.md) enthält sämtliche Fachtexte. Die neun zusätzlichen Phasen-Werkstätten und ihre eigenen Schulungsakten stehen in der [Phasenübersicht](../docs/bauwirtschaft-hoai-phasen.md). Technische Prüfungen und Freigaben bleiben bei den dafür zuständigen Fachleuten."
         skill_note_en = "Ten selectable skills cover all 29 complete specialist modules: twenty project tasks and nine building-planning phases. Choose the workflow for the requested result; it loads the relevant task or phase guidance. The [specialist library](FACHMODULE.md) retains every module. The [phase index](../docs/bauwirtschaft-hoai-phasen.md) links nine separate workshops and practice files. Technical inspections and approvals remain with the responsible professionals."
+    if plugin_name == "fachanwalt-familienrecht":
+        description = (
+            "Bearbeiten Sie ein familienrechtliches Mandat von der ersten E-Mail bis zur Berechnung, "
+            "zum Antrag oder zur Vertragsklausel. Für die Arbeit mit einer Gruppe stehen zwölf "
+            "gestufte Fälle zur Verfügung. Jeder Fallprompt beginnt mit einem kurzen Sachverhalt. "
+            "Er enthält einen Auftrag für den leeren Chat und den direkten GitHub-Download "
+            "für die anschließende Arbeit mit Belegen. "
+            "[Kursführer](KURS.md) · [Plugin für die Kursakten](../docs/downloads/familienrecht/fachanwalt-familienrecht.zip) "
+            "· [Kurs-Werkstatt](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-familienrecht/fachanwalt-familienrecht-werkstatt.md)"
+        )
     if plugin_name == "patentrecht":
         description = (
             "Für Patentanmelder, Patentabteilungen und ihre Vertretung. Prüfen Sie einen vorhandenen Anspruchssatz "

@@ -7,7 +7,6 @@ from aktenarbeit_katalog import verweise as schriftstuecke
 from akteneingang.quellen import ROOT, catalogs
 from akteneingang.vertiefung import fachredaktion
 from akteneingang.verweise import central_row, links, routes
-from release_routing import case_asset_url
 from testakte_disclaimer import NOTICE_MARKDOWN
 
 HEADER = """# Arbeitsakten mit Eingangspost
@@ -66,13 +65,12 @@ def fachkatalog(records, check):
             fachgebiete.update(gebiete)
         for gebiet in fachgebiete:
             gruppen[gebiet].append(key)
-    neuralis_release = case_asset_url("neuralis-medtech-erlangen-gestaltungsakte").rsplit("/", 1)[0]
     lines = [
         "# Fachakten mit fortgeführter Eingangspost",
         "",
         f"Die Auswahl umfasst {len(alle)} eigenständige Akten. Fälle mit mehreren fachlichen Schwerpunkten erscheinen in den jeweiligen Abschnitten.",
         "",
-        f"Der [Bestandsnachweis mit Prüfsummen](fachausgabe.json) gehört zur Sammelausgabe `grundakten-fachakten-v1.1.0`. Für die Neuralis-Vollakte mit 43 Belegen gelten der [Bestandsnachweis]({neuralis_release}/release-bestand.json) und die [Prüfsummen der Einzelausgabe]({neuralis_release}/checksums-sha256.txt).",
+        "Der [Bestandsnachweis mit Prüfsummen](fachausgabe.json) gehört zur Sammelausgabe `grundakten-fachakten-v1.1.0`. Für die Neuralis-Akte mit den sozialgerichtlichen Entwürfen gilt der [Einzelnachweis mit Prüfsummen](../downloads/neuralis/bestand.json).",
         "",
         "Öffnen Sie zunächst das Arbeits-ZIP des Falls. Unter `Grundakte/00_Posteingang` stehen der ausgebaute Erstkontakt, anschließende Nachrichten und die dazugehörigen Belege. Eine Antwort lässt sich über den Nachrichtenkopf ihrer Anfrage zuordnen. Wenn eine Datei mitgeschickt wurde, können Sie die Anlage direkt aus der E-Mail öffnen.",
         "",
@@ -94,7 +92,7 @@ def fachkatalog(records, check):
         ]
         for key in sorted(keys):
             slug = records[key].get("id", key.split("/")[-1])
-            native, pdfs = links(key)
+            native, pdfs = links(key, neuralis_dir="../downloads/neuralis")
             if records[key].get("nur_original"):
                 pdfs = "Originalformat-ZIP"
             lines.append(f"| {title(key, slug)} | {native} | {pdfs} |")
@@ -125,7 +123,7 @@ def main():
         for key, (slug, part) in targets.items():
             if key.startswith("testakten/") != central:
                 continue
-            native, printpack = links(key)
+            native, printpack = links(key, neuralis_dir="../downloads/neuralis")
             if records[key].get("nur_original"):
                 printpack = "Originalformate"
             name = title(key, slug)

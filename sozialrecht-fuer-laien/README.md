@@ -120,7 +120,7 @@ Rechtsstand der Quellenprüfung: 30.09.2026. [Fristen und Verfahrenswege](refere
 
 ## 1.10. Weitere Pakete
 
-Das größere Paket [Selbstvertreter Sozialgericht](../selbstvertreter-sozialgericht/README.md) bleibt unverändert verfügbar. Dieses neue Paket bietet bewusst nur zehn Wege. Für vertiefte Pflegefragen gibt es [Pflegerecht SGB XI](../pflegerecht-sgb-xi/README.md). Für andere juristische Texte hilft [Jura in einfacher Sprache](../jura-in-einfacher-sprache/README.md).
+Dieses Plugin führt durch zehn typische Anliegen. Die Vorbereitung eines eigenen Gerichtsverfahrens unterstützt [Selbstvertreter Sozialgericht](../selbstvertreter-sozialgericht/README.md). Für vertiefte Pflegefragen gibt es [Pflegerecht SGB XI](../pflegerecht-sgb-xi/README.md). Für andere juristische Texte hilft [Jura in einfacher Sprache](../jura-in-einfacher-sprache/README.md).
 
 <!-- decimal-anchor --> <a id="english-overview"></a>
 

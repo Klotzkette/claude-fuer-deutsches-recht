@@ -117,6 +117,8 @@ def body_blocks(brief):
                 yield "Fundstelle", clean(entry["source"])
             if entry.get("text"):
                 yield "Text", clean(entry["text"])
+            if entry.get("table"):
+                yield "Tabelle", entry["table"]
     if brief.get("fields"):
         yield "Abschnitt", f"{number + 1}. Zur Bearbeitung"
         for label in brief["fields"]:
@@ -367,10 +369,13 @@ def _pdf(brief, blocks, accent, kind, sender):
             story.append(line)
         else:
             paragraph = par(value, name)
+            if name == "Beleg" and [block[0] for block in blocks[i + 1:i + 3]] == ["Fundstelle", "Tabelle"]:
+                story.append(CondPageBreak(35 * mm))
             if i + 1 < len(blocks) and blocks[i + 1][0] == "Tabelle":
                 # Ein großer Tabellenkörper darf den Abschnittstitel nicht auf ein leeres Blatt ziehen.
                 paragraph.keepWithNext = False
-                story.append(CondPageBreak(28 * mm))
+                if name != "Fundstelle":
+                    story.append(CondPageBreak(28 * mm))
             story.append(paragraph)
     pdf.build(story)
     return file.getvalue()

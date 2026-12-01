@@ -22,7 +22,7 @@ if __name__ == "__main__":
 
     parse_generator_cli(__doc__)
 
-from release_routing import plugin_asset_url
+from release_routing import marketplace_version, platform_plugin_asset_url
 import json
 import re
 import sys
@@ -145,6 +145,7 @@ def plugin_overview_table(plugins: list[tuple[str, list[str]]]) -> str:
         alphabetical_navigation(plugins),
         "",
     ]
+    platform_version = marketplace_version(REPO_ROOT)
     for label, items in grouped_plugins(plugins):
         lines.extend(
             [
@@ -156,7 +157,7 @@ def plugin_overview_table(plugins: list[tuple[str, list[str]]]) -> str:
         )
         for name, skills in items:
             source_rel = _source_rel_for(name)
-            zip_url = plugin_asset_url(name, root=REPO_ROOT)
+            zip_url = platform_plugin_asset_url(name, platform_version)
             werkstatt_url = markdown_download_url(f"{source_rel}/{name}-werkstatt.md")
             schnellstart_url = markdown_download_url(f"{source_rel}/{name}-schnellstart.md")
             workshop_download = " · ".join(f"[Werkstatt-{ext.upper()} herunterladen]({markdown_download_url(f'{source_rel}/{name}-werkstatt.{ext}')})" for ext in formats(name)) if enabled(name, "werkstatt") else "Nicht vorgesehen"
@@ -181,7 +182,7 @@ def _source_rel_for(name: str) -> str:
 def plugin_detail_page(name: str, skills: list[str], version: str) -> str:
     _source_rel = _source_rel_for(name)
     skills_dir = REPO_ROOT / _source_rel / "skills"
-    plugin_zip = plugin_asset_url(name, root=REPO_ROOT)
+    plugin_zip = platform_plugin_asset_url(name, marketplace_version(REPO_ROOT))
     werkstatt_md = markdown_download_url(f"{_source_rel}/{name}-werkstatt.md")
     schnellstart_md = markdown_download_url(f"{_source_rel}/{name}-schnellstart.md")
     md_zip = f"{GH_RELEASE}/alle-skills-markdown.zip"

@@ -12,7 +12,7 @@ if __name__ == "__main__":
 import json
 import re
 from pathlib import Path
-from release_routing import rewrite_case_asset_urls, validate_plugin_version, validate_version
+from release_routing import RELEASE_BASE, primary_tag, rewrite_case_asset_urls, validate_plugin_version, validate_version
 
 from readme_display import catalog_description
 from aktenbestand import zaehlung
@@ -112,7 +112,7 @@ def build_catalog(plugins: list[dict]) -> str:
         )
         for plugin in groups[label]:
             name = plugin["name"]
-            description = catalog_description(plugin, REPO / source_rel(plugin))
+            description = catalog_description(plugin, REPO / source_rel(plugin), REPO)
             lines.append(f"| [`{name}`](./{source_rel(plugin)}) | {description} |")
         lines.extend(["", "</details>", ""])
     lines.append(END)
@@ -159,7 +159,7 @@ def build_subject_index(plugins: list[dict], version: str) -> str:
     for plugin in sorted(plugins, key=lambda p: p["name"]):
         source = source_rel(plugin)
         count = sum(1 for _ in (REPO / source / "skills").glob("*/SKILL.md"))
-        description = catalog_description(plugin, REPO / source_rel(plugin))
+        description = catalog_description(plugin, REPO / source_rel(plugin), REPO / "references")
         lines.append(f"| [`{plugin['name']}`](../{source}/) | {description} | `{plugin['version']}` | {count} |")
     return "\n".join(lines) + "\n"
 
@@ -176,6 +176,12 @@ def main() -> int:
     version = validate_version(marketplace["version"])
     for plugin in plugins:
         validate_plugin_version(plugin, version, root=REPO)
+    tag = primary_tag(version)
+    updated = re.sub(
+        r"\[Plattformrelease v\d+\.\d+\.\d+\]\(" + re.escape(RELEASE_BASE) + r"/tag/v\d+\.\d+\.\d+\)",
+        f"[Plattformrelease {tag}]({RELEASE_BASE}/tag/{tag})",
+        updated,
+    )
     updated = re.sub(r"(\| \*\*Plugin-Version / Arbeitsstand\*\* \| `)v\d+\.\d+\.\d+", lambda m: m[1] + "v" + version, updated)
     testakten = update_testakten_count(TESTAKTEN_README.read_text(encoding="utf-8"), counts["central_testakten"])
     updated = rewrite_case_asset_urls(updated, version=marketplace["version"])

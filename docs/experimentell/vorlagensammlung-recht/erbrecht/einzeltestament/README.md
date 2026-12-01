@@ -45,9 +45,9 @@ Ungeeignet bzw. abzugrenzen: Nicht geeignet als gemeinschaftliches Ehegattentest
 
 Für die Errichtung gilt keine Frist, wohl aber die Formstrenge des § 2247 BGB: Der gesamte Text muss von der ersten bis zur letzten Zeile eigenhändig geschrieben und am Schluss mit Vor- und Zunamen unterschrieben sein; Nachträge unterhalb der Unterschrift bedürfen einer erneuten Unterschrift. Ort und Datum sind Soll-Angaben (§ 2247 Abs. 2 BGB) — fehlen sie und lässt sich die Errichtungszeit nicht anderweitig feststellen, ist das Testament nach § 2247 Abs. 5 BGB unter Umständen ungültig; deshalb stets vollständig datieren. Minderjährige ab 16 Jahren und Personen, die Geschriebenes nicht lesen können, können nur öffentlich vor der Notarin oder dem Notar testieren (§§ 2233, 2247 Abs. 4 BGB). Der Widerruf ist jederzeit formgerecht möglich (§§ 2253–2258 BGB). Nach dem Erbfall besteht die unverzügliche Ablieferungspflicht beim Nachlassgericht (§ 2259 BGB); wer ein Testament unterdrückt, riskiert Erbunwürdigkeit (§ 2339 Abs. 1 Nr. 4 BGB) und Strafbarkeit wegen Urkundenunterdrückung.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Diesen Text vollständig mit der Hand schreiben. Nichts drucken oder tippen. Den gesamten nachfolgenden Text (angepasst auf die eigene Situation) eigenhändig niederschreiben und am Ende unterschreiben.
 - Vor- und Nacherbschaft bindet den Nachlass langfristig und löst erhöhten Verwaltungsaufwand aus (Verzeichnispflichten, Verfügungsbeschränkungen §§ 2113 ff. BGB, Nacherbenvermerk im Grundbuch); nur nach Beratung einsetzen. Nicht mit der bloßen Ersatzerbschaft nach Abschnitt 2 der Vorlage verwechseln.

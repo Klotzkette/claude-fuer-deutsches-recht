@@ -100,7 +100,7 @@ Apache-2.0 OR MIT — Auswahl beim Empfänger.
 
 ## Quellen-Disclaimer
 
-Reformstatus punktuell geprüft am 16.10.2026: Die veröffentlichte [VO (EU) 2026/2202, Artikel 3](https://eur-lex.europa.eu/eli/reg/2026/2202/oj/eng/pdf) ist erst ab 23.10.2027 anzuwenden. Für frühere Reisen dürfen ihre Änderungen nicht vorgezogen werden; Veröffentlichung und Anwendbarkeit sind getrennt zu behandeln. Gelesen wurde die amtlich indexierte Anwendungsvorschrift, nicht der gesamte Reformtext; der direkte Abruf war zugangsbeschränkt. Die vorhandenen Entscheidungsanker wurden dadurch nicht erneut verifiziert.
+Zeitlicher Anwendungsbereich (Quellenstand 16.10.2026): Die veröffentlichte [VO (EU) 2026/2202, Artikel 3](https://eur-lex.europa.eu/eli/reg/2026/2202/oj/eng/pdf) ist erst ab 23.10.2027 anzuwenden. Für frühere Reisen dürfen ihre Änderungen nicht vorgezogen werden; Veröffentlichung und Anwendbarkeit sind getrennt zu behandeln. Gelesen wurde die amtlich indexierte Anwendungsvorschrift, nicht der gesamte Reformtext; der direkte Abruf war zugangsbeschränkt. Für die einzelnen Gerichtsentscheidungen gelten die im Quellenverzeichnis angegebenen Nachweise.
 
 Quellenregel: Keine Kommentar-, Handbuch- oder Aufsatzfundstellen aus Modellwissen; Literatur nur mit Nutzerquelle oder lizenziertem Live-Zugriff.
 

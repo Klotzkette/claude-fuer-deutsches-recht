@@ -42,9 +42,9 @@ Wird später eine Befristung, eine befristete Anschlussvereinbarung oder ein bef
 
 Fristen und Form: Der Arbeitsvertrag selbst ist formfrei wirksam; die Schriftform sichert den Nachweis und erfüllt zugleich die NachwG-Pflichten. Zwingende Formregeln bleiben punktuell: Kündigung und Auflösungsvertrag nur schriftlich, elektronische Form ausgeschlossen (§ 623 BGB); jede spätere Befristungsabrede nur nach § 14 Abs. 4 TzBfG (eigenhändige Unterschriften oder qualifizierte elektronische Signatur, stets vor Arbeitsaufnahme). Die NachwG-Fristen laufen gestaffelt ab dem ersten Arbeitstag (§ 2 Abs. 1 NachwG); seit dem 1. Januar 2025 genügt außerhalb der Branchen des § 2a Abs. 1 SchwarzArbG die Textform mit Empfangsnachweis, auf Verlangen bleibt die Papierfassung geschuldet. Für Streitigkeiten gilt: Kündigungsschutzklage binnen drei Wochen (§ 4 Satz 1 KSchG, Fiktion des § 7 KSchG), AGG-Entschädigung binnen zwei Monaten geltend machen (§ 15 Abs. 4 AGG) und binnen drei Monaten einklagen (§ 61b Abs. 1 ArbGG); die vertragliche zweistufige Ausschlussfrist des Abschnitts 17 (je drei Monate, Textform) läuft daneben und nimmt Mindestlohn, Vorsatz- und AGG-Ansprüche ausdrücklich aus.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - (Hinweis: Eine unterschiedliche Vergütung für gleiche oder gleichwertige Arbeit kann bei Hinzutreten eines geschlechtsbezogenen Merkmals nach § 22 des Allgemeinen Gleichbehandlungsgesetzes (AGG) eine Benachteiligung vermuten lassen. Ab Erreichen der Schwellenwerte des Entgelttransparenzgesetzes (EntgTranspG) bestehen Auskunftsansprüche der Beschäftigten; die unionsrechtliche Entgelttransparenzrichtlinie verschärft die Pflichten, deren Umsetzungsstand vor Verwendung live zu prüfen ist.)
 

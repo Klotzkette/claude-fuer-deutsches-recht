@@ -8,9 +8,11 @@ import json
 from pathlib import Path
 import subprocess
 
-from akten_erhaltungsfassungen import register as aktenregister, vorher as vor_aktenausgabe
+from akten_erhaltungsfassungen import modefuchs_belegt, register as aktenregister, vorher as vor_aktenausgabe
 from akteneingang.verweise import central_row
 from consolidation_editions import archived, previous, register as edition_register, sha
+from familienkurs_akten import kursreadme_slug, vor_kursverweis
+from readme_editions_500 import before_platform500, rows as platform_readmes
 from skill_limits import MAX_ACTIVE_SKILLS_PER_PLUGIN
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -77,9 +79,12 @@ def same_stored_blob(path: Path, expected: str, root: Path, name: str, baseline:
     proof = edition_register(root) if proof is None else proof
     content = None
     aktenfassung = aktenregister(root).get("dateien", {}).get(name)
-    if name in proof.get("edition", {}) or name in proof.get("preceding", {}) or aktenfassung:
+    readme_edition = Path(name).name == "README.md" and name in platform_readmes(root)
+    if (readme_edition or name in proof.get("edition", {}) or name in proof.get("preceding", {})
+            or aktenfassung or modefuchs_belegt(root, name) or kursreadme_slug(name)):
         try:
-            content = previous(root, name, vor_aktenausgabe(root, name, path.read_bytes()))
+            original = vor_kursverweis(name, before_platform500(root, name, path.read_bytes()))
+            content = previous(root, name, vor_aktenausgabe(root, name, original))
             content = previous(root, name, content, stage="preceding")
         except ValueError:
             return False
@@ -197,7 +202,7 @@ def check(root: Path, registry: dict, inventory: dict) -> list[str]:
     for name in proof.get("edition", {}):
         path = inside(root, name)
         try:
-            previous(root, name, vor_aktenausgabe(root, name, path.read_bytes()))
+            previous(root, name, vor_aktenausgabe(root, name, before_platform500(root, name, path.read_bytes())))
         except (ValueError, OSError) as exc:
             errors.append(str(exc))
     for name, expected in proof.get("legacy_files", {}).items():

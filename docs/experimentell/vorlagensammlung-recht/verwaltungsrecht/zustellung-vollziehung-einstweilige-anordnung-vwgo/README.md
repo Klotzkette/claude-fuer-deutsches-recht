@@ -53,9 +53,9 @@ Diese Vorlage ersetzt keine anwaltliche, notarielle, steuerliche, aufsichtsrecht
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Bei einstweiligen Anordnungen nach § 123 VwGO sind Tenor, Zustellungsadressat, Umsetzungsfrist, behördliche Zuständigkeit und der einschlägige Vollstreckungsweg aus dem konkreten Beschluss abzuleiten; ein zivilprozessuales Vollziehungsschema darf nicht schematisch übernommen werden.
 - Rechtsprechung und Behördenpraxis werden nicht aus Modellwissen übernommen; konkrete Zitate werden erst nach Live-Prüfung ergänzt.

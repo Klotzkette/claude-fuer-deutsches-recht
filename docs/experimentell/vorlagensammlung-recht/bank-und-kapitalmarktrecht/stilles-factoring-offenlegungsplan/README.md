@@ -64,9 +64,9 @@ Abgrenzung: Diese Vereinbarung ist der Offenlegungs- und Eskalationsplan zu eine
 
 Fristen und Form: Fristkritisch sind die Weiterleitungsfrist für Debitorenzahlungen (Abschnitt 2.4.1 und 2.4.5 der Vorlage), die Anzeigefrist der Anschlusskundin bei Triggerereignissen und Pfändungen (Abschnitt 3.2), die Beanstandungsfrist des Factors (Abschnitt 4.2) und die Heilungsfrist vor Kündigung (Abschnitt 8.2). Die Abtretungsanzeige ist formfrei; Nachweisbarkeit des Zugangs entscheidet über die Umleitungswirkung — Versand mit Zugangsnachweis ist deshalb Vertragsstandard.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Stilles Factoring ist operativ heikel: Drittschuldnerzahlung, Abtretungsanzeigen, Datenschutz und Insolvenzrisiken müssen vor jeder Offenlegung aktenfest geprüft werden.
 - Rechtsprechung, Behördenpraxis und Registerdaten werden nicht aus Modellwissen übernommen, sondern vor Mandatsverwendung anhand amtlicher oder primärer Quellen geprüft.

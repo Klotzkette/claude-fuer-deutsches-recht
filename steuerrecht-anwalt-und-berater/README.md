@@ -143,7 +143,7 @@ Für bargeldintensive Betriebe verbindet der Schwerpunkt Kassenmängel, Warenbes
 Wenn du das hier öffnest, willst du einen Steuerbescheid prüfen und Einspruch oder Klage tragfähig begründen.
 > **Hinweis: Dieses Plugin deckt zugleich den vollständigen Fachbereich des Fachanwalts für Steuerrecht ab.**
 >
-> Es gibt **kein eigenes Plugin `fachanwalt-steuerrecht`** – dieser frühere Pfad ist als Redirect erhalten. Die gesamten Skills, Vorlagen und Workflows sind hier gebündelt, weil sich anwaltliche und steuerberatende Sicht im Mandat überlappen und ein gemeinsames Plugin Doppelpflege erspart. Die Skills decken sämtliche **FAO-§-9-Bereiche** ab – vom materiellen Steuerrecht über Steuerverfahrensrecht und Steuerstrafrecht bis zu Bilanz- und Buchführungsrecht.
+> Rechtsanwälte und Steuerberatende können mit denselben Skills, Vorlagen und Workflows die steuerlichen und verfahrensrechtlichen Fragen eines Mandats bearbeiten. Die Skills decken sämtliche **FAO-§-9-Bereiche** ab – vom materiellen Steuerrecht über Steuerverfahrensrecht und Steuerstrafrecht bis zu Bilanz- und Buchführungsrecht.
 >
 > **Mapping FAO § 9 → Skills-Bereiche** (Auswahl, vollständige Liste unter `./skills/`):
 >

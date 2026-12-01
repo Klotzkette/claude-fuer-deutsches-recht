@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """Baut die beiden zusammengeführten Fachplugins und prüft jedes Archivmitglied gegen seinen Quelltext."""
 import argparse
+import hashlib
 import importlib
 import io
 from pathlib import Path
 from zipfile import ZIP_STORED, ZipFile, ZipInfo
 
+from readme_editions_500 import before_platform500
 from package_readme import render_readme
+from consolidation_editions import before_praxismaterial
+from insolvenzpraxis_paket import BESTAND, PLUGIN
 
 ROOT = Path(__file__).resolve().parents[1]
 TAG = "insolvenz-fachbereich-v445.36.10"
@@ -18,13 +22,24 @@ builder = importlib.import_module("build-skill-quality-release")
 def package(plugin, root=ROOT, *, portable=False):
     directory = root / plugin
     files = builder.source_files(root, directory)
+    if plugin == PLUGIN:
+        # Diese drei Themenordner gehören zur Arbeitsausgabe nach v445.36.10.
+        files = {name: path for name, path in files.items() if name.split("/", 1)[0] not in BESTAND}
+        notice = files.get("README.txt")
+        if notice is not None:
+            previous_notice = before_platform500(root, notice.relative_to(root).as_posix(), notice.read_bytes())
+            if hashlib.sha256(previous_notice).hexdigest() != "71780231755d9aa92f021a41bfc8b51df9acf2fd5a1502a0d9c1b3f2e89c8165":
+                raise ValueError(f"{notice}: Arbeitsausgabe hat einen unbekannten Wurzelhinweis")
+            del files["README.txt"]
     builder.check_manifests(files, plugin, VERSION)
     builder.verify_reachability(files)
     prefix = plugin + "/" if portable else ""
     archive = io.BytesIO()
     with ZipFile(archive, "w") as output:
         for name, source in sorted(files.items()):
-            data = (render_readme(root, directory, files, None, name=name, release_tag=TAG)
+            data = (render_readme(root, directory, files, None, name=name, release_tag=TAG,
+                                  read_source=lambda path: before_praxismaterial(
+                                      root, path.relative_to(root).as_posix(), path.read_bytes()))
                     if source.name == "README.md" else source.read_bytes())
             info = ZipInfo(prefix + name, (1980, 1, 1, 0, 0, 0))
             info.create_system = 3

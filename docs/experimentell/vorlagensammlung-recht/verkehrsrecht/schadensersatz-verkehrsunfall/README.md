@@ -36,9 +36,9 @@ Abgrenzung: Läuft parallel ein Bußgeld- oder Strafverfahren gegen den eigenen 
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Das Werkstattrisiko nach BGH, Urteil vom 16. Januar 2024 — VI ZR 253/22, schützt den Geschädigten innerhalb seiner Grenzen auch vor nicht erkennbar überhöhten Rechnungspositionen. Ist die Werkstattrechnung noch unbezahlt, kann der Geschädigte die vom Werkstattrisiko erfassten Reparaturkosten grundsätzlich nur als Zahlung an die Werkstatt Zug um Zug gegen Abtretung seiner Ansprüche gegen die Werkstatt verlangen; Zahlungsstand, Antrag und Abtretung sind deshalb aufeinander abzustimmen. Quelle: [BGH VI ZR 253/22](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Gericht=bgh&anz=1&nr=136422&pos=0).
 

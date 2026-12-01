@@ -7,8 +7,9 @@ from pathlib import Path
 import re
 from zipfile import ZipFile
 
+from aktenarbeit_excel import excel_auszuege
 from aktenarbeit_prueffragen import PRUEFFRAGEN
-from aktenarbeit_quellen import attached_mail, evidence_excerpt, extract, german_date, local_bytes, local_reference, saetze, source_name
+from aktenarbeit_quellen import attached_mail, evidence_excerpt, extract, german_date, local_bytes, local_reference, saetze, source_name, words
 from akteneingang.quellen import DATA
 
 FAMILIEN = {
@@ -34,6 +35,14 @@ WERTUNGSUNTERLAGEN = {
     },
     "interstate-11-it-baupruefung": {
         "04_bieterfrage_und_antwort.txt": "Textabsatz 3", "06_wertungsbogen.xlsx": "Aufstellung!A6",
+    },
+}
+
+# Der Preisbeleg kommt zusätzlich zu den festgelegten Textstellen aus der Grundakte.
+ZUSATZTABELLEN = {
+    "interstate-11-it-baupruefung": {
+        "05_eingereichte_preise.xlsx": ("Aufstellung!A8:E12", 4),
+        "06_wertungsbogen.xlsx": ("Aufstellung!A8:F10", 2),
     },
 }
 
@@ -120,17 +129,49 @@ def fundstellen(root, key, addresses, query, vorgabe):
     ergebnis = []
     for address in addresses:
         data = local_bytes(root, address)
-        if VERFAHRENSAKTE.search(key) or Path(source_name(address)).suffix.lower() not in STOFF:
+        name = source_name(address)
+        suffix = Path(name).suffix.lower()
+        tabellen = []
+        if VERFAHRENSAKTE.search(key) or suffix not in STOFF:
             quote, point = "", ""
         else:
-            paragraphs = extract(data, address)
-            point = vorgabe.get(source_name(address))
+            paragraphs, tabellen = excel_auszuege(data) if suffix == ".xlsx" else (extract(data, address), [])
+            point = vorgabe.get(name)
             if point:
                 quote = next(text for text, stelle in paragraphs if stelle == point)
             else:
                 quote, point = evidence_excerpt(paragraphs, query)
-        ergebnis.append({"address": address, "name": source_name(address), "point": point, "quote": quote})
+        ergebnis.append({"address": address, "name": name, "point": point, "quote": quote, "tabellen": tabellen})
     return ergebnis
+
+
+def tabellenbeleg(name, tabelle, anzahl):
+    rows = tabelle.rows[:anzahl]
+    return {"title": f"Tabellenauszug aus {name}", "source": tabelle.fundstelle(len(rows)),
+            "table": {"headers": tabelle.headers, "rows": rows}}
+
+
+def tabellenbelege(root, belege, zieltabellen, quellen, query):
+    if zieltabellen:
+        gefundene = {b["name"]: b["tabellen"] for b in belege}
+        ergebnis, urspruenge = [], []
+        for name, (bereich, anzahl) in zieltabellen.items():
+            if name not in gefundene:
+                address = next(q for q in quellen if source_name(q) == name)
+                _, gefundene[name] = excel_auszuege(local_bytes(root, address))
+                urspruenge.append(address)
+            tabelle = next(t for t in gefundene[name]
+                           if len(t.rows) >= anzahl and t.fundstelle(anzahl) == bereich)
+            ergebnis.append(tabellenbeleg(name, tabelle, anzahl))
+        return ergebnis, urspruenge
+
+    ergebnis = []
+    suchwoerter = words(query)
+    for beleg in belege:
+        if beleg["tabellen"]:
+            tabelle = max(beleg["tabellen"], key=lambda t: len(suchwoerter & words(" ".join(t.headers))))
+            ergebnis.append(tabellenbeleg(beleg["name"], tabelle, 3))
+    return ergebnis, []
 
 
 def formulierfeld(address):
@@ -147,6 +188,8 @@ def formulierfeld(address):
 def akte(root, key, item, redaktion):
     restricted = bool(VERFAHRENSAKTE.search(key))
     vorgabe = WERTUNGSUNTERLAGEN.get(item["id"], {})
+    zieltabellen = ZUSATZTABELLEN.get(item["id"], {})
+    sources = aus_grundakte(root, item) if zieltabellen or key not in redaktion else []
     if key in redaktion:
         record, origins = redaktion[key]
         docs = record["unterlagen"]
@@ -167,7 +210,6 @@ def akte(root, key, item, redaktion):
         neben_index = next((i for i in range(1, len(docs)) if docs[i]["typ"] != "tabelle"), 1)
         neben, neben_origin = docs[neben_index], origins[neben_index]
     else:
-        sources = aus_grundakte(root, item)
         src, origin = originalnachricht(root, item, sources)
         post, post_origin = src, origin
         neben = None
@@ -197,10 +239,15 @@ def akte(root, key, item, redaktion):
             evidence.append({"title": neben["titel"], "source": " · ".join(filter(None, [
                 FAMILIEN[neben["typ"]][1], neben["von"], german_date(neben.get("datum"))])),
                              "text":"\n".join(neben["text"])})
-    belegliste = fundstellen(root, key, original, post["titel"] + " " + " ".join(post["text"]), vorgabe)
-    for beleg in belegliste[:3]:
+    query = post["titel"] + " " + " ".join(post["text"])
+    belegliste = fundstellen(root, key, original, query, vorgabe)[:3]
+    for beleg in belegliste:
         evidence.append({"title":beleg["name"], "source": beleg["point"],
                          "text": ("„" + beleg["quote"] + "“") if beleg["quote"] else ""})
+    zusatzquellen = []
+    if not restricted:
+        tabellen, zusatzquellen = tabellenbelege(root, belegliste, zieltabellen, sources, query)
+        evidence.extend(tabellen)
     working["evidence"] = evidence
     name = source_name(original[0]) if original else post["titel"]
     # Greife den konkreten Fragesatz aus der Akte auf. Wo der Auftrag als
@@ -219,4 +266,4 @@ def akte(root, key, item, redaktion):
     if "#/" not in origin:
         letter["reference"] = source_name(origin)
     return fall, letter, working, FAMILIEN[src["typ"]][1], list(dict.fromkeys(filter(
-        None, [origin, post_origin, neben_origin, *original])))
+        None, [origin, post_origin, neben_origin, *original, *zusatzquellen])))

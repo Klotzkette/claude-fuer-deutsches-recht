@@ -25,7 +25,6 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 <!-- END gesamt-pdf-section (autogen) -->
 
 **Plugin:** `fachanwalt-it-recht`
-**Branch:** `feat/v51.0.0-testakten-vollbestand`
 **Aktenordner:** `testakten/cyber-vorfall-ransomware-frischetrans-mainz/`
 
 ---

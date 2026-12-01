@@ -68,7 +68,7 @@ Jede Akte ist getrennt als lesbares Gesamt-PDF, ZIP mit Originaldateien und ZIP 
 [Alle Testakten und Fachzuordnungen](../../testakten/README.md)
 <!-- END direkt-loslegen (autogen) -->
 
-Eigenständig installierbares Plugin zur Führung eines Bauvergabeverfahrens. Enthalten sind **genau zehn Fachskills und ein elfter Hauptskill**, die lokalen Quellen, Zitierweise und Übergabehinweise. Der Entwicklungsstand ist 06.10.2026, Version 445.35.1. Bauvergaben werden fachlich eigenständig behandelt; eine SektVO-Vorlage ist keine Bauvergaberegel.
+Eigenständig installierbares Plugin zur Führung eines Bauvergabeverfahrens. Enthalten sind **genau zehn Fachskills und ein elfter Hauptskill**, die lokalen Quellen, Zitierweise und Übergabehinweise. Bauvergaben werden fachlich eigenständig behandelt; eine SektVO-Vorlage ist keine Bauvergaberegel.
 
 ## 1.1. Direkt beginnen
 

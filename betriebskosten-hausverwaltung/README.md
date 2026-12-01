@@ -125,7 +125,7 @@ Die Aktenseiten bieten die Übungsunterlagen als separate Downloads; Testakten w
 
 ## 1.5. Fachliche Grenzen und Qualität
 
-Gezielter Normcheck am 16.10.2026: [Paragraf 556 BGB](https://www.gesetze-im-internet.de/bgb/__556.html), Absätze 3 und 4, gelesen. Abrechnungs- und Einwendungsfrist haben unterschiedliche Ausgangspunkte: Ende des Abrechnungszeitraums beziehungsweise Zugang der Abrechnung; die gesetzlichen Ausnahmen bleiben zu prüfen. Elektronische Belegbereitstellung ist zulässig. Das bestätigt die vorhandene Unterscheidung, ersetzt aber weder den historischen Rechtsabgleich für 2025 noch eine neue Prüfung der BGH-Anker.
+Abrechnungs- und Einwendungsfristen (Quellenstand 16.10.2026): [Paragraf 556 BGB](https://www.gesetze-im-internet.de/bgb/__556.html), Absätze 3 und 4. Abrechnungs- und Einwendungsfrist haben unterschiedliche Ausgangspunkte: Ende des Abrechnungszeitraums beziehungsweise Zugang der Abrechnung; die gesetzlichen Ausnahmen bleiben zu prüfen. Elektronische Belegbereitstellung ist zulässig. Bei Abrechnungen für 2025 sind die damals anwendbare Fassung und die einschlägige BGH-Rechtsprechung gesondert zu prüfen.
 
 Die Quellenprüfung erfasst BGB 556, 556a und 560, BetrKV 1 und 2, HeizkostenV, die historische CO2-Kostenaufteilung, Berliner Grundsteuer 2025, Mieterstrom und den Arbeitskostenausweis nach Paragraf 35a EStG. Sechs amtliche BGH-Volltexte sind mit gelesenen Randnummern und Aussagegrenzen im [Quellenregister](references/betriebskosten-quellen.md) dokumentiert. Es wird kein Urteil aus 2026 behauptet.
 

@@ -1,5 +1,8 @@
 # Bordsteine für den Rosenbogen in Goslar
 
+<!-- reserved-example-contacts -->
+E-Mail-Adressen mit der Endung `.example` gehören zu den fiktiven Beteiligten dieser Akte.
+
 Die Krimpfort SE & Co. KG beschafft Naturstein für die Sanierung eines fiktiven Altstadtabschnitts in Goslar. Der vorhandene Bestand reicht für 180 der 1.364 Meter Bordlinie. Für den übrigen Bedarf soll der Einkauf vier Angebote auswerten und eine Entscheidung vorbereiten. Das Vorhaben verbindet denkmalgerechte Oberflächen, maßgenaue Kurven und Querungen mit einem engen Lieferfenster für den Wochenmarkt.
 
 [Testakten-Übersicht](../README.md) · [Repository-Start](../../README.md) · [Download-Index](../../ASSET_INDEX.md)

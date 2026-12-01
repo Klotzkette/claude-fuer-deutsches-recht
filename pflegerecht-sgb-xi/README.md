@@ -21,7 +21,7 @@ Links mit „MD herunterladen / Download MD“ starten einen Dateidownload. Navi
 
 Links labelled “MD herunterladen / Download MD” start a file download. Navigation links to README and index pages remain normal GitHub pages.
 
-Alle zehn Skills sind unmittelbar enthalten, einschließlich des Hauptskills pflegefall-bearbeiten. Werkstatt und Mini-Prompt sind separate eigenständige Downloads. Vorhandene Pflegeakten bleiben an ihren bisherigen Orten verlinkt. Einzelne Skill-Downloads benötigen ihre verlinkten Referenzen zusätzlich.
+Alle zehn Skills sind unmittelbar enthalten, einschließlich des Hauptskills pflegefall-bearbeiten. Werkstatt und Mini-Prompt sind separate eigenständige Downloads. Über die Aktenübersicht gelangen Sie zu den Pflegefällen. Einzelne Skill-Downloads benötigen ihre verlinkten Referenzen zusätzlich.
 
 All ten skills are directly included, including the main care-case workflow. Workshop and mini prompt are separate standalone downloads. Existing care cases remain linked at their original locations. Individual skill downloads need their supporting references.
 
@@ -72,7 +72,7 @@ Jede Akte ist getrennt als lesbares Gesamt-PDF, ZIP mit Originaldateien und ZIP 
 [Alle Testakten und Fachzuordnungen](../testakten/README.md)
 <!-- END direkt-loslegen (autogen) -->
 
-Pflegegrad prüfen, die Versorgung finanzieren und den nächsten Antrag oder Rechtsbehelf ausarbeiten. Dieses eigenständige Paket konzentriert sich auf Pflegeversicherung nach dem SGB XI. Vorhandene Pflegeinhalte anderer Plugins bleiben unverändert dort verfügbar.
+Pflegegrad prüfen, die Versorgung finanzieren und den nächsten Antrag oder Rechtsbehelf ausarbeiten. Dieses eigenständige Paket konzentriert sich auf Pflegeversicherung nach dem SGB XI.
 
 ### Fünf Arbeitsakten mit Grundakte
 

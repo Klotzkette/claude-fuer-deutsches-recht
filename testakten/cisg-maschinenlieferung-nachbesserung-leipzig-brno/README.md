@@ -59,4 +59,4 @@ Beide ZIPs sind flach und enthalten eine UTF-8-README.txt mit dem zweisprachigen
 | `15_Antwort_Moravela_Terminstand.eml` | AW AF26-036 Einlaufsternrad und Terminstand | 1 |
 | `16_Produktionsnotiz_16Oktober.docx` | Terminstand und laufende Produktion | 1 |
 
-Downloadstand für Pluginversion 1.0.0 und Release-Tag `un-kaufrecht-cisg-v1.0.0`. [Weitere CISG-Akten](../../un-kaufrecht-cisg/testakte/README.md).
+[Weitere CISG-Akten](../../un-kaufrecht-cisg/testakte/README.md).

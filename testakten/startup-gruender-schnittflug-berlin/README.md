@@ -59,7 +59,7 @@ Die Unterlagen enthalten ältere Vorschläge neben aktuellen Arbeitsständen. Ei
 | Vertragsarbeit | 22 Word-Dokumente: zehn Vertragsentwürfe sowie zwölf ausgearbeitete Gegenfassungen, Bedingungen, Freigabeschreiben und Besprechungsunterlagen. |
 | Weitere Word-Unterlagen | 20 Dokumente zu Personen, Produkt, Status, Bank, Werkraum und Rechten; neu unter anderem Entwicklungsangebot, Werkstattbuch, Saloninteresse, Designauftrag, Schriftlizenzen, Datenablage, Werkbank und Mittelherkunft. |
 | Excel | Fünf bearbeitbare Arbeitsmappen mit 16 Blättern zu Beteiligung, Finanzierung, Auslagen, Zahlungsabgleich, Mehrheiten, Bezugsrechten und möglichen Fälligkeiten. |
-| Kosten- und Zahlungsbelege | 23 PDF-Unterlagen: bisherige Rechnungen und Gutschrift sowie zehn weitere Rechnungs-, Korrektur- und Zahlungsnachweise. Teilzahlungen sind eigenständige Nachweise zu den jeweiligen Forderungen. |
+| Kosten- und Zahlungsbelege | 23 PDF-Unterlagen dokumentieren Rechnungen, Rechnungskorrekturen, Gutschrift und Zahlungen. Teilzahlungen sind eigenständige Nachweise zu den jeweiligen Forderungen. |
 | Bestandsverzeichnisse | Zwei CSV-Dateien zu Softwareherkunft und Datenablage. |
 
 Insgesamt **133 native Arbeitsdateien**; das zugehörige Gesamt-PDF umfasst **260 Seiten** einschließlich Dateitrennblättern. 68 Unterlagen dokumentieren den Stand am Morgen. Die 65 weiteren Dateien gehören zur Nachreichung am Nachmittag. Eingebettete Mailanhänge liegen zusätzlich eigenständig vor und sind keine zusätzlichen Geschäftsvorgänge.

@@ -30,16 +30,15 @@ const filter = frame('Postfach - Einstellungen | 27.06.2025 18:17', `
 <h2>Ausnahmen</h2><p class="note">Absender aus Ihren Kontakten werden nicht über die Regel für unbekannte Absender verschoben. Andere Nachrichtenregeln bleiben aktiv.</p>
 <div class="row"><span>Zusätzliche erlaubte Absender</span><span class="muted">Keine Einträge</span></div><p class="bottom">Keine ungespeicherten Änderungen &nbsp; | &nbsp; Sitzung: 27.06.2025, 18:17 Uhr</p></main></div>`);
 
-const mailBody = invoice.body.split('\n\nMit freundlichen Grüßen')[0];
 const sent = frame('Postfach - Gesendet | 01.07.2025 15:38', `
 <div class="pane"><nav><p class="account">ModeFuchs Rechnungswesen<br>rechnungswesen@modefuchs.de</p><div class="item">Posteingang</div><div class="item selected">Gesendet</div><div class="item">Entwürfe</div><div class="item">Archiv</div><div class="item">Papierkorb</div></nav>
 <div class="mail-layout"><section class="mail-list"><h2>Gesendet</h2><p class="small muted" style="margin:0 20px 22px">Suche: R-20250406-3098</p>
 <div class="mail"><strong>Gottlieb von Altenhausen</strong><span>30.06.2025, 10:12</span><span>Ihre Zahlung zur Rechnung<br>R-20250406-3098</span></div>
 <div class="mail"><strong>Gottlieb von Altenhausen</strong><span>20.04.2025, 09:00</span><span>Zahlungserinnerung - Rechnung<br>R-20250406-3098</span></div>
 <div class="mail current"><strong>Gottlieb von Altenhausen</strong><span>06.04.2025, 10:18</span><span>R-20250406-3098 | Ihre Rechnung<br>und Versandmitteilung</span><span class="muted">2 Anhänge</span></div></section>
-<article class="message"><h1>${escape(invoice.subject)}</h1><div class="headers">Von: ModeFuchs Rechnungswesen &lt;rechnungswesen@modefuchs.de&gt;<br>An: Gottlieb von Altenhausen &lt;gottlieb.altenhausen@mustermail.de&gt;<br>Gesendet: Sonntag, 06.04.2025, 10:18 Uhr</div>
-<div class="attachments"><div class="attachment"><span class="pdf">PDF</span><br>04_Rechnung_R-20250406-3098.pdf</div><div class="attachment"><span class="pdf">PDF</span><br>02_Versandbestaetigung_06-04-2025.pdf</div></div>
-<div class="body">${escape(mailBody)}</div><p class="small">Mit freundlichen Grüßen<br>ModeFuchs Rechnungswesen</p></article></div></div>`);
+<article class="message"><h1>${escape(invoice.subject)}</h1><div class="headers">Von: ${escape(invoice.from)}<br>An: ${escape(invoice.to)}<br>Gesendet: Sonntag, 06.04.2025, 10:18 Uhr</div>
+<div class="attachments">${invoice.attachments.map(file => `<div class="attachment"><span class="pdf">PDF</span><br>${escape(path.basename(file))}</div>`).join('')}</div>
+<div class="body">${escape(invoice.body.trimEnd())}</div></article></div></div>`);
 
 async function run() {
   const browser = await chromium.launch({ headless: true, executablePath: process.env.CHROMIUM_PATH || undefined });

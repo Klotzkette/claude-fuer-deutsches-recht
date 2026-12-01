@@ -25,7 +25,6 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 <!-- END gesamt-pdf-section (autogen) -->
 
 **Plugin:** `fachanwalt-bank-kapitalmarktrecht`
-**Branch:** `feat/v51.0.0-testakten-vollbestand`
 **Erstellt:** 30.04.2026 (fiktives Erstelldatum im Aktenkontext)
 **Aktenzeichen intern:** PS-BKR-2026-0412
 

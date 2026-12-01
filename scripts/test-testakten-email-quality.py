@@ -5,6 +5,8 @@ from __future__ import annotations
 
 import importlib.util
 import hashlib
+import json
+import subprocess
 import sys
 import tempfile
 from pathlib import Path
@@ -30,6 +32,14 @@ def require(condition: bool, message: str) -> None:
 def main() -> int:
     with tempfile.TemporaryDirectory(prefix="eml-qualitaet-") as tmp:
         root = Path(tmp)
+        kurs = root / "akten" / "unterhalt"
+        quelle, kopie, fremd = (kurs / name for name in ("brief.csv", "Grundakte/brief.csv", "ungeplant.csv"))
+        with patch.object(V, "ORIGINALKOPIEN", {kurs.name: {"Grundakte/brief.csv": "brief.csv"}}):
+            require(not V.duplicate_errors(kurs, {"gleich": [quelle, kopie]}), "Belegte Kurskopie")
+            require(bool(V.duplicate_errors(kurs, {"a": [quelle], "b": [kopie]})), "Abweichende Kopie")
+            require(bool(V.duplicate_errors(kurs, {"a": [quelle]})), "Fehlende Kurskopie")
+            require(bool(V.duplicate_errors(kurs, {"a": [kopie]})), "Fehlende Originalquelle")
+            require(bool(V.duplicate_errors(kurs, {"a": [quelle, kopie, fremd]})), "Drittes Duplikat")
         for relative, (digest, phrases) in V.REVIEWED_INTERNAL_TEST_CONTEXT.items():
             source = V.TESTAKTEN / relative
             require(hashlib.sha256(source.read_bytes()).hexdigest() == digest,
@@ -47,6 +57,89 @@ def main() -> int:
                         "geändertes Dokument benötigt neue Prüfung")
             require(bool(V.export_meta_errors(source_text, root / "fremde-akte.pdf")),
                     "derselbe Marker in einer anderen Akte bleibt ein Befund")
+        for name, row in V.reviewed_passages().items():
+            source = V.REPO / name
+            require(hashlib.sha256(source.read_bytes()).hexdigest() == row["sha256"],
+                    f"Der geprüfte Fundort hat sich geändert: {name}")
+            text = V.export_text(source)
+            for check, phrases in row["checks"].items():
+                require(all(text.count(phrase) == 1 for phrase in phrases),
+                        f"Jeder geprüfte Wortlaut muss genau einmal vorkommen: {name}")
+                doubled = text + "\n" + phrases[0]
+                cleaned = V.without_reviewed_passages(source, doubled, check)
+                require(cleaned.count(phrases[0]) == 1 and not any(p in cleaned for p in phrases[1:]),
+                        "Nur die einzeln erfasste Fundstelle darf ausgeblendet werden")
+                require(V.without_reviewed_passages(source, text, "anderes") == text,
+                        "Fachlich belegter Wortlaut berührt andere Prüfungen nicht")
+        probe = next(iter(V.reviewed_passages()))
+        source = V.REPO / probe
+        check = next(iter(V.reviewed_passages()[probe]["checks"]))
+        clone = root / probe
+        clone.parent.mkdir(parents=True, exist_ok=True)
+        clone.write_bytes(source.read_bytes() + b"changed")
+        sample = V.export_text(source)
+        with patch.object(V, "REPO", root):
+            require(V.without_reviewed_passages(clone, sample, check) == sample,
+                    "Ein anderes Dokument am gleichen Pfad verlangt eine neue Belegprüfung")
+
+        short_sources = json.loads((V.REPO / "quality/testakten-einzelbelege.json").read_text())["documents"]
+        for name, row in short_sources.items():
+            source = V.REPO / name
+            require(V.reviewed_source_rule(source) == row,
+                    f"Der Umfangsnachweis passt nicht zu den Originalbytes: {name}")
+            require(len(V.export_text(source).strip()) >= row["min_chars"],
+                    f"Bestätigte Mindestlänge unterschritten: {name}")
+            if row["allow_without_umlaut"]:
+                require(not V.language_prose_errors(V.export_text(source), source),
+                        f"Englischer Rechnungsbeleg hat unerwartete Sprachfehler: {name}")
+        sample_name = "testakten/insolvenzreife-keramikfabrik-cottbus/03_Korrespondenz/CB-DEB-06.eml"
+        sample_source = V.REPO / sample_name
+        require(not V.eml_quality_errors(sample_source), "Die vollständige kurze Abnahmeverweigerung ist lesbar")
+        sample_clone = root / sample_name
+        sample_clone.parent.mkdir(parents=True, exist_ok=True)
+        sample_clone.write_bytes(sample_source.read_bytes() + b" ")
+        with patch.object(V, "REPO", root):
+            require(V.minimum_document_text(sample_clone, 200) == 200,
+                    "Veränderte Quellen erhalten die reguläre Mindestlänge")
+
+        isolated = root / "isoliert"
+        isolated.mkdir()
+        isolated_file = isolated / sample_name
+        isolated_file.parent.mkdir(parents=True)
+        isolated_file.write_bytes(sample_source.read_bytes())
+        with patch.object(V, "REPO", isolated):
+            require(not V.reviewed_source_documents() and not V.reviewed_passages(),
+                    "Der fallisolierte Prüfstand erbt keine Ausnahmen aus dem Vollbestand")
+            require(any("zu knapp" in err for err in V.eml_quality_errors(isolated_file)),
+                    "Ohne Fachregister bleibt selbst der bekannte Kurzbeleg regulär zu kurz")
+            require(bool(V.export_meta_errors("Testakte", isolated_file)),
+                    "Ein fehlendes Register darf keine zusätzlichen Metahinweise freigeben")
+
+        checkout = root / "checkout"
+        checkout.mkdir()
+        def git(*args):
+            subprocess.run(["git", "-C", str(checkout), *args], check=True, capture_output=True)
+        git("init", "--quiet")
+        registry = checkout / "quality/testakten-gepruefte-fundstellen.json"
+        registry.parent.mkdir()
+        registry.write_text('{"schema_version":1,"documents":{}}')
+        marketplace = checkout / ".claude-plugin/marketplace.json"
+        marketplace.parent.mkdir()
+        marketplace.write_text("{}")
+        git("add", ".")
+        git("-c", "user.name=Prüfung", "-c", "user.email=pruefung@repo.invalid", "commit", "-qm", "Bestand")
+        git("sparse-checkout", "set", ".claude-plugin")
+        require(not registry.exists() and not V.read_review_registry(checkout, registry.name)["documents"],
+                "Ein von Git ausgelassenes Register erteilt keine Ausnahmen")
+        git("sparse-checkout", "disable")
+        registry.unlink()
+        try:
+            V.read_review_registry(checkout, registry.name)
+        except FileNotFoundError:
+            pass
+        else:
+            raise AssertionError("Ein verlorenes Register im Vollcheckout muss die Prüfung sperren")
+
         valid = root / "valid.eml"
         valid.write_text(
             "From: kanzlei@falkenried-recht.de\n"
@@ -182,7 +275,10 @@ def main() -> int:
             nested = case / "unterlagen" / "vertrag.pdf"
             for text in ("Kontakt: bank@planung.example.", "Portal: https://portal.planung.example.\nWeitere Angaben"):
                 require(not V.has_unexplained_synthetic_contact(text, nested), "Satzpunkt und Unterordner dürfen reservierte Kontakte nicht sperren")
-            for domain in ("planung.example.de", "planung.example-firma.de"):
+            for domain in ("ashcombe.example.invalid", "klangbogen.test.invalid", "example.org"):
+                require(not V.has_unexplained_synthetic_contact("info@" + domain, nested), "deklarierter reservierter Kontakt")
+            for domain in ("planung.example.de", "planung.example-firma.de", "example.org.betrieb.de",
+                           "ashcombe.example.invalid.de", "klangbogen.test.invalid.de"):
                 require(V.has_unexplained_synthetic_contact("info@" + domain + ".", nested), "Satzpunkt darf reale Domains nicht freigeben")
             sibling = case.parent / "andere-akte" / "vertrag.pdf"
             require(V.has_unexplained_synthetic_contact("info@planung.example.", sibling), "Herkunftshinweis gilt nur für die eigene Akte")

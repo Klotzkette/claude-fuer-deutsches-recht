@@ -111,7 +111,7 @@ Die vollständige alphabetische Liste mit Beschreibungen und Markdown-Downloads 
 
 ## 1.7. Rechtsstand und Grenzen
 
-Am 16.10.2026 wurde der Übergang gezielt mit [Artikel 90 VO (EU) 2024/1624](https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng/pdf) abgeglichen: allgemeine Anwendung ab 10.07.2027; für Artikel 3 Nummer 3 Buchstaben n und o erst ab 10.07.2029. Grundlage war die amtlich indexierte Vorschrift bei zugangsbeschränktem direktem Volltextabruf. Die übrige Quellenkarte behält ihren bisherigen Prüfstand; insbesondere wurden Meldeformate und aktuelle Sanktionslisten nicht neu vollständig geprüft.
+Der Übergang richtet sich nach [Artikel 90 VO (EU) 2024/1624](https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng/pdf) (Quellenstand 16.10.2026): allgemeine Anwendung ab 10.07.2027; für Artikel 3 Nummer 3 Buchstaben n und o erst ab 10.07.2029. Grundlage war die amtlich indexierte Vorschrift bei zugangsbeschränktem direktem Volltextabruf. Die maßgeblichen Meldeformate und Sanktionslisten sind am Tag der Fallbearbeitung gesondert abzurufen.
 
 Quellenabgleich vom 21. November 2026 zu Meldeportal, Sanktionstreffern und Gesetzgebung. Die [Quellenkarte herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=geldwaeschepraevention-aml-kyc/references/rechtsstand-2026-und-eu-uebergang.md).
 
@@ -157,11 +157,13 @@ The standalone workshop covers a complete matter; the compact prompt prioritises
 
 German rules applicable in September 2026 are kept separate from the EU regulation generally applicable from July 2027. Reports, filings and releases require an authorised human decision. The plugin does not provide live screening or portal access.
 
-<!-- decimal-anchor --> <a id="umstieg-von-früheren-versionen"></a>
+<a id="umstieg-von-früheren-versionen"></a>
 
-## 1.11. Umstieg von früheren Versionen
+<!-- decimal-anchor --> <a id="gespeicherte-skillaufrufe-zuordnen"></a>
 
-Für gespeicherte Aufrufe aus der Fassung mit 57 Einstiegspunkten dokumentiert die Zuordnung den passenden der 20 Fachskills. 16 Namen stimmen überein. Eigene Fachwege decken Kanzlei, Notariat, Kontrollen und EU-Umstellung ab. [Zuordnung der früheren Namen herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=geldwaeschepraevention-aml-kyc/references/umstieg-20-fachskills.md).
+## 1.11. Gespeicherte Skillaufrufe zuordnen
+
+Für gespeicherte Aufrufe finden Sie den passenden unter den 20 Fachskills in der [Zuordnungstabelle](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=geldwaeschepraevention-aml-kyc/references/umstieg-20-fachskills.md).
 
 <!-- BEGIN SKILLS-LOGIC (auto-generated) -->
 

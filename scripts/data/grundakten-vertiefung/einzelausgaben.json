@@ -1,12 +1,12 @@
 {
   "testakten/neuralis-medtech-erlangen-gestaltungsakte": {
     "source": {
-      "sha256": "5075f41165e2fd22dc2e20abff4107fdbcacec97c5f7780031468c6e72a3a30d",
-      "size": 1565131
+      "sha256": "b04d34cded1d1461401447ec039c6406c506e3a951af8642cd902c8db9e1b921",
+      "size": 3288071
     },
     "print": {
-      "sha256": "6ee72425a75c3fc74aabb855e4f1f0f4ad93173cceb1a325a4f89f66ce4d1eb2",
-      "size": 2621899
+      "sha256": "23edaca2185fea869fa3718eead86d6e0c33dc678ab00ceaba6aa91d0b517bdc",
+      "size": 5654323
     }
   }
 }

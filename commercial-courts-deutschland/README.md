@@ -103,7 +103,7 @@ Bei klarem Forum und Auftrag beginnt direkt der passende Fachskill und liefert d
 
 ## Quellenhygiene
 
-Gezielt geprüft am 16.10.2026: [Paragraf 119b GVG](https://www.gesetze-im-internet.de/gvg/__119b.html) eröffnet Commercial Courts nicht pauschal für alle gesellschaftsrechtlichen Streitigkeiten. Die Norm verlangt insbesondere den gesetzlichen Gegenstandsbereich, einen Streitwert ab 500.000 Euro, die landesrechtliche Einrichtung und die erforderliche Parteivereinbarung. Streitigkeiten über Wirksamkeit oder Rechtmäßigkeit von Gesellschafter- oder Organbeschlüssen sind ausgenommen. Die einschlägige Landesverordnung, ein konkreter Standort und dessen Geschäftsverteilung wurden hier nicht neu geprüft.
+Zuständigkeit (Quellenstand 16.10.2026): [Paragraf 119b GVG](https://www.gesetze-im-internet.de/gvg/__119b.html) eröffnet Commercial Courts nicht pauschal für alle gesellschaftsrechtlichen Streitigkeiten. Die Norm verlangt insbesondere den gesetzlichen Gegenstandsbereich, einen Streitwert ab 500.000 Euro, die landesrechtliche Einrichtung und die erforderliche Parteivereinbarung. Streitigkeiten über Wirksamkeit oder Rechtmäßigkeit von Gesellschafter- oder Organbeschlüssen sind ausgenommen. Landesverordnung, Standort und örtliche Geschäftsverteilung sind gesondert zu prüfen.
 
 Vor produktiver Verwendung müssen Bundesrecht, Landesrecht und Gerichtsseite live geprüft werden. Dieses Plugin nennt keine erfundenen Commercial-Court-Standorte und keine Paywall-Fundstellen. Rechtsprechung wird nur mit Gericht, Datum, Aktenzeichen und frei prüfbarer Quelle ausgegeben.
 

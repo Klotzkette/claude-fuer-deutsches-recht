@@ -75,7 +75,11 @@ class CompactPracticeTests(unittest.TestCase):
                     self.assertEqual(front["name"], path.parent.name)
                     self.assertGreaterEqual(len(front["description"]), 80)
                     self.assertLessEqual(len(front["description"]), 1024)
-                    self.assertRegex(text, r"(?m)^# 1\. [^\n]+$")
+                    if path.parent.name == main:
+                        self.assertRegex(text, r"(?m)^# [^#\s][^\n]*$")
+                        self.assertRegex(text, r"(?m)^## 1\. Zweck und Anwendungsfall$")
+                    else:
+                        self.assertRegex(text, r"(?m)^# 1\. [^\n]+$")
                     self.assertIn("zitierweise.md", text)
                 self.assertGreater((directory / "skills" / main / "SKILL.md").stat().st_size, 2500)
 

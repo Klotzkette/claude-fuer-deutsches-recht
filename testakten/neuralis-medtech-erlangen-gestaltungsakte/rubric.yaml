@@ -1,6 +1,6 @@
 name: neuralis-medtech-erlangen-gestaltungsakte
 plugin: sozialversicherungspflicht-pruefer
-description: Bewertung der Statusprüfung und der notariellen Vorbereitung anhand dreier getrennt ausgegebener Aktenstände.
+description: Bewertung der Statusprüfung, Vertragsgestaltung und Beweisführung im jeweiligen Aktenstand bis zur Registerauskunft und zur Juli-Verhandlung.
 checks:
   - id: satzungsgrundlage
     check_type: file_exists
@@ -21,13 +21,17 @@ checks:
   - id: grundakte
     check_type: human_review
     description: >-
-      Den Befund per 21.07.2023 mit A02–A13 belegen. Bei voller Stimmabgabe kann
+      Den Befund per 21.07.2023 mit Satzung, Dienstvertrag, Beiratsordnung und der
+      damaligen Beschlusslage belegen. Bei voller Stimmabgabe kann
       der Fonds mit 51.000 von 100.000 Stimmen eine gewöhnliche Weisung durchsetzen. Vogts
       32.000 Stimmen können in diesem Fall eine Dreiviertelmehrheit verhindern. Am
       Klimaschrank (62.400 Euro netto) Beiratsfreigabe mit 2 zu 1 Stimmen,
       Einzelunterschrift und Ausführung des einheitlichen Auftrags auseinanderhalten.
       Vergütung, tatsächlich erstattete Reiseauslagen, Vertretung und persönliche
       Bürgschaft würdigen. A13 dokumentiert eine Kreditanfrage, keine Zusage.
+      An A14 erklären, wie derselbe Stimmenblock bei verschiedenen Mehrheitserfordernissen
+      zu unterschiedlichen Ergebnissen führt. An A15 zeigen, welche Frage zum Vertragsstand
+      eine erfolglose Suche offenlässt und wo die frühere Fassung angefordert werden kann.
   - id: stichtage
     check_type: human_review
     description: >-
@@ -36,7 +40,7 @@ checks:
       06.03.2023 die belegte gesellschaftsrechtliche Grundlage klären. Den beiden
       Zustellungen am 11.02. die reguläre Monatsfrist bis 11.03. und beide am
       18.02. eingegangenen Widersprüche zuordnen (B05/B05a, §§ 64, 84 SGG).
-      Aufschiebende Wirkung nach § 7a Abs. 6 SGB IV, offener Verfahrensstand und
+      Aufschiebende Wirkung nach § 7a Abs. 6 SGB IV, damaliger Verfahrensstand und
       Umfang der Statusfeststellung gehören in den Vermerk. Eine konkrete
       Beitragsforderung müsste gesondert belegt werden.
   - id: erste-aenderung
@@ -91,5 +95,65 @@ checks:
       die neutrale Betreuung von der anwaltlichen Interessenvertretung. Eine
       Änderung des Dienstvertrags (etwa zum Urlaub) nach Zuständigkeit, Vertretung
       und eigenständiger Wirkung prüfen. Alle Aprilunterlagen als Vorschläge
-      behandeln. Ein neuer Beschluss, Vollzug oder geänderter DRV-Bescheid wäre
-      gesondert nachzuweisen.
+      behandeln. Eine weitere wirksame Satzungsänderung müsste durch Beschluss und
+      Registervollzug belegt werden.
+  - id: sozialgerichtliches-verfahren
+    check_type: human_review
+    description: >-
+      Aus P00 und P01 für Vogt und die GmbH jeweils Einwendungen, Entscheidung und
+      Zustellnachweis zuordnen. Ausgangsbescheid in Gestalt des Widerspruchsbescheids
+      und Reichweite des Klagebegehrens bestimmen. Für Vogt die reguläre Klagefrist
+      ab Zustellung am 22.05.2026 bis einschließlich 22.06.2026 berechnen. Den Sitz
+      der Auftraggeberin und die Zuständigkeit des Sozialgerichts Nürnberg prüfen
+      (§ 57 Abs. 7 SGG). Die Rollen des Klägers, der Beklagten und der beizuladenden
+      Gesellschaft auseinanderhalten. Aus den Arbeitsfassungen P02 und P03 weder
+      einen gerichtlichen Eingang noch eine Beiladungsentscheidung ableiten.
+  - id: schriftsaetze-und-beweis
+    check_type: human_review
+    description: >-
+      In der Klage das für den 1. bis 5. März 2023 fehlende Dokument präzise bezeichnen
+      und einen geeigneten Ermittlungsansatz nennen. Für den belegten Folgezeitraum
+      Vogts Außenvertretung, seine Bürgschaft und seinen Einfluss auf das Budget der
+      Weisungsbefugnis der Gesellschafter gegenüberstellen. In der Erwiderung auf das
+      Beweisangebot und die tatsächliche Handlungsfreiheit eingehen. Jede Partei muss
+      die Abstimmung vom 19. März sowie die Reichweite der im Register vollzogenen
+      Änderung erklären. Das spätere Verhalten ersetzt die fehlende Vorfassung nicht.
+      Erwerbsstatus, mögliche Versicherungspflicht in einzelnen Zweigen und eine
+      bezifferte Beitragsforderung getrennt behandeln.
+  - id: vertragsvergleich
+    check_type: human_review
+    description: >-
+      A03 und A17 als Wortlaut desselben Anstellungsvertrags erkennen. Die Arbeitshinweise
+      von den vereinbarten Bedingungen unterscheiden. An A24 die persönliche Vollmacht
+      Baumhauers vom 24. Februar erklären. Der erst am 6. März satzungsmäßig eingerichtete
+      Beirat begründet die frühere Abschlussvollmacht nicht. An A16 und G11 eine konkrete
+      Änderung zu Freigaben, Vergütung oder Vertretung ausarbeiten. Jeweils Zuständigkeit,
+      Stimmverbot beim Vertragsschluss mit Vogt und Wirksamkeitsvoraussetzungen bestimmen.
+  - id: plan-und-korrespondenz
+    check_type: human_review
+    description: >-
+      Den Planansatz von 64.000 Euro für das Prüfgerät in A19 mit Budgetbeschluss,
+      Auftragswert von 62.400 Euro netto und Freigabe durch den Beirat abgleichen. Die
+      verbleibenden 1.600 Euro begründen keine eigenständige Zeichnungsbefugnis. Mit A21
+      bis A23 einen Satz aus dem Bildschirmfoto im vollständigen Gespräch verorten und
+      die Grenzen seiner Beweiskraft erläutern. Den getrennten Übersetzungsauftrag von
+      2026 anhand der B-E-Mails und des Einkaufsbildschirms prüfen.
+  - id: archivfund
+    check_type: human_review
+    description: >-
+      Die Registerauskunft vom 6. Juli mit dem übermittelten Wortlaut, dem Listennachweis
+      und dem Protokoll von 2022 abgleichen. Den bisherigen Prozessvortrag für den 1. bis
+      5. März 2023 anhand der damals geltenden gewöhnlichen Mehrheit und des damaligen
+      Präsenzquorums fortschreiben. A24 betrifft Vogts Bestellung und den einzelnen
+      Vertragsschluss. R02 belegt die allgemeine Kompetenzordnung für diesen Zeitraum.
+      Die einfache Word-Abschrift und den Abrufvermerk nach Herkunft und Beweiswert
+      einordnen. Eine Einreichung bei Gericht oder einen gerichtlichen Ausgang gesondert belegen.
+  - id: juli-verhandlung
+    check_type: human_review
+    description: >-
+      Das abgelehnte Mandat zur Vorbereitung der Beurkundung (49.000 gegen 51.000
+      Stimmen) und den einstimmig beschlossenen, bis 31. August befristeten Pilot getrennt
+      auswerten. Zwei Übersetzungsabrufe sind bis 20.000 Euro netto einzeln und 37.500
+      Euro insgesamt erfasst. Nach einem ersten Abruf über 19.500 Euro bleiben 18.000.
+      Das Märzangebot über 21.600 Euro liegt außerhalb der Einzelgrenze. Weder der Pilot
+      noch die ununterzeichnete Neufassung G11 verschafft Vogt ein umfassendes Vetorecht.

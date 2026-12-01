@@ -224,12 +224,22 @@ class QualityReleaseTests(unittest.TestCase):
             expected = expected.replace("(beispiel-werkstatt.md)", f"({REPOSITORY}/blob/{commit}/{self.source}/beispiel-werkstatt.md)")
             self.assertEqual(output.decode(), expected)
             self.assertEqual(report["source_state"]["commit"], commit)
-            # The collection uses the real ZIP member list and adds the root README last.
+            # Also exercise the standalone helper used by legacy packaging scripts.
             global_zip = self.base / "collection.zip"
             with zipfile.ZipFile(global_zip, "w") as collection:
                 for item in native.infolist():
                     if item.filename != "README.md":
                         collection.writestr(item, native.read(item))
+        from plugin_package import build_marketplace
+        complete_dist = self.base / "complete"
+        build_marketplace(complete_dist, self.root)
+        with zipfile.ZipFile(complete_dist / "beispiel.zip") as full:
+            self.assertEqual(full.read("LICENSE"), (self.root / "LICENSE").read_bytes())
+            self.assertEqual(full.read("README.md"), output)
+            self.assertEqual(full.read("werkzeuge/README.md"), nested)
+            self.assertNotIn("testakte/downloads/testakte-alt.zip", full.namelist())
+        self.assertEqual((complete_dist / "marketplace.json").read_bytes(),
+                         (self.root / ".claude-plugin/marketplace.json").read_bytes())
         add_to_archive(global_zip, self.root, source.parent, commit)
         with zipfile.ZipFile(global_zip) as collection:
             self.assertEqual(collection.read("README.md"), output)

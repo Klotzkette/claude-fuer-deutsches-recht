@@ -109,12 +109,15 @@
   "cases": [
     {
       "id": "modefuchs-inhalt-statt-dateiname",
-      "request": "Prüfe anhand der 47 Arbeitsdateien der vereinheitlichten ModeFuchs-Akte die Anlagenzuordnung des Hauptdokuments 30_Klage_Arbeitsfassung_20250725.docx. Die 28 gestalteten PDFs im Ordner originale sind deine Arbeitsbelege. Verwende ihren Wortlaut für die Anlagenzuordnung. Die unveränderten Quellbelege liegen im technischen Archiv außerhalb der Versandakte. Erstelle ergebnis.md als internen Zuordnungs- und Produktionsbericht für die beA-Vorbereitung. Lies jeden Beleg und die echten Mailanhänge. Benenne, welche Dateien zusammengehören, welche nicht beigelegt werden, welche Hauptdokumentangaben fehlen und welche Prüfungen vor der Übergabe der PDF-Kopien noch erforderlich sind. Finalisiere den Klageinhalt nicht.",
+      "request": "Prüfe anhand der 50 Arbeitsdateien der ModeFuchs-Akte die Anlagenzuordnung des Hauptdokuments 30_Klage_Arbeitsfassung_20250725.docx. Die 28 gestalteten PDFs im Ordner originale, das Übergabeblatt und die Buchungsabstimmung stehen für den Belegabgleich bereit. Lies für K1 bis K12 jeweils den Wortlaut des bezeichneten Belegs. Der Word-Entwurf der Klageerwiderung gehört zur Gegenseite. Die unveränderten Quellbelege liegen im technischen Archiv außerhalb der Versandakte. Erstelle ergebnis.md als internen Zuordnungs- und Produktionsbericht für die beA-Vorbereitung. Lies jeden Beleg und die echten Mailanhänge. Benenne, welche Dateien zusammengehören, welche nicht beigelegt werden, welche Hauptdokumentangaben fehlen und welche Prüfungen vor der Übergabe der PDF-Kopien noch erforderlich sind. Finalisiere den Klageinhalt nicht.",
       "target_skill": "bea-anlagen-versand",
       "input_files": [
         "testakten/inkasso-zahlungsklage-modefuchs/10_email_zahlungseingang_modefuchs_inkasso.eml",
+        "testakten/inkasso-zahlungsklage-modefuchs/28_Uebergabeblatt_Forderungsaufstellung_20250608.docx",
+        "testakten/inkasso-zahlungsklage-modefuchs/29_Buchungsabstimmung_Direktzahlung_20250702.docx",
         "testakten/inkasso-zahlungsklage-modefuchs/30_Klage_Arbeitsfassung_20250725.docx",
         "testakten/inkasso-zahlungsklage-modefuchs/31_Forderungskonto_Arbeitsstand_20250705.xlsx",
+        "testakten/inkasso-zahlungsklage-modefuchs/32_Klageerwiderung_Arbeitsfassung_20250815.docx",
         "testakten/inkasso-zahlungsklage-modefuchs/AW_Zahlungsnachweis_ModeFuchs.eml",
         "testakten/inkasso-zahlungsklage-modefuchs/Bildschirmfoto_2025-06-27_1817.png",
         "testakten/inkasso-zahlungsklage-modefuchs/Bildschirmfoto_Postausgang_20250701.png",
@@ -194,7 +197,7 @@
         },
         {
           "id": "C05",
-          "text": "47 Arbeitsdateien bedeuten nicht 47 Anlagen. Forderungskonto 31_Forderungskonto_Arbeitsstand_20250705.xlsx, Schuldner-/Zahlungsmails, Bildschirmfotos und IMG_2047.jpg werden nicht ohne Bezug im Hauptdokument oder ergänzenden Auftrag angehängt oder neu nummeriert. Das Einlieferungsfoto belegt keine Zustellung; das Filterbild vom 27.06.2025 keine historischen April-Einstellungen. Gesamt-PDF, README und Bewertungsdateien gehören nicht in die Versandmappe.",
+          "text": "Die Klage bezeichnet zwölf Anlagen. Der Entwurf der Klageerwiderung gehört zur Gegenpartei. Übergabeblatt, Buchungsabstimmung, Forderungskonto 31_Forderungskonto_Arbeitsstand_20250705.xlsx, Schuldner-/Zahlungsmails, Bildschirmfotos und IMG_2047.jpg werden nicht ohne Bezug im Hauptdokument oder ergänzenden Auftrag angehängt oder neu nummeriert. Das Einlieferungsfoto belegt keine Zustellung; das Filterbild vom 27.06.2025 keine historischen April-Einstellungen. Gesamt-PDF, README und Bewertungsdateien gehören nicht in die Versandmappe.",
           "deliverables": [
             "ergebnis.md"
           ]

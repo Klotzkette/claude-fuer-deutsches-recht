@@ -16,6 +16,8 @@ from pathlib import Path
 import re
 import zipfile
 
+from familienkurs_akten import FAMILIENAKTEN, KURSORDNER
+
 TEXT_EXTS = {".md", ".txt", ".csv", ".eml"}
 CONTENT_SCAN_EXTS = TEXT_EXTS | {".docx", ".xlsx", ".odt", ".json", ".xml", ".yaml", ".yml", ".x83", ".x84"}
 
@@ -264,6 +266,10 @@ def is_allowed_markdown_aktenstueck(path: Path, testakte_dir: Path) -> bool:
 def is_export_meta_file(path: Path, testakte_dir: Path) -> bool:
     """True, wenn die Datei nicht in PDF/ZIP-Arbeitsmaterial gehoert."""
     relative = path.relative_to(testakte_dir)
+    # Die separat bezogenen Kursausgaben haben eigene ZIPs. Ihre beiden Stufen
+    # gehören nicht zum historischen Bestand der jeweiligen PDF-/ZIP-Fassung.
+    if testakte_dir.name in FAMILIENAKTEN and relative.parts[0] in KURSORDNER:
+        return True
     if relative.parts[0] == INSOLVENZ_PRUEFMATERIAL:
         return True
     name = path.name.lower()

@@ -63,9 +63,9 @@ Apache-2.0 OR MIT.
 
 Fristen und Form: Der Überlassungsvertrag bedarf seit dem 1. Januar 2025 der Textform (§ 12 Abs. 1 Satz 1 AÜG); für Altverträge galt Schriftform, deren Verletzung die zivilrechtliche Unwirksamkeit des Überlassungsvertrags nach § 125 BGB zur Folge hatte. Vier Fristen tragen das Risiko des Vertrags: (1) Kennzeichnung und namentliche Konkretisierung müssen **vor** Überlassungsbeginn vorliegen (§ 1 Abs. 1 Satz 5 und 6 AÜG) — Nachholung heilt nicht; (2) die Höchstüberlassungsdauer von achtzehn Monaten läuft personenbezogen, Vorüberlassungen mit Unterbrechungen bis drei Monate werden angerechnet (§ 1 Abs. 1b Satz 1 und 2 AÜG); (3) Equal Pay greift spätestens nach neun Monaten, bei Branchenzuschlagstarifen nach längstens fünfzehn Monaten (§ 8 Abs. 4 AÜG); (4) die Festhaltenserklärung der Einsatzperson gegen das fingierte Arbeitsverhältnis ist nur binnen eines Monats nach dem für die Fiktion maßgeblichen Zeitpunkt und nur mit persönlicher Vorlage bei der Agentur für Arbeit wirksam (§ 9 Abs. 2 und 3 AÜG). Verstöße gegen Erlaubnis-, Kennzeichnungs- und Höchstdauerregeln sind zugleich bußgeldbewehrt (§ 16 AÜG) und gefährden die Verleiherlaubnis.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - Arbeitnehmerüberlassung ohne wirksame Erlaubnis, korrekte Kennzeichnung und Konkretisierung kann zur Unwirksamkeit und zu einem Arbeitsverhältnis mit dem Entleiher führen.
 - Rechtsprechung, Behördenpraxis und Registerdaten werden nicht aus Modellwissen übernommen, sondern vor Mandatsverwendung anhand amtlicher oder primärer Quellen geprüft.

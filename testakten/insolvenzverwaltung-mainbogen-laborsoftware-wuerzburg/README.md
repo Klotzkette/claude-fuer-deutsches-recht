@@ -1,5 +1,8 @@
 # Testakte: Mainbogen Laborsoftware GmbH
 
+<!-- reserved-example-contacts -->
+E-Mail-Adressen mit der Endung `.example` gehören zu den fiktiven Beteiligten dieser Akte.
+
 Diese Akte trainiert die Erstellung und Fortschreibung gerichtlicher Zwischenberichte sowie die Erstellung eines prüffähigen Schlussberichts mit Schlussrechnung, Schlussverzeichnis, Quote und Freigabekette. Die abstrakte Gliederungslogik wurde aus einer Praxisvorlage abgeleitet; sämtliche Falldaten und Unterlagen dieser Akte sind neu und frei erfunden.
 
 [Testakten-Übersicht](../README.md) · [Repository-Start](../../README.md) · [Plugin-Katalog](../../README.md#was-ist-drin) · [Download-Index](../../ASSET_INDEX.md)

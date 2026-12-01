@@ -6,7 +6,7 @@
 
 Autor: Klotzkette. Aktenstand: 25. September 2026, 14:00 Uhr MESZ.
 
-Die vertiefte Fassung enthält 45 eigenständige Unterlagen, darunter acht Excel-Arbeitsmappen. Die ursprünglichen 32 Dokumente und die drei eingegangenen Angebote bleiben unverändert. Zehn zusätzliche Belege und drei weiterführende Arbeitsmappen ergänzen den vorhandenen Aktenstand, ohne eine Entscheidung über den Nachprüfungsantrag vorwegzunehmen.
+Die Akte umfasst 45 Unterlagen, darunter die drei eingegangenen Angebote und acht Excel-Arbeitsmappen. Anhand der Angebote, Herstellerangaben und Wertungstabellen lässt sich der laufende Nachprüfungsantrag untersuchen.
 
 <!-- BEGIN vertiefte-ausgabe-20261006 -->
 
@@ -24,7 +24,7 @@ Die Downloadtabelle führt zu den Originaldateien und Lesefassungen. Für Entsch
 >
 > This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
 
-| Aktuelle vollständige Ausgabe | Download |
+| Vollständige Akte | Download |
 | --- | --- |
 | Originale mit Word, Excel, E-Mail und Gesamt-PDF | [Akten-ZIP – vertieft](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/bauwirtschaft-akten-2026-10-06/testakte-bauwirtschaft-vergabeverfahren-feuerwehrhaus-northeim-vertieft-20261006.zip) |
 | Jede Unterlage als eigene PDF | [Einzel-PDF-ZIP – vertieft](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/bauwirtschaft-akten-2026-10-06/testakte-bauwirtschaft-vergabeverfahren-feuerwehrhaus-northeim-vertieft-20261006-einzelpdfs.zip) |

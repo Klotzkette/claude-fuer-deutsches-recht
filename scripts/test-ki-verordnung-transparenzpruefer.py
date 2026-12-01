@@ -59,9 +59,23 @@ HISTORICAL_REVIEWS = (
     ("https://eur-lex.europa.eu/procedure/DE/2025_360?sortOrder=asc", "2026-09-28"),
     ("https://www.gesetze-im-internet.de/ki-mig/BJNR0DF0B0026.html", "2026-09-28"),
 )
-# Fachliche Hervorhebungen und feste Testanker-Feldnamen aus dem dokumentierten
-# Oktober-Nachabgleich; kein allgemeiner Wegfall der bisherigen Stilprüfung.
+# Freigegebene Feldnamen der jeweiligen Fach-, Visualisierungs- und Testabschnitte.
+VISUAL_FIELDS = (
+    "Leitfrage für Europäische Technikregulierung:", "Erste Ansicht:", "Sinnvolle Interaktion:",
+    "Datengrundlage:", "Weiter zum Ergebnis:",
+)
+VISUAL_SKILLS = {"rollen-und-anwendungsdatum", "transparenzfreigabe-dokumentieren"}
 REVIEW_EMPHASIS = {
+    f"{SLUG}-werkstatt.md": VISUAL_FIELDS,
+    "references/arbeitsoberflaeche-und-visualisierung.md": VISUAL_FIELDS,
+    "references/hauptworkflow-und-rechtsprechung.md": (
+        "Unterlagen und Ausgangspunkt:", "Entscheidung und Fachprüfung:", "Fertiges Arbeitsprodukt:",
+        "Fortsetzung bei neuen Angaben:",
+    ),
+    "skills/transparenzfreigabe-dokumentieren/SKILL.md": VISUAL_FIELDS,
+    "skills/rollen-und-anwendungsdatum/SKILL.md": (
+        *VISUAL_FIELDS, "Entscheidung im Arbeitsablauf:", "Bis zum Ergebnis weiterarbeiten:",
+    ),
     "references/rechtsstand-2026-10-09.md": (
         "„Ungeachtet“", "ohne angemessene menschliche Überprüfung", "und",
         "mehr als 10^25", "indikatives",
@@ -131,7 +145,11 @@ class TransparenzRegression(unittest.TestCase):
                 self.assertEqual(meta["name"], path.parent.name)
                 self.assertRegex(meta["name"], r"^[a-z0-9-]{1,64}$")
                 self.assertTrue(80 <= len(meta["description"]) <= 1024)
-                self.assertEqual(re.findall(r"^## (\d+)\.", body, re.M), list("123456"))
+                chapters = list("123456")
+                if path.parent.name in VISUAL_SKILLS:
+                    chapters.append("7")
+                    self.assertIn("## 7. Verständlich arbeiten und sichtbar prüfen", body)
+                self.assertEqual(re.findall(r"^## (\d+)\.", body, re.M), chapters)
                 output = body.split("## 5.")[1].split("## 6.")[0]
                 for requirement in ("Ausformulierungspflicht", "vollständigen", "Skelette", "Times New Roman 11 pt", "dezimal"):
                     self.assertIn(requirement, output)
@@ -165,6 +183,8 @@ class TransparenzRegression(unittest.TestCase):
         self.assertEqual(editorial_style_errors(path, "**Sachverhalt:** Text."), [])
         for relative, text in (
             ("skills/beispiel/SKILL.md", "**Sachverhalt:** Text."),
+            ("skills/deepfake-und-kunst/SKILL.md", "**Datengrundlage:** Text."),
+            ("references/arbeitsoberflaeche-und-visualisierung.md", "**Datengrundlage: Text."),
             (path, "**Sachverhalt: Text."), (path, "**Neues Feld:** Text."),
             (path, "## IV. Sachverhalt\nText."), (path, "Paragraf " + chr(167) + " 1"),
         ):

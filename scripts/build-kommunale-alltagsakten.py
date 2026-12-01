@@ -10,6 +10,7 @@ import subprocess
 import sys
 import yaml
 from pypdf import PdfReader
+from release_routing import case_asset_url
 from kommunale_alltagsakten_daten import CASES, REVIEW
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,7 +37,6 @@ def metadata(case, directory):
     titles = {d['file']: d['title'] for d in case['documents']}
     core = '\n'.join(f'- [{n}]({n})' for n in case['core'])
     rows = '\n'.join(f'| [{n}]({n}) | {titles[n]} |' for n in names)
-    version = json.loads((ROOT/'.claude-plugin/marketplace.json').read_text())['version']
     pdf = directory/'gesamt-pdf'/f'{slug}_gesamt.pdf'
     extent = f'Das Gesamt-PDF umfasst {len(PdfReader(pdf).pages)} Seiten. ' if pdf.is_file() else ''
     (directory/'README.md').write_text(f'''<!-- decimal-headings -->
@@ -80,8 +80,8 @@ AKHA bezeichnet das fachliche Bearbeitungsumfeld. Aus dem Ordnernamen folgen wed
 | Was | Format | Quelle |
 | --- | --- | --- |
 | Gesamt-PDF | PDF | [Gesamte Akte](gesamt-pdf/{slug}_gesamt.pdf) |
-| Akten-ZIP | ZIP | [Originalunterlagen der Akte](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/akten-v{version}/testakte-{slug}.zip) |
-| Einzel-PDF-ZIP | ZIP | [Jedes Aktenstück als PDF](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/akten-v{version}/testakte-{slug}-einzelpdfs.zip) |
+| Akten-ZIP | ZIP | [Originalunterlagen der Akte]({case_asset_url(slug)}) |
+| Einzel-PDF-ZIP | ZIP | [Jedes Aktenstück als PDF]({case_asset_url(slug, "-einzelpdfs")}) |
 
 Die Akten-ZIPs enthalten die Arbeitsunterlagen. Die zweisprachige README.txt gehört in beide Archive; redaktionelle Bewertungsdateien und Musterlösungen werden nicht exportiert. Die PDFs enthalten keine Hinweisseite.
 ''', encoding='utf-8')

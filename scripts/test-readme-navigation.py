@@ -177,6 +177,28 @@ class CatalogVersionTests(unittest.TestCase):
             self.assertEqual(PLUGINS.description_with_current_count(result, root), expected)
             self.assertEqual(PLUGINS.description_with_current_count(text, root / "fehlt"), text)
 
+    def test_plugin_intro_links_resolve_from_each_catalog(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            plugin = {"name": "familie", "source": "./fach/familie", "version": "1.0.0"}
+            directory = root / plugin["source"]
+            directory.mkdir(parents=True)
+            intro = ('[Kurs](KURS.md#fall) · [Paket](../../downloads/paket.zip?raw=1) · '
+                     '[Einstieg](#start) · [Vertrag](<Akte mit Leerzeichen.md>) · [Extern](https://example.org/a)')
+            (directory / "README.md").write_text(
+                "<!-- BEGIN direkt-loslegen (autogen) -->\n## Was ist das hier?\n\n" + intro + "\n\n",
+                encoding="utf-8",
+            )
+            with patch.object(CATALOG, "REPO", root):
+                catalogs = [(CATALOG.build_catalog([plugin]), ""),
+                            (CATALOG.build_subject_index([plugin], "1.0.0"), "../")]
+            for contents, prefix in catalogs:
+                self.assertIn(f"[Kurs]({prefix}fach/familie/KURS.md#fall)", contents)
+                self.assertIn(f"[Paket]({prefix}downloads/paket.zip?raw=1)", contents)
+                self.assertIn(f"[Einstieg]({prefix}fach/familie/README.md#start)", contents)
+                self.assertIn(f"[Vertrag](<{prefix}fach/familie/Akte mit Leerzeichen.md>)", contents)
+                self.assertIn("[Extern](https://example.org/a)", contents)
+
     def test_subject_index_checks_nested_sources_counts_versions_and_order(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -579,8 +601,11 @@ class NavigationTests(unittest.TestCase):
             old = NAV.RELEASE_BASE + "/download/frueher/demo.zip"
             latest = NAV.RELEASE_BASE + "/latest/download/demo.zip"
             current = NAV.RELEASE_BASE + "/download/neu/demo.zip"
+            platform = NAV.RELEASE_BASE + "/download/v500.00.0/demo.zip"
             sources = {
                 "plugin/skills/README.md": f'[Installieren]({latest})\n\n<a href="{old}">Paket</a>',
+                "skills-index/demo.md": f"[Plattformpaket]({platform})",
+                "SKILLS.md": f"[Paket]({current})",
                 "detail.md": f"[Plugin]({current}?download=1)\n\n[Belege]({old.replace('demo.zip', 'belege.zip')})",
                 "docs/releases/frueher.md": f"[Paket des damaligen Releases]({old})",
             }
@@ -590,8 +615,9 @@ class NavigationTests(unittest.TestCase):
                 path.write_text("# Downloads\n\n" + content)
             with patch.object(NAV, "REPO", root):
                 errors = []
-                NAV.validate_markdown_links(errors, {"demo.zip": current})
-            self.assertEqual(len(errors), 2)
+                NAV.validate_markdown_links(errors, {"demo.zip": current}, {"demo.zip": platform})
+            self.assertEqual(len(errors), 3)
+            self.assertTrue(any("SKILLS.md" in line and platform in line for line in errors))
             for destination in (old, latest):
                 self.assertTrue(any("plugin/skills/README.md" in line and destination in line for line in errors))
 

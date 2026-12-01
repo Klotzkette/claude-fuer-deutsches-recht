@@ -124,7 +124,7 @@ Die Fälle haben jeweils E-Mails mit echten Datei-Anhängen, PDF-Belege, bearbei
 
 Punktuelle Aktualitätsprüfung am 16.10.2026: [Artikel 90 VO (EU) 2024/1624](https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng/pdf), amtlich indexierte Anwendungsvorschrift gelesen. Grundsätzlich gilt der 10.07.2027, für die Verpflichteten nach Artikel 3 Nummer 3 Buchstaben n und o der 10.07.2029. Der direkte Volltextabruf war zugangsbeschränkt. Dies erneuert weder die Prüfung der GwGMeldV noch die unten dokumentierten Sanktionsentscheidungen.
 
-Grundrecherche vom 8. Oktober 2026. Der Quellenabgleich vom 21. November 2026 erfasst Meldeportal, Sanktionstreffer und Gesetzgebung. Die Quellenreferenzen dokumentieren tatsächlich gelesene amtliche Normtexte und gerichtliche Randnummern: [Organisation, KYC und Sanktionen](references/organisation-quellen.md) sowie [Meldung, Immobilien und Notariat](references/meldung-notariat-quellen.md). Darunter sind die EuGH-Entscheidungen vom 12.03.2026, C-84/24, und vom 21.05.2026, C-483/23, zur Sanktionskontrolle. Ihre Reichweite wird ausdrücklich von der Ermittlung wirtschaftlich Berechtigter nach dem GwG getrennt.
+Quellenstand für die Grundlagen ist der 8. Oktober 2026, für Meldeportal, Sanktionstreffer und Gesetzgebung der 21. November 2026. Die Quellenreferenzen dokumentieren tatsächlich gelesene amtliche Normtexte und gerichtliche Randnummern: [Organisation, KYC und Sanktionen](references/organisation-quellen.md) sowie [Meldung, Immobilien und Notariat](references/meldung-notariat-quellen.md). Darunter sind die EuGH-Entscheidungen vom 12.03.2026, C-84/24, und vom 21.05.2026, C-483/23, zur Sanktionskontrolle. Ihre Reichweite wird ausdrücklich von der Ermittlung wirtschaftlich Berechtigter nach dem GwG getrennt.
 
 Die 2026 anwendbare GwGMeldV über Form und Inhalt wird nicht mit der GwGMeldV-Immobilien verwechselt. Geltendes Recht und die grundsätzlich ab 10.07.2027 anwendbare AML-Verordnung bleiben getrennt. Aktuelle Listen, konkrete Aufsichtsanordnungen, Identitätsangaben und der Normstand sind bei realer Anwendung erneut zu prüfen. Eine technische Vollständigkeitsprüfung ist kein fachliches Gütesiegel für jeden Einzelfall.
 
@@ -136,7 +136,7 @@ Der [Prüfbericht](../quality/geldwaeschebeauftragter/README.md) nennt durchgef�
 
 ## 8. Lesefassungen
 
-[Handbuch aller elf Skills](../docs/handbuecher/geldwaeschebeauftragter-skills-handbuch.pdf) (45 Seiten) · [Werkstatt als PDF](../docs/handbuecher/geldwaeschebeauftragter-werkstatt-lesefassung.pdf) (11 Seiten). Die bearbeitbaren Prompts stehen oben als MD und TXT. Beide Lesefassungen wurden in Times New Roman gesetzt.
+[Handbuch aller elf Skills](../docs/handbuecher/geldwaeschebeauftragter-skills-handbuch.pdf) (45 Seiten) · [Werkstatt als PDF](../docs/handbuecher/geldwaeschebeauftragter-werkstatt-lesefassung.pdf) (11 Seiten). Die bearbeitbaren Prompts stehen oben als MD und TXT. Beide Lesefassungen verwenden Times New Roman.
 
 
 <!-- BEGIN SKILLS-LOGIC (auto-generated) -->

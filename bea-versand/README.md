@@ -107,7 +107,7 @@ Die Originale bleiben unverändert. Digitale Signaturen werden vor Änderungen b
 
 ## 1.9. Modefuchs als Testakte
 
-Verwendet wird die **gemeinsame Akte Inkasso-Zahlungsklage ModeFuchs** aus dem Forderungsmanagement: 28 PDF-Unterlagen von ModeFuchs, InkassoZentrale, Kanzlei, Bank und Beteiligten, drei daraus abgeleitete Scan-PDFs, ein Belegfoto, elf native E-Mails mit eingebetteten Anhängen, zwei Bildschirmfotos, ein Excel-Forderungskonto und eine bearbeitbare Klagearbeitsfassung. Die Akte eignet sich für die inhaltliche Zuordnung, die Verarbeitung echter Mailanhänge und das Zusammenstellen von Konvoluten.
+Die **ModeFuchs-Akte** enthält zwei mögliche Hauptdokumente für die Versandvorbereitung. Die InkassoZentrale klagt aus abgetretenem Recht. Rechtsanwalt Brezelmann erwidert für den Käufer. Beide Entwürfe verweisen auf Schriftstücke aus demselben Fall. Einige davon liegen als Einzelbeleg, Scan und E-Mail-Anhang vor.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >
@@ -119,13 +119,14 @@ Verwendet wird die **gemeinsame Akte Inkasso-Zahlungsklage ModeFuchs** aus dem F
 | Jede Unterlage als eigene PDF | [Einzel-PDF-ZIP](https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/docs/downloads/modefuchs/testakte-inkasso-zahlungsklage-modefuchs-einzelpdfs.zip) |
 | Gesamte Akte zum Lesen | [Gesamt-PDF](../testakten/inkasso-zahlungsklage-modefuchs/gesamt-pdf/inkasso-zahlungsklage-modefuchs_gesamt.pdf) |
 
-Für den Praxistest das Originalformat-ZIP entpacken und diesen Ordner zusammen mit dem Werkstatt-Prompt öffnen. `30_Klage_Arbeitsfassung_20250725.docx` ist das Hauptdokument. Es verwendet die Anlagen K1 bis K12 wie die ursprüngliche PDF-Klageschrift `originale/23_Klageschrift_InkassoZentrale_25-07-2025.pdf`. Der Auftrag besteht darin, die darin bezeichneten Belege zuzuordnen und als Anlagen für den beA-Upload vorzubereiten. Maßgeblich sind die Anlagenverweise dieses Hauptdokuments, nicht die frühere Nummerierung des entfernten Nebenfalls.
+Entpacken Sie das Originalformat-ZIP und wählen Sie auf der obersten Ebene das Word-Dokument Ihrer Partei.
 
-`31_Forderungskonto_Arbeitsstand_20250705.xlsx` dokumentiert Vorbestand und Gutschrift, ohne Zinsneuberechnung. Die Arbeitsmappe wird nicht allein deshalb zur Anlage, weil sie im Ordner liegt. Ein mitgeliefertes Gesamt-PDF dient als Leseausgabe und ist keine zusätzliche Anlage des Hauptdokuments.
+- **Klägerin.** Ordnen Sie K1 bis K12 aus der Klage den Originalbelegen zu. Prüfen Sie zum Beispiel, welche Urkunde als K1 bezeichnet ist und wie sich diese von der internen Forderungsaufstellung zur Übergabe unterscheidet.
+- **Beklagter.** Prüfen Sie die Beweisantritte der Klageerwiderung. Identifizieren Sie den Kontoauszug für B1 anhand von Aussteller, Kontoinhaber und Buchung. Für die unter B2 bezeichnete Bestätigung des Nachsendeauftrags ist eine Rückfrage beim Mandanten erforderlich.
+
+Wählen Sie für jeden Anlagenverweis eine lesbare Fassung und halten Sie Mehrfachübermittlungen desselben Belegs im internen Prüfbericht fest. Die Buchungsabstimmung in der Grundakte und das Excel-Forderungskonto vom 5. Juli helfen beim Abgleich der Beträge.
 
 [Aktenbeschreibung und Dateiinventar](../testakten/inkasso-zahlungsklage-modefuchs/README.md) · [Forderungsmanagement-Klagewerkstatt](../forderungsmanagement-klagewerkstatt/README.md)
-
-Forderungsmanagement und beA-Versand verwenden denselben kanonischen Fallbestand, keine abweichenden Kopien. Dieser beA-Testlauf umfasst ausschließlich Belegzuordnung, PDF-Aufbereitung, Stempelung und Dateibenennung. Er erteilt keine Versandfreigabe und übermittelt keine Nachricht.
 
 <!-- decimal-anchor --> <a id="technischer-quellenstand"></a>
 

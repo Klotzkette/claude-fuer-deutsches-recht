@@ -13,7 +13,7 @@ from pypdf import PdfReader
 
 from testakte_disclaimer import NOTICE_FILENAME, notice_text_errors, pdf_content_errors
 from testakte_einzelpdf_common import expected_arcnames
-from testakte_zip_common import working_dump_expected_arcnames, working_dump_flat_pairs
+from plugin_case_files import WOLKENWERFT, combined_pdf, has_plugin_local_testakte, source_pairs, wolkenwerft_inventory
 
 
 REPO = Path(__file__).resolve().parent.parent
@@ -129,9 +129,7 @@ def main() -> int:
         testakte = directory / "testakte"
         if not testakte.is_dir():
             continue
-        source_pairs = working_dump_flat_pairs(testakte, include_gesamt_pdf=False)
-        pdf_expected = expected_arcnames(testakte)
-        if not source_pairs and not pdf_expected:
+        if not has_plugin_local_testakte(directory):
             stale = [
                 dist / f"{name}-testakte.zip",
                 dist / f"{name}-testakte-einzelpdfs.zip",
@@ -139,18 +137,18 @@ def main() -> int:
             if any(path.exists() for path in stale):
                 fail(f"{name}: veraltetes Release-Asset fuer nicht exportfaehige Dokumentation")
             continue
-        if not source_pairs or not pdf_expected:
+        curated_pdfs = wolkenwerft_inventory(testakte, "pdfs") if name == WOLKENWERFT else None
+        pdf_expected = [arcname for _, arcname in curated_pdfs] if curated_pdfs is not None else expected_arcnames(testakte)
+        if not source_pairs(testakte, include_gesamt_pdf=False) or not pdf_expected:
             fail(f"{name}: Quell- und Einzel-PDF-Auswahl sind inkonsistent")
         count += 1
-        gesamt_pdf = testakte / "gesamt-pdf" / "testakte_gesamt.pdf"
+        gesamt_pdf = combined_pdf(testakte)
         if gesamt_pdf.resolve() not in checked_gesamt_pdfs:
             check_pdf(gesamt_pdf)
         source_name = f"{name}-testakte.zip"
         pdf_name = f"{name}-testakte-einzelpdfs.zip"
-        source_expected = working_dump_expected_arcnames(
-            testakte,
-            include_gesamt_pdf=True,
-        )
+        native = source_pairs(testakte, include_gesamt_pdf=True)
+        source_expected = [NOTICE_FILENAME, *(arcname for _, arcname in native)]
         check_zip(
             dist / source_name,
             expected=source_expected,
@@ -162,6 +160,11 @@ def main() -> int:
             suffix=".pdf",
             require_notice=True,
         )
+        for archive_name, pairs in ((source_name, native), (pdf_name, curated_pdfs or [])):
+            with zipfile.ZipFile(dist / archive_name) as archive:
+                for path, arcname in pairs:
+                    if archive.read(arcname) != path.read_bytes():
+                        fail(f"{archive_name}/{arcname}: Inhalt weicht von der Quelldatei ab")
         source_archives.append(source_name)
         pdf_archives.append(pdf_name)
     check_zip(

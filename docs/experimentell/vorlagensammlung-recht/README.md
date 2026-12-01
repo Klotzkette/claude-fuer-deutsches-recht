@@ -23,16 +23,16 @@ Jeder Rechtsgebietsordner führt zu einer Tabelle seiner Vorlagen. Der Link eine
 
 **Einzelne Datei online:** Im [Gesamtindex](DOWNLOADS.md#schnellzugriff) das Rechtsgebiet wählen. Bei Hauptvorlagen führt der Titel zuerst zur fachlichen README; daneben stehen ODT und Markdown-ZIP als unmittelbare Downloads. Im [Sonderbereich](DOWNLOADS.md#gerichtsleitender-sonderbereich) stehen Vorschau und unveränderter Markdown-Download nebeneinander.
 
-**Gesamten Bestand offline:** Eines der folgenden Komplettpakete herunterladen und entpacken. Jedes Paket enthält im Wurzelverzeichnis eine `index.html`. Sie arbeitet ohne Installation und ohne Netzwerkzugriff, verknüpft mehrere Suchwörter unabhängig von ihrer Reihenfolge und filtert zusätzlich nach Rechtsgebiet und Dokumenttyp. Die Suche erfasst neben Titel und Dateipfad auch verdichtete Fachbegriffe aus Anwendungsbereich, Normen, Risiken und taktischen Hinweisen. Umlaute und ASCII-Umschriften führen zum selben Treffer; `/` setzt den Fokus in die Suche und `Escape` leert aktive Filter. Versionsstand und Dateizahl stehen sichtbar im Kopf. Der Vorlagentitel öffnet die fachlichen Hinweise, „Datei öffnen“ unmittelbar die Arbeitsdatei. Arbeitsabläufe, Beitragsregeln, Rechtsstandsprüfpfad und weitere Referenzdokumente liegen ebenfalls im Paket. Für Kanzleisoftware und eigene Auswertungen enthält jedes Paket außerdem ein UTF-8-kodiertes `manifest.json` mit Version, Titel, Rechtsgebiet, Dokumenttyp, Dateipfad, README-Pfad, Dateigröße und SHA-256-Prüfsumme jeder Arbeitsdatei. Wer einen dauerhaft reproduzierbaren Stand benötigt, verwendet die Assets eines konkreten Tags statt des Verweises auf `latest`.
+**Gesamten Bestand offline:** Eines der folgenden Komplettpakete herunterladen und entpacken. Jedes Paket enthält im Wurzelverzeichnis eine `index.html`. Sie arbeitet ohne Installation und ohne Netzwerkzugriff, verknüpft mehrere Suchwörter unabhängig von ihrer Reihenfolge und filtert zusätzlich nach Rechtsgebiet und Dokumenttyp. Die Suche erfasst neben Titel und Dateipfad auch verdichtete Fachbegriffe aus Anwendungsbereich, Normen, Risiken und taktischen Hinweisen. Umlaute und ASCII-Umschriften führen zum selben Treffer; `/` setzt den Fokus in die Suche und `Escape` leert aktive Filter. Versionsstand und Dateizahl stehen sichtbar im Kopf. Der Vorlagentitel öffnet die fachlichen Hinweise, „Datei öffnen“ unmittelbar die Arbeitsdatei. Arbeitsabläufe, Beitragsregeln, Rechtsstandsprüfpfad und weitere Referenzdokumente liegen ebenfalls im Paket. Für Kanzleisoftware und eigene Auswertungen enthält jedes Paket außerdem ein UTF-8-kodiertes `manifest.json` mit Version, Titel, Rechtsgebiet, Dokumenttyp, Dateipfad, README-Pfad, Dateigröße und SHA-256-Prüfsumme jeder Arbeitsdatei. Den Paketstand nennt die Datei `manifest.json`. Die Prüfsummen für die ZIP-Archive stehen in `SHA256SUMS.txt`.
 
-- **Alle ODT-Arbeitsfassungen:** [ODT-Komplettpaket der neuesten Veröffentlichung herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-odt.zip). Das Paket enthält editierbare Bürofassungen, den filterbaren Offline-Index und das Maschinenmanifest.
-- **Alle Markdown-Hauptvorlagen:** [Markdown-Komplettpaket der neuesten Veröffentlichung herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-markdown.zip). Das Paket enthält die prüfbaren Quellen, ihre READMEs, den filterbaren Offline-Index und das Maschinenmanifest.
+- **Alle ODT-Arbeitsfassungen:** [ODT-Komplettpaket herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-odt.zip). Das Paket enthält editierbare Bürofassungen, den filterbaren Offline-Index und das Maschinenmanifest.
+- **Alle Markdown-Hauptvorlagen:** [Markdown-Komplettpaket herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-markdown.zip). Das Paket enthält die prüfbaren Quellen, ihre READMEs, den filterbaren Offline-Index und das Maschinenmanifest.
 - **Gerichtsleitender Sonderbereich:** [Alle gerichtlichen und staatsanwaltschaftlichen Markdown-Vorlagen herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagen-gerichtsleitend-markdown.zip). Auch dieses Paket enthält `index.html` und `manifest.json`.
-- **Prüfsummen kontrollieren:** [`SHA256SUMS.txt` der neuesten Veröffentlichung herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/SHA256SUMS.txt).
+- **Prüfsummen kontrollieren:** [`SHA256SUMS.txt` herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/SHA256SUMS.txt).
 - **Einzelne Vorlage bearbeiten:** In der README der Vorlage auf „ODT herunterladen“ klicken. Die ODT-Datei ist die editierbare Bürofassung.
 - **Markdown zuverlässig herunterladen:** Den Link „Markdown (ZIP) herunterladen“ verwenden. GitHub zeigt rohe Markdown-Dateien häufig nur im Browser an; die ZIP-Fassung erzwingt den Download und enthält genau die gleichnamige `.md`-Datei.
 - **Vor dem Download ansehen:** Die Links „Vorschau im Repository“ öffnen ODT und Markdown am kanonischen Speicherort.
-- **Gesamte Sammlung herunterladen:** [`main` als ZIP-Archiv herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-gesamt.zip). Das Archiv enthält alle versionskontrollierten Vorlagen, ODT-Dateien, Markdown-ZIPs, READMEs und Prüfskripte des aktuellen Hauptstands.
+- **Gesamte Sammlung herunterladen:** [Gesamtarchiv der Vorlagensammlung herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-gesamt.zip). Das Archiv enthält die Vorlagen, ODT-Dateien, Markdown-ZIPs, READMEs und Prüfskripte des in seinem Manifest ausgewiesenen Paketstands.
 - **Veröffentlichten Stand verwenden:** [Komplettpakete und Prüfsummen öffnen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/tree/main/docs/experimentell/vorlagensammlung-recht/dist). Die Pakete enthalten die Vorlagen zum Herunterladen.
 
 ### Welche Fassung passt?
@@ -44,13 +44,11 @@ Jeder Rechtsgebietsordner führt zu einer Tabelle seiner Vorlagen. Der Link eine
 | Gesamten Kanzleibestand offline in Office bereitstellen | [ODT-Komplettpaket](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-odt.zip) |
 | Gesamte Quellenfassung offline durchsuchen | [Markdown-Komplettpaket](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-markdown.zip) |
 | Bestand in Kanzleisuche, Skript oder Dokumentenmanagement einlesen | `manifest.json` im passenden Komplettpaket |
-| Repository entwickeln, Validatoren ausführen oder Historie prüfen | [`main`-Archiv](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-gesamt.zip) oder Git-Klon |
+| Quellen und Prüfskripte für die lokale Arbeit beziehen | [Gesamtarchiv](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-gesamt.zip) oder Git-Klon |
 
-## Worum es bei diesem Repo eigentlich geht
+## Eigene Vorlagen pflegen
 
-Dieses Repo ist mindestens so sehr ein Experiment und Werkzeugkasten wie eine Vorlagensammlung. Es zeigt, wie sich mit klaren Strukturvorgaben, wiederholten Redaktionsschleifen und harten Validatoren eine große Familie ordentlich strukturierter Dokumente zu vielen Rechtsgebieten aufbauen lässt, ohne immer wieder bei Null anzufangen und ohne dass die Qualität in der Fläche zerläuft.
-
-Wer sich selbst in seinem Metier viele Vorlagen schaffen will, kann dieses Repo klonen und als Gerüst nutzen. Mitgeliefert sind nicht nur die Vorlagen, sondern auch die Mechanismen drumherum, die das Erzeugen, das Pflegen und das mehrstufige Verbessern über viele Dokumente hinweg überhaupt erst tragbar machen:
+Für eine eigene Vorlagensammlung lassen sich die Gliederung, das Dateiformat und die mitgelieferten Prüfskripte übernehmen. Wer eine Vorlage bearbeitet, füllt die eckigen Platzhalter aus und prüft die Klauseln am konkreten Sachverhalt. Für die Pflege stehen folgende Werkzeuge zur Verfügung.
 
 - Strukturvorgaben je Vorlage (Anwendungsbereich, Pflichtangaben, Mustertext mit Platzhaltern, Hinweise zur Verwendung), durchgängige Dezimalgliederung, einheitliche Tonalität.
 - Konventionen für Dateinamen und Slugs (ASCII), Fließtext (echte Umlaute), Anführungszeichen, Paragrafenschreibung sowie die Trennung zwischen Hauptbestand und gerichtsleitendem Sonderbereich.
@@ -60,9 +58,9 @@ Wer sich selbst in seinem Metier viele Vorlagen schaffen will, kann dieses Repo 
 - Eine automatisch erzeugte, zweisprachige Erstseiten-Fußzeile kennzeichnet jede ODT-Arbeitsfassung als KI-generiertes experimentelles Dokument zur Benutzung auf eigene Gefahr und eigenes Risiko; die Integritätsprüfung verhindert fehlende, doppelte oder auf Folgeseiten wiederholte Hinweise.
 - Versionierung und Workflow über Pull Requests, Codex-Review und Admin-Merge.
 
-Mit diesem Gerüst lassen sich eigene Vorlagen mit eigenen Elementen, eigenem Wissen, eigenen Rechtsprechungsankern und eigenen Bausteinen aufsetzen — selbstverständlich datenschutz- und urheberrechtskonform. Es geht hier nicht um eine bloße Vorlagentankstelle, sondern um den Nachweis, dass eine fachlich saubere, formal konsistente Vorlagenfamilie tragfähig bleibt, wenn Strukturvorgaben, Validatoren, Quellenhygiene und redaktionelle Disziplin zusammenspielen.
+<a id="pausenkarte-für-lange-redaktionsläufe"></a>
 
-Dazu noch eine ehrliche Einordnung: Die Vorlagen in diesem Repo sind strukturierte Textdokumente mit eckigen Platzhaltern. Sie sind kein Formularsystem mit Textfeldern, das sich aus einem Datenmodell selbst befüllt, sondern werden bewusst gelesen, geprüft und manuell ausgefüllt. Dafür ist der Einstieg niedrigschwellig und der Ansatz portabel: Markdown, ODT, ZIP, eine Handvoll Validatoren, und läuft überall.
+Für Redaktionstermine steht außerdem die [Pausenkarte der Vorlagensammlung](https://github.com/Klotzkette/vorlagensammlung-recht/blob/55d1750657fbb09b1b322bd3b26df8d3e1f4e35d/README.md#pausenkarte-für-lange-redaktionsläufe) zur Verfügung.
 
 ## Bitte zuerst lesen
 
@@ -196,7 +194,7 @@ Direktdownload-Links in den Vorlagen-READMEs werden ebenfalls kurz und sprechend
 
 Sowohl die Markdown- als auch die ODT-Version beginnen nur mit einem kurzen Hinweis auf Experiment, Unverbindlichkeit, eigene Prüfung und README. Der ausführliche Vorspruch mit Haftungs-, Berufsrechts-, Strafrechts-, Datenschutz- und Lizenzhinweisen steht in der jeweiligen `README.md` der Vorlage. Anwendungsbereich, Einsatzgrenzen, Normen- und Quellenanker sowie Downloadlinks stehen ebenfalls dort.
 
-Die ODT-Fassungen sind seit v4.60.0 bewusst luftiger gesetzt: mehr Zeilenhöhe, stärkere Absatzabstände, ruhigere Listen und besser lesbare Tabellen. Breite Berechnungs-, Bewertungs- und Anlagenmatrizen wechseln abhängig von Spalten- und Zeilenzahl in A4-Querformat; der Integritätscheck gleicht dieses Seitenprofil mit der Markdown-Quelle ab. Diese Gestaltung soll die Arbeit am Bildschirm und im Ausdruck erleichtern; fachlich führend bleibt dennoch immer die Markdown-Quelle, aus der die ODT-Datei erzeugt wird.
+Die ODT-Fassungen verwenden Zeilenabstand und Absatzabstände für die Arbeit am Bildschirm und im Ausdruck. Breite Berechnungs-, Bewertungs- und Anlagenmatrizen stehen je nach Spalten- und Zeilenzahl im A4-Querformat. Der Integritätscheck gleicht das Seitenprofil mit der Markdown-Quelle ab, die Inhalt und Aufbau der ODT-Datei vorgibt.
 
 Die Gliederung in jeder Vorlage folgt dauerhaft und ausnahmslos der
 dezimalen Form `1`, `1.1`, `1.1.1`, `1.1.1.1` (verbindlich, siehe
@@ -261,29 +259,9 @@ Diese Sammlung ist unter zwei freien Lizenzen wahlweise verfügbar. Nutzer könn
 - Apache-2.0 — siehe [LICENSE-APACHE](LICENSE-APACHE)
 - MIT — siehe [LICENSE-MIT](LICENSE-MIT)
 
-Dieses Dual-License-Setup folgt der Konvention des Rust-Ökosystems: maximale Anschlussfähigkeit, keine Hindernisse für Einbindung in eigene Projekte.
+## Prüfmaßstab für die Mandatsarbeit
 
-## Warum dieses Repository überhaupt?
-
-Diese Sammlung ist auch ein Experiment — ein Versuch zu zeigen und zu untersuchen, was es bedeutet, wenn sich juristische Vorlagen mit Sprachmodellen in hoher Dichte und vertretbarer Qualität erzeugen lassen.
-
-Die Frage dahinter ist nicht technisch, sondern berufsethisch und berührt das Selbstverständnis der freien Advokatur:
-
-- Kränkung? Ist die Maschine, die in Sekunden einen tragfähigen Vertragsentwurf oder einen ordentlichen Schriftsatzkopf liefert, eine Kränkung des anwaltlichen Schreibens, das traditionell als höchstpersönliche, durch jahrelange Übung geformte Leistung verstanden wird?
-- Stärkung? Oder ist es umgekehrt eine Stärkung anwaltlicher Unabhängigkeit — weil das Routinegestell endlich kein Engpass mehr ist und die rechtliche Prüfung, die Tatsachenarbeit und das Mandantengespräch ins Zentrum rücken können, also genau das, wofür Anwälte ausgebildet sind?
-- Demokratisierung? Oder ist es eine Form von Egalitarismus: Wer bisher keinen Zugang zu einer gut gepflegten Kanzleibibliothek hatte, bekommt einen Startpunkt, der nicht hinter dem zurückbleibt, was in vielen Kanzleien tatsächlich seit Jahren auf der Festplatte, in Outlook-Entwürfen oder in einer E-Akte herumgereicht wird?
-
-Das Problem der Überarbeitung und der Korrektheit bleibt selbstverständlich — keine Vorlage hier ersetzt anwaltliche Prüfung am konkreten Mandat. Aber ehrlicherweise: Der Vergleichsmaßstab sind nicht abstrakte Idealvorlagen, sondern die tatsächlich verwendeten Bestandstemplates, die in vielen Kanzleien jahrelang ungepflegt mitlaufen, Rechtsprechungsständen von 2017 entsprechen und Klauseln zitieren, die längst durch Reformen ausgehöhlt sind. Gegen diesen Maßstab schneidet sorgfältig generiertes und disziplinierbar gepflegtes Material häufig nicht schlechter, sondern in Aktualität und Vollständigkeit überraschend oft besser ab.
-
-Die Antwort, die das Repository auf diese Spannung gibt, ist nicht theoretisch, sondern praktisch:
-
-1. Vorlagen sind Gerüst, kein Endprodukt. Jeder Kurz-Hinweis sagt es, jede README führt es aus: Verwendung auf eigene Gewähr und auf eigene Gefahr, anwaltliche Endprüfung zwingend.
-2. Prüfbarkeit statt Vertrauen. Der Eval-Harness (`scripts/run-eval.py`) macht Qualität messbar: Jede Vorlage trägt die Struktur- und Hygiene-Baseline, vorlagenspezifische Rubrics ergänzen fachliche Pass/Fail-Kriterien; zwei `human_review`-Marker halten Aktenzeichen-Verifikation und Endprüfung durch Berufsträger sichtbar. Testakten prüfen Checktypen, Rubric-Schema und vollständige Themenabdeckung vor jeder Gesamtbewertung.
-3. Quellenhygiene statt Scheingenauigkeit. Konkrete Entscheidungen sind nur Rechercheanker, solange sie nicht in den amtlichen oder primären Quellen nach [Prüfquellen.md](references/pruefquellen.md) live geprüft wurden.
-4. Endprüfung außerhalb der Vorlage. Vertragsarchitektur, Schriftsatzarchitektur, Form, Vollzug, Beweis, Anlagen, Sprachvorrang und Quellenprüfung werden nicht als generische Checkliste im Vorlagentext verankert, sondern als mandatsbezogene Prüfung in der Akte oder im Skill durchgeführt. Damit bleiben die Vorlagen schlank und auf den konkreten Sachverhalt zuschneidbar.
-5. Offen und teilbar. Die Sammlung steht unter Apache-2.0 oder MIT, ohne Vertriebsmodell, ohne Lock-in. Wer sie verbessert, verbessert sie für alle.
-
-Was dieses Repository nicht ist: ein Ersatz für juristische Arbeit, eine Garantie für Mandatssicherheit oder ein Argument gegen die Notwendigkeit anwaltlicher Beratung. Was es sein möchte: ein ehrlicher Versuchsaufbau, mit dem sich diese Diskussion an konkretem Material und nicht an Spekulationen führen lässt.
+Die Vorlagen dienen als Ausgangspunkt für Entwürfe. Der [Prüflauf](scripts/run-eval.py) bewertet formale und inhaltliche Merkmale anhand der Prüfkriterien jeder Vorlage. Im Mandat prüft die bearbeitende Person, ob der Sachverhalt, die Rechtslage und die gewählten Klauseln zusammenpassen. Sie dokumentiert Form, Vollzug, Beweisfragen, Anlagen und gegebenenfalls den Vorrang einer Sprachfassung in der Akte. Die [Quellenübersicht](references/pruefquellen.md) führt zu den Fundstellen für die Prüfung von Rechtsprechungsankern.
 
 ## Hinweise nach Berufs-, Straf- und Datenschutzrecht
 
@@ -294,19 +272,3 @@ Wer als Berufsträger Mandatsunterlagen in eine Vorlage übernimmt oder eine aus
 - DSGVO Art. 5, 6, 28 — Rechtsgrundlage und Auftragsverarbeitung: Bei Einsatz eines KI-Dienstes Auftragsverarbeitungsvertrag prüfen, Datenkategorien und Löschkonzept dokumentieren.
 
 Die jeweiligen Vorlagen verweisen im Kurz-Hinweis auf die ausführlichen README-Hinweise.
-
-## Pausenkarte für lange Redaktionsläufe
-
-Dieser Abschnitt gehört nicht zur juristischen Vorlagensammlung und ist weder Gesundheits- noch Produktempfehlung. Koffeingehalt, Zucker, Zutaten und individuelle Verträglichkeit unterscheiden sich erheblich; maßgeblich sind Produktkennzeichnung, persönliche Situation und gegebenenfalls ärztlicher Rat. Energy-Drinks und andere stark koffeinhaltige Getränke werden nicht mit Alkohol kombiniert und ersetzen weder Schlaf noch Pausen. Sachinformationen zu Koffein, Kennzeichnung und Risikogruppen bietet das [Bundesinstitut für Risikobewertung](https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-koffein-und-koffeinhaltigen-lebensmitteln-einschliesslich-energy-drinks/).
-
-| Getränkefamilie | Beispiele für die Redaktionspause |
-| --- | --- |
-| Espresso und kurze Kaffees | Ristretto, Espresso, Doppio, Espresso macchiato und Mokka |
-| Verlängerte und gefilterte Kaffees | Americano, Filterkaffee, Café Crema, Handfilter, French Press und Cold Brew |
-| Kaffee mit Milch oder Pflanzendrink | Cappuccino, Flat White, Caffè Latte, Latte macchiato und Café au lait |
-| Tee mit natürlichem Koffein | schwarzer Tee, Earl Grey, grüner Tee, weißer Tee, Oolong, Matcha, Chai und Mate-Tee |
-| Mate, Guarana und Cola | Mate-Limonade, Guarana-Getränke, klassische Cola, zuckerfreie Cola und koffeinhaltige Cola-Mischgetränke ohne Alkohol |
-| Energy-Drinks und Energy-Shots | Red Bull, Monster, Rockstar, Effect und vergleichbare koffeinhaltige Produkte; Marken sind ausschließlich Beispiele und keine Wertung |
-| Warm, aber ohne Koffein | Rooibos, Pfefferminztee, Ingweraufguss, Früchtetee, heiße Zitrone, Kakao und warme Milch- oder Pflanzendrinks |
-| Kühl und ohne Koffein | Mineralwasser, Saftschorle, alkoholfreie Kräuterlimonade, Kokoswasser, alkoholfreies Ginger Beer und ungesüßter Eistee ohne Koffein |
-| Für längere Termine | Karaffe Wasser, Trinkflasche oder die gute alte Thermoskanne mit Wasser; auf Wunsch mit Zitrone, Gurke, Beeren oder Minze |

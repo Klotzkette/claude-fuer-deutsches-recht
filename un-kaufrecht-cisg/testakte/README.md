@@ -2,7 +2,7 @@
 
 Drei internationale Warenkäufe für die anwaltliche Arbeit mit dem UN-Kaufrecht. Die Akten lassen sich als Gesamt-PDF lesen oder als einzelne Originaldateien bearbeiten. Jede Akte enthält 16 selbstständige Unterlagen, einschließlich mehrseitiger Verträge, echter E-Mail-Anhänge und betrieblicher Aufzeichnungen. Keine Lösung, keine Aufgabenmatrix und keine anwaltliche oder gerichtliche Ergebnisvorgabe.
 
-Aktenstand 18.10.2026. Downloadstand für Pluginversion 1.0.0; sämtliche Release-Downloads verwenden `un-kaufrecht-cisg-v1.0.0`. Lokale Release-Dateien liegen in `downloads/`. Die Veröffentlichung dieses Tags ist nicht Bestandteil des Aktenbuilds.
+Aktenstand 18.10.2026. Bearbeitbare Unterlagen und Lesefassungen finden Sie in der Downloadtabelle.
 
 <!-- reserved-example-contacts -->
 

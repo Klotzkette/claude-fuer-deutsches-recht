@@ -107,7 +107,7 @@ Die [Energienetzakte Hessen](../testakten/vergesellschaftung-energienetz-hessen/
 
 `scripts/test-vergesellschaftung-artikel-15.py` prüft Pluginstruktur, individuelle Prompts, Eval-Schema und native Fallbelege. `scripts/build-vergesellschaftung-artikel-15-akte.py` baut ausschließlich diese Akte aus der themenspezifischen Fixture. Das Qualitätsprofil liegt unter `quality/evals/vergesellschaftung-artikel-15.json`; Layout- und Prüfstand unter `quality/vergesellschaftung-artikel-15/pruefbericht.md`.
 
-Marktplatzeintrag, globale Navigation, Gesamt-PDFs und ZIP-Pakete werden separat integriert. Es gibt keinen automatischen Versand und keine automatische Einreichung. Vor einer externen Handlung ist die Freigabe des Auftraggebers einzuholen.
+Es gibt keinen automatischen Versand und keine automatische Einreichung. Vor einer externen Handlung ist die Freigabe des Auftraggebers einzuholen.
 
 
 <!-- BEGIN SKILLS-LOGIC (auto-generated) -->

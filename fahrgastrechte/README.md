@@ -82,7 +82,7 @@ Apache-2.0 OR MIT — Auswahl beim Empfänger.
 
 Quellenregel: Keine Kommentar-, Handbuch- oder Aufsatzfundstellen aus Modellwissen; Literatur nur mit Nutzerquelle oder lizenziertem Live-Zugriff. Entscheidungen sind vor tragender Verwendung anhand des zugänglichen gerichtlichen Volltexts zu prüfen; fehlender Zugriff bleibt sichtbar. Gesetze-im-Internet ist eine Normquelle, keine Datenbank für Amtsgerichtsurteile.
 
-Punktueller Quellenabgleich am 16.10.2026: [VO (EU) 2021/782, Artikel 18 bis 20](https://eur-lex.europa.eu/eli/reg/2021/782/oj/deu), amtlich indexierte Textpassagen zu Anspruchstrennung und Entschädigungsausnahmen gelesen. Der direkte Seitenabruf war zugangsbeschränkt. Keine neue Vollprüfung der Verordnung, Unternehmensbedingungen oder historischen EuGH-Entscheidung.
+Fahrgastrechte im Eisenbahnverkehr (Quellenstand 16.10.2026): [VO (EU) 2021/782, Artikel 18 bis 20](https://eur-lex.europa.eu/eli/reg/2021/782/oj/deu). Der Nachweis erfasst die amtlich indexierten Passagen zur Abgrenzung der Ansprüche und zu den Entschädigungsausnahmen. Der Zugriff auf den vollständigen Verordnungstext war beschränkt. Unternehmensbedingungen und einschlägige EuGH-Rechtsprechung sind gesondert zu prüfen.
 
 <!-- BEGIN SKILLS-LOGIC (auto-generated) -->
 

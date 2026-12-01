@@ -144,7 +144,7 @@ Diese Akte zeigt **vier Konfliktfronten** im Strafverfahren:
 
 ---
 
-## Querverweise auf Skills (insb. neue strafrecht-spezial-*)
+## Passende Strafrechts-Skills
 
 Diese Akte demonstriert besonders folgende Skills aus dem Plugin `fachanwalt-strafrecht`:
 

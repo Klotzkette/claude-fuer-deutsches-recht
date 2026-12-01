@@ -6,6 +6,18 @@ const root = '/repo';
 const source = '/repo/quality/skill-consolidation/2026-11-14/source-map.json';
 const row = { path: 'plugin/skills/alt/FACHINHALT.md', edits: [{ before: '[Alt](../alt/SKILL.md)', after: '[Jetzt](../ziel/FACHINHALT.md)' }] };
 
+test('Aktenkatalog-Zeilen behalten im Nachweis ihren relativen Quellort', () => {
+  const file = '/repo/quality/plugin-consolidation/2026-11-30-modefuchs/bestand.json';
+  const entry = '[Akte](./inkasso-zahlungsklage-modefuchs/)';
+  const data = { katalog: { vorherige_fallzeile: entry }, note: '[Index](index.md)' };
+  const [metadata, catalog] = auditLinkContexts(file, JSON.stringify(data), root);
+  assert.deepEqual(catalog, { file: '/repo/testakten/README.md', text: entry });
+  assert.ok(metadata.text.includes('[Index]'));
+  const neuralis = '/repo/scripts/data/neuralis-readme-vorfassungen.json';
+  assert.equal(auditLinkContexts(neuralis, JSON.stringify({ 'testakten/README.md': { entry } }), root)[0].file, catalog.file);
+  assert.throws(() => auditLinkContexts(neuralis, '{"../README.md":{}}', root));
+});
+
 test('Aktueller Link wird am Quellpfad geprüft; alter Text bleibt historische Evidenz', () => {
   const raw = JSON.stringify({ schema_version: 1, files: [row] });
   const contexts = auditLinkContexts(source, raw, root);

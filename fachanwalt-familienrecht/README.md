@@ -3,7 +3,7 @@
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
-Plugin Fachanwalt für Familienrecht. Orientierung Normen Mandate Fristen Literatur. Familiengericht FamFG Scheidung Sorge Umgang Unterhalt Zugewinn Ehevertrag eingetragene Lebenspartnerschaft. Ergänzend zum Plugin kanzlei-allgemein.
+Bearbeiten Sie ein familienrechtliches Mandat von der ersten E-Mail bis zur Berechnung, zum Antrag oder zur Vertragsklausel. Für die Arbeit mit einer Gruppe stehen zwölf gestufte Fälle zur Verfügung. Jeder Fallprompt beginnt mit einem kurzen Sachverhalt. Er enthält einen Auftrag für den leeren Chat und den direkten GitHub-Download für die anschließende Arbeit mit Belegen. [Kursführer](KURS.md) · [Plugin für die Kursakten](../docs/downloads/familienrecht/fachanwalt-familienrecht.zip) · [Kurs-Werkstatt](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-familienrecht/fachanwalt-familienrecht-werkstatt.md)
 
 Zur Installation laden Sie das Einzel-ZIP herunter. Ohne Installation genügt zum Einstieg einer der beiden eigenständigen Markdown-Prompts: Schnellstart für den Kernvorgang, Werkstatt für die ausführliche Bearbeitung. Die Prompts ersetzen nicht sämtliche Spezialskills und Hilfsdateien des Plugins.
 
@@ -30,17 +30,15 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/fachanwalt-familienrecht.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Kopieren Sie den Absatz in einen leeren Chat. Für den ersten Durchgang genügt der geschilderte Fall. Wenn die Gruppe anschließend mit Belegen arbeiten möchte, laden Sie die öffentliche Bestandsakte über den Link im Prompt herunter und wählen die Unterlagen selbst aus.
 
-Startsatz für Fachanwalt Familienrecht:
+> Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
+>
+> This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: eine Rechnung, Verfahrensroute oder einen antragsfähigen Text. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+> Milena Krammer will wissen, ob ihr Mann Sebastian Bitcoin beiseitegeschafft hat. Auf seinem Konto erscheint eine Zahlung über 9.500 Euro an einen Zahlungsdienst für Kryptobörsen. Erkläre Milena, was sie aus dieser Buchung ableiten kann. Nenne zwei Belege, die ihr bei der Klärung helfen. Wenn ich anschließend Unterlagen hochlade, ergänze dieselbe Antwort um Fundstelle, gesicherte Erkenntnis und verbleibende Frage. GitHub-Download der Bestandsakte (ZIP) · [https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-familienrecht-zugewinn-kryptowerte-ferienwohnung-passau.zip](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-familienrecht-zugewinn-kryptowerte-ferienwohnung-passau.zip)
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+Im [Kursführer](KURS.md) finden Sie entsprechende Einstiege zu allen zwölf Akten. Für ein eigenes Mandat verwenden Sie Ihren Sachverhalt und die dazugehörigen Belege.
 
 ## Downloads
 
@@ -85,32 +83,21 @@ Jede Akte ist getrennt als lesbares Gesamt-PDF, ZIP mit Originaldateien und ZIP 
 Für Zugewinnausgleich bei widersprüchlichen Auskünften: Anfang, Trennung und Rechtshängigkeit mit Konten, Immobilien, Schulden und Erwerbsbelegen abstimmen. Vermögensbewegungen und Beweislastfolgen werden in eine nachvollziehbare Rechnung beider Ehegatten überführt. Hohe Werte und aufwendige Stichtagsrekonstruktion begründen diesen Schwerpunkt gegenüber einer bloßen Rechenübersicht.
 
 [Schwerpunkt-Skill](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-familienrecht/skills/zugewinn-vermoegensbelege-stichtage-abgleichen/SKILL.md) oder eigenständiger Prompt ohne Installation: <a href="https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-familienrecht/fachanwalt-familienrecht-hauptproblem.md" download>Hauptproblem-Prompt als Markdown herunterladen</a>.
-Wenn du das hier öffnest, willst du ein familienrechtliches Mandat führen: Trennung, Scheidung, Unterhalt, Zugewinn, Versorgungsausgleich, Sorge, Umgang, Gewaltschutz, Verfahrenskostenhilfe und Vergleich.
-## Anwalts-Dashboard für den Schnelleinstieg
+## Den Einführungskurs vorbereiten
 
-Der Skill `familienmandat-aufnehmen-und-sofortmassnahmen-planen` ist das Anwalts-Dashboard zu diesem Plugin:
-Aus vorhandenen Beschlüssen, Einkommensbelegen und Vereinbarungen entsteht das beauftragte familienrechtliche Dokument. Akute Schutz- und Fristfragen werden beim Lesen berücksichtigt. Nur Angaben, die Antrag, Berechnung oder Verfahrensweg beeinflussen, werden ergänzt; die Antwort führt am offenen Punkt weiter, nicht zurück in ein allgemeines Interview.
+Für eine 90-minütige Vorführung eignen sich die Passauer Kryptoakte, die Vertragsprüfung der Familie Trüffelberch und eine Wahlstation zu Kindern oder Versorgungsausgleich. Sie können jeden der zwölf Fälle ohne Vorbereitung im Chat beginnen. Die fünf Standardprompts zeigen am selben Passauer Sachverhalt, wie sich Sichtung, Recherche, Übergabe, Entwurf und Gegenprüfung aufteilen lassen. [Alle 17 Prompts zum Kopieren (TXT)](../docs/downloads/familienrecht/Kurs-Prompts.txt) · [Kursführer mit Gegenproben](KURS.md) · [Druckfassung für die Kursleitung](../docs/downloads/familienrecht/Kursleitfaden.pdf)
 
-- Konvention: [`references/anwalts-dashboard-konvention.md`](../references/anwalts-dashboard-konvention.md)
-- Quellen-Anker: [`references/leitentscheidungen-anker.md`](../references/leitentscheidungen-anker.md)
-- Quellenhygiene: [`references/quellenhygiene.md`](../references/quellenhygiene.md)
+> Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
+>
+> This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
 
+[Kursmappe mit den zwölf Akten](../docs/downloads/familienrecht/familienrecht-einfuehrungskurs.zip)
 
-Quellenregel: Keine Kommentar-, Handbuch- oder Aufsatzfundstellen aus Modellwissen; Literatur nur mit Nutzerquelle oder lizenziertem Live-Zugriff.
+## Mit oder ohne Plugin arbeiten
 
-## Installation als Plugin
-
-1. ZIP herunterladen (Link oben).
-2. Plugin-Verwaltung öffnen, **Upload plugin** wählen und die Datei auswählen.
-3. Plugin aktivieren und eine neue Aufgabe öffnen; den passenden Skill ausdrücklich auswählen.
-
-> **Hinweis:** Für den ZIP-Upload muss das Archiv direkt `.claude-plugin/plugin.json`, `skills/`, `assets/` und `references/` im ZIP-Root enthalten. **Nicht** das komplette Repository-ZIP aus "Code → Download ZIP" verwenden.
-
-## Enthaltene Skills
-
-| Skill | Zweck |
-| --- | --- |
-| `familienmandat-aufnehmen-und-sofortmassnahmen-planen` | Orientierung im Familienrecht — FAO-Voraussetzungen Fachanwaltsbezeichnung Normen typische Mandate Fristen Quellenprüfung. Plugin für schnelle Verortung. Tiefe Bearbeitung erfordert weiterhin Fachanwal… |
+- **Mit Plugin.** In einer Oberfläche mit Plugin-Upload die Familienrechts-Kursausgabe installieren. Der Hauptskill begleitet das Mandat von den Belegen bis zur anwaltlichen Entscheidungsvorlage. Die neun weiteren Skills führen etwa zur Unterhaltsberechnung, zum Anrechtevergleich, zum Vermögensverzeichnis oder zum konkreten Antrag. [Kursausgabe als installierbares Plugin](../docs/downloads/familienrecht/fachanwalt-familienrecht.zip) · [Hauptskill](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-familienrecht/skills/juristischer-argumentationskern/SKILL.md) · [Alle Skills im Überblick](#alle-skills-im-überblick)
+- **Ohne Plugin.** Den Fallprompt in einen leeren Chat einfügen und die erste Antwort besprechen. Dann die Bestandsakte über den GitHub-Link im Prompt herunterladen oder die vorbereitete Kursmappe öffnen. Ausgewählte Belege hochladen und den ersten Befund fortschreiben. [Werkstatt](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-familienrecht/fachanwalt-familienrecht-werkstatt.md) · [Schnellstart](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-familienrecht/fachanwalt-familienrecht-schnellstart.md)
+- **Mit zwei Arbeitsoberflächen.** Die Recherche erhält eine eingegrenzte Rechtsfrage und den Stichtag. Nach der Quellenprüfung erhält die zweite Oberfläche den freigegebenen Befund und die notwendigen Belege für Word oder Excel. [Kopierbare Übergabeprompts](KURS.md#dieselbe-akte-zwischen-zwei-ki-arbeitsgängen-übergeben)
 
 ## Lizenz
 

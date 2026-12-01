@@ -20,7 +20,7 @@ Beginnen Sie im Originalformat-ZIP mit `Grundakte`. Dort liegen die beim ersten 
 
 Die Gesamt-PDF führt mit Lesezeichen durch beide Bearbeitungsstände. Sie und eine Musterlösung sind im Originalformat-ZIP nicht enthalten.
 
-English: Start with `Grundakte` and open `Fortsetzung` only for the second review. Both ZIPs preserve these folders. The original-format ZIP includes editable source records, without a model answer or combined PDF. Choose the combined PDF for reading; it is deliberately excluded from the original-format ZIP. Choose the individual-PDF ZIP to review each document separately. These are practice documents, not an installable plugin. ZIP links refer to the case companion release for the stated marketplace version.
+English: Start with `Grundakte` and open `Fortsetzung` only for the second review. Both ZIPs preserve these folders. The original-format ZIP includes editable source records, without a model answer or combined PDF. Choose the combined PDF for reading; it is deliberately excluded from the original-format ZIP. Choose the individual-PDF ZIP to review each document separately. These are practice documents, not an installable plugin. ZIP links point to the published case files.
 
 <!-- END gesamt-pdf-section (autogen) -->
 

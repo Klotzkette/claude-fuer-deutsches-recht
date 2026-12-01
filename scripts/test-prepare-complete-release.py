@@ -112,6 +112,22 @@ class PreparationTests(unittest.TestCase):
         self.assertEqual(self.ensure(), SHA)
         self.assert_read_only()
 
+    def test_platform_500_creates_only_the_public_tag_for_its_package_version(self):
+        manifest = self.root / ".claude-plugin/marketplace.json"
+        manifest.write_text(json.dumps({"version": "500.0.0"}), encoding="utf-8")
+        for tag in ("v500.0.0", "v500.000.0", "v500.00.1"):
+            with self.subTest(tag=tag), self.assertRaisesRegex(ValueError, "marketplace"):
+                self.ensure(tag=tag)
+        self.assertEqual(self.commands, [])
+        self.assertEqual(self.ensure(tag="v500.00.0"), SHA)
+        self.assertEqual(self.refs, {"v500.00.0": {"type": "commit", "sha": SHA}})
+
+    def test_primary_ref_can_become_visible_after_creation_without_a_second_write(self):
+        with patch.object(PREPARE.PUBLISH, "tag_commit", side_effect=[None, None, None, SHA]), patch("time.sleep") as wait:
+            self.assertEqual(self.ensure(), SHA)
+        self.assertEqual(wait.call_count, 2)
+        self.assertEqual(sum("POST" in command for command in self.commands), 1)
+
     def test_existing_other_commit_is_never_moved(self):
         self.refs[TAG] = {"type": "commit", "sha": OTHER}
         with self.assertRaisesRegex(ValueError, "not changed"):
@@ -139,8 +155,9 @@ class PreparationTests(unittest.TestCase):
     def test_failed_creation_never_claims_success(self):
         self.creation_error = "HTTP 403"
         self.created_sha = None
-        with self.assertRaisesRegex(RuntimeError, "Could not create"):
+        with patch("time.sleep") as wait, self.assertRaisesRegex(RuntimeError, "Could not confirm"):
             self.ensure()
+        self.assertEqual(wait.call_count, 4)
         self.assertNotIn(TAG, self.refs)
 
     def test_cli_success_prints_only_sha_and_error_has_no_sha_output(self):

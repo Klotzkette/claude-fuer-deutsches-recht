@@ -4,15 +4,15 @@ Bei komplexem Material zuerst verständlich machen, wer beteiligt ist, was gesch
 
 ## 1. Fachliche Ansicht
 
-**Leitfrage für Familienrecht:** Wer kontrolliert wen, wer schuldet wem etwas und welche Zustimmung fehlt?
+**Leitfrage für Familienrecht:** Welche Entscheidung steht für welchen Elternteil, welches Kind oder welchen Ehegatten an, und welchen Unterschied macht der streitige Beleg?
 
-**Erste Ansicht:** Zeige Beteiligte und Beziehungen als beschriftetes Schaubild. Trenne Kapital, Stimmrechte, Organstellung, Vollmacht, Forderung und wirtschaftliche Zuordnung; erläutere jede verwendete Kante.
+**Erste Ansicht:** Ordne bei Geldfragen jeder Person und Periode die Aktenstelle, den Betrag und die Rechenfolge zu. Bei Sorge und Umgang vergleiche tatsächliche Betreuung, Anhörung und sichere Übergabe.
 
-**Sinnvolle Interaktion:** Eine Auswahl kann eine Partei oder Transaktion mit ihren Belegen zeigen. Ein veränderter Anteil oder eine alternative Struktur erzeugt eine gesonderte Variante; Kontrolle, Zuständigkeit oder Rechtsfolge werden nicht allein aus einer Prozentzahl abgeleitet.
+**Sinnvolle Interaktion:** Beim Wechsel von einer behaupteten zu einer belegten Betreuung oder bei einem fehlenden Kontostand zeige nur die betroffenen Rechenzeilen und Folgerungen. Blende Schutzadressen und private Kennungen aus.
 
-**Datengrundlage:** Rechtsträger, Rolle, Anteil oder Anspruch, maßgeblicher Zeitpunkt, Beziehungstyp und Urkundenbeleg. Je tragendem Wert die Datei und Seite, Tabellenblatt/Zelle, Zeile oder Belegkennung mitführen.
+**Datengrundlage:** Auftrag und Beteiligte, Stichtag oder Monat, Originalbeleg, Alternativannahme, Gegenargument, fehlende Auskunft und fachliche Entscheidung. Je tragendem Wert die Datei und Seite, Tabellenblatt/Zelle, Zeile oder Belegkennung mitführen.
 
-**Weiter zum Ergebnis:** begründete Strukturentscheidung und die beauftragten Beschluss-, Vertrags- oder Meldetexte. Die Ansicht ist ein Arbeitsmittel auf diesem Weg.
+**Weiter zum Ergebnis:** das beauftragte Schreiben, die nachrechenbare Vermögens- oder Unterhaltsrechnung oder den konkreten Antragsentwurf. Die Ansicht ist ein Arbeitsmittel auf diesem Weg.
 
 ## 2. Verfügbare Fähigkeiten nutzen
 

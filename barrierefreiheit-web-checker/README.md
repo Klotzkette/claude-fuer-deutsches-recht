@@ -97,7 +97,7 @@ Prüf- und Dokumentationsplugin für digitale Barrierefreiheit von Websites, Web
 
 ## Quellenstand
 
-Gezielter Normcheck am 16.10.2026: [Paragraf 1 BFSG](https://www.gesetze-im-internet.de/bfsg/__1.html) erfasst die dort genannten Produkte und Verbraucherdienstleistungen, darunter elektronischen Geschäftsverkehr, mit dem gesetzlichen Stichtag 28.06.2025. Nicht jede Website fällt allein wegen ihrer Erreichbarkeit darunter. Die Ausnahme für Kleinstunternehmen in [Paragraf 3 Absatz 3 BFSG](https://www.gesetze-im-internet.de/bfsg/__3.html) betrifft Dienstleistungen, nicht pauschal Produkte. Diese beiden Normtexte wurden gelesen; keine erneute Vollprüfung der technischen Standards, Übergangsregeln oder Behördenpraxis.
+Anwendungsbereich des BFSG (Quellenstand 16.10.2026): [Paragraf 1 BFSG](https://www.gesetze-im-internet.de/bfsg/__1.html) erfasst die dort genannten Produkte und Verbraucherdienstleistungen, darunter elektronischen Geschäftsverkehr, mit dem gesetzlichen Stichtag 28.06.2025. Nicht jede Website fällt allein wegen ihrer Erreichbarkeit darunter. Die Ausnahme für Kleinstunternehmen in [Paragraf 3 Absatz 3 BFSG](https://www.gesetze-im-internet.de/bfsg/__3.html) betrifft Dienstleistungen, nicht pauschal Produkte. Technische Standards, Übergangsregeln und Behördenpraxis sind für den konkreten Fall gesondert zu prüfen.
 
 Stand: Mai 2026. Rechtsprechung und Behördenpraxis werden nicht aus Modellwissen zitiert. Technische Standards ändern sich; insbesondere ist zwischen fachlich sinnvoller WCAG-2.2-Prüfung und rechtlich harmonisierten EN-301-549-Anforderungen zu unterscheiden.
 

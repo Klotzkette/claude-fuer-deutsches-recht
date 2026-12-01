@@ -38,9 +38,9 @@ Fristen — zwingend beachten:
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - (Hinweis: Wird der Antrag nach § 80 Abs. 4 VwGO von der Behörde abgelehnt oder nicht innerhalb angemessener Frist beschieden, ist unverzüglich ein Antrag nach § 80 Abs. 5 VwGO beim zuständigen Verwaltungsgericht zu stellen. Auf die Vorlage `verwaltungsrecht/antrag-einstweilige-anordnung-80-5-vwgo` wird hingewiesen.)
 

@@ -14,6 +14,8 @@ from unittest.mock import patch
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile, ZIP_DEFLATED
 
+from release_routing import validate_plugin_version
+
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = 'juristische-praesentationen'
 PLUGIN = ROOT / SLUG
@@ -298,7 +300,7 @@ class PresentationTests(unittest.TestCase):
         manifest = json.loads((PLUGIN / '.claude-plugin/plugin.json').read_text())
         for field in ('name', 'version', 'description', 'author'):
             self.assertEqual(entry[field], manifest[field])
-        self.assertEqual(manifest['version'], market['version'])
+        validate_plugin_version(entry, market['version'], root=ROOT)
 
 
 if __name__ == '__main__':

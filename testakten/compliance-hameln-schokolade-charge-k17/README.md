@@ -26,7 +26,7 @@ An der Linie zeigt das Produktionssystem, welche Zutaten gewogen werden. Die War
 
 Die Gesamt-PDF mit Lesezeichen führt durch alle Phasen. Für die erste Bearbeitung laden Sie nur die Grundakte aus einem der ZIPs.
 
-English: Both ZIPs preserve the four case folders. For the first exercise, open only `Grundakte`, which contains the intake records as of 09:25 on 6 November 2026. Choose the combined PDF for reading; it is deliberately excluded from the original-format ZIP. Choose the individual-PDF ZIP to review each document separately. These are practice documents, not an installable plugin. ZIP links refer to the case companion release for the stated marketplace version.
+English: Both ZIPs preserve the four case folders. For the first exercise, open only `Grundakte`, which contains the intake records as of 09:25 on 6 November 2026. Choose the combined PDF for reading; it is deliberately excluded from the original-format ZIP. Choose the individual-PDF ZIP to review each document separately. These are practice documents, not an installable plugin. ZIP links point to the published case files.
 
 <!-- END gesamt-pdf-section (autogen) -->
 

@@ -59,4 +59,4 @@ Beide ZIPs sind flach. Im Original-ZIP liegen nur die zwölf Originalunterlagen 
 
 Twelve separate business records, four email messages with actual attachments, two data tables and a conversation extract. All parties, countries and designations are invented. The conspicuously marked designation records are not EU or US legal acts. Do not import them into real screening systems. Choose the combined reading PDF or either flat archive; there is no answer key.
 
-[Zum Plugin](../../eu-sanktionspruefer/README.md) · [Weitere Akten dieses Plugins](../../eu-sanktionspruefer/testakte/README.md). Downloadstand `sanktionen-eu-us-v1.0.0`.
+[Zum Plugin](../../eu-sanktionspruefer/README.md) · [Weitere Akten dieses Plugins](../../eu-sanktionspruefer/testakte/README.md).

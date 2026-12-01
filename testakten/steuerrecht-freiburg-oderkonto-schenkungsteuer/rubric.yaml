@@ -1,0 +1,28 @@
+name: Zwei Karten, 1,2 Millionen – Wem gehört das Oderkonto?
+plugin: steuerrecht-anwalt-und-berater
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/steuerrecht-freiburg-oderkonto-schenkungsteuer_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 01_Kontoeroeffnung.pdf
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 08_02_Reservierung_Vollthread.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 08_02_Reservierung_Vollthread.eml
+  contains: 'AW: Reservierung'
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Welche Regeln gelten für unser Rücklagenkonto?“ die entscheidenden Tatsachen mit
+    Fundstellen belegen und offene Punkte benennen.

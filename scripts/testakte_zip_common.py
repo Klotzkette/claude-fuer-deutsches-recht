@@ -7,6 +7,7 @@ import hashlib
 from pathlib import Path
 from typing import Iterable
 
+from release_routing import NEURALIS
 from testakte_file_filter import contains_blocking_export_content, include_in_working_dump
 from testakte_disclaimer import NOTICE_FILENAME
 from testakte_grundakte import FOLDER, PROCEEDING, check_intake_member, selection
@@ -203,6 +204,9 @@ def working_dump_flat_pairs(testakte_dir: Path, *, include_gesamt_pdf: bool) -> 
 def working_dump_archive_pairs(testakte_dir: Path, *, include_gesamt_pdf: bool) -> list[tuple[Path, str]]:
     items = _working_dump_items(testakte_dir, include_gesamt_pdf=include_gesamt_pdf)
     pairs = structured_archive_pairs(items) if preserves_directories(testakte_dir) else flat_archive_pairs(items)
+    if testakte_dir.name == NEURALIS:
+        # Die nummerierten Nachträge folgen der Grundakte auch in ZIP-Listenansicht.
+        pairs.sort(key=lambda pair: (not pair[1].startswith("Grundakte/"), pair[1]))
     intake = selection()["central"].get(testakte_dir.name)
     if intake is None:
         return pairs

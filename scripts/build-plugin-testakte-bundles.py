@@ -15,7 +15,7 @@ import zipfile
 from pathlib import Path
 
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_FILENAME
-from testakte_zip_common import working_dump_flat_pairs
+from plugin_case_files import has_plugin_local_testakte, source_pairs
 
 
 REPO = Path(__file__).resolve().parent.parent
@@ -51,7 +51,7 @@ def write_bytes(zf: zipfile.ZipFile, data: bytes, arcname: str) -> None:
 
 def add_dir(zf: zipfile.ZipFile, base: Path) -> None:
     write_bytes(zf, NOTICE_BYTES, NOTICE_FILENAME)
-    for path, arcname in working_dump_flat_pairs(base, include_gesamt_pdf=True):
+    for path, arcname in source_pairs(base, include_gesamt_pdf=True):
         write_file(zf, path, arcname)
 
 
@@ -70,7 +70,7 @@ def main() -> int:
         if not testakte.is_dir():
             continue
         zip_path = out_dir / f"{name}-testakte.zip"
-        if not working_dump_flat_pairs(testakte, include_gesamt_pdf=False):
+        if not has_plugin_local_testakte(directory):
             zip_path.unlink(missing_ok=True)
             continue
         temporary = zip_path.with_name(f".{zip_path.name}.tmp")

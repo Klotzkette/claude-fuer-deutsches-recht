@@ -125,7 +125,7 @@ Die dokumentierte Quellenprüfung hat den Stand **15. November 2026**. Die Quell
 
 Arbeitsrechtliche Zusage, Versorgungsträgerleistung, Finanzierung, Insolvenzsicherung und bilanzielle Abbildung bleiben eigenständige Prüfebenen. Eine Bezeichnung wie „Buy-out“, „CTA“ oder „DC“ beantwortet noch nicht die Haftungsfrage. Fiktive Anbieterangebote sind Fallmaterial; ihre Zahlen stellen keine belegten Marktpreise dar. Excel-Szenarien ersetzen keine versicherungsmathematische Bewertung oder Jahresabschlussprüfung.
 
-[Versionen und Änderungen](CHANGELOG.md) · [Quellen- und Prüfunterlagen im Repository](../quality/bav-konzern-2026-11-15/)
+[Quellen- und Prüfunterlagen im Repository](../quality/bav-konzern-2026-11-15/)
 
 
 <!-- BEGIN SKILLS-LOGIC (auto-generated) -->

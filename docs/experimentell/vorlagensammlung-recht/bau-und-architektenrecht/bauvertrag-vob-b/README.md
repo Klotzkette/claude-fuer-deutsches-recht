@@ -42,9 +42,9 @@ Nicht geeignet für (Abgrenzungen):
 
 ## Hinweise zur Verwendung
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - (Hinweis: Die Regelungen dieses Vertrags sind so gefasst, dass sie die VOB/B nicht inhaltlich abändern; jede inhaltliche Abweichung beseitigt die Privilegierung des § 310 Abs. 1 Satz 3 BGB und eröffnet die Inhaltskontrolle der VOB/B-Klauseln — BGH VII ZR 34/20.)
 - (Achtung: Tagessätze über 0,2–0,3 % oder Obergrenzen über 5 % sind nach gefestigter BGH-Rechtsprechung in AGB unwirksam; Bezugsgröße sollte die Abrechnungssumme, nicht die Auftragssumme sein — Radar beachten.)

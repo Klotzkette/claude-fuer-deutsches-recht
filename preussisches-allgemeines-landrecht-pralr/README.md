@@ -83,7 +83,7 @@ Arbeitsregel: 1794-, 1804- und spätere Textzeugen dürfen nie blind gleichgeset
 
 ## Normbibliothek-Navigator
 
-Das PrALR umfasst eine enorme Zahl einzelner Vorschriften. `pralr-normenbibliothek` bestimmt über einen Index den einschlägigen Bereich und öffnet zunächst nur diese Referenzdatei. Innerhalb des Bereichs bleibt jede Vorschrift einzeln zu prüfen: Teil, Titel, Paragraf, Textzeuge 1794 oder 1804, OCR-Risiko, historische Bedeutung, heutige Anschlussfrage und mögliche Abweichung zwischen den Fassungen. Die Bereichsdateien halten die bisherigen Normkarten vollständig vor, ohne die thematischen Fachskills beim Einstieg zu überlagern.
+Das PrALR umfasst eine enorme Zahl einzelner Vorschriften. `pralr-normenbibliothek` bestimmt über einen Index den einschlägigen Bereich und öffnet zunächst nur diese Referenzdatei. Innerhalb des Bereichs bleibt jede Vorschrift einzeln zu prüfen: Teil, Titel, Paragraf, Textzeuge 1794 oder 1804, OCR-Risiko, historische Bedeutung, heutige Anschlussfrage und mögliche Abweichung zwischen den Fassungen. Die Bereichsdateien enthalten die vollständigen Normkarten.
 
 ## Arbeitsweise
 

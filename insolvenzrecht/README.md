@@ -9,6 +9,12 @@ Für allgemeine Insolvenzmandate und die Fachanwaltspraxis gibt es einen gemeins
 | Den Asset Deal ChainCortex/Voracis oder einen anderen Übungsfall selbst ausarbeiten | [Leeren Vertrag, Vollzugsliste und weitere Arbeitsvorlagen öffnen](../fachanwalt-insolvenz-sanierungsrecht/README.md#arbeitsvorlagen) |
 | Einen anderen Insolvenzauftrag einordnen | [Fachbereich Insolvenzrecht](../Fachbereiche/Insolvenzrecht/README.md) |
 
+<!-- BEGIN insolvenzpraxis-material -->
+## KI in der Insolvenzpraxis
+
+Die Materialordner im Fachanwalts-Plugin enthalten Fallakten, Word-Aufträge und leere Word- und Excel-Vorlagen. [Prüfung der Insolvenzreife](../fachanwalt-insolvenz-sanierungsrecht/KI%20in%20der%20Insolvenzpraxis%20%E2%80%93%20Pr%C3%BCfung%20der%20Insolvenzreife/README.md) · [Forderungsprüfung](../fachanwalt-insolvenz-sanierungsrecht/KI%20in%20der%20Insolvenzpraxis%20%E2%80%93%20Forderungspr%C3%BCfung/README.md) · [Schlussbericht](../fachanwalt-insolvenz-sanierungsrecht/KI%20in%20der%20Insolvenzpraxis%20%E2%80%93%20Schlussbericht/README.md)
+<!-- END insolvenzpraxis-material -->
+
 ## Fachmaterial und Quellbestand
 
 Die Fachtexte des eigenständigen Quellpakets bleiben unter ihren fachlichen Pfaden erreichbar. Der [Fachmodulkatalog](FACHMODULE.md) führt zu den Quellen. Der [archivierte Paketeinstieg](README-bestand.md) dokumentiert die zugehörigen Downloads, Einzelprompts und Skillverweise.

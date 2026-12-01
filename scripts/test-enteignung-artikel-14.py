@@ -24,10 +24,13 @@ from pypdf import PdfReader
 from quality_lab import validate_profile
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_DE, NOTICE_EN, pdf_content_errors
 from testakte_file_filter import include_in_working_dump
+from testakte_grundakte import FOLDER, selection
 
 ROOT = Path(__file__).resolve().parent.parent
 SLUG = "enteignung-artikel-14"
 PLUGIN = ROOT / SLUG
+MAIN_SKILL = "eingriff-und-verfahrensstand-einordnen"
+FACHGLIEDERUNG = "references/hauptworkflow-fachpruefung.md"
 CASE = ROOT / "testakten/enteignung-verkehrsflaeche-goettingen"
 FIXTURE = ROOT / "scripts/fixtures" / SLUG / "case.json"
 SKILLS = {
@@ -75,7 +78,11 @@ class EnteignungTests(unittest.TestCase):
             self.assertTrue(80 <= len(metadata["description"]) <= 1024)
             for heading in range(1, 7):
                 self.assertRegex(text, rf"(?m)^#{{1,2}} {heading}\. ")
-            self.assertIn("../../references/zitierweise.md", text)
+            if path.parent.name == MAIN_SKILL:
+                self.assertIn(f"](../../{FACHGLIEDERUNG})", text)
+                self.assertIn("](zitierweise.md)", (PLUGIN / FACHGLIEDERUNG).read_text())
+            else:
+                self.assertIn("../../references/zitierweise.md", text)
             self.assertIn("Times New Roman 11 pt", text)
             self.assertGreater(len(text), 2200, path)
 
@@ -219,14 +226,16 @@ class EnteignungTests(unittest.TestCase):
         with ZipFile(data) as archive:
             self.assertEqual(archive.namelist()[0], "README.txt")
             self.assertEqual(archive.read("README.txt"), NOTICE_BYTES)
-            expected = {"README.txt", *(doc["file"] for doc in self.documents)}
+            sources = {doc["file"] for doc in self.documents}
+            intake = set(selection()["central"][CASE.name])
+            self.assertTrue(intake)
+            self.assertLess(intake, sources)
+            paths = {f"{FOLDER}/{name}" if name in intake else name: CASE / name for name in sources}
+            self.assertCountEqual(archive.namelist(), [*paths, "README.txt"])
+            for name, source in paths.items():
+                self.assertEqual(archive.read(name), source.read_bytes(), name)
             aggregate = CASE / "gesamt-pdf" / f"{CASE.name}_gesamt.pdf"
-            if aggregate.is_file():
-                expected.add(aggregate.name)
-                self.assertEqual(archive.read(aggregate.name), aggregate.read_bytes())
-            self.assertEqual(set(archive.namelist()), expected)
-            for doc in self.documents:
-                self.assertEqual(archive.read(doc["file"]), (CASE / doc["file"]).read_bytes())
+            self.assertEqual(pdf_content_errors(aggregate.read_bytes()), [])
 
     def test_rebuild_is_byte_stable(self):
         with tempfile.TemporaryDirectory(prefix="enteignung-artikel-14-") as temp:
@@ -295,7 +304,8 @@ class BerlinerArgumentationskartenTests(unittest.TestCase):
         affected = ("eingriff-und-verfahrensstand-einordnen", "enteignungszweck-und-alternativen-pruefen",
                     "entschaedigung-und-folgeschaeden-pruefen")
         paths = [PLUGIN / "references/rechtsgrundlagen.md",
-                 *(PLUGIN / "skills" / skill / "SKILL.md" for skill in affected)]
+                 PLUGIN / FACHGLIEDERUNG,
+                 *(PLUGIN / "skills" / skill / "SKILL.md" for skill in affected if skill != MAIN_SKILL)]
         for path in paths:
             with self.subTest(file=path.relative_to(PLUGIN)):
                 links = re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8"))
@@ -318,7 +328,7 @@ class BerlinerArgumentationskartenTests(unittest.TestCase):
                              "ohne Vergesellschaftung schlechthin auszuschließen")
         self.assert_passages(self.MINI, "1.7", "Kommissionspositionen, kein Urteil.",
                              "Mehrheit und Sondervotum streiten über Artikel-15-Verhältnismäßigkeit und Entschädigung.")
-        self.assert_passages("skills/eingriff-und-verfahrensstand-einordnen/SKILL.md", "3.1",
+        self.assert_passages(FACHGLIEDERUNG, "3.1",
                              "Die Kommissionsmehrheit ersetzt keine gerichtliche Klärung.")
 
     def test_article15_arguments_do_not_replace_article14_workflow(self):
@@ -366,7 +376,7 @@ class BerlinerArgumentationskartenTests(unittest.TestCase):
                 self.assertRegex(text, r"nicht für Artikel-14-(?:Enteignungen|Eingriffe)")
         self.assert_passages(self.REFERENCE, "1.1", "überträgt selbst keine Grundstücke",
                              "Nicht aus seinem Verkehrswertausgangspunkt einen neuen BauGB-Anspruch ableiten.")
-        self.assert_passages("skills/eingriff-und-verfahrensstand-einordnen/SKILL.md", "3.1",
+        self.assert_passages(FACHGLIEDERUNG, "3.1",
                              "kein vollziehender Enteignungstitel und am 30.09.2026 noch nicht in Kraft")
 
     def test_weg_correction_is_not_the_reports_shortened_classification(self):

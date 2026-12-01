@@ -34,7 +34,7 @@ Das Haus in der Ebersstraße hat zwölf Wohnungen, eine Ölheizung mit zentraler
 
 Die Unterlagen dokumentieren die weitere Hausverwaltung: gekennzeichnete Fahrräder werden ausgeräumt und eingelagert, ein Eigentümer meldet sich zu seinem Rad zurück, das Labor untersucht Warmwasserproben, eine undichte Probenahmearmatur wird ersetzt und die Dachrinne gereinigt. Auf das Angebot zur Ladeinfrastruktur folgen erst 2026 die gemeinsame Installation und eine getrennte private Bestellung. Jede Rechnung, der Lagerbeleg und der Laborbericht liegen als eigenes Dokument vor.
 
-Die Fallakte enthält keine Dozentenlösung und keine ausgefüllte rechtliche Bewertungsmatrix. Die Abrechnung und die Excel-Arbeitsmappe sind Schriftstücke der Beteiligten und keine geprüfte Musterabrechnung. Die bereitgestellte Kursmappe von 2024 wurde als gestalterischer und thematischer Ausgangspunkt verwendet, nicht mit dem neuen Objekt oder seinen Zahlen vermischt. Die darin enthaltenen Lösungshinweise und Sammel-PDFs sind nicht Bestandteil dieser Akte.
+Die Fallakte enthält keine Dozentenlösung und keine ausgefüllte rechtliche Bewertungsmatrix. Die Abrechnung und die Excel-Arbeitsmappe sind Schriftstücke der Beteiligten und keine geprüfte Musterabrechnung. Objektangaben und Beträge beziehen sich ausschließlich auf das Haus in der Ebersstraße.
 
 ## 2. Downloads
 

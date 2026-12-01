@@ -73,7 +73,6 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 | `23_Chat_Vertrieb.txt` | Ausschnitt aus dem internen Verkaufschat | 1 |
 | `24_Telefonnotiz_Grell.txt` | Telefonat mit Kunibert Grell | 1 |
 
-Komponentenrelease `insolvenzanfechtung-v1.1.0`.
 
 <!-- BEGIN pruefmaterial-insolvenz -->
 ## Vorlagen und Vergleichsmaterial

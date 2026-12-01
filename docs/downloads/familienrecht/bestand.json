@@ -1,0 +1,92 @@
+{
+  "faelle": {
+    "elternunterhalt-pflegeheim-sozialamtsregress-aachen": {
+      "datei": "kursakte-elternunterhalt-pflegeheim-sozialamtsregress-aachen.zip",
+      "sha256": "ce9002552d97cfaab30f68b3a410f75634fd1dcfa12bf21bd2e8b7dfba7d75fb",
+      "grundakte": 5,
+      "nachlieferung": 2,
+      "bestandsakte": 25
+    },
+    "familienrecht-sorge-umgang-gewaltschutz-essen": {
+      "datei": "kursakte-familienrecht-sorge-umgang-gewaltschutz-essen.zip",
+      "sha256": "1e19b2e18fab0b3ea89b044160c6a25cfdb926c318c7bdf8230972e254426bbb",
+      "grundakte": 4,
+      "nachlieferung": 1,
+      "bestandsakte": 14
+    },
+    "familienrecht-unterhalt-zugewinn-bad-nauheim": {
+      "datei": "kursakte-familienrecht-unterhalt-zugewinn-bad-nauheim.zip",
+      "sha256": "289153db5159a74d80c1704d588ff0a5205fcf34fba9022417c009044b679302",
+      "grundakte": 2,
+      "nachlieferung": 1,
+      "bestandsakte": 27
+    },
+    "familienrecht-wechselmodell-unterhalt-selbststaendige-kiel": {
+      "datei": "kursakte-familienrecht-wechselmodell-unterhalt-selbststaendige-kiel.zip",
+      "sha256": "a04105bf6cce0ab3a928130eac2c31bc889c4334c8b5df96bb65337fd7441578",
+      "grundakte": 3,
+      "nachlieferung": 2,
+      "bestandsakte": 14
+    },
+    "familienrecht-zugewinn-kryptowerte-ferienwohnung-passau": {
+      "datei": "kursakte-familienrecht-zugewinn-kryptowerte-ferienwohnung-passau.zip",
+      "sha256": "dd59d1f5b0502050ff36d3b26ee71879ff0a775fb071e66dd82a9ebb45fca5e6",
+      "grundakte": 3,
+      "nachlieferung": 1,
+      "bestandsakte": 13
+    },
+    "nachehelicher-unterhalt-befristung-1578b-muenster": {
+      "datei": "kursakte-nachehelicher-unterhalt-befristung-1578b-muenster.zip",
+      "sha256": "8aee7eed3ef5be53ab6e7e3bb42a67a5e3f3744bfc84e46bb769ee9bfafea801",
+      "grundakte": 4,
+      "nachlieferung": 2,
+      "bestandsakte": 17
+    },
+    "scheidungsdrama": {
+      "datei": "kursakte-scheidungsdrama.zip",
+      "sha256": "aae3bf42fcec537a16d6e0dd994480d58365e748528a3c764b58645649926ebc",
+      "grundakte": 3,
+      "nachlieferung": 1,
+      "bestandsakte": 23
+    },
+    "strafrecht-stalking-digitales-kontaktverbot-hannover": {
+      "datei": "kursakte-strafrecht-stalking-digitales-kontaktverbot-hannover.zip",
+      "sha256": "a3543c73a7a634b4198770632e6213b077bfd1be7dee86cb23b009e2d0f5e139",
+      "grundakte": 4,
+      "nachlieferung": 1,
+      "bestandsakte": 18
+    },
+    "unterhalt-berechnungsakte-vollstaendig-rosenheim": {
+      "datei": "kursakte-unterhalt-berechnungsakte-vollstaendig-rosenheim.zip",
+      "sha256": "4b55f28d04a168ac86a7e9968bf4dc184d20f2f37aee4d7c1245f98aa47485ae",
+      "grundakte": 5,
+      "nachlieferung": 2,
+      "bestandsakte": 20
+    },
+    "unterhalt-stufenklage-selbststaendiger-hamburg": {
+      "datei": "kursakte-unterhalt-stufenklage-selbststaendiger-hamburg.zip",
+      "sha256": "d212c4edd956e6461a061d3c30fff7032d9f1e9081264cea33162e2147b68c45",
+      "grundakte": 6,
+      "nachlieferung": 3,
+      "bestandsakte": 21
+    },
+    "versausgleich-haerte-bgh-schaefer-nuernberg": {
+      "datei": "kursakte-versausgleich-haerte-bgh-schaefer-nuernberg.zip",
+      "sha256": "96319d25ba76c83db774ffbc2f72b83f256b10c039b3a259a529cc4cc1b32abf",
+      "grundakte": 3,
+      "nachlieferung": 2,
+      "bestandsakte": 56
+    },
+    "zugewinnausgleich-familie-bergmann-potsdam": {
+      "datei": "kursakte-zugewinnausgleich-familie-bergmann-potsdam.zip",
+      "sha256": "ae9f5a951d52858cc41be48e9d8002389793bb42f76598626483f4c8e018767b",
+      "grundakte": 3,
+      "nachlieferung": 1,
+      "bestandsakte": 118
+    }
+  },
+  "kursmappe": {
+    "datei": "familienrecht-einfuehrungskurs.zip",
+    "sha256": "ff4112555b59f20b67ff25a36f95d700db7d971b4950ac0e1b36be16dd57f318"
+  }
+}

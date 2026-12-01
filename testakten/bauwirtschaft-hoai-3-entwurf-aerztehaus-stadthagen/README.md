@@ -72,7 +72,7 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 
 Am 25.09.2026 wurden [Anlage 10 HOAI, Nummer 10.1 Phase 3](https://www.gesetze-im-internet.de/hoai_2013/anlage_10.html), [Paragraf 34 HOAI](https://www.gesetze-im-internet.de/hoai_2013/__34.html), [Paragraf 3 HOAI](https://www.gesetze-im-internet.de/hoai_2013/__3.html) und [Paragraf 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html) gezielt live gelesen. Das [Quellenprotokoll Phase 3](../../bauwirtschaft/references/hoai-3-fachquellen.md) begrenzt die Prüfung auf die tatsächlich gelesenen Bereiche.
 
-Keine neue Gerichtsentscheidung und kein DIN-Volltext wurde als geprüft ergänzt. Die Kostenstruktur ist eine individuelle Projektgliederung, keine frei nachgebaute Normbibliothek. Technische Bemessung, niedersächsisches Bauordnungsrecht und medizinische Spezialanforderungen sind nicht vollständig geprüft. Die Akte bestätigt weder Genehmigungsfähigkeit noch Standsicherheit oder medizinische Eignung.
+Die Quellenprüfung umfasst die aufgeführten Normen. Rechtsprechung und DIN-Volltexte liegen außerhalb ihres Umfangs. Die Kostenstruktur ist eine individuelle Projektgliederung, keine frei nachgebaute Normbibliothek. Technische Bemessung, niedersächsisches Bauordnungsrecht und medizinische Spezialanforderungen sind nicht vollständig geprüft. Die Akte bestätigt weder Genehmigungsfähigkeit noch Standsicherheit oder medizinische Eignung.
 
 <!-- decimal-anchor --> <a id="reproduktion-und-prüfung"></a>
 

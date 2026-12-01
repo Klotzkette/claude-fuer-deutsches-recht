@@ -1,0 +1,28 @@
+name: Kunigunde Rabenstein und die nicht erstattete Zahlung
+plugin: phishing-vorfall-pruefer
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/phishing-kleinanzeigen-rabenstein-halle_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 02_Gedaechtnisprotokoll_Rabenstein.docx
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 09_Nachrichtenverlauf_Hofmarkt.pdf
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 17_Meldung_an_Bank.eml
+  contains: Vorgang SB-2026-1013-4821 Unterlagen zur fremden Zahlung
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Der Sessel steht weiterhin bei mir“ die entscheidenden Tatsachen mit Fundstellen
+    belegen und offene Punkte benennen.

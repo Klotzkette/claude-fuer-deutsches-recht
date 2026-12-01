@@ -139,7 +139,7 @@ Der Berichtsersteller arbeitet nur aus der konkreten Akte und verifizierten Quel
 
 ## 7. Version
 
-Version 1.1.0. Änderungen werden im [Changelog](./CHANGELOG.md) dokumentiert.
+Die Paketversion steht im [Plugin-Manifest](.claude-plugin/plugin.json).
 
 
 <!-- BEGIN SKILLS-OVERVIEW (auto-generated) -->

@@ -1,0 +1,28 @@
+name: 'Zwirnmark: Ersatzteile und Gesellschafterpost'
+plugin: eu-sanktionspruefer
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/sanktionen-eu-zwirnmark-beteiligung_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 05_Bank_Zahlungsnachfrage.docx
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 02_Gesellschafterauszug.docx
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 06_Einkauf_Anzahlung.eml
+  contains: 'KQ-26091: Bestätigung und die fehlenden Fotos'
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Vier Antriebssätze im offenen Auftrag“ die entscheidenden Tatsachen mit Fundstellen
+    belegen und offene Punkte benennen.

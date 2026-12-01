@@ -13,7 +13,7 @@ from akteneingang.ausgabe import build
 from akteneingang.quellen import DATA, Sources, catalogs, digest
 from akteneingang.vertiefung import fachauswahl
 from akteneingang.verweise import routes
-from release_routing import case_asset_url
+from release_routing import REPO_CASE_DOWNLOADS, case_asset_url
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_FILENAME
 
 SHEETS = ("a-f", "g-q", "r-z", "lokal", "weitere")
@@ -31,7 +31,11 @@ def einzelquellen(records, requested):
             continue
         record = records[key].copy()
         for field, suffix in (("source", ""), ("print", "-einzelpdfs")):
-            record[field] = {**checksums[field], "url": case_asset_url(slug, suffix)}
+            if slug in REPO_CASE_DOWNLOADS:
+                source = {"path": f"{REPO_CASE_DOWNLOADS[slug]}/testakte-{slug}{suffix}.zip"}
+            else:
+                source = {"url": case_asset_url(slug, suffix)}
+            record[field] = {**checksums[field], **source}
         selected[key] = record
     return selected
 

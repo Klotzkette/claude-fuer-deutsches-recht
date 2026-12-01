@@ -6,8 +6,10 @@ import json
 from pathlib import Path
 from zipfile import ZipFile
 
+from readme_editions_500 import before_platform500
 from werkstatt_edition import previous as before_workshop
 from vergabestelle_revision import previous as before_vergabestelle
+from akten_erhaltungsfassungen import vor_neuralis
 
 PROOF = Path("quality/plugin-consolidation/2026-11-25")
 REGISTER_SHA256 = "9d33ff39da3923ea5f8c611e4b82afff006e11fa6e313709028e669b431c2b67"
@@ -58,9 +60,34 @@ def archived(root, proof, key):
     return data
 
 
+PRAXIS_READMES = {
+    "fachanwalt-insolvenz-sanierungsrecht/README.md": "55b53b29dfcbb63178ceefaa8241d6292102d7462eed2e59fb2f828b36012e9b",
+    "insolvenzrecht/README.md": "263b5853975fb1af642ed0e454520c1c3eab73a1a14bc6d9a396e570143e23f1",
+}
+
+
+def before_praxismaterial(root, name, content):
+    """Löst nur den belegten Themenverweis bis zur registrierten Fachbereichsfassung zurück."""
+    content = before_platform500(root, name, content)
+    begin = b"<!-- BEGIN insolvenzpraxis-material -->\n"
+    end = b"<!-- END insolvenzpraxis-material -->\n\n"
+    if name not in PRAXIS_READMES or (begin not in content and end not in content):
+        return content
+    if (sha(content) != PRAXIS_READMES[name] or content.count(begin) != 1
+            or content.count(end) != 1 or content.index(begin) > content.index(end)):
+        raise ValueError(f"{name}: Themenverweis weicht von der belegten Fassung ab")
+    result = content[:content.index(begin)] + content[content.index(end) + len(end):]
+    if sha(result) != register(root)["edition"][name]["after_sha256"]:
+        raise ValueError(f"{name}: historische Insolvenz-Fachbereichsfassung nicht rekonstruierbar")
+    return result
+
+
 def previous(root, name, content, *, stage="edition", plugin=None):
     """Eine registrierte Ausgabe ergibt nur bei identischem Pfad und Endhash ihren Vorgänger."""
     if stage == "edition":
+        content = before_praxismaterial(root, name, content)
+        if name == "sozialversicherungspflicht-pruefer/README.md":
+            content = vor_neuralis(root, name, content)
         content = before_workshop(root, name, content, plugin=plugin)
         content = before_vergabestelle(root, name, content, plugin=plugin)
     proof = register(root)

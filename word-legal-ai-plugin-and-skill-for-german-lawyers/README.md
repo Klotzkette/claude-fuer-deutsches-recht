@@ -70,7 +70,7 @@ Jede Akte ist getrennt als lesbares Gesamt-PDF, ZIP mit Originaldateien und ZIP 
 <!-- END direkt-loslegen (autogen) -->
 
 Wenn du das hier öffnest, willst du deinen Fall strukturieren, die einschlägigen Normen prüfen und ein verwertbares Arbeitsprodukt erhalten.
-(Technischer Plugin-Slug: `word-legal-ai-plugin-and-skill-for-german-lawyers`. Früherer Name bis v50.6.x: `juristisches-drafting`.)
+Paketname für die Installation: `word-legal-ai-plugin-and-skill-for-german-lawyers`.
 
 Generisches Drafting-Plugin für deutsche Anwälte und Wirtschaftsjuristen. Es trainiert die Erstellung juristischer Texte – Verträge, Klauseln, Schriftsätze, Anwaltsschreiben, Memos – mit Fokus auf **Struktur, Funktion und sprachliche Präzision**. Optimiert für die Arbeit in Microsoft Word und in Plugin-Umgebung (Cloud).
 
@@ -177,7 +177,7 @@ Das Plugin gliedert sich in acht Skill-Blöcke:
 - **Quellen:** Belegpflicht nach `references/zitierweise.md`. Keine Präjudizienbindungs-Argumentation. Rechtsprechung mit Gericht, Datum, Aktenzeichen, Fundstelle.
 - **Mandantengeheimnis:** Paragraf 43a Absatz 2 BRAO und Paragraf 203 StGB beachten. Dienstleisterzugang nach Paragraf 43e BRAO und Datenschutzrolle getrennt prüfen; ein Auftragsverarbeitungsvertrag ist bei Auftragsverarbeitung erforderlich, aber allein keine Freigabe für Geheimniszugang oder Drittlandtransfer.
 
-Quellenstichprobe 16.10.2026: Der amtlich indexierte [Text von Paragraf 43e BRAO](https://www.gesetze-im-internet.de/brao/BJNR005650959.html#BJNR005650959BJNE017100000) bestätigt die eigenständigen Anforderungen an Erforderlichkeit, Auswahl und vertragliche Verschwiegenheit. Der direkte Einzelnormabruf scheiterte; kein konkreter Anbieter und kein vollständiger Datenschutzfall wurden neu geprüft.
+Quellenstichprobe 16.10.2026: Der amtlich indexierte [Text von Paragraf 43e BRAO](https://www.gesetze-im-internet.de/brao/BJNR005650959.html#BJNR005650959BJNE017100000) bestätigt die eigenständigen Anforderungen an Erforderlichkeit, Auswahl und vertragliche Verschwiegenheit. Der direkte Einzelnormabruf war eingeschränkt. Einzelne Anbieter und die datenschutzrechtlichen Bedingungen des Einsatzes sind gesondert zu prüfen.
 
 ## Installation
 
@@ -201,9 +201,9 @@ Aktivieren Sie das Plugin `word-legal-ai-plugin-and-skill-for-german-lawyers` in
 
 Apache-2.0 OR MIT. Siehe `LICENSE-APACHE` und `LICENSE-MIT` im Repository-Wurzelverzeichnis.
 
-## Hinweis zur Versionierung
+## Paketversion
 
-Dieses Plugin folgt der einheitlichen Versionierung des Repositories `claude-fuer-deutsches-recht`. Die aktuelle Version steht in `.claude-plugin/plugin.json`.
+Die Versionsnummer des Pakets steht im [Plugin-Manifest](.claude-plugin/plugin.json).
 
 <!-- BEGIN FACHMODULE-NAVIGATION -->
 

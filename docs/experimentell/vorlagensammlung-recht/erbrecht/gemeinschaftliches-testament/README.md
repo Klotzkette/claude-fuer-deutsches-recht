@@ -44,9 +44,9 @@ Abgrenzung der drei Gestaltungsinstrumente: Das Einzeltestament (§ 2247 BGB —
 
 Formstrenge des § 2267 BGB: Einer der Ehegatten schreibt den gesamten Text eigenhändig nieder, beide unterschreiben eigenhändig mit Vor- und Zunamen; der mitunterzeichnende Ehegatte soll Ort und Datum seiner Unterschrift angeben. Getippte oder gedruckte Fassungen sind nichtig. Der lebzeitige Widerruf wechselbezüglicher Verfügungen ist fristlos, aber formgebunden: höchstpersönliche, notariell beurkundete Erklärung, die dem anderen Ehegatten zugehen muss (§ 2271 Abs. 1, § 2296 BGB) — nach dem Tod des Erstversterbenden ist der Widerruf ausgeschlossen und die Lösung nur noch durch Ausschlagung des Zugewendeten möglich (§ 2271 Abs. 2 BGB). Für die Pflichtteilsstrafklausel zählt die Pflichtteilsgeltendmachung binnen der dreijährigen Regelverjährung des Pflichtteilsanspruchs (§§ 195, 199 BGB) nach dem ersten Erbfall. Die Rücknahme aus der amtlichen Verwahrung ist nur gemeinschaftlich möglich (§ 2272 BGB); nach dem Erbfall gilt die Ablieferungspflicht des § 2259 BGB.
 
-### Aus dem Mustertext ausgelagerte Warn- und Prüfhinweise
+### Warn- und Prüfhinweise
 
-Diese Hinweise standen zuvor im Mustertext und sind nicht Bestandteil des zu unterzeichnenden, einzureichenden oder zu versendenden Dokuments:
+Die folgenden Hinweise helfen bei der Prüfung der Vorlage. Verwenden Sie für die Unterschrift, die Einreichung oder den Versand den ausgefüllten Mustertext.
 
 - [Hinweis: Bestehen frühere bindende Verfügungen — insbesondere ein Erbvertrag (§ 2289 BGB) oder ein früheres gemeinschaftliches Testament mit wechselbezüglichen Verfügungen —, ist die Widerrufslage vor Errichtung fachkundig zu prüfen.]
 - Die Wiederverheiratungsklausel (Abschnitt 5 der Vorlage) greift in die Vollerbenstellung des Überlebenden ein; Vermächtnis- und Nacherbfolgelösung unterscheiden sich in Haftung, Grundbuchvollzug (Nacherbenvermerk) und Steuerfolgen erheblich. Ohne Klausel erwirbt der neue Ehegatte eigene Erb- und Pflichtteilsrechte am Gesamtvermögen des Überlebenden.

@@ -1,0 +1,28 @@
+name: Ein Vermerk im falschen Arbeitsbereich
+plugin: compliance-abteilung-grosskonzern
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/compliance-hameln-vertraulicher-testtenant_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 01_Eingang.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 04a_Rohdaten.csv
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 01_Eingang.eml
+  contains: Ein Vermerk im falschen Arbeitsbereich
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Arbeitsumgebung für den Vermerk zu Wartungskosten“ die entscheidenden Tatsachen mit
+    Fundstellen belegen und offene Punkte benennen.

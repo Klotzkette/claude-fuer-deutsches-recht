@@ -1,0 +1,28 @@
+name: Zwei Blätter, ein falscher Name · Kontorwerft eGbR
+plugin: gesellschaftsrecht
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/gesellschaftsrecht-egbr-grundbuch-register-bremen_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 02_Urkunde_511_2016_Auflassung_Auszug.docx
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 14_Mail_Flaechenskizze_pruefen.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 14_Mail_Flaechenskizze_pruefen.eml
+  contains: Schleusenbogen · Flächenskizze prüfen
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Eigentümerbezeichnung im Ordner Speichergrundstück“ die entscheidenden Tatsachen
+    mit Fundstellen belegen und offene Punkte benennen.

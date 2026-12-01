@@ -7,6 +7,7 @@ import importlib.util
 import json
 import sys
 import tempfile
+from unittest.mock import patch
 from pathlib import Path
 
 
@@ -110,6 +111,36 @@ def main() -> int:
             }
         )
         require(len(schema_errors) == 3, "Plugin, doppelte ID und unbekannter Typ müssen auffallen")
+        alias = "arbeitszeugnis-analyse"
+        slug = "arbeitszeugnis-analyse-bluehendes-leben"
+        require(R.normalized_rubric(slug, {"plugin": alias})["plugin"] == "arbeitszeugnispruefer",
+                "Die registrierte Altakte gehört zum aktiven Nachfolgeplugin")
+        require(R.normalized_rubric("nicht-registriert", {"plugin": alias})["plugin"] == alias,
+                "Der alte Name darf für andere Akten nicht freigeschaltet werden")
+        active_case = R.normalized_rubric(slug, {
+            "plugin": alias, "name": "Bestandsakte", "checks": [{"id": "quelle", "check_type": "file_exists"}],
+        })
+        with patch.object(R, "PLUGIN_NAMES", R.PLUGIN_NAMES - {"arbeitszeugnispruefer"}):
+            require(bool(R.rubric_schema_checks(active_case)),
+                    "Das Ziel eines historischen Alias muss im aktiven Marketplace vorhanden sein")
+        specialized = {
+            "id": "ip-fall", "schema_version": 1, "plugin": next(iter(R.PLUGIN_NAMES)),
+            "title": "IP-Fall", "artifacts": {"combined_pdf": "fehlt.pdf"},
+            "criteria": ["Rechtekette aus Primärbelegen herleiten."],
+            "must_not_contain": ["Musterlösung"],
+        }
+        require(bool(R.rubric_schema_checks(R.normalized_rubric("ip-fall", specialized))),
+                "Das separate Fachformat ist nur für registrierte IP-Akten definiert")
+        with patch.dict(R.IP_CASE_DOCUMENTS, {"ip-fall": ["fehlender-vertrag.docx"]}):
+            checks = R.normalized_rubric("ip-fall", specialized)["checks"]
+            require(R.run_check(case, checks[0]).passed is False, "Eine fehlende Lesefassung muss auffallen")
+            require(R.run_check(case, checks[1]).passed is False, "Jede registrierte Originalurkunde ist erforderlich")
+            require(R.run_check(case, checks[2]).passed is None and checks[2]["description"] == specialized["criteria"][0],
+                    "Die fachliche Beurteilung bleibt ausdrücklich offen")
+            for changed in ({"criteria": []}, {"id": "fremd"}, {"must_not_contain": "Musterlösung"}):
+                require(bool(R.rubric_schema_checks(R.normalized_rubric("ip-fall", specialized | changed))),
+                        "Beschädigte Fachrubriken müssen scheitern")
+
         legacy_errors = R.rubric_schema_checks(
             {
                 "name": "Akte",

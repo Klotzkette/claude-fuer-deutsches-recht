@@ -7,7 +7,7 @@
 
 Die bearbeitbare Vorlage enthält sechs Beispielfolien, einen Folienmaster und 23 Layouts im Format 16:9. Sie übernimmt die bereitgestellte Gestaltung mit dunkelblauen und hellen Flächen, korallfarbenen Akzenten, zwei fotografischen Hintergründen und großzügigen Textbereichen. Die Inhaltsfelder sind bewusst noch keine fertige Präsentation. Zehn Agenda-Felder sind ein Gestaltungsmuster und keine Vorgabe für zehn Kapitel.
 
-Die Schriftdefinitionen der Vorlage bleiben erhalten: Franklin Gothic Book und Calibri. Nicht jeder Rechner besitzt diese Schriften. Eine Ersatzschrift kann Umbrüche verändern; deshalb auf dem Vortragsgerät erneut öffnen und kontrollieren. Schriftdateien werden nicht mitgeliefert. Die Vorlage ist kein Nachweis einer barrierefreien Endfassung.
+Die Vorlage verwendet Franklin Gothic Book und Calibri. Nicht jeder Rechner besitzt diese Schriften. Eine Ersatzschrift kann Umbrüche verändern; deshalb auf dem Vortragsgerät erneut öffnen und kontrollieren. Schriftdateien werden nicht mitgeliefert. Die Vorlage ist kein Nachweis einer barrierefreien Endfassung.
 
 ## 1.2. Vorbereiten und weitergeben
 
@@ -33,7 +33,7 @@ Vor externer Weitergabe Kommentare, Notizen, unsichtbare Objekte, Bildausschnitt
 
 ## 1.3. Bereinigung und Grenzen
 
-Kanzleiwortmarken, Standortadressen, Kontaktdaten, externe Kontaktlinks und alte eingebettete Office-Objekte wurden entfernt. Auch nicht verwendete Layouts, Metadaten und Vorschaubilder wurden einbezogen. Die Originaldatei wird nicht mitveröffentlicht. Die erhaltenen Hintergründe sind Gestaltungselemente, keine Belege eines juristischen Sachverhalts.
+Die Vorlage verwendet neutrale Folienlayouts und fotografische Hintergründe. Prüfen Sie beim Einfügen eigener Folien auch deren Layouts, Metadaten, Vorschaubilder, eingebettete Office-Objekte und Kontaktangaben.
 
 Die technische Paketprüfung des Plugins erkennt unter anderem fehlende Paketbestandteile, unsichere Archivpfade, aktive Altobjekte und auf Wunsch vorgegebene Suchbegriffe. Sie ersetzt weder die Sichtprüfung noch eine Wiedergabeprobe im tatsächlich verwendeten Präsentationsprogramm. Bei später eingefügten Bildern oder Dateien muss die Bereinigung erneut erfolgen.
 
@@ -41,6 +41,6 @@ Eingebettete `.xlsx`-, `.docx`- und `.pptx`-Dateien werden nicht rekursiv inhalt
 
 ## 1.4. English
 
-The editable template retains the supplied visual style, with six sample slides and 23 layouts. Firm names, contact information and old embedded objects have been removed. Replace the sample content and check fonts, hidden information, notes and every rendered slide before sharing. The template itself is static; animation is an optional, separately checked workflow. Native PowerPoint creation depends on the tools available in the client.
+The editable template contains six sample slides and 23 neutral layouts. Replace the sample content and check fonts, hidden information, notes and every rendered slide before sharing. The template itself is static; animation is an optional, separately checked workflow. Native PowerPoint creation depends on the tools available in the client.
 
 Embedded Office files are not recursively inspected. Review their full contents, including hidden worksheets, and remove unapproved content or the embedding before sharing. A zero exit code alone is not approval to release the presentation.

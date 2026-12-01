@@ -20,6 +20,7 @@ from pathlib import Path
 from typing import Any
 
 from release_asset_common import expected_asset_metadata
+from release_rate_limits import PacedReleaseClient
 
 
 def fail(message: str) -> None:
@@ -27,14 +28,17 @@ def fail(message: str) -> None:
     raise SystemExit(1)
 
 
-def run_gh_api(resource: str) -> Any:
-    proc = subprocess.run(
-        ["gh", "api", resource],
-        check=False,
-        text=True,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-    )
+def run_gh_api(resource: str, client: PacedReleaseClient | None = None) -> Any:
+    if client:
+        proc = client.run(["gh", "api", resource])
+    else:
+        proc = subprocess.run(
+            ["gh", "api", resource],
+            check=False,
+            text=True,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+        )
     if proc.returncode != 0:
         fail(f"gh api {resource!r} failed: {proc.stderr.strip()}")
     try:
@@ -81,14 +85,14 @@ def release_id(repo: str, tag: str) -> int:
     return int(value)
 
 
-def fetch_assets(repo: str, tag: str) -> dict[str, dict[str, Any]]:
+def fetch_assets(repo: str, tag: str, client: PacedReleaseClient | None = None) -> dict[str, dict[str, Any]]:
     remote_release_id = release_id(repo, tag)
 
     assets: dict[str, dict[str, Any]] = {}
     page = 1
     while True:
         batch = run_gh_api(
-            f"repos/{repo}/releases/{remote_release_id}/assets?per_page=100&page={page}"
+            f"repos/{repo}/releases/{remote_release_id}/assets?per_page=100&page={page}", client
         )
         if not isinstance(batch, list):
             fail(f"{repo}@{tag}: assets response page {page} is not a list")
@@ -137,17 +141,19 @@ def main() -> None:
     parser.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY"))
     parser.add_argument("--timeout-seconds", type=int, default=900)
     parser.add_argument("--poll-seconds", type=int, default=10)
+    parser.add_argument("--paced-github-token", action="store_true")
     args = parser.parse_args()
 
     if not args.repo:
         fail("--repo or GITHUB_REPOSITORY is required")
 
+    client = PacedReleaseClient() if args.paced_github_token else None
     expected = expected_assets(args.dist)
     deadline = time.monotonic() + args.timeout_seconds
     last_problems: list[str] = []
 
     while True:
-        actual = fetch_assets(args.repo, args.tag)
+        actual = fetch_assets(args.repo, args.tag, client)
         last_problems = diff_assets(expected, actual)
         if not last_problems:
             print(f"validate-release-assets OK ({len(expected)} assets verified on {args.repo}@{args.tag})")

@@ -1,0 +1,28 @@
+name: Sensorenlieferung Turin Ulm
+plugin: un-kaufrecht-cisg
+checks:
+- id: lesefassung
+  check_type: file_exists
+  description: Die vollständige Lesefassung liegt als PDF-Datei vor.
+  path: gesamt-pdf/cisg-transportschaden-sensoren-ulm-turin_gesamt.pdf
+- id: arbeitsbestand
+  check_type: working_file_count
+  min: 3
+  description: Mindestens drei exportierbare Arbeitsunterlagen liegen vor.
+- id: fallbeleg-1
+  check_type: file_exists
+  path: 06_Transportauftrag.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: fallbeleg-2
+  check_type: file_exists
+  path: 16_Abstimmung_Besichtigung.eml
+  description: Der im Fall zu prüfende Originalbeleg liegt vor.
+- id: betreff
+  check_type: text_contains
+  path: 06_Transportauftrag.eml
+  contains: Transportauftrag KT0921 sechs Kisten Turin nach Ulm
+  description: Der Betreff ordnet die Nachricht dem konkreten Vorgang zu.
+- id: belegwuerdigung
+  check_type: human_review
+  description: Zum Thema „Zustand der Sensorverpackung aus Turin“ die entscheidenden Tatsachen mit Fundstellen
+    belegen und offene Punkte benennen.
