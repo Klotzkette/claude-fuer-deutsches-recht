@@ -95,6 +95,8 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    env:
+      PIP_CONSTRAINT: ${{ github.workspace }}/scripts/fachbereiche-render-constraints.txt
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5

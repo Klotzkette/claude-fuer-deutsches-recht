@@ -6,6 +6,7 @@ from __future__ import annotations
 import importlib.util
 import hashlib
 import json
+import subprocess
 import sys
 import tempfile
 from pathlib import Path
@@ -100,6 +101,44 @@ def main() -> int:
         with patch.object(V, "REPO", root):
             require(V.minimum_document_text(sample_clone, 200) == 200,
                     "Veränderte Quellen erhalten die reguläre Mindestlänge")
+
+        isolated = root / "isoliert"
+        isolated.mkdir()
+        isolated_file = isolated / sample_name
+        isolated_file.parent.mkdir(parents=True)
+        isolated_file.write_bytes(sample_source.read_bytes())
+        with patch.object(V, "REPO", isolated):
+            require(not V.reviewed_source_documents() and not V.reviewed_passages(),
+                    "Der fallisolierte Prüfstand erbt keine Ausnahmen aus dem Vollbestand")
+            require(any("zu knapp" in err for err in V.eml_quality_errors(isolated_file)),
+                    "Ohne Fachregister bleibt selbst der bekannte Kurzbeleg regulär zu kurz")
+            require(bool(V.export_meta_errors("Testakte", isolated_file)),
+                    "Ein fehlendes Register darf keine zusätzlichen Metahinweise freigeben")
+
+        checkout = root / "checkout"
+        checkout.mkdir()
+        def git(*args):
+            subprocess.run(["git", "-C", str(checkout), *args], check=True, capture_output=True)
+        git("init", "--quiet")
+        registry = checkout / "quality/testakten-gepruefte-fundstellen.json"
+        registry.parent.mkdir()
+        registry.write_text('{"schema_version":1,"documents":{}}')
+        marketplace = checkout / ".claude-plugin/marketplace.json"
+        marketplace.parent.mkdir()
+        marketplace.write_text("{}")
+        git("add", ".")
+        git("-c", "user.name=Prüfung", "-c", "user.email=pruefung@repo.invalid", "commit", "-qm", "Bestand")
+        git("sparse-checkout", "set", ".claude-plugin")
+        require(not registry.exists() and not V.read_review_registry(checkout, registry.name)["documents"],
+                "Ein von Git ausgelassenes Register erteilt keine Ausnahmen")
+        git("sparse-checkout", "disable")
+        registry.unlink()
+        try:
+            V.read_review_registry(checkout, registry.name)
+        except FileNotFoundError:
+            pass
+        else:
+            raise AssertionError("Ein verlorenes Register im Vollcheckout muss die Prüfung sperren")
 
         valid = root / "valid.eml"
         valid.write_text(

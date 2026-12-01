@@ -8,6 +8,7 @@ import csv
 import json
 from functools import lru_cache
 import re
+import subprocess
 import sys
 from collections import defaultdict
 from email import policy
@@ -76,15 +77,39 @@ EXPORT_TEXT_EXTS = {
 MIN_FORMAL_TEXT = 600
 
 
-@lru_cache(maxsize=1)
+def read_review_registry(root: Path, filename: str) -> dict:
+    """Einzelakten ohne Register behalten sämtliche regulären Prüfmaßstäbe."""
+    path = root / "quality" / filename
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        if (root / ".git").exists():
+            entry = subprocess.run(
+                ["git", "-C", str(root), "ls-files", "-t", "--", f"quality/{filename}"],
+                capture_output=True, check=True, text=True,
+            ).stdout
+            if entry.startswith("S "):  # von Git ausdrücklich aus der Arbeitskopie ausgelassen
+                return {"schema_version": 1, "documents": {}}
+            if entry:
+                raise
+        if (root / ".claude-plugin/marketplace.json").is_file():
+            raise
+        return {"schema_version": 1, "documents": {}}
+
+
 def reviewed_source_documents():
     """Nur einzeln geprüfte unveränderte Quellbelege, keine Ausnahme nach Dateityp."""
+    return source_documents_for_root(REPO)
+
+
+@lru_cache(maxsize=8)
+def source_documents_for_root(root: Path):
     rules = {}
     for filename, prefix in (
         ("seewerk-quellenauszuege.json", "testakten/arbeitsrecht-muster-seewerk-"),
         ("testakten-einzelbelege.json", "testakten/"),
     ):
-        data = json.loads((REPO / "quality" / filename).read_text(encoding="utf-8"))
+        data = read_review_registry(root, filename)
         if data.get("schema_version") != 1 or set(data) != {"schema_version", "documents"}:
             raise ValueError(f"{filename}: Ungültiges Register geprüfter Quellbelege")
         for relative, rule in data["documents"].items():
@@ -109,10 +134,14 @@ def reviewed_source_rule(path):
     return rule
 
 
-@lru_cache(maxsize=1)
 def reviewed_passages():
     """Bindet einzeln gelesene Originalwortlaute an den Fundort und die Prüfart."""
-    data = json.loads((REPO / "quality/testakten-gepruefte-fundstellen.json").read_text(encoding="utf-8"))
+    return passages_for_root(REPO)
+
+
+@lru_cache(maxsize=8)
+def passages_for_root(root: Path):
+    data = read_review_registry(root, "testakten-gepruefte-fundstellen.json")
     if data.get("schema_version") != 1 or set(data) != {"schema_version", "documents"}:
         raise ValueError("Ungültiges Register für geprüfte Fundstellen")
     for name, row in data["documents"].items():
