@@ -79,20 +79,23 @@ MIN_FORMAL_TEXT = 600
 @lru_cache(maxsize=1)
 def reviewed_source_documents():
     """Nur einzeln geprüfte unveränderte Quellbelege, keine Ausnahme nach Dateityp."""
-    path = REPO / "quality/seewerk-quellenauszuege.json"
-    if not path.is_file():
-        return {}
-    data = json.loads(path.read_text(encoding="utf-8"))
-    if data.get("schema_version") != 1 or set(data) != {"schema_version", "documents"}:
-        raise ValueError("Ungültiges Register geprüfter Quellbelege")
-    for relative, rule in data["documents"].items():
-        if not relative.startswith("testakten/arbeitsrecht-muster-seewerk-") or ".." in Path(relative).parts \
-                or set(rule) != {"sha256", "min_chars", "allow_without_umlaut", "reason"} \
-                or not re.fullmatch(r"[a-f0-9]{64}", rule["sha256"]) \
-                or type(rule["min_chars"]) is not int or rule["min_chars"] < 50 \
-                or type(rule["allow_without_umlaut"]) is not bool or len(rule["reason"]) < 50:
-            raise ValueError("Unzureichend begrenzte Quellbeleg-Ausnahme")
-    return data["documents"]
+    rules = {}
+    for filename, prefix in (
+        ("seewerk-quellenauszuege.json", "testakten/arbeitsrecht-muster-seewerk-"),
+        ("testakten-einzelbelege.json", "testakten/"),
+    ):
+        data = json.loads((REPO / "quality" / filename).read_text(encoding="utf-8"))
+        if data.get("schema_version") != 1 or set(data) != {"schema_version", "documents"}:
+            raise ValueError(f"{filename}: Ungültiges Register geprüfter Quellbelege")
+        for relative, rule in data["documents"].items():
+            if (not relative.startswith(prefix) or ".." in Path(relative).parts or relative in rules
+                or set(rule) != {"sha256", "min_chars", "allow_without_umlaut", "reason"}
+                or not re.fullmatch(r"[a-f0-9]{64}", rule["sha256"])
+                or type(rule["min_chars"]) is not int or rule["min_chars"] < 50
+                or type(rule["allow_without_umlaut"]) is not bool or len(rule["reason"]) < 50):
+                raise ValueError(f"{filename}: Unzureichend begrenzte Quellbeleg-Ausnahme")
+            rules[relative] = rule
+    return rules
 
 
 def reviewed_source_rule(path):
@@ -104,6 +107,35 @@ def reviewed_source_rule(path):
     if rule and hashlib.sha256(path.read_bytes()).hexdigest() != rule["sha256"]:
         return {}
     return rule
+
+
+@lru_cache(maxsize=1)
+def reviewed_passages():
+    """Bindet einzeln gelesene Originalwortlaute an den Fundort und die Prüfart."""
+    data = json.loads((REPO / "quality/testakten-gepruefte-fundstellen.json").read_text(encoding="utf-8"))
+    if data.get("schema_version") != 1 or set(data) != {"schema_version", "documents"}:
+        raise ValueError("Ungültiges Register für geprüfte Fundstellen")
+    for name, row in data["documents"].items():
+        if (not name.startswith("testakten/") or ".." in Path(name).parts
+            or set(row) != {"sha256", "reason", "checks"}
+            or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"]) or len(row["reason"]) < 50
+            or not row["checks"] or set(row["checks"]) - {"herkunft", "schreibweise", "normzitat"}
+            or any(not isinstance(phrases, list) or not phrases or len(set(phrases)) != len(phrases)
+                   or any(not isinstance(p, str) or len(p) < 6 for p in phrases)
+                   for phrases in row["checks"].values())):
+            raise ValueError(f"{name}: ungültiger Fundstellenbeleg")
+    return data["documents"]
+
+
+def without_reviewed_passages(path: Path, text: str, check: str) -> str:
+    if not path.is_relative_to(REPO):
+        return text
+    review = reviewed_passages().get(path.relative_to(REPO).as_posix(), {})
+    phrases = review.get("checks", {}).get(check, [])
+    if phrases and hashlib.sha256(path.read_bytes()).hexdigest() == review["sha256"]:
+        for phrase in phrases:
+            text = text.replace(phrase, "", 1)
+    return text
 
 
 def minimum_document_text(path, default=MIN_FORMAL_TEXT):
@@ -331,7 +363,7 @@ TRANSLITERATION = re.compile(
 
 
 def prose_without_technical_names(text: str, path: Path) -> str:
-    prose = PROTECTED_PROSE.sub("", text)
+    prose = PROTECTED_PROSE.sub("", without_reviewed_passages(path, text, "schreibweise"))
     return re.sub(re.escape(path.stem), "", prose, flags=re.IGNORECASE)
 
 
@@ -434,6 +466,7 @@ def has_unexplained_synthetic_contact(text: str, path: Path) -> bool:
 
 
 def export_meta_errors(text: str, path: Path) -> list[str]:
+    text = without_reviewed_passages(path, text, "herkunft")
     if path.is_relative_to(TESTAKTEN):
         reviewed = REVIEWED_INTERNAL_TEST_CONTEXT.get(path.relative_to(TESTAKTEN).as_posix())
         if reviewed and hashlib.sha256(path.read_bytes()).hexdigest() == reviewed[0]:
@@ -510,7 +543,7 @@ def eml_quality_errors(path: Path) -> list[str]:
             )
     body = message.get_body(preferencelist=("plain", "html"))
     rendered = body.get_content() if body is not None else str(message)
-    if len(rendered.strip()) < 200:
+    if len(rendered.strip()) < min(200, minimum_document_text(path, 200)):
         errors.append(
             f"{label}: E-Mail-Inhalt ist mit {len(rendered.strip())} Zeichen zu knapp"
         )
@@ -599,7 +632,7 @@ def main() -> int:
                     errors.append(
                         f"{path.relative_to(REPO)}: nur {len(text.strip())} Textzeichen"
                     )
-                if "§" in text:
+                if "§" in without_reviewed_passages(path, text, "normzitat"):
                     errors.append(f"{path.relative_to(REPO)}: Paragrafenzeichen vorhanden")
                 if re.search(r"\bParagraph(?:en|e|s)?\b", text, re.IGNORECASE):
                     errors.append(f"{path.relative_to(REPO)}: 'Paragraf' nicht ausgeschrieben")
@@ -618,7 +651,7 @@ def main() -> int:
                         f"{path.relative_to(REPO)}: nur {len(nonempty)} befüllte CSV-Zeilen"
                     )
                 text = "\n".join(" ".join(row) for row in nonempty)
-                if "§" in text:
+                if "§" in without_reviewed_passages(path, text, "normzitat"):
                     errors.append(f"{path.relative_to(REPO)}: Paragrafenzeichen vorhanden")
                 if re.search(r"\bParagraph(?:en|e|s)?\b", text, re.IGNORECASE):
                     errors.append(f"{path.relative_to(REPO)}: 'Paragraf' nicht ausgeschrieben")
@@ -649,7 +682,7 @@ def main() -> int:
                         f"{path.relative_to(REPO)}: nur {filled_rows} befüllte Tabellenzeilen"
                     )
                 text = "\n".join(values)
-                if "§" in text:
+                if "§" in without_reviewed_passages(path, text, "normzitat"):
                     errors.append(f"{path.relative_to(REPO)}: Paragrafenzeichen vorhanden")
                 if re.search(r"\bParagraph(?:en|e|s)?\b", text, re.IGNORECASE):
                     errors.append(f"{path.relative_to(REPO)}: 'Paragraf' nicht ausgeschrieben")
@@ -692,7 +725,7 @@ def main() -> int:
                 )
             if "\ufffd" in text or any(marker in text for marker in ("Ã", "Â", "â€", "ðŸ")):
                 errors.append(f"{path.relative_to(REPO)}: fehlerhafte Zeichenkodierung")
-            if "§" in text:
+            if "§" in without_reviewed_passages(path, text, "normzitat"):
                 errors.append(f"{path.relative_to(REPO)}: Paragrafenzeichen vorhanden")
             if re.search(r"\bParagraph(?:en|e|s)?\b", text, re.IGNORECASE):
                 errors.append(f"{path.relative_to(REPO)}: 'Paragraf' nicht ausgeschrieben")
@@ -700,7 +733,7 @@ def main() -> int:
                 f"{path.relative_to(REPO)}: {error}"
                 for error in language_prose_errors(text, path, language)
             )
-            lowered = text.lower()
+            lowered = without_reviewed_passages(path, text, "herkunft").lower()
             for marker in META_MARKERS:
                 if marker in lowered:
                     errors.append(

@@ -9,7 +9,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-from testakte_einzelpdf_common import expected_arcnames
+from plugin_case_files import WOLKENWERFT, has_plugin_local_testakte, wolkenwerft_inventory
 
 
 REPO = Path(__file__).resolve().parent.parent
@@ -52,13 +52,20 @@ def main() -> int:
         if not testakte.is_dir():
             continue
         out = out_dir / f"{name}-testakte-einzelpdfs.zip"
-        if not expected_arcnames(testakte):
+        if not has_plugin_local_testakte(testakte.parent):
             out.unlink(missing_ok=True)
             continue
         temporary = out.with_name(f".{out.name}.tmp")
         try:
             with zipfile.ZipFile(temporary, "w", compression=zipfile.ZIP_DEFLATED) as zipf:
-                count = B.add_testakte(zipf, testakte)
+                if name == WOLKENWERFT:
+                    sheets = wolkenwerft_inventory(testakte, "pdfs")
+                    B.write_pdf(zipf, B.NOTICE_FILENAME, B.NOTICE_BYTES)
+                    for sheet, arcname in sheets:
+                        B.write_pdf(zipf, arcname, sheet.read_bytes())
+                    count = len(sheets)
+                else:
+                    count = B.add_testakte(zipf, testakte)
         except Exception:
             temporary.unlink(missing_ok=True)
             raise

@@ -24,6 +24,8 @@ from quality_lab import validate_profile
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = "vergesellschaftung-artikel-15"
 PLUGIN = ROOT / SLUG
+MAIN_SKILL = "vergesellschaftungsvorhaben-einordnen"
+FACHGLIEDERUNG = "references/hauptworkflow-fachpruefung.md"
 CASE = ROOT / "testakten/vergesellschaftung-energienetz-hessen"
 FIXTURE = ROOT / f"scripts/fixtures/{SLUG}/case.json"
 DATA = json.loads(FIXTURE.read_text(encoding="utf-8"))
@@ -65,7 +67,11 @@ class VergesellschaftungTests(unittest.TestCase):
             for number in range(1, 7):
                 self.assertIn(f"# {number}.", source)
             self.assertIn("Times New Roman 11 pt", source)
-            self.assertIn("../../references/zitierweise.md", source)
+            if path.parent.name == MAIN_SKILL:
+                self.assertIn(f"](../../{FACHGLIEDERUNG})", source)
+                self.assertIn("](zitierweise.md)", (PLUGIN / FACHGLIEDERUNG).read_text())
+            else:
+                self.assertIn("../../references/zitierweise.md", source)
 
     def test_profile_and_editorial_hashes(self):
         validate_profile(PROFILE, SLUG, PLUGIN, ROOT)
@@ -220,7 +226,8 @@ class BerlinerArgumentationskartenTests(unittest.TestCase):
         self.assertEqual(reference.resolve().parent, (PLUGIN / "references").resolve())
         skills = sorted((PLUGIN / "skills").glob("*/SKILL.md"))
         self.assertTrue(skills)
-        for path in [PLUGIN / "references/vergesellschaftung-quellen.md", *skills]:
+        for path in [PLUGIN / "references/vergesellschaftung-quellen.md", PLUGIN / FACHGLIEDERUNG,
+                     *(path for path in skills if path.parent.name != MAIN_SKILL)]:
             with self.subTest(file=path.relative_to(PLUGIN)):
                 links = re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8"))
                 links = [link for link in links if "berliner-kommissionsbericht.md" in link]
@@ -249,7 +256,7 @@ class BerlinerArgumentationskartenTests(unittest.TestCase):
         self.assert_passages(self.MINI, "1.4", "Der Abschlussbericht Juni 2023 ist kein Urteil.",
                              "verbietet Vergesellschaftung aber nicht generell",
                              "Prüfe den Fall unter beiden Maßstäben")
-        self.assert_passages("skills/vergesellschaftungsvorhaben-einordnen/SKILL.md", "3.5",
+        self.assert_passages(FACHGLIEDERUNG, "3.5",
                              "Eine Kommissionsmehrheit entscheidet den Verfassungsstreit nicht.")
 
     def test_report_positions_use_decimal_subsections_with_blank_lines(self):
@@ -259,13 +266,14 @@ class BerlinerArgumentationskartenTests(unittest.TestCase):
             self.assertRegex(text, rf"(?m)^### {re.escape(number)}\. [^\n]+\n\n\S")
 
     def test_article14_and_housing_hessen_transfer_limits_remain_explicit(self):
-        self.assert_passages(self.MINI, "1.2",
-                             "Nutzungsordnung nach Artikel 14 Absatz 1 Satz 2 GG",
-                             "Güterbeschaffung nach Absatz 3",
-                             "gesetzliche Überführung in Gemeinwirtschaft nach Artikel 15")
-        self.assert_passages(self.WORKSHOP, "4",
-                             "Es ist kein Urteil über ein Vergesellschaftungsgesetz.",
-                             "Für konkrete Einzelenteignung nicht den Artikel-15-Workflow als verkürzten Ersatz benutzen.")
+        mini_intro = (PLUGIN / self.MINI).read_text().split("\n## ", 1)[0]
+        for distinction in ("Nutzungsordnung nach Artikel 14 Absatz 1 Satz 2 GG", "Güterbeschaffung nach Absatz 3",
+                            "gesetzliche Überführung in Gemeinwirtschaft nach Artikel 15"):
+            self.assertIn(distinction, compact(mini_intro))
+        workshop_intro = (PLUGIN / self.WORKSHOP).read_text().split("\n## ", 1)[0]
+        self.assertIn("Es ist kein Urteil über ein Vergesellschaftungsgesetz.", compact(workshop_intro))
+        self.assertIn("Für konkrete Einzelenteignung nicht den Artikel-15-Workflow als verkürzten Ersatz benutzen.",
+                      compact(workshop_intro))
         self.assert_passages(self.REFERENCE, "1.4",
                              "3000 Wohnungen ist eine Berliner Gestaltungsfrage, kein allgemeiner Artikel-15-Tatbestand")
         self.assert_passages(self.REFERENCE, "1.6",

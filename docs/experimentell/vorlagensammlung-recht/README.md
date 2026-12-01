@@ -58,6 +58,10 @@ Für eine eigene Vorlagensammlung lassen sich die Gliederung, das Dateiformat un
 - Eine automatisch erzeugte, zweisprachige Erstseiten-Fußzeile kennzeichnet jede ODT-Arbeitsfassung als KI-generiertes experimentelles Dokument zur Benutzung auf eigene Gefahr und eigenes Risiko; die Integritätsprüfung verhindert fehlende, doppelte oder auf Folgeseiten wiederholte Hinweise.
 - Versionierung und Workflow über Pull Requests, Codex-Review und Admin-Merge.
 
+<a id="pausenkarte-für-lange-redaktionsläufe"></a>
+
+Für Redaktionstermine steht außerdem die [Pausenkarte der Vorlagensammlung](https://github.com/Klotzkette/vorlagensammlung-recht/blob/55d1750657fbb09b1b322bd3b26df8d3e1f4e35d/README.md#pausenkarte-für-lange-redaktionsläufe) zur Verfügung.
+
 ## Bitte zuerst lesen
 
 Diese Sammlung enthält unverbindliche Muster. Es handelt sich nicht um Rechtsberatung, nicht um Empfehlungen für einen konkreten Fall und nicht um geprüftes Vertragswerk. Jede Vorlage ist ein Anregungs- und Diskussionsbeitrag, der vor jedem Einsatz im Einzelfall geprüft, an den konkreten Sachverhalt angepasst und durch eine fachkundige Person freigegeben werden muss.

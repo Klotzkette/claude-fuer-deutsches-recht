@@ -234,12 +234,12 @@ def build(path: Path):
         t.write_url(
             "A22",
             "https://www.gesetze-im-internet.de/bgb/__1612a.html",
-            string="§ 1612a Abs. 3 BGB",
+            string="Paragraf 1612a Abs. 3 BGB",
         )
         t.write_url(
             "A23",
             "https://www.gesetze-im-internet.de/bgb/__1612b.html",
-            string="§ 1612b BGB",
+            string="Paragraf 1612b BGB",
         )
         m = sheet(
             "Kindesunterhalt",

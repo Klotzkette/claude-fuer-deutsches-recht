@@ -150,7 +150,7 @@ def publish(staging: Path, primary: str, repo: str, *, root: Path = ROOT,
     for directory, release_tag in releases:
         command = [
             sys.executable, str(SCRIPTS / "upload-release-assets.py"), str(directory), release_tag,
-            "--repo", repo, "--workers", "4", "--attempts", "6",
+            "--repo", repo, "--workers", "1", "--paced-github-token", "--attempts", "6",
         ]
         if companions:
             command.append("--protect-published")

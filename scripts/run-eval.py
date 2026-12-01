@@ -48,6 +48,12 @@ CONSOLIDATED_CASES = {
     )["consolidations"]
     for slug in record["case_entries"]
 }
+IP_CASE_DOCUMENTS = {
+    slug: [document["path"] for document in case["documents"]]
+    for slug, case in json.loads(
+        (REPO / "quality/legal/urheberrecht-ip-insolvenz-artifact-manifest.json").read_text(encoding="utf-8")
+    )["cases"].items()
+}
 RUBRIC_EXEMPT_SLUGS = {"formatvorlagen-paradebeispiele", "megaprompts"}
 SUPPORTED_CHECK_TYPES = {
     "file_exists",
@@ -353,7 +359,8 @@ def normalized_rubric(slug: str, rubric: dict) -> dict:
         rubric["plugin"] = CONSOLIDATED_CASES.get((slug, plugin), plugin)
 
     # IP-Insolvenzakten dokumentieren ihre fachlichen Kriterien als Klartext.
-    if "checks" in rubric or rubric.get("schema_version") != 1 or rubric.get("id") != slug:
+    if (slug not in IP_CASE_DOCUMENTS or "checks" in rubric
+            or rubric.get("schema_version") != 1 or rubric.get("id") != slug):
         return rubric
     artifacts = rubric.get("artifacts")
     criteria = rubric.get("criteria")
@@ -370,8 +377,11 @@ def normalized_rubric(slug: str, rubric: dict) -> dict:
     rubric["checks"] = [
         {"id": "lesefassung", "check_type": "file_exists",
          "path": artifacts["combined_pdf"], "description": "Die vollständige Lesefassung ist vorhanden."},
-        {"id": "arbeitsunterlagen", "check_type": "working_file_count", "min": 3,
-         "description": "Die Fallakte enthält eigenständige Arbeitsunterlagen."},
+        *[
+            {"id": f"original-{index}", "check_type": "file_exists", "path": path,
+             "description": "Die im IP-Fallregister bezeichnete Originalunterlage liegt vor."}
+            for index, path in enumerate(IP_CASE_DOCUMENTS[slug], start=1)
+        ],
         *[
             {"id": f"fachkriterium-{index}", "check_type": "human_review", "description": criterion}
             for index, criterion in enumerate(criteria, start=1)

@@ -810,7 +810,7 @@ def nuernberg(g, n):
                 1850,
                 925,
                 "=D9/2",
-                "Auskunft 22.09. nennt „interne Teilung gemäß § 16“. Teilungsordnung und Gesetz abgleichen.",
+                "Die Auskunft vom 22.09. bezeichnet die Teilung als intern und nennt Paragraf 16. Teilungsordnung und Gesetz abgleichen.",
             ],
             [
                 "Leonie",
@@ -927,7 +927,7 @@ Leonie Schäfer""",
                 ],
             ],
             "Die Absenderin berichtet von automatisierten Eingangsbestätigungen und kündigt die Abschrift der Begründung mit eigener Nachricht an. Beim Öffnen der hier abgelegten Nachricht ist zu kontrollieren, welche Anhänge tatsächlich vorliegen. Fehlende Bestätigungen oder Abschriften werden bei der Korrespondenzkanzlei angefordert.",
-            "Für die Mandantin genügt heute eine verständliche Nachricht zu Einlegung, Begründung und weiterem Ablauf. Ob der Ausschluss nach § 27 VersAusglG Bestand hat, bleibt offen. Eine Rentenhöhe nach Abschluss des Verfahrens wurde nicht festgesetzt.",
+            "Für die Mandantin genügt heute eine verständliche Nachricht zu Einlegung, Begründung und weiterem Ablauf. Ob der Ausschluss nach Paragraf 27 VersAusglG Bestand hat, bleibt offen. Eine Rentenhöhe nach Abschluss des Verfahrens wurde nicht festgesetzt.",
             "Handakte · Eingang Rechtsmittelkorrespondenz",
         ],
     )

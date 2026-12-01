@@ -17,6 +17,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from release_asset_common import expected_asset_metadata, read_checksums, sha256_file, write_checksums
+import release_handoff
 import release_routing as R
 from testakte_download_notices import ensure_download_notices, missing_notice_positions
 
@@ -387,6 +388,30 @@ class RoutingTests(Fixture):
 
 
 class StagingTests(Fixture):
+    def test_artifact_handoff_binds_group_names_manifest_bytes_and_each_file(self):
+        self.build()
+        STAGE.stage_assets(self.dist, self.staging, self.slugs)
+        fingerprint = release_handoff.fingerprint(self.staging)
+        release_handoff.verify(self.staging, fingerprint)
+        group = self.staging / "main"
+        asset = group / "existing-0.zip"
+        original = asset.read_bytes()
+        asset.write_bytes(b"X" * len(original))
+        with self.assertRaisesRegex(ValueError, "downloaded bytes"):
+            release_handoff.verify(self.staging, fingerprint)
+        write_checksums(group)
+        with self.assertRaisesRegex(ValueError, "manifests differ"):
+            release_handoff.verify(self.staging, fingerprint)
+        asset.write_bytes(original)
+        write_checksums(group)
+        (group / "untracked.bin").touch()
+        with self.assertRaisesRegex(ValueError, "unexpected release files"):
+            release_handoff.verify(self.staging, fingerprint)
+        (group / "untracked.bin").unlink()
+        group.rename(self.staging / "different")
+        with self.assertRaisesRegex(ValueError, "manifests differ"):
+            release_handoff.verify(self.staging, fingerprint)
+
     def test_1003_assets_split_into_995_and_9_with_complete_aggregates(self):
         self.build(ordinary=991)
         before = {path.name: sha256_file(path) for path in self.dist.iterdir()}
@@ -534,6 +559,8 @@ class PublicationTests(Fixture):
         self.assertEqual([cmd[3] for cmd in commands[6:]], tags[1:] + tags[:1])
         for cmd in commands[:3]:
             self.assertIn("--protect-published", cmd)
+            self.assertIn("--paced-github-token", cmd)
+            self.assertEqual(cmd[cmd.index("--workers") + 1], "1")
             self.assertEqual("--require-existing" in cmd, cmd[3] != tags[0])
         for cmd in commands[6:-1]:
             self.assertIn("--latest=false", cmd)
@@ -890,7 +917,13 @@ class WorkflowTests(unittest.TestCase):
         self.assertLess(checkout, text.index("scripts/validate-root-readme-overview.py"))
         self.assertIn('--fallback-sha "$GITHUB_SHA"', text)
         self.assertIn('--expected-sha "$BUILD_SHA"', text)
-        self.assertIn('BUILD_SHA: ${{ steps.release_target.outputs.sha }}', text)
+        self.assertIn('BUILD_SHA: ${{ needs.build-and-release.outputs.sha }}', text)
+        self.assertIn('artifact-ids: ${{ needs.build-and-release.outputs.artifact_id }}', text)
+        self.assertIn('BUILD_DIGEST: ${{ needs.build-and-release.outputs.manifest_digest }}', text)
+        self.assertIn('ref: ${{ needs.build-and-release.outputs.sha }}', text)
+        handoff = text.index('python3 scripts/release_handoff.py release-staging --verify "$BUILD_DIGEST"')
+        self.assertLess(text.index('needs: build-and-release'), handoff)
+        self.assertLess(handoff, create_tag)
         self.assertLess(text.index("scripts/stage-release-assets.py"), create_tag)
         self.assertLess(create_tag, text.index("scripts/publish-release-assets.py"))
         self.assertNotIn("git tag ", text)

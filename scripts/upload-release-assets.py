@@ -287,10 +287,13 @@ def main() -> int:
         parser.error("--attempts muss zwischen 1 und 10 liegen")
     if args.paced_github_token and args.workers != 1:
         parser.error("--paced-github-token benötigt --workers 1")
-    PACED_CLIENT = PacedReleaseClient() if args.paced_github_token else None
-
+    PACED_CLIENT = None
     try:
         metadata = expected_asset_metadata(args.dist)
+        if args.paced_github_token:
+            # At most 999 assets in the largest stage. Allow normal pacing and
+            # two full primary-budget reset windows within the independent job.
+            PACED_CLIENT = PacedReleaseClient(max_seconds=max(10800, len(metadata) * 8 + 2 * 3900))
         paths = {path.name: path for path in release_assets(args.dist)}
         if args.require_existing:
             release = view_release(args.repo, args.tag)

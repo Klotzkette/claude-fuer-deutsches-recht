@@ -23,7 +23,7 @@ from release_routing import case_asset_url, rewrite_case_asset_urls, plugin_asse
 from prompt_profiles import enabled, formats, standalone_kinds
 from urllib.parse import quote
 
-from testakte_zip_common import working_dump_flat_pairs
+from plugin_case_files import has_plugin_local_testakte, combined_pdf
 from testakte_disclaimer import NOTICE_MARKDOWN
 from testakte_download_notices import ensure_download_notices
 from readme_decimal_headings import OPT_IN, normalize_decimal_headings, title_text
@@ -561,16 +561,6 @@ Startsatz für {title}:
 Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen."""
 
 
-def has_plugin_local_testakte(directory: Path) -> bool:
-    testakte = directory / "testakte"
-    if not testakte.is_dir():
-        return False
-    return any(
-        not {"downloads", "pruefung"} & set(path.relative_to(testakte).parts)
-        for path, _ in working_dump_flat_pairs(testakte, include_gesamt_pdf=False)
-    )
-
-
 def testakte_count(directory: Path, akten_slugs: list[str]) -> int:
     return len(akten_slugs) + int(has_plugin_local_testakte(directory))
 
@@ -610,8 +600,8 @@ def testakten_section(plugin_name: str, directory: Path, akten_slugs: list[str])
             "",
         ]
     if has_plugin_local_testakte(directory):
-        pdf = directory / "testakte" / "gesamt-pdf" / "testakte_gesamt.pdf"
-        pdf_link = "[Gesamt-PDF](testakte/gesamt-pdf/testakte_gesamt.pdf)" if pdf.is_file() else "nicht vorhanden"
+        pdf = combined_pdf(directory / "testakte")
+        pdf_link = f"[Gesamt-PDF]({pdf.relative_to(directory).as_posix()})" if pdf.is_file() else "nicht vorhanden"
         lines.append(
             "| Pluginlokale Akte | "
             f"{pdf_link} | "

@@ -26,6 +26,11 @@ concurrency:
 jobs:
   build-and-release:
     runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.release_target.outputs.sha }}
+      tag: ${{ steps.tagref.outputs.tag }}
+      manifest_digest: ${{ steps.handoff.outputs.digest }}
+      artifact_id: ${{ steps.packages.outputs.artifact-id }}
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -376,28 +381,58 @@ jobs:
             echo "tag=${REQUESTED_TAG}" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Beide Releases hochladen, verifizieren und geordnet veröffentlichen
-        if: steps.tagref.outputs.tag != ''
-        env:
-          GH_TOKEN: ${{ github.token }}
-          RELEASE_TAG: ${{ steps.tagref.outputs.tag }}
-          BUILD_SHA: ${{ steps.release_target.outputs.sha }}
+      - name: Prüfsummen an den erfolgreichen Build binden
+        id: handoff
         run: |
           git diff --exit-code
+          digest=$(python3 scripts/release_handoff.py release-staging)
+          echo "digest=$digest" >> "$GITHUB_OUTPUT"
+
+      - name: Geprüfte Releasepakete sichern
+        uses: actions/upload-artifact@v7
+        id: packages
+        with:
+          name: plugin-zips-${{ github.run_attempt }}
+          path: release-staging/
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 30
+
+  publish:
+    needs: build-and-release
+    if: needs.build-and-release.outputs.tag != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Geprüften Quellstand auschecken
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ needs.build-and-release.outputs.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/
+            /.claude-plugin/
+            /testakten/*/README.md
+
+      - name: Unveränderliches Artefakt aus demselben Build laden
+        uses: actions/download-artifact@v8
+        with:
+          artifact-ids: ${{ needs.build-and-release.outputs.artifact_id }}
+          path: release-staging
+          merge-multiple: true
+
+      - name: Sämtliche Paketbytes vor dem ersten GitHub-Schreibzugriff prüfen
+        env:
+          BUILD_DIGEST: ${{ needs.build-and-release.outputs.manifest_digest }}
+        run: python3 scripts/release_handoff.py release-staging --verify "$BUILD_DIGEST"
+
+      - name: Entwürfe vervollständigen, prüfen und geordnet veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ needs.build-and-release.outputs.tag }}
+          BUILD_SHA: ${{ needs.build-and-release.outputs.sha }}
+        run: |
           python3 scripts/prepare-complete-release.py ensure-tag "$RELEASE_TAG" \
             --repo "$GITHUB_REPOSITORY" --expected-sha "$BUILD_SHA"
           python3 scripts/publish-release-assets.py release-staging "$RELEASE_TAG" \
-            --repo "${{ github.repository }}"
-
-      - name: Artefakte hochladen (immer)
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: plugin-zips
-          path: |
-            dist/*.zip
-            dist/*.md
-            dist/marketplace.json
-            dist/checksums-sha256.txt
-            release-staging/*/checksums-sha256.txt
-          retention-days: 30
+            --repo "$GITHUB_REPOSITORY"

@@ -80,7 +80,17 @@ class StrassennutzungTests(unittest.TestCase):
                 self.assertGreaterEqual(len(front["description"]), 80)
                 self.assertLessEqual(len(front["description"]), 1024)
                 self.assertNotRegex(front["description"], r"\d,\d|[<>]")
-                self.assertIn("zitierweise.md", path.read_text())
+                if path.parent.name == "strassenstatus-widmung-und-zustaendigkeit":
+                    reference = "../../references/hauptworkflow-fachpruefung.md"
+                    self.assertIn(f"]({reference})", path.read_text())
+                    source = (path.parent / reference).resolve(strict=True)
+                    self.assertIn("](zitierweise.md)", source.read_text())
+                    citation = source.parent / "zitierweise.md"
+                else:
+                    reference = "../../references/zitierweise.md"
+                    self.assertIn(f"]({reference})", path.read_text())
+                    citation = path.parent / reference
+                self.assertEqual(citation.resolve(strict=True), PLUGIN / "references/zitierweise.md")
 
     def test_standalone_prompts_are_substantial_and_separate(self):
         for kind in ("schnellstart", "werkstatt"):

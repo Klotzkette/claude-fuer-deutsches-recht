@@ -1733,5 +1733,16 @@
         "c2VzIFBsdWdpbiBmb2xndCBkZXIgZWluaGVpdGxpY2hlbiBWZXJzaW9uaWVydW5nIGRlcyBSZXBvc2l0b3JpZXMgYGNsYXVkZS1mdWVyLWRldXRzY2hlcy1yZWNodGAuIERpZSBha3R1ZWxsZSBWZXJzaW9uIHN0ZWh0IGluIGAuY2xhdWRlLXBsdWdpbi9wbHVnaW4uanNvbmA="
       ]
     ]
+  },
+  "zahlungsunfaehigkeits-und-ueberschuldungspruefer/README.md": {
+    "before_sha256": "906d36f94a7f16202b3ba03c5662b535719e925725373e8f6c3f8dc59beae302",
+    "after_sha256": "01e53690c33a21d029a2fa7623d7b5b1c32de0b5c7ea0329a9aa399a2270c1c2",
+    "reverse": [
+      [
+        8382,
+        8382,
+        "IMK3IFtWZXJzaW9uc2hpbndlaXNlXSguLi9kb2NzL3JlbGVhc2VzL3phaGx1bmdzdW5mYWVoaWdrZWl0cy11bmQtdWViZXJzY2h1bGR1bmdzcHJ1ZWZlci12MS4yLjAubWQp"
+      ]
+    ]
   }
 }

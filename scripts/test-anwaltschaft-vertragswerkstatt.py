@@ -131,7 +131,13 @@ class PracticePackageTests(unittest.TestCase):
         if not node:
             self.skipTest("Node.js ist nicht installiert.")
         with tempfile.TemporaryDirectory(prefix="akten-runtime-") as temporary:
-            modules = Path(temporary) / "node_modules"
+            outer = Path(temporary) / "node_modules"
+            modules = Path(temporary) / "fixture" / "node_modules"
+            # Fehlende Pakete dürfen nicht aus einem übergeordneten npm-Bestand stammen.
+            for name in ("@oai/artifact-tool", "jszip", "xml-js"):
+                directory = outer / name
+                directory.mkdir(parents=True)
+                (directory / "package.json").write_text('{"exports":{".":null}}')
             for name, source in (
                 ("@oai/artifact-tool", "exports.Workbook = {}; exports.SpreadsheetFile = {};"),
                 ("jszip", "module.exports = {};"),
@@ -140,10 +146,10 @@ class PracticePackageTests(unittest.TestCase):
                 directory = modules / name
                 directory.mkdir(parents=True)
                 (directory / "index.js").write_text(source)
-            environment = dict(os.environ, AKTEN_NODE_MODULES=str(modules))
+            environment = {"AKTEN_NODE_MODULES": str(modules)}
             for stem in ("anwaltschaft-leipzig-mainz", "anwaltschaft-dortmund-sensorik", "corporate-projekt-vertrieb"):
                 script = ROOT / "scripts" / f"build-{stem}-workbooks.mjs"
-                result = subprocess.run([node, str(script), "--check-runtime"], cwd=temporary,
+                result = subprocess.run([node, "--no-global-search-paths", str(script), "--check-runtime"], cwd=temporary,
                                         env=environment, capture_output=True, text=True, timeout=20)
                 self.assertEqual(result.returncode, 0, result.stderr)
                 self.assertIn("keine Akten verändert", result.stdout)
@@ -153,13 +159,13 @@ class PracticePackageTests(unittest.TestCase):
                                   ("anwaltschaft-dortmund-sensorik", False),
                                   ("corporate-projekt-vertrieb", False)):
                 script = ROOT / "scripts" / f"build-{stem}-workbooks.mjs"
-                result = subprocess.run([node, str(script), "--check-runtime"], cwd=temporary,
+                result = subprocess.run([node, "--no-global-search-paths", str(script), "--check-runtime"], cwd=temporary,
                                         env=environment, capture_output=True, text=True, timeout=20)
                 self.assertEqual(result.returncode == 0, success, result.stderr)
                 if not success:
                     self.assertIn("jszip", result.stderr)
             environment["AKTEN_NODE_MODULES"] = str(Path(temporary) / "missing")
-            result = subprocess.run([node, str(script), "--check-runtime"], cwd=temporary,
+            result = subprocess.run([node, "--no-global-search-paths", str(script), "--check-runtime"], cwd=temporary,
                                     env=environment, capture_output=True, text=True, timeout=20)
             self.assertNotEqual(result.returncode, 0)
             self.assertIn("AKTEN_NODE_MODULES", result.stderr)
@@ -179,11 +185,16 @@ class PracticePackageTests(unittest.TestCase):
                 self.assertEqual({case["target_skill"] for case in profile["cases"]},
                                  {path.parent.name for path in paths})
                 for path in paths:
-                    front = yaml.safe_load(path.read_text().split("---", 2)[1])
+                    text = path.read_text()
+                    front = yaml.safe_load(text.split("---", 2)[1])
                     self.assertEqual(front["name"], path.parent.name)
                     self.assertEqual(set(front), {"name", "description"})
                     self.assertIn("zitierweise.md", path.read_text())
-                    self.assertRegex(path.read_text(), r"(?m)^# 1\. [^\n]+$")
+                    if path.parent.name == main:
+                        self.assertRegex(text, r"(?m)^# [^#\s][^\n]*$")
+                        self.assertRegex(text, r"(?m)^## 1\. Zweck und Anwendungsfall$")
+                    else:
+                        self.assertRegex(text, r"(?m)^# 1\. [^\n]+$")
 
     def test_legal_review_boundaries_remain_explicit(self):
         general = (ROOT / "anwaltschaft-generell/anwaltschaft-generell-werkstatt.md").read_text()

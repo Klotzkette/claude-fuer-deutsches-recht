@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import importlib.util
 import hashlib
+import json
 import sys
 import tempfile
 from pathlib import Path
@@ -55,6 +56,51 @@ def main() -> int:
                         "geändertes Dokument benötigt neue Prüfung")
             require(bool(V.export_meta_errors(source_text, root / "fremde-akte.pdf")),
                     "derselbe Marker in einer anderen Akte bleibt ein Befund")
+        for name, row in V.reviewed_passages().items():
+            source = V.REPO / name
+            require(hashlib.sha256(source.read_bytes()).hexdigest() == row["sha256"],
+                    f"Der geprüfte Fundort hat sich geändert: {name}")
+            text = V.export_text(source)
+            for check, phrases in row["checks"].items():
+                require(all(text.count(phrase) == 1 for phrase in phrases),
+                        f"Jeder geprüfte Wortlaut muss genau einmal vorkommen: {name}")
+                doubled = text + "\n" + phrases[0]
+                cleaned = V.without_reviewed_passages(source, doubled, check)
+                require(cleaned.count(phrases[0]) == 1 and not any(p in cleaned for p in phrases[1:]),
+                        "Nur die einzeln erfasste Fundstelle darf ausgeblendet werden")
+                require(V.without_reviewed_passages(source, text, "anderes") == text,
+                        "Fachlich belegter Wortlaut berührt andere Prüfungen nicht")
+        probe = next(iter(V.reviewed_passages()))
+        source = V.REPO / probe
+        check = next(iter(V.reviewed_passages()[probe]["checks"]))
+        clone = root / probe
+        clone.parent.mkdir(parents=True, exist_ok=True)
+        clone.write_bytes(source.read_bytes() + b"changed")
+        sample = V.export_text(source)
+        with patch.object(V, "REPO", root):
+            require(V.without_reviewed_passages(clone, sample, check) == sample,
+                    "Ein anderes Dokument am gleichen Pfad verlangt eine neue Belegprüfung")
+
+        short_sources = json.loads((V.REPO / "quality/testakten-einzelbelege.json").read_text())["documents"]
+        for name, row in short_sources.items():
+            source = V.REPO / name
+            require(V.reviewed_source_rule(source) == row,
+                    f"Der Umfangsnachweis passt nicht zu den Originalbytes: {name}")
+            require(len(V.export_text(source).strip()) >= row["min_chars"],
+                    f"Bestätigte Mindestlänge unterschritten: {name}")
+            if row["allow_without_umlaut"]:
+                require(not V.language_prose_errors(V.export_text(source), source),
+                        f"Englischer Rechnungsbeleg hat unerwartete Sprachfehler: {name}")
+        sample_name = "testakten/insolvenzreife-keramikfabrik-cottbus/03_Korrespondenz/CB-DEB-06.eml"
+        sample_source = V.REPO / sample_name
+        require(not V.eml_quality_errors(sample_source), "Die vollständige kurze Abnahmeverweigerung ist lesbar")
+        sample_clone = root / sample_name
+        sample_clone.parent.mkdir(parents=True, exist_ok=True)
+        sample_clone.write_bytes(sample_source.read_bytes() + b" ")
+        with patch.object(V, "REPO", root):
+            require(V.minimum_document_text(sample_clone, 200) == 200,
+                    "Veränderte Quellen erhalten die reguläre Mindestlänge")
+
         valid = root / "valid.eml"
         valid.write_text(
             "From: kanzlei@falkenried-recht.de\n"
