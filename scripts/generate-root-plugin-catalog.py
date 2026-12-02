@@ -102,9 +102,7 @@ def build_catalog(plugins: list[dict]) -> str:
     for label in labels:
         lines.extend(
             [
-                f'<a id="{label.lower()}"></a>',
-                "<details>",
-                f"<summary>{label}</summary>",
+                f"### {label}",
                 "",
                 "| Plugin | Beschreibung |",
                 "| --- | --- |",
@@ -114,7 +112,7 @@ def build_catalog(plugins: list[dict]) -> str:
             name = plugin["name"]
             description = catalog_description(plugin, REPO / source_rel(plugin), REPO)
             lines.append(f"| [`{name}`](./{source_rel(plugin)}) | {description} |")
-        lines.extend(["", "</details>", ""])
+        lines.append("")
     lines.append(END)
     return "\n".join(lines)
 
