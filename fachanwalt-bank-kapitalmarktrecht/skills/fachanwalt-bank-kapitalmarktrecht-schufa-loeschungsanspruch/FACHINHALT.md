@@ -5,201 +5,77 @@ description: "Für SCHUFA-Löschungsanspruch: ordnet Norm, Beweislast und Gegena
 
 # SCHUFA-Löschungsanspruch
 
-## Zweck
+Nimm die konkrete Datenzeile aus der Auskunft zur Hand. Wer hat welche Information an welchem Tag gemeldet, was speichert die Auskunftei heute und welche Entscheidung ist davon betroffen? Erstelle zunächst eine kurze Einschätzung zum Eintrag. Formuliere anschließend das passende Schreiben oder einen Klageentwurf mit den belegbaren Tatsachen. Eine Belegmatrix und zwei Muster für die erste Kontaktaufnahme bietet die [Prüfung der Einmeldung](../schufa-eintrag/FACHINHALT.md).
 
-Mandate von Verbrauchern mit unrechtmaessigen SCHUFA-Eintraegen. Auskunft, Widerspruch, Löschung, Schadensersatz.
+## Unterlagen lesen und den Eintrag bestimmen
 
-## 1) Eingangs-Abfrage
+Bitte um die Datenkopie nach Art. 15 DSGVO, Gläubigerschreiben, Zahlungs- und Zugangsnachweise. Erfasse pro Eintrag den meldenden Vertragspartner, die Vorgangsnummer, Betrag, Fälligkeit, Mahnungen und Hinweis mit jeweiligem Zugang, Bestreiten, Titel, Tag der Einmeldung, vollständigen Ausgleich und aktuelle Auskunft. Bei Registerdaten kommen Quelle, Rechtskraft und Ende der öffentlichen Zugänglichkeit hinzu. Halte fehlende Angaben ausdrücklich offen. Bei einer drohenden Kreditablehnung sichere die Entscheidung, die Entscheidungsfrist und die tatsächlich verwendete Auskunft.
 
-1. Welcher Eintrag? Negativeintrag (Mahnverfahren, Inkasso, fruchtloseVollstreckung) oder Score-Stelle?
-2. Forderung **unstreitig faellig** oder **bestritten**?
-3. Wer hat Eintrag gemeldet — Bank, Inkasso, Telekom?
-4. Wann eingetragen — bei Negativeintrag Restschuldbefreiung-relevant?
-5. SCHUFA-Auskunft bereits vorhanden?
-6. Konkrete Folgen (Kredit-Ablehnung, Mietkaution-Problem)?
+Die erste Kopie der verarbeiteten personenbezogenen Daten ist grundsätzlich kostenlos. Das Auskunftsrecht kennt keine starre Jahresgrenze. Bei weiteren Kopien derselben Daten sowie bei offenkundig unbegründeten oder exzessiven Anträgen gelten die jeweiligen Voraussetzungen der Art. 15 Abs. 3 und 12 Abs. 5 DSGVO. Frage je nach Fall nach Herkunft, Empfängern, Speicherdauer und Bedeutung eines verwendeten Scores. [DSGVO](https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu)
 
-## 2) Voraussetzungen Negativeintrag
+## Datenquelle und Rechtsgrund prüfen
 
-### Schutzgesetz-Vorgaben § 31 BDSG / Art. 6 DSGVO
+| Gegenstand | Prüfung am konkreten Eintrag |
+|---|---|
+| Zahlungsstörung aus einer Gläubigermeldung | Prüfe die Übermittlung durch den Gläubiger und die Speicherung durch die Auskunftei jeweils gesondert. Bei Art. 6 Abs. 1 Buchst. f DSGVO sind das konkrete Interesse, die Erforderlichkeit und die entgegenstehenden Interessen für den jeweiligen Zweck zu begründen. |
+| Forderung im Bonitätsscore | Bestimme das Datum der Verarbeitung. Seit dem 20. November 2026 gilt § 37a BDSG, zuvor galt § 31 BDSG a. F. § 37a Abs. 3 regelt die Berücksichtigung von Forderungen beim Auskunfteiscoring nach Abs. 1 Nr. 2. Die Übermittlung braucht eine eigene Rechtsgrundlage. Prüfe für die weitere Scoreverwendung auch Abs. 2, für Auskunft und Überprüfung Abs. 4 und 5. |
+| Bestrittene oder titulierte Forderung | Ordne die passende Alternative des § 37a Abs. 3 Nr. 1 bis 5 zu. Bei Nr. 4 müssen nach Fälligkeit mindestens zwei schriftliche Mahnungen zugegangen sein. Die erste muss mindestens vier Wochen zurückliegen. Der Hinweis auf die mögliche Berücksichtigung durch eine Auskunftei muss vorher und frühestens mit der ersten Mahnung erfolgt sein. Die Forderung darf nicht bestritten sein. Prüfe den Eingang jedes Schreibens. Der Versand eines einfachen Briefes und ausgebliebene Rückläufer reichen bei bestrittenem Zugang für sich allein nicht aus. Ein einschlägiger Titel ist nach Nr. 1 eigenständig zu prüfen. |
+| Maßgeblicher Score bei Kreditverweigerung | Ermittle, welches Gewicht der Dritte dem Score tatsächlich gab. Prüfe Art. 22 DSGVO, die einschlägige Ausnahme und die Schutzrechte. Eine Entscheidung, die auf § 37a gestützt wird, setzt auch die Anforderungen des Abs. 2 voraus. Frage nach den verwendeten Daten und Kriterien, ihrer Gewichtung, der Aussagekraft, den Werten und ihren Empfängern. Bei einer Entscheidung nach § 37a Abs. 5 kann die betroffene Person ihren Standpunkt darlegen, die Entscheidung anfechten und eine Entscheidung durch einen Menschen verlangen. |
 
-- **Unstreitig**: Forderung darf nicht im Streit stehen
-- **Faellig**: Mahn-Datum + 4 Wochen
-- **Zwei Mahnungen** mit 4-Wochen-Abstand
-- **Vorab-Hinweis** der Eintragung (mind. 4 Wochen vor)
+[§ 37a BDSG](https://www.gesetze-im-internet.de/bdsg_2018/__37a.html) · [BGBl. 2026 I Nr. 139](https://www.recht.bund.de/bgbl/1/2026/139/VO.html) · [OLG Köln, 21.10.2014, 15 U 107/14, Rn. 62, zum Zugang unter früherem Recht](https://nrwe.justiz.nrw.de/olgs/koeln/j2014/15_U_107_14_Urteil_20141021.html) · [EuGH, 07.12.2023, C-634/21, zur maßgeblichen Rolle des Scores](https://juris.curia.europa.eu/juris/document/document.jsf?docid=280426&doclang=DE)
 
-### Bei Insolvenz
+## Den möglichen Löschzeitpunkt bestimmen
 
-- Restschuldbefreiung -> Löschungs-Anspruch
-- EuGH, Urt. v. 7.12.2023, C-26/22 und C-64/22 — Speicherung der Restschuldbefreiung über die im Insolvenzbekanntmachungsportal vorgesehene 6-Monats-Frist hinaus unzulässig (Art. 17 Abs. 1 lit. c DSGVO). Quelle: curia.europa.eu
-- Folge: 3-Jahres-Frist der SCHUFA aufgehoben; Speicherung Restschuldbefreiung jetzt nur sechs Monate; nach diesem Zeitraum Löschungsanspruch (jedenfalls für nach diesem Urteil erteilte Auskünfte).
+**Ausgeglichene Forderungen aus Gläubigermeldungen.** Ziffer IV.1 Buchst. b der genehmigten Verhaltensregeln sieht grundsätzlich 36 Monate ab vollständigem Ausgleich vor. Die Speicherung endet nach 18 Monaten ab Ausgleich, wenn drei Voraussetzungen zusammen vorliegen. Die Forderung wurde innerhalb von 100 Tagen nach der Einmeldung beglichen, bis zum Ablauf der 18 Monate gingen keine weiteren Negativmeldungen ein und es liegen keine Informationen aus dem Schuldnerverzeichnis oder den Insolvenzbekanntmachungen vor. Prüfe die Belege für jede Voraussetzung. Ermittle besondere Umstände, durch die das Löschungsinteresse wesentlich überdurchschnittliches Gewicht erhält. Die Regeln geben der Einzelfallabwägung Orientierung. [Hessische Datenschutzaufsicht zu den Fristen](https://datenschutz.hessen.de/datenschutz/kreditwirtschaft-auskunfteien-und-inkasso/fragen-und-antworten-zu-auskunfteien/speicherung-von-bereits-ausgeglichenen-forderungen) · [BGH, 18.12.2025, I ZR 97/25, Rn. 49–52](https://curia.europa.eu/site/upload/docs/application/pdf/2026-03/i_zr__97-25.pdf)
 
-## 3) Klassische Fehler-Konstellationen
+*Fiktive Rechenprobe.* Bei Einmeldung am 3. Februar 2025 und vollständigem Ausgleich am 14. Februar 2025 ist die 100-Tage-Bedingung erfüllt. Der 18-Monats-Zeitpunkt ist der 14. August 2026, der 36-Monats-Zeitpunkt der 14. Februar 2028. Aus den beiden Datumsangaben allein lässt sich der maßgebliche Löschzeitpunkt noch nicht bestimmen.
 
-### Konstellation A: Forderung bestritten
+**Restschuldbefreiung aus dem öffentlichen Register.** Ermittle den Tag der Rechtskraft der Entscheidung. Ab ihm läuft die höchstens sechsmonatige öffentliche Speicherfrist. Eine private Auskunftei darf die übernommene Information zur Bonitätsauskunft höchstens so lange wie das öffentliche Register speichern. Nach dessen Löschung greift bei fortgesetzter Speicherung Art. 17 Abs. 1 Buchst. d DSGVO. Während der öffentlichen Verfügbarkeit prüfe einen begründeten Widerspruch nach Art. 21 Abs. 1 und eine Löschung nach Art. 17 Abs. 1 Buchst. c. Für eine eigenständig von einem Gläubiger gemeldete Zahlungsstörung ist die Herkunft gesondert aufzuklären. [§ 3 Abs. 1 und 2 InsBekV](https://www.gesetze-im-internet.de/insobekv/__3.html) · [EuGH, 07.12.2023, C-26/22 und C-64/22, Tenor 2–4](https://juris.curia.europa.eu/juris/document/document.jsf?docid=280428&doclang=DE)
 
-- Kunde hat Rechnung bestritten (z.B. Telekom-Streit)
-- Eintrag dennoch -> rechtswidrig
-- Löschungs-Anspruch + Schadensersatz
+## Außergerichtlich vorgehen und Fristen notieren
 
-### Konstellation B: Verfristet
+- Richte das Begehren an die Stelle, die den jeweiligen Vorgang verantwortet. Fordere bei falschen Daten Berichtigung nach Art. 16, bei einem belegten Löschungsgrund Löschung nach Art. 17. Wird die Richtigkeit bestritten, kommt während der Prüfung eine Einschränkung nach Art. 18 Abs. 1 Buchst. a in Betracht. Bei besonderer persönlicher Situation begründe einen Widerspruch nach Art. 21 Abs. 1. Prüfe die Empfängerbenachrichtigung und die Auskunft über Empfänger nach Art. 19.
+- Unterscheide die unverzügliche Löschung bei feststehendem Löschungsgrund von der Antwortfrist nach Art. 12 Abs. 3. Notiere den nachweisbaren Zugang des Antrags. Der Verantwortliche informiert grundsätzlich binnen eines Monats. Eine erforderliche Verlängerung um bis zu zwei weitere Monate wegen Komplexität oder Anzahl der Anträge muss er innerhalb des ersten Monats begründen und mitteilen.
+- Die Beschwerde nach Art. 77 bei einer Datenschutzaufsicht ist grundsätzlich unentgeltlich und hat keine eigene Monatsfrist. Möglich sind insbesondere die Aufsichten am gewöhnlichen Aufenthaltsort, Arbeitsplatz oder Ort des mutmaßlichen Verstoßes. Für die SCHUFA in Hessen ist der Hessische Beauftragte für Datenschutz und Informationsfreiheit zuständig. Den unmittelbaren Rechtsschutz gegen den Verantwortlichen kannst du daneben prüfen.
+- Gegen einen bindenden ablehnenden Bescheid ist der Verwaltungsrechtsweg nach Art. 78 Abs. 1 und § 20 BDSG eröffnet. Beklagte ist die Aufsichtsbehörde. Zuständig ist das Verwaltungsgericht an ihrem Sitz, ein Vorverfahren entfällt. Prüfe Bekanntgabe und Rechtsbehelfsbelehrung. Die Klagefrist beträgt bei ordnungsgemäßer Belehrung regelmäßig einen Monat. Art. 78 Abs. 2 erfasst auch die Nichtbefassung oder eine innerhalb von drei Monaten ausgebliebene Mitteilung über Stand oder Ergebnis der Beschwerde. [§ 20 BDSG](https://www.gesetze-im-internet.de/bdsg_2018/__20.html) · [§ 58 VwGO](https://www.gesetze-im-internet.de/vwgo/__58.html) · [§ 74 VwGO](https://www.gesetze-im-internet.de/vwgo/__74.html)
 
-- Eintrag nach 4 Jahren noch da (sollte nach 3 Jahren geloescht)
-- Löschungs-Anspruch
+## Muster für die Zivilklage gegen die Auskunftei
 
-### Konstellation C: Insolvenz-Bezug
+Die eckigen Klammern bezeichnen fiktive Platzhalter. Wähle die Anträge nach Dateninhaber, Anspruch und Beweislage. Für eine Klage gegen eine private Auskunftei kommen ihre Niederlassung und der gewöhnliche Aufenthaltsort der betroffenen Person in Betracht. Bestimme das sachlich zuständige Gericht anhand des begründeten Streitwerts und etwaiger Sonderzuständigkeiten. [§ 44 BDSG](https://www.gesetze-im-internet.de/bdsg_2018/__44.html) · [§ 23 GVG](https://www.gesetze-im-internet.de/gvg/__23.html) · [§ 71 GVG](https://www.gesetze-im-internet.de/gvg/__71.html)
 
-- Trotz Restschuldbefreiung Eintrag bleibt; Löschungsanspruch nach 6 Monaten gemäß EuGH C-26/22 und C-64/22 (7.12.2023)
-- Folge-Rechtsprechung BGH: Bei unberechtigter SCHUFA-Meldung kann immaterieller Schadensersatz nach Art. 82 Abs. 1 DSGVO bestehen — BGH, Urt. v. 28.1.2025, VI ZR 183/22 (500 EUR immaterieller Schadensersatz). Quelle: juris.bundesgerichtshof.de
+```text
+An das [zuständige Amtsgericht oder Landgericht, Ort]
 
-### Konstellation D: Score ohne nachvollziehbare Grundlage
+Klage des/der [Name, ladungsfähige Anschrift]
+gegen [Auskunftei, Firma, Vertretung, Anschrift]
 
-- EuGH, Urt. v. 7.12.2023, C-634/21 — Score-Berechnung der SCHUFA als automatisierte Entscheidung im Einzelfall i.S.v. Art. 22 Abs. 1 DSGVO, soweit Dritte sich maßgeblich auf den Score-Wert stützen. Quelle: curia.europa.eu
-- Folge: Recht auf Erklärung, manuelle Prüfung, sinnvolle Informationen über die Logik (Art. 15 Abs. 1 lit. h DSGVO).
+Es wird beantragt,
 
-## 4) Workflow Löschung
+1. die Beklagte zu verurteilen, den in ihrer Datenbank zur Person des Klägers
+   gespeicherten Eintrag „[konkreter Eintrag laut Anlage K1]“ des meldenden
+   Unternehmens [Firma] vom [Datum] zur Forderung [Vorgang, Betrag]
+   zu löschen.
 
-### Schritt 1 — Auskunft Art. 15 DSGVO
+2. [Nur bei belegtem Anspruch] die Beklagte zu verurteilen, an den Kläger
+   [konkret begründeter Betrag] Euro für den Schaden zu zahlen, der ihm
+   durch [konkreter Verarbeitungsvorgang] entstanden ist.
 
-- SCHUFA-Selbstauskunft kostenlos einmal jaehrlich
-- Online über meineschufa.de
-- Erhalt: alle gespeicherten Daten + Score
+Begründung
+Die Auskunft vom [Datum] weist folgenden Datensatz aus: [Wortlaut, K1].
+Der Einmelder teilte [Vorgang] am [Datum] mit. Am [Datum] trat [belegte
+Tatsache] ein. Beweis: [Zahlungsbeleg, Schriftwechsel oder Registerbeleg, K2].
+Mit Antrag vom [Datum], zugegangen am [Datum], verlangte der Kläger
+[Abhilfe]. Die Beklagte [Antwort vom Datum oder bisherige Reaktion, K3].
 
-### Schritt 2 — Widerspruch / Löschungsantrag
+Der Löschungsanspruch folgt im vorliegenden Fall aus Art. 17 Abs. 1
+Buchst. [konkreten Buchstaben wählen] DSGVO, weil [Tatsachen und Subsumtion].
+Für eine Fortspeicherung führt die Beklagte [Argument] an. Dem steht
+[konkreter Einwand mit Beweis] entgegen.
 
-- An SCHUFA: Antrag Art. 16 (Berichtigung), Art. 17 (Löschung), Art. 21 (Widerspruch)
-- An Datenübermittler (Bank, Inkasso, Telekom): Pruefantrag
-
-### Schritt 3 — Bei Ablehnung Beschwerde
-
-- BfDI / Landes-Datenschutzbehoerde
-- Beschwerde kostenlos, Frist 1 Monat
-
-### Schritt 4 — Klage
-
-- LG Sitz SCHUFA (Wiesbaden)
-- Klage auf Löschung + Schadensersatz Art. 82 DSGVO
-- Streitwert: bei reinem Löschungsanspruch 500-2.000 EUR; bei Schadensersatz aufschlagen
-
-## 5) Schadensersatz Art. 82 DSGVO
-
-Linie BGH und EuGH (Stand Mai 2026):
-
-- **BGH, Urt. v. 28.1.2025, VI ZR 183/22** — Art. 82 Abs. 1 DSGVO hat nur Ausgleichs-, keine Straffunktion. Bei unberechtigter SCHUFA-Meldung über streitige / nicht titulierte Forderung 500 EUR immaterieller Schadensersatz zugesprochen. Quelle: juris.bundesgerichtshof.de
-- **EuGH, Urt. v. 4.5.2023, C-300/21 (Österreichische Post)** — Voraussetzung jeder Schadensersatzforderung ist konkret nachgewiesener Schaden; bloßer Verstoss reicht nicht. Quelle: curia.europa.eu
-- **EuGH, Urt. v. 14.12.2023, C-340/21 (NAP)** — Immaterieller Schaden auch durch Sorge / Befürchtung möglich.
-
-- DSGVO-Schadensersatz auch bei nicht-materiellem Schaden möglich
-- Kontrollverlust über Daten allein reicht nach EuGH C-300/21 nicht; konkreter Schaden (auch Sorge/Aerger) ist darzulegen
-- Tendenz Höhe nach BGH VI ZR 183/22: 500 EUR pro Fall (kein Strafschadensersatz)
-
-### Praxis-Bewertung
-
-- Kredit-Ablehnung wegen falschem Eintrag: 1.000-2.500 EUR
-- Reine Score-Verschlechterung: 200-500 EUR
-- Wiederholte Falsch-Eintraege: 2.000-5.000 EUR
-
-## 6) Typische Honorar-Strategie
-
-- **Pauschal** je Eintrag (500-1.000 EUR + MwSt.)
-- **Erfolgs-Aufschlag** bei Schadensersatz (15-30 %)
-- **Rechtsschutz-Versicherung** typisch zuschussfähig (Bereich "Schadensersatz / Datenschutz")
-
-## 7) Prüfliste
-
-- [ ] SCHUFA-Auskunft vorhanden?
-- [ ] Datenübermittler identifiziert?
-- [ ] Forderung-Hintergrund (Vertrag, Mahnungen, Frist)?
-- [ ] Vorab-Hinweis durch Datenübermittler erfolgt?
-- [ ] Eintragungs-Datum vs. Geltungsdauer-Grenze?
-- [ ] Bei Insolvenz: Restschuldbefreiung-Datum?
-- [ ] Konkreter Schaden dokumentiert (Kreditablehnung, Mietkaution)?
-
-## 8) Anschluss
-
-- `fachanwalt-bank-kapitalmarktrecht-kreditkuendigung-490-bgb` — bei verbundener Kredit-Konstellation
-- `datenschutzrecht/skills/dsgvo-auskunft` — für formelle Anträge nach Art. 15 DSGVO
-- `forderungsmanagement-klagewerkstatt` — bei Inkasso-Streit-Hintergrund
-
-## 9) Aktuelle BGH-/EuGH-Linien (Stand Mai 2026)
-
-Verifizierte Aktenzeichen mit offener Quelle (Volltext vor Versand aufrufen):
-
-- **BGH, Urt. v. 28.1.2025, VI ZR 183/22** — Unberechtigte SCHUFA-Meldung bei streitiger Forderung; 500 EUR immaterieller Schadensersatz; Art. 82 DSGVO nur Ausgleichsfunktion. Quelle: juris.bundesgerichtshof.de
-- **BGH, Urt. v. 14.10.2025, VI ZR 431/24** — Übermittlung von Positivdaten (Stammdaten Mobilfunk) an SCHUFA kann durch Betrugspraevention gerechtfertigt sein (Art. 6 Abs. 1 lit. f DSGVO). Quelle: juris.bundesgerichtshof.de (Pressemitteilung Nr. 209/2025 vom 14.10.2025).
-- **EuGH, Urt. v. 7.12.2023, C-634/21 (SCHUFA / OQ)** — Score-Berechnung als automatisierte Entscheidung i.S.v. Art. 22 DSGVO, soweit Dritte sich maßgeblich darauf stützen. Quelle: curia.europa.eu
-- **EuGH, Urt. v. 7.12.2023, C-26/22 und C-64/22** — Speicherung der Restschuldbefreiung über sechs Monate hinaus unzulässig. Quelle: curia.europa.eu
-- **EuGH, Urt. v. 4.5.2023, C-300/21 (Österreichische Post)** — Schaden nach Art. 82 DSGVO nicht aus Verstoss allein.
-
-## Vertiefung: Rechtsprechung, Triage und Output-Template
-
-### Triage — Bevor losgelegt wird, klaere:
-
-1. Ist die Forderung unbestritten oder war sie jemals bestritten? → Bestrittene Forderung = rechtswidriger Eintrag.
-2. Wurden zwei qualifizierte Mahnungen mit 4-Wochen-Abstand und SCHUFA-Hinweis versandt? → Fehler = rechtswidrig.
-3. Liegt der Eintrag mehr als 3 Jahre zurueck? → Loeschungspflicht nach § 31 BDSG.
-4. Besteht Restschuldbefreiung? → Pflicht zur Loeschung (BGH 2024).
-5. Gibt es konkrete Schaeden (Kreditablehnung, erhoehter Zinssatz)? → Art. 82 DSGVO Schadensersatz pruefen.
-
-### Erweiterte Leitsaetze (Stand Mai 2026)
-
-Verifiziert mit offener Quelle:
-
-- BGH VI ZR 183/22 (28.1.2025) — SCHUFA / Art. 82 DSGVO: nur Ausgleichsfunktion, 500 EUR immaterieller Schadensersatz
-- BGH VI ZR 431/24 (14.10.2025) — Positivdaten an SCHUFA: Betrugspraevention als berechtigtes Interesse
-- EuGH C-634/21 (7.12.2023) — Score-Berechnung als automatisierte Entscheidung
-- EuGH C-26/22, C-64/22 (7.12.2023) — Restschuldbefreiungs-Speicherung max. 6 Monate
-- EuGH C-300/21 (4.5.2023) — konkret nachgewiesener Schaden nach Art. 82 DSGVO erforderlich
-
-### Normen-Kette SCHUFA-Loeschung
-- Art. 16, 17 DSGVO — Berichtigung und Loeschung
-- Art. 22 DSGVO — Automatisierte Einzelentscheidung (Score)
-- Art. 82 DSGVO — Schadensersatz bei DSGVO-Verstoss
-- § 31 BDSG — Scoring-Regelung (Auskunfteien)
-- Art. 77, 79 DSGVO — Beschwerde / Klage
-
-### Quellenregel
-
-Quellenregel: Keine Kommentar-, Handbuch- oder Aufsatzfundstellen aus Modellwissen; Literatur nur mit Nutzerquelle oder lizenziertem Live-Zugriff.
-### Output-Template Loeschungsklage
-**Adressat:** Landgericht [ORT] — Tonfall: sachlich-juristisch
-
+[Zu Antrag 2: Verstoß, tatsächlicher materieller oder immaterieller Schaden
+und Kausalzusammenhang; Beweismittel und Bemessung im Einzelfall.]
 ```
-An das Landgericht [ORT]
-[Anschrift]
 
-K L A G E
+Wird auch der Gläubiger in Anspruch genommen, bestimme dessen eigene Verarbeitung und formuliere die von ihm tatsächlich zu bewirkende Korrektur oder Mitteilung an die Auskunftei. Der Datenbestand der Auskunftei und die Buchhaltung des Gläubigers können unterschiedlichen Pflichten unterliegen. Für Art. 82 DSGVO können ein nachgewiesener Kontrollverlust oder eine belegte Kreditverzögerung relevant sein. Ein Geldbetrag erfordert eine fallbezogene Begründung. [BGH, I ZR 97/25, Rn. 55–58](https://curia.europa.eu/site/upload/docs/application/pdf/2026-03/i_zr__97-25.pdf)
 
-des/der [NAME MANDANT], [ADRESSE]
-- Klaeger/in -
-
-gegen
-
-SCHUFA Holding AG, Kormoranweg 5, 65201 Wiesbaden
-- Beklagte -
-
-und
-
-[GLAEUBIGER / INKASSO-UNTERNEHMEN], [ANSCHRIFT]
-- weitere Beklagte -
-
-wegen Loeschung und Schadensersatz (DSGVO)
-
-Wir beantragen:
-1. Die Beklagten werden verurteilt, den Negativeintrag zu
-   [NAME], [GEBURTSDATUM] vom [DATUM EINTRAG] betreffend
-   Forderung [BEZEICHNUNG] bei der SCHUFA zu loeschen.
-2. Die Beklagten werden verurteilt, an den Klaeger
-   EUR [BETRAG] immateriellen Schadensersatz gemass
-   Art. 82 DSGVO zu zahlen.
-
-Begruendung:
-[Fehler beim Eintrag: bestrittene Forderung /
-fehlende Mahnung / abgelaufene Frist]
-
-Beweismittel:
-- SCHUFA-Selbstauskunft (Anlage K1)
-- Bestreitungsschreiben Mandant (Anlage K2)
-- Kreditablehnungsschreiben (Anlage K3)
-
-[Rechtsanwalt/-anwaeltin]
-```
+Für einen versandfähigen Entwurf formuliere die Anträge, die Begründung und die Zuordnung der Beweise vollständig aus. Belege die örtliche Zuständigkeit nach Art. 79 Abs. 2 DSGVO und § 44 Abs. 1 BDSG mit der gewählten Niederlassung oder dem gewöhnlichen Aufenthaltsort. Übernimm einen Zahlungsantrag nur bei einem konkret dargelegten Schaden. BGH, Urteil vom 28. Januar 2025, VI ZR 183/22, Rn. 10–14, billigte den Ausgleich von 500 Euro im konkreten Fall einer vorübergehend angehaltenen Kreditvergabe. [Entscheidung im Volltext](https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE704402025&psml=bsjrsprod.psml)

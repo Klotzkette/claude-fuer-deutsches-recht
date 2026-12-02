@@ -1,0 +1,26 @@
+{
+  "fachanwalt-bank-kapitalmarktrecht/skills/fachanwalt-bank-kapitalmarktrecht-kreditkuendigung-490-bgb/FACHINHALT.md": {
+    "vorher": "635511dbabaa44dfb64e6fa1fbcaca7465815782e1911bfb01b820dffb8c1582",
+    "nachher": "649b19a27153da71bfb6f26fcdc08f95c7a0dc878dedbc0835deb8a20f42009a"
+  },
+  "fachanwalt-bank-kapitalmarktrecht/skills/fachanwalt-bank-kapitalmarktrecht-schufa-eintrag/FACHINHALT.md": {
+    "vorher": "00cc4b48051e8936ec47129066c02a8b1996a5496ba65acf62e37dfee3d09202",
+    "nachher": "ce6744f6b6497b225674add04050e0ce22a0d942fa1fe87780eacca34549fc3b"
+  },
+  "fachanwalt-bank-kapitalmarktrecht/skills/fachanwalt-bank-kapitalmarktrecht-schufa-loeschungsanspruch/FACHINHALT.md": {
+    "vorher": "39690e6e537d0139011227d56d9ec7217c28f3059167b5de66bfa92eaa9c3521",
+    "nachher": "f6bf182c0f6ecf9406c147a1300dc46beaed1179100e8e90bdf89da96f0af2b8"
+  },
+  "fachanwalt-bank-kapitalmarktrecht/skills/kreditkuendigung-490-bgb/FACHINHALT.md": {
+    "vorher": "5122e2b16196bb3427aa55430ddaece9f9875fe727764403e880586bd0a94386",
+    "nachher": "7d9551b8a17a6657b581ccc78e52f5fb35f3fd217a9bafb07cbb4ff3136ddd41"
+  },
+  "fachanwalt-bank-kapitalmarktrecht/skills/schufa-eintrag/FACHINHALT.md": {
+    "vorher": "3c61b9a4bc07d1e1eca4117bcfc45d0e4d10dbf563c7677296f9e69b58e1ad56",
+    "nachher": "0fd57a596b283fe312b10883b6f6be1494c736992362fb271b990e544a6fe9d5"
+  },
+  "fachanwalt-bank-kapitalmarktrecht/skills/schufa-loeschungsanspruch/FACHINHALT.md": {
+    "vorher": "723f3d6edd7cf2add59606e4daef7fd4171c3ea2d92225bfaa6b65840f8bd229",
+    "nachher": "45e7e86b6ce3c1991d3d65b7f022e9ae8e27d21b9580baab1795333526808d87"
+  }
+}

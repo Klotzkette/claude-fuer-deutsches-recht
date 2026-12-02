@@ -77,7 +77,7 @@ Hinweis: Für die spezifischen Anforderungen des § 490 BGB (außerordentliche K
 | 4 | Bei Konsument: 2 Raten + 10 % + Mahnung? | § 498 BGB | Kündigung unwirksam |
 | 5 | Stellungnahme-Frist gewährt? | Verhältnismäßigkeit | Kündigung ggf. unwirksam |
 | 6 | Sicherheiten-Verwertung: Fälligkeit + Mahnung? | § 252 BGB-Praxis | Vorzeitige Vollstreckung angreifbar |
-| 7 | SCHUFA-Meldung gerechtfertigt? | § 31 BDSG, § 4 DSGVO | Datenschutz-Verletzung |
+| 7 | Durfte die Bank die Zahlungsstörung melden? | Art. 6 Abs. 1 Buchst. f DSGVO. Fallgruppe und Abwägung gesondert prüfen. | Unzulässige Übermittlung trotz wirksamer Kündigung |
 
 ## Typische Kündigungsszenarien
 
@@ -167,7 +167,7 @@ des Kreditverhältnisses zu den bisherigen Konditionen.
 
 - **Bank**: muss bei § 498 BGB belegen, dass Verzugsschwelle + Mahnung + Frist eingehalten wurden.
 - **Kreditnehmer**: kann Gegenbeweis durch Liquiditätsplan, aktuelle BWA, Sachverständigengutachten erbringen.
-- **SCHUFA-Meldung**: Bank muss Berechtigung nach § 31 BDSG belegen; ggf. Anspruch auf Löschung.
+- **SCHUFA-Meldung nach Kündigung.** Die Bank muss Zweck, Erforderlichkeit und Interessenabwägung der Übermittlung nach Art. 6 Abs. 1 Buchst. f DSGVO belegen. Bei der Kündigungsfallgruppe sind Zahlungsrückstände, die eine fristlose Kündigung tragen, und die vorherige Unterrichtung über eine mögliche Berücksichtigung durch eine Auskunftei zu prüfen (§ 37a Abs. 3 Nr. 5 BDSG als Wertungsmaßstab). Die Kündigung allein belegt diese Voraussetzungen nicht. [SCHUFA-Eintrag prüfen](../schufa-eintrag/FACHINHALT.md)
 
 ## Fristen
 

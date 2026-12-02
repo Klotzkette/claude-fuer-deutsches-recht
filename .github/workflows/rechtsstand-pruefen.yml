@@ -13,6 +13,8 @@ on:
       - 'scripts/main_skill_revisions.py'
       - 'quality/fachkorrekturen-2026-11-23/**'
       - 'quality/fachkorrekturen-2026-11-24/**'
+      - 'quality/fachkorrekturen-2026-12-02/**'
+      - 'scripts/test-schufa-bankrecht.py'
       - 'scripts/test-fachkorrektur-gesellschaft-migration.py'
       - 'scripts/generator_cli.py'
       - 'scripts/test-generator-cli.py'
@@ -40,6 +42,8 @@ on:
       - 'scripts/main_skill_revisions.py'
       - 'quality/fachkorrekturen-2026-11-23/**'
       - 'quality/fachkorrekturen-2026-11-24/**'
+      - 'quality/fachkorrekturen-2026-12-02/**'
+      - 'scripts/test-schufa-bankrecht.py'
       - 'scripts/test-fachkorrektur-gesellschaft-migration.py'
       - 'scripts/generator_cli.py'
       - 'scripts/test-generator-cli.py'
@@ -75,6 +79,7 @@ jobs:
           python3 scripts/test-reviewed-law-corrections.py
           python3 scripts/test-fachkorrektur-aufbewahrung.py
           python3 scripts/test-fachkorrektur-gesellschaft-migration.py
+          python3 scripts/test-schufa-bankrecht.py
           python3 scripts/test-current-law-fachinhalte.py
           python3 scripts/test-main-skill-revisions.py
       - name: Generator-Hilfe ohne Dateiveränderung prüfen
