@@ -371,7 +371,9 @@ def previous_bytes(root, path, *, plugin=None):
 FACHKORREKTUREN = "quality/fachkorrekturen-2026-11-23"
 FACHRUNDE_NOVEMBER = "quality/fachkorrekturen-2026-11-24"
 FACHKORREKTUR_PFADE = dict.fromkeys(("gesellschaft-und-gruendung", "migrationsrecht"), FACHRUNDE_NOVEMBER)
+FACHKORREKTUR_PFADE["schufa"] = "quality/fachkorrekturen-2026-12-02"
 FACHKORREKTUR_REGISTER = {
+    "schufa": {"fachanwalt-bank-kapitalmarktrecht"},
     "sozialrecht-erstattung": {"fachanwalt-sozialrecht", "krankenkassenrecht-krankenversicherung",
                                "selbstvertreter-sozialgericht"},
     "aufbewahrung-und-gruender": {"datenschutzrecht", "gesellschaftsgruender", "influencer-recht",
@@ -382,6 +384,7 @@ FACHKORREKTUR_REGISTER = {
 }
 # Die Einzelregister binden Pfad und beide Hashes an genau diese Prüfung.
 FACHKORREKTUR_HASHES = {
+    "schufa": "1f0810eebe0f78a19e2d15f038c93e43eb3f2def09c69791b7eb885edca03dd1",
     "sozialrecht-erstattung": "b87b3e34cfd940cd967a88f2edd3df9569f85f8d09f89c68b6a52e657f6fb7f8",
     "aufbewahrung-und-gruender": "01478a5d5aecac24b999de7ab80a14baac5371910d1c26c8320c54510e4ba973",
     "gesellschaft-und-gruendung": "4598cced624c0b539a3bedc5a38c1fa7222666f2b35e7cb30eb894b33d6b6146",
