@@ -1,5 +1,9 @@
 # Fachanwalt Bank Kapitalmarktrecht
 
+## SCHUFA-Praxisfall
+
+Prüfe eine gemeldete Stromforderung anhand der Rechnung, der Mahnungen und der Auskunfteidaten. [Werkstattprompt](schufa-werkstatt.md) · [Testakte Mara Vogt](testakte/schufa-meldeakte/README.md)
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
