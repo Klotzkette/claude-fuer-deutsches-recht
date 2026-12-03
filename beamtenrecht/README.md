@@ -187,4 +187,4 @@ English: Complete list of all 9 skills in this plugin. Both links in each row do
 
 ## Remonstration gegen eine schulaufsichtliche Weisung
 
-Prüfe die angekündigte Entlassung eines Elftklässlers, dokumentiere den Dienstweg und entscheide nach der schriftlichen Bestätigung über die Ausführung. [Testakte Friedrichshain-Kreuzberg mit Grundakte, Fortsetzung und Variante](testakten/remonstration-schulamt-berlin/README.md)
+Prüfe die angekündigte Entlassung eines Elftklässlers, dokumentiere den Dienstweg und entscheide nach der schriftlichen Bestätigung über die Ausführung. [Testakte Friedrichshain-Kreuzberg mit Grundakte, Fortsetzung und Variante](testakten/schulverwaltung/remonstration-schulamt-berlin/README.md)
