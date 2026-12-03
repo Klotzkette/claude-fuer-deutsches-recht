@@ -184,3 +184,7 @@ English: Complete list of all 9 skills in this plugin. Both links in each row do
 | [`unterlagen-und-quellen-auswerten-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beamtenrecht/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) | Für Beamten-, Richterdienst-, Besoldungs- und Versorgungsrecht: Unterlagen und Quellen auswerten: Akte, Belege, Chronologie, Recherche und entscheidende Lücken für den konkreten Fachauftrag nachvollziehbar erschließen. Vollständige Facha... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beamtenrecht/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) |
 
 <!-- END SKILLS-OVERVIEW (auto-generated) -->
+
+## Remonstration gegen eine schulaufsichtliche Weisung
+
+Prüfe die angekündigte Entlassung eines Elftklässlers, dokumentiere den Dienstweg und entscheide nach der schriftlichen Bestätigung über die Ausführung. [Testakte Friedrichshain-Kreuzberg mit Grundakte, Fortsetzung und Variante](testakten/schulverwaltung/remonstration-schulamt-berlin/README.md)
