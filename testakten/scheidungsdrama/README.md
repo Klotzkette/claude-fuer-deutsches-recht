@@ -4,6 +4,29 @@
 E-Mail-Adressen mit der Endung `.example` gehören zu den fiktiven Beteiligten dieser Akte.
 
 
+## Hannas Unterlagen zur Mandatsübernahme
+
+Am 19. Januar 2026 bittet Rechtsanwältin Sabine Helmstedt um die in der Handakte erwähnten Belege. Am 23. Januar antwortet Hanna und stellt die Unterlagen im Mandantenportal bereit. Für die Bearbeitung können Sie zuerst die Anforderung lesen und anschließend jedes angeforderte Stück seinem Absender und Datum zuordnen.
+
+> Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
+>
+> This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
+
+[Grundakte, Banknachlieferung und Mandatsnachreichung als ZIP](Trueffelberch-Mandatsakte.zip) · [Anforderungsmail](Mandatsnachreichung/01-Mandatspost/2026-01-19_Helmstedt_an_Hanna.eml) · [Hannas Antwort](Mandatsnachreichung/01-Mandatspost/2026-01-23_Hanna_an_Helmstedt.eml)
+
+| Unterlagen | Ablage |
+| --- | --- |
+| Fragebogen, Hannas Notizen, Briefe und Gesprächsvermerk | [Jugendamt](Mandatsnachreichung/02-Jugendamt/) |
+| Beratung, Anmeldungen, Empfang und Schriftwechsel zu den Erklärungen der Eltern | [Standesamt](Mandatsnachreichung/03-Standesamt/) |
+| Gutachten Dreschler, Rechenanlage, Vertrag, Registerauskunft und Anlagen zur Vergütungsbescheinigung | [Architekturpartnerschaft](Mandatsnachreichung/04-Architekturpartnerschaft/) |
+| Grundstückskauf, Grundbuch, Darlehenskonto, Sicherheiten und Tilgungsplan | [Immobilie](Mandatsnachreichung/05-Immobilie/) |
+| Einkommensteuerbescheide, Bausparvertrag, Gemeinschaftskonten und Depot | [Steuern und Privatvermögen](Mandatsnachreichung/06-Steuern-und-Privatvermoegen/) |
+| Eheurkunde und die drei Geburtsurkunden | [Personenstand](Mandatsnachreichung/07-Personenstand/) |
+| Nachrichtenexport, Schreiben des Vaters, Anwaltspost und Nachricht der Schule | [Eltern und Schule](Mandatsnachreichung/08-Eltern-und-Schule/) |
+| Antrag, elektronischer Eingang und gerichtliche Mitteilung | [Familiengericht](Mandatsnachreichung/09-Familiengericht/) |
+
+Die Anlagen lassen sich mit den zugehörigen Anschreiben vergleichen. [Bürobrief vom 18. September](Grundakte/Partnerschaft_Bescheinigung.docx) · [Bankbrief vom 25. September](10_bankauskunft_immobilienfinanzierung.docx)
+
 <!-- BEGIN familienrecht-kursakte -->
 ## Diese Akte im Familienrechtskurs
 
