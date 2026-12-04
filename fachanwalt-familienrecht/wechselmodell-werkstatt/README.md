@@ -6,6 +6,8 @@ Die Eltern betreuen ihre Kinder im Wochenwechsel. Für drei Monate steht eine Un
 >
 > This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
 
+- [Vollständige Weber-Akte als ZIP](Weber-Testakte.zip)
+- [Entgeltimport für Excel](Weber-Entgeltimport.xlsx) · 48 Monatszeilen mit Seitenbeleg
 - [Gesamte Grundakte als PDF](Testakte-Weber-Wechselmodell.pdf)
 - [Mandatsmail und Unterlagenvermerk](Grundakte/01-Mandatsmail.docx)
 - [Einkommen, Kosten und Rechenkontrolle in Excel](Grundakte/02-Rechenakte.xlsx)
