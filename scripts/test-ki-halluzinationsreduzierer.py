@@ -31,7 +31,7 @@ SKILLS = {
     "aussagen-am-volltext-pruefen", "uebertragbarkeit-und-gegenargumente-pruefen",
     "normfassungen-und-zeitbezug-pruefen", "literatur-materialien-und-standards-pruefen",
     "pruefbericht-und-korrekturfassung-erstellen", "nachpruefung-und-qualitaetskontrolle",
-    "halluzinationspruefung-steuern",
+    "halluzinationspruefung-steuern", "einreichungsrisiko-ki-schriftsatz-bewerten",
 }
 
 
@@ -91,10 +91,10 @@ class HallucinationReducerTests(unittest.TestCase):
         portable = json.loads((PLUGIN / "plugin.json").read_text(encoding="utf-8"))
         self.assertEqual(portable["$schema"], "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json")
 
-    def test_eleven_skills_frontmatter_sections_and_formats(self):
+    def test_twelve_skills_frontmatter_sections_and_formats(self):
         paths = list((PLUGIN / "skills").glob("*/SKILL.md"))
         self.assertEqual({path.parent.name for path in paths}, SKILLS)
-        self.assertEqual(len(paths), 11)
+        self.assertEqual(len(paths), 12)
         for path in paths:
             with self.subTest(skill=path.parent.name):
                 content = path.read_text(encoding="utf-8")

@@ -1690,7 +1690,7 @@
     {
       "name": "ki-halluzinationsreduzierer",
       "source": "./ki-halluzinationsreduzierer",
-      "description": "Juristische Fundstellen am zugänglichen Originalvolltext prüfen: Existenz, Identität, Fundpunkt, Aussagekraft und Fallübertragbarkeit getrennt belegen. Zehn Fachskills und ein Hauptskill liefern Prüfbericht, offene Befunde und nachvollziehbare Korrekturfassung.",
+      "description": "Juristische Fundstellen am zugänglichen Originalvolltext prüfen: Existenz, Identität, Fundpunkt, Aussagekraft und Fallübertragbarkeit getrennt belegen. Elf Fachskills und ein Hauptskill liefern Prüfbericht, Korrekturfassung und Einreichungsampel.",
       "version": "445.36.9",
       "author": {
         "name": "Klotzkette",
