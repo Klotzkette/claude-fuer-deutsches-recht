@@ -2,7 +2,7 @@
 
 Eine Detailseite pro Plugin mit allen Skills, Beschreibungen und Einzel-Downloads. Stand: `v500.0.0`.
 
-Wähle ein Plugin, um unter den 3179 Skills den passenden Arbeitsablauf zu finden. Jede Detailseite enthält die Beschreibungen und direkten Markdown-Downloads dieses Plugins.
+Wähle ein Plugin, um unter den 3180 Skills den passenden Arbeitsablauf zu finden. Jede Detailseite enthält die Beschreibungen und direkten Markdown-Downloads dieses Plugins.
 
 Each plugin has a page with its skill descriptions and individual Markdown downloads. Select a plugin and choose `Download MD` to save a skill.
 
@@ -212,7 +212,7 @@ Alphabetisch sortiert: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F
 - [kanzlei-website-redaktion](./kanzlei-website-redaktion.md) (10 Skills)
 - [kartellrecht-marktabgrenzung-pruefung](./kartellrecht-marktabgrenzung-pruefung.md) (13 Skills)
 - [ki-governance](./ki-governance.md) (11 Skills)
-- [ki-halluzinationsreduzierer](./ki-halluzinationsreduzierer.md) (11 Skills)
+- [ki-halluzinationsreduzierer](./ki-halluzinationsreduzierer.md) (12 Skills)
 - [ki-native-kanzlei](./ki-native-kanzlei.md) (8 Skills)
 - [ki-richtlinie-kanzleien](./ki-richtlinie-kanzleien.md) (9 Skills)
 - [ki-verordnung-hochrisiko-pruefer](./ki-verordnung-hochrisiko-pruefer.md) (11 Skills)

@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ki-halluzinationsreduzierer",
   "version": "445.36.9",
-  "description": "Juristische Fundstellen am zugänglichen Originalvolltext prüfen: Existenz, Identität, Fundpunkt, Aussagekraft und Fallübertragbarkeit getrennt belegen. Zehn Fachskills und ein Hauptskill liefern Prüfbericht, offene Befunde und nachvollziehbare Korrekturfassung.",
+  "description": "Juristische Fundstellen am zugänglichen Originalvolltext prüfen: Existenz, Identität, Fundpunkt, Aussagekraft und Fallübertragbarkeit getrennt belegen. Elf Fachskills und ein Hauptskill liefern Prüfbericht, Korrekturfassung und Einreichungsampel.",
   "author": {
     "name": "Klotzkette",
     "email": "39582916+Klotzkette@users.noreply.github.com"
@@ -12,7 +12,7 @@
       "interface": {
         "displayName": "KI-Halluzinationsreduzierer",
         "shortDescription": "Juristische Quellen prüfen und falsche Sicherheit vermeiden",
-        "longDescription": "Juristische Fundstellen am zugänglichen Originalvolltext prüfen: Existenz, Identität, Fundpunkt, Aussagekraft und Fallübertragbarkeit getrennt belegen. Zehn Fachskills und ein Hauptskill liefern Prüfbericht, offene Befunde und nachvollziehbare Korrekturfassung.",
+        "longDescription": "Juristische Fundstellen am zugänglichen Originalvolltext prüfen: Existenz, Identität, Fundpunkt, Aussagekraft und Fallübertragbarkeit getrennt belegen. Elf Fachskills und ein Hauptskill liefern Prüfbericht, Korrekturfassung und Einreichungsampel.",
         "developerName": "Klotzkette",
         "category": "Productivity",
         "capabilities": [],
