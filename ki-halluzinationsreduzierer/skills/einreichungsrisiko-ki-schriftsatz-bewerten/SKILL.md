@@ -111,11 +111,11 @@ Die Ampel richtet sich nach Stufe und Fristlage:
 
 | Ampel | Voraussetzung |
 | --- | --- |
-| 🟢 Einreichbar | Stufe 0. Alle Fundstellen sind am Original bestätigt. |
-| 🟡 Einreichbar nach Korrektur | Stufe 1 oder 2, oder noch offene 🔒- und ❓-Befunde. Die Korrekturen sind konkret benannt und vor Fristablauf umsetzbar. |
-| 🔴 Nicht einreichen | Stufe 3 oder 4; oder ein frist- oder rechtsmittelbegründender Schriftsatz mit mindestens einem 🟥-Befund; oder ein Mandantenentwurf ohne erkennbare anwaltliche Überarbeitung. |
+| 🟢 Einreichbar | Stufe 0. Alle Fundstellen sind am Original bestätigt. Die Fristlage ist belegt, und die Frist ist noch nicht abgelaufen. |
+| 🟡 Einreichbar nach Korrektur | Stufe 1 oder 2, oder noch offene 🔒- und ❓-Befunde, oder eine ungeklärte Fristlage. Die Korrekturen und die Fristklärung sind konkret benannt und vor Fristablauf umsetzbar. |
+| 🔴 Nicht einreichen | Stufe 3 oder 4; oder ein frist- oder rechtsmittelbegründender Schriftsatz mit mindestens einem 🟥-Befund; oder ein Mandantenentwurf ohne erkennbare anwaltliche Überarbeitung; oder eine bereits abgelaufene Frist. |
 
-Ohne durchgeführte Verifikation ist die Ampel niemals grün.
+Ohne durchgeführte Verifikation ist die Ampel niemals grün. Ohne belegte Fristlage ist sie es ebenfalls nicht. Ist die Frist bereits abgelaufen, lautet die Ampel unabhängig vom Inhalt „Nicht einreichen“. Der Kurzbefund verweist dann auf die verfahrensrechtliche Entscheidung der verantwortlichen Person, etwa über eine Wiedereinsetzung, und behauptet keine Einreichbarkeit.
 
 ### 3.5 Bereits eingereichte Fassung
 
@@ -177,4 +177,4 @@ Der Skill ordnet den Entwurf Stufe 4 zu und gibt die Ampel rot aus. Er stützt d
 
 Ein in der Kanzlei mit KI-Unterstützung erstellter Berufungsschriftsatz greift das Urteil des Landgerichts Seite für Seite an. Er enthält aber eine nicht nachweisbare BGH-Entscheidung und eine falsche Randnummer.
 
-Der Skill ordnet ihn Stufe 1 zu und gibt die Ampel gelb aus. Nächster Anker ist der Kontrollhinweis des KG in 17 WF 144/25. Die Korrekturliste verlangt das Streichen der Entscheidung und das Berichtigen der Randnummer. Danach ist die Fassung erneut zu prüfen.
+Der Skill ordnet ihn Stufe 1 zu. Nächster Anker ist der Kontrollhinweis des KG in 17 WF 144/25. Weil es sich um einen rechtsmittelbegründenden Schriftsatz mit einem 🟥-Befund handelt, lautet die Ampel für diese Fassung dennoch rot. Die Korrekturliste verlangt das Streichen der Entscheidung und das Berichtigen der Randnummer. Erst die korrigierte Fassung wird in einem neuen Prüfdurchlauf bewertet; sind dann alle Fundstellen bestätigt und ist die Frist belegt und offen, kann sie grün ausgegeben werden.
