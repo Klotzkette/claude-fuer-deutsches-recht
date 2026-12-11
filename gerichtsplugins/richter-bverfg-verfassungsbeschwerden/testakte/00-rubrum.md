@@ -6,7 +6,7 @@ Bundesverfassungsgericht, Erster Senat, Drei-Richter-Kammer (Kammer fuer Verfass
 
 ## Verfahrensart
 
-Verfassungsbeschwerde einer natuerlichen Person nach Artikel 93 Absatz 1 Nummer 4a GG, Paragrafen 13 Nummer 8a, 90 ff. BVerfGG gegen Akte der oeffentlichen Gewalt (zwei fachgerichtliche Entscheidungen). Vor dem Bundesverfassungsgericht besteht kein Anwaltszwang; die Beschwerdefuehrerin ist gleichwohl anwaltlich vertreten (Paragraf 22 Absatz 1 BVerfGG).
+Verfassungsbeschwerde einer natuerlichen Person nach Artikel 94 Absatz 1 Nummer 4a GG, Paragrafen 13 Nummer 8a, 90 ff. BVerfGG gegen Akte der oeffentlichen Gewalt (zwei fachgerichtliche Entscheidungen). Für die Erhebung der Verfassungsbeschwerde besteht kein Anwaltszwang; die Beschwerdefuehrerin ist gleichwohl anwaltlich vertreten (Paragraf 22 Absatz 1 BVerfGG).
 
 ## Beteiligte
 
@@ -16,7 +16,7 @@ Angegriffene Hoheitsakte:
 - Urteil des Landgerichts Musterstadt vom 14.01.2026, Geschaeftsnummer 5 S 142/25 (Berufungsurteil).
 - Beschluss des Landgerichts Musterstadt vom 03.03.2026, Geschaeftsnummer 5 S 142/25 (Zurueckweisung der Anhoerungsruege nach Paragraf 321a ZPO).
 
-Aeusserungsberechtigte: die Landesregierung des betroffenen Landes (Paragraf 94 Absatz 4 BVerfGG); ferner besteht Gelegenheit zur Aeusserung fuer den Gegner des Ausgangsverfahrens, Konrad Welp, Ahornstrasse 19, 12347 Musterstadt (Paragraf 94 Absatz 3 BVerfGG).
+Dem Landesjustizministerium wurde die Beschwerde zur Stellungnahme übersandt. Konrad Welp, Ahornstraße 19, 12347 Musterstadt, erhält als durch das Berufungsurteil Begünstigter Gelegenheit zur Äußerung (§ 94 Abs. 3 BVerfGG).
 
 ## Verfahrensbevollmaechtigte
 
@@ -32,4 +32,4 @@ Zustaendig ist der Erste Senat des Bundesverfassungsgerichts (Geschaeftsverteilu
 
 ## Verfahrensstand bei Aktenuebernahme
 
-Die Verfassungsbeschwerde ist innerhalb der Monatsfrist nach Paragraf 93 Absatz 1 BVerfGG eingegangen und vollstaendig begruendet. Die Akten des Ausgangsverfahrens sind beigezogen. Die Vorpruefung in der Kammer ist eingeleitet; das Votum des wissenschaftlichen Mitarbeiters mit Entscheidungsvorschlag steht aus. Ueber eine Aeusserung der Landesregierung ist verfuegt.
+Für die Vorlage ist ein fristgerechter Eingang der begründeten Verfassungsbeschwerde vermerkt. Der Auszug aus der Verfahrensakte enthält keine elektronische Eingangsbestätigung mit Zeitstempel. Die Akten des Ausgangsverfahrens sind beigezogen. Die Vorpruefung in der Kammer ist eingeleitet; das Votum des wissenschaftlichen Mitarbeiters mit Entscheidungsvorschlag steht aus. Ueber eine Aeusserung der Landesregierung ist verfuegt.

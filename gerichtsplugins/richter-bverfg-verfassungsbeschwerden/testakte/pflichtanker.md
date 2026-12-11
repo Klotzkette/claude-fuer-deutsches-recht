@@ -18,7 +18,7 @@ Fachverfahrensrecht:
 
 ## Rechtsprechungsanker
 
-- BVerfG, Beschluss vom 25.10.2022 - 2 BvR 2202/19: Das Gericht muss Vorbringen der Beteiligten zur Kenntnis nehmen und in Erwaegung ziehen; das Aktenzeichen und der Kernsatz sind vor Verwendung an amtlicher Quelle zu verifizieren.
+- BVerfG, Beschluss vom 19.05.1992 – 1 BvR 986/91, BVerfGE 86, 133 (145 f.), Leitsatz 2. Übergeht das Gericht in seinen Gründen den wesentlichen Kern des Tatsachenvortrags zu einer zentralen Frage, kann dies auf fehlende Berücksichtigung schließen lassen. Maßgeblich sind der Rechtsstandpunkt des Gerichts und die Substantiierung des Vortrags. [Volltext bei DFR](https://www.servat.unibe.ch/dfr/bv086133.html)
 - Zum Massstab, wann das Schweigen der Gruende zu wesentlichem Vortrag auf dessen Nichtberuecksichtigung schliessen laesst, sowie zum Uebergehen eines erheblichen Beweisantritts ohne prozessrechtliche Stuetze: staendige Rechtsprechung des Bundesverfassungsgerichts zu Artikel 103 Absatz 1 GG; eine konkrete, einzeln belegte Entscheidung ist vor produktiver Verwendung zu ergaenzen und zu verifizieren.
 
 ## Live-Verifikationspflicht

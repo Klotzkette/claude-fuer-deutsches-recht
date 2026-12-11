@@ -13,7 +13,7 @@ Eingespielt aus Verfassungsbeschwerde, Stellungnahme der Landesregierung und Anl
 | Anhoerungsruege zurueckgewiesen am 03.03.2026 | Anlage Bf 4 | unstreitig | entfaellt | Rechtswegerschoepfung, perpetuierender Verstoss | Begruendetheitspruefung |
 | Berufungsurteil zugestellt am 16.01.2026 | Beschwerdeschrift | unstreitig | entfaellt | Fristlauf Paragraf 93 BVerfGG | Fristberechnung |
 | Zurueckweisungsbeschluss zugestellt am 05.03.2026 | Beschwerdeschrift | unstreitig | entfaellt | Beginn der Monatsfrist | Fristberechnung |
-| Verfassungsbeschwerde fristgerecht eingegangen | Beschwerdeschrift, Eingangsstempel | unstreitig | entfaellt | Zulaessigkeit Paragraf 93 Absatz 1 BVerfGG | keine |
+| Fristgerechter Eingang laut Rubrum | Rubrum, Zustelltag laut Beschwerdeschrift | als Fallprämisse vorgegeben | elektronische Eingangsbestätigung fehlt im Auszug | § 93 Abs. 1 BVerfGG | Fristende berechnen und für unabhängige Kontrolle Eingangsbeleg beiziehen |
 | Substantiierung der Gehoersruege | Anlagen Bf 1 und Bf 2 im Abgleich | Landesregierung | Aktenbeiziehung | Zulaessigkeit Paragrafen 92, 23 BVerfGG | Hinweis der Kammer, Pruefung Abgleich |
 | Annahme zur Grundrechtsdurchsetzung angezeigt | rechtliche Wuerdigung | streitig | entfaellt | Annahme Paragraf 93a Absatz 2 Buchstabe b BVerfGG | nach Begruendetheitspruefung |
 | Beruhenszusammenhang des Verstosses | rechtliche Wuerdigung | Landesregierung | Aktenbeiziehung | Begruendetheit, Paragraf 95 BVerfGG | nach Beiziehung der Fachakte |

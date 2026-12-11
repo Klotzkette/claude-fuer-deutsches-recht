@@ -1,6 +1,6 @@
 ---
 name: 99-finale-entscheidung-volltext
-description: "Für Finale Entscheidung als Volltext (Beschluss oder Urteil BVerfG): ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt."
+description: "Formuliert aus geprüftem Aktenstand eine vollständige BVerfG-Entscheidung mit Rubrum, Tenor, tragenden Gründen und Nebenentscheidungen."
 ---
 
 # 1 Verfassungsgerichtliche Entscheidung ausformulieren
@@ -37,7 +37,7 @@ Kosten, Auslagen, Bindungswirkung und sonstige Nebenentscheidungen nur aufnehmen
 
 ## 1.5 Quellen und Ausgabe
 
-Tragende Normen und Entscheidungen amtlich prüfen und mit überprüfbaren Fundstellen belegen; `references/zitierweise.md` kann optional ergänzen. Zusätzliche Quellenstatus- und Bearbeitungsvermerke gehören nicht in den Entscheidungstext.
+Tragende Normen und Entscheidungen amtlich prüfen und mit überprüfbaren Fundstellen belegen; [Zitierweise](../../references/zitierweise.md) kann optional ergänzen. Zusätzliche Quellenstatus- und Bearbeitungsvermerke gehören nicht in den Entscheidungstext.
 
 Schreibe vollständige Sätze, echte Umlaute, ausgeschriebenen Paragraf und dezimale Überschriften. Formatierte Dokumente verwenden möglichst Times New Roman 11 pt. Der Nutzerdateiname geht vor; ohne Vorgabe kann `ergebnis.md` verwendet werden.
 

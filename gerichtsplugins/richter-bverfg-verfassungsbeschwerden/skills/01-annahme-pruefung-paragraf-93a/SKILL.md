@@ -1,6 +1,6 @@
 ---
 name: 01-annahme-pruefung-paragraf-93a
-description: "Für 01 Annahme Prüfung Paragraf 93A: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Tatbestands- oder Anspruchsmatrix."
+description: "Prüft nach erster Zulässigkeitskontrolle die beiden Annahmegründe nach Paragraf 93a Absatz 2 BVerfGG und liefert ein begründetes Annahmevotum."
 ---
 
 # 1 Annahme einer Verfassungsbeschwerde prüfen
@@ -27,19 +27,13 @@ Nach Eingang die betroffene Fristberechnung oder Argumentation aktualisieren und
 
 ## 1.4 Entscheidungsbefugnis und Eilfragen
 
-Prüfe Kammer- und Senatsbefugnisse nach Paragrafen 93b bis 93d BVerfGG sowie die einschlägige Zuständigkeitsverteilung. Für eine stattgebende Kammerentscheidung insbesondere die Voraussetzungen des Paragrafen 93c BVerfGG erläutern; bloße Plausibilität reicht nicht.
+Prüfe Kammer- und Senatsbefugnisse nach Paragrafen 93b bis 93d BVerfGG sowie die einschlägige Zuständigkeitsverteilung. Für die Kammerstattgabe nach Paragraf 93c Absatz 1 Satz 1 müssen die Durchsetzung der geschützten Rechte nach Paragraf 93a Absatz 2 Buchstabe b angezeigt, die maßgebliche Verfassungsfrage bereits durch das Bundesverfassungsgericht entschieden und die Beschwerde offensichtlich begründet sein.
 
 Bei einem Eilantrag nach Paragraf 32 BVerfGG drohendes Ereignis und irreversible Folgen gesondert prüfen. Soweit eine Folgenabwägung geboten ist, beide hypothetischen Verläufe gegenüberstellen. Dringlichkeit nicht mit Hauptsachenerfolg gleichsetzen.
 
 ## 1.5 Quellen und Ausgabe
 
-Tragende Normen und Entscheidungen amtlich verifizieren; optional ergänzt `references/zitierweise.md` die Zitierweise. Bestehende Suchanker nur bei sachlichem Bezug und nach Volltextprüfung mit Randnummer verwenden:
-
-- BVerfG, Urteil vom 15. Januar 1958, 1 BvR 400/51, BVerfGE 7, 198: Lüth, Bedeutung der Grundrechte für das Fachrecht.
-- BVerfG, Urteil vom 11. Juni 1958, 1 BvR 596/56, BVerfGE 7, 377: Apothekenurteil, Berufsfreiheit.
-- BVerfG, Beschluss vom 24. Februar 1971, 1 BvR 435/68, BVerfGE 30, 173: Mephisto, Kunstfreiheit und Persönlichkeitsschutz.
-- BVerfG, Urteil vom 15. Dezember 1983, 1 BvR 209/83 und weitere, BVerfGE 65, 1: Volkszählung, informationelle Selbstbestimmung.
-- BVerfG, Urteil vom 5. Juni 1973, 1 BvR 536/72, BVerfGE 35, 202: Lebach, Berichterstattung und Resozialisierung.
+Tragende Normen und Entscheidungen amtlich verifizieren; optional ergänzt [Zitierweise](../../references/zitierweise.md) die Zitierweise. [BVerfG, Beschl. v. 23.09.2025 - Az. 2 BvR 625/25, Rn. 18–20](https://www.bverfg.de/e/rk20250923_2bvr062525) zeigt, wie fehlende Erfolgsaussicht und die beiden Annahmegründe zusammenhängen. Die Darlegungsdefizite des konkreten Strafverfahrens sind nicht auf andere Akten zu übertragen.
 
 Liefere ein vollständig ausformuliertes Votum mit Annahmebegründung, zuständigem Entscheidungsgremium und Vorschlag. Ein äußerer Nichtannahmebeschluss muss nicht die gesamte interne Prüfung wiedergeben; Paragraf 93d Absatz 1 BVerfGG beachten. Keine automatische Anschlussverfügung bei jedem Vermerk verlangen.
 

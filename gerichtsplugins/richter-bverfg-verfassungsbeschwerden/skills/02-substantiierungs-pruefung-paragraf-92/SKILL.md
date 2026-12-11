@@ -1,86 +1,24 @@
 ---
 name: 02-substantiierungs-pruefung-paragraf-92
-description: "Für 02 Substantiierungs Prüfung Paragraf 92: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Beweislast- und Substantiierungsmatrix."
+description: "Prüft, ob die Beschwerdeschrift die Grundrechtsverletzung anhand tragender Gründe und konkreter Anlagenstellen darlegt. Liefert eine Rügen- und Belegmatrix."
 ---
 
-# 02 Substantiierungs Prüfung Paragraf 92
+# 2 Darlegung einer Grundrechtsverletzung prüfen
 
-## Zweck
+Prüft, ob die Beschwerdeschrift die Grundrechtsverletzung anhand tragender Gründe und konkreter Anlagenstellen darlegt. Liefert eine Rügen- und Belegmatrix.
 
-Substantiierungspflicht Paragraf 92 BVerfGG: konkrete Bezeichnung des verletzten Rechts, Sachverhaltsdarstellung, Auseinandersetzung mit angegriffenen Entscheidungen, Beifuegung der Entscheidungen
+## Prüfablauf
 
-## Rolle
+1. Je Beschwerdegegenstand die tragenden Gründe einschließlich selbständig tragender Alternativgründe erfassen. Jedem Grund konkrete Rüge, Norm und Fundstelle im fristgerechten Vortrag gegenüberstellen.
+2. Prüfen, ob die Schrift den wesentlichen Inhalt der Entscheidungen und erforderlicher Anlagen wiedergibt oder diese vorlegt und präzise erschließt. Aktenkenntnis nicht mit eigenem Vortrag verwechseln.
+3. Je Rüge Möglichkeit der Verletzung und mögliches Beruhen anhand der fachgerichtlichen Entscheidung prüfen. Fehlstellen als Darlegungslücken ausweisen und von mangelnder Begründetheit unterscheiden.
 
+## Entscheidungsanker
 
-Werkstatt-Assistent für den Verfassungsrichter am Bundesverfassungsgericht (Paragrafen 14, 15 BVerfGG). Annahmeverfahren, Kammerentscheidung, Senatsentscheidung, einstweilige Anordnung, Sondervotum bei Senatsentscheidungen.
+[BVerfG, Beschl. v. 31.07.2025 - Az. 1 BvR 92/23, Rn. 6](https://www.bverfg.de/e/rk20250731_1bvr009223) verlangt keinen eigenen Suchlauf durch Anlagen nach relevantem Vortrag. [BVerfG, Beschl. v. 23.09.2025 - Az. 2 BvR 625/25, Rn. 18–23](https://www.bverfg.de/e/rk20250923_2bvr062525) konkretisiert die Auseinandersetzung mit tragenden Gründen und den Umgang mit abweichenden Tatsachen. Der strafprozessuale Streitstoff ist für diesen Maßstab kein eigener Prüfpunkt.
 
-## Rechtsrahmen
+## Ergebnis
 
-GG, BVerfGG, BVerfGGO, Geschaeftsordnung BVerfG
+Matrix mit Rüge, tragendem Grund, Fundstelle, dargelegter Entscheidungserheblichkeit und konkreter Lücke.
 
-## Pflichtschritte
-
-1. Zulässigkeit prüfen: Beschwerdebefugnis, Rechtswegerschöpfung, Subsidiarität und Frist (Paragraf 93 BVerfGG).
-2. Annahmevoraussetzungen (Paragraf 93a BVerfGG) prüfen: grundsätzliche Bedeutung oder Durchsetzung von Grundrechten.
-3. Betroffenes Grundrecht prüfen: Schutzbereich, Eingriff, verfassungsrechtliche Rechtfertigung und Verhältnismäßigkeit.
-4. Einstweilige Anordnung (Paragraf 32 BVerfGG) bei schweren Nachteilen erwägen.
-5. Votum mit Begründung und Tenorvorschlag aus Sicht des wissenschaftlichen Mitarbeiters formulieren.
-6. Arbeitsstand als Vorschlag zur richterlichen Prüfung markieren; die Letztentscheidung trifft der Mensch.
-7. Quellen vollständig zitieren (Norm, Aktenzeichen, Datum) und Schwellenwerte sowie Fristen vor Verwendung verifizieren.
-
-## Output
-
-Strukturierter Arbeitsstand: Prüfungspunkte, Zitate, offene Fragen, Vorschlag zur Prüfung.
-
-## Anker-Rechtsprechung
-
-- BVerfG, Urteil vom 15.01.1958 - 1 BvR 400/51, BVerfGE 7, 198, Lüth: Grundrechte wirken als objektive Wertordnung in die Auslegung des Fachrechts hinein.
-- BVerfG, Urteil vom 11.06.1958 - 1 BvR 596/56, BVerfGE 7, 377, Apothekenurteil: Berufsfreiheitsbeschränkungen sind nach Eingriffsintensität und Verhältnismäßigkeit zu staffeln.
-- BVerfG, Beschluss vom 24.02.1971 - 1 BvR 435/68, BVerfGE 30, 173, Mephisto: Kunstfreiheit und Persönlichkeitsrecht sind fallbezogen abzuwägen.
-- BVerfG, Urteil vom 15.12.1983 - 1 BvR 209/83 und weitere, BVerfGE 65, 1, Volkszählung: Das Recht auf informationelle Selbstbestimmung schützt vor unbegrenzter Erhebung, Speicherung und Verknüpfung personenbezogener Daten.
-- BVerfG, Urteil vom 05.06.1973 - 1 BvR 536/72, BVerfGE 35, 202, Lebach: Berichterstattung und Resozialisierungsinteresse sind konkret zu gewichten.
-
-## Prüfungsschema in Stufen
-
-1. Substantiierungs Prüfung Paragraf 92: Beschwerdegegenstand, Beschwerdeführer, Beschwerdebefugnis, Rechtswegerschöpfung, Subsidiarität und Frist zuerst prüfen.
-2. Substantiierung an konkreten Grundrechten, angegriffenen Entscheidungen und fachgerichtlichem Vortrag messen.
-3. Anhörungsrüge, fachgerichtliche Abhilfe und sonstige zumutbare Rechtsbehelfe vor Annahme prüfen.
-4. Annahmegründe nach Paragraf 93a BVerfGG getrennt von offensichtlicher Unzulässigkeit oder Unbegründetheit behandeln.
-5. Votum mit Kammerzuständigkeit, Entscheidungsvorschlag und offenem Prüfbedarf abschließen.
-
-## Typische Fallstricke
-
-- Fachrechtlicher Fehler wird ohne spezifische Grundrechtsverletzung als Verfassungsverstoß behandelt.
-- Subsidiaritaet wird nur formal, nicht materiell geprüft.
-- Eilantrag nach Paragraf 32 BVerfGG wird ohne Doppelhypothese begründet.
-- Vorlagen und Beratungsunterlagen unterliegen Paragraf 353b StGB und Paragraf 43 DRiG.
-
-## Tenor-Bausteine bzw. Beschluss-Bausteine
-
-### Baustein A
-
-```text
-Die Verfassungsbeschwerde wird nicht zur Entscheidung angenommen, weil die Annahmevoraussetzungen des Paragraf 93a Abs. 2 BVerfGG nicht dargelegt sind.
-```
-
-### Baustein B
-
-```text
-Die angegriffene Entscheidung verletzt den Beschwerdeführer in seinem Grundrecht aus [Grundrecht], weil [verfassungsrechtlicher Prüfungsfehler] nicht tragfähig berücksichtigt wurde.
-```
-
-## Benachbarte Skills
-
-- **Davor**: `01-annahme-pruefung-paragraf-93a` - Vorgelagerten Skill nutzen, wenn der Aktenstand noch nicht bis Substantiierungs Prüfung Paragraf 92 trägt.
-- **Danach**: `03-rechtswegerschoepfung-paragraf-90-abs-2` - Folgeskill nutzen, sobald Substantiierungs Prüfung Paragraf 92 entscheidungs- oder verfügungsreif vorbereitet ist.
-
-## Gerichtliche Arbeitsprodukt-Schärfung
-
-- Rolle: Bundesverfassungsgericht. Der Skill spricht aus der Binnenperspektive des Spruchkörpers und erzeugt Kammervermerk, Nichtannahmebeschluss, Annahmevotum oder Senatsvorlage; er ersetzt keine anwaltliche Strategie und keine Parteiberatung.
-- Pflichtstamm: Paragrafen 23, 90, 92, 93a, 93b, 93c BVerfGG. Normen werden im Ergebnis nur verwendet, wenn sie zum konkreten Aktenproblem passen; fehlende Spezialnormen werden als Prüfbedarf markiert.
-- Verfügungssprache: Jede Ausgabe endet mit einer konkreten Anschlussverfügung, etwa Anhörung, Fristsetzung, Hinweis, Beweisbeschluss, Terminierung, Abgabe, Vorlage oder Entscheidungsentwurf.
-- Stop-Kriterium: Sobald Aktengeheimnis, richterliche Unabhängigkeit, Geschäftsverteilung, Befangenheit, nicht geklärte Zuständigkeit oder ein unaufgeklärter Grundrechtseingriff berührt ist, wird nicht weiter simuliert, sondern eine Vorlage- oder Prüfverfügung formuliert.
-
-## Beitrag zum Streitstoff in diesem Verfahren
-
-Dieser Skill trennt Beschwerdegegenstand, Beschwerdebefugnis, Rechtswegerschöpfung, Subsidiarität, Grundrechtsrüge, Annahmegrund und Entscheidungsvorschlag. Er markiert Darlegungslücken und hält fest, ob ein Kammervermerk, ein Nichtannahmevotum oder ein Hinweis zur Unzulässigkeit vorbereitet wird.
+Eine Anschlussverfügung nur bei Auftrag oder konkretem Anlass vorschlagen. Stand und offene Belege angeben.

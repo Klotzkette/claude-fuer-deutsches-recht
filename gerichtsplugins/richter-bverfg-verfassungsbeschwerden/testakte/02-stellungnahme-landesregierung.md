@@ -4,7 +4,7 @@ Justizministerium des Landes, Verfassungsprozessuale Angelegenheiten, Aktenzeich
 
 An das Bundesverfassungsgericht, Erster Senat, 3. Kammer, zum Verfahren 1 BvR 2317/26
 
-Auf die Gelegenheit zur Aeusserung nach Paragraf 94 Absatz 4 BVerfGG nimmt die Landesregierung wie folgt Stellung. Sie regt an, die Verfassungsbeschwerde nicht zur Entscheidung anzunehmen, hilfsweise sie als unbegruendet zurueckzuweisen.
+Auf die Übersendung der Verfassungsbeschwerde nimmt das Justizministerium für die Landesregierung wie folgt Stellung. Sie regt an, die Verfassungsbeschwerde nicht zur Entscheidung anzunehmen, hilfsweise sie als unbegruendet zurueckzuweisen.
 
 ## Zur Zulaessigkeit
 

@@ -2,7 +2,7 @@
 
 Eine Detailseite pro Plugin mit allen Skills, Beschreibungen und Einzel-Downloads. Stand: `v500.0.0`.
 
-Wähle ein Plugin, um unter den 3180 Skills den passenden Arbeitsablauf zu finden. Jede Detailseite enthält die Beschreibungen und direkten Markdown-Downloads dieses Plugins.
+Wähle ein Plugin, um unter den 3181 Skills den passenden Arbeitsablauf zu finden. Jede Detailseite enthält die Beschreibungen und direkten Markdown-Downloads dieses Plugins.
 
 Each plugin has a page with its skill descriptions and individual Markdown downloads. Select a plugin and choose `Download MD` to save a skill.
 
@@ -293,7 +293,7 @@ Alphabetisch sortiert: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F
 - [richter-amtsgericht-straf](./richter-amtsgericht-straf.md) (14 Skills)
 - [richter-amtsgericht-zivil](./richter-amtsgericht-zivil.md) (14 Skills)
 - [richter-arbeitsgericht](./richter-arbeitsgericht.md) (14 Skills)
-- [richter-bverfg-verfassungsbeschwerden](./richter-bverfg-verfassungsbeschwerden.md) (13 Skills)
+- [richter-bverfg-verfassungsbeschwerden](./richter-bverfg-verfassungsbeschwerden.md) (14 Skills)
 - [richter-familiengericht](./richter-familiengericht.md) (14 Skills)
 - [richter-finanzgericht](./richter-finanzgericht.md) (14 Skills)
 - [richter-landgericht-strafkammer](./richter-landgericht-strafkammer.md) (14 Skills)
