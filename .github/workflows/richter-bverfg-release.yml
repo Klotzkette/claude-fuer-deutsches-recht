@@ -1,0 +1,72 @@
+name: BVerfG-Plugin und Testakte Sauer
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/richter-bverfg-release.yml'
+      - 'scripts/build-bverfg-release.py'
+      - 'gerichtsplugins/richter-bverfg-verfassungsbeschwerden/**'
+      - 'docs/releases/richter-bverfg-*.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bverfg-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  paket:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Installierbares Plugin bauen und mit Akten-PDF prüfen
+        run: python3 scripts/build-bverfg-release.py "$RUNNER_TEMP/bverfg"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bverfg-paket
+          path: ${{ runner.temp }}/bverfg/
+          if-no-files-found: error
+          retention-days: 7
+
+  veroeffentlichen:
+    needs: paket
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: |
+            gerichtsplugins/richter-bverfg-verfassungsbeschwerden/.claude-plugin
+            docs/releases
+            scripts
+      - uses: actions/download-artifact@v4
+        with:
+          name: bverfg-paket
+          path: ${{ runner.temp }}/bverfg
+      - name: Entwurf hochladen, Downloads prüfen und freigeben
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=$(jq -er .version gerichtsplugins/richter-bverfg-verfassungsbeschwerden/.claude-plugin/plugin.json)
+          tag="richter-bverfg-v$version"
+          notes="docs/releases/$tag.md"
+          test -s "$notes"
+          if gh release view "$tag" --json isDraft,targetCommitish > "$RUNNER_TEMP/release.json"; then
+            test "$(jq -r .targetCommitish "$RUNNER_TEMP/release.json")" = "$GITHUB_SHA"
+            if jq -e '.isDraft == false' "$RUNNER_TEMP/release.json" >/dev/null; then
+              python3 scripts/verify-betreuungsrecht-release.py "$tag" "$RUNNER_TEMP/bverfg"
+              exit 0
+            fi
+          else
+            if git ls-remote --exit-code origin "refs/tags/$tag"; then exit 1; else test "$?" = 2; fi
+            gh release create "$tag" --draft --target "$GITHUB_SHA" --latest=false \
+              --title "BVerfG · Verfassungsbeschwerden und Annahmeprüfung $version" --notes-file "$notes"
+          fi
+          gh release upload "$tag" "$RUNNER_TEMP"/bverfg/* --clobber
+          python3 scripts/verify-betreuungsrecht-release.py "$tag" "$RUNNER_TEMP/bverfg"
+          gh release edit "$tag" --draft=false --latest=false
