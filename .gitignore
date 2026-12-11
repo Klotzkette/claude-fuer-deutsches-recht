@@ -13,3 +13,5 @@ __pycache__/
 venv/
 
 testakten/**/*.zip
+
+!testakten/scheidungsdrama/Trueffelberch-Mandatsakte.zip
