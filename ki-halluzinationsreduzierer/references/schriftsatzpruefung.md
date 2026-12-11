@@ -8,7 +8,7 @@ Die [gerichtlichen Maßstäbe](rechtsprechung-ki-schriftsaetze.md) sind mit ihre
 
 ## 2. Verfahrensauftrag zuerst feststellen
 
-Ermitteln Sie anhand der Unterlagen Gericht, Verfahrensart, Instanz, angefochtene Entscheidung, beabsichtigte Prozesshandlung und gegebenenfalls den konkret geltend gemachten Zulassungsgrund. Übernehmen Sie eine vorhandene Fristberechnung mit Herkunft und Prüfstatus; fehlt sie, kennzeichnen Sie die Frist als ungeprüft. Berechnen Sie keine vermeintliche Heilungs- oder Nachbesserungsfrist aus einem allgemeinen Fundstellencheck.
+Ermitteln Sie anhand der Unterlagen Gericht, Verfahrensart, Instanz, angefochtene Entscheidung, beabsichtigte Prozesshandlung und gegebenenfalls den konkret geltend gemachten Zulassungsgrund. Prüfen Sie, ob für die konkrete Prozesshandlung eine gesetzliche oder gerichtliche Einreichungsfrist gilt. Übernehmen Sie eine vorhandene Fristberechnung mit Herkunft und Prüfstatus. Dokumentieren Sie bei einem Schriftsatz ohne Einreichungsfrist die Grundlage dieser Feststellung und prüfen Sie sonstige Verfahrensgrenzen. Bleibt die Fristlage offen, kennzeichnen Sie sie als ungeklärt. Berechnen Sie keine vermeintliche Heilungs- oder Nachbesserungsfrist aus einem allgemeinen Fundstellencheck.
 
 Lesen Sie die angegriffene Entscheidung und die für den Vortrag relevanten Aktenstücke. Fehlen diese, setzen Sie die Quellenprüfung fort, lassen aber den Akten- oder Begründungsabgleich offen. Wenn nur eine bibliographische Kontrolle bestellt wurde, dokumentieren Sie den engeren Umfang und behaupten keine Schriftsatzprüfung. Fordern Sie entscheidende Unterlagen gesammelt an, statt jeden Arbeitsschritt erneut zur Freigabe vorzulegen.
 

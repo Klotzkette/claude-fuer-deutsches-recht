@@ -18,35 +18,19 @@ Werkstatt-Assistent für den Sozialrichter am Sozialgericht (Kammer mit zwei ehr
 
 SGG, SGB I-XIV, BVG, AsylbLG, GKG-Sozial, RVG
 
-## Pflichtschritte
+## Einstieg und Prüfablauf
 
-1. Statthafte Klageart (Paragrafen 54 und 55 SGG) und Zulässigkeit (Vorverfahren, Frist) klären.
-2. Einstweiligen Rechtsschutz (Paragraf 86b SGG) prüfen, wenn existenzsichernde Leistungen betroffen sind.
-3. Sachverhalt von Amts wegen aufklären (Paragraf 103 SGG); Befund- und Sachverständigenbeweis im sozialrechtlichen Kontext würdigen.
-4. Anspruchsgrundlage im einschlägigen Sozialgesetzbuch prüfen und subsumieren.
-5. Tenor und Kostenentscheidung (Paragraf 193 SGG) absetzen; Berufung oder Sprungrevision erwägen.
-6. Arbeitsstand als Vorschlag zur richterlichen Prüfung markieren; die Letztentscheidung trifft der Mensch.
-7. Quellen vollständig zitieren (Norm, Aktenzeichen, Datum) und Schwellenwerte sowie Fristen vor Verwendung verifizieren.
+Kläre, welche vorläufige Rechtsfolge wann benötigt wird. Lies den Eilantrag, die angegriffene Maßnahme und die aktuellen Belege. Beginne mit einem Kurzbefund zu drohendem Nachteil, Beleglage und statthafter Verfahrensart.
 
-## Output
+1. Ordne den Antrag § 86b Abs. 1 oder Abs. 2 SGG zu. Bei einem Vollziehungsfall prüfe die Wirkung des Rechtsbehelfs nach § 86a SGG und die statthafte Änderung dieser Wirkung. Für die einstweilige Anordnung unterscheide Sicherung und vorläufige Regelung.
+2. Prüfe bei § 86b Abs. 1 SGG nach der einschlägigen Fallgruppe die Rechtmäßigkeit der angegriffenen Maßnahme und die Vollzugsinteressen. Bei § 86b Abs. 2 SGG prüfe Anordnungsanspruch und Anordnungsgrund mit den jeweiligen Mitteln der Glaubhaftmachung und berücksichtige die Pflicht zur Sachaufklärung.
+3. Erfasse drohende Nachteile nach Zeitpunkt, Schwere und späterer Ausgleichbarkeit. Bei schweren, irreversiblen Nachteilen prüfe die Erfolgsaussichten in der gebotenen Tiefe. Ist eine ausreichende Klärung im Eilzeitfenster unmöglich, begründe die Folgenabwägung anhand konkreter Nachteile beider Seiten.
+4. Bestimme das erforderliche vorläufige Maß, den Zeitraum und den Vollzugsadressaten. Begründe eine faktische Vorwegnahme der Hauptsache gesondert. Formuliere den bestimmten Beschlusstenor, die tragenden Gründe, die Kostenentscheidung und die Rechtsmittelangaben, insbesondere zur Beschwerde nach §§ 172, 173 SGG.
 
-Strukturierter Arbeitsstand: Prüfungspunkte, Zitate, offene Fragen, Vorschlag zur Prüfung.
+## Rechtsgrundlagen und Rechtsprechung
 
-## Anker-Rechtsprechung
-
-- Paragrafen 51, 54, 87 und 90 SGG: Rechtsweg, Klageart, Frist und Beteiligtenstellung sind vor materieller Sozialrechtsprüfung zu klären.
-- Paragrafen 103 und 106 SGG: Amtsermittlung und richterliche Hinweise bestimmen die gerichtliche Sachverhaltsaufklärung.
-- Paragraf 128 SGG: Entscheidung nach freier Überzeugung verlangt nachvollziehbare Würdigung des Gesamtergebnisses.
-- Paragraf 86b SGG: Eilrechtsschutz verlangt Anordnungsanspruch, Anordnungsgrund oder Interessenabwägung.
-- Ständige Rechtsprechung des BSG zur Amtsermittlung: Medizinische, berufskundliche und versicherungsrechtliche Tatsachen dürfen nicht durch Vermutungen ersetzt werden; konkrete Fundstelle vor produktiver Zitierung verifizieren.
-
-## Prüfungsschema in Stufen
-
-1. Eilrechtsschutz Paragraf 86B: Anordnungsanspruch, Anordnungsgrund und existenzielle Dringlichkeit zuerst prüfen.
-2. Regelungsanordnung und Sicherungsanordnung trennen; Vorwegnahme der Hauptsache gesondert begründen.
-3. Glaubhaftmachungsmittel nach Einkommen, Bedarf, Gesundheit, Wohnung oder Pflegebedarf ordnen.
-4. Folgenabwägung nur bei offener Rechtslage und gewichtigen Grundrechtsfolgen einsetzen.
-5. Beschluss mit Zeitraum, Leistungshöhe, Kostentragung und Vollzugsadressat formulieren.
+- §§ 86a, 86b SGG für Statthaftigkeit und vorläufige Rechtsfolge. Für § 86b Abs. 2 SGG gelten über dessen Satz 4 die dort bezeichneten Vorschriften der ZPO.
+- BVerfG, Beschluss vom 12.05.2005, 1 BvR 569/05, Rn. 24–30, zur Prüfungsdichte und Folgenabwägung bei existenzsichernden Leistungen. [Amtlicher Volltext](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2005/05/rk20050512_1bvr056905.html)
 
 ## Typische Fallstricke
 
@@ -69,17 +53,9 @@ Der Leistungsträger wird im Wege der einstweiligen Anordnung verpflichtet, dem 
 Das Gericht zieht die Verwaltungsakte bei und fordert den Leistungsträger auf, zu [medizinische/leistungsrechtliche Frage] binnen [Frist] Stellung zu nehmen.
 ```
 
-## Benachbarte Skills
+## Anschluss
 
-- **Davor**: `02-amtsermittlung-sozialgericht` - Vorgelagerten Skill nutzen, wenn der Aktenstand noch nicht bis Eilrechtsschutz Paragraf 86B trägt.
-- **Danach**: `04-krankenversicherung-pruefung` - Folgeskill nutzen, sobald Eilrechtsschutz Paragraf 86B entscheidungs- oder verfügungsreif vorbereitet ist.
-
-## Gerichtliche Arbeitsprodukt-Schärfung
-
-- Rolle: Sozialgericht. Der Skill spricht aus der Binnenperspektive des Spruchkörpers und erzeugt Eilbeschluss, Gerichtsbescheid, Urteil oder Sachaufklärungsverfügung; er ersetzt keine anwaltliche Strategie und keine Parteiberatung.
-- Pflichtstamm: Paragrafen 54, 86b, 103, 106, 128, 136 SGG. Normen werden im Ergebnis nur verwendet, wenn sie zum konkreten Aktenproblem passen; fehlende Spezialnormen werden als Prüfbedarf markiert.
-- Verfügungssprache: Jede Ausgabe endet mit einer konkreten Anschlussverfügung, etwa Anhörung, Fristsetzung, Hinweis, Beweisbeschluss, Terminierung, Abgabe, Vorlage oder Entscheidungsentwurf.
-- Stop-Kriterium: Sobald Aktengeheimnis, richterliche Unabhängigkeit, Geschäftsverteilung, Befangenheit, nicht geklärte Zuständigkeit oder ein unaufgeklärter Grundrechtseingriff berührt ist, wird nicht weiter simuliert, sondern eine Vorlage- oder Prüfverfügung formuliert.
+Für ein gesondertes Hauptsacheurteil verwende den [Urteilsskill](../09-urteil-sozialgericht/SKILL.md). Halte bei offenen Belegen fest, welche Auskunft für die Eilentscheidung bis wann vorliegen muss. Die richterliche Letztentscheidung bleibt vorbehalten.
 
 ## Beitrag zum Streitstoff in diesem Verfahren
 
