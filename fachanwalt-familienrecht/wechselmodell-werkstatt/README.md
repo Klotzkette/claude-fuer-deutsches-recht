@@ -10,7 +10,7 @@ Die Eltern betreuen ihre Kinder im Wochenwechsel. Für drei Monate steht eine Un
 - [Entgeltimport für Excel](Weber-Entgeltimport.xlsx) · 48 Monatszeilen mit Seitenbeleg
 - [Gesamte Grundakte als PDF](Testakte-Weber-Wechselmodell.pdf)
 - [Mandatsmail und Unterlagenvermerk](Grundakte/01-Mandatsmail.docx)
-- [Einkommen, Kosten und Rechenkontrolle in Excel](Grundakte/02-Rechenakte.xlsx)
+- [Einkommen, Kosten und Beleglücken in Excel](Grundakte/02-Rechenakte.xlsx)
 
 - [Entgeltabrechnungen Jonas Weber · Dezember 2024 bis November 2026](Grundakte/Entgeltabrechnungen-Jonas-Weber.pdf)
 - [Entgeltabrechnungen Nora Weber · Dezember 2024 bis November 2026](Grundakte/Entgeltabrechnungen-Nora-Weber.pdf)
@@ -41,7 +41,7 @@ Für die zweite Runde die Nachlieferung erst nach der ersten Berechnung und Verh
 
 ## Rechenkontrolle für die Vorführung
 
-Das Excel-Blatt „Isolierte Rechenprobe“ verwendet eigene Kontrollwerte. Bei 800 € Bedarf und 260 € Kindergeld bleiben 670 € Barbedarf. Eine Quote von 2:1 ergibt vor Rundung 446,666… € und 223,333… €. Der betreuungsbezogene Kindergeldausgleich von 65 € läuft von Nora an Jonas. Für einen verbleibenden Zahlbetrag sind zusätzlich die anerkannten Leistungen beider Eltern auszuwerten.
+Die separate Rechenkontrolle verwendet eigene Kontrollwerte. [Rechenkontrolle in Excel](Weber-Rechenkontrolle.xlsx) Bei 800 € Bedarf und 260 € Kindergeld bleiben 670 € Barbedarf. Eine Quote von 2:1 ergibt vor Rundung 446,666… € und 223,333… €. Der betreuungsbezogene Kindergeldausgleich von 65 € läuft von Nora an Jonas. Für einen verbleibenden Zahlbetrag sind zusätzlich die anerkannten Leistungen beider Eltern auszuwerten.
 
 In der Grundakte wechselt Lina im Oktober in die Altersstufe 12–17. Emils Essensanteil ist gesondert vom Betreuungsaufwand zu prüfen. Für Wohnkosten und Fahrtkosten sind Varianten möglich. Der endgültige Zahlungssaldo hängt auch von den gewöhnlichen Sachleistungen je Haushalt ab.
 
