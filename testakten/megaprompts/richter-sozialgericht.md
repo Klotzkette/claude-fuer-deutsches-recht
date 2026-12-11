@@ -20,7 +20,7 @@ Diese Vollprüfung enthält alle 14 Skills des Plugins `richter-sozialgericht`.
 8. **08-schwerbehinderung-und-grad** — Für 08 Schwerbehinderung und Grad: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächs…
 9. **v392-praxisraster-richter-sozialgericht** — Für Praxisraster Sozialgericht: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem…
 10. **07-buergergeld-und-sgb-ii** — Für 07 Bürgergeld und SGB Ii: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem S…
-11. **09-urteil-sozialgericht** — Für 09 Urteil Sozialgericht: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Sc…
+11. **09-urteil-sozialgericht** — Entwirft ein sozialgerichtliches Urteil in der Hauptsache. Prüft Streitgegenstand, Entscheidungsreife und Beweiswürdigun…
 12. **04-krankenversicherung-pruefung** — Für 04 Krankenversicherung Prüfung: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Tatbestands- oder Anspruchsmatr…
 13. **05-rentenversicherung-pruefung** — Für 05 Rentenversicherung Prüfung: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Tatbestands- oder Anspruchsmatri…
 14. **06-unfallversicherung-pruefung** — Für 06 Unfallversicherung Prüfung: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Tatbestands- oder Anspruchsmatri…
@@ -522,35 +522,19 @@ Werkstatt-Assistent für den Sozialrichter am Sozialgericht (Kammer mit zwei ehr
 
 SGG, SGB I-XIV, BVG, AsylbLG, GKG-Sozial, RVG
 
-## Pflichtschritte
+## Einstieg und Prüfablauf
 
-1. Statthafte Klageart (Paragrafen 54 und 55 SGG) und Zulässigkeit (Vorverfahren, Frist) klären.
-2. Einstweiligen Rechtsschutz (Paragraf 86b SGG) prüfen, wenn existenzsichernde Leistungen betroffen sind.
-3. Sachverhalt von Amts wegen aufklären (Paragraf 103 SGG); Befund- und Sachverständigenbeweis im sozialrechtlichen Kontext würdigen.
-4. Anspruchsgrundlage im einschlägigen Sozialgesetzbuch prüfen und subsumieren.
-5. Tenor und Kostenentscheidung (Paragraf 193 SGG) absetzen; Berufung oder Sprungrevision erwägen.
-6. Arbeitsstand als Vorschlag zur richterlichen Prüfung markieren; die Letztentscheidung trifft der Mensch.
-7. Quellen vollständig zitieren (Norm, Aktenzeichen, Datum) und Schwellenwerte sowie Fristen vor Verwendung verifizieren.
+Kläre, welche vorläufige Rechtsfolge wann benötigt wird. Lies den Eilantrag, die angegriffene Maßnahme und die aktuellen Belege. Beginne mit einem Kurzbefund zu drohendem Nachteil, Beleglage und statthafter Verfahrensart.
 
-## Output
+1. Ordne den Antrag § 86b Abs. 1 oder Abs. 2 SGG zu. Bei einem Vollziehungsfall prüfe die Wirkung des Rechtsbehelfs nach § 86a SGG und die statthafte Änderung dieser Wirkung. Für die einstweilige Anordnung unterscheide Sicherung und vorläufige Regelung.
+2. Prüfe bei § 86b Abs. 1 SGG nach der einschlägigen Fallgruppe die Rechtmäßigkeit der angegriffenen Maßnahme und die Vollzugsinteressen. Bei § 86b Abs. 2 SGG prüfe Anordnungsanspruch und Anordnungsgrund mit den jeweiligen Mitteln der Glaubhaftmachung und berücksichtige die Pflicht zur Sachaufklärung.
+3. Erfasse drohende Nachteile nach Zeitpunkt, Schwere und späterer Ausgleichbarkeit. Bei schweren, irreversiblen Nachteilen prüfe die Erfolgsaussichten in der gebotenen Tiefe. Ist eine ausreichende Klärung im Eilzeitfenster unmöglich, begründe die Folgenabwägung anhand konkreter Nachteile beider Seiten.
+4. Bestimme das erforderliche vorläufige Maß, den Zeitraum und den Vollzugsadressaten. Begründe eine faktische Vorwegnahme der Hauptsache gesondert. Formuliere den bestimmten Beschlusstenor, die tragenden Gründe, die Kostenentscheidung und die Rechtsmittelangaben, insbesondere zur Beschwerde nach §§ 172, 173 SGG.
 
-Strukturierter Arbeitsstand: Prüfungspunkte, Zitate, offene Fragen, Vorschlag zur Prüfung.
+## Rechtsgrundlagen und Rechtsprechung
 
-## Anker-Rechtsprechung
-
-- Paragrafen 51, 54, 87 und 90 SGG: Rechtsweg, Klageart, Frist und Beteiligtenstellung sind vor materieller Sozialrechtsprüfung zu klären.
-- Paragrafen 103 und 106 SGG: Amtsermittlung und richterliche Hinweise bestimmen die gerichtliche Sachverhaltsaufklärung.
-- Paragraf 128 SGG: Entscheidung nach freier Überzeugung verlangt nachvollziehbare Würdigung des Gesamtergebnisses.
-- Paragraf 86b SGG: Eilrechtsschutz verlangt Anordnungsanspruch, Anordnungsgrund oder Interessenabwägung.
-- Ständige Rechtsprechung des BSG zur Amtsermittlung: Medizinische, berufskundliche und versicherungsrechtliche Tatsachen dürfen nicht durch Vermutungen ersetzt werden; konkrete Fundstelle vor produktiver Zitierung verifizieren.
-
-## Prüfungsschema in Stufen
-
-1. Eilrechtsschutz Paragraf 86B: Anordnungsanspruch, Anordnungsgrund und existenzielle Dringlichkeit zuerst prüfen.
-2. Regelungsanordnung und Sicherungsanordnung trennen; Vorwegnahme der Hauptsache gesondert begründen.
-3. Glaubhaftmachungsmittel nach Einkommen, Bedarf, Gesundheit, Wohnung oder Pflegebedarf ordnen.
-4. Folgenabwägung nur bei offener Rechtslage und gewichtigen Grundrechtsfolgen einsetzen.
-5. Beschluss mit Zeitraum, Leistungshöhe, Kostentragung und Vollzugsadressat formulieren.
+- §§ 86a, 86b SGG für Statthaftigkeit und vorläufige Rechtsfolge. Für § 86b Abs. 2 SGG gelten über dessen Satz 4 die dort bezeichneten Vorschriften der ZPO.
+- BVerfG, Beschluss vom 12.05.2005, 1 BvR 569/05, Rn. 24–30, zur Prüfungsdichte und Folgenabwägung bei existenzsichernden Leistungen. [Amtlicher Volltext](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2005/05/rk20050512_1bvr056905.html)
 
 ## Typische Fallstricke
 
@@ -573,17 +557,9 @@ Der Leistungsträger wird im Wege der einstweiligen Anordnung verpflichtet, dem 
 Das Gericht zieht die Verwaltungsakte bei und fordert den Leistungsträger auf, zu [medizinische/leistungsrechtliche Frage] binnen [Frist] Stellung zu nehmen.
 ```
 
-## Benachbarte Skills
+## Anschluss
 
-- **Davor**: `02-amtsermittlung-sozialgericht` - Vorgelagerten Skill nutzen, wenn der Aktenstand noch nicht bis Eilrechtsschutz Paragraf 86B trägt.
-- **Danach**: `04-krankenversicherung-pruefung` - Folgeskill nutzen, sobald Eilrechtsschutz Paragraf 86B entscheidungs- oder verfügungsreif vorbereitet ist.
-
-## Gerichtliche Arbeitsprodukt-Schärfung
-
-- Rolle: Sozialgericht. Der Skill spricht aus der Binnenperspektive des Spruchkörpers und erzeugt Eilbeschluss, Gerichtsbescheid, Urteil oder Sachaufklärungsverfügung; er ersetzt keine anwaltliche Strategie und keine Parteiberatung.
-- Pflichtstamm: Paragrafen 54, 86b, 103, 106, 128, 136 SGG. Normen werden im Ergebnis nur verwendet, wenn sie zum konkreten Aktenproblem passen; fehlende Spezialnormen werden als Prüfbedarf markiert.
-- Verfügungssprache: Jede Ausgabe endet mit einer konkreten Anschlussverfügung, etwa Anhörung, Fristsetzung, Hinweis, Beweisbeschluss, Terminierung, Abgabe, Vorlage oder Entscheidungsentwurf.
-- Stop-Kriterium: Sobald Aktengeheimnis, richterliche Unabhängigkeit, Geschäftsverteilung, Befangenheit, nicht geklärte Zuständigkeit oder ein unaufgeklärter Grundrechtseingriff berührt ist, wird nicht weiter simuliert, sondern eine Vorlage- oder Prüfverfügung formuliert.
+Für ein gesondertes Hauptsacheurteil verwende den [Urteilsskill](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/gerichtsplugins/richter-sozialgericht/skills/09-urteil-sozialgericht/SKILL.md). Halte bei offenen Belegen fest, welche Auskunft für die Eilentscheidung bis wann vorliegen muss. Die richterliche Letztentscheidung bleibt vorbehalten.
 
 ## Beitrag zum Streitstoff in diesem Verfahren
 
@@ -799,7 +775,7 @@ Dieser Skill ordnet den sozialgerichtlichen Streitstoff nach Bescheid, Widerspru
 
 ## Skill: `09-urteil-sozialgericht`
 
-_Für 09 Urteil Sozialgericht: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt._
+_Entwirft ein sozialgerichtliches Urteil in der Hauptsache. Prüft Streitgegenstand, Entscheidungsreife und Beweiswürdigung und formuliert Tenor, Tatbestand, Entscheidungsgründe, Kosten und Rechtsmittelbelehrung._
 
 # 09 Urteil Sozialgericht
 
@@ -816,19 +792,16 @@ Werkstatt-Assistent für den Sozialrichter am Sozialgericht (Kammer mit zwei ehr
 
 SGG, SGB I-XIV, BVG, AsylbLG, GKG-Sozial, RVG
 
-## Pflichtschritte
+## Einstieg und Prüfablauf
 
-1. Statthafte Klageart (Paragrafen 54 und 55 SGG) und Zulässigkeit (Vorverfahren, Frist) klären.
-2. Einstweiligen Rechtsschutz (Paragraf 86b SGG) prüfen, wenn existenzsichernde Leistungen betroffen sind.
-3. Sachverhalt von Amts wegen aufklären (Paragraf 103 SGG); Befund- und Sachverständigenbeweis im sozialrechtlichen Kontext würdigen.
-4. Anspruchsgrundlage im einschlägigen Sozialgesetzbuch prüfen und subsumieren.
-5. Tenor und Kostenentscheidung (Paragraf 193 SGG) absetzen; Berufung oder Sprungrevision erwägen.
-6. Arbeitsstand als Vorschlag zur richterlichen Prüfung markieren; die Letztentscheidung trifft der Mensch.
-7. Quellen vollständig zitieren (Norm, Aktenzeichen, Datum) und Schwellenwerte sowie Fristen vor Verwendung verifizieren.
+Kläre den Antrag, den Verfahrensstand und die gewünschte Entscheidungsform. Lies angegriffene Bescheide, Widerspruchsbescheid, Anträge und die entscheidenden Belege. Beginne mit einem Kurzbefund zu Streitgegenstand, Entscheidungsreife und noch offenen Beweisfragen. Bei einem gesonderten Eilantrag verwende den [Eilrechtsschutz-Skill](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/gerichtsplugins/richter-sozialgericht/skills/03-eilrechtsschutz-paragraf-86b/SKILL.md).
 
-## Output
-
-Strukturierter Arbeitsstand: Prüfungspunkte, Zitate, offene Fragen, Vorschlag zur Prüfung.
+1. Bestimme das Klagebegehren nach § 123 SGG. Ordne Bescheid, Widerspruchsbescheid und gegebenenfalls Änderungsbescheide nach §§ 95, 96 SGG zu. Halte den Streitzeitraum sowie Haupt- und Hilfsanträge fest.
+2. Prüfe Rechtsweg, Zuständigkeit, Beteiligte, statthafte Klageart nach §§ 54, 55 SGG, Vorverfahren nach § 78 SGG und Klagefrist nach § 87 SGG, jeweils nach der konkreten Verfahrenslage. Bei Unzulässigkeit erstelle einen entsprechenden Urteilsentwurf. Hilfserwägungen zur Sache müssen als solche erkennbar bleiben.
+3. Kläre die Entscheidungsform und die Voraussetzungen der Entscheidung, insbesondere mündliche Verhandlung oder Einverständnis nach § 124 Abs. 2 SGG. Prüfe gerichtliche Hinweise, rechtliches Gehör und vollständige Tatsachengrundlage. Bei fehlender Entscheidungsreife benenne den konkreten Aufklärungsschritt nach §§ 103, 106 SGG mit Beweisthema und Beweismittel.
+4. Subsumiere nach der für den Streitzeitraum geltenden Anspruchsgrundlage. Stelle je entscheidungserheblicher Tatsache die Belegstelle, den Gegenbeleg und die Überzeugungsbildung nach § 128 Abs. 1 SGG dar. Prüfe bei widersprechenden Gutachten Untersuchungsgrundlage, Befund, Methodik und Schlussfolgerung. Ordne ein verbleibendes non liquet erst nach Ausschöpfung gebotener Aufklärung nach der materiellen Feststellungslast zu.
+5. Leite den vollstreckungsfähigen Tenor aus Klageart und Ergebnis ab. Weise Umfang von Aufhebung, Leistung, Verpflichtung oder Bescheidung und einer etwaigen Teilabweisung aus. Prüfe das Kostenregime nach §§ 183, 193, 197a SGG, die Statthaftigkeit und gegebenenfalls Zulassung der Berufung nach §§ 143, 144 SGG sowie die Rechtsmittelbelehrung nach § 66 SGG.
+6. Formuliere den Urteilsentwurf nach § 136 SGG mit Rubrum, Tenor, Tatbestand, Entscheidungsgründen und Rechtsmittelbelehrung. Gleiche Anträge, Tenor und Gründe auf Übereinstimmung ab. Kennzeichne den Stand als Entwurf zur richterlichen Prüfung.
 
 <!-- BEGIN ausformulierungspflicht (autogen) -->
 > **Ausformulierungspflicht und Formatstandard.** Das Endprodukt wird in **vollständigen, ausformulierten Sätzen** geliefert — keine Stichwortskelette, keine leeren Klauselrümpfe, keine reinen Aufzählungen. Klauseln stehen als ausformulierte Rechtsfolgen-Sätze; Platzhalter wie `[Name der Mandantin]` werden klar markiert, der umgebende Text bleibt vollständig.
@@ -838,35 +811,25 @@ Strukturierter Arbeitsstand: Prüfungspunkte, Zitate, offene Fragen, Vorschlag z
 > **Nummerierung:** Gliederung ausschließlich dezimal (`1`, `1.1`, `1.1.1` und so weiter). Keine römischen Ziffern, keine Buchstaben- oder Mischgliederung.
 <!-- END ausformulierungspflicht (autogen) -->
 
-## Anker-Rechtsprechung
+## Rechtsgrundlagen und Quellenprüfung
 
-- Paragrafen 51, 54, 87 und 90 SGG: Rechtsweg, Klageart, Frist und Beteiligtenstellung sind vor materieller Sozialrechtsprüfung zu klären.
-- Paragrafen 103 und 106 SGG: Amtsermittlung und richterliche Hinweise bestimmen die gerichtliche Sachverhaltsaufklärung.
-- Paragraf 128 SGG: Entscheidung nach freier Überzeugung verlangt nachvollziehbare Würdigung des Gesamtergebnisses.
-- Paragraf 86b SGG: Eilrechtsschutz verlangt Anordnungsanspruch, Anordnungsgrund oder Interessenabwägung.
-- Ständige Rechtsprechung des BSG zur Amtsermittlung: Medizinische, berufskundliche und versicherungsrechtliche Tatsachen dürfen nicht durch Vermutungen ersetzt werden; konkrete Fundstelle vor produktiver Zitierung verifizieren.
-
-## Prüfungsschema in Stufen
-
-1. Urteil Sozialgericht: Anordnungsanspruch, Anordnungsgrund und existenzielle Dringlichkeit zuerst prüfen.
-2. Regelungsanordnung und Sicherungsanordnung trennen; Vorwegnahme der Hauptsache gesondert begründen.
-3. Glaubhaftmachungsmittel nach Einkommen, Bedarf, Gesundheit, Wohnung oder Pflegebedarf ordnen.
-4. Folgenabwägung nur bei offener Rechtslage und gewichtigen Grundrechtsfolgen einsetzen.
-5. Beschluss mit Zeitraum, Leistungshöhe, Kostentragung und Vollzugsadressat formulieren.
+- §§ 103, 106, 128 SGG bestimmen die Sachaufklärung und Beweiswürdigung. § 128 Abs. 2 SGG begrenzt die Verwertung auf Tatsachen und Beweisergebnisse, zu denen sich die Beteiligten äußern konnten.
+- §§ 123, 124, 136 SGG bestimmen Entscheidungsumfang, Verhandlung und Urteilsinhalt. Bei einer Geldleistung, auf die ein Rechtsanspruch besteht, prüfe gegebenenfalls ein Grundurteil nach § 130 Abs. 1 SGG.
+- Suche Rechtsprechung zur konkreten Anspruchsnorm und zur entscheidenden Verfahrensfrage. Gib eine gerichtliche Aussage erst nach Volltextprüfung mit Datum, Aktenzeichen und einschlägiger Passage an.
 
 ## Typische Fallstricke
 
 - Bescheid und Widerspruchsbescheid werden nicht zum richtigen Streitgegenstand verbunden.
 - Medizinische Erwerbs- oder Pflegefragen werden ohne Befund- und Gutachtenmatrix entschieden.
-- Eilbeduerftigkeit wird mit materieller Erfolgsaussicht verwechselt.
+- Leistungsbeginn, Streitzeitraum und Reichweite der Teilabweisung stimmen zwischen Tenor und Gründen nicht überein.
 - Sozialdaten sind besonders sensibel; Paragraf 353b StGB und Paragraf 43 DRiG begrenzen jede Verarbeitung.
 
-## Tenor-Bausteine bzw. Beschluss-Bausteine
+## Beispiele für Urteilstenor und Aufklärungsverfügung
 
 ### Baustein A
 
 ```text
-Der Leistungsträger wird im Wege der einstweiligen Anordnung verpflichtet, dem Antragsteller vorläufig [Leistung] für den Zeitraum [Zeitraum] zu gewähren.
+Der Bescheid vom [Datum] in der Gestalt des Widerspruchsbescheids vom [Datum] wird aufgehoben, soweit er [konkreter Umfang]. Die Beklagte wird verurteilt, [bestimmte Leistung für den Zeitraum]. Im Übrigen wird die Klage abgewiesen.
 ```
 
 ### Baustein B
@@ -877,15 +840,13 @@ Das Gericht zieht die Verwaltungsakte bei und fordert den Leistungsträger auf, 
 
 ## Benachbarte Skills
 
-- **Davor**: `08-schwerbehinderung-und-grad` - Vorgelagerten Skill nutzen, wenn der Aktenstand noch nicht bis Urteil Sozialgericht trägt.
-- **Danach**: `10-entscheidungsvorschlag-sozialgericht` - Folgeskill nutzen, sobald Urteil Sozialgericht entscheidungs- oder verfügungsreif vorbereitet ist.
+- [Zulässigkeit der Sozialklage](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/gerichtsplugins/richter-sozialgericht/skills/01-zulaessigkeit-sozialklage/SKILL.md) für vertiefte Prozessfragen.
+- [Amtsermittlung](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/gerichtsplugins/richter-sozialgericht/skills/02-amtsermittlung-sozialgericht/SKILL.md) für eine noch offene entscheidungserhebliche Tatsache.
+- [Eilrechtsschutz](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/gerichtsplugins/richter-sozialgericht/skills/03-eilrechtsschutz-paragraf-86b/SKILL.md) für ein eigenständiges Verfahren nach § 86b SGG.
 
-## Gerichtliche Arbeitsprodukt-Schärfung
+## Gegenprobe mit der Testakte
 
-- Rolle: Sozialgericht. Der Skill spricht aus der Binnenperspektive des Spruchkörpers und erzeugt Eilbeschluss, Gerichtsbescheid, Urteil oder Sachaufklärungsverfügung; er ersetzt keine anwaltliche Strategie und keine Parteiberatung.
-- Pflichtstamm: Paragrafen 54, 86b, 103, 106, 128, 136 SGG. Normen werden im Ergebnis nur verwendet, wenn sie zum konkreten Aktenproblem passen; fehlende Spezialnormen werden als Prüfbedarf markiert.
-- Verfügungssprache: Jede Ausgabe endet mit einer konkreten Anschlussverfügung, etwa Anhörung, Fristsetzung, Hinweis, Beweisbeschluss, Terminierung, Abgabe, Vorlage oder Entscheidungsentwurf.
-- Stop-Kriterium: Sobald Aktengeheimnis, richterliche Unabhängigkeit, Geschäftsverteilung, Befangenheit, nicht geklärte Zuständigkeit oder ein unaufgeklärter Grundrechtseingriff berührt ist, wird nicht weiter simuliert, sondern eine Vorlage- oder Prüfverfügung formuliert.
+In der Rentenakte Sauer ist der angegriffene Rentenbescheid dem Widerspruchsbescheid zuzuordnen. Prüfe die Befunde zum Leistungsvermögen, gegebenenfalls eine Arbeitsmarktrente und den Rentenbeginn. Das im Musterurteil unterstellte Gutachtenergebnis darf erst nach Prüfung des entsprechenden Aktenstücks als feststehend behandelt werden.
 
 ## Beitrag zum Streitstoff in diesem Verfahren
 

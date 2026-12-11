@@ -17,7 +17,7 @@ Verwenden Sie den Skill, wenn ein Entwurf ganz oder teilweise mit KI erstellt wu
 - eine Nichtzulassungsbeschwerde;
 - eine Verfassungsbeschwerde;
 - eine Individualbeschwerde zum EGMR;
-- jede andere fristgebundene Prozesshandlung.
+- fristgebundene Prozesshandlungen sowie Schriftsätze ohne eigene Einreichungsfrist, etwa eine ergänzende Stellungnahme.
 
 Der Skill beantwortet drei Fragen:
 
@@ -36,7 +36,7 @@ Lesen Sie zuerst den Entwurf vollständig, einschließlich Fußnoten, Anlagenver
 - Gericht, Instanz und Verfahrensart;
 - beabsichtigte Prozesshandlung und angegriffene Entscheidung;
 - Vertretungszwang, zum Beispiel nach Paragraf 78 ZPO, Paragraf 114 FamFG, Paragraf 11 Absatz 4 ArbGG, Paragraf 67 Absatz 4 VwGO, Paragraf 73 Absatz 4 SGG, Paragraf 62 Absatz 4 FGO oder Paragraf 345 Absatz 2 StPO;
-- belegter Fristablauf;
+- Fristlage für diese Prozesshandlung mit Norm oder gerichtlicher Verfügung und Beleg für Beginn und Ende, wenn eine Frist gilt;
 - Herkunft des Entwurfs: Kanzlei, KI-Werkzeug, Mandantschaft oder Dritte;
 - die Frage, ob bereits eine Fassung eingereicht wurde.
 
@@ -107,15 +107,24 @@ Stützt sich die Einstufung allein auf Fundstellenfehler, nennen Sie die Gegenpo
 
 ### 3.4 Ampel festlegen
 
-Die Ampel richtet sich nach Stufe und Fristlage:
+Klären Sie die Fristlage für die konkrete Prozesshandlung. Prüfen Sie gesetzliche und gerichtliche Fristen sowie einschlägige Verfahrensgrenzen, etwa eine Präklusionsregel oder den Stand der mündlichen Verhandlung. Halten Sie Norm oder Verfügung und die maßgebliche Aktenstelle fest.
+
+| Friststatus | Feststellung | Wirkung auf die Ampel |
+| --- | --- | --- |
+| Keine Einreichungsfrist | Für die konkrete Handlung gilt nach Prüfung des Verfahrensrechts und der gerichtlichen Verfügungen keine eigene Einreichungsfrist. Einschlägige Verfahrensgrenzen stehen der Einreichung aktuell nicht entgegen. | Grün möglich |
+| Frist läuft | Fristbeginn und Ablauf sind belegt. | Grün möglich |
+| Fristlage ungeklärt | Anwendbarkeit, Beginn, Ende oder eine mögliche gerichtliche Frist ist offen. Eine fehlende Datumsangabe genügt für diese Einordnung, solange sich die Fristlage aus der Akte nicht klären lässt. | Höchstens Gelb |
+| Frist abgelaufen | Der Ablauf der maßgeblichen Frist ist belegt. | Rot |
+
+Wenden Sie die Ampelregeln in dieser Reihenfolge an. Ein roter Befund hat Vorrang, auch bei einem Schriftsatz ohne Einreichungsfrist.
 
 | Ampel | Voraussetzung |
 | --- | --- |
-| 🟢 Einreichbar | Stufe 0. Alle Fundstellen sind am Original bestätigt. Die Fristlage ist belegt, und die Frist ist noch nicht abgelaufen. |
-| 🟡 Einreichbar nach Korrektur | Stufe 1 oder 2, oder noch offene 🔒- und ❓-Befunde, oder eine ungeklärte Fristlage. Die Korrekturen und die Fristklärung sind konkret benannt und vor Fristablauf umsetzbar. |
-| 🔴 Nicht einreichen | Stufe 3 oder 4; oder ein frist- oder rechtsmittelbegründender Schriftsatz mit mindestens einem 🟥-Befund; oder ein Mandantenentwurf ohne erkennbare anwaltliche Überarbeitung; oder eine bereits abgelaufene Frist. |
+| 🔴 Nicht einreichen | Stufe 3 oder 4, ein frist- oder rechtsmittelbegründender Schriftsatz mit mindestens einem 🟥-Befund, ein Mandantenentwurf ohne erkennbare anwaltliche Überarbeitung, eine abgelaufene Frist oder ein belegtes anderweitiges prozessuales Hindernis. |
+| 🟡 Prüfung oder Korrektur erforderlich | Stufe 1 oder 2, offene 🔒- oder ❓-Befunde, eine ungeklärte Fristlage oder ein sonstiger offener Freigabepunkt. Benennen Sie die konkrete Klärung und, falls eine Frist läuft, die verbleibende Zeit. |
+| 🟢 Einreichbar | Stufe 0 mit vollständig geprüftem Quelleninventar und ohne offene Form- oder Fallmerkmale. Die Frist läuft noch oder es gilt nach dokumentierter Prüfung keine Einreichungsfrist. |
 
-Ohne durchgeführte Verifikation ist die Ampel niemals grün. Ohne belegte Fristlage ist sie es ebenfalls nicht. Ist die Frist bereits abgelaufen, lautet die Ampel unabhängig vom Inhalt „Nicht einreichen“. Der Kurzbefund verweist dann auf die verfahrensrechtliche Entscheidung der verantwortlichen Person, etwa über eine Wiedereinsetzung, und behauptet keine Einreichbarkeit.
+Bei belegtem Fristablauf legt der Kurzbefund die verfahrensrechtliche Entscheidung der verantwortlichen Person vor, gegebenenfalls einschließlich einer Prüfung der Wiedereinsetzung. Grün dokumentiert den Prüfstand der Fassung. Die eigenverantwortliche Entscheidung über den Versand verbleibt bei der verantwortlichen Person.
 
 ### 3.5 Bereits eingereichte Fassung
 
@@ -139,7 +148,7 @@ Der Kurzbefund steht immer zuerst und passt auf einen Bildschirm. Er ist in Mark
 # 🔎 KI-Schriftsatz-Check
 
 > **Sache:** [Kurzrubrum] · **Schriftsatz:** [Art] · **Gericht:** [Gericht und Instanz]
-> **Vertretungszwang:** [ja oder nein, Norm] · **Frist:** [TT.MM.JJJJ oder keine] · **Herkunft:** [Kanzlei, KI, Mandantschaft]
+> **Vertretungszwang:** [ja oder nein, Norm] · **Frist:** [Datum und Beleg · keine Einreichungsfrist mit Begründung · ungeklärt] · **Herkunft:** [Kanzlei, KI, Mandantschaft]
 
 ## 🔴 Nicht einreichen
 
@@ -156,7 +165,7 @@ Der Kurzbefund steht immer zuerst und passt auf einen Bildschirm. Er ist in Mark
 ⏱ Die korrigierte Fassung muss vor Ablauf der Frist am [TT.MM.JJJJ] eingehen.
 ```
 
-Die Risikoleiste lautet für Stufe 0 bis 4 `▱▱▱▱▱`, `▰▱▱▱▱`, `▰▰▱▱▱`, `▰▰▰▱▱` und `▰▰▰▰▱`. Fünf volle Felder bezeichnen eine bereits eingereichte Fassung nach Fristablauf. Bei grüner Ampel steht statt der Mängelliste der Satz, dass alle Fundstellen am Original bestätigt sind und kein Form- oder Fallmerkmal offen ist.
+Die Risikoleiste lautet für Stufe 0 bis 4 `▱▱▱▱▱`, `▰▱▱▱▱`, `▰▰▱▱▱`, `▰▰▰▱▱` und `▰▰▰▰▱`. Fünf volle Felder bezeichnen eine bereits eingereichte Fassung nach Fristablauf. Bei grüner Ampel nennt der Kurzbefund das Ergebnis der Quellen-, Form- und Fallprüfung und begründet den Friststatus. Ein leerer Quellenbestand ist nach vollständiger Sichtung als solcher auszuweisen.
 
 Nach dem Kurzbefund folgen vier Teile:
 
@@ -178,3 +187,6 @@ Der Skill ordnet den Entwurf Stufe 4 zu und gibt die Ampel rot aus. Er stützt d
 Ein in der Kanzlei mit KI-Unterstützung erstellter Berufungsschriftsatz greift das Urteil des Landgerichts Seite für Seite an. Er enthält aber eine nicht nachweisbare BGH-Entscheidung und eine falsche Randnummer.
 
 Der Skill ordnet ihn Stufe 1 zu. Nächster Anker ist der Kontrollhinweis des KG in 17 WF 144/25. Weil es sich um einen rechtsmittelbegründenden Schriftsatz mit einem 🟥-Befund handelt, lautet die Ampel für diese Fassung dennoch rot. Die Korrekturliste verlangt das Streichen der Entscheidung und das Berichtigen der Randnummer. Erst die korrigierte Fassung wird in einem neuen Prüfdurchlauf bewertet; sind dann alle Fundstellen bestätigt und ist die Frist belegt und offen, kann sie grün ausgegeben werden.
+
+
+Eine ergänzende Stellungnahme in einer laufenden Sache ist formell und inhaltlich geprüft. Die einschlägigen Verfahrensregeln und die gerichtliche Akte ergeben keine Einreichungsfrist oder entgegenstehende Verfahrensgrenze. Bei Stufe 0 lautet der Friststatus „keine Einreichungsfrist“ und die Ampel Grün. Fehlt bei derselben Stellungnahme die gerichtliche Verfügung, auf die der Entwurf Bezug nimmt, bleibt die Fristlage ungeklärt und die Ampel höchstens Gelb. Belegt die Verfügung einen bereits verstrichenen maßgeblichen Fristablauf, lautet die Ampel Rot.
