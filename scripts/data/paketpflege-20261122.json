@@ -8,6 +8,7 @@
   },
   "unveraendert": ["aktenanleger", "umwandlungssteuerrecht"],
   "nachfolger": {
+    "richter-bverfg-verfassungsbeschwerden.zip": {"ausgabeversion": "445.36.9", "tag": "richter-bverfg-v445.36.10"},
     "vergabestelle-behoerden.zip": {"ausgabeversion": "445.36.9", "tag": "qualitaetsrunde-v445.36.19"},
     "patentrecht.zip": {"ausgabeversion": "445.36.9", "tag": "qualitaetsrunde-v445.36.14"},
     "fachanwalt-insolvenz-sanierungsrecht.zip": {"ausgabeversion": "445.36.9", "tag": "insolvenz-fachbereich-v445.36.10"},

@@ -2372,7 +2372,7 @@
     {
       "name": "richter-bverfg-verfassungsbeschwerden",
       "source": "./gerichtsplugins/richter-bverfg-verfassungsbeschwerden",
-      "version": "445.36.9",
+      "version": "445.36.10",
       "description": "BVerfG Kammer und wissenschaftliche Mitarbeiter: Annahmeprüfung Verfassungsbeschwerde Paragraf 93a BVerfGG Substantiierung Subsidiaritaet Grundrechtsverletzung Rechtswegerschoepfung Voten Kammerbeschluss Nichtannahmebeschluss",
       "author": {
         "name": "Klotzkette",
