@@ -1,6 +1,6 @@
 ---
 name: prozessuale-kniffe-und-rechtsprechungsanker
-description: "Für Prozessuale Kniffe und Rechtsprechungsanker: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: BVerfG Vorprüfung Verfassungsbeschwerden."
+description: "Vertieft eine bestimmte prozessuale Streitfrage zur Verfassungsbeschwerde und ordnet amtlich überprüfbare Entscheidungen dem konkreten Prüfpunkt zu."
 ---
 # Prozessuale Kniffe und Rechtsprechungsanker
 

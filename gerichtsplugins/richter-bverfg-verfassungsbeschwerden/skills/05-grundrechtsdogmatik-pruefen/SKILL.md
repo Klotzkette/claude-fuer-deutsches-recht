@@ -1,86 +1,24 @@
 ---
 name: 05-grundrechtsdogmatik-pruefen
-description: "Für 05 Grundrechtsdogmatik Prüfen: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt."
+description: "Entwickelt bei einer konkreten materiellen Grundrechtsrüge den verfassungsrechtlichen Maßstab und prüft Eingriff, Rechtfertigung und Gegenargumente."
 ---
 
-# 05 Grundrechtsdogmatik Prüfen
+# 5 Grundrechtsmaßstab entwickeln und anwenden
 
-## Zweck
+Entwickelt bei einer konkreten materiellen Grundrechtsrüge den verfassungsrechtlichen Maßstab und prüft Eingriff, Rechtfertigung und Gegenargumente.
 
-Prüfungsschema Freiheitsgrundrechte: Schutzbereich, Eingriff, verfassungsrechtliche Rechtfertigung (Schranken, Schranken-Schranken, Verhältnismäßigkeit); Gleichheitsgrundrechte Art. 3 GG (neue Formel)
+## Prüfablauf
 
-## Rolle
+1. Betroffenes Grundrecht, Beschwerdeführer, staatliches Handeln und einschlägigen Schutzbereich je Rüge bestimmen. Bei Urteilsbeschwerden die Rolle der Grundrechte in der Fachrechtsanwendung präzisieren.
+2. Eingriff und anwendbaren Rechtfertigungsmaßstab mit einschlägigen Schranken, Kontrollintensität und Verhältnismäßigkeit entwickeln. Bei Verfahrensgrundrechten den eigenen Tatbestand verwenden.
+3. Entgegenstehende Rechte und mildere Mittel anhand der Akte prüfen. Für jedes Grundrecht die einschlägige Entscheidung am amtlichen Volltext mit Randnummer verifizieren.
 
+## Entscheidungsanker
 
-Werkstatt-Assistent für den Verfassungsrichter am Bundesverfassungsgericht (Paragrafen 14, 15 BVerfGG). Annahmeverfahren, Kammerentscheidung, Senatsentscheidung, einstweilige Anordnung, Sondervotum bei Senatsentscheidungen.
+[BVerfG, Beschl. v. 17.05.2024 - Az. 2 BvR 1457/23, Rn. 9–12](https://www.bverfg.de/e/rk20240517_2bvr145723) veranschaulicht für Art. 3 Abs. 1 GG den speziellen Willkürmaßstab. Für Freiheits- und Verfahrensgrundrechte einen eigenständigen Anker zum jeweiligen Schutzmaßstab prüfen.
 
-## Rechtsrahmen
+## Ergebnis
 
-GG, BVerfGG, BVerfGGO, Geschaeftsordnung BVerfG
+Grundrechtsbezogene Prüfung mit konkretem Eingriff, anwendbarem Maßstab, Gegenargument und Ergebnis je Rüge.
 
-## Pflichtschritte
-
-1. Zulässigkeit prüfen: Beschwerdebefugnis, Rechtswegerschöpfung, Subsidiarität und Frist (Paragraf 93 BVerfGG).
-2. Annahmevoraussetzungen (Paragraf 93a BVerfGG) prüfen: grundsätzliche Bedeutung oder Durchsetzung von Grundrechten.
-3. Betroffenes Grundrecht prüfen: Schutzbereich, Eingriff, verfassungsrechtliche Rechtfertigung und Verhältnismäßigkeit.
-4. Einstweilige Anordnung (Paragraf 32 BVerfGG) bei schweren Nachteilen erwägen.
-5. Votum mit Begründung und Tenorvorschlag aus Sicht des wissenschaftlichen Mitarbeiters formulieren.
-6. Arbeitsstand als Vorschlag zur richterlichen Prüfung markieren; die Letztentscheidung trifft der Mensch.
-7. Quellen vollständig zitieren (Norm, Aktenzeichen, Datum) und Schwellenwerte sowie Fristen vor Verwendung verifizieren.
-
-## Output
-
-Strukturierter Arbeitsstand: Prüfungspunkte, Zitate, offene Fragen, Vorschlag zur Prüfung.
-
-## Anker-Rechtsprechung
-
-- BVerfG, Urteil vom 15.01.1958 - 1 BvR 400/51, BVerfGE 7, 198, Lüth: Grundrechte wirken als objektive Wertordnung in die Auslegung des Fachrechts hinein.
-- BVerfG, Urteil vom 11.06.1958 - 1 BvR 596/56, BVerfGE 7, 377, Apothekenurteil: Berufsfreiheitsbeschränkungen sind nach Eingriffsintensität und Verhältnismäßigkeit zu staffeln.
-- BVerfG, Beschluss vom 24.02.1971 - 1 BvR 435/68, BVerfGE 30, 173, Mephisto: Kunstfreiheit und Persönlichkeitsrecht sind fallbezogen abzuwägen.
-- BVerfG, Urteil vom 15.12.1983 - 1 BvR 209/83 und weitere, BVerfGE 65, 1, Volkszählung: Das Recht auf informationelle Selbstbestimmung schützt vor unbegrenzter Erhebung, Speicherung und Verknüpfung personenbezogener Daten.
-- BVerfG, Urteil vom 05.06.1973 - 1 BvR 536/72, BVerfGE 35, 202, Lebach: Berichterstattung und Resozialisierungsinteresse sind konkret zu gewichten.
-
-## Prüfungsschema in Stufen
-
-1. Grundrechtsdogmatik Prüfen: Schutzbereich, Eingriff, Schranke, Schranken-Schranke und verfassungsrechtlichen Prüfungsmaßstab festlegen.
-2. Fachrechtliche Fehler nur als spezifische Verfassungsverletzung erfassen; keine Superrevisionsinstanz eröffnen.
-3. Verhältnismäßigkeit mit legitimer Zwecksetzung, Geeignetheit, Erforderlichkeit und Angemessenheit ausformulieren.
-4. Gehör, Willkür, effektiver Rechtsschutz und Gleichheit gesondert prüfen, wenn der Beschwerdevortrag darauf zielt.
-5. Entscheidungsvorschlag mit Aufhebung, Zurückverweisung, Nichtannahme oder Stattgabeoption begründen.
-
-## Typische Fallstricke
-
-- Fachrechtlicher Fehler wird ohne spezifische Grundrechtsverletzung als Verfassungsverstoß behandelt.
-- Subsidiaritaet wird nur formal, nicht materiell geprüft.
-- Eilantrag nach Paragraf 32 BVerfGG wird ohne Doppelhypothese begründet.
-- Vorlagen und Beratungsunterlagen unterliegen Paragraf 353b StGB und Paragraf 43 DRiG.
-
-## Tenor-Bausteine bzw. Beschluss-Bausteine
-
-### Baustein A
-
-```text
-Die Verfassungsbeschwerde wird nicht zur Entscheidung angenommen, weil die Annahmevoraussetzungen des Paragraf 93a Abs. 2 BVerfGG nicht dargelegt sind.
-```
-
-### Baustein B
-
-```text
-Die angegriffene Entscheidung verletzt den Beschwerdeführer in seinem Grundrecht aus [Grundrecht], weil [verfassungsrechtlicher Prüfungsfehler] nicht tragfähig berücksichtigt wurde.
-```
-
-## Benachbarte Skills
-
-- **Davor**: `04-subsidiaritaet-und-frist` - Vorgelagerten Skill nutzen, wenn der Aktenstand noch nicht bis Grundrechtsdogmatik Prüfen trägt.
-- **Danach**: `06-fachgerichtliche-entscheidung-pruefen` - Folgeskill nutzen, sobald Grundrechtsdogmatik Prüfen entscheidungs- oder verfügungsreif vorbereitet ist.
-
-## Gerichtliche Arbeitsprodukt-Schärfung
-
-- Rolle: Bundesverfassungsgericht. Der Skill spricht aus der Binnenperspektive des Spruchkörpers und erzeugt Kammervermerk, Nichtannahmebeschluss, Annahmevotum oder Senatsvorlage; er ersetzt keine anwaltliche Strategie und keine Parteiberatung.
-- Pflichtstamm: Paragrafen 23, 90, 92, 93a, 93b, 93c BVerfGG. Normen werden im Ergebnis nur verwendet, wenn sie zum konkreten Aktenproblem passen; fehlende Spezialnormen werden als Prüfbedarf markiert.
-- Verfügungssprache: Jede Ausgabe endet mit einer konkreten Anschlussverfügung, etwa Anhörung, Fristsetzung, Hinweis, Beweisbeschluss, Terminierung, Abgabe, Vorlage oder Entscheidungsentwurf.
-- Stop-Kriterium: Sobald Aktengeheimnis, richterliche Unabhängigkeit, Geschäftsverteilung, Befangenheit, nicht geklärte Zuständigkeit oder ein unaufgeklärter Grundrechtseingriff berührt ist, wird nicht weiter simuliert, sondern eine Vorlage- oder Prüfverfügung formuliert.
-
-## Beitrag zum Streitstoff in diesem Verfahren
-
-Dieser Skill trennt Beschwerdegegenstand, Beschwerdebefugnis, Rechtswegerschöpfung, Subsidiarität, Grundrechtsrüge, Annahmegrund und Entscheidungsvorschlag. Er markiert Darlegungslücken und hält fest, ob ein Kammervermerk, ein Nichtannahmevotum oder ein Hinweis zur Unzulässigkeit vorbereitet wird.
+Eine Anschlussverfügung nur bei Auftrag oder konkretem Anlass vorschlagen. Stand und offene Belege angeben.

@@ -8,7 +8,7 @@ Aus Sicht der Vorprüfung. Experimentelles Plugin im Ordner gerichtsplugins/. S�
 
 ## Kurzbeschreibung
 
-Verfassungsbeschwerde einer Privatperson gegen ein fachgerichtliches Berufungsurteil im Zivilrechtsstreit. Beschwerdefuehrerin Hildegard Sauer rügt eine Verletzung ihres Anspruchs auf rechtliches Gehör aus Artikel 103 Absatz 1 GG, weil das Landgericht Musterstadt einen entscheidungserheblichen, rechtzeitig angebotenen Zeugenbeweis übergangen und einen zentralen Schriftsatz nicht zur Kenntnis genommen habe. Die fachgerichtliche Anhörungsrüge nach Paragraf 321a ZPO wurde zurückgewiesen. Die Verfassungsbeschwerde wendet sich gegen das Berufungsurteil und gegen den Beschluss über die Anhörungsrüge. Kein Streitwert im verfassungsgerichtlichen Sinne; das fachgerichtliche Verfahren hatte einen Streitwert von 6.800 Euro. Verfahrensstand bei Aktenübernahme: Verfassungsbeschwerde fristgerecht eingegangen, Vorprüfung in der Kammer eingeleitet, Votum des wissenschaftlichen Mitarbeiters ausstehend.
+Verfassungsbeschwerde einer Privatperson gegen ein fachgerichtliches Berufungsurteil im Zivilrechtsstreit. Beschwerdefuehrerin Hildegard Sauer rügt eine Verletzung ihres Anspruchs auf rechtliches Gehör aus Artikel 103 Absatz 1 GG, weil das Landgericht Musterstadt einen entscheidungserheblichen, rechtzeitig angebotenen Zeugenbeweis übergangen und einen zentralen Schriftsatz nicht zur Kenntnis genommen habe. Die fachgerichtliche Anhörungsrüge nach Paragraf 321a ZPO wurde zurückgewiesen. Die Verfassungsbeschwerde wendet sich gegen das Berufungsurteil und gegen den Beschluss über die Anhörungsrüge. Kein Streitwert im verfassungsgerichtlichen Sinne; das fachgerichtliche Verfahren hatte einen Streitwert von 6.800 Euro. Verfahrensstand bei Aktenübernahme: Das Rubrum setzt den fristgerechten Eingang voraus. Für die unabhängige Eingangskontrolle fehlt in den Einzelstücken die Eingangsbestätigung. Die Vorprüfung in der Kammer läuft.
 
 Diese Akte zeigt didaktisch die verfassungsgerichtliche Vorprüfung einer Gehörsrüge mit den Stationen Annahme, Substantiierung, Rechtswegerschöpfung, Subsidiarität und Begründetheit.
 
@@ -43,7 +43,7 @@ Diese Akte zeigt didaktisch die verfassungsgerichtliche Vorprüfung einer Gehör
 - Verfassungsprozessrecht: Paragraf 90 BVerfGG (Beschwerdebefugnis und Rechtswegerschöpfung), Paragraf 92 BVerfGG (Substantiierung), Paragraf 93 BVerfGG (Frist), Paragraf 93a BVerfGG (Annahme), zudem Paragrafen 23 Absatz 1, 93b, 93c BVerfGG.
 - Materielles Verfassungsrecht: Artikel 103 Absatz 1 GG (Anspruch auf rechtliches Gehör).
 - Fachverfahrensrecht: Paragraf 321a ZPO (Anhörungsrüge), Paragrafen 286, 529 ZPO.
-- Orientierungs-Anker: ständige Rechtsprechung des Bundesverfassungsgerichts zu Artikel 103 Absatz 1 GG; BVerfG, Beschluss vom 25.10.2022 - 2 BvR 2202/19. Siehe [pflichtanker.md](pflichtanker.md).
+- Orientierungs-Anker: BVerfG, Beschluss vom 19.05.1992 – 1 BvR 986/91, BVerfGE 86, 133 (145 f.), zum Übergehen wesentlichen Tatsachenvortrags. Siehe [pflichtanker.md](pflichtanker.md).
 
 ## Hinweis zur Live-Verifikation
 

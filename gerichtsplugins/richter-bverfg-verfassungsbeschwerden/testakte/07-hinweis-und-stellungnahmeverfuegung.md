@@ -4,8 +4,8 @@ Entwurf zur richterlichen Pruefung. Kein automatisierter Letztentscheid.
 
 ## Verfuegung der Berichterstatterin
 
-1. Die Akten des Ausgangsverfahrens des Landgerichts Musterstadt, Geschaeftsnummer 5 S 142/25, sowie des Amtsgerichts Musterstadt, Geschaeftsnummer 12 C 145/25, werden beigezogen (Paragraf 94 Absatz 5 BVerfGG in Verbindung mit dem Untersuchungsgrundsatz). Festzustellen ist insbesondere, ob der Beweisantritt zum Zeugen Beil im Schriftsatz vom 20.11.2025 enthalten ist und ob das Berufungsgericht ihn in den Gruenden behandelt hat.
-2. Der Landesregierung wird Gelegenheit zur Aeusserung gegeben (Paragraf 94 Absatz 4 BVerfGG). Die Stellungnahme liegt vor (02-stellungnahme-landesregierung.md).
+1. Die Akten des Ausgangsverfahrens des Landgerichts Musterstadt, Geschaeftsnummer 5 S 142/25, sowie des Amtsgerichts Musterstadt, Geschaeftsnummer 12 C 145/25, werden beigezogen (§ 27 Satz 2 BVerfGG). Festzustellen ist insbesondere, ob der Beweisantritt zum Zeugen Beil im Schriftsatz vom 20.11.2025 enthalten ist und ob das Berufungsgericht ihn in den Gruenden behandelt hat.
+2. Die dem Landesjustizministerium übersandte Beschwerde wurde beantwortet. Die Stellungnahme ist zur Akte zu nehmen (02-stellungnahme-landesregierung.md).
 3. Dem Gegner des Ausgangsverfahrens, Herrn Konrad Welp, wird die Verfassungsbeschwerde zur Kenntnis gebracht und Gelegenheit zur Aeusserung gegeben (Paragraf 94 Absatz 3 BVerfGG).
 4. Der Beschwerdefuehrerin wird Gelegenheit gegeben, auf die Stellungnahme der Landesregierung binnen drei Wochen zu erwidern.
 
