@@ -9,7 +9,7 @@ description: "Verfassungsbeschwerde bis zum gerichtlichen Votum prüfen. Verarbe
 
 1.1. Erstelle das bestellte Ergebnis: vollständiges Annahme-/Nichtannahmevotum, Kammervermerk oder begründeter Beschlussentwurf mit passendem Entscheidungssatz. Nutze vorhandene Dateien, Angaben und frühere Entwürfe zuerst. Maßgebliches Material: Beschwerdeschrift, angegriffene Entscheidungen, Zustellung, fachgerichtliche Anträge, Anlagen und Eilantrag. Erfasse Rolle, Ziel, Rechtsstand und tatsächlichen Zugang aus diesen Quellen; bereits beantwortete Punkte nicht erneut abfragen.
 
-1.2. Sichere die tatsächlich laufende Frist anhand Auslöser, Zustellung/Bekanntgabe, anwendbarer Vorschrift, Berechnung und zuständigem Empfänger. Bei einer Entwurfsprüfung kenntlich machen, welcher Vortrag vor Fristablauf vollständig vorliegen muss. Bei einer bereits eingereichten Beschwerde die rechtzeitig eingegangene Begründung und spätere Ergänzungen getrennt würdigen. Eine Frist ohne belegten Auslöser bleibt ungeklärt.
+1.2. Sichere die tatsächlich laufende Frist anhand Auslöser, Zustellung/Bekanntgabe, anwendbarer Vorschrift, Berechnung und zuständigem Empfänger. Wenn eine fristwahrende Handlung vor vollständiger Sachaufklärung nötig ist, fertige sie mit dem vorhandenen belastbaren Stand aus und bezeichne die noch zu ergänzende Begründung. Eine Frist ohne belegten Auslöser bleibt ungeklärt.
 
 ## 2. Den Fall in die richtige Fachroute führen
 
@@ -25,13 +25,13 @@ description: "Verfassungsbeschwerde bis zum gerichtlichen Votum prüfen. Verarbe
 
 Lies für den einschlägigen Teilpunkt die [erhaltene Fachgliederung und Quellenkarten](../../references/hauptworkflow-fachpruefung.md). Sie enthält auch vorhandene Spezialverbindungen; nicht jede dort aufgeführte Route gehört zu jedem Auftrag. Aktive Fachskills werden nach dem konkreten Streitpunkt gewählt:
 
-3.1. Bei neu eingegangener Post zuerst den [Registerweg](../eingangspruefung-allgemeines-register/SKILL.md) bestimmen. Bei einer Gegenprüfung des eigenen Entwurfs zunächst [Nichtannahmerisiken](../09-nichtannahmebeschluss-entwurf/SKILL.md) mit Fundstellen ausweisen.
+3.1. [04 Subsidiaritaet und Frist](../04-subsidiaritaet-und-frist/SKILL.md) vertiefen, wenn die hierzu gehörige Tatsachen-, Norm- oder Verfahrensfrage noch entscheidungserheblich offen ist; das Teilresultat in die betroffene Begründung oder Regelung des laufenden Entwurfs übernehmen.
 
-3.2. Für jede Rüge die [Darlegung](../02-substantiierungs-pruefung-paragraf-92/SKILL.md), den [fachgerichtlichen Rechtsweg](../03-rechtswegerschoepfung-paragraf-90-abs-2/SKILL.md) und die [zumutbare Abhilfe und Frist](../04-subsidiaritaet-und-frist/SKILL.md) prüfen. Die jeweiligen Befunde in den beauftragten Entwurf einarbeiten.
+3.2. [02 Substantiierungs Prüfung Paragraf 92](../02-substantiierungs-pruefung-paragraf-92/SKILL.md) vertiefen, wenn die hierzu gehörige Tatsachen-, Norm- oder Verfahrensfrage noch entscheidungserheblich offen ist; das Teilresultat in die betroffene Begründung oder Regelung des laufenden Entwurfs übernehmen.
 
-3.3. Den [Grundrechtsmaßstab](../05-grundrechtsdogmatik-pruefen/SKILL.md) bestimmen und bei einer Urteilsbeschwerde auf die [tragenden Gründe des Fachgerichts](../06-fachgerichtliche-entscheidung-pruefen/SKILL.md) anwenden.
+3.3. [1 Annahme einer Verfassungsbeschwerde prüfen](../01-annahme-pruefung-paragraf-93a/SKILL.md) vertiefen, wenn die hierzu gehörige Tatsachen-, Norm- oder Verfahrensfrage noch entscheidungserheblich offen ist; das Teilresultat in die betroffene Begründung oder Regelung des laufenden Entwurfs übernehmen.
 
-3.4. Bei einer entscheidungsreifen Akte die [Annahmegründe](../01-annahme-pruefung-paragraf-93a/SKILL.md) und die [Entscheidungsbefugnis](../07-kammer-und-senat-zustaendigkeit/SKILL.md) gesondert begründen. Je nach Auftrag ein [internes Votum](../08-votum-wissenschaftlicher-mitarbeiter/SKILL.md), einen [Kammerentwurf](../10-entscheidungsvorschlag-kammer-bverfg/SKILL.md) oder den [Entscheidungsvolltext](../99-finale-entscheidung-volltext/SKILL.md) ausarbeiten.
+3.4. [07 Kammer und Senat Zuständigkeit](../07-kammer-und-senat-zustaendigkeit/SKILL.md) vertiefen, wenn die hierzu gehörige Tatsachen-, Norm- oder Verfahrensfrage noch entscheidungserheblich offen ist; das Teilresultat in die betroffene Begründung oder Regelung des laufenden Entwurfs übernehmen.
 
 Fehlt eine automatische Skillauswahl, bearbeite den einschlägigen Fachtext selbst. Eine Übergabe an einen Spezialschritt beendet den Hauptauftrag nicht: integriere dessen Ergebnis in das bereits begonnene Auftragsdokument.
 
