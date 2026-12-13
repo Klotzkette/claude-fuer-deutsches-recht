@@ -866,7 +866,7 @@
         "md",
         "txt"
       ],
-      "megaprompt": false,
+      "megaprompt": true,
       "hand_curated": true
     }
   }
