@@ -1,6 +1,6 @@
 # Verfahrensordnungen im Vergleich
 
-Stand: 11. Dezember 2026, geprüft am Gesetzestext. Die Tabelle zeigt, welcher Rechtsbehelf gegen welche Entscheidung gegeben ist. Lies vor jedem Rechtsbehelf die Rechtsbehelfsbelehrung der Entscheidung und die Norm in der aktuellen Fassung.
+Stand: 13. Dezember 2026, geprüft am Gesetzestext. Die Tabelle zeigt, welcher Rechtsbehelf gegen welche Entscheidung gegeben ist. Lies vor jedem Rechtsbehelf die Rechtsbehelfsbelehrung der Entscheidung und die Norm in der aktuellen Fassung.
 
 ## 1. Beratungshilfe
 
@@ -10,6 +10,8 @@ Stand: 11. Dezember 2026, geprüft am Gesetzestext. Die Tabelle zeigt, welcher R
 | Richter weist die Erinnerung zurück | kein Rechtsmittel; Anhörungsrüge (§ 5 BerHG, § 44 FamFG) | zwei Wochen ab Kenntnis | derselbe Richter | nach der besseren Ansicht keine Gerichtsgebühr, höchstrichterlich offen; gegen einen Ansatz Erinnerung |
 | Urkundsbeamter setzt Vergütung fest | Erinnerung (§ 56 Abs. 1 RVG) | keine | Amtsgericht | gebührenfrei |
 | Amtsgericht entscheidet über die Erinnerung in Vergütungssachen | Beschwerde (§ 56 Abs. 2, § 33 Abs. 3 RVG) | zwei Wochen | Landgericht | gebührenfrei |
+
+Ablehnung von Rechtspfleger oder Richter: Gegen die Zurückweisung des Gesuchs ist die sofortige Beschwerde gegeben (§ 6 Abs. 2 FamFG mit §§ 567 bis 572 ZPO), binnen zwei Wochen beim Gericht, dessen Entscheidung angefochten wird, oder beim Beschwerdegericht (§ 569 Abs. 1 Satz 1 ZPO). Die Abhilfe richtet sich nach § 572 Abs. 1 ZPO, nicht nach § 68 FamFG. Ist eine Rechtsbehelfsbelehrung fehlerhaft, wird für die Wiedereinsetzung vermutet, dass kein Verschulden vorliegt (§ 17 Abs. 2 FamFG).
 
 ## 2. Prozess- und Verfahrenskostenhilfe
 
@@ -36,7 +38,7 @@ Entscheidungen des Urkundsbeamten über die persönlichen und wirtschaftlichen V
 | Arbeitsgericht | § 78a ArbGG |
 | Finanzgericht | § 133a FGO |
 
-Gemeinsam ist allen: nur gegen unanfechtbare Entscheidungen, zwei Wochen ab Kenntnis, Darlegung des entscheidungserheblichen Gehörsverstoßes, unanfechtbarer Beschluss. Gegen eine der Endentscheidung vorausgehende Entscheidung findet die Rüge nicht statt. Der Bundesgerichtshof rechnet die Versagung von Prozesskostenhilfe im Zivilprozess nicht zu den Endentscheidungen (Beschluss vom 17.01.2018 – V ZB 214/17, Rn. 6); für die richterliche Entscheidung über die Erinnerung in der Beratungshilfe gilt das nach der hier vertretenen Auffassung nicht, siehe [Quellenkarte](quellen.md#anhoerungsruege).
+Gemeinsam ist allen: nur gegen unanfechtbare Entscheidungen, zwei Wochen ab Kenntnis, Darlegung des entscheidungserheblichen Gehörsverstoßes, unanfechtbarer Beschluss. Gegen eine der Endentscheidung vorausgehende Entscheidung findet die Rüge nicht statt; der Satz steht wortgleich in § 44 Abs. 1 Satz 2 FamFG und § 321a Abs. 1 Satz 2 ZPO, wer die falsche der beiden Normen anwendet, irrt also in der Norm, nicht schon im Ergebnis. § 44 Abs. 1 Satz 1 Nr. 1 FamFG schließt die Rüge zusätzlich aus, wenn eine andere Abänderungsmöglichkeit besteht. Der Bundesgerichtshof rechnet die Versagung von Prozesskostenhilfe im Zivilprozess nicht zu den Endentscheidungen (Beschluss vom 17.01.2018 – V ZB 214/17, Rn. 6); für die richterliche Entscheidung über die Erinnerung in der Beratungshilfe gilt das nach der hier vertretenen Auffassung nicht, siehe [Quellenkarte](quellen.md#anhoerungsruege).
 
 ## 4. Vertretung
 
