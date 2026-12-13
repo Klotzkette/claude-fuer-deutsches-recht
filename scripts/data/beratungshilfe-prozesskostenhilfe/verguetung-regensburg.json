@@ -1,0 +1,180 @@
+{
+  "id": "verguetung-regensburg",
+  "titel": "Ein Schein, drei Schreiben",
+  "ort": "Regensburg",
+  "einstieg": "Die Kanzlei von Rechtsanwältin Dr. Hanna Loibl hat Ronja Achleitner nach der Trennung von Korbinian Achleitner auf einen Berechtigungsschein „Trennung und Folgen“ beraten und drei Schreiben an ihn verfasst: zum Umgang mit der Tochter Liv, zu Hausrat und Auto, zum gemeinsamen Ratenkredit. Beantragt waren drei Geschäftsgebühren. Die Urkundsbeamtin setzt eine fest. In der Kanzlei arbeiten außerdem Rechtsanwalt Vinzenz Praml und die Rechtsanwaltsfachangestellte Miriam Straubinger.",
+  "auftrag": "Prüfen Sie für Rechtsanwältin Dr. Loibl, wie viele Angelegenheiten vorliegen und ob sich ein Rechtsbehelf gegen die Festsetzung lohnt. Entwerfen Sie ihn mit Begründung und nennen Sie offen, wo die Rechtsprechung uneinheitlich ist.",
+  "unterlagen": [
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Festsetzung Achleitner – nur eine Gebühr",
+      "von": "Miriam Straubinger, Rechtsanwaltsfachangestellte, Kanzlei Loibl",
+      "an": "Dr. Hanna Loibl",
+      "datum": "2026-05-15",
+      "text": [
+        "Hallo Hanna, heute kam die Festsetzung in der Beratungshilfesache Achleitner. Die Urkundsbeamtin hat nur eine Geschäftsgebühr mit Pauschale und Umsatzsteuer festgesetzt, die beiden anderen gestrichen. Begründung: ein Schein, eine Angelegenheit.",
+        "Ich habe den Antrag, den Schein und unsere drei Schreiben zusammengestellt und die Tätigkeitsliste aus der Aktenverwaltung gezogen. Sag mir bitte, ob wir etwas dagegen machen. Die Differenz ist nicht riesig, aber wir haben das Thema bei fast jeder Trennung."
+      ],
+      "anlage_nr": 4
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Berechtigungsschein für Beratungshilfe",
+      "von": "Amtsgericht Regensburg, Rechtspfleger Aumer",
+      "an": "Ronja Achleitner",
+      "datum": "2026-02-11",
+      "text": [
+        "Frau Ronja Achleitner, wohnhaft in Regensburg, wird Beratungshilfe durch eine Beratungsperson ihrer Wahl bewilligt. Geschäftsnummer 5 UR II 214/26.",
+        "Angelegenheit: Trennung und Folgen. Die Beratungshilfe umfasst Beratung und, soweit erforderlich, Vertretung.",
+        "Hinweis: Dieser Schein ist der Beratungsperson im Original auszuhändigen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Antrag auf Festsetzung der Vergütung",
+      "von": "Kanzlei Loibl",
+      "an": "Amtsgericht Regensburg, Urkundsbeamtin der Geschäftsstelle",
+      "datum": "2026-04-20",
+      "text": [
+        "In der Beratungshilfesache Achleitner, 5 UR II 214/26, wird die Festsetzung der Vergütung aus der Staatskasse beantragt. Der Berechtigungsschein liegt im Original bei.",
+        "Die Unterzeichnerin war in drei Angelegenheiten tätig: erstens Regelung des Umgangs mit der gemeinsamen Tochter, zweitens Verteilung der Haushaltsgegenstände und Nutzung des Pkw, drittens Haftung für den gemeinsamen Ratenkredit. Für jede Angelegenheit werden eine Geschäftsgebühr nach Nr. 2503 VV RVG, die Pauschale nach Nr. 7002 VV RVG und Umsatzsteuer geltend gemacht. Die Schreiben vom 24. Februar, 19. März und 24. März 2026 sind beigefügt.",
+        "Zahlungen der Mandantin oder Dritter sind nicht erfolgt. Die Beratungshilfegebühr wurde erlassen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Festsetzung der Beratungshilfevergütung",
+      "von": "Amtsgericht Regensburg, Urkundsbeamtin Fr. Dirschedl",
+      "an": "Kanzlei Loibl",
+      "datum": "2026-05-07",
+      "text": [
+        "Die aus der Staatskasse zu zahlende Vergütung wird auf eine Geschäftsgebühr nach Nr. 2503 VV RVG nebst Auslagenpauschale und Umsatzsteuer festgesetzt. Der weitergehende Antrag wird zurückgewiesen.",
+        "Gründe: Es wurde ein Berechtigungsschein für die Angelegenheit „Trennung und Folgen“ erteilt. Die Tätigkeit betraf einen einheitlichen Lebenssachverhalt, nämlich die Trennung der Eheleute. Ein innerer Zusammenhang besteht; im gerichtlichen Verfahren wären die Gegenstände im Verbund zu behandeln. Mehrere Angelegenheiten liegen deshalb nicht vor.",
+        "Gegen diese Festsetzung ist die Erinnerung gegeben."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Umgang mit Liv ab den Osterferien",
+      "von": "Kanzlei Loibl",
+      "an": "Korbinian Achleitner",
+      "datum": "2026-02-24",
+      "text": [
+        "Wir zeigen an, dass uns Ihre Ehefrau mit der Wahrnehmung ihrer Interessen beauftragt hat. Sie lebt seit dem 17. Januar 2026 mit der gemeinsamen Tochter Liv, geboren 2021, in der bisherigen Wohnung.",
+        "Unsere Mandantin schlägt vor, dass Liv jedes zweite Wochenende von Freitag nach dem Kindergarten bis Sonntag 17 Uhr bei Ihnen ist und zusätzlich jeden Mittwochnachmittag. Für die Osterferien bitten wir um Ihren Vorschlag bis zum 16. März 2026. Die Übergaben sollen am Kindergarten stattfinden."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Haushaltsgegenstände und Kombi",
+      "von": "Kanzlei Loibl",
+      "an": "Korbinian Achleitner",
+      "datum": "2026-03-19",
+      "text": [
+        "In der Wohnung befinden sich noch Ihre Werkbank, das Rennrad und die Stereoanlage. Unsere Mandantin stellt diese Gegenstände am 28. März 2026 zur Abholung bereit. Waschmaschine, Kinderzimmermöbel und Esstisch bleiben bei ihr; wir bitten um Bestätigung.",
+        "Der Kombi ist auf Sie zugelassen, wird aber von unserer Mandantin für den Weg zur Arbeit und zum Kindergarten gebraucht. Sie bietet an, Versicherung und Steuer ab April zu tragen, wenn sie den Wagen bis zum Jahresende allein nutzen darf."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Ratenkredit bei der Donau-Sparbank",
+      "von": "Kanzlei Loibl",
+      "an": "Korbinian Achleitner",
+      "datum": "2026-03-24",
+      "text": [
+        "Für die Küche haben Sie beide im Jahr 2023 einen Ratenkredit aufgenommen, für den Sie gesamtschuldnerisch haften. Die Rate von 185 Euro wird vom Konto unserer Mandantin abgebucht. Der Restsaldo betrug Anfang März 2026 laut Bank 4.260 Euro.",
+        "Unsere Mandantin fordert Sie auf, sich ab April zur Hälfte an der Rate zu beteiligen und die seit Februar allein getragenen Raten hälftig auszugleichen. Bitte teilen Sie bis zum 10. April 2026 mit, ob Sie dem zustimmen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Vermerk Erstgespräch Achleitner",
+      "von": "Dr. Hanna Loibl",
+      "an": "Akte",
+      "datum": "2026-02-17",
+      "text": [
+        "Mandantin erscheint mit Schein. Trennung seit Mitte Januar, Ehemann ausgezogen. Scheidung derzeit kein Thema, Trennungsjahr läuft. Tochter 4 Jahre, bisher kein geregelter Umgang, Streit um Mittwoch.",
+        "Weitere Punkte: Er will Waschmaschine und Auto holen. Küchenkredit läuft allein über ihr Konto. Unterlagen zum Kredit bringt sie nach. Gesprächsdauer 70 Minuten. Drei Schreiben besprochen, jeweils gesondert.",
+        "Hinweis erteilt, dass der Schein möglicherweise nur als eine Sache abgerechnet wird; Mandantin betrifft das nicht."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "tabelle",
+      "titel": "Tätigkeitsliste aus der Aktenverwaltung",
+      "von": "Kanzlei Loibl",
+      "an": "Akte",
+      "datum": "2026-04-16",
+      "text": [
+        "Datum | Tätigkeit | Thema | Dauer in Minuten",
+        "17.02.2026 | Erstgespräch | Umgang, Hausrat und Pkw, Kredit | 70",
+        "24.02.2026 | Schreiben an Gegenseite | Umgang | 35",
+        "18.03.2026 | Telefonat mit Gegenseite | Umgang Osterferien | 15",
+        "19.03.2026 | Schreiben an Gegenseite | Hausrat und Pkw | 30",
+        "24.03.2026 | Schreiben an Gegenseite, Kontoauszüge gesichtet | Kredit | 45",
+        "10.04.2026 | Antwort der Gegenseite ausgewertet, Rücksprache Mandantin | Umgang, Kredit | 25"
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "chat",
+      "titel": "Kurzer Austausch im Kanzleichat",
+      "von": "Dr. Hanna Loibl",
+      "an": "Rechtsanwalt Vinzenz Praml, Kanzlei Loibl",
+      "datum": "2026-05-15",
+      "text": [
+        "Loibl: Achleitner, nur eine Geschäftsgebühr festgesetzt. Erinnerung?",
+        "Praml: Nürnberg und Schleswig sagen doch bis zu vier Komplexe. Aber Kredit und Hausrat könnten beim selben Komplex landen. Wie hoch wäre der Beschwerdewert, falls das Amtsgericht nicht mitgeht?",
+        "Loibl: Zwei Gebühren mit Pauschale und Steuer. Muss ich nachrechnen, die Grenze hat sich geändert.",
+        "Praml: Dann gleich Zulassung der Beschwerde mitbeantragen."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "brief",
+      "titel": "Stellungnahme des Bezirksrevisors",
+      "von": "Bezirksrevisor bei dem Landgericht Regensburg",
+      "an": "Amtsgericht Regensburg",
+      "datum": "2026-07-21",
+      "text": [
+        "Zu der Erinnerung der Rechtsanwältin Dr. Loibl gegen die Festsetzung vom 7. Mai 2026 wird Stellung genommen. Die Festsetzung ist nicht zu beanstanden. Der Berechtigungsschein bezeichnet eine Angelegenheit.",
+        "Hilfsweise: Selbst bei Zugrundelegung der Auffassung, dass bei Trennung mehrere Komplexe in Betracht kommen, wären Haushaltsgegenstände und Kredit als vermögensrechtliche Folgen demselben Komplex zuzuordnen. Zum Umgang ist lediglich ein Schreiben gefertigt worden. Mehr als zwei Angelegenheiten kämen danach keinesfalls in Betracht."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "eml",
+      "titel": "Er hat wegen dem Auto unterschrieben",
+      "von": "Ronja Achleitner",
+      "an": "Kanzlei Loibl",
+      "datum": "2026-07-29",
+      "text": [
+        "Guten Tag Frau Dr. Loibl, Korbinian hat mir gestern den Zettel wegen dem Kombi unterschrieben zurückgegeben. Ich darf ihn bis 31. Dezember fahren und zahle dafür Versicherung und Steuer, er verzichtet solange auf die Herausgabe. Die Werkbank hat er abgeholt.",
+        "Beim Kredit sagt er weiter nein. Muss ich deswegen noch einmal zum Amtsgericht?"
+      ]
+    },
+    {
+      "ordner": "Vorlagen",
+      "typ": "tabelle",
+      "titel": "Abgrenzungsblatt Angelegenheiten",
+      "von": "Kanzlei Loibl",
+      "an": "Bearbeitende Person",
+      "datum": "2026-05-15",
+      "text": [
+        "Anliegen | Gegner | Rechtsfrage | Tätigkeit mit Datum | Zuordnung | Begründung | Risiko",
+        "Umgang | [ ] | [ ] | [ ] | [ ] | [ ] | [ ]",
+        "Hausrat und Pkw | [ ] | [ ] | [ ] | [ ] | [ ] | [ ]",
+        "Kredit | [ ] | [ ] | [ ] | [ ] | [ ] | [ ]",
+        "Ergebnis | [beantragt] | [festgesetzt] | [Differenz] | [Beschwerdewert] | [Rechtsbehelf] | [ ]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "erinnerung-oldenburg",
+  "titel": "Das Jobcenter soll es selbst erklären",
+  "ort": "Oldenburg",
+  "einstieg": "Swantje Feddersen arbeitet in einer Bäckerei und stockt auf; sie lebt mit ihrem Sohn Jonte. Das Jobcenter fordert Geld zurück. Für den Widerspruch wollte sie zum Anwalt, doch das Amtsgericht hat den Berechtigungsschein abgelehnt: Sie könne sich vom Jobcenter beraten lassen oder einem Sozialverband beitreten. Die Frist für den Widerspruch läuft. Sie wendet sich an Frau Tammen, die ehrenamtlich die Formularhilfe im Stadtteiltreff Kreyenbrück betreut; der Treff gehört zu einem Wohlfahrtsverband, dessen Juristin die Formularhilfe anleitet. Beim Sozialverband hat sich ihre Schwester Wiebke erkundigt.",
+  "auftrag": "Helfen Sie Frau Tammen. Welche Fristen laufen, was kann Frau Feddersen gegen den Beschluss des Amtsgerichts tun, und was kostet das? Schreiben Sie das Schriftstück, das Frau Feddersen diese Woche abgeben kann; die Juristin des Verbands sieht es vor der Abgabe durch.",
+  "unterlagen": [
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Ablehnung vom Amtsgericht – können Sie mir beim Schreiben helfen?",
+      "von": "Swantje Feddersen",
+      "an": "Frau Tammen, Formularhilfe im Stadtteiltreff Kreyenbrück",
+      "datum": "2026-03-28",
+      "text": [
+        "Hallo Frau Tammen, Sie haben mir im Winter mit dem Antrag für die Klassenfahrt geholfen. Jetzt habe ich ein größeres Problem. Das Jobcenter will 1.243,50 Euro zurück, weil ich angeblich meinen Lohn zu spät gemeldet habe. Das stimmt so nicht, ich habe den Arbeitsvertrag im Januar in den Briefkasten am Eingang geworfen.",
+        "Ich war beim Amtsgericht wegen einem Schein für den Anwalt. Die Dame dort hat gesagt, das Jobcenter müsse mich beraten und ich könne auch in den Sozialverband gehen. Dann kam der Beschluss mit der Post. Ich hänge alles an. Mittwoch habe ich frei, da könnte ich ab neun Uhr kommen.",
+        "Meine Schwester sagt, ich soll Beschwerde beim Landgericht einlegen. Geht das? Ich will nichts falsch machen und ich kann mir keine Gebühren leisten."
+      ],
+      "anlage_nr": 3
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Aufhebungs- und Erstattungsbescheid",
+      "von": "Jobcenter Oldenburg, Team 412",
+      "an": "Swantje Feddersen",
+      "datum": "2026-03-16",
+      "text": [
+        "Die Bewilligung von Leistungen zur Sicherung des Lebensunterhalts wird für die Monate Januar bis März 2026 teilweise aufgehoben. Sie haben ab dem 12. Januar 2026 Einkommen aus einer Beschäftigung bei der Bäckerei Onken erzielt und dies erst Anfang März 2026 mit der Lohnabrechnung für Februar mitgeteilt.",
+        "Für den genannten Zeitraum sind Leistungen in Höhe von 1.243,50 Euro zu erstatten. Die Berechnung entnehmen Sie der Anlage. Der Betrag wird ab Mai 2026 mit 30 Prozent des Regelbedarfs gegen Ihre laufenden Leistungen aufgerechnet, sofern Sie nicht vorher zahlen.",
+        "Rechtsbehelfsbelehrung: Gegen diesen Bescheid kann innerhalb eines Monats nach Bekanntgabe Widerspruch erhoben werden. Der Widerspruch ist schriftlich oder zur Niederschrift bei der im Briefkopf genannten Stelle einzulegen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Beschluss über den Antrag auf Beratungshilfe",
+      "von": "Amtsgericht Oldenburg (Oldb), Rechtspflegerin Harms",
+      "an": "Swantje Feddersen",
+      "datum": "2026-03-25",
+      "text": [
+        "In der Beratungshilfesache Feddersen, Geschäftsnummer 17 II 388/26, wird der Antrag vom 24. März 2026 auf Bewilligung von Beratungshilfe für die Angelegenheit „Widerspruch gegen den Bescheid des Jobcenters vom 16. März 2026“ zurückgewiesen.",
+        "Gründe: Der Antragstellerin stehen andere zumutbare Möglichkeiten der Hilfe zur Verfügung. Das Jobcenter ist nach § 14 SGB I zur Beratung verpflichtet und kann den Bescheid erläutern. Die Einlegung eines Widerspruchs ist ohne anwaltliche Hilfe möglich; eine Begründung ist nicht vorgeschrieben. Darüber hinaus bieten die Sozialverbände ihren Mitgliedern sozialrechtliche Beratung zu einem geringen Monatsbeitrag an.",
+        "Rechtsbehelfsbelehrung: Gegen diesen Beschluss ist die Erinnerung statthaft. Sie ist schriftlich oder zu Protokoll der Geschäftsstelle bei dem Amtsgericht Oldenburg (Oldb) einzulegen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Was am Schalter gesagt wurde",
+      "von": "Swantje Feddersen",
+      "an": "Frau Tammen, Formularhilfe im Stadtteiltreff Kreyenbrück",
+      "datum": "2026-03-24",
+      "text": [
+        "Dienstag gegen halb elf in der Rechtsantragstelle, Zimmer im Erdgeschoss. Ich hatte den Bescheid, den Bewilligungsbescheid vom Dezember, die Lohnabrechnungen und den Mietvertrag dabei. Das Formular habe ich dort ausgefüllt.",
+        "Die Rechtspflegerin hat den Bescheid kurz angesehen und gesagt, da müsse ich nur „Ich lege Widerspruch ein“ hinschreiben, das Amt prüfe dann alles von selbst. Ich habe gesagt, dass ich die Rechnung in der Anlage nicht verstehe und nicht weiß, wie ich beweisen soll, dass ich den Vertrag eingeworfen habe. Sie meinte, das könne mir die Sachbearbeiterin erklären.",
+        "Ich habe gefragt, ob ich das schriftlich bekomme. Sie sagte, der Beschluss komme mit der Post."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "tabelle",
+      "titel": "Haushaltsblatt März",
+      "von": "Swantje Feddersen",
+      "an": "Frau Tammen, Formularhilfe im Stadtteiltreff Kreyenbrück",
+      "datum": "2026-03-28",
+      "text": [
+        "Position | Betrag im Monat | Nachweis",
+        "Lohn Bäckerei Onken, netto | 642,18 Euro | Abrechnung Februar",
+        "Leistungen Jobcenter für mich und Jonte | 688,40 Euro | Bescheid vom 18. Dezember 2025",
+        "Kindergeld | 259,00 Euro | Kontoauszug",
+        "Miete mit Nebenkosten und Heizung | 612,00 Euro | Mietvertrag, Abschlagsplan",
+        "Strom | 54,00 Euro | Abschlag",
+        "Monatskarte Bus | 49,00 Euro | Abo-Bestätigung",
+        "Sparbuch Jonte | 325,00 Euro Guthaben | Sparbuch",
+        "Girokonto am 26. März | 87,12 Euro | Kontoauszug"
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Bescheinigung über den Beginn der Beschäftigung",
+      "von": "Bäckerei Onken, Inhaberin Gesa Onken",
+      "an": "Swantje Feddersen",
+      "datum": "2026-03-26",
+      "text": [
+        "Frau Swantje Feddersen ist seit dem 12. Januar 2026 bei uns als Verkäuferin in Teilzeit mit 18 Wochenstunden beschäftigt. Der Arbeitsvertrag wurde am 8. Januar 2026 unterschrieben. Frau Feddersen hat am selben Tag um eine zweite Ausfertigung „für das Amt“ gebeten und diese erhalten.",
+        "Die erste Lohnzahlung für Januar erfolgte anteilig am 28. Januar 2026."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "chat",
+      "titel": "Nachrichten mit der Schwester wegen Sozialverband",
+      "von": "Swantje Feddersen",
+      "an": "Wiebke Feddersen, Schwester",
+      "datum": "2026-03-26",
+      "text": [
+        "Wiebke: Hab beim Verband angerufen wo Mama drin war. Die nehmen dich sofort, aber Beratung gibts erst nach Aufnahme und für Sachen die vorher schon laufen machen die nix. Stand auch in dem Zettel.",
+        "Swantje: Was kostet das",
+        "Wiebke: 7,50 im Monat, mindestens ein Jahr. Und Termin in der Sprechstunde frühestens übernächsten Monat.",
+        "Swantje: Dann ist die Frist rum. Ich frag Frau Tammen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Auskunft zur Mitgliedschaft und Beratung",
+      "von": "Sozialverband Weser-Ems, Kreisgeschäftsstelle Oldenburg",
+      "an": "Swantje Feddersen",
+      "datum": "2026-03-25",
+      "text": [
+        "Vielen Dank für Ihre Anfrage. Die sozialrechtliche Beratung und Vertretung steht unseren Mitgliedern offen. Der Beitrag beträgt derzeit 7,50 Euro monatlich bei einer Mindestlaufzeit von zwölf Monaten.",
+        "Bitte beachten Sie: In Angelegenheiten, in denen der Bescheid vor dem Beitritt ergangen ist, übernehmen wir nach unserer Satzung keine Vertretung. Eine allgemeine Erstauskunft ist frühestens in der Sprechstunde am 15. Mai 2026 möglich."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "AW: Frage zu meinem Bescheid vom 16.03.",
+      "von": "Jobcenter Oldenburg, Team 412, Frau Lüers",
+      "an": "Swantje Feddersen",
+      "datum": "2026-03-19",
+      "text": [
+        "Sehr geehrte Frau Feddersen, zu Ihrer Nachricht vom 18. März: Ein Eingang Ihres Arbeitsvertrags im Januar ist hier nicht verzeichnet. Die Berechnung in der Anlage entspricht den gesetzlichen Vorgaben.",
+        "Wenn Sie mit dem Bescheid nicht einverstanden sind, nutzen Sie bitte den Widerspruch. Eine telefonische Erörterung der Berechnung ist mir aus Zeitgründen leider nicht möglich."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "brief",
+      "titel": "Eingangsbestätigung und Aufforderung zur Begründung",
+      "von": "Jobcenter Oldenburg, Widerspruchsstelle",
+      "an": "Swantje Feddersen",
+      "datum": "2026-04-16",
+      "text": [
+        "Ihr Widerspruch vom 10. April 2026 gegen den Bescheid vom 16. März 2026 ist hier eingegangen. Eine Begründung liegt bislang nicht vor.",
+        "Bitte teilen Sie bis zum 7. Mai 2026 mit, aus welchen Gründen Sie den Bescheid für rechtswidrig halten, und fügen Sie Nachweise bei. Andernfalls wird nach Aktenlage entschieden. Der Widerspruch hat hinsichtlich der Erstattung aufschiebende Wirkung; über die angekündigte Aufrechnung wird gesondert entschieden."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "eml",
+      "titel": "Anruf vom Gericht",
+      "von": "Swantje Feddersen",
+      "an": "Frau Tammen, Formularhilfe im Stadtteiltreff Kreyenbrück",
+      "datum": "2026-04-20",
+      "text": [
+        "Hallo Frau Tammen, heute hat die Rechtspflegerin angerufen. Sie bleibt bei ihrer Meinung und gibt die Sache jetzt an den Richter. Ob ich noch etwas schicken will, hat sie gefragt.",
+        "Ich habe den Brief vom Jobcenter wegen der Begründung bekommen, den hänge ich an. Soll das Gericht den auch haben? Und der Zettel vom Sozialverband lag bei meinem ersten Schreiben nicht dabei, den hatte ich da noch nicht."
+      ],
+      "anlage_nr": 10
+    },
+    {
+      "ordner": "Vorlagen",
+      "typ": "tabelle",
+      "titel": "Fristen- und Vorgangsblatt",
+      "von": "Formularhilfe im Stadtteiltreff Kreyenbrück",
+      "an": "Bearbeitende Person",
+      "datum": "2026-03-28",
+      "text": [
+        "Vorgang | Datum des Schreibens | Zugang und Beleg | Frist und Rechtsgrundlage | Erledigt am",
+        "Bescheid Jobcenter | [Datum] | [Zugang, Umschlag?] | [Fristende] | [ ]",
+        "Beschluss Amtsgericht | [Datum] | [Zugang] | [Frist?] | [ ]",
+        "Aufforderung zur Begründung | [Datum] | [Zugang] | [Fristende] | [ ]",
+        "Nächster Schritt | [wer] | [bis wann] | [Kosten] | [ ]"
+      ]
+    }
+  ]
+}

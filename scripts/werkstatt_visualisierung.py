@@ -185,6 +185,7 @@ LABEL_OVERRIDES = {
     "aktenanleger": "die Eröffnung und Zuordnung der Akte",
     "umwandlungssteuerrecht": "die steuerliche Umstrukturierung",
     "allgemeines-notariat": "die notarielle Amtsentscheidung",
+    "beratungshilfe-prozesskostenhilfe": "Beratungshilfe und Prozesskostenhilfe",
     "jugendmedienschutz-und-medienangebote": "Jugendmedienschutz und Medienangebote",
     "sozialversicherungspflicht-pruefer": "Sozialversicherungsstatus",
     "compliance-abteilung-grosskonzern": "Compliance in der Industrie",
@@ -198,6 +199,13 @@ LABEL_OVERRIDES = {
 # Diese Mandate brauchen auch eine eigene Datengrundlage und ein passendes Ergebnis,
 # nicht nur eine andere Zeichnung innerhalb der allgemeinen Themenfamilie.
 ROUTE_OVERRIDES = {
+    "beratungshilfe-prozesskostenhilfe": (
+        "Welche Frist läuft, welcher Rechtsbehelf ist statthaft, und trägt die belegte wirtschaftliche Lage die beantragte Hilfe?",
+        "Zeige zuerst eine Zeittafel mit Antrag, Entscheidung, Zugang und Fristende. Stelle daneben die Berechnung der Bedürftigkeit als Tabelle mit Position, Betrag, Beleg und Rechtsgrundlage.",
+        "Bei einer Nachreichung zeige, welche Zeile der Berechnung, welcher Ablehnungsgrund oder welche Frist sich ändert, und passe den betroffenen Absatz im Schriftstück an. Angaben aus der Erklärung über die wirtschaftlichen Verhältnisse bleiben in der Ansicht für das Gericht.",
+        "Hilfeart und Verfahrensstand, Entscheidung mit Zugang, Ablehnungsgrund im Wortlaut, Einkommens- und Vermögensposition mit Beleg, verwendeter Freibetrag mit Stand, Rechtsquelle und offener Punkt",
+        "der ausformulierte Antrag, die Erinnerung, Beschwerde oder Rüge, der Vergütungsantrag oder der Beschlussentwurf mit vorangestellter Frist und benanntem Kostenrisiko",
+    ),
     "fachanwalt-familienrecht": (
         "Welche Entscheidung steht für welchen Elternteil, welches Kind oder welchen Ehegatten an, und welchen Unterschied macht der streitige Beleg?",
         "Ordne bei Geldfragen jeder Person und Periode die Aktenstelle, den Betrag und die Rechenfolge zu. Bei Sorge und Umgang vergleiche tatsächliche Betreuung, Anhörung und sichere Übergabe.",

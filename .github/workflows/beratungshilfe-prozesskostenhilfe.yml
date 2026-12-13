@@ -1,0 +1,26 @@
+name: Beratungshilfe, Prozesskostenhilfe und vier Fallakten
+
+on:
+  pull_request:
+    paths:
+      - 'beratungshilfe-prozesskostenhilfe/testakten/**'
+      - 'scripts/data/beratungshilfe-prozesskostenhilfe/**'
+      - 'scripts/build-beratungshilfe-prozesskostenhilfe.py'
+      - 'scripts/akteneingang/**'
+      - '.github/workflows/beratungshilfe-prozesskostenhilfe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pruefung:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Fallakten, Prüfsummen und Seitenzahlen mit den Quellen abgleichen
+        run: python scripts/build-beratungshilfe-prozesskostenhilfe.py

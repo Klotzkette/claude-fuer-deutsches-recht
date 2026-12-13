@@ -328,6 +328,16 @@
       }
     },
     {
+      "name": "beratungshilfe-prozesskostenhilfe",
+      "version": "1.0.0",
+      "description": "Beratungshilfe, Prozess- und Verfahrenskostenhilfe für Rechtsuchende, Kanzleien, Beratungsstellen und Gerichte: Antrag, Bedürftigkeit, Rechtsbehelfe bis zur Anhörungsrüge, Vergütung und Kosten. Siebzehn Skills mit geprüften, frei zugänglichen Quellen.",
+      "author": {
+        "name": "Klotzkette",
+        "email": "39582916+Klotzkette@users.noreply.github.com"
+      },
+      "source": "./beratungshilfe-prozesskostenhilfe"
+    },
+    {
       "name": "bereicherungs-und-anfechtungsrecht-pruefer",
       "source": "./bereicherungs-und-anfechtungsrecht-pruefer",
       "description": "Mechanisches Durchprüfen von Bereicherungsrecht §§ 812 ff. BGB, AnfG und Insolvenzanfechtung §§ 129-147 InsO. Mit KI-Screening von Schuldnerakten, § 135 Gesellschafterdarlehen, Bargeschäft § 142 und Verteidigung des Anfechtungsgegners. Keine Rechtsberatung.",

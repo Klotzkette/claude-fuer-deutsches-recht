@@ -1,0 +1,244 @@
+{
+  "id": "pkh-entscheidung-kassel",
+  "titel": "Die Police und das Getriebe",
+  "ort": "Kassel",
+  "einstieg": "Jannik Osterloh, Lagerist in Kassel, hat einen gebrauchten Kombi beim Autohaus Köhnlein gekauft. Nach knapp drei Monaten fällt das Getriebe aus; der Händler spricht von Verschleiß. Für die Klage auf Rückzahlung des Kaufpreises beantragt Osterloh, vertreten durch Rechtsanwältin Aydemir, Prozesskostenhilfe. In seiner Erklärung steht eine Lebensversicherung, und der Händler will über seinen Anwalt Dr. Lüdecke die Erklärung sehen.",
+  "auftrag": "Sie sind Carla Nientiedt, Referendarin im Dezernat von Richterin am Amtsgericht Dr. Vollrath. Bereiten Sie die Entscheidung über den Antrag vor: Votum mit offenem Rechenweg, Beschlussentwurf und, falls vor der Entscheidung noch etwas zu veranlassen ist, die Verfügung dazu. Prüfen Sie gesondert, was der Gegner erfahren darf.",
+  "unterlagen": [
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "PKH Osterloh gegen Köhnlein – bitte Votum und Entwurf",
+      "von": "Dr. Imke Vollrath, Richterin am Amtsgericht",
+      "an": "Carla Nientiedt, Referendarin",
+      "datum": "2026-02-09",
+      "text": [
+        "Liebe Frau Nientiedt, in der Sache 410 C 311/26 liegt jetzt die Stellungnahme des Gegners vor. Ich hänge Ihnen den Antrag mit dem Klageentwurf an; die übrigen Stücke finden Sie in der Akte. Bitte schreiben Sie mir ein kurzes Votum und einen Beschlussentwurf.",
+        "Drei Dinge möchte ich ausdrücklich beantwortet haben. Erstens: Reicht das für die Erfolgsaussicht, obwohl der Händler Verschleiß einwendet? Zweitens: Was machen wir mit der Lebensversicherung, und muss ich dazu vorher etwas veranlassen? Drittens: Der Gegnervertreter will die Erklärung über die wirtschaftlichen Verhältnisse sehen. Bekommt er sie?",
+        "Rechnen Sie bitte so, dass ich jeden Schritt nachvollziehen kann, und schreiben Sie dazu, mit welchem Stand der Freibeträge Sie gerechnet haben. Donnerstag reicht."
+      ],
+      "anlage_nr": 2
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Antrag auf Prozesskostenhilfe mit Klageentwurf",
+      "von": "Rechtsanwältin Selin Aydemir, Kassel",
+      "an": "Amtsgericht Kassel",
+      "datum": "2026-01-20",
+      "text": [
+        "Namens des Antragstellers Jannik Osterloh beantrage ich, ihm für die beabsichtigte Klage gegen Malte Köhnlein, handelnd unter Autohaus Köhnlein e.K., Prozesskostenhilfe zu bewilligen und mich beizuordnen. Die Erklärung über die persönlichen und wirtschaftlichen Verhältnisse nebst Belegen ist in gesondertem Umschlag beigefügt.",
+        "Klageentwurf: Der Beklagte wird verurteilt, an den Kläger 4.645,34 Euro nebst Zinsen zu zahlen, Zug um Zug gegen Rückgabe des Pkw Skoda Octavia Combi, Erstzulassung 2017. Es wird festgestellt, dass sich der Beklagte mit der Rücknahme in Annahmeverzug befindet.",
+        "Der Kläger kaufte das Fahrzeug am 12. September 2025 als Verbraucher zum Preis von 4.800 Euro; es wurde am 19. September 2025 übergeben. Am 2. Dezember 2025 fiel das Doppelkupplungsgetriebe aus. Die Werkstatt Hempel stellte einen Defekt der Mechatronik fest. Der Beklagte hat die mit Schreiben vom 11. Dezember 2025 verlangte Nachbesserung am 18. Dezember 2025 abgelehnt. Der Kläger ist am 8. Januar 2026 vom Kaufvertrag zurückgetreten. Für 3.280 gefahrene Kilometer lässt er sich 154,66 Euro anrechnen.",
+        "Beweis: Sachverständigengutachten; Zeugnis des Kfz-Meisters Volkmar Hempel; Kaufvertrag, Befund der Werkstatt, Schriftwechsel (Anlagen K 1 bis K 5). Der Mangel hat sich innerhalb eines Jahres seit der Übergabe gezeigt."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Kaufvertrag über ein gebrauchtes Kraftfahrzeug (Auszug)",
+      "von": "Autohaus Köhnlein e.K.",
+      "an": "Jannik Osterloh",
+      "datum": "2025-09-12",
+      "text": [
+        "Verkäufer: Autohaus Köhnlein e.K., Inhaber Malte Köhnlein, Kassel. Käufer: Jannik Osterloh, Kassel. Fahrzeug: Skoda Octavia Combi 1.4 TSI mit Doppelkupplungsgetriebe, Erstzulassung März 2017, Laufleistung laut Tacho 148.200 km, zwei Vorbesitzer. Kaufpreis 4.800 Euro, zahlbar bei Übergabe am 19. September 2025.",
+        "Handschriftlicher Zusatz: „Gekauft wie gesehen und Probe gefahren. Keine Garantie.“ Vorgedruckt: „Der Verkäufer verkauft das Fahrzeug im Rahmen seines Gewerbebetriebs.“",
+        "Übergabeprotokoll vom 19. September 2025: Fahrzeug fahrbereit, keine Warnleuchten, Probefahrt 12 Kilometer ohne Beanstandung. Unterschriften beider Seiten."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Befund und Kostenvoranschlag",
+      "von": "Kfz-Meisterbetrieb Hempel, Kassel",
+      "an": "Jannik Osterloh",
+      "datum": "2025-12-05",
+      "text": [
+        "Fahrzeug am 2. Dezember 2025 eingeschleppt, Laufleistung 151.480 km. Kein Kraftschluss in den Gängen 1, 3, 5 und 7. Fehlerspeicher: Druckspeicher der Mechatronik, Fehler sporadisch seit 148.930 km abgelegt.",
+        "Befund: Mechatronikeinheit des Doppelkupplungsgetriebes defekt. Das Kupplungspaket zeigt altersgemäßen Verschleiß. Ob der Defekt der Mechatronik schon länger angelegt war, lässt sich ohne Zerlegung und Prüfung des Bauteils nicht sicher sagen.",
+        "Kostenvoranschlag: Austausch der Mechatronik, Getriebeöl, Grundeinstellung, 2.940,00 Euro einschließlich Umsatzsteuer."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Aufforderung zur Reparatur",
+      "von": "Jannik Osterloh",
+      "an": "Autohaus Köhnlein e.K.",
+      "datum": "2025-12-11",
+      "text": [
+        "Sehr geehrter Herr Köhnlein, der Octavia, den ich im September bei Ihnen gekauft habe, ist am 2. Dezember liegen geblieben. Die Werkstatt sagt, die Mechatronik vom Getriebe ist kaputt. Den Befund lege ich bei.",
+        "Ich fordere Sie auf, das Auto bis zum 29. Dezember 2025 auf Ihre Kosten zu reparieren. Es steht bei der Firma Hempel und kann dort abgeholt werden. Ich brauche den Wagen für die Frühschicht."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Antwort auf Ihre Reklamation",
+      "von": "Autohaus Köhnlein e.K.",
+      "an": "Jannik Osterloh",
+      "datum": "2025-12-18",
+      "text": [
+        "Sehr geehrter Herr Osterloh, eine Reparatur auf unsere Kosten lehnen wir ab. Bei einem neun Jahre alten Fahrzeug mit fast 150.000 Kilometern ist ein Getriebeschaden üblicher Verschleiß. Sie haben das Fahrzeug Probe gefahren und gekauft wie gesehen.",
+        "Bei der Übergabe war das Getriebe in Ordnung; das haben Sie unterschrieben. Was Sie in drei Monaten mit dem Wagen gemacht haben, wissen wir nicht. Aus Kulanz bieten wir Ihnen einen Werkstattgutschein über 300 Euro an. Das Angebot gilt bis zum Jahresende."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Rücktritt vom Kaufvertrag",
+      "von": "Rechtsanwältin Selin Aydemir, Kassel",
+      "an": "Autohaus Köhnlein e.K.",
+      "datum": "2026-01-08",
+      "text": [
+        "Namens meines Mandanten erkläre ich den Rücktritt vom Kaufvertrag vom 12. September 2025. Die gesetzte Frist zur Nachbesserung ist abgelaufen; Sie haben die Nachbesserung zudem verweigert.",
+        "Ich fordere Sie auf, bis zum 16. Januar 2026 den Kaufpreis abzüglich einer Nutzungsentschädigung von 154,66 Euro zu erstatten und das Fahrzeug bei der Firma Hempel abzuholen. Der handschriftliche Zusatz im Vertrag ändert an Ihrer Haftung gegenüber einem Verbraucher nichts."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "tabelle",
+      "titel": "Erklärung über die persönlichen und wirtschaftlichen Verhältnisse (Auszug)",
+      "von": "Jannik Osterloh",
+      "an": "Amtsgericht Kassel",
+      "datum": "2026-01-16",
+      "text": [
+        "Abschnitt | Angabe | Betrag | Beleg",
+        "Familienstand, Unterhalt | ledig, keine Kinder | – | –",
+        "Rechtsschutzversicherung | nein | – | –",
+        "Einkommen | Nettolohn als Fachkraft für Lagerlogistik, Durchschnitt Oktober bis Dezember 2025 | 1.864,12 Euro | drei Lohnabrechnungen",
+        "Abzüge | Haftpflicht- und Hausratversicherung | 14,35 Euro | Beitragsrechnungen",
+        "Abzüge | Monatskarte für den Weg zur Arbeit seit Dezember 2025 | 63,00 Euro | Abobestätigung",
+        "Wohnkosten | Miete 468,00 Euro, Nebenkosten 74,00 Euro, Heizung 70,00 Euro | 612,00 Euro | Mietvertrag, Abrechnung",
+        "Zahlungsverpflichtungen | Ratenkredit der Sparkasse für den Autokauf, Restschuld 1.349,60 Euro, letzte Rate März 2027 | 96,40 Euro | Kreditvertrag, Kontoauszug",
+        "Zahlungsverpflichtungen | Beitrag zur Lebensversicherung | 45,00 Euro | Beitragsmitteilung",
+        "Bankkonten | Girokonto | 388,51 Euro | Kontoauszug vom 15. Januar 2026",
+        "Bankkonten | Tagesgeld | 2.240,00 Euro | Kontoauszug",
+        "Lebensversicherung | Kapitallebensversicherung bei der Nordhessischen Leben a.G., Beginn 1. März 2012, Ablauf 1. März 2052, Rückkaufswert zum 31. Dezember 2025 | 11.930,00 Euro | Standmitteilung",
+        "Kraftfahrzeuge | der streitige Pkw, nicht fahrbereit | Kaufpreis 4.800,00 Euro | Kaufvertrag"
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Verfügung",
+      "von": "Amtsgericht Kassel, Abteilung 410, Richterin am Amtsgericht Dr. Vollrath",
+      "an": "Geschäftsstelle",
+      "datum": "2026-01-21",
+      "text": [
+        "1. Antrag und Klageentwurf formlos an den Antragsgegner mit Gelegenheit zur Stellungnahme binnen zwei Wochen, ob er die Voraussetzungen für die Bewilligung von Prozesskostenhilfe für gegeben hält.",
+        "2. Die Erklärung über die persönlichen und wirtschaftlichen Verhältnisse und die Belege werden nicht übersandt; sie bleiben im Sonderheft.",
+        "3. Wiedervorlage mit Eingang, spätestens in drei Wochen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Stellungnahme zum Antrag auf Prozesskostenhilfe",
+      "von": "Rechtsanwalt Dr. Henrik Lüdecke, Kassel",
+      "an": "Amtsgericht Kassel",
+      "datum": "2026-02-04",
+      "text": [
+        "Für den Antragsgegner beantrage ich, den Antrag zurückzuweisen. Die beabsichtigte Klage hat keine Aussicht auf Erfolg. Das Fahrzeug war bei Übergabe mangelfrei; das belegt das vom Antragsteller unterschriebene Übergabeprotokoll. Ein Defekt an einem Doppelkupplungsgetriebe nach neun Jahren ist Verschleiß und kein Mangel. Die eigene Werkstatt des Antragstellers bestätigt altersgemäßen Verschleiß.",
+        "Nach Auskunft eines Anwohners hat der Antragsteller das Fahrzeug im Herbst wiederholt mit einem beladenen Anhänger bewegt. Ein Fahr- oder Bedienfehler liegt nahe. Die Haftung ist im Übrigen ausgeschlossen: gekauft wie gesehen.",
+        "Die Rechtsverfolgung ist auch mutwillig. Der Antragsteller hat ein Kulanzangebot ausgeschlagen; eine Partei, die selbst zahlen müsste, hätte es angenommen.",
+        "Schließlich beantrage ich Einsicht in die Erklärung über die persönlichen und wirtschaftlichen Verhältnisse. Meinem Mandanten ist bekannt, dass der Antragsteller eine Lebensversicherung unterhält. Wer Rücklagen hat, braucht keine Hilfe der Staatskasse."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Vermerk der Geschäftsstelle",
+      "von": "Justizfachwirtin Opfermann",
+      "an": "Dr. Imke Vollrath, Richterin am Amtsgericht",
+      "datum": "2026-02-06",
+      "text": [
+        "Stellungnahme des Antragsgegners am 4. Februar 2026 eingegangen, Abschrift an die Antragstellervertreterin ist heute hinausgegangen.",
+        "Anruf von Rechtsanwältin Aydemir: Sie fragt nach dem Sachstand. Ihr Mandant fahre seit Dezember mit Bus und Bahn zur Frühschicht; das Fahrzeug stehe bei der Werkstatt, die ab März Standgeld berechnen wolle. Ich habe gesagt, dass die Akte der Richterin vorliegt."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "brief",
+      "titel": "Hinweis und Fristsetzung",
+      "von": "Amtsgericht Kassel, Abteilung 410, Richterin am Amtsgericht Dr. Vollrath",
+      "an": "Rechtsanwältin Selin Aydemir",
+      "datum": "2026-02-11",
+      "text": [
+        "Das Gericht weist darauf hin, dass der Rückkaufswert der angegebenen Lebensversicherung zusammen mit den Guthaben auf den Konten den Betrag übersteigt, der dem Antragsteller als kleinerer Barbetrag zu belassen ist. Soweit das der Fall ist, kommt der Einsatz der Versicherung für die Prozesskosten in Betracht, auch durch Beleihung.",
+        "Der Antragsteller erhält Gelegenheit, binnen zwei Wochen Umstände darzulegen und zu belegen, aus denen der Einsatz für ihn eine Härte wäre. Es wird gebeten, eine Auskunft des Versicherers zur Beleihung und die letzte Renteninformation vorzulegen."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "brief",
+      "titel": "Stellungnahme zum Hinweis vom 11. Februar 2026",
+      "von": "Rechtsanwältin Selin Aydemir, Kassel",
+      "an": "Amtsgericht Kassel",
+      "datum": "2026-02-24",
+      "text": [
+        "Die Lebensversicherung hat der Vater des Antragstellers 2012 für ihn abgeschlossen, als dieser seine Ausbildung begann; sie ist als Rente fürs Alter gedacht. Der Antragsteller zahlt die Beiträge seit 2015 selbst. Er möchte sie nicht antasten. Eine Kündigung nach vierzehn Jahren wäre wirtschaftlich unvernünftig.",
+        "Vorgelegt werden die Auskunft des Versicherers vom 17. Februar 2026 und die Renteninformation 2025. Der Antragsteller verdient als Lagerist nicht viel; seine gesetzliche Rente wird bescheiden ausfallen. Die Versicherung schließt diese Lücke.",
+        "Hilfsweise wird beantragt, Prozesskostenhilfe gegen Raten zu bewilligen."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "brief",
+      "titel": "Auskunft zu Ihrem Vertrag",
+      "von": "Nordhessische Leben a.G., Kundenservice",
+      "an": "Jannik Osterloh",
+      "datum": "2026-02-17",
+      "text": [
+        "Zu Ihrer Kapitallebensversicherung teilen wir mit: Der Vertrag endet am 1. März 2052 mit einer einmaligen Kapitalzahlung; eine Verrentung ist nicht vereinbart. Sie können den Vertrag jederzeit kündigen oder über ihn verfügen.",
+        "Eine Vorauszahlung auf die Versicherungsleistung (Policendarlehen) ist bis zur Höhe von 10.100,00 Euro möglich. Der Zins beträgt derzeit 4,9 Prozent im Jahr. Die Zinsen können auf Wunsch dem Darlehenskonto belastet werden; laufende Zahlungen sind dann nicht nötig. Die Vorauszahlung wird bei Ablauf mit der Versicherungsleistung verrechnet."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "tabelle",
+      "titel": "Renteninformation 2025 (Auszug)",
+      "von": "Deutsche Rentenversicherung Hessen",
+      "an": "Jannik Osterloh",
+      "datum": "2025-08-21",
+      "text": [
+        "Angabe | Betrag im Monat",
+        "Rente wegen voller Erwerbsminderung, wenn sie heute einträte | 1.038,74 Euro",
+        "bislang erreichte Anwartschaft auf Regelaltersrente | 512,38 Euro",
+        "Regelaltersrente, wenn wie im Durchschnitt der letzten fünf Jahre weiter eingezahlt wird, ohne Rentenanpassungen | 1.468,20 Euro"
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "brief",
+      "titel": "Ergänzende Stellungnahme",
+      "von": "Rechtsanwalt Dr. Henrik Lüdecke, Kassel",
+      "an": "Amtsgericht Kassel",
+      "datum": "2026-02-24",
+      "text": [
+        "Ich überreiche die Stellungnahme des Kfz-Sachverständigen Dipl.-Ing. Arndt Seebode vom 18. Februar 2026. Er hat das Fahrzeug nicht besichtigt, kommt aber nach dem Befund der Werkstatt Hempel zu dem Ergebnis, dass der Ausfall der Mechatronik mit hoher Wahrscheinlichkeit auf laufleistungsbedingten Verschleiß zurückgeht.",
+        "Damit steht fest, dass die Klage scheitern wird. Ein gerichtliches Gutachten wäre Verschwendung. Der Antrag ist schon mangels Erfolgsaussicht zurückzuweisen. An dem Antrag auf Einsicht in die Erklärung halte ich fest."
+      ]
+    },
+    {
+      "ordner": "Vorlagen",
+      "typ": "tabelle",
+      "titel": "Prüfbogen Prozesskostenhilfe",
+      "von": "Abteilung 410",
+      "an": "Bearbeitende Person",
+      "datum": "2026-02-09",
+      "text": [
+        "Prüfpunkt | Aktenstelle | Ergebnis | Noch zu veranlassen",
+        "Erfolgsaussicht | [ ] | [ ] | [ ]",
+        "Mutwilligkeit | [ ] | [ ] | [ ]",
+        "Einkommen und Abzüge | [ ] | [ ] | [ ]",
+        "Vermögen und Schonbetrag | [ ] | [ ] | [ ]",
+        "Härte | [ ] | [ ] | [ ]",
+        "Kosten des Rechtszugs | [ ] | [ ] | [ ]",
+        "Beiordnung | [ ] | [ ] | [ ]",
+        "Raten und Vermögensbeitrag | [ ] | [ ] | [ ]",
+        "Mitteilung an den Gegner | [ ] | [ ] | [ ]"
+      ]
+    }
+  ]
+}
