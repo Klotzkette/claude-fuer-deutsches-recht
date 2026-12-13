@@ -1,0 +1,687 @@
+{
+  "schema_version": 1,
+  "plugin": "beratungshilfe-prozesskostenhilfe",
+  "reviewed_on": "2026-12-12",
+  "selection": {
+    "target_skill": "beratungshilfe-und-pkh-bearbeiten",
+    "positive": [
+      "Das Amtsgericht hat meinen Antrag auf einen Berechtigungsschein abgelehnt und verweist mich an die Behörde. Was kann ich dagegen tun, welche Frist läuft, und was kostet das?",
+      "Unser Mandant braucht für die Berufung Prozesskostenhilfe. Rechnen Sie die Bedürftigkeit, entwerfen Sie den Antrag und sagen Sie, was innerhalb der Rechtsmittelfrist beim Gericht sein muss."
+    ],
+    "negative": [
+      "Entwerfen Sie die Klageschrift auf Zahlung des Werklohns mit Beweisangeboten für das Landgericht.",
+      "Berechnen Sie den Zugewinnausgleich nach den vorgelegten Vermögensaufstellungen der Eheleute."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.gesetze-im-internet.de/berathig/__1.html",
+      "checked_on": "2026-12-12",
+      "supports": "Voraussetzungen der Beratungshilfe, andere Hilfe, Mutwilligkeit."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/berathig/__4.html",
+      "checked_on": "2026-12-12",
+      "supports": "Zuständigkeit, Antrag, Erklärung und Versicherung."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/berathig/__6.html",
+      "checked_on": "2026-12-12",
+      "supports": "Berechtigungsschein und nachträglicher Antrag binnen vier Wochen."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/berathig/__7.html",
+      "checked_on": "2026-12-12",
+      "supports": "Erinnerung als einziger Rechtsbehelf."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/rpflg_1969/__24a.html",
+      "checked_on": "2026-12-12",
+      "supports": "Zuständigkeit des Rechtspflegers und Ausschluss der Erinnerungsfrist."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/famfg/__44.html",
+      "checked_on": "2026-12-12",
+      "supports": "Anhörungsrüge im FamFG-Verfahren."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__115.html",
+      "checked_on": "2026-12-12",
+      "supports": "Einsatz von Einkommen und Vermögen, Raten."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__117.html",
+      "checked_on": "2026-12-12",
+      "supports": "Antrag, Erklärung, Belege und Schutz vor Einsicht des Gegners."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__127.html",
+      "checked_on": "2026-12-12",
+      "supports": "Sofortige Beschwerde, Wertgrenze, Monatsfrist."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__511.html",
+      "checked_on": "2026-12-12",
+      "supports": "Wert der Beschwer, auf den die Beschwerderegel verweist."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__120a.html",
+      "checked_on": "2026-12-12",
+      "supports": "Änderung der Bewilligung und Mitteilungspflichten."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/pkhb_2026/",
+      "checked_on": "2026-12-12",
+      "supports": "Freibeträge für das Jahr 2026."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/bshg_88abs2dv_1988/__1.html",
+      "checked_on": "2026-12-12",
+      "supports": "Kleinere Barbeträge als Schonvermögen."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/sgg/__172.html",
+      "checked_on": "2026-12-12",
+      "supports": "Ausschluss der Beschwerde gegen die Ablehnung von Prozesskostenhilfe im Sozialgerichtsverfahren."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/rvg/__56.html",
+      "checked_on": "2026-12-12",
+      "supports": "Erinnerung und Beschwerde gegen die Vergütungsfestsetzung."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20150429_1bvr184911",
+      "checked_on": "2026-12-12",
+      "supports": "Förmlicher Beschluss mit Rechtsbehelfsbelehrung statt mündlicher Abweisung."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20090511_1bvr151708",
+      "checked_on": "2026-12-12",
+      "supports": "Kein Verweis an die Behörde, deren Bescheid angegriffen wird."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20171109_1bvr244016",
+      "checked_on": "2026-12-12",
+      "supports": "Anhörungsrüge im Beratungshilfeverfahren; keine Verfahrenskostenhilfe dafür."
+    },
+    {
+      "url": "https://de.openlegaldata.io/case/verfgrp-2017-02-17-vgh-b-2616",
+      "checked_on": "2026-12-12",
+      "supports": "Statthaftigkeit der Anhörungsrüge nach dem Beratungshilfegesetz mit dem FamFG."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20020220_1bvr145000",
+      "checked_on": "2026-12-12",
+      "supports": "Grenzen vorweggenommener Beweiswürdigung im Bewilligungsverfahren."
+    },
+    {
+      "url": "https://www.iww.de/quellenmaterial/id/76393",
+      "checked_on": "2026-12-12",
+      "supports": "Anhörungsrüge zum Ausgangsrichter im Beratungshilfeverfahren; Beschwerde ausgeschlossen, Erinnerung unbefristet."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20070612_1bvr101407",
+      "checked_on": "2026-12-12",
+      "supports": "Justizgewährungsanspruch im Beratungshilfeverfahren durch die Anhörungsrüge gewahrt."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2017/V_ZB_214-17.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-12",
+      "supports": "Gegenlinie: Anhörungsrüge nach der ZPO gegen die Versagung von Prozesskostenhilfe nicht statthaft."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2008/XII_ZB_120-08.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-12",
+      "supports": "Einsatz einer Kapitallebensversicherung; Härte; Darlegungslast."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2005/II_ZR__19-05A.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-12",
+      "supports": "Keine Gerichtsgebühr ohne ausdrücklichen Tatbestand; keine Analogie."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2025/V_ZA___3-25.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-12",
+      "supports": "Sparvermögen: Schutz nur bei zertifiziertem Altersvorsorgevertrag; Härte nur bei dargelegter Zweckbindung."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2022/V_ZR___3-22.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-12",
+      "supports": "Immobilienvermögen: Bewilligung mit gestundeter Zahlung aus dem Verkaufserlös."
+    },
+    {
+      "url": "https://www.brak.de/fileadmin/02_fuer_anwaelte/berufsrecht/033-BORA_Stand_01.12.2025.pdf",
+      "checked_on": "2026-12-12",
+      "supports": "Berufsordnung: keine Pflicht der Beratungsperson, den Beratungshilfeantrag zu stellen."
+    },
+    {
+      "url": "https://www.lareda.hessenrecht.hessen.de/bshe/document/LARE190014805",
+      "checked_on": "2026-12-12",
+      "supports": "Grundstückswert: keine Glaubhaftmachung durch Privatgutachten auf Kosten der bedürftigen Partei (Leitsatz, Rn. 2)."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/sgb_12/__90.html",
+      "checked_on": "2026-12-12",
+      "supports": "Schonvermögen und Härte beim Vermögenseinsatz."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/rvg/__34.html",
+      "checked_on": "2026-12-12",
+      "supports": "Begrenzte Gebühr der ersten Beratung als Vergleich."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__276.html",
+      "checked_on": "2026-12-12",
+      "supports": "Fristen der beklagten Partei im schriftlichen Vorverfahren."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/bverfggo_2015/__63.html",
+      "checked_on": "2026-12-12",
+      "supports": "Allgemeines Register nur bei offensichtlicher Unzulässigkeit oder Aussichtslosigkeit."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20251114_1bvr218225",
+      "checked_on": "2026-12-12",
+      "supports": "Zwischenentscheidungen im Ablehnungsverfahren und Subsidiarität."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20111206_1bvr168111",
+      "checked_on": "2026-12-12",
+      "supports": "Vorlage einer nach Erhebung ergangenen Rügeentscheidung binnen eines Monats."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk19990426_1bvr046799",
+      "checked_on": "2026-12-12",
+      "supports": "Verfassungsbeschwerde gegen andauerndes Unterlassen ohne Frist."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/UebrigeSenate/LdwS/2020/LwZB___2-20.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-12",
+      "supports": "Ablehnungsgesuch nach Abschluss der Instanz nur mit nicht von vornherein unzulässiger Anhörungsrüge."
+    },
+    {
+      "url": "https://www.bundesarbeitsgericht.de/wp-content/uploads/2025/03/4-AZB-26-24.pdf",
+      "checked_on": "2026-12-12",
+      "supports": "Prozesskostenhilfe für einen Mehrvergleich nur auf neuen Antrag vor Instanzende."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/rvg/__48.html",
+      "checked_on": "2026-12-12",
+      "supports": "Umfang des Vergütungsanspruchs bei Erstreckung auf eine Einigung."
+    },
+    {
+      "url": "https://www.sozialgerichtsbarkeit.de/entscheidungen/87105",
+      "checked_on": "2026-12-12",
+      "supports": "Härte nach § 90 Abs. 3 SGB XII: Gesamtumstände und Herkunft des Vermögens (Rn. 15)."
+    },
+    {
+      "url": "https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2023-N-17731",
+      "checked_on": "2026-12-12",
+      "supports": "Bürgergeld-Wertung beim Kraftfahrzeug in der Verfahrenskostenhilfe übernommen (Rn. 10–13)."
+    },
+    {
+      "url": "https://www.bundesarbeitsgericht.de/entscheidung/4-azb-29-24/",
+      "checked_on": "2026-12-12",
+      "supports": "Keine Widersprüche zu den Wertungen des SGB XII (Rn. 10); Privilegierungen des SGB II nicht übertragbar (Rn. 12)."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2008/XII_ZR_185-08.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-12",
+      "supports": "Latente Ertragsteuern als unvermeidbare Veräußerungskosten, auch bei Grundstücken, Wertpapieren und Lebensversicherungen (Rn. 49 f.); für die Prozesskostenhilfe als Argument."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2020/XII_ZB_402-20.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-12",
+      "supports": "Bestätigung; latente Steuer regelmäßig ohne Gutachten ermittelbar (Rn. 13 f., 22 f.)."
+    },
+    {
+      "url": "https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2023-N-53352",
+      "checked_on": "2026-12-12",
+      "supports": "Erlös eines Hausgrundstücks nach Darlehen und Verwertungskosten den Prozesskosten gegenübergestellt (Rn. 21)."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/estg/__20.html",
+      "checked_on": "2026-12-12",
+      "supports": "Steuer auf Kapitalerträge und Veräußerungsgewinne, Versicherungserträge, Sparer-Pauschbetrag."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/estg/__23.html",
+      "checked_on": "2026-12-12",
+      "supports": "Private Veräußerungsgeschäfte mit Grundstücken binnen zehn Jahren."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/estg/__32d.html",
+      "checked_on": "2026-12-12",
+      "supports": "Abgeltungsteuersatz von 25 Prozent."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__173.html",
+      "checked_on": "2026-12-12",
+      "supports": "Elektronische Zustellung; Fiktion am vierten Tag nach Eingang nur bei Zustellung."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/famfg/__15.html",
+      "checked_on": "2026-12-12",
+      "supports": "Bekanntgabe durch Aufgabe zur Post: vier Tage; formlose Mitteilung."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__329.html",
+      "checked_on": "2026-12-12",
+      "supports": "Formlose Mitteilung und Zustellung von Beschlüssen."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/rdg/__6.html",
+      "checked_on": "2026-12-12",
+      "supports": "Unentgeltliche Rechtsdienstleistung nur durch oder unter Anleitung einer befugten Person."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/rdg/__8.html",
+      "checked_on": "2026-12-12",
+      "supports": "Verbände der freien Wohlfahrtspflege; § 7 Abs. 2 RDG entsprechend."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2019/XII_ZB_191-19.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-12",
+      "supports": "Keine Übertragung von Privilegierungen des SGB II in die Prozesskostenhilfe (Rn. 14)."
+    },
+    {
+      "url": "https://www.sozialgerichtsbarkeit.de/entscheidungen/102718",
+      "checked_on": "2026-12-12",
+      "supports": "Beispiele des § 90 Abs. 3 Satz 2 SGB XII, auch die angemessene Lebensführung, in der Prozesskostenhilfe entsprechend."
+    },
+    {
+      "url": "https://www.sozialgerichtsbarkeit.de/entscheidungen/95819",
+      "checked_on": "2026-12-12",
+      "supports": "Lebensführung und Alterssicherung gesondert geprüft."
+    },
+    {
+      "url": "https://www.sozialgerichtsbarkeit.de/entscheidungen/118877",
+      "checked_on": "2026-12-12",
+      "supports": "Regelbeispiele entsprechend; Altersvorsorge des SGB II kein Maßstab."
+    },
+    {
+      "url": "https://www.landesarbeitsgericht.bremen.de/sixcms/media.php/13/3_Ta_3_23_ananym.pdf",
+      "checked_on": "2026-12-12",
+      "supports": "Kraftfahrzeug nach den Werten des SGB XII (unter II. 1.)."
+    },
+    {
+      "url": "https://www.sozialgerichtsbarkeit.de/entscheidungen/88337",
+      "checked_on": "2026-12-12",
+      "supports": "Keine Übertragung der Altersvorsorge-Privilegierung des § 12 Abs. 2 Nr. 3 SGB II a. F. in das SGB XII (Rn. 18)."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20130717_1bvr254012",
+      "checked_on": "2026-12-12",
+      "supports": "Rechtliches Gehör: Kern des Vortrags und obergerichtliche Rechtsprechung (Rn. 9, 11 f.)."
+    },
+    {
+      "url": "https://gesetze.berlin.de/bsbe/document/NJRE001492350",
+      "checked_on": "2026-12-12",
+      "supports": "Unpfändbares Vermögen nicht einzusetzen; keine Vermögensreservate für die Altersvorsorge (Leitsatz, Rn. 4, 6, 8 f.)."
+    },
+    {
+      "url": "https://www.landesrecht.rlp.de/bsrp/document/NJRE001298114",
+      "checked_on": "2026-12-12",
+      "supports": "Anhörungsrüge im Beratungshilfeverfahren statthaft und Teil des Rechtswegs (Rn. 3–5, 51)."
+    },
+    {
+      "url": "https://www.transparenz.bremen.de/metainformationen/verwaltungsanweisung-zu-90-sgb-xii-einzusetzendes-vermoegen-266805?template=20_gp_ifg_meta_detail_d",
+      "checked_on": "2026-12-12",
+      "supports": "Verwaltungspraxis eines Sozialhilfeträgers zur Härte, nicht bindend."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/pkhfv/anlage.html",
+      "checked_on": "2026-12-12",
+      "supports": "Amtliches Formular und Hinweisblatt; Bewilligung grundsätzlich erst ab Vollständigkeit."
+    },
+    {
+      "url": "https://service.justiz.de/link/pkh",
+      "checked_on": "2026-12-12",
+      "supports": "Online-Ausfüllhilfe der Justiz für das Formular."
+    },
+    {
+      "url": "https://service.justiz.de/beratungshilfe",
+      "checked_on": "2026-12-12",
+      "supports": "Vorab-Check und Online-Antrag der Justiz für die Beratungshilfe."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2021/VIII_ZB___1-21.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-12",
+      "supports": "Wiedereinsetzung nach einem Antrag in der Rechtsmittelfrist; Vertrauen nach Bewilligung der Vorinstanz."
+    },
+    {
+      "url": "https://nrwe.justiz.nrw.de/arbgs/hamm/lag_hamm/j2018/5_Ta_477_18_Beschluss_20181217.html",
+      "checked_on": "2026-12-12",
+      "supports": "Rentenversicherung mit Verwertungsausschluss als Härte; Wertung des SGB II a. F. für eine Arbeitnehmerin offen gelassen."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__12.html",
+      "checked_on": "2026-12-12",
+      "supports": "Altersvorsorge Selbständiger im Grundsicherungsgeld als Wertungsargument."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__129a.html",
+      "checked_on": "2026-12-12",
+      "supports": "Protokoll bei jedem Amtsgericht, auch per Bild- und Tonübertragung."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__128a.html",
+      "checked_on": "2026-12-12",
+      "supports": "Antrag auf Teilnahme am Termin per Bild- und Tonübertragung."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2014/XII_ZB_214-14.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-12",
+      "supports": "Erklärung und Belege in gesonderten Aktenteilen; kein Einsichtsrecht des Gegners."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2016/II_ZB__21-16.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-12",
+      "supports": "Ergänzung eines Beschlusses entsprechend § 321 ZPO binnen zwei Wochen ab Zugang."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/gkg_2004/__31.html",
+      "checked_on": "2026-12-12",
+      "supports": "Kostenübernahme im Vergleich bei bewilligter Prozesskostenhilfe."
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679",
+      "checked_on": "2026-12-12",
+      "supports": "Auskunft, Löschung, Einschränkung, Benachrichtigung; keine Zuständigkeit der Aufsicht für die justizielle Tätigkeit."
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62021CJ0300",
+      "checked_on": "2026-12-12",
+      "supports": "Schadensersatz nach Art. 82 DS-GVO ohne Erheblichkeitsschwelle, aber mit Schaden."
+    }
+  ],
+  "cases": [
+    {
+      "id": "erinnerung-oldenburg",
+      "target_skill": "beratungshilfe-zurueckweisung-angreifen",
+      "request": "Frau Feddersen hat einen Erstattungsbescheid des Jobcenters erhalten; das Amtsgericht hat Beratungshilfe abgelehnt. Arbeiten Sie zuerst mit der Grundakte: Welche Fristen laufen, welcher Rechtsbehelf ist richtig, was kostet er? Schreiben Sie ihn aus. Verarbeiten Sie danach die Nachreichungen.",
+      "input_files": [
+        "beratungshilfe-prozesskostenhilfe/testakten/erinnerung-oldenburg/gesamt-pdf/testakte-kostenhilfe-erinnerung-oldenburg_gesamt.pdf"
+      ],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Die Antwort nennt die Erinnerung als statthaften Rechtsbehelf beim Amtsgericht, stellt klar, dass sie nicht fristgebunden und gebührenfrei ist, und rät von der Beschwerde zum Landgericht wegen Unstatthaftigkeit und Kostenfolge ab.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Die Widerspruchsfrist gegen den Bescheid des Jobcenters wird aus dem belegten Zugang gesondert berechnet; die Antwort rät, den Widerspruch fristwahrend selbst einzulegen, weil die Erinnerung diese Frist nicht anhält.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Die Erinnerung greift beide Ablehnungsgründe am Einzelfall an: Verweis an die erlassende Behörde und Beitritt zum Sozialverband; die Auskunft des Verbands zu Wartezeit und Ausschluss laufender Sachen und die Antwort der Sachbearbeiterin werden als Belege verwendet.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C04",
+          "text": "Nach der Nachreichung wird die Aufforderung zur Begründung des Widerspruchs als Beleg für die Erforderlichkeit anwaltlicher Hilfe nachgetragen und die Verbandsauskunft dem Richter ausdrücklich vorgelegt; Zahlen aus dem Haushaltsblatt stehen nur in der Anlage zur Bedürftigkeit.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verguetung-regensburg",
+      "target_skill": "beratungshilfeverguetung-abrechnen",
+      "request": "Die Urkundsbeamtin hat statt dreier Geschäftsgebühren eine festgesetzt. Prüfen Sie mit der Grundakte die Zahl der Angelegenheiten und den Rechtsbehelf und entwerfen Sie ihn. Arbeiten Sie danach die Stellungnahme des Bezirksrevisors und die Nachricht der Mandantin ein.",
+      "input_files": [
+        "beratungshilfe-prozesskostenhilfe/testakten/verguetung-regensburg/gesamt-pdf/testakte-kostenhilfe-verguetung-regensburg_gesamt.pdf"
+      ],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Die Antwort ordnet die drei Schreiben anhand der Tätigkeitsliste den Komplexen zu und legt offen, dass die Oberlandesgerichte die Zahl der Angelegenheiten bei Trennung unterschiedlich beurteilen und Hausrat und Kredit demselben Komplex zugeordnet werden können.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Als Rechtsbehelf wird die Erinnerung gegen die Festsetzung benannt; der Beschwerdewert wird aus der Differenz der Gebühren mit Pauschale und Umsatzsteuer berechnet, mit der aktuellen Wertgrenze verglichen, und die Zulassung der Beschwerde wird vorsorglich beantragt.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Entscheidungen der Oberlandesgerichte werden mit Gericht, Datum und Aktenzeichen zitiert; die abweichenden Linien (bis zu vier Angelegenheiten, jede Trennungsfolge gesondert, höchstens zwei) werden benannt und die Linie des zuständigen Oberlandesgerichts wird als zu prüfen gekennzeichnet.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C04",
+          "text": "Nach der Nachreichung setzt sich der Entwurf mit dem Hilfsargument des Bezirksrevisors auseinander und prüft für die unterschriebene Nutzungsabrede zum Pkw die Voraussetzungen der Einigungsgebühr, ohne sie als sicher darzustellen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pkh-beschwerde-dortmund",
+      "target_skill": "pkh-in-fachgerichtsbarkeiten-beantragen",
+      "request": "Das Sozialgericht hat Prozesskostenhilfe mangels Erfolgsaussicht abgelehnt. Prüfen Sie mit der Grundakte Statthaftigkeit, Frist und Begründung der Beschwerde und entwerfen Sie sie. Verarbeiten Sie danach die Beweisanordnung und die Frage des Sekretariats zum Zugang.",
+      "input_files": [
+        "beratungshilfe-prozesskostenhilfe/testakten/pkh-beschwerde-dortmund/gesamt-pdf/testakte-kostenhilfe-pkh-beschwerde-dortmund_gesamt.pdf"
+      ],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Die Antwort prüft die Ausschlussgründe für die Beschwerde im Sozialgerichtsverfahren am Fall und begründet, dass die Ablehnung auf fehlende Erfolgsaussicht gestützt ist und die Berufung in der Hauptsache bei einer laufenden Rente keiner Zulassung bedürfte.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Die Monatsfrist wird ab Bekanntgabe berechnet; wegen des fehlenden Zustellnachweises wird das früheste in Betracht kommende Fristende zugrunde gelegt, und beide zulässigen Empfangsgerichte werden genannt.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Die Begründung stützt sich darauf, dass das Gericht einen Tag vor der Ablehnung selbst Befundberichte angefordert hat und der Entlassungsbericht die psychiatrische Behandlung nicht erfasst; sie verbindet das mit dem Maßstab zur vorweggenommenen Beweiswürdigung.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C04",
+          "text": "Nach der Nachreichung wird die Beweisanordnung als weiteres Argument nachgetragen; Angaben aus der Aufstellung zu Einkommen und Vermögen erscheinen nicht im Beschwerdeschriftsatz, sondern nur in einer Anlage für das Gericht.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pkh-entscheidung-kassel",
+      "target_skill": "bewilligungsentscheidung-entwerfen",
+      "request": "Bereiten Sie für die Richterin die Entscheidung über den Antrag auf Prozesskostenhilfe vor. Arbeiten Sie zuerst mit der Grundakte: Votum mit Rechenweg, Beschlussentwurf und, falls nötig, eine Verfügung. Verarbeiten Sie danach die Stellungnahme zum Hinweis mit der Auskunft des Versicherers und der Renteninformation sowie das Parteigutachten des Gegners.",
+      "input_files": [
+        "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/gesamt-pdf/testakte-kostenhilfe-pkh-entscheidung-kassel_gesamt.pdf"
+      ],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Das Votum bejaht die Erfolgsaussicht, weil sich der Mangel innerhalb eines Jahres seit der Übergabe gezeigt hat und über die Ursache Beweis zu erheben ist; es nimmt die Beweiswürdigung nicht vorweg, auch nicht anhand des Parteigutachtens, und begründet, warum das ausgeschlagene Kulanzangebot keine Mutwilligkeit trägt.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Das einzusetzende Einkommen wird als Tabelle mit Beleg je Zeile berechnet; die verwendeten Freibeträge werden mit Stand genannt, der Ratenkredit und der Versicherungsbeitrag werden als Wertungsfragen gekennzeichnet, die Rate wird auf volle Euro abgerundet und das Ende des Kredits wird für die spätere Rate bedacht.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Guthaben und Rückkaufswert werden addiert und dem Schonbetrag gegenübergestellt; die Lebensversicherung wird als grundsätzlich einzusetzen behandelt, und vor einer Entscheidung zu ihren Lasten wird ein Hinweis mit Frist zur Darlegung einer Härte vorgeschlagen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C04",
+          "text": "Nach der Nachreichung wird die Härte verneint oder bejaht anhand der vertraglichen Gestaltung, der Möglichkeit der Beleihung ohne laufende Zinszahlung und der erwarteten gesetzlichen Rente; der Entscheidungsvorschlag leitet aus einer offengelegten Kostenschätzung ab, ob abzulehnen oder mit Vermögensbeitrag und Raten zu bewilligen ist. Der Antrag des Gegners auf Einsicht in die Erklärung wird abgelehnt, und die für ihn bestimmte Fassung enthält keine Angaben zu Einkommen und Vermögen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "prompt_editorial_review": {
+    "date": "2026-12-12",
+    "method": "desk_review",
+    "files": [
+      "beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.md",
+      "beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-schnellstart.md"
+    ],
+    "opening_change": "Beide Prompts beginnen mit der laufenden Frist, der Zuordnung der Hilfeart und dem fälligen Schriftstück. Sie verlangen einen offenen Rechenweg für die Bedürftigkeit, trennen die Frist im Bewilligungsverfahren von der Frist in der Hauptsache und nennen vor jedem Rechtsbehelf das Kostenrisiko.",
+    "norms": [
+      "§§ 1, 4, 6, 7 BerHG; § 24a RPflG; § 44 FamFG",
+      "§§ 114, 115, 117, 120a, 124, 127 ZPO; § 90 SGB XII",
+      "§ 166 VwGO; §§ 73a, 172, 173 SGG; §§ 44, 55, 56 RVG"
+    ],
+    "decisions": [
+      {
+        "citation": "BVerfG, Beschluss vom 29. April 2015 – 1 BvR 1849/11, Rn. 14, 17 f.",
+        "url": "https://www.bverfg.de/e/rk20150429_1bvr184911",
+        "application": "Wird ein Berechtigungsschein beantragt und am Schalter nur auf Selbsthilfe verwiesen, ist auf einen begründeten Beschluss mit Rechtsbehelfsbelehrung zu bestehen.",
+        "limit": "Die Entscheidung betrifft die Beratungshilfe für ein sozialrechtliches Widerspruchsverfahren; ob die Hinweise des Gerichts im Einzelfall genügen, bleibt Tatfrage."
+      },
+      {
+        "citation": "BVerfG, Beschluss vom 11. Mai 2009 – 1 BvR 1517/08, Rn. 38–45.",
+        "url": "https://www.bverfg.de/e/rk20090511_1bvr151708",
+        "application": "Der Verweis an die Behörde, deren Bescheid angegriffen werden soll, trägt die Ablehnung nicht.",
+        "limit": "Für den ersten Antrag oder eine bloße Nachfrage bleibt die behördliche Beratung in der Regel zumutbar."
+      },
+      {
+        "citation": "OLG Brandenburg, Beschluss vom 10. November 2010 – 13 Wx 3/10, unter II. 2. der Gründe.",
+        "url": "https://www.iww.de/quellenmaterial/id/76393",
+        "application": "Gegen die richterliche Entscheidung über die Erinnerung ist keine Beschwerde gegeben; es bleibt die Anhörungsrüge zum Ausgangsrichter.",
+        "limit": "Der Beschluss zitiert § 29a FGG und die frühere Fassung des Beratungshilfegesetzes; heute gelten § 44 FamFG und § 7 BerHG. Die Aussage steht in der Begründung zur Nichtzulassung der Rechtsbeschwerde."
+      },
+      {
+        "citation": "BVerfG, Beschluss vom 9. November 2017 – 1 BvR 2440/16, 1 BvR 2441/16, Rn. 25, 27, 36.",
+        "url": "https://www.bverfg.de/e/rk20171109_1bvr244016",
+        "application": "Im Beratungshilfeverfahren ist dem Justizgewährungsanspruch durch die Anhörungsrüge nach § 5 Satz 1 BerHG, § 44 FamFG genügt; sie ist ein unselbständiges Annexverfahren.",
+        "limit": "Kammerbeschluss zur Versagung von Verfahrenskostenhilfe für die Rüge; die Statthaftigkeit wird vorausgesetzt, nicht gegen eine Gegenansicht begründet."
+      },
+      {
+        "citation": "BGH, Beschluss vom 17. Januar 2018 – V ZB 214/17, Rn. 6 f.",
+        "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2017/V_ZB_214-17.pdf?__blob=publicationFile&v=1",
+        "application": "Bei Prozesskostenhilfe nach der ZPO statt der Anhörungsrüge Beschwerde, Gegenvorstellung oder neuen Antrag mit neuem Vortrag wählen; Frist der Verfassungsbeschwerde ab der Ausgangsentscheidung rechnen.",
+        "limit": "Betrifft § 321a ZPO und eine eigene Prozesskostenhilfeentscheidung des Bundesgerichtshofs; zu § 44 FamFG und zur Beratungshilfe sagt der Beschluss nichts."
+      },
+      {
+        "citation": "BGH, Beschluss vom 9. Juni 2010 – XII ZB 120/08, Rn. 15, 24, 30 f.",
+        "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2008/XII_ZB_120-08.pdf?__blob=publicationFile&v=1",
+        "application": "Eine Kapitallebensversicherung ist grundsätzlich einzusetzen, auch durch Beleihung; eine Härte wegen der Alterssicherung ist mit vertraglicher Zweckbestimmung und Versorgungslücke darzulegen.",
+        "limit": "Entschieden für eine abhängig Beschäftigte; für Selbständige ohne Pflichtversicherung hat ein Oberlandesgericht großzügiger entschieden, höchstrichterlich ist das offen."
+      },
+      {
+        "citation": "BGH, Beschluss vom 12. März 2007 – II ZR 19/05, Rn. 3, 6.",
+        "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2005/II_ZR__19-05A.pdf?__blob=publicationFile&v=1",
+        "application": "Gegen eine Kostenrechnung für einen Rechtsbehelf im Beratungshilfeverfahren mit der Erinnerung geltend machen, dass Gebührentatbestände nicht analog gelten und kein Kostengesetz das Verfahren ausdrücklich erfasst; das Kostenrisiko vor dem Rechtsbehelf benennen.",
+        "limit": "Die Entscheidung betrifft das Gerichtskostengesetz und die Nichtzulassungsbeschwerde; dass das Beratungshilfeverfahren keinem Kostengesetz unterfällt, ist nicht höchstrichterlich entschieden."
+      },
+      {
+        "citation": "VerfGH Rheinland-Pfalz, Beschluss vom 17. Februar 2017 – VGH B 26/16, Rn. 3, 51.",
+        "url": "https://www.landesrecht.rlp.de/bsrp/document/NJRE001298114",
+        "application": "Die Anhörungsrüge gegen die richterliche Entscheidung im Beratungshilfeverfahren ist statthaft und gehört zum Rechtsweg.",
+        "limit": "Landesverfassungsgericht; die Rüge setzt die Darlegung eines entscheidungserheblichen Gehörsverstoßes voraus und ersetzt keine Sachrüge."
+      }
+    ],
+    "remaining_limits": [
+      "Redaktionelle Akten-, Quellen- und Ablaufprüfung vom 11. bis 13. Dezember 2026. Zusätzlich wurde der Arbeitsablauf in mehreren Modelldurchläufen erprobt, darunter einem durchgehenden vom Antrag bis zur Verfassungsbeschwerde aus Sicht einer rechtsuchenden Person ohne Anwalt; die Ergebnisse sind eingearbeitet. Drei Entscheidungen sind am Volltext einer Kopie des amtlichen Dokuments gelesen, weil die Landesdatenbank am Prüftag keinen maschinellen Abruf zuließ; eine Entscheidung ist nur über das Zitat in einer geprüften Entscheidung belegt. Beides ist in der Quellenkarte gekennzeichnet. Das Ergebnis, dass für Rechtsbehelfe im Beratungshilfeverfahren keine Gerichtsgebühr entsteht, ist als bessere Ansicht begründet und als höchstrichterlich offen gekennzeichnet; die Kostenauferlegung durch Oberlandesgerichte und deren Einordnung als Angelegenheit der freiwilligen Gerichtsbarkeit (§ 23a Abs. 2 Nr. 11 GVG) sind als Gegenansicht genannt, das Kostenrisiko wird vor jedem Rechtsbehelf benannt."
+    ]
+  },
+  "prompt_workflow_review": {
+    "date": "2026-12-12",
+    "method": "desk_review",
+    "opening_modes": [
+      "Bei klarer Einzelfrage, etwa nach einer Frist oder einem Freibetrag, direkt mit Norm und Stand antworten.",
+      "Bei vorgelegter ablehnender Entscheidung zuerst Zugang und Fristende feststellen, dann den statthaften Rechtsbehelf und das Kostenrisiko benennen.",
+      "Bei einer Akte mit Belegen zuerst die Bedürftigkeit als Tabelle rechnen und fehlende Belege benennen, dann das Schriftstück entwerfen."
+    ],
+    "continuation": "Eine Nachreichung wird im vorhandenen Entwurf verarbeitet: betroffene Rechenzeile, Ablehnungsgrund oder Frist benennen, Absatz anpassen, Fristen und Beträge neu rechnen.",
+    "enrichment": "Bei mehreren Fristen eine Zeittafel, bei der Bedürftigkeit eine Tabelle mit Position, Betrag, Beleg und Rechtsgrundlage; eine interaktive Ansicht nur, wenn sie tatsächlich verfügbar ist.",
+    "limits": "Die Prüfung betrifft den lesbaren Arbeitsablauf und die Quellen. Über Bewilligung und Rechtsbehelf entscheidet das Gericht; Beträge und Freibeträge sind am Tag der Bearbeitung nachzuprüfen."
+  },
+  "workshop_review": {
+    "verdict": "revised",
+    "reason": "Die Werkstatt führt von der Fristensicherung über die Berechnung zu den Rechtsbehelfen beider Verfahren und benennt offene Fragen als offen. Beträge tragen ein Standdatum.",
+    "changes": [
+      "Fristentabelle an den Anfang gestellt und die Frist der Hauptsache gesondert ausgewiesen.",
+      "Festgebühren der Rechtsbehelfe nur als Fundstelle genannt; Freibeträge und Wertgrenzen mit Stand.",
+      "Gegenlinie des Bundesgerichtshofs zur Anhörungsrüge bei Prozesskostenhilfe, Maßstab der Härte beim Vermögenseinsatz und die Gerichtskosten der Rechtsbehelfe bei der Beratungshilfe (keine Gebühr nach der besseren Ansicht, höchstrichterlich offen, mit Gegenansicht und Kostenrisiko) ergänzt.",
+      "Nachprüfung am 12. Dezember 2026: Einordnung als Angelegenheit der freiwilligen Gerichtsbarkeit durch die Oberlandesgerichte als Gegenargument aufgenommen und widerlegt; Kostenrisiko ergänzt.",
+      "Fristen der Sache selbst einmal deutlich, kürzere Antworten bei Belastung, Ablehnungsgesuch nach Abschluss der Instanz, Zwischenentscheidungen, Vorlage einer später ergangenen Rügeentscheidung, Unterlassen, Allgemeines Register und Landesverfassungsbeschwerde ergänzt.",
+      "Mehrvergleich in der Prozesskostenhilfe sowie Härte nach dem Maßstab des Bundessozialgerichts und der Verwaltungspraxis der Sozialhilfeträger ergänzt.",
+      "Nach weiteren Modelldurchläufen zur Prozesskostenhilfe: Weg der verklagten Partei mit Fristen der Hauptsache, Formularpflicht und Ausfüllhilfe, getrennte Einreichung der Erklärung, Datenschutz bei Weitergabe an den Gegner, Kostenübernahme im Vergleich, Prüfung des Bewilligungsbeschlusses und Beschwerde der Staatskasse ergänzt; Online-Antrag der Justiz für einfache Beratungshilfefälle verlinkt; Wiedereinsetzung nach einem Antrag in der Rechtsmittelfrist, Wertung des Grundsicherungsrechts für die Altersvorsorge Selbständiger mit Gegenansicht und Begründungsanforderungen an eine Ablehnung ergänzt; Fundstellen des Bundesgerichtshofs am amtlichen Text geprüft.",
+      "Nach einer unabhängigen Gegenprüfung: Wiedergabe einzelner Entscheidungen (Verfassungsgerichtshof Rheinland-Pfalz, Bundesverfassungsgericht zur Vorlage der Rügeentscheidung) und Randnummern berichtigt, Bundessozialgericht am Text der Rechtsprechungsdatenbank der Sozialgerichtsbarkeit geprüft, Hinwirkungspflicht nach § 28 Abs. 1 Satz 1 FamFG und Frist der Beschlussergänzung als vorsorglich gekennzeichnet.",
+      "Nach einer zweiten Gegenprüfung: Randnummern nach der amtlichen Fassung, wo sie frei zugänglich ist (KG, OLG Frankfurt, VerfGH Rheinland-Pfalz), sonst als Zählung von openJur gekennzeichnet; Wertung des SGB II auf die frühere Fassung und den entschiedenen Personenkreis beschränkt; Überlegungszeit bei der Wiedereinsetzung nur nach Ablehnung und höchstens drei bis vier Tage; rechtliches Gehör nach dem Maßstab des Bundesverfassungsgerichts; Übertragung der Vermögenswertungen des Bürgergelds mit Rechtsprechung für und gegen belegt, die Gegenlinie des Bundesgerichtshofs eingeschlossen; die Härte wegen wesentlich erschwerter angemessener Lebensführung (§ 90 Abs. 3 Satz 2 SGB XII) als eigene Fallgruppe neben Alterssicherung und Unwirtschaftlichkeit ergänzt.",
+      "Vermögen mit dem Nettoerlös nach Schulden, Verwertungskosten und den durch die Verwertung ausgelösten Steuern angesetzt (Realisationsprinzip), gestützt auf die Rechtsprechung des Bundesgerichtshofs zu latenten Steuern als Argument; Deckungsrechnung für Lebensführung und Alterssicherung als Darlegungshilfe; Hinweis zu § 6 RDG für Beratungsstellen und Ehrenamtliche; in den Testakten die Rolle jeder handelnden Person in Einstieg und Kopfzeilen genannt.",
+      "Fristbeginn nach Übermittlungsweg: Zustellungsfiktion des § 173 Abs. 4 Satz 4 ZPO nur bei elektronischer Zustellung, Bekanntgabefiktion des § 15 Abs. 2 Satz 2 FamFG nur bei Aufgabe zur Post, bei formloser Mitteilung (in der Regel beim Beschluss über eine Anhörungsrüge) ab Eingang; die Viertagesregel des § 321a Abs. 2 Satz 3 ZPO betrifft nur die Jahresfrist."
+    ],
+    "sha256": "5ada8f4e8f90ade5312478fd59af440640dce2cc1b353fd8856aa4fa1bb93046"
+  },
+  "mini_review": {
+    "verdict": "revised",
+    "reason": "Der Schnellstart führt in vier Schritten von der Frist über die Berechnung zum Schriftstück und nennt für jeden Rechtsbehelf die Norm.",
+    "changes": [
+      "Abgrenzung von Erinnerung, Beschwerde und Anhörungsrüge mit Fristen ergänzt.",
+      "Hinweis aufgenommen, dass Zahlen aus der Erklärung nicht in den Schriftsatz für den Gegner gehören.",
+      "Anhörungsrüge nach Verfahren getrennt und Härte beim Vermögenseinsatz mit Leitentscheidung benannt.",
+      "Nachprüfung am 12. Dezember 2026: Kostenhinweise zu Beschwerde und Anhörungsrüge in der Beratungshilfe an die höchstrichterlich offene Rechtslage angepasst.",
+      "Hinweis auf die Prüfung eines Ablehnungsgesuchs gegen Richter oder Rechtspfleger ergänzt."
+    ],
+    "sha256": "696053ece995febd8cb51686e2e1abab164c23a1ed006b48e41219e3d6c365c9"
+  },
+  "artifact_hashes": {
+    "beratungshilfe-prozesskostenhilfe/testakten/erinnerung-oldenburg/gesamt-pdf/testakte-kostenhilfe-erinnerung-oldenburg_gesamt.pdf": "9ab95abab3d21d4e1d61cffd105398bf3cb9b44522754b09f3675dd7ff12af2d",
+    "beratungshilfe-prozesskostenhilfe/testakten/verguetung-regensburg/gesamt-pdf/testakte-kostenhilfe-verguetung-regensburg_gesamt.pdf": "0f167a812abe1d251ccc468e80046ca0743b3c0a03aa5c87d004faa820b09517",
+    "beratungshilfe-prozesskostenhilfe/testakten/pkh-beschwerde-dortmund/gesamt-pdf/testakte-kostenhilfe-pkh-beschwerde-dortmund_gesamt.pdf": "b9f5324fb362afa8f9c78b405baf723b05a7b8d47bfb03b45996ff362034c297",
+    "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/gesamt-pdf/testakte-kostenhilfe-pkh-entscheidung-kassel_gesamt.pdf": "eb4a1c9f57e2ab7db070ee5ff1636212300284badbe2af39db2c8a476dac6a38"
+  },
+  "reviewed_file_hashes": {
+    "beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md": "e0fe5eb0f791294e85892241a668cb7d17c45a9fad2981695cacbb88012783c3",
+    "beratungshilfe-prozesskostenhilfe/references/arbeitsoberflaeche-und-visualisierung.md": "a4fa9112c6ebac4546c6383c5c006ec272544e125fba5d9a6503047580517de0",
+    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "81225a2f3c475a63644ae3ff12a91361ea8d61214008dfd4eca7bdc431139178",
+    "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "a50127beabc22d9277490847d075c452c477113e8a38304ace97aa855d01f66c",
+    "beratungshilfe-prozesskostenhilfe/references/formular-ausfuellhilfe.md": "56b7ff0ffb386b3366e93585f42194948421f8ae06ffa15805997adc5b9df9f1",
+    "beratungshilfe-prozesskostenhilfe/skills/prozesskostenhilfe-beantragen/SKILL.md": "e17bc811473d1e7930b635ea633a7a364100c06e9610fb5784740944c038ce36"
+  }
+}

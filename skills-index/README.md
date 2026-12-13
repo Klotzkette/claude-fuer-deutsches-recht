@@ -2,7 +2,7 @@
 
 Eine Detailseite pro Plugin mit allen Skills, Beschreibungen und Einzel-Downloads. Stand: `v500.0.0`.
 
-Wähle ein Plugin, um unter den 3181 Skills den passenden Arbeitsablauf zu finden. Jede Detailseite enthält die Beschreibungen und direkten Markdown-Downloads dieses Plugins.
+Wähle ein Plugin, um unter den 3198 Skills den passenden Arbeitsablauf zu finden. Jede Detailseite enthält die Beschreibungen und direkten Markdown-Downloads dieses Plugins.
 
 Each plugin has a page with its skill descriptions and individual Markdown downloads. Select a plugin and choose `Download MD` to save a skill.
 
@@ -49,6 +49,7 @@ Alphabetisch sortiert: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F
 - [bav-strategie-konzern](./bav-strategie-konzern.md) (10 Skills)
 - [bea-versand](./bea-versand.md) (1 Skill)
 - [beamtenrecht](./beamtenrecht.md) (9 Skills)
+- [beratungshilfe-prozesskostenhilfe](./beratungshilfe-prozesskostenhilfe.md) (17 Skills)
 - [bereicherungs-und-anfechtungsrecht-pruefer](./bereicherungs-und-anfechtungsrecht-pruefer.md) (12 Skills)
 - [berichtspflichten-erlediger](./berichtspflichten-erlediger.md) (7 Skills)
 - [berliner-asog-polizeirecht](./berliner-asog-polizeirecht.md) (11 Skills)
@@ -433,6 +434,7 @@ Beginne einen Vorgang mit dem Hauptskill des passenden Plugins. Gib den Auftrag 
 | [bav-strategie-konzern](./bav-strategie-konzern.md) | [`juristischer-argumentationskern` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/juristischer-argumentationskern/SKILL.md) |
 | [bea-versand](./bea-versand.md) | [`bea-anlagen-versand` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bea-versand/skills/bea-anlagen-versand/SKILL.md) |
 | [beamtenrecht](./beamtenrecht.md) | [`juristischer-argumentationskern` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beamtenrecht/skills/juristischer-argumentationskern/SKILL.md) |
+| [beratungshilfe-prozesskostenhilfe](./beratungshilfe-prozesskostenhilfe.md) | [`beratungshilfe-und-pkh-bearbeiten` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md) |
 | [bereicherungs-und-anfechtungsrecht-pruefer](./bereicherungs-und-anfechtungsrecht-pruefer.md) | [`juristischer-argumentationskern` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bereicherungs-und-anfechtungsrecht-pruefer/skills/juristischer-argumentationskern/SKILL.md) |
 | [berichtspflichten-erlediger](./berichtspflichten-erlediger.md) | [`juristischer-argumentationskern` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=berichtspflichten-erlediger/skills/juristischer-argumentationskern/SKILL.md) |
 | [berliner-asog-polizeirecht](./berliner-asog-polizeirecht.md) | [`asog-mandat-zum-ergebnis` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=berliner-asog-polizeirecht/skills/asog-mandat-zum-ergebnis/SKILL.md) |

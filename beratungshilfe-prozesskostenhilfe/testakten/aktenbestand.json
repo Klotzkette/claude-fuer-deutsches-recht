@@ -1,0 +1,42 @@
+{
+  "erinnerung-oldenburg": {
+    "quelle_sha256": "85cd8b25aa95f0450d1d1cdcfe10fdcc0666f1fc3c540b067d7e7a56936b5d40",
+    "aktenstuecke": 12,
+    "seiten": 12,
+    "sha256": {
+      "downloads/testakte-kostenhilfe-erinnerung-oldenburg.zip": "b0ae774d8c30d325feb8ecfbfa522b363fc5be2d3c5fb34aed6f4fd242158233",
+      "downloads/testakte-kostenhilfe-erinnerung-oldenburg-einzelpdfs.zip": "00ac6f30fc2f9f10353f4ff7e711c5784e704c005790f9bb9c50a0ec636cec30",
+      "gesamt-pdf/testakte-kostenhilfe-erinnerung-oldenburg_gesamt.pdf": "9ab95abab3d21d4e1d61cffd105398bf3cb9b44522754b09f3675dd7ff12af2d"
+    }
+  },
+  "verguetung-regensburg": {
+    "quelle_sha256": "435432f617808b3bc871a5294bea536352caa324f43935f0ead170435b0f832d",
+    "aktenstuecke": 13,
+    "seiten": 13,
+    "sha256": {
+      "downloads/testakte-kostenhilfe-verguetung-regensburg.zip": "49b87fc47b7d8170c8a6528644d07b99606022da486c1c0d924f1e2825c21e83",
+      "downloads/testakte-kostenhilfe-verguetung-regensburg-einzelpdfs.zip": "dc4c9770964910e353b865d342ec6141027e61e0e24c3c4ec529287dcebeedb6",
+      "gesamt-pdf/testakte-kostenhilfe-verguetung-regensburg_gesamt.pdf": "0f167a812abe1d251ccc468e80046ca0743b3c0a03aa5c87d004faa820b09517"
+    }
+  },
+  "pkh-beschwerde-dortmund": {
+    "quelle_sha256": "7990c2a98da7a3376182975f6051c5bcaa4ca7a053d4535c02ae49afdeba7563",
+    "aktenstuecke": 12,
+    "seiten": 12,
+    "sha256": {
+      "downloads/testakte-kostenhilfe-pkh-beschwerde-dortmund.zip": "d06a1cdcd61e3a48085fe784ffd4c8228cf4ea9650cae41ff61859984ab44ac5",
+      "downloads/testakte-kostenhilfe-pkh-beschwerde-dortmund-einzelpdfs.zip": "ec72e7fdef8720ff6c43202329ba2a8765b9c771b4ad20351ece46c3479623a5",
+      "gesamt-pdf/testakte-kostenhilfe-pkh-beschwerde-dortmund_gesamt.pdf": "b9f5324fb362afa8f9c78b405baf723b05a7b8d47bfb03b45996ff362034c297"
+    }
+  },
+  "pkh-entscheidung-kassel": {
+    "quelle_sha256": "40b9373887f68e90f65f0764918d845529cdfc7597768d587f615f7b886e024f",
+    "aktenstuecke": 17,
+    "seiten": 17,
+    "sha256": {
+      "downloads/testakte-kostenhilfe-pkh-entscheidung-kassel.zip": "66af29c1050a5117019dd3d258cfa9f471107d9328370ff045c898f7786169c4",
+      "downloads/testakte-kostenhilfe-pkh-entscheidung-kassel-einzelpdfs.zip": "f9eb3f205f8661c2760656dd013200d0f13c76c2635a3b0f09c63cbb6628fc70",
+      "gesamt-pdf/testakte-kostenhilfe-pkh-entscheidung-kassel_gesamt.pdf": "eb4a1c9f57e2ab7db070ee5ff1636212300284badbe2af39db2c8a476dac6a38"
+    }
+  }
+}

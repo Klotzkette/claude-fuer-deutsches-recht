@@ -1,0 +1,168 @@
+{
+  "id": "pkh-beschwerde-dortmund",
+  "titel": "Das Gutachten kommt erst noch",
+  "ort": "Dortmund",
+  "einstieg": "Ilka Brandhorst, 58, früher Altenpflegehelferin, klagt vor dem Sozialgericht auf Rente wegen Erwerbsminderung. Ihren Antrag auf Prozesskostenhilfe hat das Gericht abgelehnt: Nach den Befundberichten könne sie noch sechs Stunden täglich arbeiten. Zugleich hat es weitere Berichte angefordert. Beigeordnet werden soll Rechtsanwalt Ludger Wehmeier, an den sie sich jetzt wendet.",
+  "auftrag": "Prüfen Sie für Rechtsanwalt Wehmeier, ob gegen die Ablehnung ein Rechtsbehelf gegeben ist, welche Frist läuft und worauf er zu stützen ist. Entwerfen Sie ihn. Angaben zu Einkommen und Vermögen gehören nicht in den Schriftsatz, den die Gegenseite erhält.",
+  "unterlagen": [
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Gericht will mir keinen Anwalt geben",
+      "von": "Ilka Brandhorst",
+      "an": "Rechtsanwalt Ludger Wehmeier",
+      "datum": "2026-02-02",
+      "text": [
+        "Sehr geehrter Herr Wehmeier, Sie hatten mir im Dezember gesagt, ich soll den Antrag auf Prozesskostenhilfe stellen und Sie als Anwalt angeben. Am Samstag kam der Beschluss, abgelehnt. Ich verstehe das nicht, die haben doch selber gerade erst die Ärzte angeschrieben.",
+        "Ich schicke Ihnen alles mit, auch meine Klage, die ich im November allein geschrieben habe, und den Bericht aus der Reha. Der Umschlag vom Gericht ist dabei, da steht das Datum drauf. Können Sie da etwas machen? Allein schaffe ich das mit den Gutachtern nicht."
+      ],
+      "anlage_nr": 2
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Beschluss über den Antrag auf Prozesskostenhilfe",
+      "von": "Sozialgericht Dortmund, 34. Kammer",
+      "an": "Ilka Brandhorst",
+      "datum": "2026-01-27",
+      "text": [
+        "In dem Rechtsstreit Brandhorst gegen Deutsche Rentenversicherung Westfalen, S 34 R 1812/25, wird der Antrag der Klägerin vom 15. Dezember 2025 auf Bewilligung von Prozesskostenhilfe unter Beiordnung von Rechtsanwalt Wehmeier abgelehnt.",
+        "Gründe: Die Rechtsverfolgung bietet keine hinreichende Aussicht auf Erfolg. Nach dem Entlassungsbericht der Rehabilitationsklinik vom 2. Juli 2025 und der sozialmedizinischen Stellungnahme der Beklagten kann die Klägerin leichte Tätigkeiten des allgemeinen Arbeitsmarktes noch sechs Stunden und mehr täglich verrichten. Das Attest der Hausärztin enthält keine abweichenden objektiven Befunde. Auf die wirtschaftlichen Verhältnisse kommt es danach nicht an.",
+        "Rechtsmittelbelehrung: Gegen diesen Beschluss kann binnen eines Monats nach Bekanntgabe Beschwerde bei dem Sozialgericht Dortmund schriftlich oder zu Protokoll des Urkundsbeamten der Geschäftsstelle eingelegt werden. Die Frist ist auch gewahrt, wenn die Beschwerde innerhalb der Frist bei dem Landessozialgericht Nordrhein-Westfalen eingelegt wird."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Klage",
+      "von": "Ilka Brandhorst",
+      "an": "Sozialgericht Dortmund",
+      "datum": "2025-11-18",
+      "text": [
+        "Ich klage gegen den Bescheid der Rentenversicherung vom 6. August 2025 und den Widerspruchsbescheid vom 24. Oktober 2025. Ich beantrage, mir Rente wegen voller Erwerbsminderung zu geben, mindestens wegen teilweiser.",
+        "Ich habe 27 Jahre in der Altenpflege gearbeitet. Seit der Operation an der Lendenwirbelsäule im Januar 2025 kann ich nicht mehr lange stehen oder sitzen. Dazu kommen die Schmerzen in den Händen und seit dem Frühjahr eine Depression, wegen der ich in Behandlung bin. In der Reha wurde ich nach drei Wochen entlassen, obwohl es mir nicht besser ging.",
+        "Bitte fragen Sie meinen Orthopäden Dr. Sudhoff und meine Psychiaterin Frau Dr. Demir. Die Hausärztin hat mir ein Attest geschrieben, das lege ich bei."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Widerspruchsbescheid (Auszug)",
+      "von": "Deutsche Rentenversicherung Westfalen, Widerspruchsausschuss",
+      "an": "Ilka Brandhorst",
+      "datum": "2025-10-24",
+      "text": [
+        "Der Widerspruch gegen den Bescheid vom 6. August 2025 wird zurückgewiesen. Nach den medizinischen Feststellungen besteht ein Leistungsvermögen von sechs Stunden und mehr täglich für leichte körperliche Tätigkeiten in wechselnder Körperhaltung ohne häufiges Bücken und ohne Nachtschicht.",
+        "Die psychische Erkrankung ist nach dem Entlassungsbericht leichtgradig und behandelbar. Die zuletzt ausgeübte Tätigkeit als Altenpflegehelferin ist nicht mehr zumutbar; hierauf kommt es jedoch nicht an, da die Widerspruchsführerin nach dem 1. Januar 1961 geboren ist."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Entlassungsbericht der Rehabilitationsklinik (Auszug)",
+      "von": "Klinik am Hellweg, Abteilung Orthopädie",
+      "an": "Deutsche Rentenversicherung Westfalen",
+      "datum": "2025-07-02",
+      "text": [
+        "Diagnosen: Zustand nach Spondylodese L4/L5, chronisches Schmerzsyndrom, Rhizarthrose beidseits, depressive Episode, gegenwärtig leichtgradig. Aufenthalt vom 10. Juni bis 1. Juli 2025.",
+        "Sozialmedizinische Leistungsbeurteilung: letzte Tätigkeit unter drei Stunden; allgemeiner Arbeitsmarkt sechs Stunden und mehr für leichte Tätigkeiten. Die Rehabilitandin wurde arbeitsunfähig entlassen. Eine psychosomatische Mitbehandlung wurde wegen der kurzen Aufenthaltsdauer nicht durchgeführt; eine ambulante psychiatrische Abklärung wird empfohlen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Ärztliches Attest",
+      "von": "Dr. med. Friederike Nottebohm, Fachärztin für Allgemeinmedizin",
+      "an": "Zur Vorlage beim Sozialgericht",
+      "datum": "2025-11-12",
+      "text": [
+        "Frau Brandhorst ist seit 2009 in meiner Behandlung. Seit der Operation im Januar 2025 besteht ein anhaltendes Schmerzsyndrom mit erheblicher Einschränkung der Geh- und Sitzdauer. Die Schmerzmedikation wurde zweimal umgestellt.",
+        "Seit April 2025 wird sie wegen einer depressiven Störung fachärztlich mitbehandelt. Aus hausärztlicher Sicht ist sie derzeit nicht in der Lage, regelmäßig mehr als drei Stunden täglich zu arbeiten."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Mein Tag, für den Anwalt aufgeschrieben",
+      "von": "Ilka Brandhorst",
+      "an": "Rechtsanwalt Ludger Wehmeier",
+      "datum": "2026-01-31",
+      "text": [
+        "Aufstehen gegen sechs, weil ich nicht länger liegen kann. Nach dem Frühstück muss ich mich wieder hinlegen. Einkaufen geht nur mit dem Rollwagen und höchstens zwanzig Minuten. Kartoffeln schälen kann ich wegen der Daumen nicht mehr.",
+        "Bei der Psychiaterin bin ich alle drei Wochen. Sie hat im Januar die Tabletten erhöht. Im Reha-Bericht steht davon nichts, da war ich bei ihr noch gar nicht in Behandlung, nur auf der Warteliste.",
+        "Vom Gericht hat mich niemand gefragt, was ich am Tag schaffe."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "tabelle",
+      "titel": "Angaben zum Geld für den Antrag",
+      "von": "Ilka Brandhorst",
+      "an": "Rechtsanwalt Ludger Wehmeier",
+      "datum": "2025-12-14",
+      "text": [
+        "Position | Betrag im Monat | Nachweis",
+        "Arbeitslosengeld | 934,20 Euro | Bescheid der Agentur für Arbeit",
+        "Wohngeld | 147,00 Euro | Bescheid",
+        "Miete mit Nebenkosten und Heizung | 498,00 Euro | Mietvertrag, Abrechnung",
+        "Zuzahlungen und Fahrten zu Ärzten | etwa 45,00 Euro | Quittungen",
+        "Rate Zahnersatz | 30,00 Euro | Vereinbarung mit der Praxis",
+        "Girokonto | 212,64 Euro | Auszug",
+        "Sterbegeldversicherung, Rückkaufswert | 1.850,00 Euro | Schreiben des Versicherers"
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Gerichtliche Verfügung",
+      "von": "Sozialgericht Dortmund, 34. Kammer, Vorsitzender",
+      "an": "Ilka Brandhorst",
+      "datum": "2026-01-26",
+      "text": [
+        "In dem Rechtsstreit S 34 R 1812/25 sind Befundberichte bei Dr. Sudhoff, Facharzt für Orthopädie, und bei Frau Dr. Demir, Fachärztin für Psychiatrie, angefordert worden. Die Berichte sollen binnen sechs Wochen vorliegen.",
+        "Nach Eingang wird über weitere Ermittlungen von Amts wegen entschieden. Die Beteiligten erhalten Abschriften."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "brief",
+      "titel": "Beweisanordnung",
+      "von": "Sozialgericht Dortmund, 34. Kammer, Vorsitzender",
+      "an": "Ilka Brandhorst",
+      "datum": "2026-03-16",
+      "text": [
+        "In dem Rechtsstreit S 34 R 1812/25 soll Beweis erhoben werden über das Leistungsvermögen der Klägerin im Erwerbsleben durch Einholung eines Sachverständigengutachtens. Zum Sachverständigen wird Dr. med. Clemens Averdung, Facharzt für Neurologie und Psychiatrie, bestimmt.",
+        "Der Sachverständige soll die Klägerin ambulant untersuchen und zu den Beweisfragen 1 bis 7 Stellung nehmen, insbesondere zur täglichen Arbeitszeit, zu qualitativen Einschränkungen und zur Wegefähigkeit. Die Befundberichte der behandelnden Ärzte liegen vor."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "eml",
+      "titel": "Zugang Beschluss Brandhorst – Frist",
+      "von": "Sekretariat Kanzlei Wehmeier, Frau Kleinschmidt",
+      "an": "Rechtsanwalt Ludger Wehmeier",
+      "datum": "2026-02-04",
+      "text": [
+        "Herr Wehmeier, auf dem Umschlag, den Frau Brandhorst mitgeschickt hat, steht kein Zustellvermerk, nur der Frankierstempel vom 28. Januar. Sie sagt, der Brief lag am Samstag, 31. Januar, im Briefkasten. Eine Zustellungsurkunde gibt es offenbar nicht.",
+        "Welches Datum soll ich für die Frist eintragen? Und geht die Beschwerde an das Sozialgericht oder gleich nach Essen?"
+      ]
+    },
+    {
+      "ordner": "Vorlagen",
+      "typ": "tabelle",
+      "titel": "Arbeitsblatt Rechtsbehelf",
+      "von": "Kanzlei Wehmeier",
+      "an": "Bearbeitende Person",
+      "datum": "2026-02-04",
+      "text": [
+        "Prüfpunkt | Fundstelle in der Akte | Ergebnis | Offene Frage",
+        "Statthaftigkeit | [ ] | [ ] | [ ]",
+        "Frist und Zugang | [ ] | [ ] | [ ]",
+        "Tragender Ablehnungsgrund | [ ] | [ ] | [ ]",
+        "Ausstehende Ermittlungen | [ ] | [ ] | [ ]",
+        "Beiordnung | [ ] | [ ] | [ ]",
+        "Kosten | [ ] | [ ] | [ ]"
+      ]
+    }
+  ]
+}
