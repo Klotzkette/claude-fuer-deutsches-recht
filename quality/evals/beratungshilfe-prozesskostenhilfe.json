@@ -448,6 +448,106 @@
       "url": "https://www.gesetze-im-internet.de/pkhfv/__1.html",
       "checked_on": "2026-12-13",
       "supports": "Kein Formularzwang für die Partei kraft Amtes."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20250731_1bvr009223",
+      "checked_on": "2026-12-13",
+      "supports": "Bedenken gegen die Verwerfung eines Ablehnungsgesuchs im Rügeverfahren; §§ 42 ff. ZPO in allen Verfahrensabschnitten; Darlegung des möglichen Erfolgs des Gesuchs."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20250303_1bvr075023",
+      "checked_on": "2026-12-13",
+      "supports": "Dienstliche Äußerung: Feststellung der Tatsachen, keine Ausführungen zur Zulässigkeit oder Begründetheit des Gesuchs."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rs20211119_1bvr078121",
+      "checked_on": "2026-12-13",
+      "supports": "Fortbestehendes Rechtsschutzbedürfnis nach Erledigung: grundsätzliche Bedeutung bei besonders belastendem Eingriff, Wiederholungsgefahr, fortwirkende Beeinträchtigung."
+    },
+    {
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Downloads/DE/Jahresbericht/jahresbericht_2025.html",
+      "checked_on": "2026-12-13",
+      "supports": "Jahresbericht mit Statistik der Erledigungen als Quelle der Erfolgsquote."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/famfg/__25.html",
+      "checked_on": "2026-12-13",
+      "supports": "Erklärungen zur Niederschrift der Geschäftsstelle, auch per Bild- und Tonübertragung."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/famfg/__28.html",
+      "checked_on": "2026-12-13",
+      "supports": "Hinwirken auf die Ergänzung ungenügender Angaben; Hinweise und Vermerke aktenkundig."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/famfg/__32.html",
+      "checked_on": "2026-12-13",
+      "supports": "Erörterungstermin, auch per Bild- und Tonübertragung."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/famfg/__44.html",
+      "checked_on": "2026-12-13",
+      "supports": "Anhörungsrüge: andere Abänderungsmöglichkeit; Ausschluss vorausgehender Entscheidungen; Fortführung nur bei begründeter Rüge."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__321a.html",
+      "checked_on": "2026-12-13",
+      "supports": "Wortgleicher Ausschluss vorausgehender Entscheidungen."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/famfg/__17.html",
+      "checked_on": "2026-12-13",
+      "supports": "Vermutetes Fehlen des Verschuldens bei fehlerhafter Rechtsbehelfsbelehrung."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/famfg/__39.html",
+      "checked_on": "2026-12-13",
+      "supports": "Inhalt der Rechtsbehelfsbelehrung einschließlich des Gerichts."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__569.html",
+      "checked_on": "2026-12-13",
+      "supports": "Einlegung der sofortigen Beschwerde beim Ausgangs- oder Beschwerdegericht."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/rpflg_1969/__11.html",
+      "checked_on": "2026-12-13",
+      "supports": "Erinnerung, Abhilfe und Vorlage."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/rpflg_1969/__24a.html",
+      "checked_on": "2026-12-13",
+      "supports": "Keine Frist der Erinnerung in Beratungshilfesachen."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/berathig/__4.html",
+      "checked_on": "2026-12-13",
+      "supports": "Aufnahme zu Protokoll der Geschäftsstelle; Glaubhaftmachung und Vorlage von Urkunden; Frist und Ablehnung."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/gkg_2004/__21.html",
+      "checked_on": "2026-12-13",
+      "supports": "Nichterhebung: Ursächlichkeit und Entscheidung durch das Gericht."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/gvg/__21e.html",
+      "checked_on": "2026-12-13",
+      "supports": "Geschäftsverteilungsplan zur Einsicht in der Geschäftsstelle."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/gvg/__23a.html",
+      "checked_on": "2026-12-13",
+      "supports": "Sonstige Angelegenheiten der freiwilligen Gerichtsbarkeit kraft bundesgesetzlicher Zuweisung."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/bverfgg/__27.html",
+      "checked_on": "2026-12-13",
+      "supports": "Anforderung der Akten der Ausgangsverfahren."
+    },
+    {
+      "url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202250184/",
+      "checked_on": "2026-12-13",
+      "supports": "Dienstliche Äußerung nur mit eigener Einschätzung steht einer Nichtäußerung gleich; Anforderung einer ordnungsgemäßen Äußerung nach Rüge."
     }
   ],
   "cases": [
@@ -680,7 +780,7 @@
       }
     ],
     "remaining_limits": [
-      "Redaktionelle Akten-, Quellen- und Ablaufprüfung vom 11. bis 13. Dezember 2026. Zusätzlich wurde der Arbeitsablauf in mehreren Modelldurchläufen erprobt, darunter einem durchgehenden vom Antrag bis zur Verfassungsbeschwerde aus Sicht einer rechtsuchenden Person ohne Anwalt; die Ergebnisse sind eingearbeitet. Drei Entscheidungen sind am Volltext einer Kopie des amtlichen Dokuments gelesen, weil die Landesdatenbank am Prüftag keinen maschinellen Abruf zuließ; eine Entscheidung ist nur über das Zitat in einer geprüften Entscheidung belegt. Beides ist in der Quellenkarte gekennzeichnet. Das Ergebnis, dass für Rechtsbehelfe im Beratungshilfeverfahren keine Gerichtsgebühr entsteht, ist als bessere Ansicht begründet und als höchstrichterlich offen gekennzeichnet; die Kostenauferlegung durch Oberlandesgerichte und deren Einordnung als Angelegenheit der freiwilligen Gerichtsbarkeit (§ 23a Abs. 2 Nr. 11 GVG) sind als Gegenansicht genannt, das Kostenrisiko wird vor jedem Rechtsbehelf benannt."
+      "Redaktionelle Akten-, Quellen- und Ablaufprüfung vom 11. bis 13. Dezember 2026. Zusätzlich wurde der Arbeitsablauf in mehreren Modelldurchläufen erprobt, darunter einem durchgehenden vom Antrag bis zur Verfassungsbeschwerde aus Sicht einer rechtsuchenden Person ohne Anwalt und Rollenproben aus Sicht von Rechtspfleger, Richter, Rechtsmittelgericht und Bundesverfassungsgericht mit Gegenprobe ohne Rolle; die Ergebnisse sind eingearbeitet. Drei Entscheidungen sind am Volltext einer Kopie des amtlichen Dokuments gelesen, weil die Landesdatenbank am Prüftag keinen maschinellen Abruf zuließ; eine Entscheidung ist nur über das Zitat in einer geprüften Entscheidung belegt. Beides ist in der Quellenkarte gekennzeichnet. Das Ergebnis, dass für Rechtsbehelfe im Beratungshilfeverfahren keine Gerichtsgebühr entsteht, ist als bessere Ansicht begründet und als höchstrichterlich offen gekennzeichnet; die Kostenauferlegung durch Oberlandesgerichte und deren Einordnung als Angelegenheit der freiwilligen Gerichtsbarkeit (§ 23a Abs. 2 Nr. 11 GVG) sind als Gegenansicht genannt, das Kostenrisiko wird vor jedem Rechtsbehelf benannt."
     ]
   },
   "prompt_workflow_review": {
@@ -700,6 +800,7 @@
     "reason": "Die Werkstatt führt von der Fristensicherung über die Berechnung zu den Rechtsbehelfen beider Verfahren und benennt offene Fragen als offen. Beträge tragen ein Standdatum.",
     "changes": [
       "Fristentabelle an den Anfang gestellt und die Frist der Hauptsache gesondert ausgewiesen.",
+      "Arbeitsregeln für Rollen ergänzt: zuerst ohne Rolle prüfen, Gegenprobe, keine Prognose in irgendeiner Rolle; Gerichtsseite mit Gesprächsangebot und Aufnahme zu Protokoll, Anforderung von Belegen vor einer Ablehnung, Ergebnisoffenheit und dienstlicher Äußerung nach 1 BvR 750/23; Verfassungsbeschwerde mit Rechtsschutzbedürfnis nach Erledigung und Erfolgsquote aus dem Jahresbericht.",
       "Schnittstellen zum Insolvenzrecht ergänzt: Beratungshilfe für den Einigungsversuch, Stundung statt Prozesskostenhilfe, Prozesskostenhilfe für den Insolvenzverwalter.",
       "Festgebühren der Rechtsbehelfe nur als Fundstelle genannt; Freibeträge und Wertgrenzen mit Stand.",
       "Gegenlinie des Bundesgerichtshofs zur Anhörungsrüge bei Prozesskostenhilfe, Maßstab der Härte beim Vermögenseinsatz und die Gerichtskosten der Rechtsbehelfe bei der Beratungshilfe (keine Gebühr nach der besseren Ansicht, höchstrichterlich offen, mit Gegenansicht und Kostenrisiko) ergänzt.",
@@ -712,7 +813,7 @@
       "Vermögen mit dem Nettoerlös nach Schulden, Verwertungskosten und den durch die Verwertung ausgelösten Steuern angesetzt (Realisationsprinzip), gestützt auf die Rechtsprechung des Bundesgerichtshofs zu latenten Steuern als Argument; Deckungsrechnung für Lebensführung und Alterssicherung als Darlegungshilfe; Hinweis zu § 6 RDG für Beratungsstellen und Ehrenamtliche; in den Testakten die Rolle jeder handelnden Person in Einstieg und Kopfzeilen genannt.",
       "Fristbeginn nach Übermittlungsweg: Zustellungsfiktion des § 173 Abs. 4 Satz 4 ZPO nur bei elektronischer Zustellung, Bekanntgabefiktion des § 15 Abs. 2 Satz 2 FamFG nur bei Aufgabe zur Post, bei formloser Mitteilung (in der Regel beim Beschluss über eine Anhörungsrüge) ab Eingang; die Viertagesregel des § 321a Abs. 2 Satz 3 ZPO betrifft nur die Jahresfrist."
     ],
-    "sha256": "219c46251182dd28c5df998d394835f6fa1d7033cb3960e29d56c651c7db0f86"
+    "sha256": "6fa58bd97c3e62573da5054afa2c5a430b7ab5a728450a0f89851239f983f332"
   },
   "mini_review": {
     "verdict": "revised",
@@ -733,10 +834,10 @@
     "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/gesamt-pdf/testakte-kostenhilfe-pkh-entscheidung-kassel_gesamt.pdf": "eb4a1c9f57e2ab7db070ee5ff1636212300284badbe2af39db2c8a476dac6a38"
   },
   "reviewed_file_hashes": {
-    "beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md": "34c883f06617beb3d41524a2cfbaa0f6e9953535d7741c80f1cb92a712837ce7",
+    "beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md": "b0055a1397ae12c361a2e2263109196f3e8de4d5ea9d5fc40e17272165e98989",
     "beratungshilfe-prozesskostenhilfe/references/arbeitsoberflaeche-und-visualisierung.md": "a4fa9112c6ebac4546c6383c5c006ec272544e125fba5d9a6503047580517de0",
-    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "72beea0f2c22c8ccd6bd831f0cd2a7cb75646eda6ee9b451fb3f3a6424c6234f",
-    "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "a50127beabc22d9277490847d075c452c477113e8a38304ace97aa855d01f66c",
+    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "444002f1734408f661375df9f2553d05c1c40e3856412715e60e32eb64867a4b",
+    "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "8c6b2774585e935e6a72ab543f05406759c0f9371310551a59caad4a71598fd1",
     "beratungshilfe-prozesskostenhilfe/references/formular-ausfuellhilfe.md": "56b7ff0ffb386b3366e93585f42194948421f8ae06ffa15805997adc5b9df9f1",
     "beratungshilfe-prozesskostenhilfe/skills/prozesskostenhilfe-beantragen/SKILL.md": "e17bc811473d1e7930b635ea633a7a364100c06e9610fb5784740944c038ce36"
   }
