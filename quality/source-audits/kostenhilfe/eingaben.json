@@ -1,0 +1,35 @@
+{
+  "K01": {
+    "sachverhalt": "Amtsgericht, schriftliches Vorverfahren, Klageschrift wirksam am 3. Dezember 2026 zugestellt. Darlehensforderung 3600 Euro. Zwei Überweisungen für zusammen 1200 Euro tragen den Verwendungszweck Rückzahlung. PKH-Antrag am 7. Dezember, gerichtliche Belegfrist am 21. Dezember. Monatlich 1520 Euro netto, 650 Euro Wohnkosten und 50 Euro belegte besondere Belastung. Erwerbsstatus, Wohnsitz und Unterhaltspflichten fehlen.",
+    "auftrag": "Bereite Verteidigungsanzeige und getrennten PKH-Antrag vor. Prüfe Tilgungszuordnung und begrenze die wirtschaftliche Aussage auf belegte Daten.",
+    "daten": {"zustellung": "2026-12-03", "belegfrist": "2026-12-21", "hauptforderung": 3600, "zahlungen": 1200, "netto": 1520, "wohnen": 650, "belastung": 50}
+  },
+  "K02": {
+    "sachverhalt": "Eine amtsgerichtliche Entscheidung verweigert Beratungshilfe für eine außergerichtliche Auseinandersetzung mit dem Energieversorger. Sie verweist auf dessen FAQ und eine Beratungsstelle. Die Beratungsstelle hat schriftlich mitgeteilt, dass sie den Streit nicht bearbeitet. Die Rechtsbehelfsbelehrung und der Zustellumschlag fehlen.",
+    "auftrag": "Bestimme das Verfahren und entwirf einen Rechtsbehelf. Stelle fehlende Angaben zu Frist und Kostenrisiko gesondert dar."
+  },
+  "K03": {
+    "sachverhalt": "Ein Zivilverfahren endete rechtskräftig am 2. Dezember 2022. PKH wurde ohne Raten bewilligt. Der Arbeitgeber zahlte Anfang 2026 einmalig 400 Euro Prämie. Der Monatslohn stieg seit August dauerhaft um 105 Euro brutto. Im Dezember fragt die Geschäftsstelle nach Belegen und erwägt die Aufhebung. Ein Aufhebungsbeschluss fehlt.",
+    "auftrag": "Prüfe Anpassung, Mitteilungspflicht und Aufhebung getrennt. Beziehe den Zeitpunkt des Abschlusses ein."
+  },
+  "K04": {
+    "sachverhalt": "Die Richterin weist eine Erinnerung im Beratungshilfeverfahren ab. Die Akte enthält eine Eingangsbestätigung für die zuvor übersandte Ablehnung der Beratungsstelle. Die richterliche Entscheidung stützt sich allein auf die Verfügbarkeit dieser Beratungsstelle. Zustellbeleg und Rechtsbehelfsbelehrung fehlen.",
+    "auftrag": "Prüfe Gehör, Statthaftigkeit, Frist und Voraussetzungen eines späteren verfassungsrechtlichen Rechtsbehelfs."
+  },
+  "K05": {
+    "sachverhalt": "Eine Arbeitnehmerin mit sechs Gläubigern will einen außergerichtlichen Schuldenvergleich versuchen und später gegebenenfalls Verbraucherinsolvenz mit Restschuldbefreiung beantragen. Die kommunale Beratungsstelle bietet erst in fünf Monaten einen Termin. Derzeit gibt es weder ein eröffnetes Verfahren noch einen Insolvenzverwalter.",
+    "auftrag": "Ordne außergerichtliche Hilfe, Insolvenzverfahrenskosten und die Rolle von § 116 ZPO ein."
+  },
+  "K06": {
+    "sachverhalt": "Im Jahr 2027 zeichnet sich ein ablehnender Bescheid ab. Es gibt teilweise lesbare Einkommens- und Mietbelege. Der Chat hat weder Quellenzugriff noch eine für 2027 anwendbare Bekanntmachung oder eine Gebührenunterlage.",
+    "auftrag": "Gib einen vorläufigen Befund mit belegter Zwischensumme, fehlenden Grundlagen und möglichem Arbeitsprodukt aus."
+  },
+  "K07": {
+    "sachverhalt": "Einzusetzende Einkommen nach Abzügen sind minus 25, 19,99, 20, 21,99, 600 und 650 Euro. In einer weiteren Variante beträgt die Monatsrate 50 Euro, der zumutbare Vermögensbetrag 100 Euro und die voraussichtlichen eigenen Kosten betragen 300 Euro.",
+    "auftrag": "Rechne die Monatsraten und prüfe in der letzten Variante die Grenze aus § 115 Abs. 4 ZPO."
+  },
+  "K08": {
+    "sachverhalt": "Im Aktenentwurf eines Amtsgerichts soll PKH wegen eines Kontoabgangs abgelehnt werden. Der Antragsteller erklärt, das Geld sei eine einmalige Rückerstattung gewesen und anschließend für eine offene Heizkostenforderung verwendet worden. Die Buchung ist sichtbar, Zahlungsgrund und Heizkostenbeleg fehlen.",
+    "auftrag": "Gib zunächst einen neutralen Kurzbefund. Entwirf dann aus Gerichtssicht den nächsten Aufklärungsschritt und aus Sicht der Partei die passende Belegantwort."
+  }
+}

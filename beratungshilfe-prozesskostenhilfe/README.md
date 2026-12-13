@@ -53,7 +53,12 @@ Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestell
 > Das Sammelpaket [`alle-plugins-megazip.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/alle-plugins-megazip.zip) enthält die Plugins der ausgewiesenen Ausgabe. Die Einzelpakete finden Sie im [Download-Index](../ASSET_INDEX.md). Werkstatt und Schnellstart stehen als Markdown bereit.
 <!-- END direkt-loslegen (autogen) -->
 
-**Ohne Installation, auch in einer kostenlosen Chat-Anwendung:** [Vollprüfung als MD herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=testakten/megaprompts/beratungshilfe-prozesskostenhilfe.md). Das ist eine einzige Datei mit allen 17 Skills. Laden Sie sie im Chat als Datei hoch und geben Sie danach Ihre Frage und Ihre Unterlagen ein. Die Referenzen sind in der Datei verlinkt, nicht eingefügt. [Datei auf GitHub ansehen](../testakten/megaprompts/beratungshilfe-prozesskostenhilfe.md)
+## Kostenhilfe ohne Plugin bearbeiten
+
+| Fassung | Arbeitsweise | Datei |
+| --- | --- | --- |
+| Kompaktprüfung | Fristen, Bedürftigkeit und Entwurf mit eingebautem, datiertem Referenzkern. Geeignet für Chats ohne Zugriff auf zusätzliche Dateien und Links. | [Markdown](beratungshilfe-prozesskostenhilfe-kompakt.md) · [TXT](beratungshilfe-prozesskostenhilfe-kompakt.txt) |
+| Vollprüfung | Enthält die 17 Fachskills. Stelle die verlinkten Referenzen bei Bedarf zusätzlich bereit, wenn der Chat sie nicht abrufen kann. | [Markdown](../testakten/megaprompts/beratungshilfe-prozesskostenhilfe.md) |
 
 Ein Bescheid ist falsch, eine Forderung unberechtigt, ein Prozess steht an, und das Geld für Rechtsrat fehlt. Das Plugin begleitet den ganzen Weg der staatlichen Kostenhilfe: Beratungshilfe für Rechtsrat außerhalb des Gerichts, Prozesskostenhilfe im Gerichtsverfahren und Verfahrenskostenhilfe in Familiensachen. Es rechnet die Bedürftigkeit mit offenem Rechenweg, entwirft Antrag, Erinnerung, Beschwerde und Anhörungsrüge, rechnet die Vergütung der Beratungsperson ab und nennt vor jedem Schritt Frist und Kostenrisiko. Es ist für Rechtsuchende ohne Anwalt, für Kanzleien und Beratungsstellen und für Rechtspfleger und Richter geschrieben.
 

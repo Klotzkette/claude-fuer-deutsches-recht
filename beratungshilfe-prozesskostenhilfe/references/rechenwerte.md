@@ -1,6 +1,6 @@
 # Rechenwerte mit Stand und Fundstelle
 
-Stand aller Werte: 11. Dezember 2026, geprüft an der jeweils genannten amtlichen Quelle. Die Werte ändern sich, meist zum 1. Januar. Prüfe vor jeder Berechnung die aktuelle Fassung und schreibe den Stand unter das Ergebnis. Maßgeblich sind die Beträge im Zeitpunkt der Bewilligung (§ 115 Abs. 1 Satz 4 ZPO).
+Die Freibeträge wurden am 13. Dezember 2026 anhand der amtlichen Bekanntmachung und § 115 Abs. 1 ZPO abgeglichen. Die übrigen Werte tragen ihre jeweiligen Fundstellen. Die Werte ändern sich, meist zum 1. Januar. Prüfe vor jeder Berechnung die aktuelle Fassung und schreibe den Stand unter das Ergebnis. Maßgeblich sind die Beträge im Zeitpunkt der Bewilligung (§ 115 Abs. 1 Satz 4 ZPO).
 
 <a id="freibetraege"></a>
 
@@ -8,16 +8,16 @@ Stand aller Werte: 11. Dezember 2026, geprüft an der jeweils genannten amtliche
 
 Quelle: Prozesskostenhilfebekanntmachung 2026 vom 19.12.2025, BGBl. 2025 I Nr. 360. [Text](https://www.gesetze-im-internet.de/pkhb_2026/) Die Beträge gelten ab 1. Januar 2026 und sind gegenüber 2025 unverändert. Eine Bekanntmachung für 2027 war am 11.12.2026 nicht auffindbar; sie erscheint üblicherweise in der zweiten Dezemberhälfte. Suche vor jeder Berechnung ab Januar 2027 nach „Prozesskostenhilfebekanntmachung 2027".
 
-| Freibetrag | Bund |
-| --- | --- |
-| Erwerbstätige (Satz 3 Nr. 1 Buchst. b) | 282 Euro |
-| Partei, Ehegatte oder Lebenspartner (Nr. 2 Buchst. a) | 619 Euro |
-| unterhaltsberechtigte Erwachsene (Nr. 2 Buchst. b) | 496 Euro |
-| Jugendliche vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres | 518 Euro |
-| Kinder vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres | 429 Euro |
-| Kinder bis zur Vollendung des sechsten Lebensjahres | 393 Euro |
+| Freibetrag | Bund | LK Fürstenfeldbruck | Stadt München | LK München |
+| --- | ---: | ---: | ---: | ---: |
+| Erwerbstätige (Satz 3 Nr. 1 Buchst. b) | 282 Euro | 295 Euro | 296 Euro | 290 Euro |
+| Partei, Ehegatte oder Lebenspartner (Nr. 2 Buchst. a) | 619 Euro | 649 Euro | 650 Euro | 637 Euro |
+| unterhaltsberechtigte Erwachsene (Nr. 2 Buchst. b) | 496 Euro | 520 Euro | 519 Euro | 510 Euro |
+| Jugendliche vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres | 518 Euro | 540 Euro | 541 Euro | 534 Euro |
+| Kinder vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres | 429 Euro | 443 Euro | 446 Euro | 441 Euro |
+| Kinder bis zur Vollendung des sechsten Lebensjahres | 393 Euro | 408 Euro | 407 Euro | 404 Euro |
 
-Für einzelne Gebiete mit höheren Regelsätzen nennt die Bekanntmachung höhere Beträge (2026: Landkreis Fürstenfeldbruck, Landeshauptstadt München, Landkreis München). Prüfe, ob die Partei in einem dieser Gebiete lebt; ein Anknüpfungsmerkmal nennt die Bekanntmachung nicht ausdrücklich.
+Maßgeblich sind der Bewilligungszeitpunkt und bei erhöhten örtlichen Regelsätzen der Wohnsitz der Partei (§ 115 Abs. 1 Satz 4 und 5 ZPO).
 
 ## 2. Raten nach § 115 Abs. 2 ZPO
 
