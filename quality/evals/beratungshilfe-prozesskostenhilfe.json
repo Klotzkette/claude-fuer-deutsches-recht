@@ -393,6 +393,61 @@
       "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62021CJ0300",
       "checked_on": "2026-12-12",
       "supports": "Schadensersatz nach Art. 82 DS-GVO ohne Erheblichkeitsschwelle, aber mit Schaden."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20060904_1bvr191106",
+      "checked_on": "2026-12-13",
+      "supports": "Beratungshilfe für den außergerichtlichen Einigungsversuch; Verweis auf eine Schuldnerberatungsstelle; Darlegung der Unzumutbarkeit."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2002/IX_ZB_539-02.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-13",
+      "supports": "Prozesskostenhilfe für die Beschwerde gegen die Ablehnung der Stundung; Kostenvorschuss des Ehegatten."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2006/IX_ZB__94-06.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-13",
+      "supports": "Keine Beiordnung zur Vorbereitung des Eigenantrags; Stundung vorrangig; Beratungshilfe."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2006/IX_ZB_172-06.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-13",
+      "supports": "Masseunzulänglichkeit und Aufbringung der Kosten aus der Masse."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2017/IX_ZB__29-17.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-13",
+      "supports": "Zumutbarkeit des Vorschusses für Insolvenzgläubiger; keine feste Quote."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2024/IX_ZB__27-24.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-13",
+      "supports": "Bundesagentur für Arbeit nicht vorschusspflichtig; Erfolgshonorar steht nicht entgegen."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/inso/__4a.html",
+      "checked_on": "2026-12-13",
+      "supports": "Stundung der Verfahrenskosten und Beiordnung."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/inso/__4d.html",
+      "checked_on": "2026-12-13",
+      "supports": "Sofortige Beschwerde gegen die Ablehnung der Stundung."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/inso/__305.html",
+      "checked_on": "2026-12-13",
+      "supports": "Außergerichtlicher Einigungsversuch und Bescheinigung."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__116.html",
+      "checked_on": "2026-12-13",
+      "supports": "Prozesskostenhilfe für die Partei kraft Amtes."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/pkhfv/__1.html",
+      "checked_on": "2026-12-13",
+      "supports": "Kein Formularzwang für die Partei kraft Amtes."
     }
   ],
   "cases": [
@@ -645,6 +700,7 @@
     "reason": "Die Werkstatt führt von der Fristensicherung über die Berechnung zu den Rechtsbehelfen beider Verfahren und benennt offene Fragen als offen. Beträge tragen ein Standdatum.",
     "changes": [
       "Fristentabelle an den Anfang gestellt und die Frist der Hauptsache gesondert ausgewiesen.",
+      "Schnittstellen zum Insolvenzrecht ergänzt: Beratungshilfe für den Einigungsversuch, Stundung statt Prozesskostenhilfe, Prozesskostenhilfe für den Insolvenzverwalter.",
       "Festgebühren der Rechtsbehelfe nur als Fundstelle genannt; Freibeträge und Wertgrenzen mit Stand.",
       "Gegenlinie des Bundesgerichtshofs zur Anhörungsrüge bei Prozesskostenhilfe, Maßstab der Härte beim Vermögenseinsatz und die Gerichtskosten der Rechtsbehelfe bei der Beratungshilfe (keine Gebühr nach der besseren Ansicht, höchstrichterlich offen, mit Gegenansicht und Kostenrisiko) ergänzt.",
       "Nachprüfung am 12. Dezember 2026: Einordnung als Angelegenheit der freiwilligen Gerichtsbarkeit durch die Oberlandesgerichte als Gegenargument aufgenommen und widerlegt; Kostenrisiko ergänzt.",
@@ -656,7 +712,7 @@
       "Vermögen mit dem Nettoerlös nach Schulden, Verwertungskosten und den durch die Verwertung ausgelösten Steuern angesetzt (Realisationsprinzip), gestützt auf die Rechtsprechung des Bundesgerichtshofs zu latenten Steuern als Argument; Deckungsrechnung für Lebensführung und Alterssicherung als Darlegungshilfe; Hinweis zu § 6 RDG für Beratungsstellen und Ehrenamtliche; in den Testakten die Rolle jeder handelnden Person in Einstieg und Kopfzeilen genannt.",
       "Fristbeginn nach Übermittlungsweg: Zustellungsfiktion des § 173 Abs. 4 Satz 4 ZPO nur bei elektronischer Zustellung, Bekanntgabefiktion des § 15 Abs. 2 Satz 2 FamFG nur bei Aufgabe zur Post, bei formloser Mitteilung (in der Regel beim Beschluss über eine Anhörungsrüge) ab Eingang; die Viertagesregel des § 321a Abs. 2 Satz 3 ZPO betrifft nur die Jahresfrist."
     ],
-    "sha256": "5ada8f4e8f90ade5312478fd59af440640dce2cc1b353fd8856aa4fa1bb93046"
+    "sha256": "219c46251182dd28c5df998d394835f6fa1d7033cb3960e29d56c651c7db0f86"
   },
   "mini_review": {
     "verdict": "revised",
@@ -677,9 +733,9 @@
     "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/gesamt-pdf/testakte-kostenhilfe-pkh-entscheidung-kassel_gesamt.pdf": "eb4a1c9f57e2ab7db070ee5ff1636212300284badbe2af39db2c8a476dac6a38"
   },
   "reviewed_file_hashes": {
-    "beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md": "e0fe5eb0f791294e85892241a668cb7d17c45a9fad2981695cacbb88012783c3",
+    "beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md": "34c883f06617beb3d41524a2cfbaa0f6e9953535d7741c80f1cb92a712837ce7",
     "beratungshilfe-prozesskostenhilfe/references/arbeitsoberflaeche-und-visualisierung.md": "a4fa9112c6ebac4546c6383c5c006ec272544e125fba5d9a6503047580517de0",
-    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "81225a2f3c475a63644ae3ff12a91361ea8d61214008dfd4eca7bdc431139178",
+    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "72beea0f2c22c8ccd6bd831f0cd2a7cb75646eda6ee9b451fb3f3a6424c6234f",
     "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "a50127beabc22d9277490847d075c452c477113e8a38304ace97aa855d01f66c",
     "beratungshilfe-prozesskostenhilfe/references/formular-ausfuellhilfe.md": "56b7ff0ffb386b3366e93585f42194948421f8ae06ffa15805997adc5b9df9f1",
     "beratungshilfe-prozesskostenhilfe/skills/prozesskostenhilfe-beantragen/SKILL.md": "e17bc811473d1e7930b635ea633a7a364100c06e9610fb5784740944c038ce36"
