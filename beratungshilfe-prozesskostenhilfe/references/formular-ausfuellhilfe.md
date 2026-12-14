@@ -16,9 +16,9 @@ Für die Erklärung über die persönlichen und wirtschaftlichen Verhältnisse i
 | H | Wohnkosten: Fläche, Zahl der Bewohner, Miete oder Finanzierung, Neben- und Heizkosten | Gesamtmiete ohne den Anteil anderer Bewohner | Mietvertrag, Nebenkostenabrechnung, Darlehensauszug |
 | I | sonstige Zahlungsverpflichtungen: an wen, wofür, seit wann, bis wann, in welcher Höhe | Schulden ohne laufende Zahlung eingetragen | Vertrag, Zahlungsnachweis |
 | J | besondere Belastungen und Mehrbedarfe, erläutert auf einem gesonderten Blatt | Belastung ohne Beleg | Bescheinigung, Rechnungen |
-| K | Versicherung der Richtigkeit, Datum, Unterschrift | Unterschrift fehlt | – |
+| K | Versicherung der Richtigkeit, Datum, Unterschrift; sie ist keine Versicherung an Eides statt, diese kann das Gericht gesondert verlangen (§ 118 Abs. 2 Satz 1 ZPO) | Unterschrift fehlt; Beiblatt ohne Verweis im Feld und ohne eigene Unterschrift | – |
 
-Wer laufende Leistungen zum Lebensunterhalt nach dem SGB XII bezieht und den aktuellen Bescheid mit Berechnungsbogen vollständig beifügt, muss die Abschnitte E bis J nicht ausfüllen, wenn das Gericht nichts anderes anordnet; so steht es im Formular. Selbständige stellen ihre Einnahmen und Ausgaben nach dem Hinweisblatt auf einem gesonderten Blatt dar. Reicht der Platz nicht, trage „siehe Beiblatt“ ein. Belege werden in Kopie und durchnummeriert beigefügt.
+Wer laufende Leistungen zum Lebensunterhalt nach dem SGB XII bezieht und den aktuellen Bescheid mit Berechnungsbogen vollständig beifügt, muss die Abschnitte E bis J nicht ausfüllen, wenn das Gericht nichts anderes anordnet; so steht es im Formular. Selbständige stellen ihre Einnahmen und Ausgaben nach dem Hinweisblatt auf einem gesonderten Blatt dar. Reicht der Platz nicht, trage „siehe Beiblatt“ ein. Schließe das Beiblatt mit dem Satz, dass seine Angaben Teil der Erklärung und vollständig und wahr sind, und unterschreibe es; so ist klar, dass die Versicherung im Formular auch das Beiblatt erfasst. Belege werden in Kopie und durchnummeriert beigefügt.
 
 ## 2. Sonderfälle
 

@@ -42,6 +42,18 @@ Quelle: § 1 der Verordnung zur Durchführung des § 90 Abs. 2 Nr. 9 SGB XII. [T
 
 Die Verordnung ist für die Sozialhilfe geschrieben und gilt bei der Prozesskostenhilfe entsprechend (§ 115 Abs. 3 Satz 2 ZPO). Weiteres Schonvermögen: § 90 Abs. 2 Nr. 1 bis 8 und 10 SGB XII; Härte: § 90 Abs. 3 SGB XII.
 
+<a id="alterssicherung-851c"></a>
+
+**Pfändungsschutz der Alterssicherung (§ 851c Abs. 2 ZPO) als Vergleichswert.** Die Vorschrift gilt für die Zwangsvollstreckung, nicht für die Prozesskostenhilfe; sie dient dort allenfalls als Wertung für die Höhe einer angemessenen Alterssicherung ([Vermögenseinsatz und Härte](vermoegen-und-haerte.md), Abschnitt 5). Geschützt sind nur Ansprüche aus Verträgen nach § 851c Abs. 1 ZPO. Quelle: § 851c Abs. 2 ZPO, abgerufen am 15.12.2026. [Gesetzestext](https://www.gesetze-im-internet.de/zpo/__851c.html)
+
+| Lebensalter des Schuldners | unpfändbarer Ansparbetrag je Jahr |
+| --- | --- |
+| vom 18. bis zum vollendeten 27. Lebensjahr | 6 000 Euro |
+| vom 28. bis zum vollendeten 67. Lebensjahr | 7 000 Euro |
+| Gesamtbetrag höchstens | 340 000 Euro |
+
+Übersteigt der Rückkaufswert den unpfändbaren Betrag, sind drei Zehntel des überschießenden Betrags unpfändbar, nicht aber der Teil, der das Dreifache des Gesamtbetrags übersteigt (§ 851c Abs. 2 Satz 3 und 4 ZPO). Die Beträge werden alle fünf Jahre zum 1. Juli angepasst, erstmals 2027, und in der Pfändungsfreigrenzenbekanntmachung veröffentlicht; prüfe ab dann diese Bekanntmachung. Vergleiche mit dem bis zum Stichtag gestaffelt aufgelaufenen Betrag, nicht mit der Gesamtsumme: Bei einer Person von 50 Jahren sind das 10 × 6 000 Euro und 23 × 7 000 Euro, zusammen 221 000 Euro.
+
 <a id="wertgrenzen"></a>
 
 ## 4. Wertgrenzen und Schwellen
@@ -97,17 +109,20 @@ Kostenverzeichnisse: [GKG](https://www.gesetze-im-internet.de/gkg_2004/anlage_1.
 
 ## 7. Kosten des Rechtszugs überschlagen
 
-Für die Kostengrenze (§ 115 Abs. 4 ZPO) und den Vergleich mit dem einsetzbaren Vermögen (§ 115 Abs. 3 ZPO) im ersten Rechtszug des Zivilprozesses:
+Für die Kostengrenze (§ 115 Abs. 4 ZPO) und den Vergleich mit dem einsetzbaren Vermögen (§ 115 Abs. 3 ZPO) im Zivilprozess:
 
 | Posten | Gebührensatz | Fundstelle |
 | --- | --- | --- |
-| Gerichtsgebühr für das Verfahren im Allgemeinen | 3,0 | Nr. 1210 KV GKG |
-| eigener Anwalt: Verfahrensgebühr | 1,3 | Nr. 3100 VV RVG |
-| eigener Anwalt: Terminsgebühr | 1,2 | Nr. 3104 VV RVG |
+| Gerichtsgebühr für das Verfahren im Allgemeinen, erster Rechtszug | 3,0 | Nr. 1210 KV GKG |
+| eigener Anwalt: Verfahrensgebühr, erster Rechtszug | 1,3 | Nr. 3100 VV RVG |
+| eigener Anwalt: Terminsgebühr, erster Rechtszug | 1,2 | Nr. 3104 VV RVG |
+| Gerichtsgebühr für das Verfahren im Allgemeinen, Berufung | 4,0 | Nr. 1220 KV GKG |
+| eigener Anwalt: Verfahrensgebühr, Berufung | 1,6 | Nr. 3200 VV RVG |
+| eigener Anwalt: Terminsgebühr, Berufung | 1,2 | Nr. 3202 VV RVG |
 | Pauschale für Post und Telekommunikation | 20 Prozent der Gebühren, höchstens 20 Euro | Nr. 7002 VV RVG |
 | Umsatzsteuer auf die Anwaltsvergütung | gesetzlicher Satz | Nr. 7008 VV RVG |
 
-Den Betrag je Gebühr nach dem Streitwert entnimmst du den Tabellen am Tag der Bearbeitung und vermerkst den Stand: [Anlage 2 zum GKG](https://www.gesetze-im-internet.de/gkg_2004/anlage_2.html) · [Anlage 2 zum RVG](https://www.gesetze-im-internet.de/rvg/anlage_2.html). Bei einem Vergleich kommt eine Einigungsgebühr hinzu (Nr. 1000, 1003 VV RVG). Die Kosten des Gegners zählen für die Kostengrenze nicht, gehören aber zur Aufklärung über das Risiko (§ 123 ZPO).
+Den Betrag je Gebühr nach dem Streitwert entnimmst du den Tabellen am Tag der Bearbeitung und vermerkst den Stand: [Anlage 2 zum GKG](https://www.gesetze-im-internet.de/gkg_2004/anlage_2.html) · [Anlage 2 zum RVG](https://www.gesetze-im-internet.de/rvg/anlage_2.html). Bei einem Vergleich kommt eine Einigungsgebühr hinzu (Nr. 1000, 1003 VV RVG). Die Kosten des Gegners zählen für die Kostengrenze nicht, gehören aber zur Aufklärung über das Risiko (§ 123 ZPO). Zu den Kosten der Prozessführung gehören auch absehbare Auslagen, etwa die Vergütung eines Sachverständigen (Nr. 9005 KV GKG mit dem JVEG). Setze sie nur an, wenn eine Beweisaufnahme konkret in Betracht kommt, und kennzeichne den Betrag als Schätzung mit ihrer Grundlage, etwa Stundensatz und Stundenzahl oder die Schätzung des Gerichts. Wer als antragstellende Partei eine niedrigere Schätzung vertritt, rechne vorher beide Richtungen: Je niedriger die Kosten, desto eher reicht ein kleiner einsetzbarer Vermögensteil, und desto eher scheitert der Antrag an § 115 Abs. 4 ZPO. Wird später eine teure Beweisaufnahme angeordnet, bleibt ein neuer Antrag möglich, weil die Versagung nicht in materielle Rechtskraft erwächst (BGH, IV ZB 43/03; [Quellen](quellen.md)).
 
 ## 8. Fristen
 

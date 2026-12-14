@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plugin": "beratungshilfe-prozesskostenhilfe",
-  "reviewed_on": "2026-12-14",
+  "reviewed_on": "2026-12-15",
   "selection": {
     "target_skill": "beratungshilfe-und-pkh-bearbeiten",
     "positive": [
@@ -246,7 +246,7 @@
     },
     {
       "url": "https://www.gesetze-im-internet.de/estg/__23.html",
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-15",
       "supports": "Private Veräußerungsgeschäfte mit Grundstücken binnen zehn Jahren."
     },
     {
@@ -573,6 +573,71 @@
       "url": "https://www.gesetze-im-internet.de/estg/__10.html",
       "checked_on": "2026-12-14",
       "supports": "Basisrente nicht vererblich, übertragbar, beleihbar, veräußerbar oder kapitalisierbar; Leibrente frühestens ab 62 (Altverträge ab 60)."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/bshg_76dv/__6.html",
+      "checked_on": "2026-12-15",
+      "supports": "Einkünfte aus selbständiger Arbeit nach dem Vorjahr mit eingetretenen und zu erwartenden Veränderungen; über § 7 Abs. 5 Satz 2 auch für Vermietung; Pauschalen für Erhaltung (10 oder 15 Prozent) und Bewirtschaftung (1 Prozent) in § 7 Abs. 2."
+    },
+    {
+      "url": "https://openjur.de/u/274709.html",
+      "checked_on": "2026-12-15",
+      "supports": "OLG Brandenburg, 10 WF 285/06, Rn. 21: im PKH-Verfahren kein Mehrjahreszeitraum, aber Einnahmen- und Überschussrechnung für das Vorjahr; Rn. 10 Mehrjahresdurchschnitt im Unterhalt."
+    },
+    {
+      "url": "https://nrwe.justiz.nrw.de/olgs/duesseldorf/j2012/3_WF_96_12_Beschluss_20120612.html",
+      "checked_on": "2026-12-15",
+      "supports": "OLG Düsseldorf, 3 WF 96/12, Leitsätze, Rn. 3 f.: Lebensversicherungen einer 33-jährigen Selbständigen einzusetzen; Zeit zum Aufbau der Altersvorsorge; Aufgabe von II-3 WF 205/11."
+    },
+    {
+      "url": "https://openjur.de/u/224048.html",
+      "checked_on": "2026-12-15",
+      "supports": "OLG Stuttgart, 17 WF 66/08, Leitsatz, Rn. 4–6: Lebensversicherung trotz absehbarer Berufsunfähigkeit einzusetzen bei vollschichtiger Arbeit und Kosten von etwa 5 Prozent; Policendarlehen."
+    },
+    {
+      "url": "https://gerichtsentscheidungen.brandenburg.de/gerichtsentscheidung/1386",
+      "checked_on": "2026-12-15",
+      "supports": "OLG Brandenburg, 9 WF 316/19: Übermaßverbot, überwiegende Wahrscheinlichkeit genügt, keine überspannten Anforderungen (Überprüfung nach § 120a ZPO)."
+    },
+    {
+      "url": "https://gerichtsentscheidungen.brandenburg.de/gerichtsentscheidung/24516",
+      "checked_on": "2026-12-15",
+      "supports": "OLG Brandenburg, 9 WF 69/24: weitere Nachforschungen nur bei ausreichendem Anlass, konkrete Zweifel (Überprüfung nach § 120a ZPO)."
+    },
+    {
+      "url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/pdf/STRE202310089?type=1646225765",
+      "checked_on": "2026-12-15",
+      "supports": "BFH, IX R 3/22: Currency Token als andere Wirtschaftsgüter nach § 23 Abs. 1 Satz 1 Nr. 2 EStG; Veräußerung innerhalb eines Jahres steuerbar."
+    },
+    {
+      "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Einkommensteuer/2025-03-06-einzelfragen-kryptowerte-bmf-schreiben.pdf?__blob=publicationFile&v=2",
+      "checked_on": "2026-12-15",
+      "supports": "BMF-Schreiben vom 06.03.2025, Rn. 61 Verwendungsreihenfolge (Einzelbetrachtung, hilfsweise walletbezogen FiFo), Rn. 63 keine Zehnjahresfrist bei Currency und Payment Token."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/zpo/__851c.html",
+      "checked_on": "2026-12-15",
+      "supports": "§ 851c Abs. 2 ZPO: 6 000 Euro je Jahr vom 18. bis 27., 7 000 Euro vom 28. bis 67. Lebensjahr, höchstens 340 000 Euro; drei Zehntel des Überschusses; Anpassung ab 1. Juli 2027."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/gkg_2004/anlage_1.html",
+      "checked_on": "2026-12-15",
+      "supports": "Nr. 1220 KV GKG: Verfahrensgebühr Berufung 4,0; Nr. 9005 KV GKG: Beträge nach dem JVEG."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/rvg/anlage_1.html",
+      "checked_on": "2026-12-15",
+      "supports": "Nr. 3200 VV RVG Verfahrensgebühr Berufung 1,6; Nr. 3202 VV RVG Terminsgebühr Berufung 1,2."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/stgb/__203.html",
+      "checked_on": "2026-12-15",
+      "supports": "§ 203 Abs. 1 Nr. 1 StGB: Schweigepflicht des Arztes."
+    },
+    {
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2019/II_ZA__12-19.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-15",
+      "supports": "BGH, II ZA 12/19, Rn. 6: PKH für zugelassene Rechtsbeschwerde im PKH-Verfahren wegen BGH-Anwaltszwangs; Rn. 17 f.: Zulassung hindert Ablehnung mangels Erfolgsaussicht nicht, Erfolgsaussicht nur bei schwieriger, ungeklärter Rechtsfrage."
     }
   ],
   "cases": [
@@ -838,9 +903,10 @@
       "Vermögen mit dem Nettoerlös nach Schulden, Verwertungskosten und den durch die Verwertung ausgelösten Steuern angesetzt (Realisationsprinzip), gestützt auf die Rechtsprechung des Bundesgerichtshofs zu latenten Steuern als Argument; Deckungsrechnung für Lebensführung und Alterssicherung als Darlegungshilfe; Hinweis zu § 6 RDG für Beratungsstellen und Ehrenamtliche; in den Testakten die Rolle jeder handelnden Person in Einstieg und Kopfzeilen genannt.",
       "Fristbeginn nach Übermittlungsweg: Zustellungsfiktion des § 173 Abs. 4 Satz 4 ZPO nur bei elektronischer Zustellung, Bekanntgabefiktion des § 15 Abs. 2 Satz 2 FamFG nur bei Aufgabe zur Post, bei formloser Mitteilung (in der Regel beim Beschluss über eine Anhörungsrüge) ab Eingang; die Viertagesregel des § 321a Abs. 2 Satz 3 ZPO betrifft nur die Jahresfrist.",
       "Nachprüfung am 14. Dezember 2026: fiktives Vermögen bei Ausgaben nach Absehbarkeit der Kosten (BGH XII ZB 636/17, am amtlichen Text geprüft); Belege für Lasten einer Eigentumswohnung und Mieteinnahmen als Jahresüberschuss in der Deckungsrechnung; Varianten statt einer Zahl; Stufendiagramm und Gegenüberstellung je Rechtsansicht ohne Bewilligungswahrscheinlichkeit; in der Kompaktprüfung nur Beratung in Straf- und Bußgeldsachen und Wertgrenze 1 000 Euro; Basisrente als nicht verwertbares Vermögen statt Schonvermögen nach § 90 Abs. 2 Nr. 2 SGB XII eingeordnet.",
-      "Gegenprüfung zu PR #762: Vorwerfbarkeit und ursächlichen Einsatzbetrag für fiktives Vermögen in den Einstiegen und der Referenz präzisiert. Fehlende Tatsachen bleiben offen."
+      "Gegenprüfung zu PR #762: Vorwerfbarkeit und ursächlichen Einsatzbetrag für fiktives Vermögen in den Einstiegen und der Referenz präzisiert. Fehlende Tatsachen bleiben offen.",
+      "Nachprüfung am 15. Dezember 2026 nach einem Probelauf aus Sicht des Gerichts: Kopfzeile für das Gericht mit dem Kostenbedarf der Rechtsverfolgung statt des Kostenrisikos; Kryptowerte nach § 23 EStG statt Abgeltungsteuer; Gegenlinien des OLG Düsseldorf und des OLG Stuttgart zur Altersvorsorge Selbständiger, Belege der Selbständigkeitsjahre, kein Gutachten zu gesundheitlichen Angaben; nach einem zweiten Probelauf: Vergleichsrechnung ohne Doppelzählung von Pflichtbeitragszeiten, Rendite nur mit Kosten, Steuern, Lebenserwartung und Schutz der gesetzlichen Rente, § 118 Abs. 2 Satz 4 ZPO bei nicht vorhandenen Unterlagen, Zulassung der Rechtsbeschwerde, Kostenschätzung in beide Richtungen; Prozesskostenhilfe für die zugelassene Rechtsbeschwerde (BGH II ZA 12/19); Regeln für die Antwort auf einen Hinweis (Unterstellungen annehmen, Folgefragen neuer Anlagen, keine absoluten Prognosen, Lebensunterhalt belegen); Werkstatt: fiktives Vermögen und Basisrente in der Sie-Form, Hinweise für die Antragstellerseite zu Ausgaben vor dem Antrag mit der Folge fehlender Darlegung (XII ZB 636/17, Rn. 11, am amtlichen Text geprüft) wiederhergestellt; Referenz: Folge fehlender Darlegung nach Rn. 11 ergänzt."
     ],
-    "sha256": "bd67312ff285d44f3b18f90f7c079ee776bef24b641dba02996a8aa88afeb7a0"
+    "sha256": "78c2b964b44d89d390aa3b466b4040b908259e8aaa18457c5b460b5c4014c695"
   },
   "mini_review": {
     "verdict": "revised",
@@ -861,11 +927,11 @@
     "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/gesamt-pdf/testakte-kostenhilfe-pkh-entscheidung-kassel_gesamt.pdf": "eb4a1c9f57e2ab7db070ee5ff1636212300284badbe2af39db2c8a476dac6a38"
   },
   "reviewed_file_hashes": {
-    "beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md": "4d544266108e5c5cbd1a48ad838de44cb60c6b25477366f7a494272defe1f5a6",
+    "beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md": "e6711842133ef04a6dc3b422db497f75a6320960e4f3b8b2494d96a61871e8fc",
     "beratungshilfe-prozesskostenhilfe/references/arbeitsoberflaeche-und-visualisierung.md": "aa216cb12037cb79d2da69b750cba9aa6fc8e93bf78d002d3e76556edf11a9a5",
-    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "e6cb2d3f266a1ea29925febc5e9542b8e825b6c66bea6d7680c7cd808b725c6f",
-    "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "406821502cf2f585b4ed4851584441504a6f91e2b4f01677edddea6b7b0c9c49",
-    "beratungshilfe-prozesskostenhilfe/references/formular-ausfuellhilfe.md": "56b7ff0ffb386b3366e93585f42194948421f8ae06ffa15805997adc5b9df9f1",
+    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "096795aca2174a5178cbc59150ea5f20f2f2a954c9ca3cb15f6b1a7eddc0b6fd",
+    "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "17768b28be068b44b642e06a53779798e8350c0e3b81070dc178330c36103d51",
+    "beratungshilfe-prozesskostenhilfe/references/formular-ausfuellhilfe.md": "b3a095a60d01ea40c7f2c9f81b65ef3495954cb042f7b2d9369015b60efd90c1",
     "beratungshilfe-prozesskostenhilfe/skills/prozesskostenhilfe-beantragen/SKILL.md": "e17bc811473d1e7930b635ea633a7a364100c06e9610fb5784740944c038ce36"
   }
 }
