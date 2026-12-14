@@ -28,7 +28,7 @@ Manchmal ist es klueger, einen Anwalt zu nehmen. Wir sagen Ihnen, wann.
 ## Fachbegriffe (kurz erklaert)
 
 - **PKH**: Prozesskostenhilfe — Staatliche Uebernahme der Anwaltskosten.
-- **Beratungshilfe**: 15 EUR Eigenanteil für Anwalts-Beratung vor dem Verfahren.
+- **Beratungshilfe**: Für außergerichtliche Hilfe kann die Beratungsperson 15 Euro verlangen oder die Gebühr erlassen (Nr. 2500 VV RVG).
 - **Fachanwalt für Sozialrecht**: Spezialisierter Anwalt mit Erfahrung im SGG.
 
 ## Rechtsgrundlagen
@@ -98,7 +98,7 @@ Bei Amtsgericht (siehe `beratungshilfe-vor-widerspruch-brh`).
 
 ### Schritt 3 — Erstgespraech
 
-- Beratungshilfe-Schein vorlegen (15 EUR Eigenanteil)
+- Berechtigungsschein vorlegen und klären, ob die Beratungshilfegebühr erhoben wird.
 - Sache schildern
 - Anwalt sagt Einschaetzung
 

@@ -71,7 +71,9 @@ Haeufige Ablehnungsgruende:
 
 ### Schritt 6 — Beschwerde gegen Ablehnung
 
-Prüfen Sie die sofortige Beschwerde nach § 127 Abs. 2 ZPO. Die Notfrist beträgt einen Monat. Ermitteln Sie den Beginn nach § 569 Abs. 1 ZPO. Bei einem Hauptsachestreitwert bis einschließlich der Schwelle des § 511 Abs. 2 Nr. 1 ZPO ist die Beschwerde ausgeschlossen, sofern das Gericht die PKH nicht ausschließlich aus persönlichen oder wirtschaftlichen Gründen versagt hat. Die aktuelle Schwelle beträgt 1.000 Euro. Prüfen Sie gegebenenfalls das Übergangsrecht.
+Prüfen Sie die sofortige Beschwerde nach § 127 Abs. 2 ZPO. Die Notfrist beträgt einen Monat. Ermitteln Sie den Beginn nach § 569 Abs. 1 ZPO. Bei einem Hauptsachestreitwert bis einschließlich der Schwelle des § 511 Abs. 2 Nr. 1 ZPO ist die Beschwerde ausgeschlossen, sofern das Gericht die PKH nicht ausschließlich aus persönlichen oder wirtschaftlichen Gründen versagt hat. Die aktuelle Schwelle beträgt 1.000 Euro. Bei gemischter Ablehnung greift die Ausnahme für ausschließlich persönliche oder wirtschaftliche Gründe nicht. § 47 EGZPO erhält die Schwelle von 600 Euro, wenn die anzufechtende Entscheidung spätestens am 31. Dezember 2025 verkündet oder ohne Verkündung der Geschäftsstelle übergeben wurde. Gleiches gilt bei Verhandlungsschluss oder entsprechendem Schriftsatzschluss bis zu diesem Tag.
+
+Rechnen Sie ab dem Tag nach der belegten Zustellung. Die Frist endet mit Ablauf des Tages derselben Zahl im Folgemonat, bei fehlender entsprechender Tageszahl mit dem Monatsende (§§ 187, 188 BGB). Samstag, Sonntag und gesetzlicher Feiertag am maßgeblichen Ort verschieben das Ende nach § 222 Abs. 2 ZPO und § 193 BGB auf den nächsten Werktag. Bei unklarer Zustellung die Akte und die Höchstfrist nach § 569 Abs. 1 ZPO prüfen. Für die Staatskasse prüft § 127 Abs. 3 ZPO einen eigenen Tatbestand. In Fachgerichtsbarkeiten können Ausschlüsse und andere Fristen gelten.
 
 Form: Schriftsatz oder zu Protokoll. Begruendung warum die Ablehnung unzutreffend ist.
 

@@ -13,11 +13,11 @@
   },
   "selbstvertreter-amtsgericht/skills/pkh-bewilligung-ablehnung-folgen/FACHINHALT.md": {
     "vorher": "383a2289422bc978028fb011f50a6061eded498a2507e8f9e43d072aed5b96a8",
-    "nachher": "7c3524b9da7389bed1c675cce91c84c932ea55555620eb6ed53c5cad2599e87f"
+    "nachher": "2993485c5d8ff1c3818d50b0f65b95a8796272faad3da2884b3802b43e9cc99a"
   },
   "selbstvertreter-amtsgericht/skills/pkh-ratenzahlung-bewilligung/FACHINHALT.md": {
     "vorher": "5fb589c4cd35c9bc76d4646d0c0d0b3e66253f2f867d57ab0d87a66bd505ed9e",
-    "nachher": "23b52684d06323d4a99ee8ac13a295630564c148b0c5a64a7d5dd5faa183e193"
+    "nachher": "cd2c805dac1ace8a134602c58881223dbfa1d8805507a48b780501526eaaa3fe"
   },
   "selbstvertreter-amtsgericht/skills/prozesskostenhilfe-pkh-114-zpo/FACHINHALT.md": {
     "vorher": "08871073ce6eb1aaea9c57b661a431744bba362ee9c73b2e557434c6509ac4bf",
@@ -25,6 +25,14 @@
   },
   "selbstvertreter-sozialgericht/skills/beratungshilfe-vor-widerspruch-brh/FACHINHALT.md": {
     "vorher": "db56136f6806fdee89ece70510ff509e679b37fce8781a9d75d25761b60271a6",
-    "nachher": "8b6e42355aafe8e2b0f68f4e1974a46ff1f1f7b183b3dac4c9356d298296d20d"
+    "nachher": "a17475e1d2035d06bbb94a5e2ea30e6e508fb3524c9caf912cbd99751f5b764a"
+  },
+  "selbstvertreter-sozialgericht/skills/kostenrisiko-vs-kostenfreiheit-laien/FACHINHALT.md": {
+    "vorher": "465ff0bf644c22f63c902730321e0ae3ebd2c20d3b65271c4bccb446073c3b2d",
+    "nachher": "e08041326b26266520ccef467e3f08dfbdc825e2fff10f4a1e285acd96e5d0e1"
+  },
+  "selbstvertreter-sozialgericht/skills/wann-doch-anwalt-grenzfaelle-sozialgericht/FACHINHALT.md": {
+    "vorher": "e96112e955f55a904b2a835748855a29c9cd48f23b3138def93ce7128a12b6a7",
+    "nachher": "6679cc28462a65b837c1cf3d8420da48ba597598e09b6018e12d3ff515ee75ed"
   }
 }

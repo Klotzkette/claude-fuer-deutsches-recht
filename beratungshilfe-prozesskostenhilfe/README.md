@@ -11,7 +11,7 @@ Zur Installation laden Sie das Einzel-ZIP herunter. Ohne Installation genügt zu
 
 | Bestandteil | Deutsch | English | Wo? / Where? |
 | --- | --- | --- | --- |
-| Plugin-ZIP | Installiert das vollständige Plugin mit Skills, Referenzen und Hilfsdateien. | Installs the complete plugin with its skills, references and supporting files. | [`beratungshilfe-prozesskostenhilfe.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/beratungshilfe-prozesskostenhilfe-v1.0.0/beratungshilfe-prozesskostenhilfe.zip) |
+| Plugin-ZIP | Installiert das vollständige Plugin mit Skills, Referenzen und Hilfsdateien. | Installs the complete plugin with its skills, references and supporting files. | [`beratungshilfe-prozesskostenhilfe.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/beratungshilfe-prozesskostenhilfe-v1.0.1/beratungshilfe-prozesskostenhilfe.zip) |
 | Skills | Arbeitsabläufe für einzelne Aufgaben. Wähle bei einem klaren Auftrag den passenden Skill ausdrücklich; die automatische Auswahl ist nicht garantiert. Einzeldownloads enthalten nur die jeweilige Markdown-Datei. | Focused task workflows. Select a known skill explicitly; automatic selection is not guaranteed. An individual download contains only that Markdown file. | [Skill-Liste öffnen / Open skill list](../skills-index/beratungshilfe-prozesskostenhilfe.md) |
 | Werkstatt-Prompt | Ausführliche eigenständige Markdown-Datei für komplexe oder mehrstufige Vorgänge. Sie ist kein Skill und nicht im Plugin-ZIP enthalten. | Detailed standalone Markdown file for complex or multi-step matters. It is not a skill and is not included in the plugin ZIP. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.md) · [TXT herunterladen / Download TXT](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.txt) |
 | Schnellstart / Mini-Prompt | Kompakte eigenständige Markdown-Datei für einen schnellen ersten Arbeitsstand. Sie ist kein Skill und nicht im Plugin-ZIP enthalten. | Compact standalone Markdown file for a fast first work product. It is not a skill and is not included in the plugin ZIP. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-schnellstart.md) · [TXT herunterladen / Download TXT](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-schnellstart.txt) |
@@ -45,7 +45,7 @@ Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestell
 
 | Was | Format | Direkt-Download |
 | --- | --- | --- |
-| Plugin als Komplett-ZIP (Hauptweg) | ZIP | [`beratungshilfe-prozesskostenhilfe.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/beratungshilfe-prozesskostenhilfe-v1.0.0/beratungshilfe-prozesskostenhilfe.zip) |
+| Plugin als Komplett-ZIP (Hauptweg) | ZIP | [`beratungshilfe-prozesskostenhilfe.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/beratungshilfe-prozesskostenhilfe-v1.0.1/beratungshilfe-prozesskostenhilfe.zip) |
 | Kompakter Prompt (Schnellstart) | Markdown / identisches TXT | [`beratungshilfe-prozesskostenhilfe-schnellstart.md`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-schnellstart.md) · [`beratungshilfe-prozesskostenhilfe-schnellstart.txt`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-schnellstart.txt) |
 | Großer Prompt (Werkstatt) | Markdown / identisches TXT | [`beratungshilfe-prozesskostenhilfe-werkstatt.md`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.md) · [`beratungshilfe-prozesskostenhilfe-werkstatt.txt`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.txt) |
 | Zugeordnete Testakten | PDF / ZIP | [Fallauswahl und Akten-Downloads](testakten/README.md) |
@@ -54,6 +54,8 @@ Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestell
 <!-- END direkt-loslegen (autogen) -->
 
 ## Kostenhilfe ohne Plugin bearbeiten
+
+Für dokumentierte Rechen- und Fristenproben steht ein [Python-Modul](scripts/kostenhilfe_regeln.py) mit Standardbibliothek bereit. Gib belegte Zustelldaten und die Feiertage des zuständigen Gerichtsorts an. Der Rechner prüft Teilfragen der zivilprozessualen Kostenhilfe.
 
 | Fassung | Arbeitsweise | Datei |
 | --- | --- | --- |

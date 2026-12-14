@@ -1,3 +1,7 @@
+# Kostenhilfe 1.0.1
+
+Präzisiert Frist und Wertgrenze nach § 127 ZPO und § 47 EGZPO. Ergänzt Rechen- und Grenzwerttests für Monatsraten, Beschwerde, Mitteilungspflichten und Beiordnung. Die Beratungshilfe-Fachtexte erläutern den möglichen Gebührenerlass.
+
 # Beratungshilfe und Prozesskostenhilfe 1.0.0 – 12. Dezember 2026
 
 Die Kompaktprüfung enthält einen Referenzkern mit den Bundes- und Regionalwerten der PKHB 2026. Sie unterscheidet bereitgestellte Quellen von einer aktuellen amtlichen Verifikation. Sie ergänzt Schnellstart, Werkstatt und Vollprüfung. Die Fachinhalte in den Nachbarplugins verwenden die geltende PKH-Ratenformel und die besondere Beschwerdefrist.

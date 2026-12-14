@@ -13,7 +13,7 @@ description: "Für Beratungshilfe — Anwalt vor dem Widerspruch: ordnet Norm, B
 
 ## Worum geht es?
 
-Bevor Sie Widerspruch oder Klage einlegen, können Sie sich von einem Anwalt beraten lassen. Wenn Sie wenig Geld haben, gibt es Beratungshilfe: der Staat zahlt fast alles, Sie nur 15 EUR Eigenanteil. Diese Skill zeigt, wie Sie den Berechtigungsschein bekommen.
+Bevor Sie Widerspruch oder Klage einlegen, können Sie sich von einem Anwalt beraten lassen. Wenn Sie wenig Geld haben, gibt es Beratungshilfe: Die Landeskasse vergütet die Beratungsperson. Sie kann von Ihnen 15 Euro Beratungshilfegebühr verlangen oder die Gebühr erlassen. Diese Skill zeigt, wie Sie den Berechtigungsschein bekommen.
 
 ## In einfacher Sprache
 
@@ -29,7 +29,7 @@ Sie wollen vor dem Widerspruch einen Anwalt fragen. Das geht fast gratis. Sie za
 
 - **Beratungshilfe**: Staatliche Uebernahme von Anwaltskosten für ausserhalb des Gerichtsverfahrens.
 - **Berechtigungsschein**: Schein vom Amtsgericht, dass Sie Beratungshilfe bekommen.
-- **Eigenanteil**: 15 EUR, die der Buerger an den Anwalt zahlt.
+- **Eigenanteil**: 15 Euro nach Nr. 2500 VV RVG. Die Beratungsperson kann die Gebühr erlassen.
 - **BerHG**: Beratungshilfegesetz.
 
 ## Rechtsgrundlagen
@@ -53,7 +53,7 @@ Sie können den Schein:
 
 ### Schritt 2 — Voraussetzungen
 
-- Wirtschaftliche Lage: ähnlich wie Buergergeld-Berechtigung.
+- Wirtschaftliche Lage: Maßgeblich ist Prozesskostenhilfe ohne eigenen Beitrag nach § 1 Abs. 2 BerHG.
 - Keine andere zumutbare Hilfe (z.B. Rechtsschutz-Versicherung).
 - Mutwilligkeit nicht erkennbar.
 
@@ -71,7 +71,7 @@ Im Erfolgsfall bekommen Sie:
 
 - Den Beratungshilfe-Schein (Berechtigungsschein)
 - Mit diesem Schein gehen Sie zum Anwalt Ihrer Wahl
-- Anwalt rechnet mit dem Staat ab; Sie zahlen 15 EUR
+- Die Beratungsperson rechnet mit der Landeskasse ab. Klären Sie, ob die Gebühr von 15 Euro erhoben wird.
 
 ### Schritt 5 — Anwalt finden
 
@@ -80,14 +80,14 @@ Im Erfolgsfall bekommen Sie:
 - Sozialverband VdK / SoVD (manchmal kostenlos)
 - Caritas / Diakonie
 
-Nicht jeder Anwalt nimmt Beratungshilfe-Mandate. Vorher anrufen.
+Rechtsanwältinnen und Rechtsanwälte sind zur Übernahme der Beratungshilfe verpflichtet. Im Einzelfall können sie aus wichtigem Grund ablehnen (§ 49a Abs. 1 BRAO).
 
 ### Schritt 6 — Beratung in Anspruch nehmen
 
 - Termin beim Anwalt machen.
 - Schein und Bescheid mitbringen.
 - Frage stellen.
-- 15 EUR bezahlen.
+- Falls erhoben, die Beratungshilfegebühr bezahlen.
 - Anwalt kann auch helfen, Widerspruch zu formulieren.
 
 ### Schritt 7 — Bei laufender Klage: PKH statt Beratungshilfe
@@ -96,7 +96,7 @@ Beratungshilfe ist VOR dem Gerichtsverfahren. Im laufenden Verfahren brauchen Si
 
 ## Worauf Sie besonders achten müssen
 
-- **Manchmal kein Schein noetig**: Sie können auch direkt zum Anwalt; dieser stellt dann nachtraeglich den Antrag. Anwalt fragen.
+- **Manchmal kein Schein noetig**: Bei unmittelbarer Beratung muss der nachträgliche Antrag spätestens vier Wochen nach Beginn der Beratungshilfetätigkeit gestellt werden (§ 6 Abs. 2 BerHG). Klären Sie, wer ihn einreicht.
 - **Mehrfache Beratungshilfe in einer Sache**: meist nur einmal pro Streitgegenstand. Bei Folgefragen prüfen.
 - **Familiengruende**: Bei familienrechtlichen Themen aussagen, ob das mit Sozialrecht zusammenhaengt.
 
@@ -108,4 +108,4 @@ Beratungshilfe ist VOR dem Gerichtsverfahren. Im laufenden Verfahren brauchen Si
 
 ## Quellen und Aktualitaet
 
-Stand: 05/2026. BerHG aktuell. Eigenanteil seit Jahren 15 EUR. Prüfen Sie aktuellen Stand auf www.justiz.de.
+[§§ 1 und 6 BerHG](https://www.gesetze-im-internet.de/berathig/) · [Nr. 2500 VV RVG](https://www.gesetze-im-internet.de/rvg/anlage_1.html) · [§ 49a BRAO](https://www.gesetze-im-internet.de/brao/__49a.html)
