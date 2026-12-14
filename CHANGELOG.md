@@ -1,6 +1,6 @@
 # Kostenhilfe 1.0.2
 
-Ergänzt beim Vermögenseinsatz das fiktive Vermögen bei Ausgaben, nachdem die Kosten absehbar waren (BGH XII ZB 636/17), Belege für Lasten einer Eigentumswohnung, Mieteinnahmen als Jahresüberschuss und Varianten in der Deckungsrechnung. Die Arbeitsoberfläche zeigt Vermögen als Stufendiagramm und das Ergebnis je Rechtsansicht ohne Bewilligungswahrscheinlichkeit. Die Kompaktprüfung nennt die Wertgrenze von 1 000 Euro und stellt klar, dass es in Straf- und Bußgeldsachen nur Beratung gibt (Issue #761). Neu ist ein Referenzbündel für Chats, die die Links der Vollprüfung nicht öffnen.
+Ergänzt beim Vermögenseinsatz das fiktive Vermögen bei Ausgaben, nachdem die Kosten absehbar waren (BGH XII ZB 636/17), Belege für Lasten einer Eigentumswohnung, Mieteinnahmen als Jahresüberschuss und Varianten in der Deckungsrechnung; die Basisrente ist als nicht verwertbares Vermögen eingeordnet, nicht als Schonvermögen nach § 90 Abs. 2 Nr. 2 SGB XII. Die Arbeitsoberfläche zeigt Vermögen als Stufendiagramm und das Ergebnis je Rechtsansicht ohne Bewilligungswahrscheinlichkeit. Die Kompaktprüfung nennt die Wertgrenze von 1 000 Euro und stellt klar, dass es in Straf- und Bußgeldsachen nur Beratung gibt (Issue #761). Neu ist ein Referenzbündel für Chats, die die Links der Vollprüfung nicht öffnen.
 
 # Kostenhilfe 1.0.1
 

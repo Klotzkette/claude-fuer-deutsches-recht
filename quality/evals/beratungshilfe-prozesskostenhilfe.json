@@ -568,6 +568,11 @@
       "url": "https://www.gesetze-im-internet.de/bshg_76dv/__7.html",
       "checked_on": "2026-12-14",
       "supports": "Einkünfte aus Vermietung als Überschuss nach notwendigen Ausgaben einschließlich Erhaltungsaufwand, als Jahreseinkünfte."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/estg/__10.html",
+      "checked_on": "2026-12-14",
+      "supports": "Basisrente nicht vererblich, übertragbar, beleihbar, veräußerbar oder kapitalisierbar; Leibrente frühestens ab 62 (Altverträge ab 60)."
     }
   ],
   "cases": [
@@ -832,7 +837,7 @@
       "Nach einer zweiten Gegenprüfung: Randnummern nach der amtlichen Fassung, wo sie frei zugänglich ist (KG, OLG Frankfurt, VerfGH Rheinland-Pfalz), sonst als Zählung von openJur gekennzeichnet; Wertung des SGB II auf die frühere Fassung und den entschiedenen Personenkreis beschränkt; Überlegungszeit bei der Wiedereinsetzung nur nach Ablehnung und höchstens drei bis vier Tage; rechtliches Gehör nach dem Maßstab des Bundesverfassungsgerichts; Übertragung der Vermögenswertungen des Bürgergelds mit Rechtsprechung für und gegen belegt, die Gegenlinie des Bundesgerichtshofs eingeschlossen; die Härte wegen wesentlich erschwerter angemessener Lebensführung (§ 90 Abs. 3 Satz 2 SGB XII) als eigene Fallgruppe neben Alterssicherung und Unwirtschaftlichkeit ergänzt.",
       "Vermögen mit dem Nettoerlös nach Schulden, Verwertungskosten und den durch die Verwertung ausgelösten Steuern angesetzt (Realisationsprinzip), gestützt auf die Rechtsprechung des Bundesgerichtshofs zu latenten Steuern als Argument; Deckungsrechnung für Lebensführung und Alterssicherung als Darlegungshilfe; Hinweis zu § 6 RDG für Beratungsstellen und Ehrenamtliche; in den Testakten die Rolle jeder handelnden Person in Einstieg und Kopfzeilen genannt.",
       "Fristbeginn nach Übermittlungsweg: Zustellungsfiktion des § 173 Abs. 4 Satz 4 ZPO nur bei elektronischer Zustellung, Bekanntgabefiktion des § 15 Abs. 2 Satz 2 FamFG nur bei Aufgabe zur Post, bei formloser Mitteilung (in der Regel beim Beschluss über eine Anhörungsrüge) ab Eingang; die Viertagesregel des § 321a Abs. 2 Satz 3 ZPO betrifft nur die Jahresfrist.",
-      "Nachprüfung am 14. Dezember 2026: fiktives Vermögen bei Ausgaben nach Absehbarkeit der Kosten (BGH XII ZB 636/17, am amtlichen Text geprüft); Belege für Lasten einer Eigentumswohnung und Mieteinnahmen als Jahresüberschuss in der Deckungsrechnung; Varianten statt einer Zahl; Stufendiagramm und Gegenüberstellung je Rechtsansicht ohne Bewilligungswahrscheinlichkeit; in der Kompaktprüfung nur Beratung in Straf- und Bußgeldsachen und Wertgrenze 1 000 Euro."
+      "Nachprüfung am 14. Dezember 2026: fiktives Vermögen bei Ausgaben nach Absehbarkeit der Kosten (BGH XII ZB 636/17, am amtlichen Text geprüft); Belege für Lasten einer Eigentumswohnung und Mieteinnahmen als Jahresüberschuss in der Deckungsrechnung; Varianten statt einer Zahl; Stufendiagramm und Gegenüberstellung je Rechtsansicht ohne Bewilligungswahrscheinlichkeit; in der Kompaktprüfung nur Beratung in Straf- und Bußgeldsachen und Wertgrenze 1 000 Euro; Basisrente als nicht verwertbares Vermögen statt Schonvermögen nach § 90 Abs. 2 Nr. 2 SGB XII eingeordnet."
     ],
     "sha256": "59de6f068606d5bd1708b0d646cd6377138e4f9767ded2e8b7963a4ca3af1697"
   },
@@ -857,8 +862,8 @@
   "reviewed_file_hashes": {
     "beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md": "4d544266108e5c5cbd1a48ad838de44cb60c6b25477366f7a494272defe1f5a6",
     "beratungshilfe-prozesskostenhilfe/references/arbeitsoberflaeche-und-visualisierung.md": "aa216cb12037cb79d2da69b750cba9aa6fc8e93bf78d002d3e76556edf11a9a5",
-    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "a6b493b6b8a78a21f0b1d721a8299078a70cba94a224e18dbcc58f6f769eef21",
-    "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "a2c259f2d57fb27fbc34daeaef80040b6c248064687be8679be680f308e176b4",
+    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "e6cb2d3f266a1ea29925febc5e9542b8e825b6c66bea6d7680c7cd808b725c6f",
+    "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "21b592f29aa7e1f5a7da735dbe73a04def08f48397a9fda48a965c03cc317edf",
     "beratungshilfe-prozesskostenhilfe/references/formular-ausfuellhilfe.md": "56b7ff0ffb386b3366e93585f42194948421f8ae06ffa15805997adc5b9df9f1",
     "beratungshilfe-prozesskostenhilfe/skills/prozesskostenhilfe-beantragen/SKILL.md": "e17bc811473d1e7930b635ea633a7a364100c06e9610fb5784740944c038ce36"
   }
