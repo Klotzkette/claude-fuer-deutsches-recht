@@ -160,6 +160,19 @@ class VisualisierungTests(unittest.TestCase):
             next_report = json.loads(SYNC.preserved_sources(root, {path: proposed})[map_path])
             self.assertEqual(engine['ENGINE']['restore_original'](proposed, next_report['files'][0]['edits']), original.encode())
 
+    def test_source_preservation_keeps_reviewed_main_skill_on_noop(self):
+        path = ROOT / "agb-recht-pruefer/skills/juristischer-argumentationskern/SKILL.md"
+        current = path.read_bytes()
+        evidence = (ROOT / SYNC.PRESERVATION_MAP).read_bytes()
+
+        self.assertEqual(SYNC.preserved_sources(ROOT, {path: current}), {})
+        self.assertEqual(path.read_bytes(), current)
+        self.assertEqual((ROOT / SYNC.PRESERVATION_MAP).read_bytes(), evidence)
+        proposed = current.replace(V.END.encode(), ("Zusätzlicher Darstellungsschritt.\n" + V.END).encode())
+        self.assertNotEqual(proposed, current)
+        with self.assertRaisesRegex(ValueError, "Nicht ausschließlich visueller Vorlauf"):
+            SYNC.preserved_sources(ROOT, {path: proposed})
+
     def test_source_preservation_rejects_unreviewed_body_change_and_bad_original_hash(self):
         relative = 'plugin/prompts/werkstatt.md'
         original = b'# Fall\n\nGepruefter Inhalt.\n'
