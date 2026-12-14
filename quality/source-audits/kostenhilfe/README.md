@@ -6,6 +6,10 @@ Der Fachbeitrag von psysm in PR #757 ist durch vier Autorencommits nachvollziehb
 
 Die Gegenprüfung zu Issue #758 stützt sich für Beratungshilfe auf §§ 1, 2, 6, 6a, 7, 8, 12 BerHG, für die Beratungshilfegebühr auf § 44 RVG und Nr. 2500 VV RVG sowie für PKH auf §§ 115, 116, 120a, 121, 124, 127 und 511 ZPO. Für das Insolvenzrouting wurden §§ 4a, 4d und 305 InsO eingesehen. Die Freibeträge wurden mit der PKHB 2026 einschließlich der drei regionalen Spalten abgeglichen. Der dort fehlende Anknüpfungspunkt steht in § 115 Abs. 1 Satz 5 ZPO. Die Durchführungsverordnung zu § 90 Abs. 2 Nr. 9 SGB XII trägt die im Referenzkern ausgewiesenen Barbeträge.
 
+Zusätzlich eingesehen wurden die amtlichen Volltexte zur Beweisantizipation bei PKH (BVerfG, 20.02.2002, 1 BvR 1450/00, Rn. 12) und zur Beiordnung bei Vorbereitung des Eigenantrags (BGH, 22.03.2007, IX ZB 94/06, Rn. 3–4). Der BGH unterscheidet den Antrag auf Kostenstundung vom Beschwerdeverfahren. Im BVerfG-Beschluss vom 09.11.2017, 1 BvR 2440/16 und 1 BvR 2441/16, wurde die konkrete Anhörungsrüge als Annex zur Beratungshilfe untersucht. Daraus folgt keine allgemeine Zulässigkeit einer Anhörungsrüge bei PKH oder in anderen Verfahrensordnungen.
+
+Für alle sieben korrigierten Bestandsmodule liegt das [Fachkorrekturregister](../../fachkorrekturen-2026-12-13/kostenhilfe.json) vor. Der Validator öffnet die historische Vorfassung, prüft beide Hashes und verwendet den alten Inhalt für den Nachweis der ursprünglichen Konsolidierung.
+
 ## Gegenproben
 
 Die fiktiven Eingaben stehen separat in [Eingaben](eingaben.json). Tests mit festem Ergebnis betreffen K01 und K07. Bei den übrigen Fällen sind die unten stehenden Punkte eine fachliche Gegenprobe der Arbeitsanweisungen.
