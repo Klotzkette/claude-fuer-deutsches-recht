@@ -89,6 +89,44 @@ class KostenhilfeTests(unittest.TestCase):
             self.assertTrue(appoint(*(j == i for j in range(3))))
         self.assertFalse(appoint(False, False, False))
 
+    def test_fictitious_assets_require_all_findings(self):
+        check = REGELN["fiktiver_vermoegensansatz"]
+        # Rn. 12: historische 11.281,76 Euro abzüglich 5.000 Euro Schonvermögen.
+        cases = [
+            ("alle Merkmale festgestellt", True, True, True, "6281.76", Decimal("6281.76")),
+            ("Kosten noch unvorhersehbar", False, True, True, "6281.76", Decimal(0)),
+            ("unaufschiebbare notwendige Ausgabe", True, False, None, "6281.76", Decimal(0)),
+            ("kein vorwerfbarer Vermögensverzehr", True, True, False, "6281.76", Decimal(0)),
+            ("vollständig geschützter Betrag", True, True, True, "0", Decimal(0)),
+            ("Vorwerfbarkeit ungeklärt", True, True, None, "6281.76", None),
+            ("Härte oder Höhe ungeklärt", True, True, True, None, None),
+            ("letzter einsetzbarer Cent", True, True, True, "0.01", Decimal("0.01")),
+        ]
+        for label, foreseeable, avoidable, culpable, amount, expected in cases:
+            with self.subTest(case=label):
+                self.assertEqual(check(
+                    kosten_absehbar=foreseeable,
+                    ausgabe_vermeidbar=avoidable,
+                    leistungsunfaehigkeit_vorwerfbar_verursacht=culpable,
+                    einsetzbarer_kausaler_betrag=None if amount is None else Decimal(amount),
+                ), expected)
+
+    def test_fictitious_assets_guidance_is_in_each_entry_point(self):
+        plugin = BUILD["PLUGIN"]
+        name = BUILD["NAME"]
+        paths = (
+            plugin / f"{name}-kompakt.md", plugin / f"{name}-werkstatt.md",
+            plugin / "references/vermoegen-und-haerte.md",
+            plugin / "skills/beduerftigkeit-berechnen/SKILL.md",
+            ROOT / "testakten/megaprompts" / f"{name}.md",
+        )
+        for path in paths:
+            with self.subTest(path=path):
+                text = path.read_text(encoding="utf-8")
+                self.assertIn("böswillig herbeigeführt", text)
+                self.assertIn("damals rechtlich und tatsächlich einsetzbar", text)
+                self.assertIn("Vorwerfbarkeit oder Höhe offen", text)
+
     def test_rules_are_available_in_active_materials(self):
         paths = {
             "selbstvertreter-amtsgericht/skills/beratungshilfe-aussergerichtlich-brh/FACHINHALT.md":
