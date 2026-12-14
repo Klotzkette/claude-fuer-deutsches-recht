@@ -74,7 +74,7 @@ Der Anwalt rechnet seine Gebuehr direkt mit dem Staat ab.
 
 - Klageerhebung (dafür PKH).
 - Vertretung im Prozess (PKH).
-- Beratungshilfe ist grundsätzlich in allen rechtlichen Angelegenheiten möglich (§ 2 Abs. 2 BerHG). Prüfen Sie die Angebote der öffentlichen Rechtsberatung nach § 12 BerHG. In Straf- und Bußgeldsachen umfasst die Beratungshilfe die Beratung.
+- Beratungshilfe ist grundsätzlich in allen rechtlichen Angelegenheiten möglich (§ 2 Abs. 2 BerHG). Prüfen Sie die Angebote der öffentlichen Rechtsberatung nach § 12 BerHG. In Straf- und Bußgeldsachen gibt es nur Beratung, keine Vertretung (§ 2 Abs. 2 Satz 2 BerHG).
 
 ### Schritt 7 — Uebergang zu PKH
 

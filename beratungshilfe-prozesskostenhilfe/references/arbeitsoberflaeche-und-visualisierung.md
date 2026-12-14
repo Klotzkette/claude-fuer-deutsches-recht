@@ -6,9 +6,9 @@ Bei komplexem Material zuerst verständlich machen, wer beteiligt ist, was gesch
 
 **Leitfrage für Beratungshilfe und Prozesskostenhilfe:** Welche Frist läuft, welcher Rechtsbehelf ist statthaft, und trägt die belegte wirtschaftliche Lage die beantragte Hilfe?
 
-**Erste Ansicht:** Zeige zuerst eine Zeittafel mit Antrag, Entscheidung, Zugang und Fristende. Stelle daneben die Berechnung der Bedürftigkeit als Tabelle mit Position, Betrag, Beleg und Rechtsgrundlage.
+**Erste Ansicht:** Zeige zuerst eine Zeittafel mit Antrag, Entscheidung, Zugang und Fristende. Stelle daneben die Berechnung der Bedürftigkeit als Tabelle mit Position, Betrag, Beleg und Rechtsgrundlage. Liegt Vermögen über dem Schonbetrag, zeige es als Stufendiagramm: Schonbetrag, geschützte Gegenstände, Teil bis zum Deckungsvermögen, Rest.
 
-**Sinnvolle Interaktion:** Bei einer Nachreichung zeige, welche Zeile der Berechnung, welcher Ablehnungsgrund oder welche Frist sich ändert, und passe den betroffenen Absatz im Schriftstück an. Angaben aus der Erklärung über die wirtschaftlichen Verhältnisse bleiben in der Ansicht für das Gericht.
+**Sinnvolle Interaktion:** Bei einer Nachreichung zeige, welche Zeile der Berechnung, welcher Ablehnungsgrund oder welche Frist sich ändert, und passe den betroffenen Absatz im Schriftstück an. Bei einer Härte lass Rendite, Rentenbeginn und unsichere Einnahmen verändern, zeige, welche Annahme das Deckungsvermögen am stärksten verschiebt, und stelle das Ergebnis je vertretener Rechtsansicht nebeneinander, ohne Bewilligungswahrscheinlichkeit. Angaben aus der Erklärung über die wirtschaftlichen Verhältnisse bleiben in der Ansicht für das Gericht.
 
 **Datengrundlage:** Hilfeart und Verfahrensstand, Entscheidung mit Zugang, Ablehnungsgrund im Wortlaut, Einkommens- und Vermögensposition mit Beleg, verwendeter Freibetrag mit Stand, Rechtsquelle und offener Punkt. Je tragendem Wert die Datei und Seite, Tabellenblatt/Zelle, Zeile oder Belegkennung mitführen.
 

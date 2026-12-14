@@ -1,3 +1,7 @@
+# Kostenhilfe 1.0.2
+
+Ergänzt beim Vermögenseinsatz das fiktive Vermögen bei Ausgaben, nachdem die Kosten absehbar waren (BGH XII ZB 636/17), Belege für Lasten einer Eigentumswohnung, Mieteinnahmen als Jahresüberschuss und Varianten in der Deckungsrechnung. Die Arbeitsoberfläche zeigt Vermögen als Stufendiagramm und das Ergebnis je Rechtsansicht ohne Bewilligungswahrscheinlichkeit. Die Kompaktprüfung nennt die Wertgrenze von 1 000 Euro und stellt klar, dass es in Straf- und Bußgeldsachen nur Beratung gibt (Issue #761). Neu ist ein Referenzbündel für Chats, die die Links der Vollprüfung nicht öffnen.
+
 # Kostenhilfe 1.0.1
 
 Präzisiert Frist und Wertgrenze nach § 127 ZPO und § 47 EGZPO. Ergänzt Rechen- und Grenzwerttests für Monatsraten, Beschwerde, Mitteilungspflichten und Beiordnung. Die Beratungshilfe-Fachtexte erläutern den möglichen Gebührenerlass.
