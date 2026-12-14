@@ -1,0 +1,81 @@
+"""Rechen- und Fristenregeln zur zivilprozessualen Kostenhilfe."""
+
+from calendar import monthrange
+from datetime import date, timedelta
+from decimal import Decimal
+from enum import Enum
+
+STICHTAG = date(2025, 12, 31)
+HOECHSTRATEN = 48
+
+
+class Ablehnungsgrund(Enum):
+    PERSOENLICH = "persönlich"
+    WIRTSCHAFTLICH = "wirtschaftlich"
+    ERFOLGSAUSSICHT = "Erfolgsaussicht"
+    MUTWILLIGKEIT = "Mutwilligkeit"
+
+
+def monatsrate(einzusetzendes_einkommen: Decimal) -> int:
+    """§ 115 Abs. 2 ZPO. Eingabe ist das Einkommen nach gesetzlichen Abzügen."""
+    einkommen = einzusetzendes_einkommen
+    betrag = einkommen / 2 if einkommen <= 600 else einkommen - 300
+    return max(0, int(betrag)) if betrag >= 10 else 0
+
+
+def beschwerdefrist(zustellung: date | None, feiertage_am_gericht: set[date]) -> date | None:
+    """§§ 127, 222 ZPO, §§ 187–193 BGB. Feiertage aus dem zuständigen Gerichtsort übergeben."""
+    if zustellung is None:
+        return None
+    jahr = zustellung.year + (zustellung.month == 12)
+    monat = zustellung.month % 12 + 1
+    ende = date(jahr, monat, min(zustellung.day, monthrange(jahr, monat)[1]))
+    while ende.weekday() >= 5 or ende in feiertage_am_gericht:
+        ende += timedelta(days=1)
+    return ende
+
+
+def wertgrenze(
+    entscheidung: date | None,
+    verhandlungsschluss: date | None = None,
+    schriftsatzschluss: date | None = None,
+) -> Decimal | None:
+    """§ 47 EGZPO. Entscheidung ist Verkündung oder ersatzweise Übergabe an die Geschäftsstelle."""
+    daten = [datum for datum in (entscheidung, verhandlungsschluss, schriftsatzschluss) if datum]
+    if any(datum <= STICHTAG for datum in daten):
+        return Decimal("600")
+    return Decimal("1000") if entscheidung is not None else None
+
+
+def wertgrenze_steht_entgegen(
+    streitwert: Decimal | None,
+    grenze: Decimal | None,
+    gruende: set[Ablehnungsgrund] | None,
+) -> bool | None:
+    """Nur die Sperre nach § 127 Abs. 2 Satz 2 ZPO, getrennt von sonstiger Statthaftigkeit."""
+    if gruende and gruende <= {Ablehnungsgrund.PERSOENLICH, Ablehnungsgrund.WIRTSCHAFTLICH}:
+        return False
+    if streitwert is None or grenze is None:
+        return None
+    if streitwert > grenze:
+        return False
+    return True if gruende else None
+
+
+def mitteilung_noetig(
+    verbesserung_brutto: Decimal,
+    entfallene_belastung: Decimal,
+    dauerhaft: bool,
+    anschrift_geaendert: bool,
+    vor_ablauf_von_vier_jahren: bool,
+) -> bool:
+    """§ 120a Abs. 2 ZPO für laufende Einkommen. Sonstige wesentliche Verbesserungen separat prüfen."""
+    return vor_ablauf_von_vier_jahren and (
+        anschrift_geaendert
+        or dauerhaft and (verbesserung_brutto > 100 or entfallene_belastung > 100)
+    )
+
+
+def beiordnungstatbestand(anwaltszwang: bool, erforderlich: bool, gegner_anwalt: bool) -> bool:
+    """§ 121 Abs. 1–2 ZPO. Bewilligung, Antrag und Auswahl separat prüfen."""
+    return anwaltszwang or erforderlich or gegner_anwalt

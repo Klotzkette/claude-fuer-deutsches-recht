@@ -99,7 +99,7 @@ Bei Erfolg: Beklagte erstattet (Sie kriegen meist die volle Anwalts-Erstattung).
 
 - **VdK / SoVD beitreten**: kostenlose Vertretung als Mitglied (Beitrag ca. 5 bis 10 EUR / Monat)
 - **PKH beantragen**: bei Bedarf
-- **Beratungshilfe**: 15 EUR vor der Klage
+- **Beratungshilfe** für außergerichtliche Rechtswahrnehmung. Die Gebühr von 15 Euro nach Nr. 2500 VV RVG kann erlassen werden.
 - **Selbst vertreten**: gar keine Anwaltskosten
 - **Vergleich annehmen**: schneller Abschluss, oft mit Kostenuebernahme
 

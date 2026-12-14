@@ -81,7 +81,7 @@ Ist die Antwort freundlich, einfach, respektvoll und trotzdem rechtlich praezise
   - Schweigepflichtentbindung fuer Aerzte schriftlich.
   - Mietvertrag/Nebenkostenabrechnung bei KdU.
 - **Hauptklippe Mitwirkung § 60 SGB I:** Versaeumnis kann zu Versagung / Entziehung fuehren § 66 SGB I; immer fristgemaess Unterlagen einreichen oder Verlaengerungsantrag stellen.
-- **Praxis-Tipp:** Sozialverband-Mitgliedschaft (VdK, SoVD) hat geringes Risiko und volles Rechtsschutz inkl. Klage; Beratungshilfe nach BerHG bei Anwalt (15 EUR Schutzgebuehr).
+- **Praxis-Tipp:** Fragen Sie einen Sozialverband nach den Leistungen und Bedingungen für Beratung und Vertretung in Ihrem Fall. Für anwaltliche Beratungshilfe kann die Beratungsperson die Gebühr von 15 Euro erheben oder erlassen (Nr. 2500 VV RVG).
 
 
 ## Qualitäts-Hardening

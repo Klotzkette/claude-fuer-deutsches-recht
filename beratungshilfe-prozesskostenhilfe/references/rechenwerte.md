@@ -55,7 +55,7 @@ Die Verordnung ist für die Sozialhilfe geschrieben und gilt bei der Prozesskost
 | Überprüfungszeitraum | vier Jahre ab Rechtskraft oder sonstiger Beendigung | § 120a Abs. 1 Satz 4 ZPO |
 | Aufhebung der Beratungshilfe von Amts wegen | binnen eines Jahres seit Bewilligung | § 6a Abs. 1 BerHG |
 
-Ältere Darstellungen nennen bei den ersten beiden Zeilen niedrigere Beträge. Maßgeblich ist der Gesetzestext am Tag der Bearbeitung.
+§ 47 EGZPO erhält bei zulässigem Altfall die frühere Wertgrenze von 600 Euro. Prüfe Verkündung oder Übergabe an die Geschäftsstelle und gegebenenfalls den Verhandlungs- oder Schriftsatzschluss bis einschließlich 31. Dezember 2025. Die Ausnahme bei ausschließlich persönlichen oder wirtschaftlichen Ablehnungsgründen beurteilt sich nach § 127 Abs. 2 Satz 2 ZPO. [Amtlicher Text des § 47 EGZPO](https://www.gesetze-im-internet.de/zpoeg/__47.html) Maßgeblich ist der Gesetzestext am Tag der Bearbeitung.
 
 <a id="beratungshilfe"></a>
 

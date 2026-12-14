@@ -9,6 +9,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = runpy.run_path(str(ROOT / "scripts/build-kostenhilfe-release.py"))
+REGELN = runpy.run_path(str(BUILD["PLUGIN"] / "scripts/kostenhilfe_regeln.py"))
 FIXTURES = ROOT / "quality/source-audits/kostenhilfe/eingaben.json"
 
 
@@ -33,16 +34,93 @@ class KostenhilfeTests(unittest.TestCase):
         self.assertEqual(data["netto"] - data["wohnen"] - data["belastung"], 820)
 
     def test_rate_thresholds_and_cost_boundary(self):
-        def rate(value):
-            income = Decimal(value)
-            amount = int(income / 2 if income <= 600 else income - 300)
-            return amount if amount >= 10 else 0
-        pairs = {"-25": 0, "19.99": 0, "20": 10, "21.99": 10, "600": 300, "650": 350}
+        rate = REGELN["monatsrate"]
+        pairs = {"-25": 0, "0": 0, "19.99": 0, "20": 10, "21.99": 10,
+                 "100": 50, "599.99": 299, "600": 300, "600.01": 300,
+                 "600.99": 300, "601": 301, "800": 500, "1000": 700}
         for income, expected in pairs.items():
             with self.subTest(income=income):
-                self.assertEqual(rate(income), expected)
-        limit = 4 * rate("100") + 100
-        self.assertEqual(limit, 300)
+                self.assertEqual(rate(Decimal(income)), expected)
+        self.assertEqual(REGELN["HOECHSTRATEN"], 48)
+        self.assertEqual(4 * rate(Decimal("100")) + 100, 300)
+
+    def test_calendar_month_and_local_holiday(self):
+        deadline = REGELN["beschwerdefrist"]
+        cases = [
+            (date(2026, 12, 15), set(), date(2027, 1, 15)),
+            (date(2024, 1, 31), set(), date(2024, 2, 29)),
+            (date(2025, 1, 31), set(), date(2025, 2, 28)),
+            (date(2026, 11, 12), set(), date(2026, 12, 14)),
+            (date(2026, 11, 13), set(), date(2026, 12, 14)),
+            (date(2026, 11, 25), {date(2026, 12, 25)}, date(2026, 12, 28)),
+            (None, set(), None),
+        ]
+        for start, holidays, expected in cases:
+            with self.subTest(start=start):
+                self.assertEqual(deadline(start, holidays), expected)
+
+    def test_value_limit_remedy_and_transition(self):
+        threshold = REGELN["wertgrenze"]
+        barred = REGELN["wertgrenze_steht_entgegen"]
+        kind = REGELN["Ablehnungsgrund"]
+        boundary = threshold(date(2026, 1, 1))
+        self.assertEqual(boundary, Decimal("1000"))
+        self.assertEqual(threshold(date(2025, 12, 31)), Decimal("600"))
+        self.assertEqual(threshold(date(2026, 1, 1), date(2025, 12, 31)), Decimal("600"))
+        self.assertEqual(threshold(date(2026, 1, 1), schriftsatzschluss=date(2025, 12, 31)), Decimal("600"))
+        self.assertIsNone(threshold(None))
+        for value, expected in (("999.99", True), ("1000", True), ("1000.01", False)):
+            self.assertIs(barred(Decimal(value), boundary, {kind.ERFOLGSAUSSICHT}), expected)
+        for reasons in ({kind.PERSOENLICH}, {kind.WIRTSCHAFTLICH}, {kind.PERSOENLICH, kind.WIRTSCHAFTLICH}):
+            self.assertFalse(barred(Decimal("100"), boundary, reasons))
+        self.assertTrue(barred(Decimal("100"), boundary, {kind.WIRTSCHAFTLICH, kind.ERFOLGSAUSSICHT}))
+        self.assertIsNone(barred(Decimal("100"), boundary, None))
+
+    def test_notification_and_appointment(self):
+        note = REGELN["mitteilung_noetig"]
+        for amount, expected in (("99.99", False), ("100", False), ("100.01", True)):
+            self.assertIs(note(Decimal(amount), Decimal(0), True, False, True), expected)
+        self.assertFalse(note(Decimal("100.01"), Decimal(0), False, False, True))
+        self.assertTrue(note(Decimal(0), Decimal("100.01"), True, False, True))
+        self.assertTrue(note(Decimal(0), Decimal(0), False, True, True))
+        self.assertFalse(note(Decimal("100.01"), Decimal("100.01"), True, True, False))
+        appoint = REGELN["beiordnungstatbestand"]
+        for i in range(3):
+            self.assertTrue(appoint(*(j == i for j in range(3))))
+        self.assertFalse(appoint(False, False, False))
+
+    def test_rules_are_available_in_active_materials(self):
+        paths = {
+            "selbstvertreter-amtsgericht/skills/beratungshilfe-aussergerichtlich-brh/FACHINHALT.md":
+                ("Nr. 2500", "erlassen", "§ 7 BerHG", "§ 12 BerHG", "§§ 114 ff. ZPO"),
+            "selbstvertreter-sozialgericht/skills/beratungshilfe-vor-widerspruch-brh/FACHINHALT.md":
+                ("§ 1 BerHG", "§ 6 BerHG", "vier Wochen", "erlassen"),
+            "selbstvertreter-amtsgericht/skills/pkh-bewilligung-ablehnung-folgen/FACHINHALT.md":
+                ("§ 47 EGZPO", "Monat", "Staatskasse", "§ 193 BGB"),
+            "selbstvertreter-amtsgericht/skills/pkh-ratenzahlung-bewilligung/FACHINHALT.md":
+                ("48 Monatsraten", "weniger als 10 Euro", "100 Euro brutto"),
+            "selbstvertreter-amtsgericht/skills/prozesskostenhilfe-pkh-114-zpo/FACHINHALT.md":
+                ("Gegner anwaltlich vertreten", "§ 121 Abs. 2 ZPO"),
+            "arbeitsrecht/skills/kueschk-streitwert-kostenfolge-prozesskostenhilfe/FACHINHALT.md":
+                ("§ 120 ZPO", "§ 120a ZPO"),
+            "buerokratieversteher-entbuerokratisierer/skills/beratungshilfe-pkh/FACHINHALT.md":
+                ("§ 120a ZPO", "zum Nachteil ausgeschlossen"),
+        }
+        paths.update({
+            "fachanwalt-sozialrecht/skills/laienhilfe-fehlervermeidung-sozialrecht/FACHINHALT.md":
+                ("Nr. 2500 VV RVG", "erlassen"),
+            "beratungshilfe-prozesskostenhilfe/references/verfahrensordnungen.md":
+                ("§ 147 Abs. 1 Satz 1 VwGO", "zwei Wochen"),
+            "beratungshilfe-prozesskostenhilfe/skills/pkh-ablehnung-angreifen/SKILL.md":
+                ("§ 127 Abs. 3 ZPO", "Staatskasse", "§ 47 EGZPO"),
+        })
+        for path, phrases in paths.items():
+            text = (ROOT / path).read_text(encoding="utf-8")
+            for phrase in phrases:
+                with self.subTest(path=path, phrase=phrase):
+                    self.assertIn(phrase, text)
+            for stale in ("PKH ist ein Darlehen", "Beschwerde-Frist 2 Wochen", "§ 6a BerHG** — Schutzgebuehr"):
+                self.assertNotIn(stale, text)
 
 
 if __name__ == "__main__":

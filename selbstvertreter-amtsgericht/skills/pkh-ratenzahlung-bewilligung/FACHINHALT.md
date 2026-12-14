@@ -38,7 +38,7 @@ Netto — Freibetrag für Partei + Partner + Kinder — Mietkosten — Versicher
 
 ### Schritt 2 — Rate berechnen
 
-Bis einschließlich 600 Euro setzt § 115 Abs. 2 ZPO die Hälfte des einzusetzenden Einkommens an. Runden Sie auf volle Euro ab. Unter 10 Euro Monatsrate setzt das Gericht keine Rate fest. Oberhalb von 600 Euro ergeben sich 300 Euro zuzüglich des Betrags oberhalb von 600 Euro. Beispiele für das einzusetzende Einkommen sind 19,99 Euro ohne Rate, 20 Euro mit 10 Euro Rate, 600 Euro mit 300 Euro Rate und 650 Euro mit 350 Euro Rate.
+Bis einschließlich 600 Euro setzt § 115 Abs. 2 ZPO die Hälfte des einzusetzenden Einkommens an. Runden Sie auf volle Euro ab. Beträgt die errechnete Monatsrate weniger als 10 Euro, setzt das Gericht keine Rate fest. Oberhalb von 600 Euro ergeben sich 300 Euro zuzüglich des Betrags oberhalb von 600 Euro. Runden Sie auch diese Rate auf volle Euro ab. Beispiele für das einzusetzende Einkommen sind 19,99 Euro ohne Rate, 20 Euro mit 10 Euro Rate, 600 Euro mit 300 Euro Rate und 650 Euro mit 350 Euro Rate.
 
 Prüfen Sie verfügbares einzusetzendes Vermögen gesondert. Erreichen vier Monatsraten zusammen mit dem einzusetzenden Vermögen die voraussichtlichen eigenen Prozesskosten, greift § 115 Abs. 4 ZPO.
 
