@@ -6,7 +6,7 @@
 | --- | ---: |
 | [Fallkennungen A–B](faelle-a-b.md) | 146 |
 | [Fallkennungen C–F](faelle-c-f.md) | 108 |
-| [Fallkennungen G–K](faelle-g-k.md) | 171 |
+| [Fallkennungen G–K](faelle-g-k.md) | 175 |
 | [Fallkennungen L–P](faelle-l-p.md) | 83 |
 | [Fallkennungen Q–S](faelle-q-s.md) | 130 |
 | [Fallkennungen T–Z](faelle-t-z.md) | 73 |

@@ -35,8 +35,8 @@ Sie wollen vor dem Widerspruch einen Anwalt fragen. Das geht fast gratis. Sie za
 ## Rechtsgrundlagen
 
 - **Beratungshilfegesetz (BerHG)** — Gesetzliche Grundlage.
-- **§ 2 BerHG** — Voraussetzungen (wirtschaftliche Lage).
-- **§ 8 BerHG** — Beratungshilfe-Schein.
+- **§ 1 BerHG** regelt die Voraussetzungen. Maßstab ist Prozesskostenhilfe ohne eigenen Beitrag. Prüfen Sie auch andere zumutbare Hilfe und Mutwilligkeit.
+- **§ 6 BerHG** regelt den Berechtigungsschein. **§ 8 BerHG** regelt die Vergütung.
 
 ## Schritt-für-Schritt-Anleitung
 

@@ -114,12 +114,7 @@ Entscheidung per Beschluss (= keine muendliche Verhandlung).
 
 ### Schritt 9 — Anwaltsbeiordnung prüfen
 
-Auch wenn vor AG kein Anwaltszwang besteht, kann Anwalt beigeordnet werden (§ 121 II ZPO), wenn:
-
-- "Sache nicht einfach gelagert ist" und
-- Sie nicht in der Lage sind, sich selbst zu vertreten.
-
-In Praxis selten bewilligt — meist nur bei komplexen Faellen.
+Ohne Anwaltszwang wird auf Antrag ein zur Vertretung bereiter Anwalt Ihrer Wahl beigeordnet, wenn anwaltliche Vertretung erforderlich erscheint oder der Gegner anwaltlich vertreten ist (§ 121 Abs. 2 ZPO). Bei vorgeschriebener anwaltlicher Vertretung gilt Absatz 1.
 
 ## Worauf Sie besonders achten müssen
 

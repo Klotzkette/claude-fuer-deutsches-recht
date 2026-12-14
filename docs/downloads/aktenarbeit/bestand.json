@@ -955,6 +955,158 @@
       ]
     },
     {
+      "id": "kostenhilfe-erinnerung-oldenburg",
+      "titel": "Das Jobcenter soll es selbst erklären",
+      "quelle": "beratungshilfe-prozesskostenhilfe/testakten/erinnerung-oldenburg/README.md",
+      "fallpfad": "beratungshilfe-prozesskostenhilfe/testakten/erinnerung-oldenburg",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-erinnerung-oldenburg/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "cccf9d8fcc14fec0168b6df8f0bc5c751f209c7469944831b7711d581d53d318"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-erinnerung-oldenburg/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "05f1912ededc91160a3d41ef6bda04a59d9f71766a238116e386f4dcb30225cb"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-erinnerung-oldenburg/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "f86496091c75bd996bd1e7c511c77a362cb0b5edcda484252538a5f9b059587e"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-erinnerung-oldenburg/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "a3cd1cef2b7028a8293d0fdccc9e5828233cbca8aa10fbf20f7f1a595336443b"
+        }
+      ],
+      "fundstellen": [
+        "beratungshilfe-prozesskostenhilfe/testakten/erinnerung-oldenburg/downloads/testakte-kostenhilfe-erinnerung-oldenburg.zip!Grundakte/01_ablehnung-vom-amtsgericht-konnen-sie-mir-beim-schreiben-helfen.eml",
+        "beratungshilfe-prozesskostenhilfe/testakten/erinnerung-oldenburg/downloads/testakte-kostenhilfe-erinnerung-oldenburg.zip!Grundakte/02_aufhebungs-und-erstattungsbescheid.pdf",
+        "beratungshilfe-prozesskostenhilfe/testakten/erinnerung-oldenburg/downloads/testakte-kostenhilfe-erinnerung-oldenburg.zip!Grundakte/09_aw-frage-zu-meinem-bescheid-vom-16-03.eml"
+      ]
+    },
+    {
+      "id": "kostenhilfe-pkh-beschwerde-dortmund",
+      "titel": "Das Gutachten kommt erst noch",
+      "quelle": "beratungshilfe-prozesskostenhilfe/testakten/pkh-beschwerde-dortmund/README.md",
+      "fallpfad": "beratungshilfe-prozesskostenhilfe/testakten/pkh-beschwerde-dortmund",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-pkh-beschwerde-dortmund/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "8daeef64eaea6b44f40b5b90e0c14b2a1e4dbda58f6fbd3a9eef4dac2f33caa4"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-pkh-beschwerde-dortmund/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "a7f70f24566dac26b7011618ce0d795a9ae449ae78a50e3e6792b5920dea5a6a"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-pkh-beschwerde-dortmund/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "bf3687132069a8c86d04731b62369b2698aa911cf3ba240e3b549630da38a4ee"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-pkh-beschwerde-dortmund/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "d078d930b70f93ccf061816f5e38a0123ac26da386c8010cfbc31f22017ae094"
+        }
+      ],
+      "fundstellen": [
+        "beratungshilfe-prozesskostenhilfe/testakten/pkh-beschwerde-dortmund/downloads/testakte-kostenhilfe-pkh-beschwerde-dortmund.zip!Grundakte/01_gericht-will-mir-keinen-anwalt-geben.eml",
+        "beratungshilfe-prozesskostenhilfe/testakten/pkh-beschwerde-dortmund/downloads/testakte-kostenhilfe-pkh-beschwerde-dortmund.zip!Grundakte/02_beschluss-uber-den-antrag-auf-prozesskostenhilfe.pdf",
+        "beratungshilfe-prozesskostenhilfe/testakten/pkh-beschwerde-dortmund/downloads/testakte-kostenhilfe-pkh-beschwerde-dortmund.zip!Grundakte/03_klage.pdf"
+      ]
+    },
+    {
+      "id": "kostenhilfe-pkh-entscheidung-kassel",
+      "titel": "Die Police und das Getriebe",
+      "quelle": "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/README.md",
+      "fallpfad": "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-pkh-entscheidung-kassel/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "bb726c7880d80168214ed25000afbd52b5cc858576551f50c3e518d783be31bf"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-pkh-entscheidung-kassel/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "d719f0e80253c6653c83a3749f3c23ae671fe9df52cfd4d5030e4c45737c408a"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-pkh-entscheidung-kassel/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "bd5c43ea34538cc841dde041b0149ebf1a0555a8a185ce03595de02c1f3ec101"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-pkh-entscheidung-kassel/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "7a443aa5bd66a136c7800e21e1c6131adfd8aac504d137ac5f5690d7d8776963"
+        }
+      ],
+      "fundstellen": [
+        "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/downloads/testakte-kostenhilfe-pkh-entscheidung-kassel.zip!Grundakte/01_pkh-osterloh-gegen-kohnlein-bitte-votum-und-entwurf.eml",
+        "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/downloads/testakte-kostenhilfe-pkh-entscheidung-kassel.zip!Grundakte/02_antrag-auf-prozesskostenhilfe-mit-klageentwurf.pdf",
+        "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/downloads/testakte-kostenhilfe-pkh-entscheidung-kassel.zip!Grundakte/03_kaufvertrag-uber-ein-gebrauchtes-kraftfahrzeug-auszug.pdf"
+      ]
+    },
+    {
+      "id": "kostenhilfe-verguetung-regensburg",
+      "titel": "Ein Schein, drei Schreiben",
+      "quelle": "beratungshilfe-prozesskostenhilfe/testakten/verguetung-regensburg/README.md",
+      "fallpfad": "beratungshilfe-prozesskostenhilfe/testakten/verguetung-regensburg",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-verguetung-regensburg/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "8c42dd1a135d93dc7cfa128f4ec760c0b3520ec1b6399b3aedf58a0b87fb4942"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-verguetung-regensburg/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "3baefed84a9092251f81d87c908875e732945cd174322e2a23854259ab1d3960"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-verguetung-regensburg/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "617fa1b361e8a97631405a0cd9dac81ea33d79654515e12d856a4f2d2116d2f8"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-verguetung-regensburg/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "7a0e969fe9c9ac8ce6783cc9716d8f2ee289ec5acf8e649cdd0e7320a0b6c212"
+        }
+      ],
+      "fundstellen": [
+        "beratungshilfe-prozesskostenhilfe/testakten/verguetung-regensburg/downloads/testakte-kostenhilfe-verguetung-regensburg.zip!Grundakte/01_festsetzung-achleitner-nur-eine-gebuhr.eml",
+        "beratungshilfe-prozesskostenhilfe/testakten/verguetung-regensburg/downloads/testakte-kostenhilfe-verguetung-regensburg.zip!Grundakte/02_berechtigungsschein-fur-beratungshilfe.pdf",
+        "beratungshilfe-prozesskostenhilfe/testakten/verguetung-regensburg/downloads/testakte-kostenhilfe-verguetung-regensburg.zip!Grundakte/03_antrag-auf-festsetzung-der-vergutung.pdf"
+      ]
+    },
+    {
       "id": "gericht-relationstechnik-zivilrecht",
       "titel": "Testakte LG Berlin 7 O 88/26 — Werklohnklage eines Tischlereibetriebs mit Mangeleinwand und Hilfsaufrechnung",
       "quelle": "gerichtsplugins/relationstechnik-zivilrecht/testakte/README.md",

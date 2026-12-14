@@ -62,7 +62,7 @@ Wer die Kosten des Prozesses nicht selbst tragen kann, kann Prozesskostenhilfe (
 
 **Rechtsfolge:** Das Gericht übernimmt die Gerichtskosten und ordnet ggf. einen Rechtsanwalt bei, dessen Gebühren die Staatskasse trägt.
 
-**Hinweis:** PKH ist ein Darlehen — nach Verbesserung der wirtschaftlichen Verhältnisse kann das Gericht die Rückzahlung verlangen.
+Das Gericht setzt etwaige Monatsraten oder Vermögenszahlungen nach § 120 ZPO fest. Bei wesentlicher Änderung der Verhältnisse kommt eine Anpassung nach § 120a ZPO in Betracht. Vier Jahre nach Rechtskraft oder sonstiger Verfahrensbeendigung ist eine Änderung zum Nachteil ausgeschlossen.
 
 ## Triage zu Beginn — kläre vor Kostenberatung
 

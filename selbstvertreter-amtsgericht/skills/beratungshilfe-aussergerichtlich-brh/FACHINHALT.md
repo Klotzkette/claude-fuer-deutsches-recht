@@ -7,7 +7,7 @@ description: "Für Beratungshilfe: Anwalt vor Klage (fast) umsonst: ordnet Norm,
 
 ## Worum geht es?
 
-Bevor Sie klagen, kann ein Anwaltsgespraech viel klären: Habe ich Erfolgsaussichten? Wie formuliere ich den Antrag? Welche Beweise? Wenn Sie beduerftig sind, können Sie **Beratungshilfe** nach dem Beratungshilfegesetz (BerHG) bekommen — der Anwalt wird vom Staat bezahlt, Sie zahlen nur eine Schutzgebuehr von 15 EUR.
+Bevor Sie klagen, kann ein Anwaltsgespraech viel klären: Habe ich Erfolgsaussichten? Wie formuliere ich den Antrag? Welche Beweise? Wenn Sie beduerftig sind, können Sie **Beratungshilfe** nach dem Beratungshilfegesetz (BerHG) bekommen — Die Beratungsperson erhält ihre gesetzliche Vergütung aus der Landeskasse. Von Ihnen kann sie eine Beratungshilfegebühr von 15 Euro erheben.
 
 ## Wann brauchen Sie diese Skill?
 
@@ -19,15 +19,15 @@ Bevor Sie klagen, kann ein Anwaltsgespraech viel klären: Habe ich Erfolgsaussic
 
 - **Beratungshilfe**: Staatliche Förderung der aussergerichtlichen Anwaltsberatung für Beduerftige.
 - **Berechtigungsschein**: Vom Amtsgericht ausgestellter Schein, der dem Anwalt die Berechnung gegenueber dem Staat ermoeglicht.
-- **Schutzgebuehr**: Selbst zu tragender Anteil; pauschal 15 EUR.
+- **Beratungshilfegebühr** nach Nr. 2500 VV RVG: 15 Euro. Die Beratungsperson kann sie erlassen.
 
 ## Rechtsgrundlagen
 
 - **§ 1 BerHG** — Anwendungsbereich Beratungshilfe.
 - **§ 4 BerHG** — Antrag beim Amtsgericht.
-- **§ 6a BerHG** — Schutzgebuehr 15 EUR.
-- **§ 7 BerHG** — Gebührenrechnung Anwalt zum Staat.
-- **§ 116 ZPO** — Verweisung auf PKH bei Klage.
+- **§ 6a BerHG** regelt die Aufhebung der Bewilligung.
+- **§ 7 BerHG** regelt die Erinnerung gegen Zurückweisung oder Aufhebung. Die Vergütung richtet sich nach § 8 BerHG, § 44 RVG und Nr. 2500 ff. VV RVG.
+- **§§ 114 ff. ZPO** regeln die Prozesskostenhilfe für das gerichtliche Verfahren.
 
 ## Schritt-für-Schritt-Anleitung
 
@@ -58,7 +58,7 @@ Sie bekommen einen Berechtigungsschein, mit dem Sie zum Anwalt gehen.
 ### Schritt 4 — Beim Anwalt
 
 - Schein vorlegen.
-- 15 EUR Schutzgebuehr zahlen (oder Anwalt schreibt Rechnung).
+- Klären Sie mit der Beratungsperson, ob sie die Beratungshilfegebühr von 15 Euro erhebt oder erlässt.
 - Beratung erhalten — Anwalt erklaert, formuliert, prüft.
 
 Der Anwalt rechnet seine Gebuehr direkt mit dem Staat ab.
@@ -74,7 +74,7 @@ Der Anwalt rechnet seine Gebuehr direkt mit dem Staat ab.
 
 - Klageerhebung (dafür PKH).
 - Vertretung im Prozess (PKH).
-- Verfahren vor Verwaltungsbehoerden in mehreren Bundeslaendern ausgeschlossen (Prüfen!).
+- Beratungshilfe ist grundsätzlich in allen rechtlichen Angelegenheiten möglich (§ 2 Abs. 2 BerHG). Prüfen Sie die Angebote der öffentlichen Rechtsberatung nach § 12 BerHG. In Straf- und Bußgeldsachen umfasst die Beratungshilfe die Beratung.
 
 ### Schritt 7 — Uebergang zu PKH
 
@@ -87,7 +87,7 @@ Jeder Anwalt darf Beratungshilfe-Mandate annehmen — er muss aber **nicht**. Ma
 ## Worauf Sie besonders achten müssen
 
 - **Beratungshilfe vor Klage**, PKH **für Klage**. Verwechseln nicht.
-- **15 EUR Schutzgebuehr** ist obligatorisch (auch für Beduerftige).
+- Die Beratungsperson kann die Beratungshilfegebühr erlassen (Nr. 2500 VV RVG).
 - **Beratungshilfe ist EINMAL pro Angelegenheit** — nicht beliebig oft.
 - **Belege vollstaendig**: Sonst Antrag-Ablehnung.
 
@@ -95,7 +95,7 @@ Jeder Anwalt darf Beratungshilfe-Mandate annehmen — er muss aber **nicht**. Ma
 
 - "Beratungshilfe deckt Klage." → Nein, für Klage PKH.
 - "Ich muss zuerst einen Anwalt nehmen." → Sie können auch direkt zum AG für Schein.
-- "Beratungshilfe ist kostenlos." → 15 EUR Schutzgebuehr.
+- "Beratungshilfe ist kostenlos." → Bis zu 15 Euro Beratungshilfegebühr nach Nr. 2500 VV RVG.
 
 ## Quellen und Aktualitaet
 

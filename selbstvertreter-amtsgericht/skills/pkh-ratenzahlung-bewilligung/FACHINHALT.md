@@ -19,13 +19,13 @@ Wer ein einsetzbares Einkommen hat, das aber nicht hoch genug für Selbstzahlung
 
 - **Einsetzbares Einkommen**: Einkommen nach Abzug der Freibetraege.
 - **Ratenzahlung**: Monatliche Zahlung an Gerichtskasse.
-- **Tabelle § 115 II ZPO**: Rechtsverordnung mit Raten-Stufen je Einkommen.
+- **Ratenformel (§ 115 Abs. 2 ZPO)**: Sie wird auf das nach gesetzlichen Abzügen verbleibende Einkommen angewandt.
 
 ## Rechtsgrundlagen
 
 - **§ 115 ZPO** — Einkommensgrenze.
-- **§ 115 II ZPO** — Raten-Tabelle (Verordnung).
-- **§ 120 ZPO** — Ratenzahlung; max 48 Monate.
+- **§ 115 Abs. 2 ZPO** regelt Rate und Höchstzahl der Monatsraten.
+- **§ 120 ZPO** regelt die gerichtliche Festsetzung der Zahlungen.
 - **§ 120a ZPO** — Mitteilungs-Pflicht.
 
 ## Schritt-für-Schritt-Anleitung
@@ -36,20 +36,15 @@ Brutto-Einkommen — Steuer — SV-Beitraege = Netto.
 
 Netto — Freibetrag für Partei + Partner + Kinder — Mietkosten — Versicherung-Beitrag = Einsetzbares Einkommen.
 
-### Schritt 2 — Rate ablesen
+### Schritt 2 — Rate berechnen
 
-Tabelle § 115 II ZPO (gerundete Hoehen — aktuelle Tabelle verifizieren):
+Bis einschließlich 600 Euro setzt § 115 Abs. 2 ZPO die Hälfte des einzusetzenden Einkommens an. Runden Sie auf volle Euro ab. Unter 10 Euro Monatsrate setzt das Gericht keine Rate fest. Oberhalb von 600 Euro ergeben sich 300 Euro zuzüglich des Betrags oberhalb von 600 Euro. Beispiele für das einzusetzende Einkommen sind 19,99 Euro ohne Rate, 20 Euro mit 10 Euro Rate, 600 Euro mit 300 Euro Rate und 650 Euro mit 350 Euro Rate.
 
-- Einsetzbares Einkommen 0 EUR: Rate 0 EUR (PKH ohne Raten).
-- Einsetzbares Einkommen 1-50 EUR: Rate 15 EUR.
-- Einsetzbares Einkommen 51-100 EUR: Rate 30 EUR.
-- ... usw. bis Maximum.
-
-Aktuelle Tabelle verifizieren über justiz.de oder PKH-Rechner.
+Prüfen Sie verfügbares einzusetzendes Vermögen gesondert. Erreichen vier Monatsraten zusammen mit dem einzusetzenden Vermögen die voraussichtlichen eigenen Prozesskosten, greift § 115 Abs. 4 ZPO.
 
 ### Schritt 3 — Laufzeit
 
-§ 120 III ZPO: Maximal 48 Monatsraten. Wenn die Summe nach 48 Raten die Verfahrenskosten erreicht hat: ggf. weniger Raten.
+§ 115 Abs. 2 ZPO begrenzt die Zahlung auf höchstens 48 Monatsraten unabhängig von der Anzahl der Rechtszüge. Wenn die Summe nach 48 Raten die Verfahrenskosten erreicht hat: ggf. weniger Raten.
 
 Wenn Verfahrenskosten frueher abgedeckt: Raten enden frueher.
 
@@ -66,7 +61,7 @@ Wenn Verfahrenskosten frueher abgedeckt: Raten enden frueher.
 - Einkommens-**Verbesserung**: Rate wird ggf. erhoeht.
 - Einkommens-**Verschlechterung**: Auf Antrag Rate verringert oder ausgesetzt.
 
-Änderungs-Schwelle: BGH-Rechtsprechung 100 EUR pro Monat.
+Die Pflicht zur Anzeige einer Einkommensverbesserung nach § 120a Abs. 2 Satz 2 ZPO setzt bei laufenden Einkünften eine nicht nur einmalige Verbesserung von mehr als 100 Euro brutto im Monat voraus. Die Vorschrift erfasst auch den entsprechenden Wegfall abzugsfähiger Belastungen. Eine Anschriftenänderung ist unverzüglich mitzuteilen.
 
 ### Schritt 6 — Bei Niederlage
 
@@ -83,8 +78,8 @@ Sie können die Raten vorzeitig komplett zahlen — entlastet Sie laufend.
 ## Worauf Sie besonders achten müssen
 
 - **Meldepflicht**: Wenn Sie Einkommens-Änderung nicht melden, kann PKH rueckwirkend aufgehoben werden (§ 124 ZPO).
-- **Tabelle aktualisieren**: Verifizieren Sie die aktuelle PKH-Tabelle.
-- **Vorlage-Pflicht**: Vier-jaehrliche Nachpruefung kann Belege anfordern.
+- **Freibeträge prüfen:** Maßgeblich sind Bewilligungszeitpunkt und gegebenenfalls höhere örtliche Sätze.
+- Das Gericht kann Auskunft und Belege zur Nachprüfung verlangen. Vier Jahre nach rechtskräftigem Abschluss oder sonstiger Beendigung des Verfahrens ist eine Änderung zum Nachteil ausgeschlossen (§ 120a Abs. 1 Satz 4 ZPO).
 
 ## Typische Fehler
 
@@ -94,4 +89,4 @@ Sie können die Raten vorzeitig komplett zahlen — entlastet Sie laufend.
 
 ## Quellen und Aktualitaet
 
-Stand: 05/2026. § 120 ZPO unveraendert. Aktuelle PKH-Raten-Tabelle über justiz.de verifizieren.
+[Amtlicher Wortlaut des § 115 ZPO](https://www.gesetze-im-internet.de/zpo/__115.html) · [§ 120a ZPO](https://www.gesetze-im-internet.de/zpo/__120a.html)

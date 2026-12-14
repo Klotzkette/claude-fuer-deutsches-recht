@@ -1,0 +1,30 @@
+{
+  "arbeitsrecht/skills/kueschk-streitwert-kostenfolge-prozesskostenhilfe/FACHINHALT.md": {
+    "vorher": "70602a1ff91ee89c054330b5ed876723c33ef42dc613cf75471cbf22b97baf77",
+    "nachher": "240b21b46509f66e84beab0c4c7cd4b157406e894b2ab197aff9f7ee45b022fe"
+  },
+  "buerokratieversteher-entbuerokratisierer/skills/beratungshilfe-pkh/FACHINHALT.md": {
+    "vorher": "c0eeb2fdf851efd00d282ba6c15796b2d095ff632812fc8bbae84c955a42a85a",
+    "nachher": "bfafd65004594b4b1735775214dd26679f1678489d67a25766be1217415b70f3"
+  },
+  "selbstvertreter-amtsgericht/skills/beratungshilfe-aussergerichtlich-brh/FACHINHALT.md": {
+    "vorher": "ebb0cd17da5deaa9d91a717009112c43d549fff703c8869ac8ab3bca197c63a1",
+    "nachher": "a3f9d2bf3a4068a8dfac26f724d8a0598d3a8ce9321389412c71ba32b30b0def"
+  },
+  "selbstvertreter-amtsgericht/skills/pkh-bewilligung-ablehnung-folgen/FACHINHALT.md": {
+    "vorher": "383a2289422bc978028fb011f50a6061eded498a2507e8f9e43d072aed5b96a8",
+    "nachher": "7c3524b9da7389bed1c675cce91c84c932ea55555620eb6ed53c5cad2599e87f"
+  },
+  "selbstvertreter-amtsgericht/skills/pkh-ratenzahlung-bewilligung/FACHINHALT.md": {
+    "vorher": "5fb589c4cd35c9bc76d4646d0c0d0b3e66253f2f867d57ab0d87a66bd505ed9e",
+    "nachher": "23b52684d06323d4a99ee8ac13a295630564c148b0c5a64a7d5dd5faa183e193"
+  },
+  "selbstvertreter-amtsgericht/skills/prozesskostenhilfe-pkh-114-zpo/FACHINHALT.md": {
+    "vorher": "08871073ce6eb1aaea9c57b661a431744bba362ee9c73b2e557434c6509ac4bf",
+    "nachher": "8232968c52678a0ba96d9b174daaea86f0dea8ea8c3b4b319b3a348678905da7"
+  },
+  "selbstvertreter-sozialgericht/skills/beratungshilfe-vor-widerspruch-brh/FACHINHALT.md": {
+    "vorher": "db56136f6806fdee89ece70510ff509e679b37fce8781a9d75d25761b60271a6",
+    "nachher": "8b6e42355aafe8e2b0f68f4e1974a46ff1f1f7b183b3dac4c9356d298296d20d"
+  }
+}

@@ -856,6 +856,18 @@
       ],
       "megaprompt": false,
       "hand_curated": true
+    },
+    "beratungshilfe-prozesskostenhilfe": {
+      "standalone": [
+        "werkstatt",
+        "schnellstart"
+      ],
+      "formats": [
+        "md",
+        "txt"
+      ],
+      "megaprompt": true,
+      "hand_curated": true
     }
   }
 }

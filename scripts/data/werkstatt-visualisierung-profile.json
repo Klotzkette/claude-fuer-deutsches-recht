@@ -2818,6 +2818,14 @@
       "theme": "arbeits",
       "mode": "prompt",
       "rationale": "Regelungsvorschlag zwischen Arbeitgeber und Betriebsrat verhandeln, Sachverstand und Datenzugriff klären und die Einigung mit überprüfbaren Anlagen ausarbeiten."
+    },
+    "beratungshilfe-prozesskostenhilfe": {
+      "entry_skills": [
+        "beratungshilfe-und-pkh-bearbeiten"
+      ],
+      "theme": "zivilprozess",
+      "mode": "prompt",
+      "rationale": "Hilfeart, Verfahrensstand, laufende Frist und Bedürftigkeit auseinanderhalten; den Rechenweg und den statthaften Rechtsbehelf sichtbar machen und eine Nachreichung im betroffenen Schriftstück verarbeiten."
     }
   }
 }
