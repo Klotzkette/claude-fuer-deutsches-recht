@@ -106,6 +106,14 @@ class KostenhilfeTests(unittest.TestCase):
             "buerokratieversteher-entbuerokratisierer/skills/beratungshilfe-pkh/FACHINHALT.md":
                 ("§ 120a ZPO", "zum Nachteil ausgeschlossen"),
         }
+        paths.update({
+            "fachanwalt-sozialrecht/skills/laienhilfe-fehlervermeidung-sozialrecht/FACHINHALT.md":
+                ("Nr. 2500 VV RVG", "erlassen"),
+            "beratungshilfe-prozesskostenhilfe/references/verfahrensordnungen.md":
+                ("§ 147 Abs. 1 Satz 1 VwGO", "zwei Wochen"),
+            "beratungshilfe-prozesskostenhilfe/skills/pkh-ablehnung-angreifen/SKILL.md":
+                ("§ 127 Abs. 3 ZPO", "Staatskasse", "§ 47 EGZPO"),
+        })
         for path, phrases in paths.items():
             text = (ROOT / path).read_text(encoding="utf-8")
             for phrase in phrases:
