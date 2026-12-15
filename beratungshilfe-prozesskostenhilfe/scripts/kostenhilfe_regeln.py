@@ -79,3 +79,21 @@ def mitteilung_noetig(
 def beiordnungstatbestand(anwaltszwang: bool, erforderlich: bool, gegner_anwalt: bool) -> bool:
     """§ 121 Abs. 1–2 ZPO. Bewilligung, Antrag und Auswahl separat prüfen."""
     return anwaltszwang or erforderlich or gegner_anwalt
+
+
+def fiktiver_vermoegensansatz(
+    *,
+    kosten_absehbar: bool | None,
+    ausgabe_vermeidbar: bool | None,
+    leistungsunfaehigkeit_vorwerfbar_verursacht: bool | None,
+    einsetzbarer_kausaler_betrag: Decimal | None,
+) -> Decimal | None:
+    """Teilprüfung nach XII ZB 636/17. Betrag vorher um einschlägigen Schutz bereinigen."""
+    voraussetzungen = (kosten_absehbar, ausgabe_vermeidbar, leistungsunfaehigkeit_vorwerfbar_verursacht)
+    if einsetzbarer_kausaler_betrag is not None and einsetzbarer_kausaler_betrag < 0:
+        raise ValueError("Der einsetzbare Betrag darf nicht negativ sein")
+    if False in voraussetzungen or einsetzbarer_kausaler_betrag == 0:
+        return Decimal(0)
+    if None in voraussetzungen:
+        return None
+    return einsetzbarer_kausaler_betrag

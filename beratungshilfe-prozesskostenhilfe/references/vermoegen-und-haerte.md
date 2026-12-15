@@ -1,6 +1,6 @@
 # Vermögenseinsatz und Härte nach § 90 SGB XII
 
-Stand der Prüfung: 12. Dezember 2026. Die Partei hat ihr Vermögen einzusetzen, soweit dies zumutbar ist; § 90 SGB XII gilt entsprechend (§ 115 Abs. 3 ZPO). Für die Beratungshilfe gilt derselbe Maßstab, weil sie voraussetzt, dass Prozesskostenhilfe ohne eigenen Beitrag zu gewähren wäre (§ 1 Abs. 2 Satz 1 BerHG). Diese Datei vertieft Schritt 5 und 6 der [Berechnung](../skills/beduerftigkeit-berechnen/SKILL.md).
+Stand der Prüfung: 15. Dezember 2026. Die Partei hat ihr Vermögen einzusetzen, soweit dies zumutbar ist; § 90 SGB XII gilt entsprechend (§ 115 Abs. 3 ZPO). Für die Beratungshilfe gilt derselbe Maßstab, weil sie voraussetzt, dass Prozesskostenhilfe ohne eigenen Beitrag zu gewähren wäre (§ 1 Abs. 2 Satz 1 BerHG). Diese Datei vertieft Schritt 5 und 6 der [Berechnung](../skills/beduerftigkeit-berechnen/SKILL.md).
 
 ## 1. Prüfreihenfolge
 
@@ -12,6 +12,8 @@ Stand der Prüfung: 12. Dezember 2026. Die Partei hat ihr Vermögen einzusetzen,
 | 4 | Welche Form der Verwertung ist zumutbar, wie lange dauert sie, und was bleibt nach Abzug der Prozesskosten? | § 115 Abs. 3 Satz 1 ZPO |
 
 Der Katalog des Absatzes 2 nennt unter anderem: staatlich gefördertes Altersvorsorgevermögen (Nr. 2); angemessenen Hausrat (Nr. 4); Gegenstände, die für Ausbildung oder Erwerbstätigkeit unentbehrlich sind (Nr. 5); das selbst bewohnte angemessene Hausgrundstück, dessen Angemessenheit sich nach Zahl der Bewohner, Wohnbedarf, Grundstücks- und Hausgröße, Zuschnitt, Ausstattung und Wert bestimmt (Nr. 8); kleinere Barbeträge (Nr. 9, Beträge in den [Rechenwerten](rechenwerte.md#schonvermoegen)); ein angemessenes Kraftfahrzeug (Nr. 10). Was dort nicht steht, ist nur über die Härte zu schützen.
+
+Prüfe bei einer Basisrente anhand des Vertrags, ob Kündigung, Abtretung oder Beleihung einen verfügbaren Erlös ermöglichen. Sind die Beschränkungen nach § 10 Abs. 1 Nr. 2 Satz 2 EStG nachgewiesen, fehlt ein verwertbarer Kapitalanspruch im Sinne von § 90 Abs. 1 SGB XII. Laufende Zahlungen sind getrennt als Einkommen zu prüfen. [Amtlicher Text](https://www.gesetze-im-internet.de/estg/__10.html)
 
 <a id="wertansatz"></a>
 
@@ -29,6 +31,8 @@ Für die Prozesskostenhilfe ist der Abzug solcher Steuern, soweit ersichtlich, n
 
 Ebenso sind Lasten anzusetzen, die ein Käufer vom Preis abziehen würde, etwa absehbare Sonderumlagen einer Wohnungseigentümergemeinschaft oder ein belegter Instandhaltungsstau. Bei einem Gesellschaftsanteil zählt der Wert, der sich bei einer Veräußerung tatsächlich erzielen ließe, nicht der Buchwert (vgl. XII ZR 185/08, Rn. 49). Wird Vermögen der Altersvorsorge verwertet, verkürzt die Steuer die Alterssicherung zusätzlich; das gehört in die Härteprüfung (Abschnitt 4).
 
+Bei einer Eigentumswohnung fordere die einschlägigen Beschlüsse, den Wirtschaftsplan, die Jahresabrechnung und den Vermögensbericht an. Trenne den dort ausgewiesenen Stand der Gemeinschaftsrücklagen von den tatsächlich fälligen oder konkret absehbaren Zahlungsverpflichtungen der Partei. Gleiche Sonderumlagen mit Zahlungsweg und Fälligkeit ab. [§ 28 Abs. 4 WEG](https://www.gesetze-im-internet.de/woeigg/__28.html)
+
 ## 2. Der Maßstab des Bundesgerichtshofs
 
 Leitentscheidung ist BGH, Beschluss vom 09.06.2010 – XII ZB 120/08. [Gerichtstext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2008/XII_ZB_120-08.pdf?__blob=publicationFile&v=1) (Volltext) Ihre Aussagen:
@@ -41,6 +45,18 @@ Leitentscheidung ist BGH, Beschluss vom 09.06.2010 – XII ZB 120/08. [Gerichtst
 - Die Umstände, die eine Härte begründen sollen, hat die antragstellende Person darzulegen (Leitsatz b, Rn. 24).
 
 Der V. Zivilsenat hat den Maßstab 2025 für angespartes Geld bestätigt, BGH, Beschluss vom 17.07.2025 – V ZA 3/25. [Gerichtstext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2025/V_ZA___3-25.pdf?__blob=publicationFile&v=1) (Volltext) Ob Sparvermögen geschützt ist, bestimmt sich allein nach § 115 Abs. 3 Satz 2 ZPO und § 90 Abs. 2 und 3 SGB XII; die unterhaltsrechtliche Rechtsprechung zur zusätzlichen Altersvorsorge gilt hier nicht (Rn. 6). Den Schutz des § 90 Abs. 2 Nr. 2 SGB XII genießt nur Vermögen aus einem nach § 5 AltZertG zertifizierten Altersvorsorgevertrag; nicht gefördertes Kapital bei einer Bank fällt nicht darunter (Rn. 7).
+
+<a id="fiktives-vermoegen"></a>
+
+### Verbrauch von Vermögen bei absehbaren Verfahrenskosten
+
+Der BGH prüft die fiktive Anrechnung in einer Entscheidung über Wiedereinsetzung nach versagter VKH. Die Wertung setzt voraus, dass die Partei ihre Leistungsunfähigkeit durch den Verbrauch böswillig herbeigeführt hat. § 103 Abs. 1 SGB XII liefert den Rechtsgedanken, keine unmittelbare Anspruchsgrundlage. BGH, Beschluss vom 20.06.2018 – XII ZB 636/17, Rn. 8–12, 15. [Amtlicher Gerichtstext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2017/XII_ZB_636-17.pdf?__blob=publicationFile&v=1)
+
+1. Stelle je Ausgabe den Zeitpunkt, damals vorhandene und einsetzbare Mittel, den Verfahrensstand und die konkreten absehbaren Kosten fest.
+2. Kläre Zweck, Notwendigkeit und Aufschiebbarkeit. Ein bloßer Kontoabgang belegt weder eine leichtfertige Ausgabe noch ihre Kausalität. Erfrage beispielsweise die ernsthaften Alternativen, Fälligkeit, Zahlungsbeleg und Konsequenzen des Aufschubs.
+3. Werte Vorwerfbarkeit und Kausalität getrennt. Leite den Betrag her, der ohne den vorwerfbaren Verbrauch für die Verfahrensführung einsetzbar geblieben wäre. Lege offen, welches Schonvermögen und welche Härtegesichtspunkte bereits bei der Ermittlung dieses Betrags berücksichtigt sind.
+4. Ziehe die anwendbare Schutzgrenze nicht doppelt ab. Der Senat spricht in Rn. 9 den Einwand des Schonbetrags nach leichtfertigem Verbrauch an. In der konkreten Rechnung der Rn. 12 ermittelte er den zurückzubehaltenden Betrag unter Abzug des damals geltenden Schonbetrags. Übertrage diesen historischen Betrag nicht auf andere Zeiträume.
+5. Fehlen Tatsachen, halte eine Anrechnungsentscheidung bis zur Aufklärung offen. Auf der Gerichtseite Arbeitsschritte nach § 118 Abs. 2 ZPO und Gelegenheit zur Stellungnahme dokumentieren. Eine trotz Gelegenheit nicht belegte unabwendbare und unaufschiebbare Ausgabe ist gesondert zu würdigen (Rn. 11).
 
 ## 3. Der Maßstab des Bundessozialgerichts und die Verwaltungspraxis
 
@@ -63,6 +79,8 @@ Das Gesetz nennt zwei Beispiele: Eine Härte liegt insbesondere vor, soweit eine
 Angemessene Lebensführung. Das Beispiel betrifft den laufenden Bedarf der Person und ihrer unterhaltsberechtigten Angehörigen; die Alterssicherung ist ein eigenes Beispiel. Darzulegen ist, dass das Einkommen ohne das Vermögen für eine angemessene Lebensführung nicht ausreicht und der Einsatz für die Prozesskosten sie wesentlich erschweren würde. Verlangt ist eine wesentliche Erschwerung; dass eine Rücklage nur kleiner wird, genügt dafür in der Regel nicht. In die Abwägung gehört auch hier, dass die Prozesskosten ein einmaliger Bedarf sind (XII ZB 120/08, Rn. 34). Vortragen lassen sich etwa: unregelmäßiges oder schwankendes Einkommen, besonders bei Selbständigen, sodass das Vermögen den Lebensunterhalt in einnahmeschwachen Zeiten trägt; absehbare notwendige Ausgaben wie Steuernachzahlungen, Ersatzbeschaffungen oder Kosten einer Krankheit; Belastungen der Angehörigen. Das sind Argumente, keine anerkannten Fallgruppen; belege sie mit Zahlen. Manche Gerichte prüfen die Lebensführung nur in einem Satz, etwa LSG Berlin-Brandenburg, Beschluss vom 20.05.2008 – L 5 B 356/08 AS PKH. [Gerichtstext](https://www.sozialgerichtsbarkeit.de/entscheidungen/95819) Trage sie deshalb ausdrücklich und getrennt von der Alterssicherung vor.
 
 Deckungsrechnung. Lebensführung und Alterssicherung lassen sich in einer Rechnung zusammenführen. Ausgangspunkt ist das Vermögen mit dem Nettoerlös einer Verwertung ([Wertansatz](#wertansatz)). Davon wird das Deckungsvermögen abgezogen, also der Teil, der den Bedarf decken muss, den das Einkommen nicht deckt. Bis zum Rentenbeginn ist das die monatliche Lücke zwischen Einkommen und angemessenem Bedarf mal die Zahl der Monate, soweit das Vermögen den Lebensunterhalt schon heute mitträgt. Ab Rentenbeginn ist es die Lücke zwischen erwarteter Rente und angemessenem Bedarf über die voraussichtliche Bezugsdauer; die fernere Lebenserwartung lässt sich mit der Sterbetafel des Statistischen Bundesamts belegen. Nur was danach übrig bleibt, ist ohne Härte einsetzbar. Deckungsrechnung und Deckungsvermögen sind Hilfen für den Vortrag, keine anerkannten Rechtsbegriffe der Prozesskostenhilfe; sie machen die Härte nach § 90 Abs. 3 Satz 2 SGB XII prüfbar. Lege die Annahmen offen (Bedarf mit Belegen, Rentenbeginn, Rentenhöhe nach der Renteninformation, Rendite, Preissteigerung) und rechne vorsichtig. Eine Rechnung, die jedes Vermögen aufzehrt, überzeugt nicht; der angemessene Bedarf orientiert sich an den tatsächlichen notwendigen Ausgaben, nicht am bisherigen Lebensstandard. Prüfe bei jeder Einnahme, ob sie auf Dauer trägt: Woraus wird sie bezahlt, ist sie gesichert, steht sie unter Vorbehalt? Eine Vergütung aus einer eigenen Gesellschaft, die laufend Verluste schreibt, wird wirtschaftlich aus der Substanz gezahlt; eine Miete, die gemindert oder unter Vorbehalt gezahlt wird, ist unsicher. Liegt der Überschuss nur knapp über den Freibeträgen, sage das.
+
+Führe vermietete Immobilien auf der Einkommensseite als Jahresüberschuss nach § 7 Abs. 2 bis 5 der Verordnung zur Durchführung des § 82 SGB XII. Ordne laufenden Erhaltungsaufwand und Verbesserungen getrennt zu. Berücksichtige Unterlagen zu einmaligen und wiederkehrenden Aufwendungen bei der Zukunftsprognose auf ihren jeweiligen Zeitraum. [Amtlicher Text](https://www.gesetze-im-internet.de/bshg_76dv/__7.html) Zeige in der Härterechnung die Variante mit und ohne eine entscheidende unsichere Prognoseannahme und benenne den Beleg, der sie klärt.
 
 Unwirtschaftlichkeit. Auf das Verhältnis von Rückkaufswert und eingezahlten Beiträgen kommt es nicht an, wenn die Versicherung beliehen werden kann (Rn. 25). Bei einem Policendarlehen entsteht nur eine Zinslast; sie ist grundsätzlich hinzunehmen (Rn. 26). Anders allenfalls, wenn kein einzusetzendes Einkommen für die Zinsen vorhanden ist und die Beleihung die einzige Form der Verwertung wäre; dann sind die Zinsen ebenfalls aus der Police zu decken, und es ist darzulegen und auf Anforderung zu belegen, dass weder der Versicherer noch ein Dritter das anbietet (Rn. 27).
 
@@ -87,6 +105,8 @@ Benenne die Spannung offen. Der Bundesgerichtshof verlangt, dass das Kapital nac
 5. Folge des Einsatzes: Was bleibt nach Abzug der Prozesskosten, und reicht es für eine Versorgung oberhalb der Sozialleistungsschwelle? Reicht das laufende Einkommen ohne das Vermögen für eine angemessene Lebensführung (Einnahmen und ihre Schwankung, notwendige Ausgaben, absehbare größere Ausgaben)? Die Deckungsrechnung aus Abschnitt 4 fasst das mit der Alterssicherung zusammen.
 6. Beleihung: ob sie möglich ist, zu welchen Bedingungen, und woraus die Zinsen gezahlt würden; Ablehnungen des Versicherers beifügen.
 7. Besondere Umstände der Person (Abschnitt 3): Alter, Krankheit, Behinderung, Pflegebedürftigkeit, voraussichtliche Dauer der Bedürftigkeit, Belastungen der Angehörigen; die Herkunft des Vermögens, wenn es aus Leistungen stammt, die nicht als Einkommen anzurechnen wären. Jeweils mit Beleg, etwa ärztlicher Bescheinigung oder Bescheid.
+
+8. Bei einem streitigen Vermögensverbrauch Zahlungen nach Zeitpunkt, Zweck, Aufschiebbarkeit und Beleg einzeln aufführen und die damalige Einsetzbarkeit erläutern.
 
 Fehlt einer dieser Punkte, kann das Gericht die Härte verneinen, ohne nachzufragen; trage sie mit dem Antrag vor und nicht erst in der Beschwerde. Trage vollständig und geordnet vor und stelle die tragenden Punkte an den Anfang; was erkennbar den Kern des Antrags bildet, kann eine Ablehnung nicht übergehen, ohne das rechtliche Gehör zu verletzen.
 
