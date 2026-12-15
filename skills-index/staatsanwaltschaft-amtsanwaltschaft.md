@@ -1,5 +1,7 @@
 # staatsanwaltschaft-amtsanwaltschaft
 
+**Hauptskill** · [Ermittlungsverfahren bis zur begründeten Abschlussverfügung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/staatsanwaltschaft-amtsanwaltschaft/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../gerichtsplugins/staatsanwaltschaft-amtsanwaltschaft/testakte/README.md)
+
 **10 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../gerichtsplugins/staatsanwaltschaft-amtsanwaltschaft/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

@@ -4,6 +4,10 @@
 
 # 1. Berliner Hochschulrecht für Professorinnen und Professoren
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Berliner Professurmandat bis zur umsetzbaren Eingabe bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=berliner-hochschulrecht-professoren/skills/professur-mandat-zum-ergebnis-fuehren/SKILL.md) · [Einzelaufgabe wählen](../skills-index/berliner-hochschulrecht-professoren.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 <!-- decimal-anchor --> <a id="was-ist-das-hier"></a>
 

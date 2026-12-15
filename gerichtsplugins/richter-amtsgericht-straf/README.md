@@ -1,5 +1,9 @@
 # Richter Amtsgericht Strafsachen
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Strafsache am Amtsgericht bis zum vollständigen Entscheidungsentwurf führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../../skills-index/richter-amtsgericht-straf.md#skills-in-diesem-plugin) · [Testakten](testakte/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../../skills-index/richter-amtsgericht-straf.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../../skills-index/richter-amtsgericht-straf.md).
 
-Startsatz für Richter Amtsgericht Strafsachen:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Richter Amtsgericht Strafsachen**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Entwirf einen strafrichterlichen Vermerk zum noch nicht eingeführten Beweisstoff.
 
 ## Downloads
 
@@ -186,7 +190,7 @@ English: Complete list of all 14 skills in this plugin. Both links in each row d
 | [`03-hauptverhandlung-vorbereiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/03-hauptverhandlung-vorbereiten/SKILL.md) | Für 03 Hauptverhandlung Vorbereiten: entwickelt Ziel, Vergleich und Eskalation; Ergebnis: Verhandlungs- oder Eskalationslinie. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/03-hauptverhandlung-vorbereiten/SKILL.md) |
 | [`04-beweisaufnahme-und-beweisantraege`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/04-beweisaufnahme-und-beweisantraege/SKILL.md) | Für 04 Beweisaufnahme und Beweisanträge: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Beweislast- und Substantiierungsmatrix. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/04-beweisaufnahme-und-beweisantraege/SKILL.md) |
 | [`05-beweiswuerdigung-strafrecht`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/05-beweiswuerdigung-strafrecht/SKILL.md) | Für 05 Beweiswürdigung Strafrecht: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Beweislast- und Substantiierungsmatrix. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/05-beweiswuerdigung-strafrecht/SKILL.md) |
-| [`06-strafzumessung-paragraf-46-stgb`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/06-strafzumessung-paragraf-46-stgb/SKILL.md) | Strukturiert die Strafzumessung vom gesetzlichen Strafrahmen über vertypte und allgemeine Milderungsgründe bis zu Gesamtstrafe, Bewährung und Nebenfolgen. Erstellt einen revisionsfesten Strafzumessungsabschnitt mit belegten Tatsachen, Do... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/06-strafzumessung-paragraf-46-stgb/SKILL.md) |
+| [`06-strafzumessung-paragraf-46-stgb`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/06-strafzumessung-paragraf-46-stgb/SKILL.md) | Strukturiert die Strafzumessung vom gesetzlichen Strafrahmen über vertypte und allgemeine Milderungsgründe bis zu Gesamtstrafe, Bewährung und Nebenfolgen. Erstellt einen revisionsfesten Strafzumessungsabschnitt mit belegten Tatsachen, Doppelverwertungsverbot, Gegenposition und bestimmtem Rechtsfolgenausspruch. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/06-strafzumessung-paragraf-46-stgb/SKILL.md) |
 | [`07-tenor-und-rechtsmittelbelehrung-straf`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/07-tenor-und-rechtsmittelbelehrung-straf/SKILL.md) | Für 07 Tenor und Rechtsmittelbelehrung Straf: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/07-tenor-und-rechtsmittelbelehrung-straf/SKILL.md) |
 | [`08-urteilsbegruendung-paragraf-267-stpo`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/08-urteilsbegruendung-paragraf-267-stpo/SKILL.md) | Für 08 Urteilsbegründung Paragraf 267 StPO: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/08-urteilsbegruendung-paragraf-267-stpo/SKILL.md) |
 | [`09-strafbefehl-und-beschleunigtes-verfahren`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/09-strafbefehl-und-beschleunigtes-verfahren/SKILL.md) | Für 09 Strafbefehl und Beschleunigtes Verfahren: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Schnittstellenkarte mit Zuständigkeits- und Nachweisfragen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-straf/skills/09-strafbefehl-und-beschleunigtes-verfahren/SKILL.md) |

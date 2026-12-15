@@ -5,7 +5,8 @@ import runpy
 import tempfile
 import unittest
 
-from skill_overview_text import description
+from skill_guide import guide, with_guide
+from skill_overview_text import COMMON_SUFFIXES, description
 
 ROOT = Path(__file__).resolve().parents[1]
 overview = runpy.run_path(str(ROOT / 'scripts/generate-skills-overview.py'))
@@ -24,6 +25,16 @@ class SkillOverviewTests(unittest.TestCase):
             for value in ["'Text: mit | Zeichen.'", '>\n  Text: mit\n  | Zeichen.']:
                 skill.write_text(f'---\nname: demo\ndescription: {value}\n---\n# Demo\n')
                 self.assertEqual(description(skill), r'Text: mit \| Zeichen.')
+
+    def test_long_descriptions_preserve_the_last_task(self):
+        with tempfile.TemporaryDirectory() as directory:
+            skill = Path(directory) / 'SKILL.md'
+            topic = 'Prüfe die Vertragsklauseln. ' * 14 + 'Erstelle einen Gegenentwurf.'
+            for suffix in ('', *COMMON_SUFFIXES):
+                with self.subTest(suffix=suffix):
+                    skill.write_text(f'---\nname: demo\ndescription: "{topic}{suffix}"\n---\n# Demo\n')
+                    self.assertEqual(description(skill), topic)
+                    self.assertEqual(description(skill, limit=280), topic)
 
     def test_only_the_description_changes_even_in_a_curated_section(self):
         original = '\n'.join(['# Fachgebiet', BEGIN, '<details>', '| Skill | Beschreibung | Rohdatei |', '| --- | --- | --- |',
@@ -53,12 +64,16 @@ class SkillOverviewTests(unittest.TestCase):
             readme = directory / 'README.md'
             with self.subTest(readme=plugin['name']):
                 text = readme.read_text()
+                self.assertEqual(with_guide(ROOT, readme, text), text)
                 self.assertEqual(text.count(BEGIN), 1)
                 self.assertEqual(text.count(END), 1)
                 self.assert_descriptions(text.split(BEGIN)[1].split(END)[0], skills,
                                          vergaberolle=directory.parent.name == 'vergaberecht-werkstatt')
             with self.subTest(index=plugin['name']):
                 detail = ROOT / 'skills-index' / (plugin['name'] + '.md')
+                entry = guide(ROOT, directory, detail)
+                self.assertIn('[Testakte', entry)
+                self.assertIn(entry, detail.read_text())
                 self.assert_descriptions(detail.read_text(), skills, limit=280)
             if directory.parent.name == 'vergaberecht-werkstatt':
                 with self.subTest(rollenindex=plugin['name']):

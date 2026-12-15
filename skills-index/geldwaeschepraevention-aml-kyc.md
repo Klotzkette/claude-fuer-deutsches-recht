@@ -1,5 +1,7 @@
 # geldwaeschepraevention-aml-kyc
 
+**Hauptskill** · [AML- und KYC-Prüfung mit konkretem Abschluss durchführen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=geldwaeschepraevention-aml-kyc/skills/einstieg-routing/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../geldwaeschepraevention-aml-kyc/README.md#zugeordnete-testakten)
+
 **20 Skills** · Stand `v445.36.10`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../geldwaeschepraevention-aml-kyc/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

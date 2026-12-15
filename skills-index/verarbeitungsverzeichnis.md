@@ -1,5 +1,7 @@
 # verarbeitungsverzeichnis
 
+**Hauptskill** · [Verarbeitungsvorgänge bis zum belastbaren Verzeichnis erfassen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/verarbeitungsverzeichnis-steuern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../verarbeitungsverzeichnis/README.md#zugeordnete-testakten)
+
 **8 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../verarbeitungsverzeichnis/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

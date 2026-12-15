@@ -868,6 +868,18 @@
       ],
       "megaprompt": true,
       "hand_curated": true
+    },
+    "landesverfassungsrecht": {
+      "standalone": [
+        "werkstatt",
+        "schnellstart"
+      ],
+      "formats": [
+        "md",
+        "txt"
+      ],
+      "megaprompt": false,
+      "hand_curated": true
     }
   }
 }

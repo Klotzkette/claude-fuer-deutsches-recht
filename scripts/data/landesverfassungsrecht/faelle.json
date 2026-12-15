@@ -1,0 +1,630 @@
+[
+  {
+    "id": "baden-wuerttemberg",
+    "land": "Baden-Württemberg",
+    "ort": "Stuttgart",
+    "parlament": "Landtag",
+    "gericht": "Verfassungsgerichtshof",
+    "titel": "Anlage zum Schulgesetz",
+    "name": "Mara Hauser",
+    "rolle": "Abgeordnetenbüro Hauser",
+    "auftrag": "Gestern Abend kam der neue Text für die Schulausschusssitzung. Auf Seite 19 steht jetzt etwas über die Verteilung der Fahrtkosten. Ich sitze für unsere Gruppe im Bildungsausschuss. Am Donnerstag um neun soll beraten werden. Kann ich noch erreichen, dass wir die Zahlen vorher bekommen? Bitte bereiten Sie mir eine kurze Wortmeldung und eine Einschätzung für die Sitzungsleitung vor.",
+    "stelle": "Ausschussdienst",
+    "vermerk": "Versandvermerk zum Entwurf 47",
+    "text": "Am Montag um 17.42 Uhr wurden die Mitglieder auf den Ordner mit der Änderungsfassung hingewiesen. Die Übersicht der Gemeinden liegt dort nach Auskunft des Ministeriums bereits seit Freitag. Gegenüber dem Erstentwurf wechselt die Berechnungsbasis von der Schülerzahl zu den tatsächlich angefallenen Fahrten. Das Beratungsergebnis soll am Donnerstag um 11.30 Uhr an den Finanzausschuss gehen.",
+    "liste": [
+      [
+        "Datei",
+        "Zeit",
+        "Status"
+      ],
+      [
+        "Entwurf 47",
+        "17:41",
+        "Leserecht Mitglieder"
+      ],
+      [
+        "Kosten Anlage 3",
+        "17:44",
+        "Leserecht Sekretariat"
+      ],
+      [
+        "Umlage alt",
+        "17:46",
+        "Leserecht Mitglieder"
+      ]
+    ],
+    "absender": "Dokumentenstelle",
+    "nachtrag": "Für Anlage 3 war nur die Gruppe Sekretariat eingetragen. Heute um 10.11 Uhr wurde die Vererbung der Rechte eingeschaltet. Zwei Büros bekamen die Tabelle wohl parallel per Mail. Für welche Abgeordneten sie arbeiten, geht aus unseren Daten nicht hervor.",
+    "frage": "Wie viel Beratungszeit stand für die geänderte Kostenregelung tatsächlich zur Verfügung?"
+  },
+  {
+    "id": "bayern",
+    "land": "Bayern",
+    "ort": "Augsburg",
+    "parlament": "Landtag",
+    "gericht": "Bayerischer Verfassungsgerichtshof",
+    "titel": "Lesungen am Stadtgraben",
+    "name": "Niko Haller",
+    "rolle": "Buchbühne Stadtgraben",
+    "auftrag": "Wir lesen im Sommer samstags aus Romanen vor. Laut Aushang dürfen abends nur noch städtische Reihen den kleinen Platz nutzen. Unser Team hat noch gar keinen Termin beantragt. Können wir die Regel selbst überprüfen lassen? Bitte klären Sie auch, ob für den Juni ein anderer Weg schneller hilft.",
+    "stelle": "Referat Freiflächen",
+    "vermerk": "Auszug aus der Benutzungssatzung",
+    "text": "Der Stadtrat hat für die öffentliche Veranstaltungsfläche Stadtgraben beschlossen, dass ab 18 Uhr nur Eigenveranstaltungen der Stadt stattfinden. Die Bestimmung gilt von Mai bis September. Über Anträge auf abweichende Nutzung für Veranstaltungen mit regionalem Kulturbezug entscheidet die Platzverwaltung. Ausgefertigt am 12. März 2026. Bekanntmachung im Amtsblatt vom 20. März 2026, Blatt 14.",
+    "liste": [
+      [
+        "Tag",
+        "Reihe",
+        "Veranstalter"
+      ],
+      [
+        "06.06.",
+        "Stimmen",
+        "Kulturamt"
+      ],
+      [
+        "13.06.",
+        "Stadtlichter",
+        "Verein Lichtspur"
+      ],
+      [
+        "20.06.",
+        "Reservierung",
+        "offen"
+      ]
+    ],
+    "absender": "Kulturkoordination",
+    "nachtrag": "Stadtlichter wird aus dem städtischen Etat bezuschusst. Vertragspartner des Technikverleihs ist aber der Verein. Die Stadt tritt nur mit ihrem Logo auf. Für den 20. Juni könnte ich bis Donnerstag einen unverbindlichen Platzvermerk setzen.",
+    "frage": "Welche Entscheidung lässt sich gegen die Satzung und welche für den konkreten Termin erreichen?"
+  },
+  {
+    "id": "berlin",
+    "land": "Berlin",
+    "ort": "Berlin",
+    "parlament": "Abgeordnetenhaus",
+    "gericht": "Verfassungsgerichtshof des Landes Berlin",
+    "titel": "Die vertauschten Umschläge",
+    "name": "Ada Rohde",
+    "rolle": "Liste Hofgarten",
+    "auftrag": "Bei einer Probe für die Wahl zum Abgeordnetenhaus lagen im Raum 3 zwei Stapel aus dem Nachbarwahlkreis. Unser Team hat danach ein Foto bekommen, auf dem die falsche Nummer steht. Wir überlegen, noch heute einen Einspruch zu schreiben. Wer muss jetzt was sichern und an wen wenden wir uns?",
+    "stelle": "Wahlorganisation Nord",
+    "vermerk": "Protokoll der Materialausgabe",
+    "text": "Bei der Schulung für die Wahlvorstände wurden am Montag zwischen 15.10 und 15.35 Uhr Umschläge mit den Aufdrucken 07 und 08 ausgegeben. Der Aufsicht ist eine Verwechslung gemeldet worden. Die Unterweisung wurde unterbrochen. Versiegelte Pakete für den Wahltag befinden sich laut Lieferschein noch im Lager.",
+    "liste": [
+      [
+        "Nummer",
+        "Eingang",
+        "Rücklauf"
+      ],
+      [
+        "07",
+        "120",
+        "120"
+      ],
+      [
+        "08",
+        "120",
+        "117"
+      ],
+      [
+        "neutral",
+        "40",
+        "43"
+      ]
+    ],
+    "absender": "Schulungsleitung",
+    "nachtrag": "Auf der Rückseite der Fotovorlage steht klein „Schulungsmuster“. Drei Bögen wurden mit der weißen Rückseite nach oben gezählt. Ob es dieselben drei sind, kann die Helferin nicht mehr sagen. Die Lagerliste bekommen wir erst morgen.",
+    "frage": "Was ist für das Wahlverfahren belegt und welche Aussage trägt das Foto?"
+  },
+  {
+    "id": "brandenburg",
+    "land": "Brandenburg",
+    "ort": "Cottbus",
+    "parlament": "Landtag",
+    "gericht": "Verfassungsgericht des Landes Brandenburg",
+    "titel": "Hinweisschilder am Bahnhof",
+    "name": "Jana Briesk",
+    "rolle": "Verein Fließpfad",
+    "auftrag": "Unsere zweisprachigen Hinweisschilder sollen vor den Bauarbeiten abgebaut werden. Für den Ersatz sieht die Zeichnung nur die deutsche Fassung vor. Wir haben die alten Schilder bezahlt, die Stadt hat sie montiert. Bitte klären Sie für die Besprechung am Freitag, wer die niedersorbische Beschriftung einfordern kann.",
+    "stelle": "Fachbereich Tiefbau",
+    "vermerk": "Bauabschnitt Ost, Zeichnung 4",
+    "text": "Die Wegweisung zur öffentlichen Bibliothek wird auf eine schmalere Stele gesetzt. Je Ziel steht in der Ausschreibung eine Zeile zur Verfügung. Am Bibliotheksgebäude bleibt das zweisprachige Schild erhalten. Die Werkstatt fertigt ab dem 12. Mai. Die Freigabe durch den Bauherrn steht noch aus.",
+    "liste": [
+      [
+        "Bauteil",
+        "Breite mm",
+        "Zeilen"
+      ],
+      [
+        "Stele Ost",
+        "320",
+        "1"
+      ],
+      [
+        "Stele West",
+        "470",
+        "2"
+      ],
+      [
+        "Fassade",
+        "950",
+        "2"
+      ]
+    ],
+    "absender": "Planungsbüro Kamm",
+    "nachtrag": "Auf Blatt 4 fehlt der Nachtrag zur Stele. Unser Angebot für zwei Zeilen bei gleicher Breite war 84 Euro teurer. Ob der Wegweiser städtisch ist oder der Bahnhofsgesellschaft gehört, klären Bauleitung und Liegenschaftsamt unterschiedlich.",
+    "frage": "Wer verantwortet den Standort und welche Folgerungen trägt der Minderheitenschutz?"
+  },
+  {
+    "id": "bremen",
+    "land": "Bremen",
+    "ort": "Bremerhaven",
+    "parlament": "Bürgerschaft",
+    "gericht": "Staatsgerichtshof",
+    "titel": "Stimmen aus zwei Wahlbereichen",
+    "name": "Merle Hage",
+    "rolle": "Wählervereinigung Hafenblick",
+    "auftrag": "In unserer Modellrechnung liegt die Liste im Wahlbereich Bremerhaven über der Schwelle, landesweit darunter. Ein Kollege meint, die Zeile für die Stadtbürgerschaft könne man einfach dazurechnen. Können Sie für die Vorstandssitzung auf einer Seite erklären, mit welchen Stimmen wir überhaupt rechnen dürfen?",
+    "stelle": "Geschäftsstelle Hafenblick",
+    "vermerk": "Rechenblatt für die Vorstandsrunde",
+    "text": "Die Probe beruht auf einer telefonischen Umfrage. Die Gewichte wurden als gültige Listen- und Personenstimmen zusammengefasst. Das Blatt Stadt enthält einen Ausschnitt aus dem Bremer Rücklauf. Die Befragten konnten zugleich angeben, ob sie auch an einer örtlichen Wahl teilnehmen würden. Eine Wahlzulassung ist nicht Gegenstand der Erhebung.",
+    "liste": [
+      [
+        "Bereich",
+        "Summe",
+        "Hafenblick"
+      ],
+      [
+        "Bremen",
+        "100000",
+        "3200"
+      ],
+      [
+        "Bremerhaven",
+        "20000",
+        "1120"
+      ],
+      [
+        "Stadt",
+        "8500",
+        "530"
+      ]
+    ],
+    "absender": "Datenteam",
+    "nachtrag": "Wir haben die Spalte Stadt aus der kommunalen Frage übernommen. Darin sind auch Personen ohne deutsche Staatsangehörigkeit enthalten. Die 1.120 sind Stimmengewichte, keine 1.120 einzelnen Befragten. Ein Teil der Rohbögen wurde doppelt erfasst.",
+    "frage": "Wie hängen Wahlbereich, Wahlkörper und die Aussagekraft der Modellzahlen zusammen?"
+  },
+  {
+    "id": "hamburg",
+    "land": "Hamburg",
+    "ort": "Hamburg",
+    "parlament": "Bürgerschaft",
+    "gericht": "Hamburgisches Verfassungsgericht",
+    "titel": "Eine Vorlage mit zwei Zielen",
+    "name": "Jonas Tamm",
+    "rolle": "Initiative Offene Ufer",
+    "auftrag": "Unsere Unterschriftenbögen liegen schon in zwölf Läden. Gestern wollte das Team die kostenlose Fähre aus dem Text streichen und nur noch den Zugang zum Wasser verlangen. Dürfen wir die übrigen Unterschriften dann weiterverwenden? Wir brauchen eine Einschätzung für das Treffen der Vertrauenspersonen.",
+    "stelle": "Koordinierungsstelle Offene Ufer",
+    "vermerk": "Beschlusstext auf Bogen 03",
+    "text": "Die Bürgerschaft wird ersucht, den öffentlichen Fußweg am Westkai dauerhaft zu öffnen und für die Dauer der Bauarbeiten eine unentgeltliche Fährverbindung zwischen den beiden Ufern zu veranlassen. Über beide Sätze wird gemeinsam abgestimmt. Die Rückseite enthält eine Kostenschätzung für den Fährbetrieb von zwölf Wochen.",
+    "liste": [
+      [
+        "Bogen",
+        "Ausgabe",
+        "Rücklauf"
+      ],
+      [
+        "02",
+        "150",
+        "84"
+      ],
+      [
+        "03",
+        "300",
+        "113"
+      ],
+      [
+        "04",
+        "50",
+        "0"
+      ]
+    ],
+    "absender": "Druckerei Nessel",
+    "nachtrag": "Die Rückseite von Bogen 02 enthält nur den Lageplan. Die Kostenzeile kam erst bei 03 hinzu. Von 04 gibt es bislang nur ein Andruckmuster, in der Tabelle steht die bestellte Menge. Bitte die offene Freigabe beachten.",
+    "frage": "Welche Fassung wurde unterstützt und in welchem Stadium lässt sich das Begehren ändern?"
+  },
+  {
+    "id": "hessen",
+    "land": "Hessen",
+    "ort": "Kassel",
+    "parlament": "Landtag",
+    "gericht": "Staatsgerichtshof des Landes Hessen",
+    "titel": "Eine Datei im Gerichtsfach",
+    "name": "Gesine Martens",
+    "rolle": "Atelier Martens",
+    "auftrag": "Im Beschluss heißt es, zu den Fotos sei nichts vorgetragen worden. Ich habe sie mit der Stellungnahme abgegeben. Das Gericht hat nur den Eingang der ersten Datei bestätigt. Kann man sich noch in Hessen gegen die Entscheidung wehren? Bitte prüfen Sie zuerst, ob vorher noch etwas an das Gericht muss.",
+    "stelle": "Büro Martens",
+    "vermerk": "Postbuch und Abgleich",
+    "text": "Die Stellungnahme betrifft die Nutzungszeiten des Ateliers. Das Gericht hält die Nutzung nach 20 Uhr unabhängig von den Lichtbildern wegen der vertraglichen Sperrzeit für unerheblich. Auf dem Umschlag des Beschlusses steht der 24. April. Die Geschäftsstelle hat uns keinen Zustellungsnachweis übersandt.",
+    "liste": [
+      [
+        "Anhang",
+        "Seiten",
+        "Status"
+      ],
+      [
+        "Stellungnahme",
+        "6",
+        "angenommen"
+      ],
+      [
+        "Fotos",
+        "8",
+        "in Prüfung"
+      ],
+      [
+        "Beschluss",
+        "4",
+        "abgerufen"
+      ]
+    ],
+    "absender": "Prozessvertretung",
+    "nachtrag": "Ich habe den Beschluss im elektronischen Postfach schon am 22. April gesehen. Zum Empfangsbekenntnis suche ich das Journal. Auf Seite 4 der Stellungnahme stehen die Uhrzeiten sogar ohne Bilder. Eine Gehörsrüge ist in meiner Versandliste nicht enthalten.",
+    "frage": "Welcher Vortrag könnte entscheidungserheblich sein und welcher Rechtsweg ist noch offen?"
+  },
+  {
+    "id": "mecklenburg-vorpommern",
+    "land": "Mecklenburg-Vorpommern",
+    "ort": "Schwerin",
+    "parlament": "Landtag",
+    "gericht": "Landesverfassungsgericht Mecklenburg-Vorpommern",
+    "titel": "Öffnungszeiten am See",
+    "name": "Rike Ufer",
+    "rolle": "Gemeinde Seegrund",
+    "auftrag": "Seit dem Rundschreiben sollen wir die Auskunftsstelle auch sonnabends öffnen. Der Haushalt reicht dafür nicht. Unser Bürgermeister will vom Land die gesamten Personalkosten zurück. Bitte klären Sie vor dem Hauptausschuss, woran sich eine solche Forderung festmachen lässt.",
+    "stelle": "Amt für Bürgerdienste",
+    "vermerk": "Dienstplan Sommerhalbjahr",
+    "text": "Die Gemeinde unterhält die Anlaufstelle seit 2022 an vier Werktagen. Das Land hat die Stellen gebeten, eine fünfte Öffnungszeit einzuplanen. Im Anhang heißt es, der Wochenenddienst werde bei der Verteilung der Fördermittel berücksichtigt. Zwei Sachbearbeiterinnen übernehmen den Wechsel, für die Kasse ist eine zusätzliche Kraft vorgesehen.",
+    "liste": [
+      [
+        "Position",
+        "Stunden",
+        "Euro je Stunde"
+      ],
+      [
+        "Werktage bisher",
+        "24",
+        "33"
+      ],
+      [
+        "Samstag",
+        "6",
+        "41"
+      ],
+      [
+        "Wegfall Montag",
+        "4",
+        "33"
+      ]
+    ],
+    "absender": "Kämmerei",
+    "nachtrag": "Die Zeile Montag entfällt nur bei der Variante mit geschlossenem Montagvormittag. Der Fachbereich ist dagegen. Im neuen Entwurf der Förderrichtlinie finde ich keinen Samstag mehr. Das Original des im Rundschreiben erwähnten Gesetzes liegt mir nicht vor.",
+    "frage": "Welche zusätzliche Aufgabe wurde verbindlich übertragen und wie hoch wäre die Mehrbelastung?"
+  },
+  {
+    "id": "niedersachsen",
+    "land": "Niedersachsen",
+    "ort": "Hannover",
+    "parlament": "Landtag",
+    "gericht": "Niedersächsischer Staatsgerichtshof",
+    "titel": "Namen im Ausschussprotokoll",
+    "name": "Emil Greve",
+    "rolle": "Abgeordnetenbüro Greve",
+    "auftrag": "Unsere Anfrage zu den Beraterverträgen kam fast leer zurück. Das Ministerium nennt nur die Gesamtsumme und beruft sich auf Geheimhaltung. Ich brauche für das nächste Plenum die Vertragsgegenstände, die Laufzeiten und möglichst auch die Auftragnehmer. Kann ich als einzelner Abgeordneter eine genauere Antwort verlangen?",
+    "stelle": "Parlamentsreferat",
+    "vermerk": "Antwort auf die Anfrage zu Beratungsverträgen",
+    "text": "Das Ressort hat für die Einführung der Fachsoftware 360.000 Euro an Beratungsleistungen gebunden. Die Verträge enthalten Vertraulichkeitsklauseln. Eine Einzelaufstellung würde Rückschlüsse auf Kalkulationen erlauben. Die beigefügte Übersicht gibt deshalb nur die interne Zuordnung der Vorhaben wieder.",
+    "liste": [
+      [
+        "Vorgang",
+        "Laufzeit",
+        "Betrag EUR"
+      ],
+      [
+        "Lotse",
+        "6 Monate",
+        "150000"
+      ],
+      [
+        "Faro",
+        "8 Monate",
+        "180000"
+      ],
+      [
+        "Quersteg",
+        "2 Monate",
+        "30000"
+      ]
+    ],
+    "absender": "Ausschusssekretariat",
+    "nachtrag": "Die Übersicht lag im geschützten Ordner des Haushaltsausschusses. Herr Greve gehört diesem Ausschuss nicht an. Auf der öffentlichen Vergabeseite für Faro sind Name und Zuschlagssumme noch lesbar. Bitte geben Sie die interne Datei nicht ins Plenum.",
+    "frage": "Wie weit reichen die individuelle Auskunft und die Möglichkeit einer vertraulichen Antwort?"
+  },
+  {
+    "id": "nordrhein-westfalen",
+    "land": "Nordrhein-Westfalen",
+    "ort": "Dortmund",
+    "parlament": "Landtag",
+    "gericht": "Verfassungsgerichtshof für das Land Nordrhein-Westfalen",
+    "titel": "Zwei Termine für die Aula",
+    "name": "Sina Nolte",
+    "rolle": "Lernkreis Brücke",
+    "auftrag": "Die Schule vergibt ihre Aula abends an externe Gruppen. Unser Antrag wurde abgelehnt, weil wir Eintritt nehmen. Auf den Karten für den Chor steht aber auch ein Preis. Wir müssen dem Referenten bis Freitag absagen oder zusagen. Wie kommen wir zu einer rechtzeitigen Entscheidung?",
+    "stelle": "Veranstaltungsbüro",
+    "vermerk": "Raumanfrage 136 vom 22. April",
+    "text": "Der Schulträger stellt die Aula für offene Bildungsarbeit nach Belegungsplan zur Verfügung. Entgeltliche Veranstaltungen werden nach den Vergabegrundsätzen zurückgestellt. Der Chorabend ist eine Veranstaltung des Fördervereins. Der gewünschte Dienstag ist für den Aufbau der Technik vorgemerkt. Ein Bescheid ergeht gesondert.",
+    "liste": [
+      [
+        "Tag",
+        "Veranstalter",
+        "Beitrag EUR"
+      ],
+      [
+        "19.05.",
+        "Chor",
+        "8"
+      ],
+      [
+        "26.05.",
+        "Lernkreis",
+        "5"
+      ],
+      [
+        "02.06.",
+        "Förderverein",
+        "0"
+      ]
+    ],
+    "absender": "Hausdienst",
+    "nachtrag": "Der Techniker hat für den 26. Mai abgesagt. Die acht Euro auf den Chorkarten gehen laut Rückseite als freiwillige Spende an den Verein. Ob Gäste ohne Karte eingelassen werden, weiß ich nicht. Den Schlüssel haben wir noch nicht ausgegeben.",
+    "frage": "Welche Vergleichsfälle tragen eine Gleichheitsrüge und was muss fachgerichtlich gesichert werden?"
+  },
+  {
+    "id": "rheinland-pfalz",
+    "land": "Rheinland-Pfalz",
+    "ort": "Mainz",
+    "parlament": "Landtag",
+    "gericht": "Verfassungsgerichtshof Rheinland-Pfalz",
+    "titel": "Die dritte Unterschrift",
+    "name": "Ben Rauch",
+    "rolle": "Büro der Abgeordneten Rauch",
+    "auftrag": "Wir wollen die Beschaffung der Schulfähren untersuchen lassen. Auf unserer Liste hat eine Kollegin gestern ihre Unterschrift zurückgenommen. Reicht das Verlangen trotzdem noch, und ist die Formulierung zum laufenden Verfahren haltbar? Bitte formulieren Sie die strittige Passage für das Treffen heute Abend.",
+    "stelle": "Geschäftsstelle Arbeitskreis Verkehr",
+    "vermerk": "Entwurf eines Einsetzungsverlangens",
+    "text": "Der Ausschuss soll sämtliche Vergaben für Schulfähren seit Januar 2023 und die persönliche Verantwortung aller beteiligten Stellen bis zum Abschluss der laufenden Nachverhandlungen untersuchen. Die letzte Seite wurde als Scan vorab an die Parlamentsverwaltung gegeben. Der vollständige Originalsatz befindet sich im Fraktionsbüro.",
+    "liste": [
+      [
+        "Blatt",
+        "Einträge",
+        "davon unleserlich"
+      ],
+      [
+        "1",
+        "10",
+        "0"
+      ],
+      [
+        "2",
+        "10",
+        "1"
+      ],
+      [
+        "3",
+        "7",
+        "0"
+      ]
+    ],
+    "absender": "Fraktionsgeschäftsführung",
+    "nachtrag": "Die letzte Unterschrift von Blatt 2 steht auch auf Blatt 3. Der Widerruf kam erst nach dem Versand des Scans. In der Geschäftsstelle wurde bisher nur ein Deckblatt mit Eingangszeit gestempelt. Ob alle Abgeordneten dieselbe Fassung unterzeichnet haben, ist streitig.",
+    "frage": "Auf welchen Antrag und welchen Zeitpunkt bezieht sich das notwendige Minderheitenquorum?"
+  },
+  {
+    "id": "saarland",
+    "land": "Saarland",
+    "ort": "Saarbrücken",
+    "parlament": "Landtag",
+    "gericht": "Verfassungsgerichtshof des Saarlandes",
+    "titel": "Die Seite des Ministeriums",
+    "name": "Tilo Stein",
+    "rolle": "Landesverband Morgenlicht",
+    "auftrag": "Nach unserer Kundgebung erschien auf dem Kanal des Ministeriums ein Beitrag, der von unserer nächsten Veranstaltung abrät. Die Pressestelle sagt, das sei eine private Äußerung gewesen. Können wir als Partei kurzfristig die Entfernung erreichen und wer ist die richtige Gegenseite?",
+    "stelle": "Medienbeobachtung",
+    "vermerk": "Sicherung um 07.36 Uhr",
+    "text": "Das Profil führt oben das Landeswappen und verweist im Impressum auf die Pressestelle. Der Satz „Bleiben Sie am Freitag lieber zu Hause“ steht direkt unter der Einladung der Partei Morgenlicht. Im Bild ist das Kürzel des Ministers zu sehen. Die Aufnahme erfasst die Adresszeile nur zur Hälfte.",
+    "liste": [
+      [
+        "Uhrzeit",
+        "Kanal",
+        "Abrufe"
+      ],
+      [
+        "07:36",
+        "Ressort",
+        "840"
+      ],
+      [
+        "08:12",
+        "Privat",
+        "413"
+      ],
+      [
+        "09:05",
+        "Ressort",
+        "1121"
+      ]
+    ],
+    "absender": "Redaktionsdienst",
+    "nachtrag": "Um 07.21 Uhr wurde die private Stellungnahme über die automatische Vorschau auf den Ressortkanal übernommen. Die Vorschau war bis 09.14 Uhr sichtbar. Im Archiv ist nur noch der Link abrufbar. Die angekündigte Veranstaltung findet weiter statt.",
+    "frage": "Wie lassen sich Urheberschaft, amtliche Verbreitung und ein fortbestehendes Rechtsschutzinteresse trennen?"
+  },
+  {
+    "id": "sachsen",
+    "land": "Sachsen",
+    "ort": "Leipzig",
+    "parlament": "Landtag",
+    "gericht": "Verfassungsgerichtshof des Freistaates Sachsen",
+    "titel": "Vortrag im falschen Band",
+    "name": "Pia Esche",
+    "rolle": "Werkstatt Esche",
+    "auftrag": "Das Gericht schreibt, ich hätte nie auf den Hinweis reagiert. In meinem Postfach steht „erfolgreich“. Eine Kollegin meint, wir sollten sofort zum Verfassungsgerichtshof. Können Sie bitte den Weg und die noch fehlenden Unterlagen prüfen? Die Gerichtspost liegt seit Freitag im Büro.",
+    "stelle": "Registratur Zivilsachen",
+    "vermerk": "Zuordnung eines Schriftsatzes",
+    "text": "Am 9. April ging ein Schriftsatz unter dem Aktenzeichen 18 C 214/26 ein. Die im Text genannte Rechnung ist dem Verfahren 18 C 241/26 zugeordnet. Die Weiterleitung wurde am 15. April verfügt. Die Entscheidung im Verfahren 241 trägt das Datum 14. April und nennt als weiteren Grund die fehlende Abnahme.",
+    "liste": [
+      [
+        "Vorgang",
+        "Datum",
+        "Anzahl Seiten"
+      ],
+      [
+        "Eingang",
+        "09.04.",
+        "5"
+      ],
+      [
+        "Entscheidung",
+        "14.04.",
+        "6"
+      ],
+      [
+        "Umbuchung",
+        "15.04.",
+        "5"
+      ]
+    ],
+    "absender": "Anwaltsbüro",
+    "nachtrag": "Auf Seite 5 wurde die Abnahme durch eine Zeugin angeboten. Die Geschäftsstelle sagte mir gerade, sie habe die Datei nicht vor dem 16. April im richtigen Band gesehen. Ich prüfe noch, ob bereits ein Rechtsmittel eingelegt wurde.",
+    "frage": "Wer hat welchen Übermittlungsfehler zu vertreten und worauf kann die Entscheidung beruhen?"
+  },
+  {
+    "id": "sachsen-anhalt",
+    "land": "Sachsen-Anhalt",
+    "ort": "Magdeburg",
+    "parlament": "Landtag",
+    "gericht": "Landesverfassungsgericht Sachsen-Anhalt",
+    "titel": "Sitz im Kontrollgremium",
+    "name": "Juri Ohm",
+    "rolle": "Fraktion Ufer",
+    "auftrag": "Im neuen Kontrollgremium sind wir bei gleicher Fraktionsstärke leer ausgegangen. Der Präsident verweist auf eine Personalwahl. Wir haben allerdings nicht einmal einen Platz für eine Kandidatur bekommen. Bitte trennen Sie für unseren Vorstand den Anspruch der Fraktion von dem unserer Kollegin.",
+    "stelle": "Geschäftsstelle des Gremiums",
+    "vermerk": "Protokoll der Benennung",
+    "text": "Das Plenum beschloss sieben Sitze. Die Dienststelle versandte zunächst nur sechs Vorschlagsformulare, das siebte wurde bis zur Klärung zweier gleich hoher Restwerte zurückgestellt. Im zweiten Wahlgang stimmte die Mehrheit gegen die vorgeschlagene Abgeordnete K. Für die Fraktion Ufer ist keine gesonderte Abstimmung vermerkt.",
+    "liste": [
+      [
+        "Gruppe",
+        "Mitglieder",
+        "Vorschläge"
+      ],
+      [
+        "Kanal",
+        "9",
+        "1"
+      ],
+      [
+        "Ufer",
+        "9",
+        "0"
+      ],
+      [
+        "Hain",
+        "17",
+        "2"
+      ]
+    ],
+    "absender": "Sitzungsdienst",
+    "nachtrag": "Das Formular für K. kam vom Kanal, wurde in der Eingangsmaske aber bei Ufer gespeichert. Die beiden restlichen Fraktionen fehlen im Auszug. Einen Losentscheid kann ich weder im Tonmitschnitt noch im Kurzprotokoll finden.",
+    "frage": "Welche Besetzungsstufe ist betroffen und welche Daten fehlen für den rechnerischen Vergleich?"
+  },
+  {
+    "id": "schleswig-holstein",
+    "land": "Schleswig-Holstein",
+    "ort": "Kiel",
+    "parlament": "Landtag",
+    "gericht": "Schleswig-Holsteinisches Landesverfassungsgericht",
+    "titel": "Kleine Listen im Gemeinderat",
+    "name": "Rena Fries",
+    "rolle": "Kommunalforum Fördeland",
+    "auftrag": "Für eine Anhörung sollen wir begründen, warum kleine Listen die Ratsarbeit blockieren. Drei Gemeinden haben Zahlen geschickt. Mir sind die Ausfälle zu verschieden. Können wir damit eine gesetzliche Zugangsschwelle verteidigen? Ich brauche eine Stellungnahme mit den Gegenargumenten.",
+    "stelle": "Geschäftsführung Kommunalforum",
+    "vermerk": "Auswertung der Sitzungskalender",
+    "text": "Erfasst sind ausgefallene Sitzungen und Sitzungen ohne Haushaltsbeschluss. Bei Gemeinde Nord ist in der Jahressumme auch der Termin ohne geladenen Finanzausschuss enthalten. Gemeinde West hatte im Erhebungsjahr einen Wechsel im Vorsitz. Die Gemeinde Süd hat nur die zweite Jahreshälfte gemeldet.",
+    "liste": [
+      [
+        "Gemeinde",
+        "Listen",
+        "Ausfälle",
+        "Sitzungen"
+      ],
+      [
+        "Nord",
+        "6",
+        "3",
+        "15"
+      ],
+      [
+        "West",
+        "4",
+        "2",
+        "12"
+      ],
+      [
+        "Süd",
+        "7",
+        "1",
+        "5"
+      ]
+    ],
+    "absender": "Bürgerbüro Nord",
+    "nachtrag": "Ein Termin fiel wegen eines Wasserrohrbruchs aus. Beim zweiten fehlten Unterlagen der Verwaltung. Beim dritten wurde der Haushalt am Folgetag einstimmig beschlossen. Die Liste der Vertagungsanträge enthält keine Angaben zur Fraktionszugehörigkeit.",
+    "frage": "Was lässt sich aus Ausfällen über die Funktionsfähigkeit einer kommunalen Vertretung ableiten?"
+  },
+  {
+    "id": "thueringen",
+    "land": "Thüringen",
+    "ort": "Erfurt",
+    "parlament": "Landtag",
+    "gericht": "Thüringer Verfassungsgerichtshof",
+    "titel": "Beratung am ersten Sitzungstag",
+    "name": "Kira Voss",
+    "rolle": "Abgeordnetenbüro Voss",
+    "auftrag": "Ich habe vor dem Wahlgang einen Antrag zur Geschäftsordnung auf den Tisch gelegt. Die Sitzungsleitung wollte zunächst zur Wahl schreiten. Im Entwurf des Protokolls steht, es habe keine Anträge gegeben. Wer kann vor der Fortsetzung morgen eine Entscheidung verlangen? Bitte entwerfen Sie einen kurzen Antrag für die Sitzung.",
+    "stelle": "Plenardienst",
+    "vermerk": "Auszug aus dem vorläufigen Sitzungsbericht",
+    "text": "Nach dem Aufruf des Tagesordnungspunktes Wahl meldeten sich zwei Mitglieder zur Geschäftsordnung. Die Leitung stellte fest, die Reihenfolge sei bereits vorgegeben. Um 10.18 Uhr wurde unterbrochen. Der Antrag auf Änderung der Vorschlagsregel ist ohne Eingangsstempel als Anlage beigefügt. Ein Wahlgang fand bis dahin nicht statt.",
+    "liste": [
+      [
+        "Zeit",
+        "Ereignis",
+        "Kanal"
+      ],
+      [
+        "10:09",
+        "PDF versandt",
+        "Fraktion"
+      ],
+      [
+        "10:12",
+        "Aufruf Wahl",
+        "Saal"
+      ],
+      [
+        "10:14",
+        "Antrag übergeben",
+        "Pult"
+      ]
+    ],
+    "absender": "Protokollführung",
+    "nachtrag": "Der Vermerk „keine Anträge“ stammt aus dem Vordruck. Auf der Tonspur ist das Wort Geschäftsordnung zu hören. Der Saaldienst hat einen Umschlag am Pult abgelegt, kennt aber den Inhalt nicht. Die Änderungsfassung wurde erst nach der Unterbrechung verteilt.",
+    "frage": "Wann konnte das Plenum über welchen Text entscheiden und welches eigene Recht ist betroffen?"
+  }
+]

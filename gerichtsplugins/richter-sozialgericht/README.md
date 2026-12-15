@@ -1,5 +1,9 @@
 # Sozialgericht
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Sozialgerichtliche Sache mit gezielter Amtsermittlung entscheiden (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../../skills-index/richter-sozialgericht.md#skills-in-diesem-plugin) · [Testakten](testakte/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../../skills-index/richter-sozialgericht.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../../skills-index/richter-sozialgericht.md).
 
-Startsatz für Sozialgericht:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Sozialgericht**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Erstellen Sie einen sozialgerichtlichen Beschlussentwurf im Eilverfahren.
 
 ## Downloads
 
@@ -192,7 +196,7 @@ English: Complete list of all 14 skills in this plugin. Both links in each row d
 | [`09-urteil-sozialgericht`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/09-urteil-sozialgericht/SKILL.md) | Entwirft ein sozialgerichtliches Urteil in der Hauptsache. Prüft Streitgegenstand, Entscheidungsreife und Beweiswürdigung und formuliert Tenor, Tatbestand, Entscheidungsgründe, Kosten und Rechtsmittelbelehrung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/09-urteil-sozialgericht/SKILL.md) |
 | [`10-entscheidungsvorschlag-sozialgericht`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/10-entscheidungsvorschlag-sozialgericht/SKILL.md) | Für 10 Entscheidungsvorschlag Sozialgericht: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/10-entscheidungsvorschlag-sozialgericht/SKILL.md) |
 | [`99-finale-entscheidung-volltext`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/99-finale-entscheidung-volltext/SKILL.md) | Für Finale Entscheidung als Volltext (Urteil Sozialgericht): ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/99-finale-entscheidung-volltext/SKILL.md) |
-| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/juristischer-argumentationskern/SKILL.md) | Sozialgerichtliche Sache mit gezielter Amtsermittlung entscheiden. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert neutralen Hinweis, Ermittlungsauftrag oder vollständig begründete Entscheidung mit bestim... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/juristischer-argumentationskern/SKILL.md) |
+| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/juristischer-argumentationskern/SKILL.md) | Sozialgerichtliche Sache mit gezielter Amtsermittlung entscheiden. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert neutralen Hinweis, Ermittlungsauftrag oder vollständig begründete Entscheidung mit bestimmter Leistung, Zeitraum und nachvollziehbarer Eilabwägung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/juristischer-argumentationskern/SKILL.md) |
 | [`prozessuale-kniffe-und-rechtsprechungsanker`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/prozessuale-kniffe-und-rechtsprechungsanker/SKILL.md) | Für Prozessuale Kniffe und Rechtsprechungsanker: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: Sozialgericht. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/prozessuale-kniffe-und-rechtsprechungsanker/SKILL.md) |
 | [`v392-praxisraster-richter-sozialgericht`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/v392-praxisraster-richter-sozialgericht/SKILL.md) | Für Praxisraster Sozialgericht: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-sozialgericht/skills/v392-praxisraster-richter-sozialgericht/SKILL.md) |
 

@@ -1,5 +1,9 @@
 # Strafbefehl-Verteidiger
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Strafbefehl bis zum fristgerechten Verteidigungsergebnis bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/strafbefehl-verteidiger.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/strafbefehl-verteidiger.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/strafbefehl-verteidiger.md).
 
-Startsatz für Strafbefehl-Verteidiger:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Strafbefehl-Verteidiger**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Prüfen Sie meinen zugestellten Strafbefehl und bereiten Sie eine fristwahrende Verteidigungsentscheidung vor.
 
 ## Downloads
 
@@ -176,7 +180,7 @@ English: Complete list of all 10 skills in this plugin. Both links in each row d
 | [`einstieg-routing`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/einstieg-routing/SKILL.md) | Nach erster Sichtung des Strafbefehls: bewertet vollständigen oder beschränkten Einspruch anhand der Akte, persönlichen Folgen und Risiken und erstellt das beauftragte Schreiben. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/einstieg-routing/SKILL.md) |
 | [`entscheidung-und-rechtsmittel-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/entscheidung-und-rechtsmittel-bearbeiten/SKILL.md) | Strafbefehl-Verteidiger: Entscheidung und Rechtsmittel: Einstellung, Strafbefehl, Urteil, Strafzumessung, Berufung und Revision mit Form und Frist bearbeiten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/entscheidung-und-rechtsmittel-bearbeiten/SKILL.md) |
 | [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/juristischer-argumentationskern/SKILL.md) | Strafbefehl bis zum fristgerechten Verteidigungsergebnis bearbeiten. Verarbeitet vorhandene Unterlagen, prüft entscheidende Fachfragen und führt den Auftrag zum vollständig formulierten Ergebnis. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/juristischer-argumentationskern/SKILL.md) |
-| [`sanktion-und-vollstreckung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/sanktion-und-vollstreckung-bearbeiten/SKILL.md) | Für Strafrecht und Strafverfahren: Sanktion und Vollstreckung: Strafe, Bewährung, Maßregel, Einziehung, Vollzug und nachträgliche Entscheidungen getrennt prüfen. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach dem ko... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/sanktion-und-vollstreckung-bearbeiten/SKILL.md) |
+| [`sanktion-und-vollstreckung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/sanktion-und-vollstreckung-bearbeiten/SKILL.md) | Für Strafrecht und Strafverfahren: Sanktion und Vollstreckung: Strafe, Bewährung, Maßregel, Einziehung, Vollzug und nachträgliche Entscheidungen getrennt prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/sanktion-und-vollstreckung-bearbeiten/SKILL.md) |
 | [`tatvorwurf-und-materielles-recht-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/tatvorwurf-und-materielles-recht-bearbeiten/SKILL.md) | Strafbefehl-Verteidiger: Tatvorwurf und materielles Recht: Tatbestand, Beteiligung, Irrtum, Rechtfertigung, Schuld und Konkurrenz am belegten Geschehen prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/tatvorwurf-und-materielles-recht-bearbeiten/SKILL.md) |
 | [`unterlagen-und-quellen-auswerten-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) | Strafbefehl-Verteidiger: Unterlagen und Quellen auswerten: Akte, Belege, Chronologie, Recherche und entscheidende Lücken für den konkreten Fachauftrag nachvollziehbar erschließen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) |
 | [`workflow-kaltstart-und-routing`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/workflow-kaltstart-und-routing/SKILL.md) | Bei Eingang eines Strafbefehls: prüft Zustellung, Frist, Tatvorwurf und Rechtsfolgen und bereitet die beauftragte Fristwahrung sowie Akteneinsicht vor. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafbefehl-verteidiger/skills/workflow-kaltstart-und-routing/SKILL.md) |

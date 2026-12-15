@@ -4,6 +4,10 @@
 
 # 1. Straßennutzung und Genehmigungen / Street Use and Permits
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Straßennutzung bis zur abgestimmten Genehmigung oder Abhilfe führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strassennutzung-genehmigungen/skills/strassenstatus-widmung-und-zustaendigkeit/SKILL.md) · [Einzelaufgabe wählen](../skills-index/strassennutzung-genehmigungen.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 <!-- decimal-anchor --> <a id="was-ist-das-hier"></a>
 

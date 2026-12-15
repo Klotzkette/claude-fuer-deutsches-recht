@@ -1,5 +1,7 @@
 # krankenhaus-it-ki
 
+**Hauptskill** · [Krankenhausdigitalisierung bis zur belastbaren Betriebsentscheidung begleiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/krankenhaus-digitalisierung-steuern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../krankenhaus-it-ki/README.md#zugeordnete-testakten)
+
 **11 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../krankenhaus-it-ki/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

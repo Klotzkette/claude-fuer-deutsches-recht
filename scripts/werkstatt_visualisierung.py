@@ -185,6 +185,7 @@ LABEL_OVERRIDES = {
     "aktenanleger": "die Eröffnung und Zuordnung der Akte",
     "umwandlungssteuerrecht": "die steuerliche Umstrukturierung",
     "allgemeines-notariat": "die notarielle Amtsentscheidung",
+    "landesverfassungsrecht": "Landesverfassungsrecht",
     "beratungshilfe-prozesskostenhilfe": "Beratungshilfe und Prozesskostenhilfe",
     "jugendmedienschutz-und-medienangebote": "Jugendmedienschutz und Medienangebote",
     "sozialversicherungspflicht-pruefer": "Sozialversicherungsstatus",
@@ -199,6 +200,13 @@ LABEL_OVERRIDES = {
 # Diese Mandate brauchen auch eine eigene Datengrundlage und ein passendes Ergebnis,
 # nicht nur eine andere Zeichnung innerhalb der allgemeinen Themenfamilie.
 ROUTE_OVERRIDES = {
+    "landesverfassungsrecht": (
+        "Wessen eigenes Recht ist durch welchen Landesakt betroffen, und wann droht ein endgültiger Nachteil?",
+        "Zeige den Weg vom Beschluss bis zur Bekanntgabe. Ordne daneben jedem Beteiligten sein Recht, den passenden Antrag und den letzten sicheren Handlungstermin zu.",
+        "Stelle bei einer neuen Drucksache beide Fassungen gegenüber. Markiere betroffene Abstimmungen, Quoren und Anträge und arbeite die belegten Änderungen in den Entwurf ein.",
+        "Land, Organ, Handelnder, Fassung, Zeitpunkt, Belegstelle, Verfassungsnorm, Verfahrensrecht, Gegenargument und offene Frage",
+        "die begründete Stellungnahme, der Änderungsantrag oder der Entwurf für den statthaften Rechtsbehelf",
+    ),
     "beratungshilfe-prozesskostenhilfe": (
         "Welche Frist läuft, welcher Rechtsbehelf ist statthaft, und trägt die belegte wirtschaftliche Lage die beantragte Hilfe?",
         "Zeige zuerst eine Zeittafel mit Antrag, Entscheidung, Zugang und Fristende. Stelle daneben die Berechnung der Bedürftigkeit als Tabelle mit Position, Betrag, Beleg und Rechtsgrundlage.",

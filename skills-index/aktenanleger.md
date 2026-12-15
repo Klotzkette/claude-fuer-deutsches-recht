@@ -1,5 +1,7 @@
 # aktenanleger
 
+**Hauptskill** · [Akte anlegen und in die Bearbeitung geben (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aktenanleger/skills/akte-anlegen/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../aktenanleger/testakten/README.md)
+
 **8 Skills** · Stand `v445.36.10`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../aktenanleger/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

@@ -1,5 +1,7 @@
 # arbeitsrecht
 
+**Hauptskill** · [Arbeitsrechtlichen Auftrag vom Beleg zum fertigen Schreiben führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitsrecht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/schichtzulage/README.md)
+
 **9 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../arbeitsrecht/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

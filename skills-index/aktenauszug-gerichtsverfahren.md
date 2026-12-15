@@ -1,5 +1,7 @@
 # aktenauszug-gerichtsverfahren
 
+**Hauptskill** · [Gerichtsakte zum verlässlichen Aktenauszug verdichten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aktenauszug-gerichtsverfahren/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/heizkosten/README.md)
+
 **8 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../aktenauszug-gerichtsverfahren/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

@@ -1,5 +1,9 @@
 # Bank-Rechtsabteilung
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Bankrechtlichen Vorgang bis zur belastbaren Bankantwort bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/bank-rechtsabteilung.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/bank-rechtsabteilung.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/bank-rechtsabteilung.md).
 
-Startsatz für Bank-Rechtsabteilung:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Bank-Rechtsabteilung**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Erstellen Sie eine bankinterne Entscheidungsvorlage zur reklamierten Onlineüberweisung.
 
 ## Downloads
 
@@ -150,7 +154,7 @@ Die Fachmodule decken den Alltag der Rechtsabteilung ab und vertiefen Zahlungsdi
 
 ## Enthaltene Skills
 
-Die vollständige Skill-Liste wird automatisch am Ende dieser README aktualisiert.
+Die [Skill-Liste](#alle-skills-im-überblick) führt zu den einzelnen Aufgaben und Downloads.
 
 ## Lizenz
 
@@ -195,7 +199,7 @@ English: Complete list of all 8 skills in this plugin. Both links in each row do
 | [`anlage-und-kapitalmarkt-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/anlage-und-kapitalmarkt-bearbeiten/SKILL.md) | Bank-Rechtsabteilung: Anlage und Kapitalmarkt: Kundenberatung, Anlagevermittlung, Produktinformation und kapitalmarktrechtliche Pflichten im Geschäft prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/anlage-und-kapitalmarkt-bearbeiten/SKILL.md) |
 | [`arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) | Bank-Rechtsabteilung: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) |
 | [`aufsicht-compliance-und-organisation-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/aufsicht-compliance-und-organisation-bearbeiten/SKILL.md) | Bank-Rechtsabteilung: Aufsicht Compliance und Organisation: Bankaufsicht, Geschäftsorganisation, Auslagerung und Präventionspflichten auf den konkreten Vorgang anwenden. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/aufsicht-compliance-und-organisation-bearbeiten/SKILL.md) |
-| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/juristischer-argumentationskern/SKILL.md) | Bankrechtlichen Vorgang bis zur belastbaren Bankantwort bearbeiten. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert begründete Kundenantwort, Prozessentwurf oder interne Entscheidungsvorlage mit Berechnun... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/juristischer-argumentationskern/SKILL.md) |
+| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/juristischer-argumentationskern/SKILL.md) | Bankrechtlichen Vorgang bis zur belastbaren Bankantwort bearbeiten. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert begründete Kundenantwort, Prozessentwurf oder interne Entscheidungsvorlage mit Berechnung und belegtem Zahlungs- beziehungsweise Beratungsgeschehen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/juristischer-argumentationskern/SKILL.md) |
 | [`kaltstart-triage`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/kaltstart-triage/SKILL.md) | Für Rechtsabteilung-Kommandocenter: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/kaltstart-triage/SKILL.md) |
 | [`konto-zahlungsverkehr-und-betrug-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/konto-zahlungsverkehr-und-betrug-bearbeiten/SKILL.md) | Bank-Rechtsabteilung: Konto Zahlungsverkehr und Betrug: Konto, Zahlungsauftrag, Authentifizierung, Autorisierung und Erstattung anhand der Belege prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/konto-zahlungsverkehr-und-betrug-bearbeiten/SKILL.md) |
 | [`kredit-und-sicherheiten-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/kredit-und-sicherheiten-bearbeiten/SKILL.md) | Bank-Rechtsabteilung: Kredit und Sicherheiten: Kreditvertrag, Auszahlung, Kündigung, Sicherheit und Verwertung getrennt bearbeiten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bank-rechtsabteilung/skills/kredit-und-sicherheiten-bearbeiten/SKILL.md) |

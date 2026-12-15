@@ -1,5 +1,7 @@
 # urheberrecht-de-eu
 
+**Hauptskill** · [Werkverwendung bis zur begründeten Rechteentscheidung bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=urheberrecht-de-eu/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../urheberrecht-de-eu/README.md#zugeordnete-testakten)
+
 **8 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../urheberrecht-de-eu/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

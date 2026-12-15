@@ -24,6 +24,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from skill_overview_text import description
+from skill_guide import with_guide
 
 BEGIN = "<!-- BEGIN SKILLS-OVERVIEW (auto-generated) -->"
 END = "<!-- END SKILLS-OVERVIEW (auto-generated) -->"
@@ -143,7 +144,7 @@ def updated_overview(original: str, overview: str) -> str:
 
 def update_readme(readme: Path, overview: str) -> bool:
     original = readme.read_text(encoding="utf-8")
-    new = updated_overview(original, overview)
+    new = with_guide(REPO, readme, updated_overview(original, overview))
     if new == original:
         return False
     readme.write_text(new, encoding="utf-8")

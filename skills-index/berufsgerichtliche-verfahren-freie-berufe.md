@@ -1,5 +1,7 @@
 # berufsgerichtliche-verfahren-freie-berufe
 
+**Hauptskill** · [Berufsrechtlichen Vorwurf bis zur Verteidigungsschrift bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=berufsgerichtliche-verfahren-freie-berufe/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/nebenraum/README.md)
+
 **9 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../berufsgerichtliche-verfahren-freie-berufe/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

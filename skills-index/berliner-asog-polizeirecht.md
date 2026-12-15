@@ -1,5 +1,7 @@
 # berliner-asog-polizeirecht
 
+**Hauptskill** · [Berliner Polizeimaßnahmen bis zum konkreten Rechtsschutz bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=berliner-asog-polizeirecht/skills/asog-mandat-zum-ergebnis/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../berliner-asog-polizeirecht/README.md#zugeordnete-testakten)
+
 **11 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../berliner-asog-polizeirecht/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

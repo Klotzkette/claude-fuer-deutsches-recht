@@ -1,5 +1,7 @@
 # richter-bverfg-verfassungsbeschwerden
 
+**Hauptskill** · [Verfassungsbeschwerde bis zum gerichtlichen Votum prüfen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-bverfg-verfassungsbeschwerden/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../gerichtsplugins/richter-bverfg-verfassungsbeschwerden/testakte/README.md)
+
 **14 Skills** · Stand `v445.36.10`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../gerichtsplugins/richter-bverfg-verfassungsbeschwerden/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

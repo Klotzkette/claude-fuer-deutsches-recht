@@ -1,5 +1,9 @@
 # Betriebliche Altersversorgung im Konzern
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Betriebliche Altersversorgung im Konzern rechtssicher gestalten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/bav-strategie-konzern.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/bav-strategie-konzern.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/bav-strategie-konzern.md).
 
-Startsatz für Betriebliche Altersversorgung im Konzern:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Betriebliche Altersversorgung im Konzern**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Vergleichen Sie Anpassungspflichten unserer drei Konzernversorgungssysteme.
 
 ## Downloads
 
@@ -165,7 +169,7 @@ English: Complete list of all 10 skills in this plugin. Both links in each row d
 | [`bestand-erfassen-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/bestand-erfassen-bearbeiten/SKILL.md) | Rekonstruiert Zusagen und Personengruppen, trennt Versprechen, Durchführung, Finanzierung und Bewertung und erstellt eine nachvollziehbare Leistungs- und Bestandsrechnung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/bestand-erfassen-bearbeiten/SKILL.md) |
 | [`einstieg-routing`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/einstieg-routing/SKILL.md) | Ordnet Konzernmandate zur betrieblichen Altersversorgung einem konkreten Arbeitsweg zu und liefert erste Befunde, entscheidende Rückfragen und das passende Arbeitsprodukt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/einstieg-routing/SKILL.md) |
 | [`haftung-und-deckung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/haftung-und-deckung-bearbeiten/SKILL.md) | Prüft Arbeitgeber-Einstandspflicht, Rentenanpassung, PSV, Rückdeckung und CTA getrennt und berechnet die konkrete Versorgungslücke mit den richtigen Übergangsregeln. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/haftung-und-deckung-bearbeiten/SKILL.md) |
-| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/juristischer-argumentationskern/SKILL.md) | Betriebliche Altersversorgung im Konzern rechtssicher gestalten. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert entscheidungsfähiges Versorgungskonzept oder Anspruchsschreiben mit berechneten Auswirkunge... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/juristischer-argumentationskern/SKILL.md) |
+| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/juristischer-argumentationskern/SKILL.md) | Betriebliche Altersversorgung im Konzern rechtssicher gestalten. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert entscheidungsfähiges Versorgungskonzept oder Anspruchsschreiben mit berechneten Auswirkungen und ausformulierter Änderungsklausel. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/juristischer-argumentationskern/SKILL.md) |
 | [`transaktion-und-konzern-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/transaktion-und-konzern-bearbeiten/SKILL.md) | Strukturiert Konzerntransaktionen mit richtiger Schuldnerzuordnung, Betriebsübergang, Umwandlung, Übertragung und Abfindung und prüft verbleibende Haftung im Buyout. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/transaktion-und-konzern-bearbeiten/SKILL.md) |
 | [`unterlagen-und-quellen-auswerten-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) | Verbindet bAV-Tatsachen mit Originalbelegen und überprüften Rechtsquellen, löst Versions- und Datenkonflikte und aktualisiert betroffene Berechnungen nachvollziehbar. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) |
 | [`workflow-kaltstart-und-routing`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/workflow-kaltstart-und-routing/SKILL.md) | Erschließt ungeordnete bAV-Datenräume und Originalunterlagen, erklärt den Fall verständlich und erstellt einen belegten Einstieg mit Versionskette und entscheidenden Datenlücken. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/workflow-kaltstart-und-routing/SKILL.md) |

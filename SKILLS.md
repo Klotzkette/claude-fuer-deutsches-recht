@@ -1,6 +1,6 @@
 # Skill-Gesamtübersicht
 
-Gesamtübersicht aller **3198 Skills** in **315 Plugins**. Wähle in der Tabelle ein Plugin, um seine Skills zu lesen oder herunterzuladen.
+Gesamtübersicht aller **3214 Skills** in **316 Plugins**. Wähle in der Tabelle ein Plugin, um seine Skills zu lesen oder herunterzuladen.
 
 Stand: `v500.0.0` (Basisversion des Marketplaces).
 
@@ -275,6 +275,7 @@ Wähle einen Anfangsbuchstaben. Unter **Skills ansehen** findest du die Arbeitsa
 
 | Plugin | Skills | Detailseite | Werkstatt (Markdown) | Schnellstart (Markdown) | Plugin-ZIP |
 | --- | ---: | --- | --- | --- | --- |
+| **landesverfassungsrecht** | 16 | [Skills ansehen](skills-index/landesverfassungsrecht.md) | [Werkstatt-MD herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=landesverfassungsrecht/landesverfassungsrecht-werkstatt.md) · [Werkstatt-TXT herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=landesverfassungsrecht/landesverfassungsrecht-werkstatt.txt) | [Schnellstart-MD herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=landesverfassungsrecht/landesverfassungsrecht-schnellstart.md) · [Schnellstart-TXT herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=landesverfassungsrecht/landesverfassungsrecht-schnellstart.txt) | [Plugin](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/landesverfassungsrecht-v1.0.0/landesverfassungsrecht.zip) |
 | **leasingrecht-praxis** | 11 | [Skills ansehen](skills-index/leasingrecht-praxis.md) | [Werkstatt-MD herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=leasingrecht-praxis/leasingrecht-praxis-werkstatt.md) | [Schnellstart-MD herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=leasingrecht-praxis/leasingrecht-praxis-schnellstart.md) | [Plugin](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v500.00.0/leasingrecht-praxis.zip) |
 | **legistik-werkstatt** | 14 | [Skills ansehen](skills-index/legistik-werkstatt.md) | [Werkstatt-MD herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=legistik-werkstatt/legistik-werkstatt-werkstatt.md) | [Schnellstart-MD herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=legistik-werkstatt/legistik-werkstatt-schnellstart.md) | [Plugin](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v500.00.0/legistik-werkstatt.zip) |
 | **liquiditaetsplanung** | 12 | [Skills ansehen](skills-index/liquiditaetsplanung.md) | [Werkstatt-MD herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=liquiditaetsplanung/liquiditaetsplanung-werkstatt.md) | [Schnellstart-MD herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=liquiditaetsplanung/liquiditaetsplanung-schnellstart.md) | [Plugin](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v500.00.0/liquiditaetsplanung.zip) |

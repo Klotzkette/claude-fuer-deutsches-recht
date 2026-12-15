@@ -1,5 +1,7 @@
 # berliner-hochschulrecht-professoren
 
+**Hauptskill** · [Berliner Professurmandat bis zur umsetzbaren Eingabe bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=berliner-hochschulrecht-professoren/skills/professur-mandat-zum-ergebnis-fuehren/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../berliner-hochschulrecht-professoren/README.md#zugeordnete-testakten)
+
 **11 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../berliner-hochschulrecht-professoren/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

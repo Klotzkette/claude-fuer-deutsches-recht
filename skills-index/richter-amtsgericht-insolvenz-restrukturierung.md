@@ -1,5 +1,7 @@
 # richter-amtsgericht-insolvenz-restrukturierung
 
+**Hauptskill** · [Insolvenz- und Restrukturierungssache entscheidungsreif bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-amtsgericht-insolvenz-restrukturierung/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../gerichtsplugins/richter-amtsgericht-insolvenz-restrukturierung/testakte/README.md)
+
 **13 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../gerichtsplugins/richter-amtsgericht-insolvenz-restrukturierung/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

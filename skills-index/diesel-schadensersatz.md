@@ -1,5 +1,7 @@
 # diesel-schadensersatz
 
+**Hauptskill** · [Dieselfall vom Fahrzeugbeleg zur begründeten Forderung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=diesel-schadensersatz/skills/01-kaltstart-aktenaufnahme/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../diesel-schadensersatz/README.md#zugeordnete-testakten)
+
 **8 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../diesel-schadensersatz/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

@@ -1,5 +1,7 @@
 # antidiskriminierung-agg
 
+**Hauptskill** · [Diskriminierungsfall bis zum Anspruchsschreiben bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=antidiskriminierung-agg/skills/agg-fall-zum-schreiben-fuehren/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../antidiskriminierung-agg/README.md#zugeordnete-testakten)
+
 **10 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../antidiskriminierung-agg/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

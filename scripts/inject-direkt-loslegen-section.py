@@ -369,12 +369,62 @@ HANDCURATED_FIRST_PRODUCTS = {
 }
 
 
+# Beispielaufträge aus den Auswahlprofilen zeigen nur den Auftrag, nie die Lösung.
+# Bei ähnlichen Nachbargebieten die konkrete Rolle bzw. das Ergebnis benennen.
+EXAMPLE_REQUESTS = {
+    "bauvergabe-bieter": "Vergleiche die Eignungskriterien mit unseren Referenzen und entwirf die noch nötige Bieterfrage.",
+    "bauvergabe-rechtsschutz": "Prüfe, wie wir den angekündigten Zuschlag an die Konkurrenz angreifen können. Welche Frist läuft zuerst?",
+    "bauvergabe-unterlagen": "Gleiche das Leistungsverzeichnis mit den Planständen ab und entwirf die fehlenden Positionen.",
+    "bauvergabe-verfahren": "Berechne aus dem Versanddatum und der Verfahrensart den frühesten vertretbaren Abgabetermin. Begründe die Annahmen im Vergabevermerk.",
+    "diesel-schadensersatz": "Prüfe Motorsteuerung, Rückruf und Verjährung bei meinem EA288. Welcher nächste Schritt ist wirtschaftlich sinnvoll?",
+    "fachanwalt-gewerblicher-rechtsschutz": "Prüfen Sie die Abrechnung zur Nutzung unseres Möbeldesigns und berücksichtigen Sie dabei Retouren und Gemeinkosten. Entwerfen Sie eine Zahlungsaufforderung, soweit die Zahlen sie tragen.",
+    "insiderrecht-compliance": "Prüfe, welche Pflichten die Marktmissbrauchsverordnung bei diesem vertraulichen Zwischenschritt des Unternehmenskaufs auslöst.",
+    "ki-verordnung-konformitaet": "Prüfe anhand der technischen Unterlagen, welches Konformitätsbewertungsverfahren für unser System in Betracht kommt. Wo fehlen Nachweise?",
+    "ki-verordnung-register-meldungen": "Welche Registereinträge benötigen wir vor dem Einsatz unseres Systems? Bereite die Angaben anhand der Produktunterlagen vor.",
+    "landesverfassungsrecht": "Prüfe, welches Organ über den Wahleinspruch entscheiden darf und wie sich der dokumentierte Fehler auf die Sitzverteilung auswirken könnte.",
+}
+
+
+def example_request(plugin_name: str) -> str:
+    if plugin_name in EXAMPLE_REQUESTS:
+        return EXAMPLE_REQUESTS[plugin_name]
+    path = REPO / "quality/evals" / f"{plugin_name}.json"
+    if not path.is_file():
+        return ""
+    examples = json.loads(path.read_text(encoding="utf-8")).get("selection", {}).get("positive", [])
+    if not examples:
+        return ""
+    request = " ".join(examples[0].split())
+    request = re.sub(r"; (\w)", lambda m: ". " + m[1].upper(), request)
+    if not re.fullmatch(r"[^<>\[\]`|]{12,260}[.?!]", request):
+        return ""
+    return request
+
+
+def task_start(plugin_name: str, directory: Path) -> str:
+    title = readme_title(directory, plugin_name)
+    example = example_request(plugin_name)
+    detail = relative_link(directory, REPO / "skills-index" / f"{plugin_name}.md")
+    opening = f"""## In 30 Sekunden starten
+
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill]({detail}).
+
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
+
+**Arbeitsauftrag für {title}**
+
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf."""
+    if example:
+        opening += f"\n\n**Beispiel für ein konkretes Ziel**\n\n> {example}"
+    return opening
+
+
 def first_product(directory: Path, plugin_name: str) -> str:
     if plugin_name in HANDCURATED_FIRST_PRODUCTS:
         return HANDCURATED_FIRST_PRODUCTS[plugin_name]
     path = directory / f"{plugin_name}-schnellstart.md"
     if not path.is_file():
-        return "einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument"
+        return ""
     text = path.read_text(encoding="utf-8", errors="ignore")
     patterns = (
         r"^\d+\. Erstes Arbeitsprodukt liefern:\s*(.+?)\.?$",
@@ -387,7 +437,7 @@ def first_product(directory: Path, plugin_name: str) -> str:
         if match:
             product = re.sub(r"\s+liefern;.*$", "", match.group(1), flags=re.IGNORECASE)
             return compact_prompt_fragment(product)
-    return "einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument"
+    return ""
 
 
 def quickstart_section(plugin_name: str, directory: Path) -> str:
@@ -510,6 +560,8 @@ Bei installiertem Plugin den Skill aus der [Skill-Liste]({detail}) mit dem konkr
 Ohne Installation den vollständigen Werkstatt-Prompt unten als MD oder TXT herunterladen und mit den benötigten Unterlagen bereitstellen. Beide Dateien enthalten denselben Arbeitsablauf; eine davon genügt. Die Bedienung und Fortsetzung richten sich nach diesem Werkstatt-Prompt."""
     title = readme_title(directory, plugin_name)
     product = first_product(directory, plugin_name)
+    if not product or plugin_name in {"ki-verordnung-verbotene-praktiken", "richter-amtsgericht-zivil"}:
+        return task_start(plugin_name, directory)
     detail = relative_link(directory, REPO / "skills-index" / f"{plugin_name}.md")
     start_rule = (
         "Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen "
@@ -633,6 +685,24 @@ def markdown_text(value: str) -> str:
     return text
 
 
+# Bei allgemeinen Werbeformeln im Manifest zeigen die Leser- und Katalogseiten
+# stattdessen den tatsächlichen Arbeitsauftrag und die benötigten Unterlagen.
+INTRODUCTIONS = {
+    "agb-recht-pruefer": "Prüfen Sie vorformulierte Vertragsbedingungen für Privat- oder Geschäftskunden. Legen Sie Vertrag, AGB und die Mitteilung zur Einbeziehung vor. Das Plugin ordnet die Klauseln nach den Paragrafen 305 bis 310 BGB ein und entwirft bei Bedarf Alternativen.",
+    "apothekenrecht": "Apotheken und Kanzleien können Betriebserlaubnis, Rezeptabgabe, Versand und Abrechnung prüfen. Legen Sie die betroffene Verordnung, den Arbeitsablauf oder das Schreiben der Aufsicht vor, um eine begründete Antwort oder Verfahrensanweisung zu entwerfen.",
+    "bundeswehrrecht-wehrrecht": "Für Anliegen von Soldatinnen, Soldaten und Reservisten wertet das Plugin Entscheidungen und Zustellbelege aus. Es hilft bei Wehrbeschwerden, Disziplinarverfahren und Fragen der Versorgung sowie bei Bescheiden zur Wehrpflicht.",
+    "deutsche-rechtsgeschichte": "Ordnen Sie Rechtsquellen nach Entstehungszeit, Geltungsgebiet und Überlieferung ein. Das Plugin unterstützt die Quellenkritik und den Vergleich von Rechtsordnungen bis zur Bundesrepublik und zur DDR. Geben Sie die historische Fragestellung und den Textauszug mit.",
+    "ecommerce-recht": "Shopbetreiber, Plattformen und Kanzleien prüfen damit den Weg vom Angebot bis zur Vertragsbestätigung. Geben Sie Produktseite, Bestellansicht und zugehörige Texte hinzu. Das Plugin ordnet die Pflichten zu und schlägt konkrete Änderungen vor.",
+    "factoring-recht": "Prüfen Sie Forderungskauf, Abtretung und Zahlungsweg anhand von Vertrag, Rechnung und Buchungsbelegen. Das Plugin hilft beim Entwurf von Vertragsklauseln oder Schreiben an Zahlungspflichtige und ordnet Fragen der Aufsicht oder Insolvenz ein.",
+    "festlandchina-wirtschaftsverkehr": "Unternehmen und Kanzleien können Geschäfte mit Partnern in Festlandchina vorbereiten. Vertrag, Lieferkette und Zahlungsweg bilden die Grundlage für die Prüfung von Beschaffung, Einfuhr, Ausfuhr, Investitionen, Schutzrechten und Datenverkehr.",
+    "goae-gebuehrenordnung-aerzte": "Praxen, Patienten und ihre Vertretungen können private Arztrechnungen nach der GOÄ erstellen oder prüfen. Mit Rechnung und Behandlungsnachweis lässt sich jede Position den dokumentierten Leistungen zuordnen und eine Nachfrage oder Begründung formulieren.",
+    "internationales-handelsrecht-lex-mercatoria": "Ordnen Sie grenzüberschreitende Warenlieferungen anhand von Vertrag, Bestellung, Lieferbedingungen und Zahlungsbelegen ein. Das Plugin behandelt UN-Kaufrecht, Incoterms, Handelsbräuche, UNIDROIT-Grundsätze, Finanzierung und Schiedsverfahren.",
+    "kanzlei-management": "Die Kanzleileitung kann Personalbedarf, Auslastung, offene Leistungen, Honorare und Liquidität gemeinsam betrachten. Geben Sie Zeitraum, verfügbare Zahlen und die anstehende Entscheidung an. Das Ergebnis dient als Grundlage für eine Besprechung im Partnerkreis.",
+    "krankenhausrecht": "Kliniken und Kanzleien prüfen hier Planung, Finanzierung, Vergütung und Qualitätssicherung. Bescheide, Abrechnungen und Prüfberichte bilden die Grundlage für einen Entscheidungsvermerk, eine Stellungnahme oder einen Schriftsatz.",
+    "roemisches-recht": "Für Studium und Forschung erschließen Sie römische Rechtsquellen vom Zwölftafelgesetz bis zur Rezeption. Legen Sie Textstelle und Fragestellung vor. Das Plugin hilft bei der Auslegung und ordnet Institute, Klagen und Rechtsfolgen nach Epoche ein.",
+}
+
+
 def description_with_current_count(description: str, directory: Path) -> str:
     """Zahlen in der Anzeige aus dem Quellbestand statt aus alter Prosa beziehen."""
     if not (directory / "skills").is_dir():
@@ -693,7 +763,7 @@ Starten Sie die lokale App nach der Anleitung in dieser README. Die Installation
         f"| [Testakten-Übersicht / Test-file index]({relative_link(directory, TESTAKTEN_DIR / 'README.md')}) |"
     )
     description = markdown_text(description_with_current_count(
-        plugin.get("description") or readme_title(directory, plugin_name), directory
+        INTRODUCTIONS.get(plugin_name) or plugin.get("description") or readme_title(directory, plugin_name), directory
     ))
     assets = relative_link(directory, REPO / "ASSET_INDEX.md")
     skill_detail = relative_link(directory, REPO / "skills-index" / f"{plugin_name}.md")
@@ -882,6 +952,9 @@ def inject(plugin: dict, akten_slugs: list[str], marketplace_count: int) -> str:
         return "UNCHANGED"
     stripped = strip_old_blocks(text)
     pos = insert_position(stripped)
+    from skill_guide import BEGIN as GUIDE_START, END as GUIDE_END
+    if stripped[pos:].startswith(GUIDE_START):
+        pos = stripped.index(GUIDE_END, pos) + len(GUIDE_END)
     new_text = (
         stripped[:pos].rstrip()
         + "\n\n"

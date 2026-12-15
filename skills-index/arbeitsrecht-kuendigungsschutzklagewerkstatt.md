@@ -1,5 +1,7 @@
 # arbeitsrecht-kuendigungsschutzklagewerkstatt
 
+**Hauptskill** · [Kündigungsschutzmandat bis zur Klage und Vergleichslinie führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitsrecht-kuendigungsschutzklagewerkstatt/skills/kuendigungsschutzmandat-steuern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../arbeitsrecht-kuendigungsschutzklagewerkstatt/testakte/README.md)
+
 **11 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../arbeitsrecht-kuendigungsschutzklagewerkstatt/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

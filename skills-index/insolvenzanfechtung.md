@@ -1,5 +1,7 @@
 # insolvenzanfechtung
 
+**Hauptskill** · [Insolvenzanfechtung handlungs- und beweisbezogen ausarbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzanfechtung/skills/anfechtung-steuern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../insolvenzanfechtung/README.md#zugeordnete-testakten)
+
 **11 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../insolvenzanfechtung/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

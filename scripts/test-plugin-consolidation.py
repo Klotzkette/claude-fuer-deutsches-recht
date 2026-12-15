@@ -50,6 +50,29 @@ class PreservationTests(unittest.TestCase):
     def test_intact_sources_and_archived_entry_pass(self):
         self.assertEqual(self.check(), [])
 
+    def test_nachtrag_sichert_vollstaendige_akten_und_verwirft_abweichungen(self):
+        root = V["ROOT"]
+        nachtrag = V["fallnachtrag"](root)
+        akten = set(nachtrag["dateien"]) | set(nachtrag["eingangszeilen"])
+        self.assertEqual(len(akten), 11)
+        bestand = json.loads((root / V["INVENTORY"]).read_bytes())
+        blobs = {x["path"]: x["git_blob"] for x in bestand["protected_files"]}
+        for name in sorted(akten):
+            with self.subTest(name=name):
+                expected = blobs[name]
+                self.assertTrue(V["same_stored_blob"](root / name, expected, root, name, None))
+                geaendert = self.write(name, (root / name).read_bytes() + b"X")
+                self.assertFalse(V["same_stored_blob"](geaendert, expected, root, name, None))
+
+    def test_beschaedigtes_nachtragsarchiv_faellt_auf(self):
+        root = V["ROOT"]
+        pfad = "quality/plugin-consolidation/2026-12-15/"
+        self.write(pfad + "bestand.json", (root / pfad / "bestand.json").read_bytes())
+        self.write(pfad + "urkunden.xz", b"defekt")
+        name = next(iter(V["fallnachtrag"](root)["dateien"]))
+        with self.assertRaisesRegex(ValueError, "Erhaltungsnachweis beschädigt"):
+            V["vor_aktenausgabe"](self.root, name, (root / name).read_bytes())
+
     def test_missing_or_altered_case_fails(self):
         p = self.root / "testakten/fall/beleg.pdf"
         p.unlink()

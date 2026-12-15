@@ -1,5 +1,7 @@
 # ki-richtlinie-kanzleien
 
+**Hauptskill** · [Kanzleiregeln für KI aus dem tatsächlichen Einsatz entwickeln (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-richtlinie-kanzleien/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../ki-richtlinie-kanzleien/README.md#zugeordnete-testakten)
+
 **9 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../ki-richtlinie-kanzleien/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

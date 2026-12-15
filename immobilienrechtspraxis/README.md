@@ -1,5 +1,9 @@
 # Immobilienrechtspraxis
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Immobiliengeschäft vom Datenraum zur konkreten Vertrags- oder Anspruchsfassung prüfen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/immobilienrechtspraxis.md#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/hofzufahrt/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/immobilienrechtspraxis.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/immobilienrechtspraxis.md).
 
-Startsatz für Immobilienrechtspraxis:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Immobilienrechtspraxis**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Erstelle eine Vollzugsmatrix für unseren Grundstückskauf.
 
 ## Downloads
 
@@ -139,7 +143,7 @@ English: Complete list of all 9 skills in this plugin. Both links in each row do
 | [`arbeitsprodukt-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/arbeitsprodukt-bearbeiten/SKILL.md) | Immobilienrechtspraxis: Arbeitsprodukt: Vertragsklausel, Vollzugsliste, Grundbuchanalyse, Zwischenverfügungsantwort, Rangmatrix oder Mandantenbrief erstellen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/arbeitsprodukt-bearbeiten/SKILL.md) |
 | [`einstieg-routing`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/einstieg-routing/SKILL.md) | Für Einstieg und Routing: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: Immobilienrechtspraxis. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/einstieg-routing/SKILL.md) |
 | [`grundbuch-und-rang-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/grundbuch-und-rang-bearbeiten/SKILL.md) | Immobilienrechtspraxis: Grundbuch und Rang: Abteilungen I bis III, Vormerkungen, Dienstbarkeiten, Grundpfandrechte, Rangvorbehalte und Löschungsunterlagen prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/grundbuch-und-rang-bearbeiten/SKILL.md) |
-| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/juristischer-argumentationskern/SKILL.md) | Immobiliengeschäft vom Datenraum zur konkreten Vertrags- oder Anspruchsfassung prüfen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbe... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/juristischer-argumentationskern/SKILL.md) |
+| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/juristischer-argumentationskern/SKILL.md) | Immobiliengeschäft vom Datenraum zur konkreten Vertrags- oder Anspruchsfassung prüfen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/juristischer-argumentationskern/SKILL.md) |
 | [`objekt-und-beteiligte-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/objekt-und-beteiligte-bearbeiten/SKILL.md) | Immobilienrechtspraxis: Objekt und Beteiligte: Grundbuchbezirk, Blatt, Flurstück, Eigentümer, Erwerber, Vertretung, Vollmacht und wirtschaftliches Ziel erfassen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/objekt-und-beteiligte-bearbeiten/SKILL.md) |
 | [`rechtsgeschaeft-und-form-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/rechtsgeschaeft-und-form-bearbeiten/SKILL.md) | Immobilienrechtspraxis: Rechtsgeschäft und Form: Kauf, Übertragung, Belastung, Teilung, Erbbaurecht, Bewilligung, Beurkundung und Genehmigung trennen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/rechtsgeschaeft-und-form-bearbeiten/SKILL.md) |
 | [`unterlagen-und-quellen-auswerten-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) | Immobilienrechtspraxis: Unterlagen und Quellen auswerten: Akte, Belege, Chronologie, Recherche und entscheidende Lücken für den konkreten Fachauftrag nachvollziehbar erschließen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=immobilienrechtspraxis/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) |

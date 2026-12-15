@@ -1,5 +1,9 @@
 # Umwandlungssteuerrecht
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Umwandlung steuerlich begleiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=umwandlungssteuerrecht/skills/umwandlung-steuerlich-begleiten/SKILL.md) · [Einzelaufgabe wählen](../skills-index/umwandlungssteuerrecht.md#skills-in-diesem-plugin) · [Testakten](testakten/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

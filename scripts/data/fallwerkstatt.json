@@ -1,0 +1,1409 @@
+{
+  "hofzufahrt": {
+    "titel": "Das Tor zur alten Färberei",
+    "auftrag": "Die Käuferin will vor dem Notartermin wissen, welche Auskünfte sie für die seitliche Zufahrt benötigt.",
+    "eingang": {
+      "zeit": "2026-11-17 08:15",
+      "absender": "Klara Osenberg",
+      "titel": "Fläche hinter dem Tor am Weberskamp",
+      "text": [
+        "Guten Morgen, der Makler hat mir in Münster die kleine Färberei am Weberskamp 9 gezeigt. Mein Lastenrad passte knapp durch das Tor. Die Werkstatt soll künftig über den Hof beliefert werden. Im Exposé steht „mit eigener Zufahrt“. Auf der Skizze des Verkäufers geht der Strich aber mitten durch unseren Torbogen.",
+        "Der Bauzeichner möchte das linke Gewände am Montag abnehmen lassen. Können Sie mir vor dem Termin am 25. November sagen, welche Unterlagen ich noch brauche und wem ich zuerst schreiben soll? Ich habe bislang nur die Besichtigungsliste. Bitte vorerst keine Anfragen nach außen. Viele Grüße, Klara"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-14 16:40",
+      "absender": "Westsaum Immobilien · Objekt 26-39",
+      "titel": "Besichtigungsbogen für das Gewerbehaus",
+      "text": [
+        "Eigentümerseite laut Auftrag: Färbehof Besitz KG. Gezeigt wurde die ehemalige Musterhalle mit Seitenhof. Sämtliche Schlüssel trug der Hausmeister bei sich. Das Hoftor ließ sich nur von innen öffnen. Zwei Lieferwagen der Nachbarbäckerei standen auf dem Pflasterstreifen.",
+        "Handschriftlicher Zusatz der Kaufinteressentin: Flur 12, 118 oder 118/2? Verkäufer will nachsehen. Die sichtbare Naht liegt ca. 70 cm rechts vom linken Pfeiler. Der Hausmeister erinnert sich an eine gemeinsame Torreparatur im Jahr 2019.",
+        "Der Verkäufer bietet die Werkstatt einschließlich eigener Zufahrt an. Das Blatt dokumentiert die Besichtigung. Katasterauszug und Denkmalliste lagen dabei nicht aus."
+      ]
+    },
+    "liste": [
+      [
+        "Unterlage",
+        "Gemarkung",
+        "Flur",
+        "Nr.",
+        "Herkunft"
+      ],
+      [
+        "Bietermappe",
+        "Münster",
+        "12",
+        "118",
+        "Deckblatt"
+      ],
+      [
+        "Rückskizze",
+        "Münster",
+        "12",
+        "118/2",
+        "Bleistift"
+      ],
+      [
+        "Hofstreifen",
+        "Münster",
+        "12",
+        "119",
+        "Aufkleber"
+      ],
+      [
+        "Tor",
+        "unbekannt",
+        "offen",
+        "offen",
+        "Aufmaß"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-19 10:34",
+      "absender": "Klara Osenberg",
+      "titel": "Die alte Rechnung ist in der Mappe",
+      "text": [
+        "Der Hausmeister hat mir erlaubt, den Arbeitszettel vom Tor zu kopieren. Die Bäckerei hat damals wohl mitbezahlt. In der Kalendernotiz steht inzwischen „Mauerwerk öffnen 23.11., 7 Uhr“. Eine Bevollmächtigung habe ich nicht unterschrieben.",
+        "Der Makler spricht jetzt von einem Wegerecht. Er hat mir weder Urkunde noch Grundbuchblatt gezeigt. Lieben Gruß, Klara"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-18 07:30",
+      "absender": "Objektbetreuung Färbehof · Archiv",
+      "titel": "Abschrift des Arbeitszettels 19/071",
+      "text": [
+        "Auftragsdatum 4. Juni 2019. Beschläge links neu ausgerichtet. Den unteren Stein mit Kalkmörtel wieder eingesetzt. Bitte keine weitere Bohrung in die Sandsteinblende. Die Fassade war bei der Begehung mit der Unteren Denkmalbehörde auf der Fotoliste.",
+        "Rechnung nach telefonischer Weisung hälftig an die Besitzgesellschaft und Backstube Dorn. Die Maßzeichnung bleibt bei der Bauleitung. Ein Lageplan lag dem Arbeitszettel nicht bei."
+      ]
+    },
+    "rueckfrage": "Welche Angaben zur Parzelle und zum Tor lassen sich aus einem Arbeitszettel herleiten? Welche Änderung am Bauablauf duldet gegebenenfalls keinen Aufschub?",
+    "wege": {
+      "grundstuecksrecherche": "Erfasse die Lagedaten manuell als ungeprüft. Bereite die Auskunftsentwürfe vor und zeige, wo ein Nachweis des Interesses fehlt. Übernimm keine Echtdaten aus einer Kartensuche.",
+      "denkmalschutzrecht": "Prüfe für Münster getrennt Objektstatus, Umfang des Schutzes und die geplante Öffnung des Gewändes. Entwirf eine kurze Anfrage vor Beginn der Arbeiten.",
+      "immobilienrechtspraxis": "Formuliere für die Käuferin eine Beschaffungsliste zum Notartermin und eine Klausel zum Lieferweg mit ausdrücklich gekennzeichneten offenen Punkten.",
+      "grundbuchamt-praxis": "Trenne Katasterzuordnung, Einsichtsinteresse und dingliche Sicherung. Entwirf ein auf belegbare Angaben beschränktes Ersuchen."
+    },
+    "blatt": "Flächenverzeichnis",
+    "domain": "zerndorf",
+    "empfaenger": "Kanzlei Eschenblatt"
+  },
+  "nachweise": {
+    "titel": "Der zweite Umschlag",
+    "auftrag": "Samira Elven hat am Empfang zwei Umschläge abgegeben. Die Leistungsstelle fordert weitere Nachweise für ihre Wohnung.",
+    "eingang": {
+      "zeit": "2026-11-10 17:26",
+      "absender": "Samira Elven",
+      "titel": "Muss ich am Freitag dort sein?",
+      "text": [
+        "Guten Tag, ich habe den Brief am Montag bei mir gefunden. Ich bekomme Bürgergeld und mache seit August drei Abende pro Woche die Kasse im Kino. Am 2. November habe ich die Lohnzettel und die neue Abrechnung fürs Heizen am Empfang in zwei Umschlägen abgegeben. Einen Stempel gab es nur auf der Kopie von meinem Zettel.",
+        "Ich kann am Freitag nicht vor 15 Uhr weg. Muss ich persönlich hingehen? Was genau soll ich noch einmal schicken? Deutsch ist meine zweite Sprache. Ich komme gut mit kurzen Sätzen zurecht. Danke, Samira Elven"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-06 12:20",
+      "absender": "Leistungsstelle Nordkai · Team 4",
+      "titel": "Ihre Unterlagen zur Unterkunft · Vorgang NK 459",
+      "text": [
+        "Sehr geehrte Frau Elven, für die weitere Bearbeitung Ihres Antrags vom 26. Oktober benötigen wir bis zum 13. November 2026 die vollständige Heizkostenabrechnung für 2025 einschließlich der Verteilerschlüssel sowie einen Nachweis, wann das Guthaben Ihrem Konto gutgeschrieben wurde.",
+        "Bitte reichen Sie Kopien per Post, über Ihr persönliches Postfach oder am Empfang ein. Sollten Ihnen einzelne Unterlagen fehlen, teilen Sie uns bitte bis zum genannten Tag mit, um welche es geht und wann Sie mit der Vorlage rechnen.",
+        "Die Entgeltabrechnung für September ist erfasst. Falls Sie das Guthaben mit der Miete verrechnet haben, bitten wir statt eines Kontoauszugs um eine Bestätigung der Hausverwaltung. Mit freundlichen Grüßen, M. König"
+      ]
+    },
+    "liste": [
+      [
+        "Tag",
+        "Vorgang",
+        "Betrag EUR",
+        "Notiz"
+      ],
+      [
+        "01.09.",
+        "Miete",
+        "645,00",
+        "Dauerauftrag"
+      ],
+      [
+        "01.10.",
+        "Miete",
+        "645,00",
+        "Dauerauftrag"
+      ],
+      [
+        "30.10.",
+        "Hauspost",
+        "84,50",
+        "Guthaben laut Brief"
+      ],
+      [
+        "02.11.",
+        "Miete",
+        "560,50",
+        "Onlineauftrag"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-11 09:11",
+      "absender": "Samira Elven",
+      "titel": "Die Verwaltung hat geantwortet",
+      "text": [
+        "Den Kontoauszug kann ich erst am Automaten holen. Die Verwaltung hat mir aber gerade diesen Brief eingeworfen. Der dritte Bogen mit den Zahlen vom Heizdienst ist nicht dabei.",
+        "Auf der Rückseite meiner Empfangskopie steht mit Bleistift „Lohn 09“. Mehr kann ich darauf nicht lesen. Samira"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-10 15:53",
+      "absender": "Hofinsel Hausverwaltung · Buchhaltung",
+      "titel": "Mietkonto H-118 · November",
+      "text": [
+        "Sehr geehrte Frau Elven, Ihrem Mietkonto haben wir am 2. November den Eingang von 560,50 Euro zugeordnet. Die Differenz zur Monatsmiete haben wir am 4. November mit dem Guthaben aus der Heizkostenabrechnung 2025 verrechnet. Eine Auszahlung auf Ihr Girokonto haben wir nicht angewiesen.",
+        "Ein Duplikat der Anlage mit den Verteilerschlüsseln haben wir beim Ablesedienst angefordert. Er nennt uns den 18. November als voraussichtlichen Postausgang. Mit freundlichen Grüßen, G. Janse"
+      ]
+    },
+    "rueckfrage": "Welcher Satz der ersten Antwort muss sich ändern? Fasse die Unterlagen zusammen, die bis zum genannten Tag noch fehlen.",
+    "wege": {
+      "sozialrecht-fuer-laien": "Erkläre mir, was ich vor Freitag erledigen kann. Schreibe mir eine kurze Nachricht für das Postfach und trenne, was ich belegen kann und was mir fehlt.",
+      "buerokratieversteher-entbuerokratisierer": "Ordne Empfänger, Datum, Handlung, mögliche Übermittlungswege und Alternativen in eine verständliche Liste für den Kühlschrank.",
+      "jura-in-einfacher-sprache": "Übertrage das Schreiben in einfache Sprache. Erhalte die Bedingungen für beide Formen des Nachweises und prüfe sie am Ausgangstext.",
+      "juristische-sprache-deutsch-als-zweitsprache": "Erkläre „statt“, „bis zum“ und „sollten“ im Satz. Formuliere zwei höfliche Rückfragen in alltagstauglichem Deutsch.",
+      "einfache-leichte-sprache-jura": "Schreibe einen zweiten Brief mit einer Aussage pro Satz. Prüfe, ob beide Wege und der Zeitpunkt unverändert geblieben sind.",
+      "selbstvertreter-sozialgericht": "Ordne den Stand vor einem möglichen Prozess ein. Welche Nachweise würden bei einem Streit über den Eingang gebraucht?"
+    },
+    "blatt": "Kontobewegungen",
+    "domain": "stadtpost",
+    "empfaenger": "Sozialberatung Süd"
+  },
+  "schichtzulage": {
+    "titel": "Nachtschicht im Pilotbetrieb",
+    "auftrag": "Beim Berliner Start-up Dreitakt stehen Personalabrechnung und die Monatsmeldung für zwei Betriebsstätten an.",
+    "eingang": {
+      "zeit": "2026-11-17 09:32",
+      "absender": "Elisa Lüth · Dreitakt Berlin GmbH",
+      "titel": "Zwei Exporte, dreimal R17",
+      "text": [
+        "Hallo, für den Monatsabschluss hängt alles an den beiden Schichten vor der Monatsinventur. R17 hat am 28. Oktober im Lager begonnen, war um Mitternacht wohl im Prüfraum und wird in beiden Systemen geführt. Die Lohnstelle schließt morgen um 13 Uhr. Bis Freitag muss außerdem die Meldung für Werk Ost raus.",
+        "Könnt ihr mir bitte für beide Empfänger getrennt zeigen, was ich freigeben kann? Im Gesamtunternehmen sind wir 103. Die Liste enthält nur die strittigen Buchungen. Namen dürfen nicht an die Betriebsstatistik gehen. Elisa"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-16 13:15",
+      "absender": "Dreitakt Berlin · Controlling",
+      "titel": "Monatsmeldung Oktober · Arbeitszeit Werk Ost",
+      "text": [
+        "Die Anforderung des Statistikportals für Betriebsstätte 02 liegt in unserem Postfach. Interne Wiedervorlage 20. November. Erbeten sind die geleisteten Stunden im Berichtsmonat. Die Unterlage mit den Erläuterungen zur Zuordnung bei Standortwechsel liegt zurzeit beim Werkleiter.",
+        "Stand der freigegebenen Summe ohne die vier offenen Zeilen: 5.842,50 Stunden. Das Lager führt Personal auf Kostenstelle 01. Der Prüfraum ist der Betriebsstätte 02 zugeordnet. Die getrennte Entgeltdatei verwendet als Zeiteinheit Minuten.",
+        "Laut Zusatz zum Arbeitsvertrag R17 fällt für tatsächlich geleistete Arbeit zwischen 22 und 6 Uhr ein Zuschlag von 4 Euro pro Stunde an. Pausen werden im System gesondert ausgestempelt."
+      ]
+    },
+    "liste": [
+      [
+        "ID",
+        "Ort",
+        "Beginn",
+        "Ende",
+        "Quelle"
+      ],
+      [
+        "R17",
+        "01",
+        "28.10. 21:00",
+        "29.10. 00:15",
+        "Tor"
+      ],
+      [
+        "R17",
+        "02",
+        "28.10. 23:45",
+        "29.10. 03:00",
+        "Schichtplan"
+      ],
+      [
+        "R17",
+        "02",
+        "29.10. 00:15",
+        "29.10. 03:00",
+        "Scanner"
+      ],
+      [
+        "R18",
+        "02",
+        "29.10. 01:00",
+        "29.10. 03:00",
+        "Scanner"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-18 08:06",
+      "absender": "Noah Geis · Werk Ost",
+      "titel": "Korrektur vom Hallenmeister",
+      "text": [
+        "Elisa, bitte den Plan aus dem Vorlauf nicht noch einmal hochladen. Der Scanner erfasst nur, wann jemand am Prüfstand angemeldet ist. Zum Essen lässt sich dort niemand abmelden.",
+        "Anbei der Auszug aus dem Wachbuch. R18 hatte von 1 bis 3 Uhr die Einweisung. Eine andere Schicht war an dem Tag nicht vorgesehen. Noah"
+      ],
+      "domain": "dreitakt"
+    },
+    "anlage": {
+      "zeit": "2026-11-18 07:23",
+      "absender": "Dreitakt Berlin · Schichtbüro",
+      "titel": "Abschrift Wachbuch 28./29. Oktober",
+      "text": [
+        "R17 kam um 21 Uhr an Tor 1. Um 23.45 Uhr wurde die Übergabe verschoben, weil die Kisten noch auf dem Hof standen. Schlüsselwechsel am Durchgang zu Werk Ost um 00.15 Uhr.",
+        "Pause im Aufenthaltsraum Werk Ost von 01.15 bis 01.35 Uhr. R18 blieb an der Station. Beide gingen um 03.00 Uhr. Eintrag von Schichtleitung Berg um 03.10 Uhr, gegengezeichnet bei Übergabe."
+      ]
+    },
+    "rueckfrage": "Welche Zeitintervalle überlagern sich? Lege offen, wie sich die Pause und die ungeklärte Zuordnung jeweils auf Lohn und Meldung auswirken.",
+    "wege": {
+      "startup-hr-personalabteilung-berlin": "Erstelle eine datensparsame Übergabe an die Lohnstelle mit Zuschlag, Zeitquellen und Freigabevorbehalt. Rechne in Minuten nach.",
+      "berichtspflichten-erlediger": "Trenne Portalvorgabe, interne Wiedervorlage und fehlende Definitionen. Bereite den Summenabgleich ohne Personenkennzeichen vor.",
+      "arbeitsrecht": "Prüfe Arbeitszeit und Pausendokumentation und formuliere die noch erforderlichen Rückfragen an beide Schichtleitungen.",
+      "fachanwalt-arbeitsrecht": "Entwirf eine beleggestützte Antwort für R17 zum Umfang einer möglichen Nachzahlung und zu den verbleibenden Fragen."
+    },
+    "blatt": "Buchungsjournal Oktober",
+    "domain": "dreitakt",
+    "empfaenger": "Personalservice"
+  },
+  "praxisrechnung": {
+    "titel": "Eine Rechnung nach dem Kontrolltermin",
+    "auftrag": "Nach einer Behandlung liegen Rechnung, Kalenderdaten und ein eigener Gesprächsvermerk vor.",
+    "eingang": {
+      "zeit": "2026-11-16 17:18",
+      "absender": "Jannik Felde",
+      "titel": "Privatrechnung 26-991",
+      "text": [
+        "Guten Abend, ich war wegen des Ausschlags am Arm in der Praxis. Wir haben über die Salbe gesprochen und danach noch über die Kosten für das Rezept. Auf der Rechnung steht etwas von einer längeren Beratung. Meine Versicherung möchte wissen, wie lange genau und wieso der höhere Satz gebraucht wurde.",
+        "Ich möchte den Termin dort nächste Woche behalten. Können Sie mir die Zahlen prüfen und eine ruhige Rückfrage an die Praxis schreiben? Ich habe bisher nichts überwiesen. Viele Grüße, Jannik Felde"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-12 14:40",
+      "absender": "Praxis am Lindenwall · Dr. V. Barke",
+      "titel": "Liquidation 26-991 · ambulante Behandlung",
+      "text": [
+        "An Herrn Jannik Felde. Leistungstag 10.11.2026. Diagnose: Kontaktekzem rechter Unterarm. Nr. 3 GOÄ, eingehende Beratung, 3,5-fach, 30,60 EUR. Begründung: erhöhter Zeitaufwand. Nr. 5 GOÄ, symptombezogene Untersuchung, 2,3-fach, 10,72 EUR.",
+        "Rechnungsbetrag 41,32 EUR. Wir bitten um Ausgleich innerhalb von 14 Tagen unter Angabe der Rechnungsnummer. Rückfragen zur Abrechnung bitte schriftlich an die Praxisleitung. Eine Kopie des Behandlungsbogens geben wir nach Rücksprache aus."
+      ]
+    },
+    "liste": [
+      [
+        "Zeit",
+        "Ort",
+        "Eintrag",
+        "Quelle"
+      ],
+      [
+        "09:28",
+        "Anmeldung",
+        "Ankunft",
+        "Parkticket"
+      ],
+      [
+        "09:44",
+        "Flur",
+        "Aufruf",
+        "Nachricht"
+      ],
+      [
+        "09:56",
+        "Tresen",
+        "Rezept",
+        "Notiz"
+      ],
+      [
+        "10:00",
+        "Parkhaus",
+        "Abfahrt",
+        "Quittung"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-18 10:42",
+      "absender": "Jannik Felde",
+      "titel": "Nachricht vom Empfang",
+      "text": [
+        "Die Praxis hat mir heute den kurzen Verlauf geschickt. Die Uhr beim Parkautomaten war ein paar Minuten vor. Der Arzt kam erst ins Zimmer, als ich schon den Ärmel hochgekrempelt hatte.",
+        "Bitte auch prüfen, ob ich der Versicherung die ganze Kopie weitergeben muss oder ob ich um eine Bestätigung bitten kann. Danke, Jannik"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-17 18:31",
+      "absender": "Praxis am Lindenwall · Dokumentation",
+      "titel": "Auszug Behandlungskarte 10.11.2026",
+      "text": [
+        "09.44 Uhr Aufnahme durch Assistenz, Allergiepass eingescannt. 09.47 Uhr Dr. Barke: Rötung inspiziert, Teststreifen der Patientin aus der Vorwoche nicht übernommen. Auslöser am Arbeitsplatz, Handschuhwechsel, Pflege und Kontrollintervall besprochen.",
+        "09.56 Uhr Rezept gedruckt. Nachtrag Dr. Barke um 13.15 Uhr: Nach dem Ausdruck noch einmal Fragen zu Stoffen in der Werkstatt, Gesprächsende nicht vermerkt. Drucker im Behandlungszimmer."
+      ]
+    },
+    "rueckfrage": "Welche Uhrzeiten beschreiben ärztliche Beratung und welche beschreiben nur den Aufenthalt? Kläre auch die Zuordnung des Eintrags zum Teststreifen.",
+    "wege": {
+      "goae-gebuehrenordnung-aerzte": "Prüfe Ziffern, Zeitvoraussetzungen, Nebeneinander, Faktoren, Begründung und Rundung am amtlichen Text. Trenne Rechnung und Erstattung.",
+      "fachanwalt-medizinrecht": "Bereite ein begrenztes Auskunftsersuchen zur Dokumentation vor. Berücksichtige die Interessen Dritter und die Fortsetzung der Behandlung."
+    },
+    "blatt": "Zeitnotizen",
+    "domain": "briefstern",
+    "empfaenger": "Kanzlei Hohenried"
+  },
+  "umstieg": {
+    "titel": "Die letzte Verbindung nach Coburg",
+    "auftrag": "Lotte Kahl hat für eine Dienstreise zwei Belege aus dem Reiseportal und eine eigene Zeitliste.",
+    "eingang": {
+      "zeit": "2026-11-09 10:21",
+      "absender": "Lotte Kahl",
+      "titel": "Am Ende musste mich mein Bruder abholen",
+      "text": [
+        "Guten Morgen, ich habe für die Rückfahrt aus Bremen zwei Mails aus dem Firmenportal bekommen. Ich hatte nur einmal auf Bezahlen gedrückt. In Hannover sagte man, ich solle sitzen bleiben. In Nürnberg war der letzte Zug nach Coburg abgefahren. Mein Bruder hat mich mit dem Auto abgeholt. Er möchte nur das Benzin ersetzt haben.",
+        "Das Portal fragt mich nach der Verspätung am Ziel und nach dem Preis der Fahrkarte. Die erste Strecke hat meine Chefin bezahlt, die zweite wohl ich selbst. Was kann ich eintragen, ohne etwas Falsches zu erklären? Beste Grüße, Lotte"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-05 14:09",
+      "absender": "Bahnkontor Werra · Reisebüro der Wallküche",
+      "titel": "Reisebelege BK-9940 und BK-9941",
+      "text": [
+        "Frau Lotte Kahl. Reisetag 6. November 2026. Über das Kundenkonto Wallküche wurden die Verbindungen Bremen Hbf nach Nürnberg Hbf und Nürnberg Hbf nach Coburg angefragt. Auftragsbestätigung 9940, Flexfahrt, 98,00 Euro. Beleg 9941, Nahverkehr, 24,00 Euro.",
+        "Gesamtbetrag 122,00 Euro. Abrechnung nach Reisekostenrichtlinie voraussichtlich 98,00 Euro auf Firmenkonto und 24,00 Euro über Gehaltsabzug. Platzreservierung 5,50 Euro separat. Bitte halten Sie die eigentlichen Fahrtberechtigungen im Mobilgerät bereit.",
+        "Hinweise der Verkehrsunternehmen finden Sie im Bestellablauf und in den Beförderungsunterlagen."
+      ]
+    },
+    "liste": [
+      [
+        "Ereignis",
+        "Plan",
+        "Beobachtung",
+        "Beleg"
+      ],
+      [
+        "Bremen ab",
+        "15:08",
+        "15:11",
+        "Chat"
+      ],
+      [
+        "Nürnberg an",
+        "20:26",
+        "21:19",
+        "Foto Bahnsteig"
+      ],
+      [
+        "Anschluss ab",
+        "20:41",
+        "20:41",
+        "App"
+      ],
+      [
+        "Coburg an",
+        "21:53",
+        "22:48",
+        "Haustürkamera"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-11 09:14",
+      "absender": "Lotte Kahl",
+      "titel": "Das Reisebüro hat das Protokoll gefunden",
+      "text": [
+        "Hallo, das sind die Angaben von der Buchung. Im Archiv meines Bruders steht um 22.42 Uhr „Bahnhof Coburg, willst du hier raus?“. Ich bin noch bis vor die Haustür mitgefahren.",
+        "Die Überweisung über 30 Euro ist bereits bei ihm. Er hat bisher nur den Tankbeleg über 74 Euro für den vollen Tank. Liebe Grüße, Lotte"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-10 16:55",
+      "absender": "Bahnkontor Werra · Auftragsservice",
+      "titel": "Verkaufsdialog BK-9940 · gespeicherte Ansicht",
+      "text": [
+        "14.07.44 Uhr Auswahl der vollständigen Reisekette Bremen nach Coburg. Warenkorb enthält zwei Positionen. 14.08.02 Uhr Anzeige „Für einzelne Teilstrecken können getrennte Bedingungen gelten“. 14.08.33 Uhr Buchung auslösen, Transaktion V-405.",
+        "Das Gerät speichert die Mobilansicht nur für die Sprachversion Deutsch. Der Anhang mit den Tarifhinweisen ist in unserem System überschrieben. Nachträglich können wir die beiden Beförderungsbelege erneut bereitstellen."
+      ]
+    },
+    "rueckfrage": "Welche Zeiten darf man vergleichen und wofür reicht der Verkaufsdialog? Trenne eigene Kosten, Arbeitgeberleistungen und den Anspruchsgegner.",
+    "wege": {
+      "fahrgastrechte": "Entwirf eine Anfrage zu Buchung und Beförderungsverträgen. Berechne Varianten für Reiseziele und Preise mit Belegstatus und prüfe die Abholung gesondert.",
+      "verbraucher-rechtsstaat-alltag": "Erkläre in Alltagssprache, wofür Lotte Unterlagen braucht, und schreibe eine kurze Nachricht ans Reisebüro."
+    },
+    "blatt": "Reiseverlauf",
+    "domain": "wallkueche",
+    "empfaenger": "Reiseberatung Nord"
+  },
+  "anschluss": {
+    "titel": "Der Anschluss über dem Laden",
+    "auftrag": "Ein privater Anschluss soll am selben Ort den Anbieter wechseln. Seit dem Stichtag laufen nur einzelne Dienste.",
+    "eingang": {
+      "zeit": "2026-11-16 08:04",
+      "absender": "Rita Speckmann",
+      "titel": "Festnetz seit Donnerstag tot",
+      "text": [
+        "Guten Morgen, wir wohnen über der Änderungsschneiderei meines Onkels in Bonn. Unser alter Vertrag mit Fernhain ist zum 12. November gekündigt. Leitblick wollte die Rufnummer übernehmen. Seit Donnerstag höre ich nur ein Knacken. Am Handy komme ich über den kleinen Leihrouter ins Netz. Mein Mann braucht unser Telefon für die Pflege seiner Mutter.",
+        "Die Hotline sagt, wir hätten zweimal niemanden hereingelassen. Der Laden war durchgehend besetzt. Bitte erstellen Sie mir das Schreiben für den Anbieter. Kann ich schon die Bundesnetzagentur einschalten? Grüße, Rita"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-11 16:12",
+      "absender": "Leitblick Netzdienste · Wechselteam",
+      "titel": "Auftrag WL-8430 · Terminübersicht",
+      "text": [
+        "Sehr geehrte Frau Speckmann, für Ihren privaten Tarif Zuhause 100, monatlich 39,90 EUR einschließlich Telefon, ist die Umschaltung am 12. November von 8 bis 12 Uhr vorgesehen. Die bestehende Bonner Rufnummer soll unverändert bleiben. Die Leitung endet im ersten Obergeschoss rechts.",
+        "Der Zugang zum Hausverteiler im Keller muss für den Techniker möglich sein. Bitte stellen Sie sicher, dass Ihr Name auf der Klingel steht. Bei Schwierigkeiten nennen Sie uns die Auftragsnummer. Wir koordinieren die weitere Bearbeitung mit Ihrem bisherigen Anbieter."
+      ]
+    },
+    "liste": [
+      [
+        "Tag",
+        "Zeit",
+        "Anschluss",
+        "Notiz"
+      ],
+      [
+        "12.11.",
+        "08:40",
+        "Leitung",
+        "Kontrolllicht aus"
+      ],
+      [
+        "12.11.",
+        "10:14",
+        "Mobil",
+        "Ticket WL-8430 eröffnet"
+      ],
+      [
+        "13.11.",
+        "15:00",
+        "Mobil",
+        "Leihrouter abgeholt"
+      ],
+      [
+        "14.11.",
+        "09:45",
+        "Festnetz",
+        "kein Freizeichen"
+      ],
+      [
+        "16.11.",
+        "07:55",
+        "Festnetz",
+        "kein Freizeichen"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-18 12:45",
+      "absender": "Rita Speckmann",
+      "titel": "Inzwischen klingelt es unten",
+      "text": [
+        "Seit gestern um 16.30 Uhr läuft das Internet wieder über das Kabel in der Wohnung. Bei einem Anruf auf unserer alten Nummer hat mein Onkel abgenommen. Bitte nehmen Sie die Nummer selbst nicht in die Unterlagen für die Nachbarschaft auf.",
+        "Der Monteur sagte mir heute, er sei an der Rückseite gewesen. Seine Einsatznotiz kam gerade per Mail. Rita"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-18 10:29",
+      "absender": "Leitblick · Außendienst",
+      "titel": "Auftrag WL-8430 · Rückmeldung aus der Disposition",
+      "text": [
+        "Donnerstag 12. November, 08.21 Uhr. Tür am Hof verschlossen, Klingel Gewerbe, keine Wohnungsnummer im Handgerät. Freitag 13. November, 13.30 Uhr. Zweitfahrt nach Tourenänderung, Terminstatus intern, keine Empfangsbestätigung.",
+        "Dienstag 17. November, 16.24 Uhr. Rangierung im Keller mit Hausmeister, Synchronisation an Port 7. Telefonie noch zur Prüfung. Als Anschlussinhaber im Bestandsverzeichnis wird Änderungsschneiderei Spindel geführt."
+      ]
+    },
+    "rueckfrage": "Welche Dienste, Termine und Mitwirkungshandlungen müssen getrennt bewertet werden? Was spricht für eine Verwechslung der Anschlüsse?",
+    "wege": {
+      "telekommunikationsrecht": "Prüfe Wechsel, Entstörung, Ersatzversorgung, Rufnummer und Terminlage getrennt. Erstelle eine Fristenübersicht und ein nach Diensten gegliedertes Schreiben.",
+      "bundesnetzagentur-verfahren": "Prüfe zuständiges Verfahren, vorausgehende Beschwerde und erforderliche Unterlagen. Erstelle einen datensparsamen Entwurf für den nächsten zulässigen Schritt."
+    },
+    "blatt": "Störungsprotokoll",
+    "domain": "mobilpost",
+    "empfaenger": "Beratungsstelle Bonn"
+  },
+  "verpackung": {
+    "titel": "Die zwei Paletten mit der grünen Banderole",
+    "auftrag": "Die Verpackungsfirma soll ihre Monatsrechnung elektronisch erteilen. Ein Finanzierer verlangt gleichzeitig eine verbindliche Debitorenmeldung.",
+    "eingang": {
+      "zeit": "2026-11-16 11:02",
+      "absender": "Ingrid Hahn · Falzwerk GmbH",
+      "titel": "Bestellung 5281 heute fakturieren?",
+      "text": [
+        "Guten Tag, die Fischräucherei Strand hat uns 2.000 Schachteln bestellt und 1.800 quittiert. Die beiden Paletten mit der grünen Banderole standen Freitagabend wieder bei uns. Der Fahrer sagt, der Meister habe nur den Aufdruck nachsehen wollen. Der Einkauf will jetzt eine Rechnung über die volle Menge und später eine Gutschrift.",
+        "Unsere Vorfinanzierung hängt an der Debitorenliste vom Dienstag. Bitte prüfen Sie, welchen Betrag und welches Zahlziel ich melden kann. Ich brauche außerdem die Felder für die elektronische Rechnung. Die Daten für die Bank bleiben im Tresor. Grüße aus Kiel, Ingrid Hahn"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-13 17:20",
+      "absender": "Falzwerk GmbH · Warenausgang Kiel",
+      "titel": "Lieferschein LS-2026-5281",
+      "text": [
+        "An Strand Räucherei KG, Packhof 8, 24143 Kiel. Bestellung vom 3. November. Schachtel R-8 seefest, Preis 2,40 EUR netto je Stück, zzgl. 19 Prozent Umsatzsteuer. Anlieferung 13. November, zehn Paletten zu je 200 Stück. Zahlungsziel laut Bestellung 30 Tage ab Rechnungseingang.",
+        "Empfangsvermerk Schicht Strand: 1.800 Stück übernommen. Zwei Stapel Grün abgestellt, einer davon nur zur Sichtung. Bei den übrigen Schachteln keine Auffälligkeiten. Kürzel MK.",
+        "Notiz Fahrerin: Rückfahrt laut Wiegeliste. Lieferschein im Büro beigelegt. Es erfolgte keine Barzahlung."
+      ]
+    },
+    "liste": [
+      [
+        "Referenz",
+        "Art",
+        "Menge",
+        "Notiz"
+      ],
+      [
+        "W538",
+        "Beladung",
+        "2000",
+        "10 Paletten"
+      ],
+      [
+        "E528",
+        "Wareneingang",
+        "1800",
+        "Kopie LS"
+      ],
+      [
+        "R551",
+        "Rücktransport",
+        "400",
+        "2 Paletten"
+      ],
+      [
+        "D16",
+        "Debitorenvorschau",
+        "2000",
+        "ungeprüft"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-17 08:52",
+      "absender": "Ingrid Hahn · Falzwerk GmbH",
+      "titel": "Ankaufsliste nur bis elf Uhr",
+      "text": [
+        "Hier ist der unterschriebene Auszug aus der Rahmenvereinbarung. Der Fahrer hat mir noch gesagt, dass der zweite grüne Stapel aus einer alten Lieferung stammen könnte. Auf der Folie steht „R-7“. Unser Lager hat den Stapel noch nicht geöffnet.",
+        "Die Räucherei zahlt laut Telefonnotiz seit September auf das alte Konto. Eine Kopie der Mitteilung über den Forderungsverkauf finde ich nicht. Ingrid"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-02 09:20",
+      "absender": "Sandufer Forderungskauf · Vertragsservice",
+      "titel": "Rahmenvereinbarung F-893 · Auszug aus dem Annahmeverfahren",
+      "text": [
+        "Die Falzwerk GmbH bietet uns einzelne Lieferforderungen durch Einreichung einer Liste mit Rechnungsdatum, Belegnummer und Bruttobetrag an. Die Annahme erfolgt positionsweise durch Eintrag in das Ankaufsjournal. Beanstandete Liefermengen sind im Freitext zu erläutern.",
+        "Mit Annahme tritt Falzwerk die jeweilige Rechnungsforderung an uns ab. Auf der Rechnung weist Falzwerk auf den Übergang hin. Gesonderte Vorausabtretungen und abweichende Vereinbarungen mit Abnehmern sind vorab mitzuteilen. Blatt 3 von 8, gezeichnet Hahn und Winter."
+      ]
+    },
+    "rueckfrage": "Welche Mengenvarianten sind rechnerisch möglich und welche Angaben zur Zahlung hängen noch vom Ankaufsjournal ab?",
+    "wege": {
+      "factoring-recht": "Trenne Forderungsbestand, Ankauf, Abtretung und Mitteilung. Erstelle eine Debitorenmeldung unter Vorbehalt der Sachverhaltsklärung.",
+      "e-rechnung-werkstatt": "Rechne Netto, Steuer und Brutto je vertretbarer Menge. Weise fehlende Stammdaten aus und entwirf die belegten Rechnungsfelder. Keine Scheinvalidierung.",
+      "handelsrecht-hgb": "Formuliere die kurzfristige Anfrage zur Lieferung, Rückgabe und Art der Beanstandung. Unterscheide eigene Aufzeichnungen und Bestätigung des Käufers."
+    },
+    "blatt": "Warenbewegungen",
+    "domain": "falzwerk",
+    "empfaenger": "Rechnungswesen"
+  },
+  "nebenraum": {
+    "titel": "Die Besprechung im Nebenraum",
+    "auftrag": "Eine Patentanwältin soll auf eine Beschwerde reagieren. Der Name eines Entwicklungsprojekts taucht in zwei Kanzleivorgängen auf.",
+    "eingang": {
+      "zeit": "2026-11-16 10:15",
+      "absender": "Dr. Enna Poll · Patentanwältin",
+      "titel": "Frage der Kammer zur Augustbesprechung",
+      "text": [
+        "Guten Morgen, ich brauche vor meiner nächsten Reise eine erste Einschätzung. Die Entwickler von Silbwerk waren am 18. August bei uns, eine Mandatsbestätigung gab es nach meiner Erinnerung nicht. Am Abend bin ich in den Nebenraum gerufen worden. Dort wurde der Auftrag der Glimmtechnik GmbH besprochen. Beide Teams arbeiten mit Ofensensoren.",
+        "Welche Unterlagen darf ich Ihnen für die Antwort geben? Ich möchte keine technische Zeichnung aus dem einen Gespräch in den Vorgang des anderen legen. Anbei nur ein Auszug aus der Belegungsübersicht und das Schreiben. Viele Grüße, Enna Poll"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-12 15:10",
+      "absender": "Patentanwaltskammer · Geschäftsstelle",
+      "titel": "Anfrage zum Vorgang P 18/26 · Empfang am 13.11.",
+      "text": [
+        "Sehr geehrte Frau Dr. Poll, die Silbwerk Entwicklung KG hat mitgeteilt, dass ihr Geschäftsführer am 18. August eine Erfindung in Ihren Räumen erläutert habe. In einer Mitteilung der Glimmtechnik GmbH habe er danach eine ungewöhnliche Bezeichnung aus seiner damaligen Präsentation wiedergefunden.",
+        "Wir bitten bis zum 27. November um Stellungnahme zum Zustandekommen und Umfang einer etwaigen Beratung sowie zur personellen Zuordnung der beiden Vorgänge. Die Beschwerdeführerin hat uns nur die erste Seite der Präsentation vorgelegt.",
+        "Bitte nehmen Sie bei Ihrer Antwort auf das Geschäftszeichen Bezug. Mit freundlichen Grüßen, Geschäftsstelle"
+      ]
+    },
+    "liste": [
+      [
+        "18. August",
+        "Raum",
+        "Eintrag",
+        "Person"
+      ],
+      [
+        "15:30",
+        "Nord",
+        "Silbwerk Erstgespräch",
+        "EP"
+      ],
+      [
+        "16:50",
+        "Nord",
+        "Kaffeebestellung",
+        "Empfang"
+      ],
+      [
+        "17:00",
+        "Süd",
+        "Glimmtechnik",
+        "LW"
+      ],
+      [
+        "17:20",
+        "Süd",
+        "Rückfrage",
+        "EP"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-18 12:05",
+      "absender": "Dr. Enna Poll · Patentanwältin",
+      "titel": "Die Kollegin hat nur ihre Zeiten freigegeben",
+      "text": [
+        "Hier ist der Auszug. Ich hatte damals die Bezeichnung „Frostfeder“ auf einem gelben Zettel stehen. Wer mir den Zettel gegeben hat, weiß ich nicht mehr. Die beiden Anlagenverzeichnisse kann ich getrennt nachreichen.",
+        "Bitte schicken Sie der Kammer noch keine Aktenauszüge. Wir brauchen erst einen Vorschlag für die Abgrenzung. Enna Poll"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-17 18:31",
+      "absender": "P & W Patentsachen · Zeiterfassung",
+      "titel": "Auszug 18. August · Freigabe L. Weid",
+      "text": [
+        "EP, 15.26 bis 16.44 Uhr, Kennung Intake S: Unterlagen gesichtet, Fristen erfragt, Auftrag offen. Abrechnung gesperrt. Die Datei enthält keine Zuordnung eines Aktenzeichens.",
+        "LW, 17.04 bis 17.56 Uhr, G-19: Besprechung Schutzbereich. Zusatz EP, 17.22 bis 17.28 Uhr, „Frostfeder, Terminfrage“. Die Kanzleisoftware hat den Text im September aus dem Teamkalender importiert."
+      ]
+    },
+    "rueckfrage": "Welche Aussage ist durch die Zeitbuchung belegt? Welche technische Frage soll eine getrennte Sichtung beantworten?",
+    "wege": {
+      "berufsgerichtliche-verfahren-freie-berufe": "Ordne Schreiben, Stellungnahmetermin und Verfahrensstand ein. Entwirf eine begrenzte Antwort mit gesonderter interner Belegliste.",
+      "berufsrecht-patentanwaelte": "Prüfe Erstkontakt, Auftrag, mögliche Kollision und Vertraulichkeit je Vorgang. Erstelle einen sofort anwendbaren Vorschlag für die weitere Bearbeitung."
+    },
+    "blatt": "Raumbelegung",
+    "domain": "pw-patente",
+    "empfaenger": "Kanzlei November"
+  },
+  "laborzeiten": {
+    "titel": "Die Messreihe am Deich",
+    "auftrag": "Eine Forschungsgruppe verhandelt Messzeiten und die Freigabe von Bildern vor ihrem Förderantrag.",
+    "eingang": {
+      "zeit": "2026-11-10 13:12",
+      "absender": "Dr. Maja Stein · Institut für Küstenmaterialien",
+      "titel": "Zwölf Monate im Salzkanal",
+      "text": [
+        "Guten Tag, wir möchten der DFG eine Sachbeihilfe vorschlagen. Uns interessiert, ob die Porenstruktur von Deichbeton nach wiederholten Frostwechseln die Wasseraufnahme vorhersagt. Unser Pilot mit sechs Proben zeigt zwei Ausreißer. Ein Gerätehersteller bietet uns Nachtzeiten an, wenn wir vorher seine Geheimhaltungserklärung akzeptieren.",
+        "Für eine Skizze brauchen wir die Kosten für 48 Proben, jeweils vor und nach 20 Frostwechseln. Außerdem möchte meine Doktorandin die Bilder in der Dissertation verwenden. Was sollen wir vor der Unterschrift und vor der Antragstellung klären? Maja Stein"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-09 10:40",
+      "absender": "Prisma Trockenlabor GmbH · Vertrieb",
+      "titel": "Angebot PT-211 · Anlage Vertraulichkeit",
+      "text": [
+        "Für die zwölfmonatige Messreihe reservieren wir vorbehaltlich der Buchung montags und donnerstags jeweils zwei Stunden zwischen 20 und 22 Uhr. Der Preis beträgt 110 Euro netto pro begonnener Stunde. Für die einmalige Einweisung berechnen wir 280 Euro netto. Hinzu kommt jeweils die gesetzliche Umsatzsteuer.",
+        "Alle im Labor entstandenen Dateien sowie alle abgeleiteten Ergebnisse sind zeitlich unbegrenzt vertraulich zu behandeln. Veröffentlichungen bedürfen der vorherigen schriftlichen Freigabe unseres Hauses. Die Dateien werden sechs Monate nach der letzten Nutzung von den Geräten gelöscht.",
+        "Eine Nutzung durch Hilfskräfte ist nach persönlicher Einweisung möglich. Für die spätere Archivierung ist die Forschungsgruppe selbst verantwortlich."
+      ]
+    },
+    "liste": [
+      [
+        "Position",
+        "Menge",
+        "Einheit",
+        "Schätzung"
+      ],
+      [
+        "Aufnahme je Bild",
+        "35",
+        "Minuten",
+        "Pilot 1"
+      ],
+      [
+        "Umbau je Probe",
+        "10",
+        "Minuten",
+        "Pilot 2"
+      ],
+      [
+        "Kontrollmessungen",
+        "6",
+        "Bilder",
+        "zusätzlich"
+      ],
+      [
+        "Datensatz je Aufnahme",
+        "3,8",
+        "GB",
+        "unkomprimiert"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-12 11:03",
+      "absender": "Dr. Maja Stein · Institut für Küstenmaterialien",
+      "titel": "Die Laborleitung hat eine andere Fassung",
+      "text": [
+        "Die Juristin im Institut schlägt drei Monate Vorlauf vor. Für das Promotionskolloquium wäre das spät. Die Laborleitung hat mir den Text aus dem Rahmenvertrag geschickt, den das Institut im Frühjahr unterschrieben haben soll. Ob er für diese Maschine gilt, prüft die Verwaltung noch.",
+        "Die sechs Kontrollen brauchen dieselbe Umbauzeit wie eine erneute Messung. Die Pilotergebnisse stammen von einer älteren Maschine. Maja"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-12 09:20",
+      "absender": "Institut für Küstenmaterialien · Gerätepool",
+      "titel": "Lesekopie Poolvertrag · Ziffer 8",
+      "text": [
+        "Bei Geräten aus Anlage 2 darf die nutzende Einrichtung eigene Messdaten archivieren und veröffentlichen. Vor der Weitergabe erhält der Betreiber 30 Kalendertage für Hinweise zu technischen Geheimnissen in Geräteprotokollen. Zugang zu Rohbildern ist auf das benannte Projektteam beschränkt.",
+        "Das Register nennt für den Standort Küste zwei Anlagen der Baureihe P. Auf der vorliegenden Kopie fehlen die Seriennummern und die Unterschriftenseite."
+      ]
+    },
+    "rueckfrage": "Wie verändern Messblöcke und offene Gerätezuordnung die Planung? Welche Zusage darf in eine Projektskizze?",
+    "wege": {
+      "dfg-foerderantrag": "Erstelle Arbeitsprogramm und vorläufiges Mengengerüst samt Kontrollgruppe, Einweisungen und Forschungsdatenplan. Trenne Projektkosten von noch zu prüfender Förderfähigkeit.",
+      "nda-verschwiegenheit-generator-checker": "Formuliere eine verhandelbare Geheimhaltungsregel für Rohbilder, Geräteprotokolle, Dissertation und Archiv. Weise Konflikte mit vorhandenen Vertragsbedingungen aus.",
+      "nda-abgleich": "Stelle Angebot und Lesekopie Klausel für Klausel gegenüber. Kennzeichne den Geltungsbereich der beiden Texte und schlage eine Vorrangregel vor."
+    },
+    "blatt": "Planungswerte Messreihe",
+    "domain": "kuestenmaterial",
+    "empfaenger": "Forschungsservice"
+  },
+  "depotreinigung": {
+    "titel": "Nachtschicht im Betriebshof Kranich",
+    "auftrag": "Im Berliner Nahverkehr steht die Vergabe einer Depotreinigung an. Der Nachtdienst und zwei Unternehmen nennen unterschiedliche Flächen.",
+    "eingang": {
+      "zeit": "2026-11-16 08:58",
+      "absender": "Tessa Lau · GVB Reinigungseinkauf",
+      "titel": "Darf ich das so ins Portal stellen?",
+      "text": [
+        "Guten Tag, die Geschäftsleitung möchte am Mittwoch die Auswertung für Los Nord sehen. Unser Flächenblatt für den Berliner Betriebshof Kranich enthält die Busgrube zweimal. Glanzrad hat am Freitag angerufen und nach den Waschzeiten gefragt. Hofklar hat uns im Portal nur „kalkulieren wie gesehen“ geschrieben. Die Angebote liegen seit Donnerstag vor.",
+        "Bitte prüfen Sie, ob wir mit der Wertung fortfahren können und was wir wem mitteilen müssen. Es geht um vier Jahre, geschätzt zusammen 2,8 Millionen Euro netto für beide Lose, ausschließlich Straßenbahn- und Busdepots. Danke, Tessa Lau"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-02 12:32",
+      "absender": "GVB · Betriebshof Kranich",
+      "titel": "Auszug Leistungsverzeichnis Los Nord · Stand 2. November",
+      "text": [
+        "Position 10. Innenreinigung der Fahrzeughalle einschließlich Grubenumgang. 1.800 Quadratmeter je Reinigungstag, fünfmal pro Woche. Die Sperrflächen laut Begehungsplan sind auszunehmen.",
+        "Position 20. Reinigung der Grube und des umlaufenden Randstreifens von 120 Quadratmetern an zwei Tagen pro Woche. Der Zugang wird vom Fahrdienst zwischen 0.30 und 2.00 Uhr sichergestellt.",
+        "Die Preisblätter beziehen sich auf 50 Betriebswochen je Jahr. Zuschlag nach Gesamtpreis für die Vertragszeit. Bei Zweifeln zur Flächenzuordnung ist die Vergabestelle über die Nachrichtenfunktion anzusprechen. Angebotsfrist laut Deckblatt 12. November, 10 Uhr."
+      ]
+    },
+    "liste": [
+      [
+        "Bieter",
+        "Pos.",
+        "Menge pro Jahr m²",
+        "Preis EUR je m² netto"
+      ],
+      [
+        "Glanzrad",
+        "10",
+        "450000",
+        "0,31"
+      ],
+      [
+        "Glanzrad",
+        "20",
+        "12000",
+        "0,72"
+      ],
+      [
+        "Hofklar",
+        "10",
+        "420000",
+        "0,33"
+      ],
+      [
+        "Hofklar",
+        "20",
+        "12000",
+        "0,61"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-17 16:04",
+      "absender": "Tessa Lau · GVB Reinigungseinkauf",
+      "titel": "Hier ist der Portalverlauf",
+      "text": [
+        "Die Kollegin hat den Nachrichtenexport nach dem letzten Freitext durchsucht. Der Satz von Hofklar gehört zu einer längeren Nachricht. Den Plan der Begehung hat uns der Fahrdienst noch nicht freigegeben. Ich kann die Sichtbarkeit im Bieterbereich nicht selbst rekonstruieren.",
+        "Glanzrad verlangt inzwischen eine Bestätigung, dass alle denselben Mengenansatz hatten. Bitte verfrüht keine Preise nach außen geben. Tessa"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-17 14:32",
+      "absender": "GVB · Vergabeportal",
+      "titel": "Journal Nord · Postfach der Vergabestelle",
+      "text": [
+        "05.11., 11.42 Uhr. Hofklar fragt, ob die schraffierte Fläche von 120 Quadratmetern bei Position 10 abzuziehen sei. „Bei der Begehung sagte die Schichtführung, wir sollen kalkulieren wie gesehen.“",
+        "06.11., 08.21 Uhr. Antwort im Einzelkontakt: „Bitte beachten Sie die Sperrfläche auf dem Plan.“ Veröffentlichungsfeld leer. 13.11., 12.48 Uhr. Glanzrad bittet um Darstellung der angesetzten Zeiten. 17.11., 10.11 Uhr. Glanzrad beanstandet die unterschiedliche Behandlung der Bieter und bittet vor einem Zuschlag um Abhilfe."
+      ]
+    },
+    "rueckfrage": "Was war wem vor Angebotsabgabe erkennbar? Berechne Vergleichsvarianten im internen Vermerk und halte sie von der tatsächlichen Angebotswertung getrennt.",
+    "wege": {
+      "gvb-reinigungsvergabe": "Erstelle eine Flächen- und Schichtprüfung für den Betriebshof. Gleiche Sicherheitsfenster, Reinigungsturnus und Jahresmengen ab.",
+      "sektorenvergabe-workflow": "Prüfe Tätigkeit, Auftraggebereigenschaft, Schätzwert, Losbezug und das Verfahren für eine mögliche Korrektur.",
+      "vergabestelle-behoerden": "Bereite die Entscheidungsvorlage und eine veröffentlichungsfähige Antwort vor. Trenne interne Preise und öffentlich mitteilbare Tatsachen.",
+      "bieter-unternehmen": "Arbeite aus Sicht von Hofklar nur mit LV, eigenem Angebot und eigenen Nachrichten. Erstelle eine Erläuterung zur Kalkulation ohne nachträgliche Angebotsänderung.",
+      "konkurrenten-rechtsschutz": "Nutze für Glanzrad nur LV, eigenes Preisblatt und eigene Nachrichten. Formuliere eine belegte Nachfrage und ordne mögliche Rechtsbehelfe zeitlich ein.",
+      "fachanwalt-vergaberecht": "Erstelle eine neutrale Verfahrenschronik mit getrennten Kenntnisständen der Beteiligten und der Frage nach der Vergleichbarkeit beider Angebote."
+    },
+    "blatt": "Preisblätter im Auszug",
+    "domain": "gvb",
+    "empfaenger": "Vergabereferat"
+  },
+  "schlussrate": {
+    "titel": "The Baltic kiln project",
+    "auftrag": "Ein Hamburger Hersteller soll die Schlussrate einer Anlage für eine schwedische Kundin geltend machen.",
+    "eingang": {
+      "zeit": "2026-11-13 10:17",
+      "absender": "Hanna Lohe · Ofenbogen GmbH",
+      "titel": "Which Hamburg court did we agree on?",
+      "text": [
+        "Guten Morgen, die Schwedinnen bestreiten, dass wir die zweite Abnahme bestanden haben. Unsere 680.000 Euro sind seit Oktober offen. Die Projektleitung in Malmö arbeitet nur auf Englisch. Ich möchte vor dem Freigabegespräch wissen, wo wir überhaupt klagen könnten und ob das auch auf Englisch geht.",
+        "Unser Techniker kann das Messprotokoll erläutern. Den Konstruktionsplan möchte er dem Vertrieb der Kundin nicht zeigen. Bitte bereiten Sie eine deutsche Entscheidungsvorlage und eine kurze englische Verfahrensskizze vor. Hanna Lohe"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-03 11:10",
+      "absender": "Ofenbogen GmbH · Contracts",
+      "titel": "Supply Agreement OB-114 · signed extract",
+      "text": [
+        "Buyer: Lundhamn Keramik AB, Malmö. Supplier: Ofenbogen GmbH, Hamburg. Final instalment of EUR 680,000 due within ten working days of acceptance. Acceptance requires a continuous 24-hour test run at 800 degrees Celsius, subject to a tolerance of five degrees either way.",
+        "German law shall apply. The courts of Hamburg, Germany, shall have exclusive jurisdiction. The project language shall be English. Both parties shall keep furnace drawings and calibration data confidential. Signed for both parties on 12 May 2025.",
+        "This copy was assembled for file OB-114 from sections 4 and 16 of the executed contract. Technical schedules are maintained by the installation team."
+      ]
+    },
+    "liste": [
+      [
+        "Test ID",
+        "Zeit lokal",
+        "Temperatur C",
+        "Status"
+      ],
+      [
+        "K5",
+        "07.10. 09:00",
+        "801",
+        "Start"
+      ],
+      [
+        "K5",
+        "07.10. 20:36",
+        "794",
+        "Warnung"
+      ],
+      [
+        "K5",
+        "07.10. 20:38",
+        "799",
+        "Normal"
+      ],
+      [
+        "K5",
+        "08.10. 09:00",
+        "803",
+        "Ende"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-17 08:26",
+      "absender": "Hanna Lohe · Ofenbogen GmbH",
+      "titel": "Anhang des Projektdirektors",
+      "text": [
+        "Here is the draft our project director received. He says he answered “works for us”, but I have not seen his reply. The board did not attend that call. The original sensor readings are on the buyer’s server.",
+        "Do we need a fresh agreement before filing? Please keep the draft separate from the contract signed last year. Hanna"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-16 14:52",
+      "absender": "Lundhamn Keramik AB · Project Office",
+      "titel": "OB-114 · proposal for discussion",
+      "text": [
+        "The parties propose to submit this dispute to a Commercial Court in Hamburg at first instance and to conduct the proceedings in English. Counsel shall agree on a protocol for access to drawings before any disclosure. Each company will confirm the authority of its signatory separately.",
+        "The production manager reserves all rights in relation to sensor K5. The missing minute-by-minute log has been requested from the night shift. Draft circulated to the project group, no signatures on this copy."
+      ]
+    },
+    "rueckfrage": "Was folgt aus dem unterzeichneten Text, was aus dem Entwurf? Welche Daten wären für eine belastbare Aussage zum Testlauf erforderlich?",
+    "wege": {
+      "commercial-courts-deutschland": "Prüfe Gericht, sachlichen Umfang, Streitwert, Sprachwahl und Zeitpunkt der Parteivereinbarung anhand geltender Zuständigkeitsregelungen. Skizziere die erste Verfahrensbesprechung auf Englisch.",
+      "fachanwalt-internationales-wirtschaftsrecht": "Trenne internationalen Gerichtsstand, materialrechtliche Rechtswahl und Lieferpflichten. Entwirf eine Sicherungsanfrage zu den Messwerten."
+    },
+    "blatt": "Kiln logs",
+    "domain": "ofenbogen",
+    "empfaenger": "Counsel Baltic Projects"
+  },
+  "protokoll": {
+    "titel": "Die Bürgschaft der Tochter",
+    "auftrag": "Eine AG plant eine Finanzierung mit ihrer Tochter-GmbH. Zwei Sitzungstermine und eine persönliche Beteiligung fallen zusammen.",
+    "eingang": {
+      "zeit": "2026-11-09 08:22",
+      "absender": "Rune Bähr · Hafenlinie AG",
+      "titel": "Bank will Zusage vor dem Sitzungstag",
+      "text": [
+        "Guten Morgen, wir halten 60 Prozent an der Stapelwerk GmbH. Die Tochter soll für unseren neuen Kredit über 1,2 Millionen Euro bürgen. Unsere Bank will bis 18. November den Beschluss sehen. Ich leite das Vorstandssekretariat und habe zwei verschiedene Einladungsentwürfe auf dem Schreibtisch.",
+        "Soll die Geschäftsführerin der Tochter schon am Montag unterschreiben? Unser Vorstand Reetz ist an der Vermieterin der neuen Halle beteiligt. Aus dem Kredit zahlen wir auch die Kaution. Ich brauche eine Reihenfolge und getrennte Unterlagen für beide Häuser. Rune"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-06 12:00",
+      "absender": "Hafenlinie AG · Gremienbüro",
+      "titel": "Terminblatt Finanzierung Lagerhalle",
+      "text": [
+        "16. November, 16 Uhr. Aufsichtsrat der Hafenlinie AG. Vorlage nach Ziffer 7 der Geschäftsordnung für Kredite über einer Million Euro. Von sechs Mitgliedern haben drei zugesagt. Eine Stimmabgabe per Boten ist angekündigt.",
+        "17. November, 11 Uhr. Gesellschafterversammlung der Stapelwerk GmbH. Die Satzung verlangt für Sicherheiten zugunsten Dritter 75 Prozent der abgegebenen Stimmen. Die Einladung nennt als Punkt 3 lediglich „Finanzierung“. Versand der Einladung laut Sekretariat am 5. November.",
+        "Vorstand Reetz will die Mutter vertreten. Die Bürgschaft soll selbstschuldnerisch bis 1,2 Millionen Euro gelten. Die Bank fordert den Verzicht auf Sicherheiten gegenüber der Mutter."
+      ]
+    },
+    "liste": [
+      [
+        "Stapelwerk GmbH",
+        "Nennwert EUR",
+        "Stimmen",
+        "Teilnahme"
+      ],
+      [
+        "Hafenlinie AG",
+        "30000",
+        "30000",
+        "Reetz"
+      ],
+      [
+        "Dina Eilers",
+        "12500",
+        "12500",
+        "zugesagt"
+      ],
+      [
+        "Torsten Aue",
+        "7500",
+        "7500",
+        "offen"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-12 17:20",
+      "absender": "Rune Bähr · Hafenlinie AG",
+      "titel": "Aue hat eine Vollmacht geschickt",
+      "text": [
+        "Herr Aue kommt nicht. Er hat die angehängte Erklärung mit dem Hinweis geschickt, er habe nur den Mietvertrag der Halle gesehen. Eilers möchte vor einer Abstimmung Zahlen zum Ausfall der Mutter haben.",
+        "Der Vorstand will die Tagesordnung am 16. im Aufsichtsrat mündlich erklären. Bitte schreiben Sie mir auch, was wir wem vorab zugänglich machen müssen. Rune"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-12 15:10",
+      "absender": "Torsten Aue · Gesellschafter",
+      "titel": "Vertretung am 17. November",
+      "text": [
+        "Ich bevollmächtige Frau Dina Eilers, meine Stimmrechte in der Stapelwerk GmbH am 17. November auszuüben, soweit über die Aufnahme eines eigenen Betriebsmittelkredits der Gesellschaft beraten und abgestimmt wird. Einer Verlängerung des laufenden Kontokorrents bis 80.000 Euro kann sie zustimmen.",
+        "Bei Verpflichtungen zugunsten der Hafenlinie AG möchte ich zunächst die Konditionen sehen. Bitte rufen Sie mich dazu nach der Sitzung an. Torsten Aue, unterschrieben am 12. November."
+      ]
+    },
+    "rueckfrage": "Wofür gilt die Erklärung tatsächlich? Rechne getrennte Abstimmungsvarianten mit offen benannten Annahmen und prüfe die Informationslage vor beiden Terminen.",
+    "wege": {
+      "aufsichtsrat-ag-se-praxis": "Bereite Tagesordnung und Auskunftsverlangen des Aufsichtsrats vor. Prüfe Beschlussfähigkeit, Interessenkonflikt und Kriterien für die Freigabe.",
+      "gmbh-gesellschafterversammlung": "Prüfe Einberufung, Nachtrag, Vertretung, Stimmrechte und Mehrheiten für die GmbH. Formuliere einen Sitzungsleitfaden mit Alternativen.",
+      "gesellschafterstreit": "Erstelle aus Sicht von Eilers eine begründete Anforderung fehlender Unterlagen. Skizziere Einwände und den Zeitpunkt ihrer Dokumentation.",
+      "gesellschaftsrecht": "Trenne Vertretung und interne Zustimmung auf jeder Gesellschaftsebene und würdige das Risiko des Sicherungsfalls für die Tochter."
+    },
+    "blatt": "Beteiligungsübersicht",
+    "domain": "hafenlinie",
+    "empfaenger": "Rechtsabteilung"
+  },
+  "delegierte": {
+    "titel": "Die Liste vor der Saaltür",
+    "auftrag": "Eine Kreisversammlung soll Delegierte bestimmen. Zwei Ortsgruppen gehen von unterschiedlichen Stichtagen aus.",
+    "eingang": {
+      "zeit": "2026-11-16 11:14",
+      "absender": "Mareike Rieck · Kreisverband Hafenbogen",
+      "titel": "Wer darf am Sonntag auf die Liste?",
+      "text": [
+        "Guten Morgen, ich führe am Sonntag die Geschäftsstelle unserer Partei Brückenlinie im Kreis Hafenbogen. Die Delegierten für den Landesparteitag werden gewählt. Die Sprecherin der Ortsgruppe West hat die Liste aus dem Beitragsprogramm ausgedruckt. Ost möchte die beiden Neuzugänge streichen.",
+        "Bei uns hieß es immer: Wer vor dem Einladungstag dabei war, stimmt mit. In der Satzung steht etwas anderes. Können Sie mir einen Vorschlag für die Versammlungsleitung machen, bevor die Listen an der Saaltür verteilt werden? Viele Grüße, Mareike"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-12 10:12",
+      "absender": "Brückenlinie · Geschäftsstelle Hafenbogen",
+      "titel": "Kreissatzung · Auszug aus der Mitgliederablage",
+      "text": [
+        "Ziffer 8. An der Wahl der Delegierten nehmen die Mitglieder des Kreisverbands teil, deren Aufnahme der Kreisvorstand spätestens am siebten Tag vor der Kreisversammlung beschlossen hat. Über Einwendungen gegen das Wählerverzeichnis befindet die Versammlung vor der Wahl.",
+        "Ziffer 9. Die Einladung erfolgt mindestens 14 Tage vor dem Termin in Textform. Die Wahl der Delegierten ist in der Einladung anzukündigen. Für die Wahl sind Stimmzettel in einheitlicher Form bereitzuhalten.",
+        "Ausdruck vom 12. November aus der Ablage Beschlüsse. Zuletzt abgelegt am 9. Juli. Auf der Rückseite fehlt der Genehmigungsvermerk, den das Geschäftsbüro im Original verwahrt."
+      ]
+    },
+    "liste": [
+      [
+        "Kürzel",
+        "Antrag",
+        "Vorstandsbeschluss",
+        "Listeneintrag"
+      ],
+      [
+        "W14",
+        "31.10.",
+        "07.11.",
+        "10.11."
+      ],
+      [
+        "W15",
+        "05.11.",
+        "15.11.",
+        "16.11."
+      ],
+      [
+        "O06",
+        "01.11.",
+        "offen",
+        "02.11."
+      ],
+      [
+        "O07",
+        "08.11.",
+        "16.11.",
+        "16.11."
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-18 10:23",
+      "absender": "Mareike Rieck · Kreisverband Hafenbogen",
+      "titel": "Rundmail des Schatzmeisters",
+      "text": [
+        "Die Einladungsmail ist am 6. November versandt worden, ausdrücklich für den 22. November. Der Schatzmeister hat mir heute das Blatt vom letzten Parteitag gebracht. Er meint, damit sei seine Eintragung für O06 ausreichend.",
+        "Der Kreisvorstand hat die Anwesenheitsliste aus seiner Sitzung vom 7. November, aber nur die halbe Niederschrift. Bitte vorerst ohne Namen arbeiten. Mareike"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-18 08:20",
+      "absender": "Brückenlinie · Kreisgeschäftsführung",
+      "titel": "Beschlussbuch · Auszug vom 4. Oktober",
+      "text": [
+        "Antrag der Schatzmeisterei: Für die Erstellung der Einlasskarten verwendet das Büro künftig den Stand der Beitragsdatei am Tag vor dem Versand der Einladung. Beschlossen bei zwei Enthaltungen. Die technischen Anweisungen sollen im neuen Kalenderjahr überprüft werden.",
+        "Wortmeldung aus West laut Mitschrift: Bei späterer Aufnahme könne der Vorstand die Karte am Einlass von Hand ergänzen. Ein Änderungsantrag zur Satzung war auf der Tagesordnung nicht ausgewiesen."
+      ]
+    },
+    "rueckfrage": "Welche Regeln betreffen nur die Herstellung einer Karte? Zeige für jede Person, welche Entscheidung und welche Quelle für die Teilnahme fehlen könnten.",
+    "wege": {
+      "parteienrecht-parteiorganisation": "Entwirf den Ablauf vor Ausgabe der Stimmzettel mit Einwendungen, Entscheidung, Protokoll und Schutz der Mitgliederdaten. Trenne Delegiertenwahl und Wahlvorschlag für eine öffentliche Wahl.",
+      "rechtstheorie-rechtsphilosophie": "Vergleiche Satzung, Beschluss, tatsächliche Praxis und die Begründung einer Ausnahme nach Rang, Zuständigkeit und Zweck. Lege zwei vertretbare Auslegungen offen."
+    },
+    "blatt": "Aufnahmebuch",
+    "domain": "brueckenlinie",
+    "empfaenger": "Landesgeschäftsstelle"
+  },
+  "druckrechte": {
+    "titel": "Die US-Ausgabe von „Harbor Lights“",
+    "auftrag": "Ein kleiner Verlag erfährt vom Insolvenzantrag seiner US-Vertriebspartnerin, während die Registrierung der illustrierten Ausgabe vorbereitet wird.",
+    "eingang": {
+      "zeit": "2026-11-13 08:04",
+      "absender": "Gesa Fluth · Mondfähre Verlag",
+      "titel": "Freigabe der Dateien am Montag?",
+      "text": [
+        "Guten Tag, unser Buch „Hafenlichter“ von Carlotta Kamm gibt es seit Juni in Bremen. Die Übersetzung „Harbor Lights“ lag auf einer Lesung in Boston aus, die ersten Händlerpakete sind noch im Lager. Die Illustratorin wohnt in Zürich. Für zwei Hintergrundmotive hat die Agentur ein Bildprogramm eingesetzt.",
+        "Drüben soll North Pier Books LLC einen Insolvenzantrag gestellt haben. Die Firma hat die Zugangsdaten zum Druckportal und schuldet uns 18.000 Dollar. Was brauchen wir vor Registrierung und Versand? Wir haben weder Zahlung noch Kündigung ausgelöst. Gesa"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-11 09:16",
+      "absender": "Mondfähre Verlag · Rechteabteilung",
+      "titel": "Rechteblatt MF-82 · Nordamerika",
+      "text": [
+        "Anlage zum Vertrag mit North Pier Books LLC, Delaware. Vertrieb gedruckter englischsprachiger Exemplare in den USA bis Dezember 2028, ausschließlich. Nachdruck nur auf gesonderten Abruf des Verlags. Die Vorauszahlung von USD 18.000 ist am 30. Oktober fällig. Anwendbares Recht nach Hauptvertrag.",
+        "Autorenvertrag Kamm: Weltweite Buchrechte in deutscher und englischer Sprache. Vertrag Ben Carter, Übersetzung: US print edition, eine Auflage. Zeichnungen Iva Lüscher: Buchinnenteil, Originalausgabe. Für den englischen Umschlag gibt es eine E-Mail an die Agentur.",
+        "Auszug der Rechteabteilung für den Produktionslauf vom 16. November. Die unterschriebenen Verträge liegen im Außenarchiv."
+      ]
+    },
+    "liste": [
+      [
+        "Tag",
+        "Vorgang",
+        "Anzahl",
+        "Beleg"
+      ],
+      [
+        "18.06.",
+        "Bremen Verkauf deutsch",
+        "120",
+        "Kasse"
+      ],
+      [
+        "23.10.",
+        "Boston englische Exemplare",
+        "25",
+        "Fracht"
+      ],
+      [
+        "24.10.",
+        "Leseexemplare retour",
+        "12",
+        "Paket"
+      ],
+      [
+        "09.11.",
+        "Lager New Jersey",
+        "800",
+        "Palettenliste"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-16 08:15",
+      "absender": "Gesa Fluth · Mondfähre Verlag",
+      "titel": "US counsel sent an update",
+      "text": [
+        "Die Agentur schreibt, nur das alte Leuchtturmmotiv sei von Hand gezeichnet, Wellen und Wolken habe sie aus automatisch erzeugten Varianten ausgeschnitten. Wir haben die Ebenendatei angefordert. Das unten angehängte Schreiben kam separat aus den USA.",
+        "In Boston bekam jeder Buchhändler auf Wunsch ein Leseexemplar. Ob es auf dem Tisch einen Verkauf gab, ist unklar. Gesa"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-14 17:20",
+      "absender": "Cove & Pine · Debtor liaison",
+      "titel": "North Pier Books LLC · notice to suppliers",
+      "text": [
+        "Our client informs us that a voluntary Chapter 11 petition was filed in Delaware on November 12. Please direct correspondence concerning prepetition balances to our office. We expect to circulate the court notice and filing details separately. No decision has been made on the distribution agreement.",
+        "The remaining print files are held by an independent printer in New Jersey. Our client has requested release of 300 copies for the holiday display. We do not represent the printer and cannot confirm the title to that inventory."
+      ]
+    },
+    "rueckfrage": "Welche Unterschiede bestehen zwischen Manuskript, Bildern, Druckdaten und Büchern? Was muss vor einer Erklärung an die Partnerin unabhängig belegt werden?",
+    "wege": {
+      "us-copyright-registrierung-verlag": "Erstelle eine Rechte- und Publikationsmatrix für jedes Werk und jede Sprachfassung. Entwirf Rückfragen zu menschlichen Beiträgen und zur Verteilung in Boston.",
+      "us-bankruptcy-code": "Prüfe Verfahrensnachweis, maßgeblichen Stichtag, Altanspruch, Vertragsstatus und mögliche Grenzen weiterer Maßnahmen. Trenne Rechte am Bestand und Zahlungsforderung.",
+      "verlagsredaktion": "Bereite eine Produktionsbesprechung vor. Wer muss für Umschlag, Übersetzung und Dateien was freigeben?",
+      "verlagsrecht-buchpreisbindung": "Prüfe den Umfang der Rechtekette und formuliere eine gezielte Nachlizenzierungsanfrage für die englische Ausgabe."
+    },
+    "blatt": "Vertrieb USA",
+    "domain": "mondfaehre",
+    "empfaenger": "Kanzlei Talgarten"
+  },
+  "heizkosten": {
+    "titel": "Der Brief an die falsche Etage",
+    "auftrag": "Die Rechtsabteilung einer Vermieterin prüft Ansprüche wegen einer Betriebskostenabrechnung. Eine Rücksendung liegt noch beim Hausmeister.",
+    "eingang": {
+      "zeit": "2026-11-16 09:51",
+      "absender": "Alin Mese · Lindenriff Wohnen GmbH",
+      "titel": "Akte 17/81 für die interne Abnahme",
+      "text": [
+        "Hallo, Frau Rogg wohnt seit 2022 im dritten Stock in Bochum. Sie will von der Nebenkostenabrechnung erst im Februar erfahren haben und sagt, die Nachzahlung sei ohnehin erledigt. Unser Dienstleister hat einen Einwurf im Dezember gespeichert. Die Niederlassung will morgen über eine Klage entscheiden.",
+        "Bitte klärt den Saldo und legt einen Anlagenvorschlag an. Für den Versand ist noch nichts freigegeben. Ein Gerichtsaktenzeichen haben wir bislang nicht. Frau Rogg ist auch als Büroraummieterin im Haus geführt, unter einer eigenen Kontonummer. Grüße, Alin"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-12 14:31",
+      "absender": "Lindenriff Wohnen GmbH · Mietbuchhaltung",
+      "titel": "Wohnung 17/81 · Duplikat Abrechnung 2024",
+      "text": [
+        "An Nela Rogg, Kranichbogen 3, 3. OG links, Bochum. Abrechnungszeitraum 1. Januar bis 31. Dezember 2024. Ausfertigungsdatum 23. Dezember 2025. Blatt 4 von 4. Anteil Wohnung Heizkosten 1.487,50 EUR, übrige Betriebskosten 982,50 EUR. Vorauszahlungen 2.100 EUR. Wir bitten um Ausgleich von 370 EUR bis zum 31. Januar 2026.",
+        "Zahlungen bitte mit der Vertragsnummer 17/81 kennzeichnen. Zur Belegeinsicht sprechen Sie uns bitte an. Die Verteilerschlüssel und Kostenansätze finden Sie auf den ersten drei Seiten dieser Abrechnung.",
+        "Das Duplikat enthält nur das Ergebnisblatt. Erstellt für die Rechtsabteilung am 12. November 2026."
+      ]
+    },
+    "liste": [
+      [
+        "Datum",
+        "Vertrag",
+        "Gutschrift EUR",
+        "Verwendungszweck"
+      ],
+      [
+        "29.12.2025",
+        "17/81",
+        "0,00",
+        "Versand gebucht"
+      ],
+      [
+        "05.02.2026",
+        "17/18",
+        "370,00",
+        "Rogg NK 24"
+      ],
+      [
+        "09.02.2026",
+        "17/81",
+        "120,00",
+        "Teilbetrag vorbehaltlich"
+      ],
+      [
+        "10.02.2026",
+        "17/18",
+        "0,00",
+        "Büro"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-18 13:15",
+      "absender": "Alin Mese · Lindenriff Wohnen GmbH",
+      "titel": "Frau Rogg hat heute angerufen",
+      "text": [
+        "Die 120 Euro seien für eine Reparatur in der Wohnung gedacht gewesen. Sie hat uns den Kontoauszug angeboten. Das Schreiben vom Postdienst liegt bei. Bei 17/18 geht es nach Rücksprache mit dem Objektleiter um eine Büroeinheit im Erdgeschoss.",
+        "Die Niederlassung hält an der Idee mit der Klage fest. Der Ordner enthält nur die Beschaffungsliste, kein unterschriebenes Dokument. Bitte vermerkt das auch auf der Übergabe. Alin"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-17 16:04",
+      "absender": "Westfracht Postlauf · Zustellservice",
+      "titel": "Nachforschung WF-25-834 · Tour 12",
+      "text": [
+        "Einwurf am 30. Dezember 2025 um 10.04 Uhr gescannt. Auftraggeberdatei nennt N. Rogg, Kranichbogen 3, Eingang Erdgeschoss. Auf dem digitalen Ausschnitt ist ein Briefkasten mit dem Schild „Büro Rogg“ zu sehen. Die Aufnahme zeigt die Vorderseite des Umschlags nur teilweise.",
+        "Am 7. Januar 2026 wurde uns durch den Hausmeister eine Sendung zur Rückgabe übergeben. Er nannte einen abwesenden Büromieter. Die Nummer des Rücklaufs ist nicht lesbar."
+      ]
+    },
+    "rueckfrage": "Was ändert die Zustellinformation an der Bewertung des Zugangs? Welche Zuordnung der Zahlungen wäre ohne zusätzliche Nachweise voreilig?",
+    "wege": {
+      "rechtsabteilung-forderungsmanagement-immobilienunternehmen": "Erstelle einen entscheidungsreifen internen Vermerk mit Saldenvarianten, Zustellrisiken und dem konkreten nächsten Schritt.",
+      "schriftsatzwerkstatt-bea": "Inventarisiere die übergebenen Dokumente und kennzeichne technische Versandhindernisse ohne materielle Prüfung. Erstelle eine Übergabeliste ohne Einreichung.",
+      "aktenauszug-gerichtsverfahren": "Erstelle einen Aktenauszug vor Klageerhebung mit getrennter Chronologie von Angaben, Buchungen und Belegen. Kennzeichne den Verfahrensstand.",
+      "anlagen-zu-schriftsaetzen": "Erstelle ein Anlagenverzeichnis, ordne jede Tatsachenbehauptung dem tatsächlich vorhandenen Dokument zu und markiere fehlende Seiten.",
+      "bea-versand": "Prüfe, welche technischen Nachweise für einen elektronischen Versand fehlen. Bereite die Übergabe an die verantwortliche Person vor.",
+      "schriftsatz-versandwerkstatt": "Führe eine Eingangskontrolle für eine geplante Einreichung durch. Halte an der letzten belegbaren Freigabestufe an.",
+      "fachanwalt-miet-wohnungseigentumsrecht": "Prüfe Zugang der Abrechnung, Einwendungs- und Nachforderungsfristen sowie Erfüllung. Stelle Vermieter- und Mieterargumente gegenüber."
+    },
+    "blatt": "Buchungsjournal",
+    "domain": "lindenriff",
+    "empfaenger": "Rechtsabteilung"
+  },
+  "umleitung": {
+    "titel": "Das verschwundene Mischpult",
+    "auftrag": "Der Kulturverein vermisst ein Leihgerät. Eine ehrenamtliche Helferin ist zugleich als Schöffin tätig.",
+    "eingang": {
+      "zeit": "2026-11-10 17:56",
+      "absender": "Lene Horn · Uferklang e. V.",
+      "titel": "Bitte die Abholung am Samstag klären",
+      "text": [
+        "Guten Abend, ich mache die Kasse beim Uferklang. Unser Mischpult im Wert von 3.800 Euro war am Samstag nach dem Auftritt weg. Der Saalwart sagt, ein Mann mit einem roten Ausweis habe es für den Verleih mitgenommen. Die Verleihfirma hatte mir für Montag einen Rückruf zugesagt und meldet sich nicht. Am Tor werden die Bilder nach sieben Tagen überschrieben.",
+        "Ich bin als Schöffin beim Amtsgericht eingeteilt. Falls ich selbst als Zeugin gebraucht werde, möchte ich wissen, wem ich was melden muss. Bitte keine Namen an die Presse geben. Lene Horn"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-09 11:25",
+      "absender": "Uferklang e. V. · Materialausgabe",
+      "titel": "Rücklauf Veranstaltung 7. November",
+      "text": [
+        "Saal West, Gerät UK-48, Digitalpult im schwarzen Rollkoffer, gelbes Gurtband, letztes Inventurbild Mai. Der Verein hat dem Kulturhaus das Gerät bis 22 Uhr überlassen. Rückgabe an die besetzte Ausgabe im Foyer. Bei Abholung durch Dritte ist die Nummer aus der Bestätigung einzutragen.",
+        "Um 22.20 Uhr war der Platz unter der Bühne leer. Ein schwarzer Koffer stand im Nebenraum. Beim Öffnen fanden wir drei Kabeltrommeln. Der rote Schlüsselanhänger am Griff trägt die Ziffer 84.",
+        "Niederschrift nach telefonischen Angaben des Saalwarts vom Montag, aufgezeichnet von S. Frick. Auf dem Papierbogen ist das Rückgabefeld von UK-48 frei."
+      ]
+    },
+    "liste": [
+      [
+        "Zeit",
+        "Ort",
+        "Vorgang",
+        "Kürzel"
+      ],
+      [
+        "21:44",
+        "Bühne",
+        "Abbau beginnt",
+        "JI"
+      ],
+      [
+        "21:52",
+        "Tor",
+        "Fahrzeug angemeldet",
+        "TW"
+      ],
+      [
+        "22:02",
+        "Foyer",
+        "Koffer 84",
+        "TW"
+      ],
+      [
+        "22:20",
+        "Bühne",
+        "Suche",
+        "JI"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-11 13:22",
+      "absender": "Lene Horn · Uferklang e. V.",
+      "titel": "Wir haben heute den Fahrzettel bekommen",
+      "text": [
+        "Der Fahrer hat den Zettel fotografiert. Er will einen großen Koffer mit gelbem Band am Dienstag beim Nachbarhaus gesehen haben. Selbst gesehen habe ich nur den leeren Platz, als mich der Saalwart am Samstag um halb elf holte.",
+        "Ein Bekannter nennt schon den Namen eines Technikers im Gruppenchat. Ich möchte diesen Namen aus meiner Schilderung heraushalten, solange wir keine Bestätigung haben. Lene"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-11 08:29",
+      "absender": "Bühnendienst Nehrung · Disposition",
+      "titel": "Abschrift Fahrauftrag 884 · Tour West",
+      "text": [
+        "Auftrag 7. November, 21.50 Uhr, Saal West. Zwei Rollkoffer vom Seitentor an Haus Ost. Abholcode 884. Abgezeichnet von der Fahrerin mit Kürzel NR. Vermerk auf der Rückseite: Im Foyer nur Koffer mit Kabeln stehengelassen. Am Seitentor ein großer Rollkoffer ohne lesbaren Aufkleber.",
+        "Anlieferung 22.35 Uhr, Haus Ost, Schlüssel beim Pförtner. Eine Bestätigung des Inhalts befindet sich nicht im Fahrzeugbuch."
+      ]
+    },
+    "rueckfrage": "Welche Angaben stammen aus eigener Wahrnehmung? Vergleiche die Codes und beschreibe eine zweite mögliche Erklärung für den Verbleib.",
+    "wege": {
+      "strafanzeige-vorbereiter": "Entwirf eine sachliche Meldung ohne voreilige Zuschreibung. Prüfe, welche Spuren eilbedürftig sind und ob ein Strafantrag gesondert in Betracht kommt.",
+      "schoeffen-handelsrichter-praxis": "Prüfe allein die Rolle der ehrenamtlichen Richterin bei einer möglichen späteren Zuteilung. Entwirf eine knappe Mitteilung für diesen Fall.",
+      "aktenaufbereiter-strafrecht": "Trenne Zeugenwissen, Hörensagen und Belege in einer Chronologie. Entwirf konkrete Fragen an Fahrerin und Saalwart."
+    },
+    "blatt": "Veranstaltungsprotokoll",
+    "domain": "uferklang",
+    "empfaenger": "Vereinsberatung"
+  },
+  "meldung": {
+    "titel": "Die Nachricht für den Mietertreff",
+    "auftrag": "Eine Kanzlei soll eine kurze Meldung über die Einsicht in Abrechnungsbelege online stellen und im Mietertreff erläutern.",
+    "eingang": {
+      "zeit": "2026-11-16 10:37",
+      "absender": "Kathrin Bothe · Redaktion Westkai",
+      "titel": "Kann der Beitrag vor dem Vortrag online gehen?",
+      "text": [
+        "Hallo, Donnerstagabend bin ich beim Mietertreff in der Bücherei. Die Verwaltung hat den Leuten ein Portal für die Belege freigeschaltet. Eine Teilnehmerin bekam nur einen Link auf das Ergebnisblatt. Der Text der Agentur kommt mir sehr bestimmt vor.",
+        "Bitte prüft die Aussagen am Gesetz, bevor wir den Artikel veröffentlichen. Ich brauche eine Kurzfassung für die Website und eine Folie mit zwei Beispielen. Das Foto vom letzten Abend möchte ich dafür nur nehmen, wenn die abgebildeten Personen einverstanden sind. Kathrin"
+      ]
+    },
+    "beleg": {
+      "zeit": "2026-11-13 17:41",
+      "absender": "Wortkordel Redaktion · Entwurf WK-11",
+      "titel": "Nebenkosten direkt am Küchentisch",
+      "text": [
+        "Ab sofort bekommen alle Mieter ihre Abrechnungsbelege auf Wunsch per E-Mail zugeschickt. Das steht in Paragraf 556 Absatz 4 BGB. Ein Link auf den Saldo genügt immer. Wer binnen vier Wochen nicht reagiert, hat später keine Einwendungen mehr.",
+        "Bildtext: Beim Mietertreff am 14. Mai in der Stadtbücherei. Die beiden Teilnehmerinnen zeigen ihre Abrechnung. Bilddatei: Lesesaal-14-05.jpg. Vorgesehene Veröffentlichung am 18. November um 10 Uhr.",
+        "Randnotiz der Redaktion: Die Zahlen zur Frist stammen aus einem älteren Newsletter. Das dort verlinkte Urteil öffnet sich auf meinem Gerät nicht."
+      ]
+    },
+    "liste": [
+      [
+        "Aussage",
+        "Quelle laut Agentur",
+        "Bearbeitung"
+      ],
+      [
+        "Versand",
+        "BGB 556 Abs. 4",
+        "Entwurf"
+      ],
+      [
+        "Saldo",
+        "Telefonnotiz",
+        "keine Kopie"
+      ],
+      [
+        "Vier Wochen",
+        "Newsletter",
+        "Link fehlt"
+      ],
+      [
+        "Foto",
+        "Ordner Mai",
+        "Freigabe offen"
+      ]
+    ],
+    "nachricht": {
+      "zeit": "2026-11-17 11:28",
+      "absender": "Kathrin Bothe · Redaktion Westkai",
+      "titel": "Das Foto bitte noch nicht hochladen",
+      "text": [
+        "Der Veranstalter hat die Einwilligung nur für seine eigene gedruckte Vereinszeitung gefunden. Im Anhang die Lesekopie vom Gesetzestext. Das Gericht aus dem Newsletter konnte die Agentur nicht nennen.",
+        "Eine Frau liest am Handy. Die andere bekommt die Abrechnung auf Papier. Bitte für beide je ein kurzes Beispiel auf die Folie. Die Termineinladung ist schon verschickt. Kathrin"
+      ]
+    },
+    "anlage": {
+      "zeit": "2026-11-17 09:10",
+      "absender": "Westkai · Handbibliothek",
+      "titel": "Lesekopie · BGB § 556 Abs. 4",
+      "text": [
+        "„Der Vermieter hat dem Mieter auf Verlangen Einsicht in die der Abrechnung zugrundeliegenden Belege zu gewähren. Der Vermieter ist berechtigt, die Belege elektronisch bereitzustellen.“",
+        "Quelle der Abschrift: https://www.gesetze-im-internet.de/bgb/__556.html. Auf dem Ausdruck ist Absatz 3 nicht enthalten. Die Rechtsanwältin hat die betreffende Ausgabe des Newsletters für die Besprechung angefordert."
+      ]
+    },
+    "rueckfrage": "Welche Aussagen lassen sich am vorliegenden Ausschnitt prüfen? Markiere, was erst nach eigenem Abruf der vollständigen Norm oder durch weitere Belege geklärt werden kann.",
+    "wege": {
+      "kanzlei-website-redaktion": "Redigiere den kurzen Webtext und liefere eine getrennte Freigabeliste für Text und Bild. Plane keinen automatischen Upload.",
+      "ki-halluzinationsreduzierer": "Zerlege die Behauptungen und prüfe jede am tatsächlich zugänglichen Wortlaut. Dokumentiere auch fehlende Nachweise und die Grenzen der Lesekopie.",
+      "juristische-praesentationen": "Erstelle eine barrierearme Vortragsfolie mit zwei lebensnahen Situationen und einem kurzen Sprechtext. Vermeide pauschale Zusagen.",
+      "zitierweise-deutsches-recht": "Erstelle einen knappen Quellenvermerk für jede tragende Aussage. Trenne amtlichen Text, Abschrift und unidentifizierte Drittquelle."
+    },
+    "blatt": "Redaktionsplan",
+    "domain": "westkai",
+    "empfaenger": "Lektorat"
+  }
+}

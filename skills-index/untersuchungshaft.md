@@ -1,5 +1,7 @@
 # untersuchungshaft
 
+**Hauptskill** · [Untersuchungshaft bis zum passenden Freiheitsantrag bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=untersuchungshaft/skills/uhaft-verfahren-steuern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../untersuchungshaft/testakte/README.md)
+
 **10 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../untersuchungshaft/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

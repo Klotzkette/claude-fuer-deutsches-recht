@@ -1,3 +1,9 @@
+## Landesverfassungsrecht 1.0.0 und Fallwerkstatt
+
+Die 16 Länderskills verbinden die Prüfung von Organrechten, Grundrechten und Wahlen mit regionalen Entscheidungen, Verfassungstext und je einer zweistufigen Testakte. Jedes Handbuch ist als PDF mit Lesezeichen verfügbar.
+
+Der [Weg zur ersten Akte](docs/plugin-arbeitswege.md) führt für jedes Plugin zum Hauptskill und zu passenden Unterlagen. Die [Fallwerkstatt](docs/fallwerkstatt/README.md) umfasst 17 Vorgänge mit mehreren beruflichen Perspektiven und Nachlieferungen für 16 bestehende Fälle. Die Beschreibungen in den Plugin-Anleitungen und im Skillverzeichnis erklären den jeweiligen Arbeitsauftrag.
+
 ## Kostenhilfe 1.0.2, SCHUFA und Aktennavigation
 
 Die Kostenhilfe trennt belegten Vermögensverbrauch von zurechenbarer Bedürftigkeit, ergänzt die Prognose zur Härte und präzisiert Beratungshilfe in Strafsachen und den Schutz laufender Fristen. Die Synchronisierung prüft bei unveränderten Ausgaben auch die belegten historischen Fachstände des AGB-Skills. Die SCHUFA-Übung zu Mara Vogt enthält eine eigenständige Meldungsakte, und die Familienrechts-README führt zur Weber-Werkstatt.

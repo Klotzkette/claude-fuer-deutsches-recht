@@ -6376,6 +6376,7 @@ EXACT_PROFILE_KEYS: dict[str, str] = {
     "normenkontrollrat-nkr": "nkr",
     "nachbarschaftsstreit-pruefer": "nachbar",
     "allgemeines-notariat": "notariat",
+    "landesverfassungsrecht": "verfass",
     "beratungshilfe-prozesskostenhilfe": "zivilprozess",
     "aktenanleger": "anwaltschaft-generell",
     "umwandlungssteuerrecht": "steuer",

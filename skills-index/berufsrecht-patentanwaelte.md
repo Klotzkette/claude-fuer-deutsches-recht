@@ -1,5 +1,7 @@
 # berufsrecht-patentanwaelte
 
+**Hauptskill** · [Patentanwaltliches Mandat bis zur berufsrechtlichen Lösung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=berufsrecht-patentanwaelte/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/nebenraum/README.md)
+
 **9 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../berufsrecht-patentanwaelte/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

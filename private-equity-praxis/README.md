@@ -1,5 +1,9 @@
 # Private Equity Praxis
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Private-Equity-Transaktion und Managementbeteiligung ausarbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/private-equity-praxis.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/private-equity-praxis.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/private-equity-praxis.md).
 
-Startsatz für Private Equity Praxis:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Private Equity Praxis**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Berechne unerlaubte Abflüsse anhand unserer Locked-Box-Ausnahmen.
 
 ## Downloads
 
@@ -129,7 +133,7 @@ English: Complete list of all 9 skills in this plugin. Both links in each row do
 | [`due-diligence-und-risikopruefung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/due-diligence-und-risikopruefung-bearbeiten/SKILL.md) | Private Equity Praxis: Due Diligence und Risikoprüfung: Datenraum, Verträge, Personal, IP, IT, Compliance und erkennbare Risiken belegen und für die Transaktion bewerten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/due-diligence-und-risikopruefung-bearbeiten/SKILL.md) |
 | [`finanzierung-und-beteiligung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/finanzierung-und-beteiligung-bearbeiten/SKILL.md) | Private Equity Praxis: Finanzierung und Beteiligung: Equity, Darlehen, Wandlung, Sicherheiten, Gesellschafterdarlehen und Kapitalmaßnahmen anhand der Vertragsunterlagen gestalten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/finanzierung-und-beteiligung-bearbeiten/SKILL.md) |
 | [`governance-und-gesellschafter-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/governance-und-gesellschafter-bearbeiten/SKILL.md) | Private Equity Praxis: Governance und Gesellschafter: Beteiligungsrechte, Organe, Beirat, Management, Vergütung und Exit im Gesellschaftsvertrag abstimmen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/governance-und-gesellschafter-bearbeiten/SKILL.md) |
-| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/juristischer-argumentationskern/SKILL.md) | Private-Equity-Transaktion und Managementbeteiligung ausarbeiten. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert vollständige Investitions- oder Beteiligungsregelung beziehungsweise Investment-Memo mit b... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/juristischer-argumentationskern/SKILL.md) |
+| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/juristischer-argumentationskern/SKILL.md) | Private-Equity-Transaktion und Managementbeteiligung ausarbeiten. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert vollständige Investitions- oder Beteiligungsregelung beziehungsweise Investment-Memo mit berechneter Exit-/Leaver-Wirkung und vollziehbarer Struktur. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/juristischer-argumentationskern/SKILL.md) |
 | [`kaufvertrag-und-preis-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/kaufvertrag-und-preis-bearbeiten/SKILL.md) | Private Equity Praxis: Kaufvertrag und Preis: Kaufgegenstand, Kaufpreis, Garantien, Freistellungen, Haftung und Anpassungsmechanik ausformulieren. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/kaufvertrag-und-preis-bearbeiten/SKILL.md) |
 | [`krise-und-streit-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/krise-und-streit-bearbeiten/SKILL.md) | Private Equity Praxis: Krise und Streit: Sanierung, Insolvenz, Sanierungsgewinn, Organhaftung und Transaktionsstreit mit dem richtigen Anspruchsinhaber prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/krise-und-streit-bearbeiten/SKILL.md) |
 | [`signing-und-vollzug-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/signing-und-vollzug-bearbeiten/SKILL.md) | Private Equity Praxis: Signing und Vollzug: Bedingungen, Unterschriften, Notar, Register, Closing, Übertragung und Integration bis zur dokumentierten Umsetzung führen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=private-equity-praxis/skills/signing-und-vollzug-bearbeiten/SKILL.md) |

@@ -1,5 +1,9 @@
 # 1. Bauvergabe: Unterlagen
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Bauvergabebedarf in konsistente Vergabeunterlagen übersetzen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/bauvergabe-unterlagen-steuern/SKILL.md) · [Einzelaufgabe wählen](../../skills-index/bauvergabe-unterlagen.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../../skills-index/bauvergabe-unterlagen.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../../skills-index/bauvergabe-unterlagen.md).
 
-Startsatz für 1. Bauvergabe: Unterlagen:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für 1. Bauvergabe: Unterlagen**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Gleiche das Leistungsverzeichnis mit den Planständen ab und entwirf die fehlenden Positionen.
 
 ## Downloads
 
@@ -142,12 +146,12 @@ English: Complete list of all 11 skills in this plugin. Both links in each row d
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
 | [`bauarten-schnittstellen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/bauarten-schnittstellen/SKILL.md) | Übertragen Sie die Unterlagenprüfung auf Klinik- und Apothekenbau, Hallen, Wohnungsbau, Tunnel, Straßen, Autobahnen und Schutzplanken. Technische Besonderheiten werden fachlich belegt und in kalkulierbare Vertragsanforderungen übersetzt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/bauarten-schnittstellen/SKILL.md) |
-| [`bauvergabe-unterlagen-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/bauvergabe-unterlagen-steuern/SKILL.md) | Bauvergabebedarf in konsistente Vergabeunterlagen übersetzen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschlie... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/bauvergabe-unterlagen-steuern/SKILL.md) |
+| [`bauvergabe-unterlagen-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/bauvergabe-unterlagen-steuern/SKILL.md) | Bauvergabebedarf in konsistente Vergabeunterlagen übersetzen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/bauvergabe-unterlagen-steuern/SKILL.md) |
 | [`bedarf-planungsreife`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/bedarf-planungsreife/SKILL.md) | Überführen Sie Bauherrenziele und Planungsunterlagen in einen kalkulierbaren Beschaffungsgegenstand. Der Skill stellt rechtliche Vergabereife fest; er ersetzt keine Architektur-, Tragwerks-, TGA- oder Baugrundplanung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/bedarf-planungsreife/SKILL.md) |
 | [`eignung-nachweise`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/eignung-nachweise/SKILL.md) | Entwerfen Sie verhältnismäßige Eignungskriterien und eine eindeutige Nachweisliste für die Bauvergabe unter Berücksichtigung der Erleichterungen von 2026. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/eignung-nachweise/SKILL.md) |
 | [`leistungsbeschreibung-gaeb`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/leistungsbeschreibung-gaeb/SKILL.md) | Prüfen und redigieren Sie Leistungsverzeichnisse sowie deren digitale Austauschfassung auf eindeutige, vollständige und kalkulierbare Leistungsangaben. Kennzeichnen Sie technisch nicht belegbare Aussagen statt sie zu erfinden. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/leistungsbeschreibung-gaeb/SKILL.md) |
 | [`losbildung-gu`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/losbildung-gu/SKILL.md) | Entwickeln und begründen Sie Fach- und Teillose oder eine tragfähige Zusammenfassung. Prüfen Sie Generalunternehmermodelle anhand des aktuellen Losgrundsatzes statt anhand organisatorischer Bequemlichkeit. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/losbildung-gu/SKILL.md) |
-| [`rechtsregime-auftragswert`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/rechtsregime-auftragswert/SKILL.md) | Bestimmen Sie vor der Unterlagenerstellung Auftraggebereigenschaft, Bauauftragsbegriff, Wert und anwendbare Fassung. Eine kommunale Beteiligung, eine Krankenhausnutzung oder die Bezeichnung Generalunternehmer genügt für die Einordnung al... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/rechtsregime-auftragswert/SKILL.md) |
+| [`rechtsregime-auftragswert`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/rechtsregime-auftragswert/SKILL.md) | Bestimmen Sie vor der Unterlagenerstellung Auftraggebereigenschaft, Bauauftragsbegriff, Wert und anwendbare Fassung. Eine kommunale Beteiligung, eine Krankenhausnutzung oder die Bezeichnung Generalunternehmer genügt für die Einordnung allein nicht. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/rechtsregime-auftragswert/SKILL.md) |
 | [`technische-spezifikationen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/technische-spezifikationen/SKILL.md) | Gestalten Sie leistungsbezogene technische Anforderungen so, dass Sicherheitsbedarf, Wettbewerb, Barrierefreiheit und Gleichwertigkeit zusammenpassen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/technische-spezifikationen/SKILL.md) |
 | [`unterlagen-freigabe`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/unterlagen-freigabe/SKILL.md) | Führen Sie den abschließenden Konsistenz-, Rechts- und Kalkulationscheck durch und übergeben Sie einen eindeutigen Stand an das Vergabeverfahren. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/unterlagen-freigabe/SKILL.md) |
 | [`vertragsbedingungen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/vertragsbedingungen/SKILL.md) | Erstellen und prüfen Sie abgestimmte Vertragsbedingungen mit klarem Leistungs-, Vergütungs-, Termin- und Änderungsregime. Vergaberecht und zivilrechtliche Wirksamkeit sind getrennt zu beurteilen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-unterlagen/skills/vertragsbedingungen/SKILL.md) |

@@ -1,5 +1,7 @@
 # allgemeines-notariat
 
+**Hauptskill** · [Notarielles Amtsgeschäft vom Erstkontakt bis zum Vollzug führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=allgemeines-notariat/skills/amtsgeschaeft-fuehren/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../allgemeines-notariat/testakten/README.md)
+
 **10 Skills** · Stand `v1.0.0`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../allgemeines-notariat/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

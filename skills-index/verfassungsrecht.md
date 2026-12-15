@@ -1,5 +1,7 @@
 # verfassungsrecht
 
+**Hauptskill** · [Verfassungsrechtlichen Auftrag bis zur zulässigen Eingabe führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verfassungsrecht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../verfassungsrecht/README.md#zugeordnete-testakten)
+
 **9 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../verfassungsrecht/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

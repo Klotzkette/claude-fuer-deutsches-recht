@@ -2,7 +2,7 @@
 
 Eine Detailseite pro Plugin mit allen Skills, Beschreibungen und Einzel-Downloads. Stand: `v500.0.0`.
 
-Wähle ein Plugin, um unter den 3198 Skills den passenden Arbeitsablauf zu finden. Jede Detailseite enthält die Beschreibungen und direkten Markdown-Downloads dieses Plugins.
+Wähle ein Plugin, um unter den 3214 Skills den passenden Arbeitsablauf zu finden. Jede Detailseite enthält die Beschreibungen und direkten Markdown-Downloads dieses Plugins.
 
 Each plugin has a page with its skill descriptions and individual Markdown downloads. Select a plugin and choose `Download MD` to save a skill.
 
@@ -233,6 +233,7 @@ Alphabetisch sortiert: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F
 
 ### L
 
+- [landesverfassungsrecht](./landesverfassungsrecht.md) (16 Skills)
 - [leasingrecht-praxis](./leasingrecht-praxis.md) (11 Skills)
 - [legistik-werkstatt](./legistik-werkstatt.md) (14 Skills)
 - [liquiditaetsplanung](./liquiditaetsplanung.md) (12 Skills)
@@ -399,6 +400,8 @@ Alphabetisch sortiert: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F
 ## Hauptskills
 
 Beginne einen Vorgang mit dem Hauptskill des passenden Plugins. Gib den Auftrag und die vorhandenen Unterlagen mit. Für eine einzelne Teilfrage findest du die Fachskills auf der Plugin-Detailseite.
+
+Beim [Landesverfassungsrecht](./landesverfassungsrecht.md) hat jedes Bundesland einen eigenen Hauptskill. Der Tabelleneintrag führt zur Länderwahl.
 
 | Plugin | Hauptskill als Markdown |
 | --- | --- |
@@ -588,6 +591,7 @@ Beginne einen Vorgang mit dem Hauptskill des passenden Plugins. Gib den Auftrag 
 | [krankenkassenrecht-krankenversicherung](./krankenkassenrecht-krankenversicherung.md) | [`juristischer-argumentationskern` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenkassenrecht-krankenversicherung/skills/juristischer-argumentationskern/SKILL.md) |
 | [kriegsdienstverweigerung-wehrdienst](./kriegsdienstverweigerung-wehrdienst.md) | [`juristischer-argumentationskern` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kriegsdienstverweigerung-wehrdienst/skills/juristischer-argumentationskern/SKILL.md) |
 | [krisenfrueherkennung-starug](./krisenfrueherkennung-starug.md) | [`juristischer-argumentationskern` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krisenfrueherkennung-starug/skills/juristischer-argumentationskern/SKILL.md) |
+| [landesverfassungsrecht](./landesverfassungsrecht.md) | [`baden-wuerttemberg-verfassung-pruefen` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=landesverfassungsrecht/skills/baden-wuerttemberg-verfassung-pruefen/SKILL.md) |
 | [leasingrecht-praxis](./leasingrecht-praxis.md) | [`juristischer-argumentationskern` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=leasingrecht-praxis/skills/juristischer-argumentationskern/SKILL.md) |
 | [legistik-werkstatt](./legistik-werkstatt.md) | [`juristischer-argumentationskern` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=legistik-werkstatt/skills/juristischer-argumentationskern/SKILL.md) |
 | [liquiditaetsplanung](./liquiditaetsplanung.md) | [`juristischer-argumentationskern` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=liquiditaetsplanung/skills/juristischer-argumentationskern/SKILL.md) |

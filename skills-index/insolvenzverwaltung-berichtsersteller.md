@@ -1,5 +1,7 @@
 # insolvenzverwaltung-berichtsersteller
 
+**Hauptskill** · [Insolvenzbericht aus Akte und Rechnung fertigstellen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzverwaltung-berichtsersteller/skills/berichtserstellung-steuern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../insolvenzverwaltung-berichtsersteller/README.md#zugeordnete-testakten)
+
 **11 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../insolvenzverwaltung-berichtsersteller/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

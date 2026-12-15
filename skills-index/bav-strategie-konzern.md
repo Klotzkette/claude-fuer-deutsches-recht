@@ -1,5 +1,7 @@
 # bav-strategie-konzern
 
+**Hauptskill** · [Betriebliche Altersversorgung im Konzern rechtssicher gestalten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bav-strategie-konzern/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../bav-strategie-konzern/README.md#zugeordnete-testakten)
+
 **10 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../bav-strategie-konzern/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

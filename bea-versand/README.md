@@ -2,6 +2,10 @@
 
 # 1. beA-Versand
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Hauptdokument und Anlagen versandfertig aufbereiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bea-versand/skills/bea-anlagen-versand/SKILL.md) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/heizkosten/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 <!-- decimal-anchor --> <a id="was-ist-das-hier"></a>
 

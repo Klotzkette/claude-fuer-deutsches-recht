@@ -1,5 +1,7 @@
 # ki-vo-ai-act-pruefer
 
+**Hauptskill** · [KI-Vorhaben durch Einstufung, Pflichten und Ergebnis führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-vo-ai-act-pruefer/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../ki-vo-ai-act-pruefer/README.md#zugeordnete-testakten)
+
 **12 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../ki-vo-ai-act-pruefer/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

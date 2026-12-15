@@ -2826,6 +2826,15 @@
       "theme": "zivilprozess",
       "mode": "prompt",
       "rationale": "Hilfeart, Verfahrensstand, laufende Frist und Bedürftigkeit auseinanderhalten; den Rechenweg und den statthaften Rechtsbehelf sichtbar machen und eine Nachreichung im betroffenen Schriftstück verarbeiten."
+    },
+    "landesverfassungsrecht": {
+      "entry_skills": [
+        "baden-wuerttemberg-verfassung-pruefen"
+      ],
+      "theme": "verfass",
+      "mode": "prompt",
+      "rationale": "Der alphabetische Einstieg klärt das Bundesland. Jedes der 16 Länder hat einen vollständigen Hauptworkflow bis zur Stellungnahme.",
+      "plain_labels": true
     }
   }
 }

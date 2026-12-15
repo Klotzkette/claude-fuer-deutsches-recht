@@ -1,5 +1,9 @@
 # Aktenanleger
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Akte anlegen und in die Bearbeitung geben (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aktenanleger/skills/akte-anlegen/SKILL.md) · [Einzelaufgabe wählen](../skills-index/aktenanleger.md#skills-in-diesem-plugin) · [Testakten](testakten/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

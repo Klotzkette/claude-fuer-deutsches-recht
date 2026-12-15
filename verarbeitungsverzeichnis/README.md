@@ -1,5 +1,9 @@
 # 1. Verarbeitungsverzeichnis
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Verarbeitungsvorgänge bis zum belastbaren Verzeichnis erfassen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/verarbeitungsverzeichnis-steuern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/verarbeitungsverzeichnis.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/verarbeitungsverzeichnis.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/verarbeitungsverzeichnis.md).
 
-Startsatz für 1. Verarbeitungsverzeichnis:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für 1. Verarbeitungsverzeichnis**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Legen Sie unser Verzeichnis von Verarbeitungstätigkeiten an und prüfen Sie die DSFA-Fragen.
 
 ## Downloads
 
@@ -161,7 +165,7 @@ English: Complete list of all 8 skills in this plugin. Both links in each row do
 | [`rechtsgrundlagen-loeschung-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/rechtsgrundlagen-loeschung-pruefen/SKILL.md) | Prüft je Verarbeitung den konkreten Zweck, die tragende Rechtsgrundlage und die Löschlogik. Unterscheidet Erlaubnis, Informationspflicht, Aufbewahrung und technische Umsetzung und dokumentiert offene Nachweise. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/rechtsgrundlagen-loeschung-pruefen/SKILL.md) |
 | [`risiken-dsfa-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/risiken-dsfa-pruefen/SKILL.md) | Bewertet konkrete Risiken einer Verarbeitung für betroffene Menschen und prüft die DSFA-Pflicht anhand der DSGVO und einschlägiger Aufsichtslisten. Hält interne Priorität, begründete Entscheidung und erneute Prüfung getrennt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/risiken-dsfa-pruefen/SKILL.md) |
 | [`verarbeitungen-erheben`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/verarbeitungen-erheben/SKILL.md) | Ermittelt konkrete Verarbeitungstätigkeiten aus Betriebsabläufen, Verträgen und Systemlisten. Trennt Zwecke, Datenschutzrollen und Beleglücken und übergibt belastbare Angaben für das Verarbeitungsverzeichnis. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/verarbeitungen-erheben/SKILL.md) |
-| [`verarbeitungsverzeichnis-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/verarbeitungsverzeichnis-steuern/SKILL.md) | Verarbeitungsvorgänge bis zum belastbaren Verzeichnis erfassen. Verarbeitet vorhandene Unterlagen, verbindet entscheidende Fachprüfungen und belegte Quellen, erstellt das beauftragte Ergebnis und führt denselben Vorgang nach neuen Angabe... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/verarbeitungsverzeichnis-steuern/SKILL.md) |
+| [`verarbeitungsverzeichnis-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/verarbeitungsverzeichnis-steuern/SKILL.md) | Verarbeitungsvorgänge bis zum belastbaren Verzeichnis erfassen. Verarbeitet vorhandene Unterlagen, verbindet entscheidende Fachprüfungen und belegte Quellen, erstellt das beauftragte Ergebnis und führt denselben Vorgang nach neuen Angaben fort. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/verarbeitungsverzeichnis-steuern/SKILL.md) |
 | [`verzeichnis-ausgeben`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/verzeichnis-ausgeben/SKILL.md) | Erzeugt konsistente Ausgaben des Verarbeitungsverzeichnisses mit Rollenansichten, Quellenstand und offenen Aufgaben. Prüft lesbare Dateien, Excel-Rückimport und Formatgrenzen und bereitet eine konkrete interne oder behördliche Vorlage vor. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/verzeichnis-ausgeben/SKILL.md) |
 | [`verzeichnis-erstellen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/verzeichnis-erstellen/SKILL.md) | Erstellt aus geprüften Angaben ein versioniertes Verzeichnis mit getrennten Verantwortlichen- und Auftragsverarbeiteransichten. Ordnet Mindestangaben, Zusatzprüfungen, Quellen und offene Aufgaben eindeutigen Tätigkeiten zu. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verarbeitungsverzeichnis/skills/verzeichnis-erstellen/SKILL.md) |
 

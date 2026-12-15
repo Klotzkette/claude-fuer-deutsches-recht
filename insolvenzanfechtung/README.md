@@ -1,5 +1,9 @@
 # Insolvenzanfechtung
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Insolvenzanfechtung handlungs- und beweisbezogen ausarbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzanfechtung/skills/anfechtung-steuern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/insolvenzanfechtung.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 [Oberordner Insolvenzrecht – alle eigenständigen Plugins nach Aufgabe](../insolvenzrecht-plugins/README.md)
 
 <!-- BEGIN direkt-loslegen (autogen) -->
@@ -32,17 +36,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/insolvenzanfechtung.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/insolvenzanfechtung.md).
 
-Startsatz für Insolvenzanfechtung:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Insolvenzanfechtung**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Verteidigen Sie den Lieferanten gegen diese insolvenzrechtliche Rückforderung.
 
 ## Downloads
 
@@ -174,7 +178,7 @@ English: Complete list of all 11 skills in this plugin. Both links in each row d
 
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
-| [`anfechtung-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzanfechtung/skills/anfechtung-steuern/SKILL.md) | Insolvenzanfechtung handlungs- und beweisbezogen ausarbeiten. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert bezifferte Anfechtungsforderung, Klage oder Abwehr mit je Handlung vollständiger Tatbestands-... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzanfechtung/skills/anfechtung-steuern/SKILL.md) |
+| [`anfechtung-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzanfechtung/skills/anfechtung-steuern/SKILL.md) | Insolvenzanfechtung handlungs- und beweisbezogen ausarbeiten. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert bezifferte Anfechtungsforderung, Klage oder Abwehr mit je Handlung vollständiger Tatbestands- und Beweisführung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzanfechtung/skills/anfechtung-steuern/SKILL.md) |
 | [`bargeschaeft-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzanfechtung/skills/bargeschaeft-pruefen/SKILL.md) | Prüft unmittelbare und gleichwertige Gegenleistung sowie Unlauterkeit bei der Bargeschäftsausnahme. Ordnet Lieferung, Vorkasse, Arbeitsentgelt und Verrechnung einzeln zu; liefert einen belastbaren Austauschvermerk. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzanfechtung/skills/bargeschaeft-pruefen/SKILL.md) |
 | [`deckung-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzanfechtung/skills/deckung-pruefen/SKILL.md) | Prüft die Deckungsanfechtung anhand von Anspruch, Fälligkeit, Leistungsart, Zeitraum und Empfängerwissen. Unterscheidet kongrünte und inkongrünte Deckung und erstellt eine vorgangsbezogene Anspruchs- oder Verteidigungsmatrix. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzanfechtung/skills/deckung-pruefen/SKILL.md) |
 | [`gesellschafterfinanzierung`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzanfechtung/skills/gesellschafterfinanzierung/SKILL.md) | Prüft Darlehen, darlehensgleiche Forderungen, Sicherheiten und Rückzahlungen mit Gesellschafterbezug. Klärt Beteiligung, Einfluss, Regress und Ausnahmen; liefert eine Finanzierungschronologie mit Anspruchs- und Verteidigungsvarianten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzanfechtung/skills/gesellschafterfinanzierung/SKILL.md) |

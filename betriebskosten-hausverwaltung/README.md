@@ -1,5 +1,9 @@
 # 1. Betriebskosten und Hausverwaltung
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Betriebskosten von Belegen bis zur geprüften Abrechnung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=betriebskosten-hausverwaltung/skills/belege-bis-zur-abrechnung/SKILL.md) · [Einzelaufgabe wählen](../skills-index/betriebskosten-hausverwaltung.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

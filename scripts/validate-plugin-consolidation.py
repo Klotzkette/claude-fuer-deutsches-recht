@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 import subprocess
 
-from akten_erhaltungsfassungen import modefuchs_belegt, register as aktenregister, vorher as vor_aktenausgabe
+from akten_erhaltungsfassungen import fallnachtrag, modefuchs_belegt, register as aktenregister, vorher as vor_aktenausgabe
 from akteneingang.verweise import central_row
 from consolidation_editions import archived, previous, register as edition_register, sha
 from familienkurs_akten import kursreadme_slug, vor_kursverweis
@@ -81,7 +81,8 @@ def same_stored_blob(path: Path, expected: str, root: Path, name: str, baseline:
     aktenfassung = aktenregister(root).get("dateien", {}).get(name)
     readme_edition = Path(name).name == "README.md" and name in platform_readmes(root)
     if (readme_edition or name in proof.get("edition", {}) or name in proof.get("preceding", {})
-            or aktenfassung or modefuchs_belegt(root, name) or kursreadme_slug(name)):
+            or aktenfassung or name in fallnachtrag(root).get("dateien", {})
+            or modefuchs_belegt(root, name) or kursreadme_slug(name)):
         try:
             original = vor_kursverweis(name, before_platform500(root, name, path.read_bytes()))
             content = previous(root, name, vor_aktenausgabe(root, name, original))
@@ -93,8 +94,10 @@ def same_stored_blob(path: Path, expected: str, root: Path, name: str, baseline:
     elif git_blob(path) == expected:
         return True
     if Path(name).name == "README.md" and name.startswith("testakten/"):
+        belegte_zeile = ((aktenfassung or {}).get("eingangstabelle_sha256")
+                         or fallnachtrag(root).get("eingangszeilen", {}).get(name))
         content = before_intake_links(name, path.read_bytes() if content is None else content,
-                                      belegte_zeile=(aktenfassung or {}).get("eingangstabelle_sha256"))
+                                      belegte_zeile=belegte_zeile)
         if content_blob(content) == expected:
             return True
     if not baseline:

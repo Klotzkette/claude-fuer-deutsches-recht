@@ -3,6 +3,10 @@
 
 # 1. Grundstücksrecherche
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Grundstücksrecherche bis zum belegten Ergebnis steuern (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundstuecksrecherche/skills/grundstuecksrecherche-starten/SKILL.md) · [Einzelaufgabe wählen](../skills-index/grundstuecksrecherche.md#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/hofzufahrt/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 <!-- decimal-anchor --> <a id="lokale-app-starten"></a>
 
@@ -53,7 +57,7 @@ English: Use `Vorgang` → `Website als ZIP herunterladen`, extract the complete
 
 [Plugin als ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/paketpflege-20261122-v445.36.9/grundstuecksrecherche.zip) · [Plugin-Dateien](.) · [Repository](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Skills dieses Plugins](../skills-index/grundstuecksrecherche.md) · [Download-Index](../ASSET_INDEX.md)
 
-Das ZIP ist der Installationsweg nach Veröffentlichung dieser Version; der lokale Start verwendet die Dateien im Arbeitsverzeichnis.
+Das ZIP dient der Installation. Für den lokalen Start verwenden Sie die Dateien im Arbeitsverzeichnis.
 <!-- END direkt-loslegen (autogen) -->
 
 <!-- decimal-anchor --> <a id="stadt-und-flurstücke"></a>

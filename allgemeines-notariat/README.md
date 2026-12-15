@@ -1,5 +1,9 @@
 # Allgemeines Notariat
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Notarielles Amtsgeschäft vom Erstkontakt bis zum Vollzug führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=allgemeines-notariat/skills/amtsgeschaeft-fuehren/SKILL.md) · [Einzelaufgabe wählen](../skills-index/allgemeines-notariat.md#skills-in-diesem-plugin) · [Testakten](testakten/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

@@ -1,5 +1,9 @@
 # BGB BT Prüfer
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Besonderes Schuldrecht vom Vertragstyp zur passenden Rechtsfolge prüfen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/bgb-bt-pruefer.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/bgb-bt-pruefer.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/bgb-bt-pruefer.md).
 
-Startsatz für BGB BT Prüfer:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für BGB BT Prüfer**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Fordern Sie einen Vorschuss zur Beseitigung eines Werkmangels nach ergebnisloser Nacherfüllungsfrist.
 
 ## Downloads
 
@@ -160,7 +164,7 @@ English: Complete list of all 10 skills in this plugin. Both links in each row d
 | [`bereicherung-und-rueckabwicklung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/bereicherung-und-rueckabwicklung-bearbeiten/SKILL.md) | BGB BT Prüfer: Bereicherung und Rückabwicklung: Entreicherung, Leistungsbeziehung, Eingriff und Rückabwicklung nach dem richtigen Anspruch prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/bereicherung-und-rueckabwicklung-bearbeiten/SKILL.md) |
 | [`delikt-und-gesetzliche-ansprueche-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/delikt-und-gesetzliche-ansprueche-bearbeiten/SKILL.md) | BGB BT Prüfer: Delikt und gesetzliche Ansprüche: Delikt, Geschäftsführung ohne Auftrag und weitere gesetzliche Ansprüche mit Zurechnung und Schaden prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/delikt-und-gesetzliche-ansprueche-bearbeiten/SKILL.md) |
 | [`einwendungen-fristen-und-durchsetzung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/einwendungen-fristen-und-durchsetzung-bearbeiten/SKILL.md) | BGB BT Prüfer: Einwendungen Fristen und Durchsetzung: Einwendungen, Einreden, Fristen, Beweislast und Durchsetzung bis zum konkreten Arbeitsprodukt verbinden. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/einwendungen-fristen-und-durchsetzung-bearbeiten/SKILL.md) |
-| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/juristischer-argumentationskern/SKILL.md) | Besonderes Schuldrecht vom Vertragstyp zur passenden Rechtsfolge prüfen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebni... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/juristischer-argumentationskern/SKILL.md) |
+| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/juristischer-argumentationskern/SKILL.md) | Besonderes Schuldrecht vom Vertragstyp zur passenden Rechtsfolge prüfen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/juristischer-argumentationskern/SKILL.md) |
 | [`kaltstart-triage`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/kaltstart-triage/SKILL.md) | Für BGB BT Kommandocenter: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/kaltstart-triage/SKILL.md) |
 | [`rechtsgeschaeft-und-wirksamkeit-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/rechtsgeschaeft-und-wirksamkeit-bearbeiten/SKILL.md) | BGB BT Prüfer: Rechtsgeschäft und Wirksamkeit: Erklärung, Geschäftsfähigkeit, Vertretung, Form, Irrtum und Wirksamkeit anhand des Geschehens prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/rechtsgeschaeft-und-wirksamkeit-bearbeiten/SKILL.md) |
 | [`sachen-sicherung-und-forderungswechsel-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/sachen-sicherung-und-forderungswechsel-bearbeiten/SKILL.md) | BGB BT Prüfer: Sachen Sicherung und Forderungswechsel: Eigentum, Besitz, Sicherung, Abtretung, Aufrechnung und Schuldwechsel anhand der Rechtsbeziehungen klären. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-bt-pruefer/skills/sachen-sicherung-und-forderungswechsel-bearbeiten/SKILL.md) |

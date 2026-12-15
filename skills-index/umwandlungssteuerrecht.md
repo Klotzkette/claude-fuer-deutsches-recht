@@ -1,5 +1,7 @@
 # umwandlungssteuerrecht
 
+**Hauptskill** · [Umwandlung steuerlich begleiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=umwandlungssteuerrecht/skills/umwandlung-steuerlich-begleiten/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../umwandlungssteuerrecht/testakten/README.md)
+
 **8 Skills** · Stand `v445.36.10`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../umwandlungssteuerrecht/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

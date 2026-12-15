@@ -1,5 +1,7 @@
 # rechtsberatungsstelle
 
+**Hauptskill** · [Beratungsanliegen bis zur verständlichen Handlungshilfe bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=rechtsberatungsstelle/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../rechtsberatungsstelle/README.md#zugeordnete-testakten)
+
 **9 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../rechtsberatungsstelle/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)
