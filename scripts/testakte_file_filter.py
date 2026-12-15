@@ -17,6 +17,7 @@ import re
 import zipfile
 
 from familienkurs_akten import FAMILIENAKTEN, KURSORDNER
+from release_routing import SCHEIDUNGSDRAMA
 
 TEXT_EXTS = {".md", ".txt", ".csv", ".eml"}
 CONTENT_SCAN_EXTS = TEXT_EXTS | {".docx", ".xlsx", ".odt", ".json", ".xml", ".yaml", ".yml", ".x83", ".x84"}
@@ -268,7 +269,8 @@ def is_export_meta_file(path: Path, testakte_dir: Path) -> bool:
     relative = path.relative_to(testakte_dir)
     # Die separat bezogenen Kursausgaben haben eigene ZIPs. Ihre beiden Stufen
     # gehören nicht zum historischen Bestand der jeweiligen PDF-/ZIP-Fassung.
-    if testakte_dir.name in FAMILIENAKTEN and relative.parts[0] in KURSORDNER:
+    if (testakte_dir.name in FAMILIENAKTEN and testakte_dir.name != SCHEIDUNGSDRAMA
+            and relative.parts[0] in KURSORDNER):
         return True
     if relative.parts[0] == INSOLVENZ_PRUEFMATERIAL:
         return True

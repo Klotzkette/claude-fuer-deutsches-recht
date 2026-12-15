@@ -18,6 +18,10 @@ Das neue Plugin `beratungshilfe-prozesskostenhilfe` führt in 17 Skills durch Be
 
 Die Statthaftigkeit der Anhörungsrüge gegen die richterliche Entscheidung im Beratungshilfeverfahren ist begründet und von der Rechtsprechung des Bundesgerichtshofs zur Prozesskostenhilfe abgegrenzt. Für Rechtsbehelfe im Beratungshilfeverfahren vertritt das Plugin mit Begründung, dass keine Gerichtsgebühr entsteht, und kennzeichnet die Frage als höchstrichterlich offen, mit der Gegenansicht der Oberlandesgerichte und dem Kostenrisiko. Normen und Beträge sind am 11. und 12. Dezember 2026 am Gesetzestext geprüft, Entscheidungen des Bundesgerichtshofs am amtlichen Text; jede Entscheidung trägt in der Quellenkarte einen Prüfstatus. [Quellenkarte](beratungshilfe-prozesskostenhilfe/references/quellen.md) · [Rechenwerte](beratungshilfe-prozesskostenhilfe/references/rechenwerte.md) · [Vermögenseinsatz und Härte](beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md)
 
+# Familienakte Trüffelberch – Mandatsübernahme
+
+Die [Familienakte Trüffelberch](testakten/scheidungsdrama/README.md) enthält die Mandatsnachreichung mit Gerichtspost, Belegen aus Jugendamt und Standesamt sowie zu Immobilie, Beruf und Privatvermögen. Originalformat-ZIP, Einzel-PDF-ZIP und Gesamt-PDF bilden dieselben Unterlagen ab.
+
 # Paketnavigation 445.36.9 – 19. November 2026
 
 Die Anleitungen der 312 Plugin-Pakete führen zu mitgelieferten Dateien und zu den passenden Übersichten und Testakten im öffentlichen Repository. Die 27 portablen Fassungen verwenden dieselben Linkziele. [Releaseumfang und Downloadprüfung](docs/releases/qualitaetsrunde-v445.36.9.md).

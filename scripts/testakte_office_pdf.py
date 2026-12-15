@@ -20,6 +20,7 @@ from pathlib import Path
 
 from pypdf import PdfReader, PdfWriter
 from office_process import run_office
+from release_routing import SCHEIDUNGSDRAMA
 from registerakten_print_profile import print_overrides
 from aml_fallregister_pdf import render as render_aml_fallregister
 
@@ -158,11 +159,16 @@ def render_office_batch(paths: list[Path]) -> dict[Path, bytes]:
     Abbildung heraus; der aufrufende Builder verwendet dann seinen strengen
     Parser-Fallback und meldet einen nachvollziehbaren Dokumentfehler.
     """
-    candidates = [
-        p
-        for p in paths
-        if p.suffix.lower().lstrip(".") in OFFICE_EXTS and valid_office_container(p)
-    ]
+    candidates = []
+    for path in paths:
+        extension = path.suffix.lower().lstrip(".")
+        # Die Hannover-Akte enthält statische Belegtabellen. Der PDF-Tabellen-
+        # renderer liest gespeicherte Werte und meldet jede unberechnete Formel.
+        # Die Druckausgabe in LibreOffice läuft für Bestandsmappen in ein Timeout.
+        if extension == "xlsx" and any(parent.name == SCHEIDUNGSDRAMA for parent in path.parents):
+            continue
+        if extension in OFFICE_EXTS and valid_office_container(path):
+            candidates.append(path)
     if not candidates:
         return {}
     rendered: dict[Path, bytes] = {}

@@ -88,6 +88,33 @@ class ProjectDirectories(unittest.TestCase):
                 self.assertEqual(set(archive.namelist()), {'README.txt', *(str(Path(p).with_suffix('.pdf')) for p in sources)})
             self.assertEqual(len(P.zip_entries(pdf, expected_suffix='.pdf', allow_directories=True)), 3)
 
+    def test_scheidungsdrama_keeps_later_documents_in_all_formats(self):
+        from testakte_gestufte_lesefassung import merge_release_pdf
+
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            case = root / "scheidungsdrama"
+            sources = {
+                "Grundakte/eingang.txt": "Erste Nachricht",
+                "Nachlieferung/bank.txt": "Antwort der Bank",
+                "bestandsbrief.txt": "Brief aus dem Bestand",
+                "Mandatsnachreichung/Familiengericht/gericht.txt": "Mitteilung des Familiengerichts",
+            }
+            for relative, content in sources.items():
+                target = case / relative
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(content, encoding="utf-8")
+            with patch("testakte_zip_common.selection", return_value={"central": {}}):
+                native, _ = W.build_single(case, root)
+            pdfs, _ = E.build_single(case, root)
+            with zipfile.ZipFile(native) as n, zipfile.ZipFile(pdfs) as p:
+                self.assertEqual(set(n.namelist()), {"README.txt", *sources})
+                self.assertEqual(set(p.namelist()), {"README.txt", *(str(Path(name).with_suffix(".pdf")) for name in sources)})
+            combined = E.G.PdfReader(merge_release_pdf(case, pdfs))
+            self.assertEqual(len(combined.pages), len(sources))
+            for page, content in zip(combined.pages, sources.values()):
+                self.assertIn(content, page.extract_text())
+
     def test_other_cases_remain_flat(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

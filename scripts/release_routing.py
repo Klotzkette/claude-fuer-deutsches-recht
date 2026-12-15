@@ -18,9 +18,11 @@ CENTRAL_CASE_SCOPE = "all-central"
 CENTRAL_CASE_SKIP_DIRS = {"megaprompts"}
 RAW_MAIN = f"https://raw.githubusercontent.com/{REPOSITORY}/main"
 NEURALIS = "neuralis-medtech-erlangen-gestaltungsakte"
+SCHEIDUNGSDRAMA = "scheidungsdrama"
 REPO_CASE_DOWNLOADS = {
     "inkasso-zahlungsklage-modefuchs": "docs/downloads/modefuchs",
     NEURALIS: "docs/downloads/neuralis",
+    SCHEIDUNGSDRAMA: "docs/downloads/familienrecht",
 }
 KUENDIGUNG_DOWNLOADS = "docs/downloads/kuendigungsschutz"
 KUENDIGUNG_PLUGIN_DOWNLOADS = "arbeitsrecht-kuendigungsschutzklagewerkstatt/testakte/downloads"

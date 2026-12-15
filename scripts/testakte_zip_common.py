@@ -7,7 +7,7 @@ import hashlib
 from pathlib import Path
 from typing import Iterable
 
-from release_routing import NEURALIS
+from release_routing import NEURALIS, SCHEIDUNGSDRAMA
 from testakte_file_filter import contains_blocking_export_content, include_in_working_dump
 from testakte_disclaimer import NOTICE_FILENAME
 from testakte_grundakte import FOLDER, PROCEEDING, check_intake_member, selection
@@ -19,6 +19,7 @@ MAX_ARCHIVE_NAME = 220
 STRUCTURED_TESTAKTEN = frozenset({
     'betriebsvereinbarung-copilot-maschinenbau-kassel',
     'autohaus-boeblingen',
+    SCHEIDUNGSDRAMA,
     'neuralis-medtech-erlangen-gestaltungsakte',
     'bav-strategie-konzern-meissner-rheinwerk-ag',
     'bav-carve-out-rheinbogen-automation',
