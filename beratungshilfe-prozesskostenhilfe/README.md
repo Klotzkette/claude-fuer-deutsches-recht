@@ -4,11 +4,11 @@ Das Plugin hilft Rechtsuchenden, Beratungsstellen, Kanzleien und Gerichten dabei
 
 | Wenn es um … geht | Dann beginnen Sie hier |
 | --- | --- |
-| Rechtsrat oder erforderliche Vertretung außerhalb eines Gerichtsverfahrens | [Beratungshilfe beantragen](skills/beratungshilfe-beantragen/SKILL.md) |
-| die Kosten einer Klage, einer Verteidigung oder eines gerichtlichen Rechtsmittels | [Prozesskostenhilfe beantragen](skills/prozesskostenhilfe-beantragen/SKILL.md). Für Familiensachen prüft derselbe Arbeitsgang die Verfahrenskostenhilfe. |
-| eine Ablehnung oder eine laufende Frist | Geben Sie die Entscheidung und den Zustellbeleg hinzu. [Erinnerung bei Beratungshilfe](skills/beratungshilfe-zurueckweisung-angreifen/SKILL.md) · [PKH-Ablehnung prüfen](skills/pkh-ablehnung-angreifen/SKILL.md) |
+| Rechtsrat oder erforderliche Vertretung außerhalb eines Gerichtsverfahrens | [Beratungshilfe beantragen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-beantragen/SKILL.md) |
+| die Kosten einer Klage, einer Verteidigung oder eines gerichtlichen Rechtsmittels | [Prozesskostenhilfe beantragen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/skills/prozesskostenhilfe-beantragen/SKILL.md). Für Familiensachen prüft derselbe Arbeitsgang die Verfahrenskostenhilfe. |
+| eine Ablehnung oder eine laufende Frist | Geben Sie die Entscheidung und den Zustellbeleg hinzu. [Erinnerung bei Beratungshilfe](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-zurueckweisung-angreifen/SKILL.md) · [PKH-Ablehnung prüfen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/skills/pkh-ablehnung-angreifen/SKILL.md) |
 
-Für den Einstieg genügen das gewünschte Ergebnis, das aktuelle Schreiben und ein belegtes Zugangsdatum. Nutzen Sie mit installiertem Plugin den [Hauptskill](skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md). Für einen Chat ohne Installation stehen die Promptfassungen weiter unten bereit. Führen Sie die Frist der Hauptsache getrennt von der Kostenhilfe und halten Sie vertrauliche Finanzbelege aus Schriftsätzen für die Gegenseite heraus.
+Für den Einstieg genügen das gewünschte Ergebnis, das aktuelle Schreiben und ein belegtes Zugangsdatum. Nutzen Sie mit installiertem Plugin den [Hauptskill](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md). Für einen Chat ohne Installation stehen die Promptfassungen weiter unten bereit. Führen Sie die Frist der Hauptsache getrennt von der Kostenhilfe und halten Sie vertrauliche Finanzbelege aus Schriftsätzen für die Gegenseite heraus.
 
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
