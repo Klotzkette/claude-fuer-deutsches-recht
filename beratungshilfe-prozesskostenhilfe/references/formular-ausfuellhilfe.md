@@ -16,9 +16,11 @@ Für die Erklärung über die persönlichen und wirtschaftlichen Verhältnisse i
 | H | Wohnkosten: Fläche, Zahl der Bewohner, Miete oder Finanzierung, Neben- und Heizkosten | Gesamtmiete ohne den Anteil anderer Bewohner | Mietvertrag, Nebenkostenabrechnung, Darlehensauszug |
 | I | sonstige Zahlungsverpflichtungen: an wen, wofür, seit wann, bis wann, in welcher Höhe | Schulden ohne laufende Zahlung eingetragen | Vertrag, Zahlungsnachweis |
 | J | besondere Belastungen und Mehrbedarfe, erläutert auf einem gesonderten Blatt | Belastung ohne Beleg | Bescheinigung, Rechnungen |
-| K | Versicherung der Richtigkeit, Datum, Unterschrift | Unterschrift fehlt | – |
+| K | Erklärung zu Vollständigkeit und Richtigkeit, Datum und Unterschrift. Beiblätter mit der Abschnittsnummer zuordnen. | Unterschrift fehlt oder Anlagen sind keiner Angabe zugeordnet | – |
 
 Wer laufende Leistungen zum Lebensunterhalt nach dem SGB XII bezieht und den aktuellen Bescheid mit Berechnungsbogen vollständig beifügt, muss die Abschnitte E bis J nicht ausfüllen, wenn das Gericht nichts anderes anordnet; so steht es im Formular. Selbständige stellen ihre Einnahmen und Ausgaben nach dem Hinweisblatt auf einem gesonderten Blatt dar. Reicht der Platz nicht, trage „siehe Beiblatt“ ein. Belege werden in Kopie und durchnummeriert beigefügt.
+
+Die Erklärung in Abschnitt K ist die Erklärung im amtlichen Formular. Eine Versicherung an Eides statt ist ein gesondertes Mittel der Glaubhaftmachung und kann bei Prozesskostenhilfe ausdrücklich verlangt werden. Prüfe, worauf eine gerichtliche Anforderung gerichtet ist. [§ 118 Abs. 2 Satz 1 ZPO](https://www.gesetze-im-internet.de/zpo/__118.html)
 
 ## 2. Sonderfälle
 
