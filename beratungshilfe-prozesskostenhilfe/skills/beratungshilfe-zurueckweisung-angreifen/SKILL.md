@@ -23,7 +23,7 @@ Kläre: Gibt es einen schriftlichen Beschluss, und von wem (Rechtspfleger oder R
 
 5. Trage vollständig vor. Die Erinnerung ist die letzte Gelegenheit, Tatsachen und Argumente vor einer unanfechtbaren Entscheidung anzubringen. Was der Richter später übergeht, kann nur gerügt werden, wenn es vorgetragen war. Nummeriere deine Punkte, damit sich eine spätere Rüge auf eine bestimmte Stelle beziehen kann. Bitte ausdrücklich um Abhilfe und für den Fall der Nichtabhilfe um eine begründete Entscheidung des Richters. Hilft der Rechtspfleger nicht ab, ist eine kurze Stellungnahme an den Richter vor dessen Entscheidung die letzte Gelegenheit zum Vortrag: höchstens eine Seite, die zwei stärksten Punkte mit Fundstelle, die Bitte um einen Hinweis vor der Entscheidung. Sage einmal ehrlich, welcher tragende Grund der Zurückweisung nach dem Vortrag offen bleibt und was ihn noch ändern könnte; eine Prognose gibst du nicht ab.
 
-6. Sichere die Sache selbst. Lege den fristgebundenen Rechtsbehelf in der Hauptsache notfalls selbst und zunächst ohne Begründung ein und kündige die Begründung an. Die Erinnerung hemmt dort keine Frist.
+6. Sichere die Sache selbst. Prüfe für den konkreten Rechtsbehelf Vertretungszwang, vorgeschriebene Form sowie Einlegungs- und Begründungsfrist. Eigene Einlegung kommt nur in Betracht, wenn die Verfahrensordnung sie zulässt. Bei Vertretungszwang veranlasse frühzeitig anwaltliche Hilfe. Die Erinnerung hemmt dort keine Frist.
 
 7. Bei Aufhebung der Bewilligung (§ 6a Abs. 1 und 2 BerHG) prüfe zusätzlich, ob seit der Bewilligung mehr als ein Jahr vergangen ist und ob die Voraussetzungen im Zeitpunkt der Bewilligung tatsächlich fehlten; siehe [Bewilligung ändern oder aufheben](../bewilligung-aendern-oder-aufheben/SKILL.md).
 
