@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baut die vier Fallakten zu Beratungshilfe und Prozesskostenhilfe aus ihren Quellen.
+"""Baut die Fallakten zu Beratungshilfe und Prozesskostenhilfe aus ihren Quellen.
 
 Ohne --write-cases wird nur geprüft, ob der abgelegte Aktenstand zur Quelle passt.
 """
@@ -18,6 +18,9 @@ CASES = (
     "verguetung-regensburg",
     "pkh-beschwerde-dortmund",
     "pkh-entscheidung-kassel",
+    "mietkaution-kiel",
+    "ratenvergleich-bielefeld",
+    "strafbefehl-erfurt",
 )
 
 

@@ -1,0 +1,132 @@
+{
+  "id": "strafbefehl-erfurt",
+  "titel": "Ein Strafbefehl und der Wunsch nach anwaltlicher Vertretung",
+  "ort": "Erfurt",
+  "einstieg": "Nele Freydorf erhält einen Strafbefehl. Sie sucht Hilfe bei der Frist und möchte wissen, ob ein Beratungshilfeschein die Vertretung abdeckt.",
+  "auftrag": "Trennen Sie Beratungshilfe, Einspruchsfrist und Strafverteidigung. Entwerfen Sie einen Beratungsauftrag und einen fristwahrenden Einspruch unter den belegten Annahmen.",
+  "unterlagen": [
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Umschlag vom Amtsgericht",
+      "von": "Nele Freydorf",
+      "an": "Kanzlei am Anger",
+      "datum": "2026-11-09",
+      "text": [
+        "Der Strafbefehl ist am Donnerstag im Briefkasten gewesen. Das Datum auf dem gelben Umschlag ist lesbar. Ich will wissen, was ich selbst tun muss und ob der Schein den Anwalt auch für den Termin bezahlt."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Strafbefehl",
+      "von": "Amtsgericht Erfurt",
+      "an": "Nele Freydorf",
+      "datum": "2026-11-03",
+      "text": [
+        "Aktenzeichen 35 Cs 628/26. Vorgeworfen wird ein Diebstahl am 29. August 2026 in einem Drogeriemarkt. Festgesetzt werden 25 Tagessätze zu je 20 Euro. Gegen den Strafbefehl kann binnen zwei Wochen nach Zustellung schriftlich oder zu Protokoll der Geschäftsstelle Einspruch eingelegt werden."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Vermerk auf dem Zustellumschlag",
+      "von": "Zustelldienst Thüringer Mitte",
+      "an": "Nele Freydorf",
+      "datum": "2026-11-05",
+      "text": [
+        "Datum der Einlegung in den zur Wohnung gehörenden Briefkasten: 05.11.2026. Handschriftlicher Namenszug im Feld Zustellperson."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Vorladung zur Beschuldigtenvernehmung",
+      "von": "Polizeiinspektion Mitte",
+      "an": "Nele Freydorf",
+      "datum": "2026-09-16",
+      "text": [
+        "Zum Vorwurf vom 29. August 2026 wird Gelegenheit zur Äußerung gegeben. Die Betroffene kann schweigen und vor einer Einlassung anwaltlichen Rat einholen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Erinnerung an den Einkauf",
+      "von": "Nele Freydorf",
+      "an": "Kanzlei am Anger",
+      "datum": "2026-11-09",
+      "text": [
+        "An der Selbstbedienungskasse habe ich zwei Artikel gescannt. Die dritte Packung lag unten im Korb. Erst an der Tür sprach mich jemand an. Den Kassenzettel habe ich im Portemonnaie gefunden."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Entgeltbescheinigung Oktober",
+      "von": "Pflegedienst Morgenrot",
+      "an": "Nele Freydorf",
+      "datum": "2026-10-30",
+      "text": [
+        "Befristete Teilzeit bis Dezember. Überwiesenes Netto 1.124,90 Euro. Es wurde kein Vorschuss gezahlt."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Wohnkosten und Kontostand",
+      "von": "Nele Freydorf",
+      "an": "Kanzlei am Anger",
+      "datum": "2026-11-09",
+      "text": [
+        "Warmmiete 603 Euro. Konto 408,70 Euro. Eine Rechtsschutzversicherung besteht laut Unterlagen meiner Schwester nur auf ihren Namen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Erste Rückfrage der Kanzlei",
+      "von": "Kanzlei am Anger",
+      "an": "Nele Freydorf",
+      "datum": "2026-11-09",
+      "text": [
+        "Bitte senden Sie den Umschlag, den Strafbefehl und den Kassenzettel. Einen Verteidigungsauftrag haben wir noch nicht vereinbart. Bitte gehen Sie davon aus, dass Sie die Frist bis zur Mandatsbestätigung selbst im Blick behalten müssen."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "notiz",
+      "titel": "Kassenbon vom 29. August",
+      "von": "Drogerie Lindenhof",
+      "an": "Nele Freydorf",
+      "datum": "2026-11-10",
+      "text": [
+        "Zahlung um 18:19 Uhr, Kasse 03. Zwei Positionen, 4,25 Euro und 7,90 Euro. Der im Strafbefehl bezeichnete Artikel steht nicht auf dem Bon."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "brief",
+      "titel": "Eingangsbestätigung Rechtsantragstelle",
+      "von": "Amtsgericht Erfurt",
+      "an": "Nele Freydorf",
+      "datum": "2026-11-11",
+      "text": [
+        "Der Antrag auf Beratungshilfe ging am 10. November ein. Über die Bewilligung ist noch nicht entschieden. Diese Eingangsbestätigung betrifft ausschließlich den Beratungshilfeantrag."
+      ]
+    },
+    {
+      "ordner": "Vorlagen",
+      "typ": "notiz",
+      "titel": "Arbeitsblatt für Antrag und nächste Schritte",
+      "von": "Bearbeitung",
+      "an": "Arbeitsakte",
+      "datum": "2026-11-11",
+      "text": [
+        "Angelegenheit und gewünschte Hilfe: [offen]. Frist und Fundstelle: [offen].",
+        "Einkommen, Abzüge und verfügbares Vermögen mit Beleg: [offen]. Andere Hilfe und tatsächliche Verfügbarkeit: [offen].",
+        "Benötigtes Schreiben, Empfänger und Anlagen: [offen]. Änderung nach Eingang der Nachreichung: [offen]."
+      ]
+    }
+  ]
+}

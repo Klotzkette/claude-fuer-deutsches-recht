@@ -993,6 +993,44 @@
       ]
     },
     {
+      "id": "kostenhilfe-mietkaution-kiel",
+      "titel": "Die Kaution bleibt auf dem Konto des Vermieters",
+      "quelle": "beratungshilfe-prozesskostenhilfe/testakten/mietkaution-kiel/README.md",
+      "fallpfad": "beratungshilfe-prozesskostenhilfe/testakten/mietkaution-kiel",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-mietkaution-kiel/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "5962a07086abc29dbfaf7d692be1d278d32242b82918784f7af6e2350c7d7cd9"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-mietkaution-kiel/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "1eee8d169a572436481dca2ad528606a1f3a853ca4bd618cc88553be0da8a05a"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-mietkaution-kiel/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "029a7894aae7965d3e6b39febef2c42639fbf91e0db5c96ca28631a3b3e9e164"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-mietkaution-kiel/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "02524b9c11a25e859a9db62f190d170b787b16de2a4a7814fdcf46aac0a2e5af"
+        }
+      ],
+      "fundstellen": [
+        "beratungshilfe-prozesskostenhilfe/testakten/mietkaution-kiel/downloads/testakte-kostenhilfe-mietkaution-kiel.zip!Grundakte/01_bitte-um-termin-wegen-meiner-mietkaution.eml",
+        "beratungshilfe-prozesskostenhilfe/testakten/mietkaution-kiel/downloads/testakte-kostenhilfe-mietkaution-kiel.zip!Grundakte/02_auszug-aus-der-mietvereinbarung.pdf",
+        "beratungshilfe-prozesskostenhilfe/testakten/mietkaution-kiel/downloads/testakte-kostenhilfe-mietkaution-kiel.zip!Grundakte/07_antwort-auf-ihre-anfrage.eml"
+      ]
+    },
+    {
       "id": "kostenhilfe-pkh-beschwerde-dortmund",
       "titel": "Das Gutachten kommt erst noch",
       "quelle": "beratungshilfe-prozesskostenhilfe/testakten/pkh-beschwerde-dortmund/README.md",
@@ -1066,6 +1104,82 @@
         "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/downloads/testakte-kostenhilfe-pkh-entscheidung-kassel.zip!Grundakte/01_pkh-osterloh-gegen-kohnlein-bitte-votum-und-entwurf.eml",
         "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/downloads/testakte-kostenhilfe-pkh-entscheidung-kassel.zip!Grundakte/02_antrag-auf-prozesskostenhilfe-mit-klageentwurf.pdf",
         "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/downloads/testakte-kostenhilfe-pkh-entscheidung-kassel.zip!Grundakte/03_kaufvertrag-uber-ein-gebrauchtes-kraftfahrzeug-auszug.pdf"
+      ]
+    },
+    {
+      "id": "kostenhilfe-ratenvergleich-bielefeld",
+      "titel": "Sechs Gläubiger und ein knappes Vergleichsangebot",
+      "quelle": "beratungshilfe-prozesskostenhilfe/testakten/ratenvergleich-bielefeld/README.md",
+      "fallpfad": "beratungshilfe-prozesskostenhilfe/testakten/ratenvergleich-bielefeld",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-ratenvergleich-bielefeld/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "ba5e1c35f1038a466ca49b6c0e2496e2c190d41fb08f11a066dc27e9f76f58a4"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-ratenvergleich-bielefeld/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "25ac2d3dc5cb64be77179f28852e837a89e8ae99c7195ffa7ee388fe59949ec9"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-ratenvergleich-bielefeld/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "0ce75a5a0e8efa336542fa92718cbe8caded3b0be01f091774845982e22e3410"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-ratenvergleich-bielefeld/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "1d284f9f82b807e7895b7f026913ccbd041857388f9e059ec11b25c6d6cb8ce4"
+        }
+      ],
+      "fundstellen": [
+        "beratungshilfe-prozesskostenhilfe/testakten/ratenvergleich-bielefeld/downloads/testakte-kostenhilfe-ratenvergleich-bielefeld.zip!Grundakte/01_ich-brauche-hilfe-mit-den-briefen.eml",
+        "beratungshilfe-prozesskostenhilfe/testakten/ratenvergleich-bielefeld/downloads/testakte-kostenhilfe-ratenvergleich-bielefeld.zip!Grundakte/02_glaubigerliste-nach-briefen.docx",
+        "beratungshilfe-prozesskostenhilfe/testakten/ratenvergleich-bielefeld/downloads/testakte-kostenhilfe-ratenvergleich-bielefeld.zip!Grundakte/04_termin-fur-ein-erstgesprach.eml"
+      ]
+    },
+    {
+      "id": "kostenhilfe-strafbefehl-erfurt",
+      "titel": "Ein Strafbefehl und der Wunsch nach anwaltlicher Vertretung",
+      "quelle": "beratungshilfe-prozesskostenhilfe/testakten/strafbefehl-erfurt/README.md",
+      "fallpfad": "beratungshilfe-prozesskostenhilfe/testakten/strafbefehl-erfurt",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-strafbefehl-erfurt/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "1f18c2490101ff1927cc204f1e5c8f8a58b93a67a52bbd9a792bd9ef2191d909"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-strafbefehl-erfurt/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "d0cb0b55a927bd369945d40aec3af880ae8581a0f4dffc2e1938927dd0d0c82c"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-strafbefehl-erfurt/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "ea595986c37528fe378a17ec0c12faa9e86bf50688e8e68eb42a63afa6e14171"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/kostenhilfe-strafbefehl-erfurt/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "af2e4cb1f7593473e9703299221db65187acfddff2dbb0092da9e6ab197f36b6"
+        }
+      ],
+      "fundstellen": [
+        "beratungshilfe-prozesskostenhilfe/testakten/strafbefehl-erfurt/downloads/testakte-kostenhilfe-strafbefehl-erfurt.zip!Grundakte/01_umschlag-vom-amtsgericht.eml",
+        "beratungshilfe-prozesskostenhilfe/testakten/strafbefehl-erfurt/downloads/testakte-kostenhilfe-strafbefehl-erfurt.zip!Grundakte/02_strafbefehl.pdf",
+        "beratungshilfe-prozesskostenhilfe/testakten/strafbefehl-erfurt/downloads/testakte-kostenhilfe-strafbefehl-erfurt.zip!Grundakte/08_erste-ruckfrage-der-kanzlei.eml"
       ]
     },
     {

@@ -38,5 +38,35 @@
       "downloads/testakte-kostenhilfe-pkh-entscheidung-kassel-einzelpdfs.zip": "f9eb3f205f8661c2760656dd013200d0f13c76c2635a3b0f09c63cbb6628fc70",
       "gesamt-pdf/testakte-kostenhilfe-pkh-entscheidung-kassel_gesamt.pdf": "eb4a1c9f57e2ab7db070ee5ff1636212300284badbe2af39db2c8a476dac6a38"
     }
+  },
+  "mietkaution-kiel": {
+    "quelle_sha256": "1464bb506b05e73b309816f5872becc18fc32a522ae054a3e444eb51a42952da",
+    "aktenstuecke": 11,
+    "seiten": 11,
+    "sha256": {
+      "downloads/testakte-kostenhilfe-mietkaution-kiel.zip": "37a15fccba558e300b4abe0ce3b0c3e5b9c141811bf167ea6b9ec1b3765fc8c4",
+      "downloads/testakte-kostenhilfe-mietkaution-kiel-einzelpdfs.zip": "8dd23f155c5f65ae681df4077b2d1ff94e4df3a0d0e904272125ff38dba15f1d",
+      "gesamt-pdf/testakte-kostenhilfe-mietkaution-kiel_gesamt.pdf": "0bca5c29247c3bd9be262e1e15b4b9f8a3d80e5aeb5d1ca7ee0c1bc83990786d"
+    }
+  },
+  "ratenvergleich-bielefeld": {
+    "quelle_sha256": "59b408175419119c7c3f8f386b70a01cc9bd5ab3bfa8a84a95b17ed0e57557dc",
+    "aktenstuecke": 11,
+    "seiten": 11,
+    "sha256": {
+      "downloads/testakte-kostenhilfe-ratenvergleich-bielefeld.zip": "0b934435e3ba0c274c9f9c88863425e1cecb3d0ae3dc8b6dfe82d99424e9952f",
+      "downloads/testakte-kostenhilfe-ratenvergleich-bielefeld-einzelpdfs.zip": "0aa6e4910893aa52a6c11930439ec43ae0799d2d65967d8d0c9112017e6fd14d",
+      "gesamt-pdf/testakte-kostenhilfe-ratenvergleich-bielefeld_gesamt.pdf": "97f4bd76689b853330767dd0cb04a1bbd02ebb6c695cbebc1e5d5aa6456719af"
+    }
+  },
+  "strafbefehl-erfurt": {
+    "quelle_sha256": "e589479b12d1fb2476544579474b1d7f81f6927632cd995cb135a296595a6233",
+    "aktenstuecke": 11,
+    "seiten": 11,
+    "sha256": {
+      "downloads/testakte-kostenhilfe-strafbefehl-erfurt.zip": "c8f4e6d9fff67062783a6d158ae669f50181ce4180fc6a1ca6e8acdb6944168b",
+      "downloads/testakte-kostenhilfe-strafbefehl-erfurt-einzelpdfs.zip": "32ad8f30c1d8c67aa30bd7a4dcd305739733d0573e652e0a8c1543c10b92c88b",
+      "gesamt-pdf/testakte-kostenhilfe-strafbefehl-erfurt_gesamt.pdf": "f513ec43c001bcea12835b320954fe3ddb17e8ec8e7d2e96208147b0e9bb8f6c"
+    }
   }
 }

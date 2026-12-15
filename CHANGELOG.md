@@ -1,3 +1,7 @@
+## Beratungshilfe und Prozesskostenhilfe
+
+Die Plugin-README erläutert den Einstieg nach Hilfeart. Drei fiktive Fallakten ergänzen die Arbeit mit Beratungshilfe bei Mietkaution, außergerichtlichem Schuldenvergleich und Strafbefehl.
+
 # Kostenhilfe 1.0.1
 
 Präzisiert Frist und Wertgrenze nach § 127 ZPO und § 47 EGZPO. Ergänzt Rechen- und Grenzwerttests für Monatsraten, Beschwerde, Mitteilungspflichten und Beiordnung. Die Beratungshilfe-Fachtexte erläutern den möglichen Gebührenerlass.
