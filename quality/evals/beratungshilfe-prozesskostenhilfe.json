@@ -638,6 +638,16 @@
       "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2019/II_ZA__12-19.pdf?__blob=publicationFile&v=1",
       "checked_on": "2026-12-15",
       "supports": "BGH, II ZA 12/19, Rn. 6: PKH für zugelassene Rechtsbeschwerde im PKH-Verfahren wegen BGH-Anwaltszwangs; Rn. 17 f.: Zulassung hindert Ablehnung mangels Erfolgsaussicht nicht, Erfolgsaussicht nur bei schwieriger, ungeklärter Rechtsfrage."
+    },
+    {
+      "url": "https://www.bsg.bund.de/SharedDocs/Entscheidungen/DE/2024/2024_09_26_B_08_SO_13_22_R.html",
+      "checked_on": "2026-12-15",
+      "supports": "BSG, B 8 SO 13/22 R (§ 33 SGB XII): angemessene Alterssicherung als Obergrenze erreicht, wenn der notwendige Lebensunterhalt im Alter voraussichtlich ohne Sozialhilfe gedeckt ist."
+    },
+    {
+      "url": "https://nrwe.justiz.nrw.de/arbgs/koeln/lag_koeln/j2009/9_Ta_199_09beschluss20090527.html",
+      "checked_on": "2026-12-15",
+      "supports": "LAG Köln, 9 Ta 199/09, Rn. 8–11: 45-jähriger Alleinstehender kann in mehr als 20 Jahren trotz Einsatzes noch Altersversorgung aufbauen."
     }
   ],
   "cases": [
@@ -904,7 +914,7 @@
       "Fristbeginn nach Übermittlungsweg: Zustellungsfiktion des § 173 Abs. 4 Satz 4 ZPO nur bei elektronischer Zustellung, Bekanntgabefiktion des § 15 Abs. 2 Satz 2 FamFG nur bei Aufgabe zur Post, bei formloser Mitteilung (in der Regel beim Beschluss über eine Anhörungsrüge) ab Eingang; die Viertagesregel des § 321a Abs. 2 Satz 3 ZPO betrifft nur die Jahresfrist.",
       "Nachprüfung am 14. Dezember 2026: fiktives Vermögen bei Ausgaben nach Absehbarkeit der Kosten (BGH XII ZB 636/17, am amtlichen Text geprüft); Belege für Lasten einer Eigentumswohnung und Mieteinnahmen als Jahresüberschuss in der Deckungsrechnung; Varianten statt einer Zahl; Stufendiagramm und Gegenüberstellung je Rechtsansicht ohne Bewilligungswahrscheinlichkeit; in der Kompaktprüfung nur Beratung in Straf- und Bußgeldsachen und Wertgrenze 1 000 Euro; Basisrente als nicht verwertbares Vermögen statt Schonvermögen nach § 90 Abs. 2 Nr. 2 SGB XII eingeordnet.",
       "Gegenprüfung zu PR #762: Vorwerfbarkeit und ursächlichen Einsatzbetrag für fiktives Vermögen in den Einstiegen und der Referenz präzisiert. Fehlende Tatsachen bleiben offen.",
-      "Nachprüfung am 15. Dezember 2026 nach einem Probelauf aus Sicht des Gerichts: Kopfzeile für das Gericht mit dem Kostenbedarf der Rechtsverfolgung statt des Kostenrisikos; Kryptowerte nach § 23 EStG statt Abgeltungsteuer; Gegenlinien des OLG Düsseldorf und des OLG Stuttgart zur Altersvorsorge Selbständiger, Belege der Selbständigkeitsjahre, kein Gutachten zu gesundheitlichen Angaben; nach einem zweiten Probelauf: Vergleichsrechnung ohne Doppelzählung von Pflichtbeitragszeiten, Rendite nur mit Kosten, Steuern, Lebenserwartung und Schutz der gesetzlichen Rente, § 118 Abs. 2 Satz 4 ZPO bei nicht vorhandenen Unterlagen, Zulassung der Rechtsbeschwerde, Kostenschätzung in beide Richtungen; Prozesskostenhilfe für die zugelassene Rechtsbeschwerde (BGH II ZA 12/19); Regeln für die Antwort auf einen Hinweis (Unterstellungen annehmen, Folgefragen neuer Anlagen, keine absoluten Prognosen, Lebensunterhalt belegen); Werkstatt: fiktives Vermögen und Basisrente in der Sie-Form, Hinweise für die Antragstellerseite zu Ausgaben vor dem Antrag mit der Folge fehlender Darlegung (XII ZB 636/17, Rn. 11, am amtlichen Text geprüft) wiederhergestellt; Referenz: Folge fehlender Darlegung nach Rn. 11 ergänzt."
+      "Nachprüfung am 15. Dezember 2026 nach einem Probelauf aus Sicht des Gerichts: Kopfzeile für das Gericht mit dem Kostenbedarf der Rechtsverfolgung statt des Kostenrisikos; Kryptowerte nach § 23 EStG statt Abgeltungsteuer; Gegenlinien des OLG Düsseldorf und des OLG Stuttgart zur Altersvorsorge Selbständiger, Belege der Selbständigkeitsjahre, kein Gutachten zu gesundheitlichen Angaben; nach einem zweiten Probelauf: Vergleichsrechnung ohne Doppelzählung von Pflichtbeitragszeiten, Rendite nur mit Kosten, Steuern, Lebenserwartung und Schutz der gesetzlichen Rente, § 118 Abs. 2 Satz 4 ZPO bei nicht vorhandenen Unterlagen, Zulassung der Rechtsbeschwerde, Kostenschätzung in beide Richtungen; Prozesskostenhilfe für die zugelassene Rechtsbeschwerde (BGH II ZA 12/19); Regeln für die Antwort auf einen Hinweis (Unterstellungen annehmen, Folgefragen neuer Anlagen, keine absoluten Prognosen, Lebensunterhalt belegen); Werkstatt: fiktives Vermögen und Basisrente in der Sie-Form, Hinweise für die Antragstellerseite zu Ausgaben vor dem Antrag mit der Folge fehlender Darlegung (XII ZB 636/17, Rn. 11, am amtlichen Text geprüft) wiederhergestellt; Referenz: Folge fehlender Darlegung nach Rn. 11 ergänzt; nach Datenbankrecherche: BSG B 8 SO 13/22 R als Stütze der Gegenansicht zum Grundsicherungsniveau, LAG Köln 9 Ta 199/09 zu Alter und Erwerbszeit; nach dem Gegentest mit Gemini: kein Vorwurf des Verschweigens bei offengelegten Gegenständen, keine Folgerung aus fehlenden Depotentnahmen bei Leben von Konten, Basiswert der Deckungsrechnung folgt der Akte."
     ],
     "sha256": "78c2b964b44d89d390aa3b466b4040b908259e8aaa18457c5b460b5c4014c695"
   },
@@ -929,8 +939,8 @@
   "reviewed_file_hashes": {
     "beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md": "e6711842133ef04a6dc3b422db497f75a6320960e4f3b8b2494d96a61871e8fc",
     "beratungshilfe-prozesskostenhilfe/references/arbeitsoberflaeche-und-visualisierung.md": "aa216cb12037cb79d2da69b750cba9aa6fc8e93bf78d002d3e76556edf11a9a5",
-    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "096795aca2174a5178cbc59150ea5f20f2f2a954c9ca3cb15f6b1a7eddc0b6fd",
-    "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "17768b28be068b44b642e06a53779798e8350c0e3b81070dc178330c36103d51",
+    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "460a38f85bd5e47f99a5084284ca39bb529c520fbf8acc2338f806a9edef3e4b",
+    "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "fa3d237162ab12508c68a8309bbe2364633294073e3ff0f9b0da1d98724484b4",
     "beratungshilfe-prozesskostenhilfe/references/formular-ausfuellhilfe.md": "b3a095a60d01ea40c7f2c9f81b65ef3495954cb042f7b2d9369015b60efd90c1",
     "beratungshilfe-prozesskostenhilfe/skills/prozesskostenhilfe-beantragen/SKILL.md": "e17bc811473d1e7930b635ea633a7a364100c06e9610fb5784740944c038ce36"
   }
