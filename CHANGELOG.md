@@ -1,3 +1,7 @@
+## Kostenhilfe 1.0.2, SCHUFA und Aktennavigation
+
+Die Kostenhilfe trennt belegten Vermögensverbrauch von zurechenbarer Bedürftigkeit, ergänzt die Prognose zur Härte und präzisiert Beratungshilfe in Strafsachen und den Schutz laufender Fristen. Die Synchronisierung prüft bei unveränderten Ausgaben auch die belegten historischen Fachstände des AGB-Skills. Die SCHUFA-Übung zu Mara Vogt enthält eine eigenständige Meldungsakte, und die Familienrechts-README führt zur Weber-Werkstatt.
+
 ## Beratungshilfe und Prozesskostenhilfe
 
 Die Plugin-README erläutert den Einstieg nach Hilfeart. Drei fiktive Fallakten ergänzen die Arbeit mit Beratungshilfe bei Mietkaution, außergerichtlichem Schuldenvergleich und Strafbefehl.
