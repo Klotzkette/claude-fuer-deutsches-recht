@@ -8,7 +8,7 @@
 | [Fallkennungen C–F](faelle-c-f.md) | 108 |
 | [Fallkennungen G–K](faelle-g-k.md) | 178 |
 | [Fallkennungen L–P](faelle-l-p.md) | 83 |
-| [Fallkennungen Q–S](faelle-q-s.md) | 130 |
+| [Fallkennungen Q–S](faelle-q-s.md) | 131 |
 | [Fallkennungen T–Z](faelle-t-z.md) | 73 |
 
 ## Mit den Schriftstücken arbeiten

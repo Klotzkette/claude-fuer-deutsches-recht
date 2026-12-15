@@ -1221,6 +1221,44 @@
       ]
     },
     {
+      "id": "schufa-meldeakte",
+      "titel": "Mara Vogt und die gemeldete Stromrechnung",
+      "quelle": "fachanwalt-bank-kapitalmarktrecht/testakten/schufa-meldeakte/README.md",
+      "fallpfad": "fachanwalt-bank-kapitalmarktrecht/testakten/schufa-meldeakte",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/schufa-meldeakte/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "9cdb32265a9d9b6dec1248c4078d9c0cc9bfc37372e1ba6d9fcadfaf576bd377"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/schufa-meldeakte/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "2b7e87405f6dad29c4bc9ecef1df69060460132fcc5c638a3a359805afdb99d7"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/schufa-meldeakte/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "a2c3614e6fb4ad629e7c89557d3141c70d30583b8e831a7b3b2102f047a7ed5d"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/schufa-meldeakte/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "9b368b54ed84c8f870164cf0adfc520ee71309d4c855d28f54bbf9c81a31eb94"
+        }
+      ],
+      "fundstellen": [
+        "fachanwalt-bank-kapitalmarktrecht/testakten/schufa-meldeakte/downloads/testakte-schufa-meldeakte.zip!Grundakte/01_die-bank-hat-meinen-autokredit-zuruckgestellt.eml",
+        "fachanwalt-bank-kapitalmarktrecht/testakten/schufa-meldeakte/downloads/testakte-schufa-meldeakte.zip!Grundakte/02_schlussrechnung-be-6718.pdf",
+        "fachanwalt-bank-kapitalmarktrecht/testakten/schufa-meldeakte/downloads/testakte-schufa-meldeakte.zip!Grundakte/08_einwand-zur-schlussrechnung-und-zum-zahlerstand.eml"
+      ]
+    },
+    {
       "id": "gericht-relationstechnik-zivilrecht",
       "titel": "Testakte LG Berlin 7 O 88/26 — Werklohnklage eines Tischlereibetriebs mit Mangeleinwand und Hilfsaufrechnung",
       "quelle": "gerichtsplugins/relationstechnik-zivilrecht/testakte/README.md",
