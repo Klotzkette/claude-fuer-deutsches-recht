@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 REGISTER = Path("scripts/data/plattform-500-readme-vorfassungen.json")
-REGISTER_SHA256 = "6275f3fd1a4a988203da5f0d6767fd235e2ad1ad19772c90bcc05ca6b47b122a"
+REGISTER_SHA256 = "0606660b14590ea3ad7bb906e902f22e8c5ce53ec3d414c30b64097269fb5257"
 
 
 @lru_cache(maxsize=4)

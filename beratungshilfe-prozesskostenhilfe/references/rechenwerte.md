@@ -97,17 +97,17 @@ Kostenverzeichnisse: [GKG](https://www.gesetze-im-internet.de/gkg_2004/anlage_1.
 
 ## 7. Kosten des Rechtszugs überschlagen
 
-Für die Kostengrenze (§ 115 Abs. 4 ZPO) und den Vergleich mit dem einsetzbaren Vermögen (§ 115 Abs. 3 ZPO) im ersten Rechtszug des Zivilprozesses:
+Überschlage für § 115 Abs. 3 und 4 ZPO die eigenen Kosten des betreffenden Rechtszugs. Die Grundsätze der folgenden Tabelle gelten im Zivilprozess. Prüfe Ermäßigungen, die konkrete Tätigkeit und tatsächlich zu erwartende Auslagen.
 
-| Posten | Gebührensatz | Fundstelle |
+| Posten | Erster Rechtszug | Berufung |
 | --- | --- | --- |
-| Gerichtsgebühr für das Verfahren im Allgemeinen | 3,0 | Nr. 1210 KV GKG |
-| eigener Anwalt: Verfahrensgebühr | 1,3 | Nr. 3100 VV RVG |
-| eigener Anwalt: Terminsgebühr | 1,2 | Nr. 3104 VV RVG |
-| Pauschale für Post und Telekommunikation | 20 Prozent der Gebühren, höchstens 20 Euro | Nr. 7002 VV RVG |
-| Umsatzsteuer auf die Anwaltsvergütung | gesetzlicher Satz | Nr. 7008 VV RVG |
+| Gericht: Verfahren im Allgemeinen | 3,0 nach Nr. 1210 KV GKG | 4,0 nach Nr. 1220 KV GKG |
+| Eigener Anwalt: Verfahrensgebühr | 1,3 nach Nr. 3100 VV RVG | 1,6 nach Nr. 3200 VV RVG |
+| Eigener Anwalt: Terminsgebühr, wenn sie entsteht | 1,2 nach Nr. 3104 VV RVG | 1,2 nach Nr. 3202 VV RVG |
+| Eigener Anwalt: Post- und Telekommunikationspauschale | 20 Prozent der Gebühren, höchstens 20 Euro nach Nr. 7002 VV RVG | dieselbe Regelung |
+| Eigener Anwalt: Umsatzsteuer | gesetzlicher Satz nach Nr. 7008 VV RVG | dieselbe Regelung |
 
-Den Betrag je Gebühr nach dem Streitwert entnimmst du den Tabellen am Tag der Bearbeitung und vermerkst den Stand: [Anlage 2 zum GKG](https://www.gesetze-im-internet.de/gkg_2004/anlage_2.html) · [Anlage 2 zum RVG](https://www.gesetze-im-internet.de/rvg/anlage_2.html). Bei einem Vergleich kommt eine Einigungsgebühr hinzu (Nr. 1000, 1003 VV RVG). Die Kosten des Gegners zählen für die Kostengrenze nicht, gehören aber zur Aufklärung über das Risiko (§ 123 ZPO).
+Ermittle die Einzelgebühr aus dem maßgeblichen Wert und der zeitlich geltenden Tabelle. Prüfe bei anwaltlicher Beiordnung zusätzlich die besondere Vergütung aus der Staatskasse (§ 49 RVG) und kennzeichne, welche Gebührentabelle du verwendest. Führe eine absehbare Beweisaufnahme mit eigenen Auslagen, etwa Nr. 9005 KV GKG, getrennt als Schätzung auf. Bei einer Einigung prüfe je nach Verfahrensstand Nr. 1000, 1003 oder 1004 VV RVG. Erfasse die Kosten der Gegenseite als eigenes Risiko nach § 123 ZPO außerhalb der Kostengrenze. [KV GKG](https://www.gesetze-im-internet.de/gkg_2004/anlage_1.html) · [GKG-Gebührentabelle](https://www.gesetze-im-internet.de/gkg_2004/anlage_2.html) · [VV RVG](https://www.gesetze-im-internet.de/rvg/anlage_1.html) · [RVG-Gebührentabelle](https://www.gesetze-im-internet.de/rvg/anlage_2.html) · [§ 49 RVG](https://www.gesetze-im-internet.de/rvg/__49.html)
 
 ## 8. Fristen
 
@@ -129,9 +129,9 @@ Den Betrag je Gebühr nach dem Streitwert entnimmst du den Tabellen am Tag der B
 
 <a id="fristbeginn"></a>
 
-**Fristbeginn: Zustellung, Bekanntgabe oder formlose Mitteilung.** Prüfe zuerst, wie die Entscheidung übermittelt wurde, und rechne im Zweifel ab dem frühesten möglichen Tag, in der Regel dem tatsächlichen Eingang. Fiktionen sind kein Polster.
+**Fristbeginn: Zustellung, Bekanntgabe oder formlose Mitteilung.** Prüfe zuerst, wie die Entscheidung übermittelt wurde, und halte bei offener Zustellfrage vorsorglich den frühesten vertretbaren Fristablauf fest. Unterscheide diese vorsorgliche Rechnung von der Feststellung des gesetzlichen Fristbeginns.
 
-- Elektronische Zustellung an jemanden ohne Anwalt, der ihr für das Verfahren zugestimmt hat, etwa durch Einreichung über Mein Justizpostfach: Das Dokument gilt am vierten Tag nach dem Eingang im Postfach als zugestellt, außer es ist nachweislich nicht oder später zugegangen (§ 173 Abs. 4 Satz 1, 2, 4 und 5 ZPO). [Gesetzestext](https://www.gesetze-im-internet.de/zpo/__173.html) Die Fiktion gilt nur, wenn das Gericht zustellen wollte. Steht im Anschreiben „zur Kenntnisnahme“ oder wird die Entscheidung erkennbar nur übersandt, liegt keine Zustellung vor; dann zählt der Eingang.
+- Elektronische Zustellung an jemanden ohne Anwalt, der ihr für das Verfahren zugestimmt hat, etwa durch Einreichung über Mein Justizpostfach: Das Dokument gilt am vierten Tag nach dem Eingang im Postfach als zugestellt, außer es ist nachweislich nicht oder später zugegangen (§ 173 Abs. 4 Satz 1, 2, 4 und 5 ZPO). [Gesetzestext](https://www.gesetze-im-internet.de/zpo/__173.html) Die Fiktion gilt nur, wenn das Gericht zustellen wollte. Steht im Anschreiben „zur Kenntnisnahme“ oder wird die Entscheidung erkennbar nur übersandt, prüfe, ob die jeweilige Vorschrift eine formlose Mitteilung genügen lässt oder eine Zustellung verlangt. Prüfe bei einem Zustellungsmangel gegebenenfalls § 189 ZPO.
 - Bekanntgabe durch Aufgabe zur Post im Verfahren nach dem FamFG, also auch in der Beratungshilfe (§ 5 BerHG): Das Schriftstück gilt vier Tage nach Aufgabe zur Post als bekannt gegeben, außer die Person macht glaubhaft, dass es nicht oder später zugegangen ist (§ 15 Abs. 2 Satz 2 FamFG). [Gesetzestext](https://www.gesetze-im-internet.de/famfg/__15.html)
 - Formlose Mitteilung: Unanfechtbare Beschlüsse, etwa über eine Anhörungsrüge, werden in der Regel nicht zugestellt (§ 329 Abs. 2 Satz 1, Abs. 3 ZPO; im FamFG ist nur der anfechtbare Beschluss zuzustellen, § 41 Abs. 1 Satz 2 FamFG). Für die Monatsfrist der Verfassungsbeschwerde genügt die formlose Mitteilung (§ 93 Abs. 1 Satz 2 BVerfGG); rechne dann ab dem Eingang, ohne vier Tage hinzuzurechnen.
 - Anhörungsrüge: Die Zweiwochenfrist läuft ab der Kenntnis von der Gehörsverletzung, in der Regel ab dem Zugang der Entscheidung (§ 321a Abs. 2 Satz 1 ZPO, § 44 Abs. 2 Satz 1 FamFG). Die Regel, nach der formlos mitgeteilte Entscheidungen mit dem vierten Tag nach Aufgabe zur Post als bekannt gegeben gelten, betrifft nur die Jahresfrist (§ 321a Abs. 2 Satz 2 und 3 ZPO).

@@ -1,0 +1,132 @@
+{
+  "id": "ratenvergleich-bielefeld",
+  "titel": "Sechs Gläubiger und ein knappes Vergleichsangebot",
+  "ort": "Bielefeld",
+  "einstieg": "Yusuf Arend möchte seine Schulden außergerichtlich bereinigen. Eine Beratungsstelle hat ihm einen Termin angeboten. Ein Gläubiger hat eine deutlich kürzere Antwortfrist gesetzt.",
+  "auftrag": "Prüfen Sie Beratungshilfe für den Einigungsversuch und die Zumutbarkeit der Schuldnerberatung. Entwerfen Sie einen Antrag und ein kurzes Schreiben zur Sicherung der Vergleichsoption.",
+  "unterlagen": [
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Ich brauche Hilfe mit den Briefen",
+      "von": "Yusuf Arend",
+      "an": "Kanzlei am Niederwall",
+      "datum": "2026-10-06",
+      "text": [
+        "Ich möchte allen etwas anbieten. Meine Schwester würde einmalig 1.200 Euro geben. Die Inkassofirma will bis zum 16. Oktober eine Antwort. Ich habe niemandem eine Rate zugesagt."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Gläubigerliste nach Briefen",
+      "von": "Yusuf Arend",
+      "an": "Kanzlei am Niederwall",
+      "datum": "2026-10-06",
+      "text": [
+        "Stadtwerke 520 Euro, Versandhaus 760 Euro, Bank 4.320 Euro, Mobilfunk 342 Euro, Zahnarzt 610 Euro, Kfz-Versicherung 285 Euro. Die Inkassofirma schreibt für das Versandhaus. Ihr Brief nennt zusätzlich 96 Euro Kosten."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Befristetes Ratenangebot",
+      "von": "Inkassobüro Steinkamp",
+      "an": "Yusuf Arend",
+      "datum": "2026-10-05",
+      "text": [
+        "Wir bieten monatliche Teilzahlungen von 90 Euro auf 856 Euro an. Das Angebot gilt bis 16. Oktober. Bitte verwenden Sie das beiliegende Formular. Darin ist ein Anerkenntnis des Gesamtsaldos vorgesehen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Termin für ein Erstgespräch",
+      "von": "Kommunale Schuldnerberatung",
+      "an": "Yusuf Arend",
+      "datum": "2026-10-06",
+      "text": [
+        "Der nächste reguläre Termin ist am 8. Dezember. Bitte bringen Sie alle Gläubigerschreiben mit. Eine verbindliche Übernahme können wir erst danach zusagen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Entgelt für September",
+      "von": "Werkstattbetrieb Rosensteg",
+      "an": "Yusuf Arend",
+      "datum": "2026-09-30",
+      "text": [
+        "Nach Abzug der gesetzlichen Beiträge beträgt der Auszahlungsbetrag 1.437,82 Euro. Im Oktober entfällt die bisherige Schichtzulage von monatlich 74 Euro brutto."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Ausgaben und nächster Zahltag",
+      "von": "Yusuf Arend",
+      "an": "Kanzlei am Niederwall",
+      "datum": "2026-10-06",
+      "text": [
+        "Warmmiete 710 Euro, Stromabschlag 63 Euro. Kontostand 231,50 Euro. Das Oktoberentgelt wird am 30. Oktober überwiesen. Weitere liquide Rücklagen sind mir nicht bekannt."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Angebot für den Gesamtvergleich",
+      "von": "Elif Arend",
+      "an": "Yusuf Arend",
+      "datum": "2026-10-04",
+      "text": [
+        "Ich kann bis Ende November höchstens 1.200 Euro bereitstellen, wenn alle Gläubiger schriftlich zustimmen. Ich überweise direkt an die Gläubiger. Für eine Einzelrate kann ich das Geld nicht verwenden."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Auskunft zu Rückständen",
+      "von": "Stadtwerke Weserbogen",
+      "an": "Yusuf Arend",
+      "datum": "2026-10-02",
+      "text": [
+        "Die Rückstände von 520 Euro betreffen zwei Abschläge und die Jahresabrechnung. Neue Abschläge zahlen Sie bitte weiter. Eine Sperre wurde bislang nicht angekündigt."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "eml",
+      "titel": "Kurzfristiger Beratungstermin möglich",
+      "von": "Kommunale Schuldnerberatung",
+      "an": "Yusuf Arend",
+      "datum": "2026-10-09",
+      "text": [
+        "Am 13. Oktober ist ein Termin frei geworden. Wir können das befristete Inkassoangebot sichten und Kontakt aufnehmen. Über den vollständigen Einigungsversuch entscheiden wir nach Sichtung der Unterlagen."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "brief",
+      "titel": "Korrektur der Forderungsaufstellung",
+      "von": "Inkassobüro Steinkamp",
+      "an": "Yusuf Arend",
+      "datum": "2026-10-12",
+      "text": [
+        "Eine bereits eingegangene Zahlung von 100 Euro ist berücksichtigt. Unsere Forderungsaufstellung beträgt nun 756 Euro. Die Antwortfrist verlängern wir bis 23. Oktober."
+      ]
+    },
+    {
+      "ordner": "Vorlagen",
+      "typ": "notiz",
+      "titel": "Arbeitsblatt für Antrag und nächste Schritte",
+      "von": "Bearbeitung",
+      "an": "Arbeitsakte",
+      "datum": "2026-10-12",
+      "text": [
+        "Angelegenheit und gewünschte Hilfe: [offen]. Frist und Fundstelle: [offen].",
+        "Einkommen, Abzüge und verfügbares Vermögen mit Beleg: [offen]. Andere Hilfe und tatsächliche Verfügbarkeit: [offen].",
+        "Benötigtes Schreiben, Empfänger und Anlagen: [offen]. Änderung nach Eingang der Nachreichung: [offen]."
+      ]
+    }
+  ]
+}

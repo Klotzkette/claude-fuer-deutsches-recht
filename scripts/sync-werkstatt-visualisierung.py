@@ -238,6 +238,8 @@ def preserved_sources(root: Path, outputs: dict[Path, bytes]) -> dict[Path, byte
     Dateiinhalt wiederherstellt. Fachänderungen erhalten keine automatische
     Freigabe. Der ursprüngliche Hash und der frühere Fachtext bleiben erhalten.
     """
+    from main_skill_revisions import historical_bytes
+
     map_path = output_path(root, root / PRESERVATION_MAP)
     if not map_path.is_file():
         return {}
@@ -256,13 +258,23 @@ def preserved_sources(root: Path, outputs: dict[Path, bytes]) -> dict[Path, byte
             if visual.remove_block(current.decode("utf-8")) != visual.remove_block(proposed.decode("utf-8")):
                 raise ValueError(f"Fachänderung im Erhaltungsnachweis: {record['path']}")
             bound = current
+            keep_historical_record = False
             if sha(bound) != record["sha256"]:
                 bound = visual.remove_block(current.decode("utf-8")).encode("utf-8")
                 if sha(bound) != record["sha256"]:
-                    raise ValueError(f"Nicht ausschließlich visueller Vorlauf: {record['path']}")
+                    if current != proposed:
+                        raise ValueError(f"Nicht ausschließlich visueller Vorlauf: {record['path']}")
+                    # Eine bereits synchronisierte Fachfortschreibung behält ihre
+                    # getrennten Nachweise. Prüfe den historischen Stand wie der Konsolidierungsvalidator.
+                    bound = historical_bytes(root, path, record["sha256"], plugin=record.get("plugin"))
+                    if sha(bound) != record["sha256"]:
+                        raise ValueError(f"Nicht ausschließlich visueller Vorlauf: {record['path']}")
+                    keep_historical_record = True
             original = restore(bound, record.get("edits", []))
             if sha(original) != record["original_sha256"]:
                 raise ValueError(f"Ursprünglicher Fachtext nicht rekonstruierbar: {record['path']}")
+            if keep_historical_record:
+                continue
             delta = engine["diff_record"](record["path"], original, proposed, "visual_block_only")
             if restore(proposed, delta["edits"]) != original:
                 raise ValueError(f"Erhaltungsnachweis nicht reversibel: {record['path']}")

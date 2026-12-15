@@ -148,6 +148,7 @@ class RepositoryRoutingTests(unittest.TestCase):
                     case_folders = {
                         "inkasso-zahlungsklage-modefuchs": "modefuchs",
                         "neuralis-medtech-erlangen-gestaltungsakte": "neuralis",
+                        "scheidungsdrama": "familienrecht",
                     }
                     if slug in case_folders:
                         url = f"https://raw.githubusercontent.com/{R.REPOSITORY}/main/docs/downloads/{case_folders[slug]}/{asset}"
@@ -159,6 +160,23 @@ class RepositoryRoutingTests(unittest.TestCase):
 
 
 class RoutingTests(Fixture):
+    def test_catalog_uses_scoped_package_for_plugin_missing_from_platform_snapshot(self):
+        slug = "beratungshilfe-prozesskostenhilfe"
+        asset = f"{slug}.zip"
+        scripts = self.root / "scripts"
+        scripts.mkdir(exist_ok=True)
+        config = scripts / "scoped-release-assets.json"
+        with self.assertRaisesRegex(ValueError, "No component release configured"):
+            R.catalog_plugin_asset_url(slug, "500.0.0", root=self.root)
+        for tag in ("beratungshilfe-prozesskostenhilfe-v1.0.1", "beratungshilfe-prozesskostenhilfe-v1.0.2"):
+            config.write_text(json.dumps({"schema_version": 1, "assets": {asset: tag}}))
+            self.assertEqual(R.catalog_plugin_asset_url(slug, "500.0.0", root=self.root),
+                             f"{R.RELEASE_BASE}/download/{tag}/{asset}")
+        self.assertEqual(R.catalog_plugin_asset_url("demo", "500.0.0", root=self.root),
+                         f"{R.RELEASE_BASE}/download/v500.00.0/demo.zip")
+        self.assertEqual(R.catalog_plugin_asset_url(slug, "500.0.1", root=self.root),
+                         f"{R.RELEASE_BASE}/download/v500.0.1/{asset}")
+
     def test_arbitrary_case_count_is_sorted_and_partitioned_in_intact_pairs(self):
         slugs = tuple(f"case-{i:04}" for i in range(1200))
         groups = R.companion_case_groups(tuple(reversed(slugs)))

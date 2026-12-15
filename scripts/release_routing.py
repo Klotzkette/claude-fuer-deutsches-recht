@@ -18,9 +18,11 @@ CENTRAL_CASE_SCOPE = "all-central"
 CENTRAL_CASE_SKIP_DIRS = {"megaprompts"}
 RAW_MAIN = f"https://raw.githubusercontent.com/{REPOSITORY}/main"
 NEURALIS = "neuralis-medtech-erlangen-gestaltungsakte"
+SCHEIDUNGSDRAMA = "scheidungsdrama"
 REPO_CASE_DOWNLOADS = {
     "inkasso-zahlungsklage-modefuchs": "docs/downloads/modefuchs",
     NEURALIS: "docs/downloads/neuralis",
+    SCHEIDUNGSDRAMA: "docs/downloads/familienrecht",
 }
 KUENDIGUNG_DOWNLOADS = "docs/downloads/kuendigungsschutz"
 KUENDIGUNG_PLUGIN_DOWNLOADS = "arbeitsrecht-kuendigungsschutzklagewerkstatt/testakte/downloads"
@@ -144,6 +146,17 @@ def plugin_asset_url(slug: str, *, root: Path = ROOT) -> str:
 def platform_plugin_asset_url(slug: str, version: str) -> str:
     """The native ZIP built from the complete platform release's source tree."""
     return f"{RELEASE_BASE}/download/{primary_tag(version)}/{slug}.zip"
+
+
+def catalog_plugin_asset_url(slug: str, version: str, *, root: Path = ROOT) -> str:
+    """Use a component release for plugins added after the platform snapshot."""
+    if version == "500.0.0" and slug == "beratungshilfe-prozesskostenhilfe":
+        asset = f"{slug}.zip"
+        url = scoped_asset_url(asset, root=root)
+        if url is None:
+            raise ValueError(f"No component release configured for {asset}")
+        return url
+    return platform_plugin_asset_url(slug, version)
 
 
 def verified_scoped_package_version(asset: str, tag: str, version: str, *, root: Path = ROOT) -> bool:

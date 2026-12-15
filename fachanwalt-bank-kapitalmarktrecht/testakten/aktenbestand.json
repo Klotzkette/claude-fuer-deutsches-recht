@@ -1,0 +1,10 @@
+{
+  "quelle_sha256": "0770514ef9806c7bcf10278ad3ff7a9e5e8d0e62cc0e94168ed3b0f2aa463a3d",
+  "aktenstuecke": 14,
+  "seiten": 14,
+  "sha256": {
+    "downloads/testakte-schufa-meldeakte.zip": "b7566d6c06750e239ba79cc4d8c937f7427e37436c5e2269aff5e1564663816b",
+    "downloads/testakte-schufa-meldeakte-einzelpdfs.zip": "61b8563897732194675f7caf186fd12e7fd58423c5892d53ca647aebf56b9bb2",
+    "gesamt-pdf/testakte-schufa-meldeakte_gesamt.pdf": "119cc8a517376fc6c886e4f5104f8f8c057d7c14a6ef0418069945ef444db7f7"
+  }
+}

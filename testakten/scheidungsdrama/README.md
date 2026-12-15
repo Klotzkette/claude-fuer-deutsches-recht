@@ -21,7 +21,7 @@ Kopieren Sie den Prompt aus dem [Kursstart](Grundakte/Kursstart.md) in einen lee
 
 [Testakten-Übersicht](../README.md) · [Repository-Start](../../README.md) · [Plugin-Katalog](../../README.md#was-ist-drin) · [Download-Index](../../ASSET_INDEX.md)
 
-Entpacken Sie das Akten-ZIP und laden Sie für den ersten Arbeitsauftrag nur den Ordner `Grundakte`. Dort stehen die ausgewählten Eingangsunterlagen und Belege. Falls ein Rechtsbehelf vorzubereiten ist, kann der zugrunde liegende Ausgangsbescheid dazugehören. Die weiteren Aktenstücke liegen außerhalb der Grundakte. Die vollständige Lesefassung ist separat abrufbar. Das Einzel-PDF-ZIP dient der Durchsicht der vollständigen Akte.
+Öffnen Sie zuerst `Grundakte`. Verwenden Sie `Nachlieferung` für die Bankantwort und `Mandatsnachreichung` für die Unterlagen zur Mandatsübernahme. Beide ZIPs behalten diese Ordnerstruktur.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >
@@ -29,16 +29,33 @@ Entpacken Sie das Akten-ZIP und laden Sie für den ersten Arbeitsauftrag nur den
 
 | Was | Format | Quelle |
 | --- | --- | --- |
-| **Vollakte mit Eingangspost** | ZIP | [Arbeits-ZIP mit Eingangspost](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-scheidungsdrama.zip) · [Druckpaket 35](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lesepaket-35.zip) · [Schriftstücke zum Fall](../../docs/downloads/aktenarbeit/faelle-q-s.md#fall-scheidungsdrama) |
+| **Eingangspost der Erstbearbeitung** | ZIP | [Arbeits-ZIP mit Eingangspost](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lebensakte-scheidungsdrama.zip) · [Druckpaket 35](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-lebenswelt-v1.0.0/lesepaket-35.zip) · [Schriftstücke zum Fall](../../docs/downloads/aktenarbeit/faelle-q-s.md#fall-scheidungsdrama) |
 | Gesamt-PDF (alles in einer Datei) | PDF | [`gesamt-pdf/scheidungsdrama_gesamt.pdf`](gesamt-pdf/scheidungsdrama_gesamt.pdf) |
-| Akten-ZIP (alle Einzeldateien) | ZIP | [testakte-scheidungsdrama.zip](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/grundakten-sammlung-v1.0.0/testakte-scheidungsdrama.zip) |
-| Einzel-PDF-ZIP (jede Unterlage als eigene PDF) | ZIP | [testakte-scheidungsdrama-einzelpdfs.zip](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/akten-v445.35.3/testakte-scheidungsdrama-einzelpdfs.zip) |
+| Akten-ZIP (alle Einzeldateien) | ZIP | [testakte-scheidungsdrama.zip](https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/docs/downloads/familienrecht/testakte-scheidungsdrama.zip) |
+| Einzel-PDF-ZIP (jede Unterlage als eigene PDF) | ZIP | [testakte-scheidungsdrama-einzelpdfs.zip](https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/docs/downloads/familienrecht/testakte-scheidungsdrama-einzelpdfs.zip) |
 
-Die ZIP-Links führen zu den veröffentlichten Aktenfassungen. Die Gesamt-PDF steht für die Nachbesprechung getrennt bereit.
+Die drei Fassungen enthalten die Mandatsnachreichung mit den Belegen von Hanna und der Gerichtspost. Die Eingangspost der Erstbearbeitung ist separat verfügbar.
 
-English: Start with the `Grundakte` folder in the original-format ZIP. It contains the selected intake records. Later procedural documents are outside that folder. Choose the combined PDF for reading; it is deliberately excluded from the original-format ZIP. Choose the individual-PDF ZIP to review each document separately.
+English: Start with `Grundakte`, then open the bank response in `Nachlieferung` and the records in `Mandatsnachreichung`. Choose the combined PDF for reading; it is deliberately excluded from the original-format ZIP. Choose the individual-PDF ZIP to review each document separately.
 
 <!-- END gesamt-pdf-section (autogen) -->
+
+## Unterlagen zur Mandatsübernahme
+
+Am 19. Januar 2026 fordert Rechtsanwältin Sabine Helmstedt die Belege an, auf die sich Hannas Handakte bezieht. Am 23. Januar stellt Hanna ihre Unterlagen ins Mandantenportal. Lesen Sie [Helmstedts Anforderung](Mandatsnachreichung/01-Mandatspost/2026-01-19_Helmstedt_an_Hanna.eml) und [Hannas Antwort](Mandatsnachreichung/01-Mandatspost/2026-01-23_Hanna_an_Helmstedt.eml). Ordnen Sie dann die Unterlagen anhand von Absender, Datum und Anlage zu. Prüfen Sie beim Scheidungsantrag den Unterschied zwischen Versand, Eingang und Zustellung.
+
+| Unterlagen | Ablage |
+| --- | --- |
+| Fragebogen, Hannas Notizen, Briefe und Gesprächsvermerk | [Jugendamt](Mandatsnachreichung/02-Jugendamt/) |
+| Beratung, Anmeldungen, Empfang und Schriftwechsel zu den Erklärungen der Eltern | [Standesamt](Mandatsnachreichung/03-Standesamt/) |
+| Gutachten, Rechenanlage, Vertrag, Registerauskunft und Vergütungsbelege | [Architekturpartnerschaft](Mandatsnachreichung/04-Architekturpartnerschaft/) |
+| Grundstückskauf, Grundbuch, Darlehenskonto, Sicherheiten und Tilgungsplan | [Immobilie](Mandatsnachreichung/05-Immobilie/) |
+| Steuerbescheide, Bausparvertrag, Gemeinschaftskonten und Depot | [Steuern und Privatvermögen](Mandatsnachreichung/06-Steuern-und-Privatvermoegen/) |
+| Eheurkunde und die drei Geburtsurkunden | [Personenstand](Mandatsnachreichung/07-Personenstand/) |
+| Nachrichtenexport, Schreiben des Vaters, Anwaltspost und Nachricht der Schule | [Eltern und Schule](Mandatsnachreichung/08-Eltern-und-Schule/) |
+| Antrag, elektronischer Eingang und gerichtliche Mitteilung | [Familiengericht](Mandatsnachreichung/09-Familiengericht/) |
+
+Vergleichen Sie die Anlagen mit dem [Bürobrief vom 18. September](Grundakte/Partnerschaft_Bescheinigung.docx) und dem [Bankbrief vom 25. September](Mandatsnachreichung/05-Immobilie/00_Bankbrief_2025-09-25.docx).
 
 ## Aktenlage
 

@@ -387,7 +387,7 @@ FACHKORREKTUR_REGISTER = {
 }
 # Die Einzelregister binden Pfad und beide Hashes an genau diese Prüfung.
 FACHKORREKTUR_HASHES = {
-    "kostenhilfe": "388809c4347ab22d8644a39bd9ee612a8fed8a460d2f0ea4d04cda1f3f21699c",
+    "kostenhilfe": "828a1acadc10db143e884876da2aed70c5d06a42c43a4afca23546b27197c389",
     "schufa": "1f0810eebe0f78a19e2d15f038c93e43eb3f2def09c69791b7eb885edca03dd1",
     "sozialrecht-erstattung": "b87b3e34cfd940cd967a88f2edd3df9569f85f8d09f89c68b6a52e657f6fb7f8",
     "aufbewahrung-und-gruender": "01478a5d5aecac24b999de7ab80a14baac5371910d1c26c8320c54510e4ba973",

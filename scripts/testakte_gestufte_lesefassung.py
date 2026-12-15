@@ -1,4 +1,4 @@
-"""Druckfassungen und zweistufige PDF-Lesezeichen für die beiden Parallelakten."""
+"""Druckfassungen mit Lesezeichen für getrennte Bearbeitungsstände."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ from pathlib import Path
 
 from pypdf import PdfReader, PdfWriter
 
-from release_routing import NEURALIS
+from release_routing import NEURALIS, SCHEIDUNGSDRAMA
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_FILENAME
 from testakte_einzelpdf_common import document_arcname_pairs
 
@@ -30,17 +30,31 @@ STAGES = {
         "Grundakte": "Grundakte",
         "Nachlieferung": "Nachlieferung",
     },
+    SCHEIDUNGSDRAMA: {
+        "Grundakte": "Grundakte",
+        "Nachlieferung": "Bankantwort",
+        "Bestandsunterlagen": "Weitere Bestandsunterlagen",
+        "Mandatsnachreichung": "Mandatsnachreichung",
+    },
 }
+
+
+def stage_of(case: Path, member: str) -> str:
+    path = Path(member)
+    if case.name == SCHEIDUNGSDRAMA:
+        folder = path.parts[0]
+        return folder if folder in STAGES[case.name] else "Bestandsunterlagen"
+    return path.parent.as_posix()
 
 
 def sources(case: Path) -> list[tuple[Path, str]]:
     """In jeder Stufe nach Aktenzeichen lesen, Grundakte stets zuerst."""
     stages = list(STAGES[case.name])
     pairs = document_arcname_pairs(case)
-    found = {Path(name).parent.as_posix() for _, name in pairs}
+    found = {stage_of(case, name) for _, name in pairs}
     if found != set(stages):
         raise ValueError(f"{case.name}: unerwartete oder fehlende Aktenstufen: {found ^ set(stages)}")
-    return sorted(pairs, key=lambda pair: (stages.index(Path(pair[1]).parent.name), pair[1]))
+    return sorted(pairs, key=lambda pair: (stages.index(stage_of(case, pair[1])), pair[1]))
 
 
 def checked_neuralis_prints(case: Path) -> Iterator[tuple[str, bytes]]:
@@ -74,40 +88,44 @@ def checked_neuralis_prints(case: Path) -> Iterator[tuple[str, bytes]]:
         yield member, data
 
 
-def build_release_pdf(case: Path) -> Path:
-    """Dieselben Dokumentseiten wie im Einzel-PDF-Archiv, ohne Vorspann."""
+def merge_release_pdf(case: Path, archive: Path) -> Path:
+    """Übernimmt alle Seiten des Einzel-PDF-Archivs in den Aktenphasen."""
     case = case.resolve()
-    path = Path(__file__).with_name("build-testakten-einzelpdf-zips.py")
-    spec = importlib.util.spec_from_file_location("gestufte_einzelpdfs", path)
-    exporter = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(exporter)
-
     target = case / "gesamt-pdf" / f"{case.name}_gesamt.pdf"
     target.parent.mkdir(exist_ok=True)
-    stages = STAGES[case.name]
     pairs = sources(case)
     writer = PdfWriter()
     parents = {}
+    with zipfile.ZipFile(archive) as individual:
+        expected = {name for _, name in pairs} | {NOTICE_FILENAME}
+        if (set(individual.namelist()) != expected
+                or len(individual.namelist()) != len(expected)
+                or individual.read(NOTICE_FILENAME) != NOTICE_BYTES):
+            raise ValueError(f"{case.name}: unerwarteter Inhalt im Einzel-PDF-Archiv")
+        for _, name in pairs:
+            stage = stage_of(case, name)
+            first_page = len(writer.pages)
+            writer.append(io.BytesIO(individual.read(name)), import_outline=False)
+            if len(writer.pages) == first_page:
+                raise ValueError(f"{name}: keine Dokumentseiten")
+            if stage not in parents:
+                parents[stage] = writer.add_outline_item(STAGES[case.name][stage], first_page)
+            title = Path(name).stem.replace("_", " ")
+            writer.add_outline_item(title, first_page, parent=parents[stage])
+    writer.add_metadata({"/Title": f"Gesamtakte · {case.name}", "/Author": "Kanzleiakte"})
     with tempfile.TemporaryDirectory(dir=target.parent) as scratch:
-        archive, count = exporter.build_single(case, Path(scratch))
-        with zipfile.ZipFile(archive) as individual:
-            expected = {name for _, name in pairs} | {NOTICE_FILENAME}
-            if (count != len(pairs) or set(individual.namelist()) != expected
-                    or len(individual.namelist()) != len(expected)
-                    or individual.read(NOTICE_FILENAME) != NOTICE_BYTES):
-                raise ValueError(f"{case.name}: unerwarteter Inhalt im Einzel-PDF-Archiv")
-            for _, name in pairs:
-                stage = Path(name).parent.name
-                first_page = len(writer.pages)
-                writer.append(io.BytesIO(individual.read(name)), import_outline=False)
-                if len(writer.pages) == first_page:
-                    raise ValueError(f"{name}: keine Dokumentseiten")
-                if stage not in parents:
-                    parents[stage] = writer.add_outline_item(stages[stage], first_page)
-                title = Path(name).stem.replace("_", " ")
-                writer.add_outline_item(title, first_page, parent=parents[stage])
-        writer.add_metadata({"/Title": f"Gesamtakte · {case.name}", "/Author": "Kanzleiakte"})
         output = Path(scratch) / target.name
         writer.write(output)
         output.replace(target)
     return target
+
+
+def build_release_pdf(case: Path) -> Path:
+    """Baut Einzel-PDFs und fasst sie ohne zusätzlichen Vorspann zusammen."""
+    path = Path(__file__).with_name("build-testakten-einzelpdf-zips.py")
+    spec = importlib.util.spec_from_file_location("gestufte_einzelpdfs", path)
+    exporter = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(exporter)
+    with tempfile.TemporaryDirectory() as scratch:
+        archive, _ = exporter.build_single(case, Path(scratch))
+        return merge_release_pdf(case, archive)

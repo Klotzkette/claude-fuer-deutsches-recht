@@ -1,3 +1,11 @@
+## Kostenhilfe 1.0.2, SCHUFA und Aktennavigation
+
+Die Kostenhilfe trennt belegten Vermögensverbrauch von zurechenbarer Bedürftigkeit, ergänzt die Prognose zur Härte und präzisiert Beratungshilfe in Strafsachen und den Schutz laufender Fristen. Die Synchronisierung prüft bei unveränderten Ausgaben auch die belegten historischen Fachstände des AGB-Skills. Die SCHUFA-Übung zu Mara Vogt enthält eine eigenständige Meldungsakte, und die Familienrechts-README führt zur Weber-Werkstatt.
+
+## Beratungshilfe und Prozesskostenhilfe
+
+Die Plugin-README erläutert den Einstieg nach Hilfeart. Drei fiktive Fallakten ergänzen die Arbeit mit Beratungshilfe bei Mietkaution, außergerichtlichem Schuldenvergleich und Strafbefehl.
+
 # Kostenhilfe 1.0.1
 
 Präzisiert Frist und Wertgrenze nach § 127 ZPO und § 47 EGZPO. Ergänzt Rechen- und Grenzwerttests für Monatsraten, Beschwerde, Mitteilungspflichten und Beiordnung. Die Beratungshilfe-Fachtexte erläutern den möglichen Gebührenerlass.
@@ -9,6 +17,10 @@ Die Kompaktprüfung enthält einen Referenzkern mit den Bundes- und Regionalwert
 Das neue Plugin `beratungshilfe-prozesskostenhilfe` führt in 17 Skills durch Beratungshilfe, Prozess- und Verfahrenskostenhilfe: Antrag, Bedürftigkeit mit offenem Rechenweg, Vermögenseinsatz und Härte, Erinnerung, Beschwerde, Anhörungsrüge, Änderung und Aufhebung, Vergütung der Beratungsperson, Gerichtskosten der Rechtsbehelfe und die Sicht des Gerichts. Hinzu kommen Werkstatt- und Schnellstart-Prompt und vier Fallakten aus Oldenburg, Regensburg, Dortmund und Kassel. Für Rechtsuchende ohne Anwalt nennt der Einstieg die Fristen der Sache selbst einmal deutlich, antwortet bei Belastung kürzer und verweist auf das Ablehnungsgesuch gegen Richter und Rechtspfleger. Die verfassungsrechtliche Prüfung behandelt Zwischenentscheidungen, die Vorlage einer später ergangenen Rügeentscheidung, das Unterlassen einer Entscheidung, das Allgemeine Register und die Landesverfassungsbeschwerde. Bei der Prozesskostenhilfe führt das Plugin auch die verklagte Partei durch die Fristen der Hauptsache, hilft beim amtlichen Formular, trennt die Erklärung über die Verhältnisse vom Schriftsatz an den Gegner und sagt, was bei einer Weitergabe an den Gegner zu tun ist. Es behandelt den Mehrvergleich samt Kostenübernahme im Vergleich, die Prüfung des Bewilligungsbeschlusses einschließlich der Beschwerde der Staatskasse und die Härte beim Vermögen auch nach dem Maßstab des Bundessozialgerichts, für Selbständige mit der Wertung des Grundsicherungsrechts als Argument. Die Wiedereinsetzung nach einem Antrag in der Rechtsmittelfrist ist mit der Rechtsprechung des Bundesgerichtshofs belegt.
 
 Die Statthaftigkeit der Anhörungsrüge gegen die richterliche Entscheidung im Beratungshilfeverfahren ist begründet und von der Rechtsprechung des Bundesgerichtshofs zur Prozesskostenhilfe abgegrenzt. Für Rechtsbehelfe im Beratungshilfeverfahren vertritt das Plugin mit Begründung, dass keine Gerichtsgebühr entsteht, und kennzeichnet die Frage als höchstrichterlich offen, mit der Gegenansicht der Oberlandesgerichte und dem Kostenrisiko. Normen und Beträge sind am 11. und 12. Dezember 2026 am Gesetzestext geprüft, Entscheidungen des Bundesgerichtshofs am amtlichen Text; jede Entscheidung trägt in der Quellenkarte einen Prüfstatus. [Quellenkarte](beratungshilfe-prozesskostenhilfe/references/quellen.md) · [Rechenwerte](beratungshilfe-prozesskostenhilfe/references/rechenwerte.md) · [Vermögenseinsatz und Härte](beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md)
+
+# Familienakte Trüffelberch – Mandatsübernahme
+
+Die [Familienakte Trüffelberch](testakten/scheidungsdrama/README.md) enthält die Mandatsnachreichung mit Gerichtspost, Belegen aus Jugendamt und Standesamt sowie zu Immobilie, Beruf und Privatvermögen. Originalformat-ZIP, Einzel-PDF-ZIP und Gesamt-PDF bilden dieselben Unterlagen ab.
 
 # Paketnavigation 445.36.9 – 19. November 2026
 

@@ -1,4 +1,4 @@
-name: Beratungshilfe, Prozesskostenhilfe und vier Fallakten
+name: Beratungshilfe, Prozesskostenhilfe und Fallakten
 
 on:
   pull_request:

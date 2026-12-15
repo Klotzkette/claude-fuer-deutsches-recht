@@ -5,7 +5,7 @@ from __future__ import annotations
 from functools import lru_cache
 
 from aktenarbeit_katalog import verweise as schriftstuecke
-from release_routing import KUENDIGUNG_DOWNLOADS, KUENDIGUNG_ZENTRAL, NEURALIS, RAW_MAIN, REPO_CASE_DOWNLOADS, UFERWERK, scoped_asset_url
+from release_routing import KUENDIGUNG_DOWNLOADS, KUENDIGUNG_ZENTRAL, NEURALIS, RAW_MAIN, REPO_CASE_DOWNLOADS, SCHEIDUNGSDRAMA, UFERWERK, scoped_asset_url
 
 from .quellen import URL, catalogs
 from .vertiefung import TAG as FACHTAG
@@ -38,7 +38,9 @@ def fachpfade():
 
 def links(key, historisch=False, *, neuralis_dir=None):
     slug, group = all_routes()[key]
-    if not historisch and (slug in REPO_CASE_DOWNLOADS or slug in KUENDIGUNG_ZENTRAL or slug == UFERWERK):
+    if not historisch and slug != SCHEIDUNGSDRAMA and (
+        slug in REPO_CASE_DOWNLOADS or slug in KUENDIGUNG_ZENTRAL or slug == UFERWERK
+    ):
         folder = REPO_CASE_DOWNLOADS.get(slug, KUENDIGUNG_DOWNLOADS)
         base = neuralis_dir + "/" if slug == NEURALIS and neuralis_dir else f"{RAW_MAIN}/{folder}/"
         return (
@@ -68,7 +70,7 @@ def central_row(slug, columns=3, historisch=False):
     if not historisch and key in schriftstuecke():
         ziel = schriftstuecke()[key]
         group += f" · [Schriftstücke zum Fall](../../docs/downloads/aktenarbeit/{ziel})"
-    label = "Vollakte mit Eingangspost"
+    label = "Eingangspost der Erstbearbeitung" if slug == SCHEIDUNGSDRAMA else "Vollakte mit Eingangspost"
     return (
         f"| **{label}** | ZIP | {native} · {group} |"
         if columns == 3

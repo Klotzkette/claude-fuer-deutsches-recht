@@ -24,10 +24,10 @@ from readme_display import display_plugin_description
 from release_routing import (
     RELEASE_BASE,
     case_asset_url,
+    catalog_plugin_asset_url,
     companion_case_groups,
     companion_cases,
     companion_tag,
-    platform_plugin_asset_url,
     primary_tag,
 )
 from testakte_download_notices import ensure_download_notices
@@ -186,7 +186,7 @@ def main() -> int:
             focus_download = " · ".join(markdown_download(f"{rel}/{name}-hauptproblem.{ext}", f"{name}-hauptproblem.{ext}") for ext in formats(name) if (REPO / f"{rel}/{name}-hauptproblem.{ext}").is_file()) if (REPO / focus_path).is_file() else "Nicht vorgesehen"
             workshop_download = " · ".join(markdown_download(f"{rel}/{name}-werkstatt.{ext}", f"{name}-werkstatt.{ext}") for ext in formats(name)) if enabled(name, "werkstatt") else "Nicht vorgesehen"
             quickstart_download = " · ".join(markdown_download(f"{rel}/{name}-schnellstart.{ext}", f"{name}-schnellstart.{ext}") for ext in formats(name)) if enabled(name, "schnellstart") else "Nicht vorgesehen"
-            zip_url = platform_plugin_asset_url(name, marketplace["version"])
+            zip_url = catalog_plugin_asset_url(name, marketplace["version"], root=REPO)
             navigation = f"[README]({rel}/README.md) · [Skills](skills-index/{name}.md)"
             lines.append(
                 "| "

@@ -174,6 +174,14 @@ def section_block(slug: str, pdf_rel: str | None, has_einzelpdf: bool = False) -
                    "für die Nachbesprechung getrennt bereit.")
         english = ("English: Start with the `Grundakte` folder in the original-format ZIP. It contains "
                    "the selected intake records. Later procedural documents are outside that folder.")
+    if slug == "scheidungsdrama":
+        intro = ("Öffnen Sie zuerst `Grundakte`. Verwenden Sie `Nachlieferung` für die Bankantwort "
+                 "und `Mandatsnachreichung` für die Unterlagen zur Mandatsübernahme. "
+                 "Beide ZIPs behalten diese Ordnerstruktur.")
+        trailer = ("Die drei Fassungen enthalten die Mandatsnachreichung mit den Belegen von Hanna "
+                   "und der Gerichtspost. Die Eingangspost der Erstbearbeitung ist separat verfügbar.")
+        english = ("English: Start with `Grundakte`, then open the bank response in `Nachlieferung` "
+                   "and the records in `Mandatsnachreichung`.")
     if slug == 'inkasso-zahlungsklage-modefuchs':
         intro = ('Beginnen Sie im Originalformat-ZIP mit `Grundakte`. Welche Forderung gibt ModeFuchs '
                  'am 8. Juni an die InkassoZentrale ab? Vergleichen Sie Übergabeblatt, Abtretung und '

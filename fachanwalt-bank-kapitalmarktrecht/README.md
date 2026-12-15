@@ -72,6 +72,10 @@ Jede Akte ist getrennt als lesbares Gesamt-PDF, ZIP mit Originaldateien und ZIP 
 [Alle Testakten und Fachzuordnungen](../testakten/README.md)
 <!-- END direkt-loslegen (autogen) -->
 
+## SCHUFA-Praxisfall
+
+Eine Stromforderung ist in der Datenkopie einer Auskunftei als offen erfasst. Prüfe Rechnung, Mahnzugänge und Einwand, bevor du Schreiben für Energieanbieter, Auskunftei und Bank entwirfst. Die Nachreichungen prüfen, ob eine korrigierte Abrechnung auch im Auskunfteidatensatz angekommen ist. [Praxisprompt](schufa-praxisprompt.md) · [Testakte Mara Vogt](testakten/schufa-meldeakte/README.md)
+
 ## 1. Schwerpunkt: Onlineüberweisungen und Beweisketten
 
 Für bestrittene Kontobelastungen: Gerätewechsel, Freigabetexte, Transaktionen und Sperrmeldung je Zahlung rekonstruieren; Erstattung und Bankgegenanspruch getrennt bewerten. Hohe Liquiditätsverluste und die Verbindung technischer mit persönlichen Beweisen machen den Schwerpunkt wirtschaftlich relevant. Er geht der bloßen Schriftsatz-Endfertigung voraus.

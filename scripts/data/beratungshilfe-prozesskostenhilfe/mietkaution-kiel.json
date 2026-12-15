@@ -1,0 +1,132 @@
+{
+  "id": "mietkaution-kiel",
+  "titel": "Die Kaution bleibt auf dem Konto des Vermieters",
+  "ort": "Kiel",
+  "einstieg": "Mira Damm wartet seit dem Auszug auf ihre Mietkaution. Die Hausverwaltung hält sie wegen angeblicher Schäden und einer ausstehenden Abrechnung zurück.",
+  "auftrag": "Prüfen Sie Beratungshilfe für die außergerichtliche Rückforderung. Formulieren Sie den Antrag und einen Entwurf an die Hausverwaltung. Legen Sie die offenen Belege zur Bedürftigkeit und zur Kaution getrennt offen.",
+  "unterlagen": [
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Bitte um Termin wegen meiner Mietkaution",
+      "von": "Mira Damm",
+      "an": "Kanzlei am Markt",
+      "datum": "2026-09-10",
+      "text": [
+        "Seit der Schlüsselabgabe am 30. April ist nichts zurückgekommen. Auf die 1.080 Euro bin ich angewiesen. Die Verwaltung behauptet, die Küche sei beschädigt. Eine Rechnung habe ich nicht."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Auszug aus der Mietvereinbarung",
+      "von": "Hausverwaltung Fördeblick",
+      "an": "Mira Damm",
+      "datum": "2022-08-16",
+      "text": [
+        "Die Barkaution beträgt 1.080 Euro. Sie ist getrennt vom Vermögen des Vermieters anzulegen. Mietobjekt ist Wohnung 4. Die monatliche Nettokaltmiete beträgt 540 Euro."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Protokoll der Schlüsselübergabe",
+      "von": "Hausmeister Erik Alben",
+      "an": "Mira Damm",
+      "datum": "2026-04-30",
+      "text": [
+        "Drei Schlüssel vollständig zurückgegeben. Kratzer links neben dem Backofen festgehalten. Ob sie bereits beim Einzug vorhanden waren, blieb offen. Zählerstände wurden fotografiert."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Einbehalt der Sicherheitsleistung",
+      "von": "Hausverwaltung Fördeblick",
+      "an": "Mira Damm",
+      "datum": "2026-08-24",
+      "text": [
+        "Wir halten die Kaution einstweilen in voller Höhe zurück. Nach Angaben des Handwerkers muss eine Front getauscht werden. Die Betriebskostenabrechnung ist noch in Arbeit. Eine Bezifferung folgt."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Nachweis der laufenden Beschäftigung",
+      "von": "Buchhandlung Am Fleet",
+      "an": "Mira Damm",
+      "datum": "2026-08-31",
+      "text": [
+        "Teilzeit, 25 Wochenstunden. Nettozahlung August 1.186,44 Euro. Urlaubsgeld wurde im Juli separat abgerechnet."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Haushalts- und Zahlungsaufstellung",
+      "von": "Mira Damm",
+      "an": "Kanzlei am Markt",
+      "datum": "2026-09-10",
+      "text": [
+        "Neue Warmmiete 685 Euro monatlich. Girokonto laut App 617,20 Euro am 9. September. Das Tagesgeldkonto ist noch offen. Den Kontoauszug kann ich erst morgen herunterladen."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Antwort auf Ihre Anfrage",
+      "von": "Mietberatung Förde",
+      "an": "Mira Damm",
+      "datum": "2026-09-08",
+      "text": [
+        "Beratung frühestens am 28. Oktober. Für eine Prüfung brauchen wir eine Mitgliedschaft. Die Aufnahme kostet 35 Euro, der Jahresbeitrag 84 Euro. Eine Vertretung in bereits entstandenen Streitigkeiten klären wir einzeln."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Letzte Anfrage zur Auszahlung",
+      "von": "Mira Damm",
+      "an": "Hausverwaltung Fördeblick",
+      "datum": "2026-09-03",
+      "text": [
+        "Bitte teilen Sie mir bis 17. September mit, was Sie konkret zurückbehalten und warum. Ich hatte die Front schon beim Einzug beanstandet. In der alten Mail müsste noch ein Foto sein."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "brief",
+      "titel": "Auskunft zum Tagesgeldkonto",
+      "von": "Küstenbank",
+      "an": "Mira Damm",
+      "datum": "2026-09-12",
+      "text": [
+        "Verfügbarer Tagesgeldsaldo 1.400 Euro. Es besteht keine Sperre oder Verpfändung."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "eml",
+      "titel": "Teilabrechnung Kaution",
+      "von": "Hausverwaltung Fördeblick",
+      "an": "Mira Damm",
+      "datum": "2026-09-14",
+      "text": [
+        "Überweisung von 650 Euro veranlasst. 280 Euro behalten wir wegen der Front und 150 Euro für Betriebskosten ein. Der Auftrag für die Front liegt bei 280 Euro. Ob er ausgeführt wurde, klären wir mit dem Handwerker."
+      ]
+    },
+    {
+      "ordner": "Vorlagen",
+      "typ": "notiz",
+      "titel": "Arbeitsblatt für Antrag und nächste Schritte",
+      "von": "Bearbeitung",
+      "an": "Arbeitsakte",
+      "datum": "2026-09-14",
+      "text": [
+        "Angelegenheit und gewünschte Hilfe: [offen]. Frist und Fundstelle: [offen].",
+        "Einkommen, Abzüge und verfügbares Vermögen mit Beleg: [offen]. Andere Hilfe und tatsächliche Verfügbarkeit: [offen].",
+        "Benötigtes Schreiben, Empfänger und Anlagen: [offen]. Änderung nach Eingang der Nachreichung: [offen]."
+      ]
+    }
+  ]
+}

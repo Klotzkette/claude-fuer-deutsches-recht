@@ -1,5 +1,15 @@
 # Beratungshilfe und Prozesskostenhilfe
 
+Das Plugin hilft Rechtsuchenden, Beratungsstellen, Kanzleien und Gerichten dabei, staatliche Kostenhilfe einzuordnen und den nächsten Schritt vorzubereiten. Sie können damit Fristen aus Bescheiden festhalten, Einkommen und Vermögen anhand von Belegen prüfen und einen Antrag, Rechtsbehelf oder Entscheidungsentwurf ausarbeiten.
+
+| Wenn es um … geht | Dann beginnen Sie hier |
+| --- | --- |
+| Rechtsrat oder erforderliche Vertretung außerhalb eines Gerichtsverfahrens | [Beratungshilfe beantragen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-beantragen/SKILL.md) |
+| die Kosten einer Klage, einer Verteidigung oder eines gerichtlichen Rechtsmittels | [Prozesskostenhilfe beantragen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/skills/prozesskostenhilfe-beantragen/SKILL.md). Für Familiensachen prüft derselbe Arbeitsgang die Verfahrenskostenhilfe. |
+| eine Ablehnung oder eine laufende Frist | Geben Sie die Entscheidung und den Zustellbeleg hinzu. [Erinnerung bei Beratungshilfe](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-zurueckweisung-angreifen/SKILL.md) · [PKH-Ablehnung prüfen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/skills/pkh-ablehnung-angreifen/SKILL.md) |
+
+Für den Einstieg genügen das gewünschte Ergebnis, das aktuelle Schreiben und ein belegtes Zugangsdatum. Nutzen Sie mit installiertem Plugin den [Hauptskill](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md). Für einen Chat ohne Installation stehen die Promptfassungen weiter unten bereit. Führen Sie die Frist der Hauptsache getrennt von der Kostenhilfe und halten Sie vertrauliche Finanzbelege aus Schriftsätzen für die Gegenseite heraus.
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -11,7 +21,7 @@ Zur Installation laden Sie das Einzel-ZIP herunter. Ohne Installation genügt zu
 
 | Bestandteil | Deutsch | English | Wo? / Where? |
 | --- | --- | --- | --- |
-| Plugin-ZIP | Installiert das vollständige Plugin mit Skills, Referenzen und Hilfsdateien. | Installs the complete plugin with its skills, references and supporting files. | [`beratungshilfe-prozesskostenhilfe.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/beratungshilfe-prozesskostenhilfe-v1.0.1/beratungshilfe-prozesskostenhilfe.zip) |
+| Plugin-ZIP | Installiert das vollständige Plugin mit Skills, Referenzen und Hilfsdateien. | Installs the complete plugin with its skills, references and supporting files. | [`beratungshilfe-prozesskostenhilfe.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/beratungshilfe-prozesskostenhilfe-v1.0.2/beratungshilfe-prozesskostenhilfe.zip) |
 | Skills | Arbeitsabläufe für einzelne Aufgaben. Wähle bei einem klaren Auftrag den passenden Skill ausdrücklich; die automatische Auswahl ist nicht garantiert. Einzeldownloads enthalten nur die jeweilige Markdown-Datei. | Focused task workflows. Select a known skill explicitly; automatic selection is not guaranteed. An individual download contains only that Markdown file. | [Skill-Liste öffnen / Open skill list](../skills-index/beratungshilfe-prozesskostenhilfe.md) |
 | Werkstatt-Prompt | Ausführliche eigenständige Markdown-Datei für komplexe oder mehrstufige Vorgänge. Sie ist kein Skill und nicht im Plugin-ZIP enthalten. | Detailed standalone Markdown file for complex or multi-step matters. It is not a skill and is not included in the plugin ZIP. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.md) · [TXT herunterladen / Download TXT](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.txt) |
 | Schnellstart / Mini-Prompt | Kompakte eigenständige Markdown-Datei für einen schnellen ersten Arbeitsstand. Sie ist kein Skill und nicht im Plugin-ZIP enthalten. | Compact standalone Markdown file for a fast first work product. It is not a skill and is not included in the plugin ZIP. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-schnellstart.md) · [TXT herunterladen / Download TXT](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-schnellstart.txt) |
@@ -45,7 +55,7 @@ Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestell
 
 | Was | Format | Direkt-Download |
 | --- | --- | --- |
-| Plugin als Komplett-ZIP (Hauptweg) | ZIP | [`beratungshilfe-prozesskostenhilfe.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/beratungshilfe-prozesskostenhilfe-v1.0.1/beratungshilfe-prozesskostenhilfe.zip) |
+| Plugin als Komplett-ZIP (Hauptweg) | ZIP | [`beratungshilfe-prozesskostenhilfe.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/beratungshilfe-prozesskostenhilfe-v1.0.2/beratungshilfe-prozesskostenhilfe.zip) |
 | Kompakter Prompt (Schnellstart) | Markdown / identisches TXT | [`beratungshilfe-prozesskostenhilfe-schnellstart.md`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-schnellstart.md) · [`beratungshilfe-prozesskostenhilfe-schnellstart.txt`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-schnellstart.txt) |
 | Großer Prompt (Werkstatt) | Markdown / identisches TXT | [`beratungshilfe-prozesskostenhilfe-werkstatt.md`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.md) · [`beratungshilfe-prozesskostenhilfe-werkstatt.txt`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.txt) |
 | Zugeordnete Testakten | PDF / ZIP | [Fallauswahl und Akten-Downloads](testakten/README.md) |
@@ -62,8 +72,6 @@ Für dokumentierte Rechen- und Fristenproben steht ein [Python-Modul](scripts/ko
 | Kompaktprüfung | Fristen, Bedürftigkeit und Entwurf mit eingebautem, datiertem Referenzkern. Geeignet für Chats ohne Zugriff auf zusätzliche Dateien und Links. | [Markdown](beratungshilfe-prozesskostenhilfe-kompakt.md) · [TXT](beratungshilfe-prozesskostenhilfe-kompakt.txt) |
 | Vollprüfung | Enthält die 17 Fachskills. Stelle die verlinkten Referenzen bei Bedarf zusätzlich bereit, wenn der Chat sie nicht abrufen kann. | [Markdown](../testakten/megaprompts/beratungshilfe-prozesskostenhilfe.md) |
 
-Ein Bescheid ist falsch, eine Forderung unberechtigt, ein Prozess steht an, und das Geld für Rechtsrat fehlt. Das Plugin begleitet den ganzen Weg der staatlichen Kostenhilfe: Beratungshilfe für Rechtsrat außerhalb des Gerichts, Prozesskostenhilfe im Gerichtsverfahren und Verfahrenskostenhilfe in Familiensachen. Es rechnet die Bedürftigkeit mit offenem Rechenweg, entwirft Antrag, Erinnerung, Beschwerde und Anhörungsrüge, rechnet die Vergütung der Beratungsperson ab und nennt vor jedem Schritt Frist und Kostenrisiko. Es ist für Rechtsuchende ohne Anwalt, für Kanzleien und Beratungsstellen und für Rechtspfleger und Richter geschrieben.
-
 Jede Norm und jede Entscheidung in den Skills ist an einer frei zugänglichen Quelle geprüft; Stand und Prüfstatus stehen in der [Quellenkarte](references/quellen.md). Beträge und Freibeträge stehen mit Fundstelle in den [Rechenwerten](references/rechenwerte.md) und sind am Tag der Bearbeitung nachzuprüfen. Die [Ausfüllhilfe](references/formular-ausfuellhilfe.md) führt Abschnitt für Abschnitt durch das amtliche Formular und sagt, was zu tun ist, wenn Angaben doch beim Gegner gelandet sind. Offene und streitige Fragen sind als solche benannt.
 
 ## Einen Vorgang bearbeiten
@@ -78,9 +86,11 @@ Einzelne Module zu Beratungshilfe und Prozesskostenhilfe gibt es auch in den Sel
 
 ## Die Testakten einsetzen
 
-Die [Fallauswahl](testakten/README.md) enthält vier frei erfundene Akten: eine Rechtsuchende ohne Anwalt mit zurückgewiesenem Antrag, eine Kanzlei im Streit um die Zahl der Angelegenheiten, eine Klägerin vor dem Sozialgericht mit abgelehnter Prozesskostenhilfe und ein Zivildezernat, das über Prozesskostenhilfe bei vorhandener Lebensversicherung entscheidet. Jede Akte gibt es als Arbeits-ZIP mit den Ordnern `Grundakte`, `Nachreichungen` und `Vorlagen`, außerdem als Gesamt-PDF und als ZIP mit Einzel-PDFs; die Links stehen auf der Seite des Falls. Beginnen Sie mit dem Ordner `Grundakte` im Arbeits-ZIP und öffnen Sie die Nachreichungen erst, wenn der erste Entwurf steht.
+Die [Fallauswahl](testakten/README.md) umfasst sieben fiktive Akten. Für Beratungshilfe können Sie einen Mietkautionsstreit, einen außergerichtlichen Schuldenvergleich oder die Beratung nach einem Strafbefehl bearbeiten. Weitere Fälle behandeln die Erinnerung, anwaltliche Vergütung und gerichtliche Prozesskostenhilfe.
 
-Für den Einstieg eignet sich dieser Auftrag: „Lesen Sie die Grundakte. Welche Frist läuft, welcher Rechtsbehelf ist richtig, und was kostet er? Schreiben Sie ihn aus."
+Beginnen Sie mit der `Grundakte` im Arbeits-ZIP. Fügen Sie nach dem ersten Entwurf die `Nachreichungen` hinzu und aktualisieren Sie die betroffenen Feststellungen. Unter `Vorlagen` liegt ein bearbeitbares Arbeitsblatt. Die jeweilige Fallseite bietet außerdem ein Gesamt-PDF und ein ZIP mit Einzel-PDFs.
+
+**Startprompt:** „Lesen Sie zunächst nur die Grundakte. Fassen Sie den Vorgang in drei Sätzen zusammen. Welche Frist läuft unabhängig von der Kostenhilfe? Welche Hilfe kommt für das Ziel der Person in Betracht? Trennen Sie belegte Tatsachen und offene Fragen. Entwerfen Sie den nächsten sinnvollen Schritt mit Belegstellen. Sobald ich die Nachreichungen hochlade, aktualisieren Sie die betroffenen Feststellungen und erklären Sie kurz, was sich geändert hat.“
 
 ## Verwandte Arbeitsplätze
 

@@ -89,6 +89,43 @@ class KostenhilfeTests(unittest.TestCase):
             self.assertTrue(appoint(*(j == i for j in range(3))))
         self.assertFalse(appoint(False, False, False))
 
+    def test_consumed_assets_require_culpable_causation(self):
+        check = REGELN["fiktiver_vermoegensansatz"]
+        # XII ZB 636/17, Rn. 12, amount after the historical allowance.
+        historical_net = Decimal("11281.76") - Decimal("5000")
+        cases = (
+            (True, True, True, historical_net, historical_net),
+            (False, True, True, historical_net, Decimal(0)),
+            (True, False, None, historical_net, Decimal(0)),
+            (True, True, False, historical_net, Decimal(0)),
+            (True, True, True, Decimal(0), Decimal(0)),
+            (True, True, None, historical_net, None),
+            (True, True, True, None, None),
+        )
+        for foreseeable, avoidable, culpable, net, expected in cases:
+            with self.subTest(foreseeable=foreseeable, avoidable=avoidable, culpable=culpable, net=net):
+                self.assertEqual(check(
+                    kosten_absehbar=foreseeable,
+                    ausgabe_vermeidbar=avoidable,
+                    leistungsunfaehigkeit_vorwerfbar_verursacht=culpable,
+                    einsetzbarer_kausaler_betrag=net,
+                ), expected)
+
+    def test_consumed_assets_rule_present_in_each_cost_aid_workflow(self):
+        plugin, name = BUILD["PLUGIN"], BUILD["NAME"]
+        paths = (
+            plugin / f"{name}-kompakt.md", plugin / f"{name}-werkstatt.md",
+            plugin / "references/vermoegen-und-haerte.md",
+            plugin / "skills/beduerftigkeit-berechnen/SKILL.md",
+            ROOT / "testakten/megaprompts" / f"{name}.md",
+        )
+        for path in paths:
+            with self.subTest(path=path):
+                text = path.read_text(encoding="utf-8")
+                self.assertIn("böswillig herbeigeführt", text)
+                self.assertIn("Aufschiebbarkeit", text)
+                self.assertIn("XII ZB 636/17", text)
+
     def test_rules_are_available_in_active_materials(self):
         paths = {
             "selbstvertreter-amtsgericht/skills/beratungshilfe-aussergerichtlich-brh/FACHINHALT.md":
