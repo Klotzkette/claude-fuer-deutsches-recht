@@ -148,6 +148,7 @@ class RepositoryRoutingTests(unittest.TestCase):
                     case_folders = {
                         "inkasso-zahlungsklage-modefuchs": "modefuchs",
                         "neuralis-medtech-erlangen-gestaltungsakte": "neuralis",
+                        "scheidungsdrama": "familienrecht",
                     }
                     if slug in case_folders:
                         url = f"https://raw.githubusercontent.com/{R.REPOSITORY}/main/docs/downloads/{case_folders[slug]}/{asset}"
