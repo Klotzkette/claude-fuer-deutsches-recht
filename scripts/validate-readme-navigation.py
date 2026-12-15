@@ -13,7 +13,7 @@ from os.path import relpath
 from pathlib import Path
 
 from prompt_profiles import formats, standalone_kinds
-from release_routing import RELEASE_BASE, marketplace_version, platform_plugin_asset_url, plugin_asset_url
+from release_routing import RELEASE_BASE, catalog_plugin_asset_url, marketplace_version, plugin_asset_url
 from urllib.parse import parse_qs, quote, unquote, urlsplit
 
 from markdown_it import MarkdownIt
@@ -510,8 +510,8 @@ def main() -> int:
     plugins = json.loads(MARKETPLACE.read_text(encoding="utf-8"))["plugins"]
     plugin_urls = {plugin["name"] + ".zip": plugin_asset_url(plugin["name"], root=REPO) for plugin in plugins}
     version = marketplace_version(REPO)
-    platform_urls = {plugin["name"] + ".zip": platform_plugin_asset_url(plugin["name"], version) for plugin in plugins}
-    checked_links, checked_anchors = validate_markdown_links(errors, plugin_urls, platform_urls)
+    catalog_urls = {plugin["name"] + ".zip": catalog_plugin_asset_url(plugin["name"], version, root=REPO) for plugin in plugins}
+    checked_links, checked_anchors = validate_markdown_links(errors, plugin_urls, catalog_urls)
     markdown_downloads = validate_markdown_downloads(errors)
     plugin_count, skill_count = validate_generated_navigation(errors)
     validate_root_navigation(errors)

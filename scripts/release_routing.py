@@ -146,6 +146,17 @@ def platform_plugin_asset_url(slug: str, version: str) -> str:
     return f"{RELEASE_BASE}/download/{primary_tag(version)}/{slug}.zip"
 
 
+def catalog_plugin_asset_url(slug: str, version: str, *, root: Path = ROOT) -> str:
+    """Use a component release for plugins added after the platform snapshot."""
+    if version == "500.0.0" and slug == "beratungshilfe-prozesskostenhilfe":
+        asset = f"{slug}.zip"
+        url = scoped_asset_url(asset, root=root)
+        if url is None:
+            raise ValueError(f"No component release configured for {asset}")
+        return url
+    return platform_plugin_asset_url(slug, version)
+
+
 def verified_scoped_package_version(asset: str, tag: str, version: str, *, root: Path = ROOT) -> bool:
     """Accept a differing bundle tag only with an exact, recorded package proof."""
     path = root / "scripts/scoped-release-package-versions.json"
