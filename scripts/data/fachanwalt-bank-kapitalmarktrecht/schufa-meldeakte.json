@@ -1,0 +1,187 @@
+{
+  "id": "schufa-meldeakte",
+  "ort": "Kassel",
+  "titel": "Mara Vogt und die gemeldete Stromrechnung",
+  "einstieg": "Mara Vogt beanstandet den Zählerstand in einer Schlussrechnung über 186 Euro. Als die Bank die Kreditprüfung aussetzt, findet sie den vollen Betrag in ihrer Datenkopie.",
+  "auftrag": "Erstellen Sie eine Chronologie mit getrennten Belegen für Versand, Zugang, Einwand, Einmeldung und Kreditanfrage. Entwerfen Sie Schreiben an den Energieanbieter, die Auskunftei und die Bank. Arbeiten Sie die Nachreichungen anschließend in dieselben Entwürfe ein.",
+  "unterlagen": [
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Die Bank hat meinen Autokredit zurückgestellt",
+      "von": "Mara Vogt",
+      "an": "Kanzlei Hartung",
+      "datum": "2026-12-01",
+      "text": [
+        "Guten Abend Frau Hartung, die Elbauen Bank hat meinen Autokredit wegen eines Auskunfteimerkmals zurückgestellt. Am Freitag endet die Frist der Bank für ergänzende Unterlagen. Der Händler hält den Wagen bis dahin frei. Ich möchte wissen, was ich vor Freitag an die Bank schicken kann und an wen die Einwände gegen die Meldung gehen.",
+        "Die erste Mahnung kenne ich nur aus der Kopie, die Bergstrom mir gestern im Kundenportal bereitgestellt hat. Die zweite war im Briefkasten. Den Zählerstand habe ich gleich danach beanstandet. Den tatsächlich geschuldeten Betrag will ich bezahlen, sobald mir die Abrechnung erklärt ist."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Schlussrechnung BE-6718",
+      "von": "Bergstrom Energie GmbH",
+      "an": "Mara Vogt · Kassel",
+      "datum": "2026-09-28",
+      "text": [
+        "Vertragskonto 450817 · Lieferung bis zum 31.08.2026 · Zahlungsziel 12.10.2026",
+        "Endstand zum 31.08.2026: 8.641 kWh. Quelle: Ersatzwert des Messstellenbetreibers. Lieferentgelt einschließlich Umsatzsteuer: 486,00 EUR. Verrechnete Abschläge: 300,00 EUR. Offener Betrag: 186,00 EUR.",
+        "Bitte geben Sie bei einer Zahlung das Vertragskonto und die Rechnungsnummer an. Belege zum Zählerstand reichen Sie bitte über das Kundenportal ein."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Erste schriftliche Mahnung",
+      "von": "Bergstrom Energie GmbH",
+      "an": "Mara Vogt · Kassel",
+      "datum": "2026-10-27",
+      "text": [
+        "Vertragskonto 450817 · Schlussrechnung BE-6718",
+        "Für die am 12.10.2026 fällige Schlussrechnung sehen wir noch keinen Zahlungseingang. Bitte überweisen Sie 186,00 EUR bis 10.11.2026 unter Angabe des Vertragskontos.",
+        "Falls Sie inzwischen bereits gezahlt haben, hat sich dieses Schreiben erledigt."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "tabelle",
+      "titel": "Versandjournal Rechnungsservice KW 44",
+      "von": "Bergstrom Energie GmbH · Poststelle",
+      "an": "Rechnungsservice",
+      "datum": "2026-11-09",
+      "text": [
+        "Auftrag | Datum Auflieferung | Versandart | Sendungsnummer | Rücklauf",
+        "450817 / BE-6718 / MAH1 | 27.10.2026 | Standardbrief | nicht vergeben | kein Rücklauf erfasst",
+        "450930 / BE-6721 / MAH1 | 27.10.2026 | Standardbrief | nicht vergeben | zurück am 05.11.2026"
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Zweite schriftliche Mahnung",
+      "von": "Bergstrom Energie GmbH",
+      "an": "Mara Vogt · Kassel",
+      "datum": "2026-11-10",
+      "text": [
+        "Vertragskonto 450817 · Schlussrechnung BE-6718",
+        "Bitte begleichen Sie die offene Forderung von 186,00 EUR bis zum 17.11.2026.",
+        "Offene Forderungen können bei Vorliegen der gesetzlichen Voraussetzungen durch eine Wirtschaftsauskunftei berücksichtigt werden. Wenn Sie die Forderung beanstanden, teilen Sie uns bitte den Grund und die betroffene Rechnungsposition mit."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Zustellprotokoll der zweiten Mahnung",
+      "von": "Kurierdienst Nordhessen",
+      "an": "Bergstrom Energie GmbH · Poststelle",
+      "datum": "2026-11-12",
+      "text": [
+        "Sendung KN-061951, Vertragskonto 450817. Einwurf am 12.11.2026 um 11.32 Uhr in den mit Vogt beschrifteten Hausbriefkasten in Kassel.",
+        "Auftragsschein: zweite Mahnung vom 10.11.2026. Abstellort: Hauseingang rechts. Scanabschluss 11.35 Uhr. Tour 24, Kürzel SF."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "notiz",
+      "titel": "Übergabeprotokoll Zählerablesung",
+      "von": "Hausverwaltung am Park",
+      "an": "Mara Vogt",
+      "datum": "2026-08-31",
+      "text": [
+        "Schlüsselrückgabe zum 31.08.2026. Stromzählerkennung K84-106. Auf dem Zählerdisplay standen nach gemeinsamer Ablesung 8.197 kWh. Das Blatt wurde im Hausflur ausgefüllt.",
+        "S. Faber, Hausverwaltung · M. Vogt"
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Einwand zur Schlussrechnung und zum Zählerstand",
+      "von": "Mara Vogt",
+      "an": "Bergstrom Energie GmbH · Kundenservice",
+      "datum": "2026-11-13",
+      "text": [
+        "Guten Tag, Ihre Mahnung vom 10. November ist gestern angekommen. Den Endstand von 8.641 kWh bestreite ich. Bei der Schlüsselrückgabe wurden 8.197 kWh abgelesen. Im Anhang steht das Protokoll dazu.",
+        "Bitte rechnen Sie mit dem tatsächlichen Stand ab. Ich bestreite den dadurch entstandenen Mehrbetrag. Wie hoch der berechtigte Teil ist, kann ich aus Ihrer Rechnung nicht erkennen. Bitte geben Sie den Eintrag bis zur Klärung nicht an eine Auskunftei weiter."
+      ],
+      "anlage_nr": 7
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Wir haben Ihre Nachricht erhalten · BE-9011",
+      "von": "Bergstrom Energie GmbH · Kundenservice",
+      "an": "Mara Vogt",
+      "datum": "2026-11-13",
+      "text": [
+        "Ihre Nachricht zum Vertragskonto 450817 ist beim Kundenservice eingegangen und wird unter BE-9011 bearbeitet. Bitte geben Sie diese Nummer bei Rückfragen an.",
+        "Dies ist eine automatische Bestätigung. Sie enthält noch keine Entscheidung zu Ihrer Abrechnung."
+      ],
+      "antwort_auf": 8
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "brief",
+      "titel": "Datenkopie · Vorgang 26-11709",
+      "von": "Wirtschaftsauskunftei · Privatkundenservice",
+      "an": "Mara Vogt",
+      "datum": "2026-11-30",
+      "text": [
+        "Stand des Datensatzes: 30.11.2026. Merkmal: Zahlungsstörung. Forderungsbetrag: 186,00 EUR. Status: offen. Quelle: Bergstrom Energie GmbH. Datum der Einmeldung: 25.11.2026.",
+        "Gespeicherte Auskunftsübermittlung: Elbauen Bank, 27.11.2026, Zweck Kreditprüfung. Die Datenkopie weist hierbei keinen konkreten Wahrscheinlichkeitswert aus.",
+        "Bitte nennen Sie für schriftliche Rückfragen die Vorgangsnummer 26-11709."
+      ]
+    },
+    {
+      "ordner": "Grundakte",
+      "typ": "eml",
+      "titel": "Autokredit · Ergänzende Unterlagen bis Freitag",
+      "von": "Elbauen Bank · Kreditservice",
+      "an": "Mara Vogt",
+      "datum": "2026-11-30",
+      "text": [
+        "Guten Tag Frau Vogt, wir haben die Bearbeitung Ihres Antrags EB-6615 bis zur Klärung des Auskunfteimerkmals zurückgestellt. Senden Sie uns bitte geeignete Unterlagen bis Freitag, 4. Dezember, über das Portal. Wir können die Prüfung dann fortsetzen.",
+        "Eine Zusage zur Auszahlung können wir Ihnen derzeit nicht erteilen. Sie können auf diese Nachricht mit der Vorgangsnummer antworten."
+      ]
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "eml",
+      "titel": "Korrekturrechnung zum Vertragskonto 450817",
+      "von": "Bergstrom Energie GmbH · Kundenservice",
+      "an": "Mara Vogt",
+      "datum": "2026-12-03",
+      "text": [
+        "Wir haben die Ablesung geprüft. Für die Schlussrechnung gilt jetzt der abgelesene Endstand 8.197 kWh. Von den ursprünglichen 186,00 EUR bleiben 58,00 EUR offen.",
+        "Die Auskunftei erhält Meldungen über unsere Schnittstelle. Ob bereits eine Korrektur übermittelt wurde, können wir im Kundenservice nicht einsehen."
+      ],
+      "antwort_auf": 8
+    },
+    {
+      "ordner": "Nachreichungen",
+      "typ": "brief",
+      "titel": "Eingangsvermerk zur Korrekturanfrage",
+      "von": "Wirtschaftsauskunftei · Privatkundenservice",
+      "an": "Mara Vogt",
+      "datum": "2026-12-04",
+      "text": [
+        "Zum Vorgang 26-11709 haben wir am 03.12.2026 ein Korrekturbegehren entgegengenommen. Die Anfrage liegt dem Meldenden zur Überprüfung vor. Einen aktualisierten Betrag haben wir noch nicht vom Meldenden erhalten.",
+        "Ihre Bitte zur Verwendung des Datensatzes während der Prüfung haben wir aufgenommen. Eine Entscheidung darüber ist diesem Schreiben nicht beigefügt."
+      ]
+    },
+    {
+      "ordner": "Vorlagen",
+      "typ": "notiz",
+      "titel": "Arbeitsblatt Datenverarbeitung und Wiedervorlage",
+      "von": "Kanzlei Hartung",
+      "an": "Datenakte Vogt",
+      "datum": "2026-12-01",
+      "text": [
+        "Verantwortlicher und konkretes Datenfeld: ________________________________________",
+        "Beleg und Aussagegrenze: ______________________________________________________",
+        "Beantragte Maßnahme und hierfür maßgebliche Tatsache: ______________________________",
+        "Frist, Auslöser und Wiedervorlage: ________________________________________________"
+      ]
+    }
+  ]
+}
