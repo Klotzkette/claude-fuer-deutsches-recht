@@ -78,6 +78,10 @@ Jede Akte ist getrennt als lesbares Gesamt-PDF, ZIP mit Originaldateien und ZIP 
 [Alle Testakten und Fachzuordnungen](../testakten/README.md)
 <!-- END direkt-loslegen (autogen) -->
 
+## Kindesunterhalt im Wechselmodell · Familie Weber
+
+Mit 48 Entgeltabrechnungen, einer Excel-Rechenakte und einer späteren Nachlieferung prüfen Sie den Kindesunterhalt und bereiten eine Scheidungsfolgenvereinbarung vor. Auf der Fallseite stehen der Werkstattprompt und der Sonder-Unterhaltsprüfer in Word. [Weber-Werkstatt und Testakte öffnen](wechselmodell-werkstatt/README.md)
+
 ## 1. Schwerpunkt: Zugewinn mit Vermögensbelegabgleich
 
 Für Zugewinnausgleich bei widersprüchlichen Auskünften: Anfang, Trennung und Rechtshängigkeit mit Konten, Immobilien, Schulden und Erwerbsbelegen abstimmen. Vermögensbewegungen und Beweislastfolgen werden in eine nachvollziehbare Rechnung beider Ehegatten überführt. Hohe Werte und aufwendige Stichtagsrekonstruktion begründen diesen Schwerpunkt gegenüber einer bloßen Rechenübersicht.
