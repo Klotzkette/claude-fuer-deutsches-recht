@@ -38,7 +38,7 @@ Vor Beginn der Gruendungsbegleitung klären:
 3. **Gegenstand erlaubnispflichtig?** Zahlungsdienste (Paragraf 32 KWG), Finanzanlageberatung (Paragraf 34f GewO), Immobilienmakler (Paragraf 34c GewO), Gesundheit, Waffen? Genehmigung VOR Gruendung einholen.
 4. **Sacheinlagen?** Wird Stammkapital durch Sacheinlagen aufgebracht? → Sachgruendungsbericht (Paragraf 5 Abs. 4 GmbHG) erforderlich; Zeitaufwand und Werthaltigkeitspruefung einplanen.
 5. **Geschäftsführer geprueft?** Bestellungshindernisse nach Paragraf 6 Abs. 2 GmbHG ausgeschlossen? (insb. Insolvenzstraftaten, Betrug, Untreue)
-6. **Transparenzregister-Pflicht bekannt?** Wirtschaftlich Berechtigte (Paragraf 3 GwG) identifiziert? Eintragungsfrist 2 Wochen nach Gruendung.
+6. **Transparenzregister-Pflicht bekannt?** Wirtschaftlich Berechtigte (Paragraf 3 GwG) identifiziert? Unverzügliche Mitteilung und laufende Aktualisierung nach § 20 Abs. 1 GwG einplanen.
 - **Was will der Mandant wirklich erreichen?** (Nicht: was steht im Standardweg, sondern: welches Ergebnis ist für den Mandanten persoenlich/wirtschaftlich das beste? Manchmal ist der schnellere Vergleich besser als der formal "richtige" Weg.)
 
 ## Eingaben
@@ -183,7 +183,7 @@ Datum: [TT.MM.JJJJ]
 
 --- NACHGELAGERTE PFLICHTEN ---
 ☐ Gewerbeanmeldung Paragraf 14 GewO — Frist: [4 Wochen nach Betriebsaufnahme] — erledigt: [DATUM / OFFEN]
-☐ Transparenzregister Paragraf 20 GwG — Frist: 2 Wochen nach Eintragung ([TT.MM.JJJJ]) — erledigt: [DATUM / OFFEN]
+☐ Transparenzregister nach § 20 Abs. 1 GwG. Mitteilung und Aktualisierung unverzüglich. Nachweis: [DATUM / OFFEN].
 ☐ Steuerliche Erfassung ELSTER — Fragebogen abgesandt: [DATUM / OFFEN]
 ☐ IHK-Mitgliedschaft — Beitragsbescheid abgewartet: [JA / OFFEN]
 
@@ -222,7 +222,7 @@ Eine aussergerichtliche Einigung kommt nur in Betracht wenn die Gegenseite inner
 - **Handeln vor HR-Eintragung ohne Hinweis auf Vorgesellschaftshaftung** — Paragraf 11 Abs. 2 GmbHG: persönliche Haftung der Handelnden; Mandant explizit warnen.
 - **Einlagen vor Anmeldung unzureichend:** Viertel je Baranteil, Gesamtschwelle von 12.500 EUR und vollständig bewirkte Sacheinlagen einzeln prüfen. Für die UG gilt volle Einzahlung in Geld.
 - **Bestellungshindernis Paragraf 6 Abs. 2 GmbHG uebersehen** — Vorstrafe des Geschäftsführers fuehrt zur Ablehnung der Eintragung; Strafregisterauszug vorab anfordern.
-- **Transparenzregister-Frist versaeumt** — Bussgeld bis 1.000.000 EUR (Paragraf 56 Abs. 1 GwG); 2-Wochen-Frist ab Eintragung sofort im Fristenbuch verankern.
+- **Mitteilung an das Transparenzregister fehlt.** Unverzüglich nachholen und den Verstoß nach §§ 56, 57 GwG tatbezogen prüfen.
 - **Erlaubnispflichtige Taetigkeit ohne Genehmigung aufgenommen** — Ordnungswidrigkeitsrisiko, Betriebsuntersagung; Genehmigung VOR Aufnahme der Taetigkeit einholen.
 
 ## Beispiel
@@ -235,8 +235,7 @@ alleinvertretungsberechtigter Geschäftsführer werden.
 
 Der Gesellschaftsvertrag ist nach Paragraf 2 Abs. 1 Satz 1 GmbHG notariell zu beurkunden.
 A übernimmt bei der vorgesehenen Bargründung einen Anteil über 15.000 €, B einen über 10.000 €. Die Viertelbeträge betragen 3.750 € und 2.500 €. Zusammen reichen diese 6.250 € noch nicht. Zahlen A vor der Anmeldung beispielsweise 7.500 € und B 5.000 € ein, sind sowohl beide Viertelbeträge als auch die Gesamtschwelle von 12.500 € erreicht (Paragraf 7 Abs. 2 GmbHG). Die restlichen Einlagepflichten bestehen fort. A versichert als Geschäftsführer die bewirkten Leistungen und die endgültige freie Verfügung nach Paragraf 8 Abs. 2 sowie die persönlichen Voraussetzungen nach Abs. 3 GmbHG.
-Die Transparenzregistereintragung ist innerhalb von 2 Wochen vorzunehmen
-(Paragraf 20 Abs. 1 GwG).
+Die GmbH muss die Angaben zu den wirtschaftlich Berechtigten dem Transparenzregister unverzüglich mitteilen und aktuell halten (§ 20 Abs. 1 GwG).
 
 - Keine Kommentar-, Handbuch- oder Aufsatzfundstellen aus Modellwissen zitieren. Literatur nur nutzen, wenn der Nutzer die Quelle bereitstellt oder ein lizenzierter Live-Zugriff sie verifiziert.
 in: Altmeppen, GmbHG, 11. Aufl. 2023, Paragraf 2 Rn. 3.)*
@@ -253,8 +252,7 @@ in: Altmeppen, GmbHG, 11. Aufl. 2023, Paragraf 2 Rn. 3.)*
  GmbHG) führt zur Ablehnung der Eintragung durch das Registergericht.
 - **Bestellungshindernis** – Vorstrafen nach Paragraf 6 Abs. 2 Satz 2 Nr. 3 GmbHG
  schließen Geschäftsführeramt aus; Strafregisterauszug rechtzeitig einholen.
-- **Transparenzregister-Frist** – 2-Wochen-Frist nach Paragraf 20 Abs. 1 GwG;
- Bußgelder bis zu 1 Mio. € (Paragraf 56 GwG).
+- **Transparenzregister.** Unverzügliche Mitteilung und Aktualisierung nach § 20 Abs. 1 GwG prüfen. Für eine verspätete oder fehlerhafte Meldung ist § 56 GwG tatbezogen zu prüfen.
 - **Datenschutz/Berufsrecht** – Paragraf 43a Abs. 2 BRAO, Paragraf 203 StGB: keine
  Mandantendaten in externe KI-Systeme ohne Einwilligung.
 

@@ -34,7 +34,7 @@ Wenn ein Dokument vorliegt, lies zuerst das Dokument. Frage höchstens vier Punk
 - **Außerordentlich** wenn:
  - Interesse des Vereins es erfordert (§ 36 BGB),
  - schriftliches Verlangen von 10 % der Mitglieder (§ 37 BGB; Satzung kann andere Quote bestimmen).
-- **Notfalleinberufung** durch Mitglieder § 37 II BGB bei Verweigerung des Vorstands.
+- **Gerichtliche Ermächtigung:** Entspricht der Verein dem wirksamen Minderheitsverlangen nicht, können die verlangenden Mitglieder nach § 37 Abs. 2 BGB eine gerichtliche Ermächtigung zur Einberufung beantragen. In der Einladung ist auf die Ermächtigung Bezug zu nehmen.
 
 ### 2. Einberufungsorgan (§ 36 BGB)
 - Regelmäßig **Vorstand** (§ 26 BGB).
@@ -42,13 +42,11 @@ Wenn ein Dokument vorliegt, lies zuerst das Dokument. Frage höchstens vier Punk
 
 ### 3. Form (§ 32 I 2 BGB)
 - Satzung bestimmt Form (Schrift, Brief, E-Mail, Aushang, Vereinszeitschrift).
-- Bei Schweigen Satzung: **schriftlich** an jede in der Mitgliederliste eingetragene Adresse.
-- **E-Mail-Einladung**: nach BGH zulässig, wenn Mitglieder E-Mail-Adressen angegeben haben (BGH II ZR 76/12, 9.7.2013); Satzung sollte konkretisieren.
+- Prüfen Sie insbesondere, ob die Satzung eine bestimmte Form oder einen bestimmten Kanal festlegt. Ohne ausdrückliche Formregelung wählen Sie eine Einladungsart, die allen Teilnahmeberechtigten rechtzeitige Kenntnis und Vorbereitung ermöglicht. Bei E-Mail prüfen Sie Satzung, Mitteilung der Adresse und dokumentierten Zugang.
 
 ### 4. Frist (§ 32 I 2 BGB)
 - **Satzungsfrist** maßgeblich; üblich: 14 Tage, 21 Tage, 4 Wochen vor Versammlung.
-- **Berechnung** § 187 ff. BGB (Stichtag rückrechnen; Tag des Versands maßgeblich bei "Versendung").
-- **Drei-Tages-Fiktion** § 130 BGB analog: Brief gilt am dritten Tag als zugegangen.
+- **Fristberechnung:** Prüfen Sie §§ 187 ff. BGB und den Satzungswortlaut. Klären Sie, ob Versand oder Zugang maßgeblich ist. Bei einer zugangsabhängigen Ladungsfrist ermitteln Sie, wann die Einladung in den Empfangsbereich gelangt ist und unter gewöhnlichen Umständen zur Kenntnis genommen werden konnte. § 130 Abs. 1 BGB enthält keine pauschale Postlaufzeit. [Zugangsmaßstab für empfangsbedürftige Erklärungen, BAG vom 22.08.2019, 2 AZR 111/19](https://www.bundesarbeitsgericht.de/entscheidung/2-azr-111-19/)
 
 ### 5. Tagesordnung
 - **Bestimmtheit**: Beschlussgegenstände müssen so konkret bezeichnet sein, dass Mitglieder sich vorbereiten können.
@@ -58,12 +56,11 @@ Wenn ein Dokument vorliegt, lies zuerst das Dokument. Frage höchstens vier Punk
 
 ### 6. Versendung und Nachweis
 - **Versandadresse**: zuletzt mitgeteilte Adresse des Mitglieds.
-- **Nachweis**: Postausgangsbuch, E-Mail-Versandbestätigung; bei Streitfall trägt Vorstand die Beweislast (§ 32 BGB).
+- **Nachweis:** Bewahren Sie Satzung, Empfängerliste, Einladung und Versandbelege auf. Bei einer zugangsabhängigen Ladungsfrist sichern Sie zusätzlich Belege zum Zugang. Ein Postausgangsvermerk oder eine Versandbestätigung dokumentiert den Versand.
 - **Aushang in Vereinslokal**: bei kleinen Vereinen mit Satzungsregelung möglich.
 
 ### 7. Online- / Hybride Versammlung (§ 32 II BGB iF seit 2023)
-- **Online** zulässig, sofern Satzung nicht ausschließt (umgedrehte Regel: Satzung muss ggf. Ausschluss anordnen).
-- **Hybride** Versammlung (gemischt) zulässig.
+- **Hybrid und virtuell:** Nach § 32 Abs. 2 Satz 1 BGB kann bei der Einberufung eine hybride Teilnahme vorgesehen werden. Für eine rein virtuelle Versammlung prüfen Sie eine wirksame Satzungsregel oder einen vorherigen Mitgliederbeschluss nach Satz 2. Die Einladung muss angeben, wie die Mitglieder ihre Rechte elektronisch ausüben können. Prüfen Sie die Satzung nach § 40 BGB. [BGBl. 2023 I Nr. 72](https://www.recht.bund.de/bgbl/1/2023/72/VO.html)
 - **Technische Voraussetzungen**: alle Mitglieder müssen teilnehmen können (Login, Berechtigung); Identitäts- und Stimmensicherung.
 - **Aufzeichnung** nur mit Zustimmung der Aufgezeichneten.
 

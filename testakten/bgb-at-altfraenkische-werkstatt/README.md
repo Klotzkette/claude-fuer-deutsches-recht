@@ -24,6 +24,12 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 
 <!-- END gesamt-pdf-section (autogen) -->
 
+## Arbeiten mit dem Fristenkalender
+
+Der [Fristenkalender](08_fristenkalender.csv) verbindet Daten und Arbeitsfragen mit den zugehörigen Dateien. Öffnen Sie bei der Annahmeerklärung die tatsächliche Absendung, den Zeitpunkt des Zugangs und die im Angebot genannte Frist aus der [E-Mail-Kette](02_emailkette_online_auktion.eml). Die Erläuterungen zum Minderjährigen stehen in der [Notiz zur Anschaffung](05_notiz_minderjaehriger_giselher.docx). Der Kalender enthält auch vorläufige Arbeitsnotizen. Leiten Sie eine Rechtsfolge aus den Originalbelegen und den einschlägigen Normen ab.
+
+Die aktuelle Lesefassung und die Einzeldateien in diesem Verzeichnis verwenden die bearbeitbaren Word-Unterlagen. Downloadpakete aus versionierten Releases bilden den dort bezeichneten Stand ab.
+
 ## ⬇️ Direkt-Download
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
@@ -40,36 +46,21 @@ Ausbildungs- und Kanzleiakte zu BGB AT. Die Akte bündelt Vertragsschluss, Onlin
 
 ## Einsatz
 
-- Plugin: bgb-at-prüfer
-- Startskill: allgemein
-- Gute Folgeskills: vertragsschluss-antrag-annahme, zugang-paragraph-130, taschengeld-paragraph-110, vollmacht-erteilung-umfang-erlöschen, anfechtung-routing, missbrauch-vertretungsmacht, elektronische-form-bea-qes-formfiktion, fristen-berechnung-paragraphen-186-193
+Bearbeiten Sie die Akte mit dem [BGB-AT-Plugin](../../bgb-at-pruefer/README.md). Der [Hauptskill für Anspruchsprüfung und Willenserklärungen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/juristischer-argumentationskern/SKILL.md) verbindet die Fragen zu Vertragsschluss, Zugang, Geschäftsfähigkeit und Stellvertretung. Für einen Teilauftrag können Sie in der [Skillübersicht](../../skills-index/bgb-at-pruefer.md) die passende Aufgabe auswählen.
 
-## Dokumente
+## Wichtige Aktenstücke
 
-- 00_aktenübersicht.md
-- 02_emailkette_online_auktion.eml
-- 03_chat_export_werkstattgruppe.docx
-- 04_vollmacht_werkstattbedarf.docx
-- 05_notiz_minderjähriger_giselher.docx
-- 06_anfechtung_preis_und_eigenschaft.docx
-- 07_form_sittenwidrigkeit_bedingung.docx
-- 08_fristenkalender.csv
-- 10_erwartete_prüfpfade.docx
-- 11_bea_qes_formfiktion_schriftsatz.docx
-- 12_anfechtungserklärung_entwurf.docx
-- 13_rechnung_wendelbert_eisenhut_pressezubehör.docx
-- 14_notizzettel_werkstattmeister.docx
-- 15_eltern_mail_konflikt.docx
-- 16_mahnschreiben_lieferant.docx
-- 17_kandidatenlösung_balduin_3punkte.docx
-- 18_kandidatenlösung_kunigunde_5punkte.docx
-- 19_kandidatenlösung_hildegund_7punkte.docx
-- 20_kandidatenlösung_walram_9punkte.docx
-- 22_probanden_feedback_rückgabe.docx
-- 23_inserat_altwerk_aw_77_426.docx
-- 25_quittung_giselher_messingtypen_2026-04-16.docx
-- 27_bestellbestaetigung_wendelbert_eisenhut_2026-04-15.docx
-- eml/24_altwerk_eingangsbestaetigung_2026-04-09.eml
-- eml/26_sms_export_theudelinde_2026-04-17.txt
-- eml/28_email_krummstab_preisberichtigung_2026-04-15.eml (Anbieterin beruft sich auf Verschreiber 1.480 statt 14.800 EUR und verweigert die Lieferung)
-- 29_mahnung_eisenhut_restbetrag_messingtypen_2026-05-08.docx (Zahlungserinnerung über den offenen Restbetrag von 380 EUR mit Gesprächsnotizen zur Rückgabefrage)
+| Unterlage | Inhalt |
+| --- | --- |
+| [Aktenübersicht](00_aktenuebersicht.md) | Beteiligte und Auftrag |
+| [E-Mail-Kette zur Auktion](02_emailkette_online_auktion.eml) und [Eingangsbestätigung](eml/24_altwerk_eingangsbestaetigung_2026-04-09.eml) | Willenserklärungen und Versanddaten |
+| [Chat der Werkstattgruppe](03_chat_export_werkstattgruppe.docx) | Nachrichten zur Einigung |
+| [Werkstattbedarf und Vollmacht](04_vollmacht_werkstattbedarf.docx) und [Bestellbestätigung](27_bestellbestaetigung_wendelbert_eisenhut_2026-04-15.docx) | Auftrag und Umfang der Vertretung |
+| [Notiz zur Anschaffung](05_notiz_minderjaehriger_giselher.docx), [Quittung](25_quittung_giselher_messingtypen_2026-04-16.docx) und [SMS der Mutter](eml/26_sms_export_theudelinde_2026-04-17.txt) | Erwerb durch einen Minderjährigen |
+| [Anfechtung und Preisangabe](06_anfechtung_preis_und_eigenschaft.docx) und [E-Mail zur Preisberichtigung](eml/28_email_krummstab_preisberichtigung_2026-04-15.eml) | Angaben der Anbieterin zum Preis |
+| [Form, Sittenwidrigkeit und Bedingung](07_form_sittenwidrigkeit_bedingung.docx) | Private Notizen zur Abrede |
+| [Fristenkalender](08_fristenkalender.csv) | Zeitstrahl und Prüfaufträge |
+| [Entwurf der Anfechtungserklärung](12_anfechtungserklaerung_entwurf.docx) und [Mahnschreiben](16_mahnschreiben_lieferant.docx) | Vorhandene Schreiben zur Prüfung |
+| [Notiz des Werkstattmeisters](14_notizzettel_werkstattmeister.docx) und [Zahlungserinnerung](29_mahnung_eisenhut_restbetrag_messingtypen_2026-05-08.docx) | Rückgabe und offener Restbetrag |
+
+Die im Kalender vorgesehene Anspruchsmatrix gehört zum Arbeitsauftrag. Legen Sie sie anhand der Originalbelege an und kennzeichnen Sie Aussagen, deren Beleg in der Akte fehlt.

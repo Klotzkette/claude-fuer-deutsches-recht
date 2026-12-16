@@ -73,7 +73,7 @@ Energieanlagen (Wind, Biogas, Wasserstoff, größere Solarthermie, KWK, Geotherm
 | 9 | Nebenbestimmungen Auflagen | Lärm-Nachtabschaltung, Schattenwurf-Modul, Artenschutz-Bauzeit-Fenster, Rückbau-Bürgschaft | Verhältnismäßigkeit der Auflagen |
 | 10 | Sofortvollzug § 80 Abs. 2 Nr. 4 VwGO | Klimaschutz-Argument; Begründungserfordernis § 80 Abs. 3 VwGO | Eilantrag prüfen |
 | 11 | Klage-Befugnis Drittbetroffener § 42 Abs. 2 VwGO | Möglichkeitstheorie; Verletzung subjektiver Rechte aus § 5 BImSchG (drittschützend) | Klagebefugnis bejahen/verneinen |
-| 12 | Klagefrist § 74 VwGO | 1 Monat ab Bekanntgabe; bei UVP-pflichtigen Vorhaben analog; Verband UmwRG | Frist dokumentieren |
+| 12 | Klagefrist § 74 VwGO | Regelanknüpfung nach § 74 VwGO. Zustellung des Widerspruchsbescheids oder, wenn entbehrlich, Bekanntgabe des Bescheids. Sonderregelungen für öffentliche Bekanntmachung, UVP und Umweltrechtsbehelfe prüfen. | Frist dokumentieren |
 | 13 | UmwRG Verbandsklage | § 2 UmwRG; Vorab-Mitwirkung Pflichtvoraussetzung; UVP-Defizite, saP-Fehler | Prozessuale Stellung |
 | 14 | Ausschluss-Fristen Einwendungen | § 10 Abs. 3 BImSchG Einwendungsfrist; Präklusion bei späterer Klage | Einwendungen rechtzeitig |
 | 15 | Eilantrag § 80 Abs. 5 VwGO | Interessenabwägung; formelle Mängel Vollziehungsanordnung § 80 Abs. 3; Hauptsacheerfolgsaussicht | Antrag stellen bei sofortigem Vollzug |
@@ -94,7 +94,7 @@ Energieanlagen (Wind, Biogas, Wasserstoff, größere Solarthermie, KWK, Geotherm
 | Frist | Grundlage | Lauf | Hinweis |
 |---|---|---|---|
 | Einwendungsfrist Auslegung | § 10 Abs. 3 BImSchG | 1 Monat nach Auslegungsende | Präklusion bei späterer Klage wenn kein Einwand erhoben |
-| Klagefrist | § 74 VwGO | 1 Monat ab Bekanntgabe | Gilt auch bei UmwRG-Verbandsklagen |
+| Klagefrist | § 74 VwGO | Regelanknüpfung nach § 74 VwGO. Zustellung des Widerspruchsbescheids oder, wenn entbehrlich, Bekanntgabe des Bescheids. | Anwendbarkeit von § 2 Abs. 3 und § 6 UmwRG sowie Sondervorschriften gesondert prüfen. |
 | Beschwerde Eilentscheidung | § 146 Abs. 4 VwGO | 2 Wochen ab Beschluss, Begründung 1 Monat | OVG als Beschwerdegericht |
 | Genehmigungsfiktion § 42a VwVfG | § 16 Abs. 1 BImSchG | Bei förmlichem Verfahren keine Fiktion; nur bei vereinfachtem Verfahren | Auf Fristeinhaltung achten |
 | Gültigkeitsfrist Genehmigung | — | Genehmigung unbefristet; Nebenbestimmungen befristet | Auflagenfristen im Blick behalten |

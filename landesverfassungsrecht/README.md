@@ -48,7 +48,7 @@ Nutzen Sie den Mini-Prompt für eine einzelne Frage. Die Werkstatt hilft bei meh
 
 ## Mit Installation arbeiten
 
-[Plugin-ZIP herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/landesverfassungsrecht-v1.0.0/landesverfassungsrecht.zip) oder im eingerichteten Marketplace `/plugin install landesverfassungsrecht@klotzkette-german-legal-skills` verwenden. Geben Sie das Land der zuständigen Stelle im Auftrag an. Die separat verlinkten Akten und Chat-Prompts werden bei der Installation ausgelassen.
+[Plugin-ZIP herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/landesverfassungsrecht-v1.0.1/landesverfassungsrecht.zip) oder im eingerichteten Marketplace `/plugin install landesverfassungsrecht@klotzkette-german-legal-skills` verwenden. Geben Sie das Land der zuständigen Stelle im Auftrag an. Die separat verlinkten Akten und Chat-Prompts werden bei der Installation ausgelassen.
 
 ## Reichweite und Rechtsstand
 

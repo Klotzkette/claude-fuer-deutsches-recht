@@ -38,7 +38,7 @@ Vor der Tracker-Initialisierung sind folgende Angaben erforderlich:
 1. **Gesellschaftstabelle:** Welche Gesellschaften sind zu erfassen (Name, Rechtsform, Handelsregisternummer, Registergericht, Gründungsdatum, Geschäftsjahresende)?
 2. **Größenklassen:** Bilanzsumme, Umsatzerlöse, Arbeitnehmerzahl für jede GmbH/AG (Paragraf 267 HGB) — um Prüfungspflicht und Offenlegungsumfang zu bestimmen?
 3. **Letzter Einreichungsstand:** Wann wurde der Jahresabschluss zuletzt beim Bundesanzeiger eingereicht? Liegt die aktuelle Gesellschafterliste beim Handelsregister?
-4. **Transparenzregister:** Sind wirtschaftlich Berechtigte (Paragraf 3 GwG) im Transparenzregister eingetragen oder gilt eine Eintragungsausnahme nach Paragraf 20 Abs. 2 GwG (Eintragung im Handelsregister)?
+4. **Transparenzregister.** Klären, wer wirtschaftlich berechtigt ist, wann sich die Angaben geändert haben und wann die Mitteilung nachgewiesen ist (§§ 3, 19, 20 GwG).
 5. **Konzernstruktur:** Gibt es Mutter-Tochter-Verhältnisse, die einen Konzernabschluss nach Paragraf 290 ff. HGB auslösen könnten?
 6. **Ruhende oder aufzulösende Gesellschaften:** Sind Gesellschaften betrieblich inaktiv? Sollen sie aufgelöst werden (Paragraf 65 GmbHG, Paragraf 264 ff. AktG)?
 7. **Ausländische Tochtergesellschaften:** Gibt es Paragraf 325a HGB-Pflichten für ausländische Tochtergesellschaften?
@@ -70,7 +70,7 @@ Rechtsprechung nur mit Gericht, Datum, Aktenzeichen, tragender Aussage und frei 
 **Paragraf 18 ff., 20 GwG — Transparenzregister**
 > Paragraf 20 GwG verpflichtet juristische Personen des Privatrechts und eingetragene Personengesellschaften, die wirtschaftlich Berechtigten (Paragraf 3 GwG) beim Transparenzregister anzumelden.
 
-Frist: 2 Wochen nach Änderung der Beteiligungsverhältnisse. Ausnahme: Paragraf 20 Abs. 2 GwG — Eintragungspflicht gilt nicht, wenn die wirtschaftlich Berechtigten bereits aus öffentlich zugänglichen Registern (Handelsregister, Genossenschaftsregister) erkennbar sind. Seit 01.08.2021 ist das Transparenzregister ein Vollregister (keine reine Auffangfunktion mehr); Paragraf 59 Abs. 1 GwG: Übergangsfrist bis 31.03.2022 für GmbH.
+Die Angaben zu den wirtschaftlich Berechtigten unverzüglich mitteilen und aktuell halten ([§ 20 Abs. 1 GwG](https://www.gesetze-im-internet.de/gwg_2017/__20.html)). Eine Eintragung in anderen Registern ersetzt die Meldung für Gesellschaften nicht. Die frühere Mitteilungsfiktion ist seit Umstellung zum Vollregister aufgehoben. [Begründung zum TraFinG, S. 48 f.](https://dserver.bundestag.de/btd/19/281/1928164.pdf).
 
 **Paragraf 267 HGB — Größenklassen**
 
@@ -109,7 +109,7 @@ Gilt für alle AG (keine Größenklassenausnahme). GmbH: Prüfungspflicht ab mit
 | 3 | Prüfungspflicht | Paragraf 316 HGB: AG (immer); GmbH mittelgroß/groß; Stiftungen / Genossenschaften nach Paragraf 340, 341 HGB? | Bestellung Abschlussprüfer vor GJ-Ende; Listenmandant: Jahresplan |
 | 4 | Offenlegungsfrist Paragraf 325 HGB | 12 Monate nach GJ-Ende; bei börsennotierter AG: 4 Monate (Paragraf 325 Abs. 4 HGB)? | Fälligkeitsdaten in Tracker eintragen; Frühwarnung 90 Tage vor Frist |
 | 5 | Gesellschafterliste Paragraf 40 GmbHG | Letzte Einreichung beim HR; Änderungen seit letzter Einreichung (Abtretungen, Kapitalerhöhungen, Erbfolgen)? | Unverzügliche Einreichung bei Änderung; Stichtag des aktuellen Standes notieren |
-| 6 | Transparenzregister Paragraf 20 GwG | Wirtschaftlich Berechtigte eingetragen? Eintragungsausnahme Paragraf 20 Abs. 2 GwG geprüft? | Bei fehlender oder veralteter Eintragung: 2-Wochen-Frist nach Änderung beachten |
+| 6 | Transparenzregister nach § 20 Abs. 1 GwG | Mitteilung vollständig und aktuell? | Bei fehlenden oder veralteten Angaben unverzüglich mitteilen oder aktualisieren. |
 | 7 | Konzernabschluss Paragraf 290 HGB | Beherrschender Einfluss auf andere Gesellschaften? Befreiungsmöglichkeit Paragraf 291–293 HGB (Konzern-Muttergesellschaft im Ausland)? | Konzernabschluss-Pflicht oder Befreiungssachverhalt dokumentieren |
 | 8 | Ruhende Gesellschaften | Gesellschaft operativ inaktiv? Auflösung geplant? Tragekosten berechnet (HR-Gebühren, Steuer, RA-Honorar)? | Auflösung bei wirtschaftlich sinnloser Fortführung empfehlen (Paragraf 65 GmbHG) |
 | 9 | Ordnungsgeldgefahr | Einreichungsfrist überschritten ohne Einreichung? BfJ-Verfahren bereits eingeleitet? | Sofortige Nachreichung + Stellungnahme zum Ordnungsgeldantrag |
@@ -137,7 +137,7 @@ Gilt für alle AG (keine Größenklassenausnahme). GmbH: Prüfungspflicht ab mit
 | Jahresabschluss-Offenlegung | 12 Monate nach GJ-Ende | Paragraf 325 Abs. 1a HGB | Ordnungsgeldverfahren BfJ (Paragraf 335 HGB); mind. 2.500 EUR |
 | Jahresabschluss-Offenlegung börsennotierte AG | 4 Monate nach GJ-Ende | Paragraf 325 Abs. 4 HGB | Zusätzlich WpHG-Sanktionen, MAR-Pflichten |
 | Gesellschafterliste | Unverzüglich nach Änderung | Paragraf 40 GmbHG | Gutgläubiger Erwerb (Paragraf 16 Abs. 3 GmbHG); Haftung Geschäftsführer |
-| Transparenzregister-Eintragung | 2 Wochen nach Änderung | Paragraf 20 GwG | Bußgeld Paragraf 56 f. GwG bis 1.000.000 EUR (vorsätzlich) oder 500.000 EUR (fahrlässig) |
+| Transparenzregister-Eintragung | Unverzüglich nach maßgeblicher Änderung | Paragraf 20 GwG | Bußgeld Paragraf 56 f. GwG bis 1.000.000 EUR (vorsätzlich) oder 500.000 EUR (fahrlässig) |
 | Jahresabschluss-Aufstellung GmbH | 3 Monate nach GJ-Ende | Paragraf 264 Abs. 1 S. 3 HGB | Pflichtverletzung Geschäftsführer; Schadensersatz Paragraf 43 GmbHG |
 | HV-Einberufung AG | Binnen 8 Monate nach GJ-Ende | Paragraf 175 AktG | Ordnungswidrigkeitenrisiko; Aktionärsrechte gefährdet |
 | Konzernabschluss-Offenlegung | 12 Monate nach GJ-Ende | Paragraf 325 HGB i.V.m. Paragraf 290 HGB | Ordnungsgeldverfahren BfJ |
@@ -150,7 +150,7 @@ Gilt für alle AG (keine Größenklassenausnahme). GmbH: Prüfungspflicht ab mit
 |---|---|---|
 | Kleine GmbH muss keinen GuV offenlegen | Paragraf 326 HGB: kleine GmbH nur Bilanz + Anhang | Richtig — aber Bilanz + Anhang müssen trotzdem fristgerecht eingereicht werden; häufig wird auch die verkürzte Offenlegung versäumt |
 | Gesellschafterliste ist aktuell — Notar hat nicht gehandelt | Pflicht liegt beim Notar (Paragraf 40 Abs. 1 GmbHG) | Bei eigener Erkenntnis der Änderung trifft den Geschäftsführer Subsidiärpflicht (Paragraf 40 Abs. 2 GmbHG); Haftungsrisiko des GF prüfen |
-| Transparenzregister-Eintragung entbehrlich wegen HR-Eintragung | Paragraf 20 Abs. 2 GwG: Mitteilung entbehrlich, wenn Angaben aus anderen Registern erkennbar | Seit 01.08.2021 Vollregister; Ausnahme gilt nur noch für exakt übereinstimmende Angaben; im Zweifel aktiv eingetragen lassen |
+| Wirtschaftlich Berechtigte sind aus dem Handelsregister ersichtlich. | Verweis auf die frühere Mitteilungsfiktion | Mitteilung an das Transparenzregister bleibt erforderlich. Beide Register getrennt abgleichen. |
 | Offenlegung verspätet, aber Ordnungsgeldverfahren noch nicht eingeleitet | Kein Schaden eingetreten | BfJ leitet Verfahren von Amts wegen ein; nachträgliche Einreichung mindert das Ordnungsgeld, hebt es aber nicht auf; unverzügliche Nachreichung + Erklärung einreichen |
 | GJ nicht zum 31.12 — Frist läuft anders | Richtig: 12 Monate nach individuellem GJ-Ende | Tracker muss GJ-Ende je Gesellschaft individuell erfassen; Standardannahme 31.12. kann falsch sein |
 | Prüfungspflicht entfällt, weil Gesellschaft geschrumpft | Paragraf 267 Abs. 4 HGB: Größenklassenwechsel erst nach zwei aufeinanderfolgenden Abschlussstichtagen | Prüfungspflicht besteht noch ein weiteres Jahr nach Unterschreiten der Schwellen |
@@ -202,7 +202,7 @@ Aus Praxisprofil `## Gesellschafts-Compliance` → Gesellschaftstabelle. Falls v
 |---|---|---|---|
 | Jahresabschluss Offenlegung | Paragraf 325 Abs. 1 HGB | 12 Monate nach GJ-Ende | Ordnungsgeld BfJ Paragraf 335 HGB (mind. 2.500 EUR) |
 | Gesellschafterliste | Paragraf 40 GmbHG | Unverzüglich nach Änderung | Gutgläubiger Erwerb Paragraf 16 Abs. 3 GmbHG; Haftung GF Paragraf 43 GmbHG |
-| Transparenzregister | Paragraf 20 GwG | 2 Wochen nach Änderung | Bußgeld Paragraf 56 f. GwG bis 1.000.000 EUR |
+| Transparenzregister | Paragraf 20 GwG | Unverzüglich nach maßgeblicher Änderung | Bußgeld Paragraf 56 f. GwG bis 1.000.000 EUR |
 | Jahresabschlussprüfung | Paragraf 316 HGB | Vor Offenlegung (mittelgroß/groß) | Strafbarkeit Paragraf 331 HGB; keine Testierung |
 
 **AG — Standardpflichten:**
@@ -212,7 +212,7 @@ Aus Praxisprofil `## Gesellschafts-Compliance` → Gesellschaftstabelle. Falls v
 | Jahresabschluss Offenlegung | Paragraf 325 HGB | 12 Monate; börsennotiert: 4 Monate |
 | Prüfpflicht | Paragraf 316 HGB | Alle AG (keine Größenausnahme) |
 | HV-Einberufung (Jahresabschluss) | Paragraf 175 AktG | Binnen 8 Monate nach GJ-Ende |
-| Transparenzregister | Paragraf 20 GwG | 2 Wochen nach Änderung |
+| Transparenzregister | Paragraf 20 GwG | Unverzüglich nach maßgeblicher Änderung |
 
 ### Schritt 3: Tracker schreiben
 
@@ -324,7 +324,7 @@ CSV-Spalten: `Gesellschaftsname, Typ, HR-Nummer, Registergericht, Gründungsdatu
 |---|---|
 | Mandant hat 10+ Gesellschaften und keine strukturierte Fristübersicht | Compliance-Tracker initialisieren; jährlicher Audit-Termin im Kanzleikalender; automatische 90-Tage-Frühwarnung |
 | BfJ-Ordnungsgeldverfahren läuft | Sofortige Nachreichung + Widerspruch mit Begründung der Verspätungsursache; Ordnungsgeld wird bei unverzüglicher Nachreichung häufig reduziert |
-| Abtretung ohne Notar / ohne Gesellschafterlisten-Update | Notar beauftragen; Gesellschafterliste unverzüglich einreichen; Transparenzregister-Meldung binnen 2 Wochen |
+| Abtretung ohne Notar / ohne Gesellschafterlisten-Update | Notar beauftragen; Gesellschafterliste unverzüglich einreichen; Transparenzregister-Mitteilung unverzüglich aktualisieren |
 | M&A-Due-Diligence: Gesellschafterliste veraltet | Verkäufer-Garantie für ordnungsgemäße Gesellschafterliste verlangen; gutgläubigen Erwerb durch Dritte ausschließen; Closing-Bedingung: aktuelle HR-Liste |
 | Größenklassenwechsel in Sichtweite | Paragraf 267 Abs. 4 HGB-Zweijahresregel prüfen; wenn zweites Jahr unter Schwellen: Prüfungspflicht entfällt; Prüfungsvertrag ggf. nicht verlängern |
 | Ruhende Gesellschaft seit > 3 Jahren | Formale Auflösung (Paragraf 65 GmbHG) prüfen; Kostenersparnis (HR-Gebühren, Buchhaltung, Steuern) gegen Auflösungsaufwand abwägen |
@@ -384,7 +384,7 @@ Status: [AKTUELL / AENDERUNG ERFORDERLICH bis TT.MM.JJJJ]
 
 - **Bilanzpublizitaet Paragraf 325 HGB > 12 Monate ueberfaellig** — Ordnungsgeldverfahren BfJ laeuft oder droht (Paragraf 335 HGB: bis 25.000 EUR je Verstoß); sofort Jahresabschluss erstellen und einreichen.
 - **Gesellschafterliste Paragraf 40 GmbHG nach Abtretung > 3 Wochen nicht eingereicht** — gutglaeuber Erwerb durch Dritte möglich (Paragraf 16 Abs. 3 GmbHG); Notar sofort beauftragen.
-- **Transparenzregister-Eintrag nach Beteiligungsaenderung > 2 Wochen nicht aktualisiert** — Bußgeld bis 1.000.000 EUR (Paragraf 56 Abs. 1 GwG).
+- **Transparenzregisterangaben nach Beteiligungsänderung veraltet.** Unverzüglich berichtigen. Bußgeldtatbestand und Bemessung nach §§ 56, 57 GwG einzelfallbezogen prüfen.
 - **Groessenklassenwechsel zur großen Kapitalgesellschaft nicht erkannt** — Prüfungspflicht Paragraf 316 HGB gilt ab zweitem Jahr in Folge (Paragraf 267 Abs. 4 HGB); Prüfungsauftrag erteilen.
 
 ## Anschluss-Skills

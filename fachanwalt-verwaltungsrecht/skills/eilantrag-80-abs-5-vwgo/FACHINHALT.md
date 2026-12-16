@@ -92,7 +92,7 @@ Der Eilantrag nach § 80 Abs. 5 VwGO ist das zentrale Instrument, um den Vollzug
 | Frist | Grundlage | Lauf | Hinweis |
 |---|---|---|---|
 | Antragstellung § 80 Abs. 5 VwGO | — | Unverzüglich nach Kenntnis; keine starre Frist; bei zu langem Warten Eilbedürftigkeit entfällt | Zu langes Zuwarten schadet |
-| Hauptsachefrist parallel | § 70 VwGO / § 74 VwGO | 1 Monat ab Bekanntgabe VA | Pflicht; Versäumnis → Eilantrag unzulässig |
+| Hauptsachefrist parallel | § 70 VwGO / § 74 VwGO | Widerspruch ab Bekanntgabe. Klage ab Zustellung des Widerspruchsbescheids oder, falls entbehrlich, ab Bekanntgabe des Verwaltungsakts. Jeweils grundsätzlich ein Monat. | Bestandskraft prüfen. Der Antrag ist nach § 80 Abs. 5 Satz 2 VwGO schon vor Erhebung der Anfechtungsklage möglich. |
 | Beschwerde § 146 VwGO | § 146 Abs. 1 VwGO | 2 Wochen ab Beschluss | Begründung: 1 Monat, § 146 Abs. 4 VwGO |
 | § 80 Abs. 4 VwGO Behörde | — | Vor VG-Antrag; keine Frist; aber sinnvoll | Schneller als Gericht; Ablehnung öffnet VG-Weg |
 | Notfallantrag außerhalb Dienstzeiten | — | Bei akuter Vollzugsgefahr; Bereitschaftsdienst anrufen | Fax + Telefon bei Gericht |

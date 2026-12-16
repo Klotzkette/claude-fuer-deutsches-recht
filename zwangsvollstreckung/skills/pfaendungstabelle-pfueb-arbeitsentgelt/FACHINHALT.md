@@ -83,7 +83,7 @@ Die Werte sind im Werkzeug zentral hinterlegt; dieses Dokument nennt sie zur Sic
 - Der notwendige Unterhalt wird vom Vollstreckungsgericht fallbezogen belassen. Die unterhaltsrechtlichen Selbstbehalte der Düsseldorfer Tabelle dürfen nicht ohne Begründung als Vollstreckungsfreibetrag übernommen werden.
 - Ohne konkreten Eingabewert verweigert das Werkzeug die privilegierte Berechnung.
 
-## P-Konto-Schutz § 850k ZPO – Erhöhungen
+## Erhöhungen des P-Konto-Freibetrags nach §§ 902, 903 ZPO
 
 Erhöhungen müssen durch Bescheinigung (Schuldnerberatung, anerkannter Berater, Arbeitgeber, Familienkasse, Sozialleistungsträger) belegt werden:
 

@@ -1,0 +1,497 @@
+{
+  "testakten/bafin-verfahren-kryptoverwahrung-thalvenia-bank-aufsichtsverletzung-stuttgart/emails/email-bafin-pruefungsmitteilung.eml": {
+    "nachher": "c796421db132cb6896a026072d168263f891f7be068aad36de3fbede38730572",
+    "rueckweg": [
+      [
+        101,
+        104,
+        "Thu"
+      ]
+    ],
+    "vorher": "59829ac7bb76dcf64ecc1a871270cd83e8e014a9fa4fd6ce7e5666be1271b883"
+  },
+  "testakten/bereicherung-dreiecksverhaeltnis-doppelverkauf-oldtimer-bischof-bonn/eml/drosselberg-anfechtung.eml": {
+    "nachher": "e3d7e6706fc29e841e78cbca8ef060f3383dc932de6074aeb71ad5c1d2d65a11",
+    "rueckweg": [
+      [
+        93,
+        96,
+        "Wed"
+      ]
+    ],
+    "vorher": "c7f2e443b9902fb0ba3bec93c7808854e02c986454d1b36d5f1241a3d2bf6f37"
+  },
+  "testakten/betriebspruefung-und-selbstanzeige-marquardt-handelsvertretung-augsburg/email-fg-muenchen-terminmitteilung.eml": {
+    "nachher": "4bc9efa08d3f8be66c7360d3899b759581ac1f5c0622fd270aecae03216f6878",
+    "rueckweg": [
+      [
+        92,
+        95,
+        "Tue"
+      ]
+    ],
+    "vorher": "6eca555a5e32318203285aaf9c41635d07403fb57515e491ddeb1249eee520fb"
+  },
+  "testakten/cyber-vorfall-ransomware-frischetrans-mainz/eml/01_drosten_an_lfdi_rlp_art33.eml": {
+    "nachher": "33d5d1b0a835c1448c024295587f76266d0d99707f521934c434d93caabed0f7",
+    "rueckweg": [
+      [
+        108,
+        111,
+        "Thu"
+      ]
+    ],
+    "vorher": "aeac7909c53656dfdcf72ad20185a0c8cec4a78bb2a8abd4a5f4558ca6bc5f80"
+  },
+  "testakten/cyber-vorfall-ransomware-frischetrans-mainz/eml/03_drosten_an_cybercovered_versicherungsmeldung.eml": {
+    "nachher": "73b551846b45d51b4c91bedf1e442efcdcf99eeca11a71a69d364409ed4af38f",
+    "rueckweg": [
+      [
+        150,
+        153,
+        "Wed"
+      ]
+    ],
+    "vorher": "6aa570bcfddc5f803e8d048cb3e49008b8fc4d06ebde851bd563c370d47336ac"
+  },
+  "testakten/dsgvo-massenscanning-mietinteressenten-vermietercheck-app-essen/eml/01_datenpannenmeldung_art33_ldi_nrw.eml": {
+    "nachher": "4892e24c8f3407b31e28276342f503cad5a0a7db10eaa7b3b6321bfa9c6dddb4",
+    "rueckweg": [
+      [
+        268,
+        271,
+        "Mon"
+      ]
+    ],
+    "vorher": "3fefe2db4cf6000833b2ca796db7104eb942afcde60cd191f87851d9afbdfd9c"
+  },
+  "testakten/familie-amiri-asylfolge-dublin-iv-fluechtlingsanerkennung/eml/01_bamf_anhoerungs_einladung.eml": {
+    "nachher": "0fd913b1cf6cabc4ba555ba4eb8b3a64e992b292b5ec1c62219ce26f945ce2aa",
+    "rueckweg": [
+      [
+        143,
+        146,
+        "Wed"
+      ]
+    ],
+    "vorher": "6dd41f6d620bc8c62dc528d85864f2946ecc22039e6d44ada59d1302f28723cb"
+  },
+  "testakten/familie-amiri-asylfolge-dublin-iv-fluechtlingsanerkennung/eml/05_anwaeltin_an_bamf_widerspruch_protokoll.eml": {
+    "nachher": "b068f84975bdc78c1d13b65d6ebcbbfbf906b3bedd6c9f90ae344105c6611459",
+    "rueckweg": [
+      [
+        97,
+        100,
+        "Fri"
+      ]
+    ],
+    "vorher": "b35c3a1896b30a0f294d246308ba8783ca86b987d00a57b65e3bd518811954a6"
+  },
+  "testakten/grossbankrott-und-zeugenstreit-mehrere-deliktszweige-vellbruck-koeln/eml/05_vellbruck_an_sta_akteneinsicht_2026_05_14.eml": {
+    "nachher": "4680ade2a5d8d36b3744c507c8db30328b3a68fbb861aae577b93daf06651932",
+    "rueckweg": [
+      [
+        352,
+        355,
+        "Wed"
+      ]
+    ],
+    "vorher": "2b871a31fce56be7473b8fa8713750e949615f4e78a81b47c51f06178c934a1a"
+  },
+  "testakten/insolvenz-asset-deal-chaincortex-ai-berlin/eml/11_kaeuferin_bestaetigung_retention_freigabe.eml": {
+    "nachher": "2aa82828b031acfe9bb157ef7fb6df4b6e287d26215f38da2e36691db310cb68",
+    "rueckweg": [
+      [
+        123,
+        126,
+        "Thu"
+      ]
+    ],
+    "vorher": "8113b734812b38a2760d7317395d699d56cc864a431ea4d40dddfc795f2285de"
+  },
+  "testakten/insolvenz-asset-deal-chaincortex-ai-berlin/eml/dsgvo-information-b2c-privatkunden-entwurf.eml": {
+    "nachher": "a20ccc6856352e381fa001a1ddb2171d6f72928b010e66c52744e281a293778c",
+    "rueckweg": [
+      [
+        268,
+        271,
+        "Fri"
+      ]
+    ],
+    "vorher": "5c30328dd848a5b8321900c322ab8bfd6afbbd46494a5704e76b5f968d021843"
+  },
+  "testakten/insolvenz-asset-deal-chaincortex-ai-berlin/eml/loi-uebersendung-an-voracis.eml": {
+    "nachher": "1e98f7f261655f39c0c0c28bdc61b6a367860fc357490c4c76434d97f44b5893",
+    "rueckweg": [
+      [
+        440,
+        443,
+        "Thu"
+      ]
+    ],
+    "vorher": "5a110c1e5ce86e8236be66bd3161e473ea30be59f631140e5f3ad7f41b363b33"
+  },
+  "testakten/insolvenzanfechtung-kongruente-deckung-lieferant-mahnlauf-bielefeld/eml/2026-12-05_vergleich_bestaetigung.eml": {
+    "nachher": "13cd6d37fd6430ad1e55f64d289355dbd6dcd44c2680db85ae40ca7240c88867",
+    "rueckweg": [
+      [
+        86,
+        89,
+        "Fri"
+      ]
+    ],
+    "vorher": "543f674ea85926050c56ccca902f7652d412e16f62fb22cbad332a71a7d21b34"
+  },
+  "testakten/insolvenzanfechtung-kontokorrent-rueckfuehrung-kreditlinie-mainz/eml/2026-11-15_ladung_zeugin_vietinghoff.eml": {
+    "nachher": "033d42ea857da6c722c7902d0995bf9fdee1ce58dfb63c95bff9ad7e3324bd61",
+    "rueckweg": [
+      [
+        83,
+        86,
+        "Fri"
+      ]
+    ],
+    "vorher": "17dcd8f412c38ee871041112a9cee0179aad7a56515056f125688cb05d27b69c"
+  },
+  "testakten/ki-recht-konformitaetsbewertung-luecken-medizinprodukt-triage-freiburg/eml/2026-02-14_sperling_an_kettler_zeitplan.eml": {
+    "nachher": "55f835e376b761f0fe199537df0e250fa47a6d5c645d9c74e00d8d6f6d62d70b",
+    "rueckweg": [
+      [
+        153,
+        156,
+        "Fri"
+      ]
+    ],
+    "vorher": "5f928d91d5bdc229de0427f04e5c32445c74127eecd6067e5351e6d33c24061b"
+  },
+  "testakten/ki-vo-konformitaet-medassist-hochrisiko-pruefung-vellbruck/email-anfrage-bnetza-zustaendigkeit.eml": {
+    "nachher": "80453caeb6806121e79ae4f2220c5beff23597f56a4ba5f04c34a80203c09959",
+    "rueckweg": [
+      [
+        142,
+        145,
+        "Mon"
+      ]
+    ],
+    "vorher": "1a73fbfe84b60737b54bd49f60f474e87b0a7e90b538b318841718d98bd0bd29"
+  },
+  "testakten/lobbyregister-public-affairs-agentur-wasserstoff/13_emailauftrag_korrektur_mandant.eml": {
+    "nachher": "61ed83dfbd78bc42321279f9f3714e01c4065bd85a10774f872b6513a5496119",
+    "rueckweg": [
+      [
+        187,
+        190,
+        "Mon"
+      ]
+    ],
+    "vorher": "5aefd0582a48bba94a3ed9faeda1a565f5c3431a43eca7b4cfcd8bebb1e11810"
+  },
+  "testakten/mandantenanfragen-kanzlei-roosendaal-koeln-erstkontakt-q2-2026/emails/email-anfrage-01-koerber.eml": {
+    "nachher": "9588fbf72b0beb29b7629c24ecbf9c0302d711933cdb45d55253321490f9066e",
+    "rueckweg": [
+      [
+        77,
+        80,
+        "Thu"
+      ]
+    ],
+    "vorher": "64ddd1b5f201b7586d790ff65f30a33e0459aa2e55781b95cdad9ab22f7bb75a"
+  },
+  "testakten/markenstreit-3d-marke-rosenbluete-gartendeko-leichtenstein/eml/cease_and_desist_influencer_rosengarten24.eml": {
+    "nachher": "7c570c10ad540a43d793f72bb0923ff6ecd897771e3905d0e2d7b49d9c040dfa",
+    "rueckweg": [
+      [
+        145,
+        148,
+        "Mon"
+      ]
+    ],
+    "vorher": "204c18513e140cb89b17d019a1c4064b23c54abad34beebf24e58c324e5649ed"
+  },
+  "testakten/memorandum-grenzueberschreitender-asset-deal-volkenrath-energie/email-vorstand-an-kanzlei-mandatserteilung.eml": {
+    "nachher": "fe8e2f8152c1545e9375a530084eb37ab5ea79d8ad0ad0489262a0b71e07c239",
+    "rueckweg": [
+      [
+        320,
+        323,
+        "Thu"
+      ]
+    ],
+    "vorher": "0fb28941be5a638ff75048811a7de97c84593b046f5b4121310b359b5481ed00"
+  },
+  "testakten/methodenlehre-falldiskurs-radarwarner-werkstattvertrag-tannenmoor-meckenheim/email-mandant-tannenmoor-anfrage.eml": {
+    "nachher": "0363b6fc6f677953a65deb936c69e3012c89efee50687fdf28177b1a4fa04c3c",
+    "rueckweg": [
+      [
+        174,
+        177,
+        "Mon"
+      ]
+    ],
+    "vorher": "c7de4a9d65fba9d53890f1e65fd8a135426342e7f40ad69d2471b3391ea4cece"
+  },
+  "testakten/mietstreit-altbau-rosenbluete-leipzig-modernisierung-und-minderung-tannenkamp/emails/email-anwalt-an-vermieter-mangelanzeige.eml": {
+    "nachher": "09b3db36f423f4acc55c34abf89e1b28024bd13eecbc60d338b7e41f81ba40e3",
+    "rueckweg": [
+      [
+        116,
+        119,
+        "Tue"
+      ]
+    ],
+    "vorher": "79374e07009c5b0327a19efb1a63068eb77304fcc54d122c32b8871a46beaa0e"
+  },
+  "testakten/nda-vertragsabgleich-jointventure-windsysteme-eickmann-wirtschaft/emails/email-windsysteme-rueckspielung-v2.eml": {
+    "nachher": "deea7ff39b464f5a97acddf456946617146c6d555d0543e8efd96c2f5d8c05b0",
+    "rueckweg": [
+      [
+        269,
+        272,
+        "Thu"
+      ]
+    ],
+    "vorher": "b701c803234c87bfc5f818f5f642a96e1884d14a13c4d172a0dad34d6652a363"
+  },
+  "testakten/nkr-elektronische-erreichbarkeit-handelsregister-gesellschaften-2026/eml/01_bmj_referent_an_nkr_sekretariat_14_04_2026.eml": {
+    "nachher": "9dc7cbfbf0bb56eef7b0bb8f1473627b69989cefcd2b7573ddc82de085a4e17b",
+    "rueckweg": [
+      [
+        271,
+        274,
+        "Mon"
+      ]
+    ],
+    "vorher": "90e7e88c2816f10d650e8a966af24b8c19f7f2e7a436ed98685bff60edb22158"
+  },
+  "testakten/nkr-elektronische-erreichbarkeit-handelsregister-gesellschaften-2026/eml/03_bmj_antwort_05_05_2026.eml": {
+    "nachher": "1c1cef2a471eecd8de434c60d8cf2498ef9c4b9415d84bf8d1a1b405d4357aab",
+    "rueckweg": [
+      [
+        194,
+        197,
+        "Mon"
+      ]
+    ],
+    "vorher": "ee6f0d0ea53b3378dc045749efd03bd21fc8dba0c8b4dc205b77c2e22c94a7b8"
+  },
+  "testakten/nkr-elektronische-erreichbarkeit-handelsregister-gesellschaften-2026/eml/04_nkr_an_bmj_uebersendung_stellungnahme_28_05_2026.eml": {
+    "nachher": "795c9611d73ab261bd44d540b3e37ec82119023101e16d75826356d4c8ebc71a",
+    "rueckweg": [
+      [
+        302,
+        305,
+        "Wed"
+      ]
+    ],
+    "vorher": "5c379a8eab5d34c7b54e64ac16de328a190c508bb2398997a3f035556b35d1d4"
+  },
+  "testakten/oekolandbau-foerderprueckforderung-hofgemeinschaft-driessen-niederrhein/eml/bioland_aberkennung_ankuendigung.eml": {
+    "nachher": "18f051638c053cad99b7bf6660b736791fe72c9e308f8dee9fd98bf94ccbb9df",
+    "rueckweg": [
+      [
+        200,
+        203,
+        "Mon"
+      ]
+    ],
+    "vorher": "1520c3a7eaea96a569bf353560541cb04e36d6060c4b632251e5f108412ee4aa"
+  },
+  "testakten/produkthaftung-akku-brand-e-bike-frischwind-mobility-erfurt/eml/email-frischwind-cto-anwalt-vorfall.eml": {
+    "nachher": "51c3ed221fc3699b99bd1821085bd77be9eba31449ee4659c00ba881f074bc8b",
+    "rueckweg": [
+      [
+        286,
+        289,
+        "Wed"
+      ]
+    ],
+    "vorher": "aa2f018b2f488898e4f5fe7108759c82aca600ba0b0309d55cc764ae24498ae2"
+  },
+  "testakten/produkthaftung-akku-brand-e-bike-frischwind-mobility-erfurt/eml/email-zulieferer-akku-chinatech.eml": {
+    "nachher": "d23b6bf409bd2cbe91cf8a482dacc538346426cc8631328700b169c72ad6b723",
+    "rueckweg": [
+      [
+        257,
+        260,
+        "Thu"
+      ]
+    ],
+    "vorher": "2fd80df87ec72a8cca5aae0b1397bef79be1ffd0c50f6d032ddabbaf86b15f29"
+  },
+  "testakten/rechtsberatungsstelle-koeln-quartier-kalk-q3-2026-monatsmix-pellbach/emails/email-rwe-hausanschluss-fall01-energiesperre.eml": {
+    "nachher": "fb5aa539cfdebb0ceb5d5ea2bc93c1c9f1317cbe918f302eb742c898a2b0a526",
+    "rueckweg": [
+      [
+        6,
+        9,
+        "Wed"
+      ]
+    ],
+    "vorher": "2ebd53954901927567290cbad09ee34b1310eafa93bae716dbafffd767198a74"
+  },
+  "testakten/share-deal-familienunternehmen-pellbach-werkzeugbau-passau-nachfolge/emails/email-bkartellamt-anmeldepflicht.eml": {
+    "nachher": "6e7d44c733d9ca348aa7033893f3d580ec5e912e4152f12b7bee07ea5e8e881c",
+    "rueckweg": [
+      [
+        143,
+        146,
+        "Wed"
+      ]
+    ],
+    "vorher": "51a5ff15b9a0313b36823849b2d57d4007cdb6b9f03f5398222093dd2784e456"
+  },
+  "testakten/share-deal-familienunternehmen-pellbach-werkzeugbau-passau-nachfolge/emails/email-pellbach-an-kanzlei-mandat.eml": {
+    "nachher": "d60c5680b66c8a4f797549f195d626b1d0040edb8aef8294e65c571c6298aa97",
+    "rueckweg": [
+      [
+        124,
+        127,
+        "Mon"
+      ]
+    ],
+    "vorher": "b0bf97f0994aad9ecbb643ca68a2472682114681123f9f51091fc278d8e12402"
+  },
+  "testakten/starug-aufhebung-holding-duesseldorf-ix-zb-18-25/eml/2026-08-04_verwalter_information_eroeffnung.eml": {
+    "nachher": "b5513d93e2d32f1f464731950b96a324978cd9073caad9dc2aeec315d6013e96",
+    "rueckweg": [
+      [
+        77,
+        80,
+        "Mon"
+      ]
+    ],
+    "vorher": "e206032cdea56e0a9abe2dcd28e338b5f7cb478d495788b8dd0207b5cdc52f55"
+  },
+  "testakten/strafrecht-brandstiftung-lagerhalle-magdeburg/eml/01_bankmahnung_kreditkuendigung_2026-05-06.eml": {
+    "nachher": "d469f5059b35ea7cab7576e02c006dc9284d8281b4a4a5043f82fe72357ab945",
+    "rueckweg": [
+      [
+        181,
+        184,
+        "Tue"
+      ]
+    ],
+    "vorher": "768230252ac76967ad421a50e0909627bb7c0d721cd84fa50bfaa4639adf9e3f"
+  },
+  "testakten/strafrecht-brandstiftung-lagerhalle-magdeburg/eml/03_securitas_uebersendung_logs_2026-05-19.eml": {
+    "nachher": "4b511438dd4eb6950daf7b262c588f4f5cd025fbfd200a80897b667750da409d",
+    "rueckweg": [
+      [
+        214,
+        217,
+        "Mon"
+      ]
+    ],
+    "vorher": "672cb2b62505a13e8be389aaeae2b011bbed25c2211931b4830506711ff33ed1"
+  },
+  "testakten/strafrecht-revision-beweisantrag-lg-duisburg/eml/03_taxiruf_nowak_verfuegbarkeit_2026-05-12.eml": {
+    "nachher": "aa3b8ac00f3d36bfd1573578069ef75d7effc4e9456725671ba631c4d45ea1cd",
+    "rueckweg": [
+      [
+        202,
+        205,
+        "Mon"
+      ]
+    ],
+    "vorher": "74c33cc34b354ef0dc593eea76de36e8c2333d799b05b5b32972db3ebcdeea11"
+  },
+  "testakten/strafzumessung-vermoegensdelikt-bankert-frankfurt-untreue-haupt-und-revisionsverhandlung/email-bankert-an-anwalt-erstkontakt.eml": {
+    "nachher": "3cdcfad8865c769aeda8cbcd60aa6a7ce55c2c883f3b348569793dd3601c5cd8",
+    "rueckweg": [
+      [
+        158,
+        161,
+        "Fri"
+      ]
+    ],
+    "vorher": "b3db66864672ead82d5997a0bf757a591f08f3fbe7efff4bcfc0bb975038f375"
+  },
+  "testakten/strafzumessung-vermoegensdelikt-bankert-frankfurt-untreue-haupt-und-revisionsverhandlung/email-jva-frankfurt-aufnahmevorbereitung.eml": {
+    "nachher": "f557a7e9000b161b0d24be07bc36dd2fcb0960c993bad01fa7b7d84d48098c4e",
+    "rueckweg": [
+      [
+        229,
+        232,
+        "Wed"
+      ]
+    ],
+    "vorher": "758700e4d44e0b83361b7780d843599117131c7f85111a78a4dd242f46027296"
+  },
+  "testakten/subsumtions-klausurkorrekt-bgb-fall-fortgeschrittene-uni-bielefeld-pohlmann-eichmann/emails/email-pruefungsamt-statistik.eml": {
+    "nachher": "bc4defb0bb789d1888b01ea04ea9057ffeca4e816198549ca6e7d2ba840f1a4c",
+    "rueckweg": [
+      [
+        193,
+        196,
+        "Mon"
+      ]
+    ],
+    "vorher": "2025c19862e4b9c1746bcd10c85e19d74701a60ed50a26f56daa439318abfe62"
+  },
+  "testakten/werkmangel-kontaminierter-baugrund-saalbau-rosenheim/eml/2026-05-05_niedermair_an_maierhoffer_hoai.eml": {
+    "nachher": "887277dee36ef61ecf78acee2d459cb1f1e1b4efe1c5ab03c8cb3338cb4283f7",
+    "rueckweg": [
+      [
+        257,
+        260,
+        "Wed"
+      ]
+    ],
+    "vorher": "292ee406154de6e761f6b671ba3e2f175d6c2e8a9e82849ae88530195a7cd48e"
+  },
+  "testakten/windpark-drittanfechtung-buergerinitiative-uckermark/eml/01-maashardt-an-maaßmann-erstanfrage.eml": {
+    "nachher": "15b548b8fa6cb8521ce1fd75c30964e448fc4735aaa4a94c0d37b701908324da",
+    "rueckweg": [
+      [
+        24,
+        27,
+        "Mon"
+      ]
+    ],
+    "vorher": "a64802b1c309e2bd92c55a52fead28669148659d86788e9ed4c881dd8dcc2833"
+  },
+  "testakten/windpark-drittanfechtung-buergerinitiative-uckermark/eml/03-lfu-akteneinsicht-antwort.eml": {
+    "nachher": "6475fd2ba8170213a77d2d8969bc2b8d54abead3216da5f15b6151b0307b20fc",
+    "rueckweg": [
+      [
+        24,
+        27,
+        "Tue"
+      ]
+    ],
+    "vorher": "28445573b8a347113e79c414e93335de7364cabd9514f67b9f90e139f6bbdd5e"
+  },
+  "testakten/zivilprozess-werkvertragsstreit-saalbau-rosenheim-bgh-revision-pohlmann/emails/email-bgh-zustellung-revisionsurteil.eml": {
+    "nachher": "4c4b105d003626b946a1927ce465bcc0b72b7139085f205d7c8ec32ad555a00c",
+    "rueckweg": [
+      [
+        88,
+        91,
+        "Mon"
+      ]
+    ],
+    "vorher": "910b55863b5a9e47a22fbf42c36040d3975a96eb498e4e8e22312c6d1de69491"
+  },
+  "testakten/zivilprozess-werkvertragsstreit-saalbau-rosenheim-bgh-revision-pohlmann/emails/email-lg-traunstein-terminmitteilung.eml": {
+    "nachher": "e4ef9075ff42ed5591de3e33b4db8620dbc9239c9fefaf5c2703a95979c44eee",
+    "rueckweg": [
+      [
+        98,
+        101,
+        "Tue"
+      ]
+    ],
+    "vorher": "cbf8829a8f1f34b9667c3dd62b8f2df6011ab728f389cc6944b6644e09899927"
+  },
+  "testakten/zwangsvollstreckung-mietruekstand-und-raeumung-eppendorfer-altbau-grewenig-vollstreckungsmappe-zweite-runde/emails/2026-02-03_sparda-hamburg-an-kanzlei-drittschuldnererklaerung.eml": {
+    "nachher": "59eab72797d096e812388cc37ae29f0ea39f6a06e8162d53b89d747024127ca2",
+    "rueckweg": [
+      [
+        73,
+        76,
+        "Mon"
+      ]
+    ],
+    "vorher": "d64e8e2b744e35aa374aa291a065fb7588d7fb005869de9560f1621fea073054"
+  }
+}

@@ -7,7 +7,7 @@ Eingespielt aus Antragsschrift, Antragserwiderung und Anlagen. Grundlage fuer di
 | Vaterschaft des Antragsgegners | Antrag, Anlage AS 1 | unstreitig | entfaellt | Unterhaltspflicht dem Grunde nach Paragraf 1601 BGB | keine |
 | Kind lebt und wird im Haushalt der Mutter betreut | Antrag | unstreitig | entfaellt | Mutter erfuellt Unterhalt durch Betreuung, Vater schuldet Barunterhalt Paragraf 1606 Absatz 3 Satz 2 BGB | keine |
 | Beduerftigkeit des minderjaehrigen Kindes | Antrag | unstreitig | entfaellt | Anspruch nach Paragraf 1602 BGB | keine |
-| Altersstufe des Kindes (zweite Stufe) | Antrag, Anlage AS 1 | unstreitig | entfaellt | Bedarfsbestimmung Paragraf 1610, Paragraf 1612a BGB | keine |
+| Altersstufe des Kindes | Anlage AS 1 mit Geburt am 04.05.2014 | Geburtsdatum unstreitig | entfällt | Zweite Altersstufe bis April 2026, dritte ab Mai 2026 nach § 1612a Abs. 3 BGB | Monatsbeträge getrennt berechnen |
 | Hoehe des bereinigten Einkommens des Antragsgegners | Antrag, Anlage AG 1, Anlage AG 2 | beiderseits streitig | Auskunft Paragraf 235 FamFG, Sachverstaendigengutachten | Einkommensgruppe der Duesseldorfer Tabelle | Auskunftsanordnung, Beweisbeschluss Ziffer 1 |
 | Behauptete Leistungsunfaehigkeit fuer mehr als 250 Euro | Erwiderung, Anlage AG 1 | Antrag | Sachverstaendigengutachten | Begrenzung nach Paragraf 1603 Absatz 1 BGB | Hinweis, Aufklaerungsanordnung |
 | Unterhaltsrechtliche Behandlung der Abschreibungen 19.000 Euro | Anlage AG 2 | Antrag | Sachverstaendigengutachten | Hinzurechnung zum bereinigten Einkommen | Beweisbeschluss Ziffer 1 |

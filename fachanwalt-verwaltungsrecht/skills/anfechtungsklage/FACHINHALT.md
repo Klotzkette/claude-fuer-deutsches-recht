@@ -31,7 +31,7 @@ description: "Für Anfechtungsklage nach Paragraf 42 Abs: erstellt Entwurf mit A
 
 - Statthaftigkeit § 42 Abs. 1 Var. 1 VwGO bei belastendem Verwaltungsakt.
 - Klagebefugnis § 42 Abs. 2 VwGO — Möglichkeit der Verletzung eigener Rechte.
-- Klagefrist § 74 Abs. 1 VwGO ein Monat ab Zustellung Widerspruchsbescheid oder Bescheid wenn Vorverfahren entfällt; bei fehlender oder fehlerhafter Rechtsbehelfsbelehrung ein Jahr § 58 Abs. 2 VwGO.
+- Klagefrist nach § 74 Abs. 1 VwGO. Ein Monat ab Zustellung des Widerspruchsbescheids. Ist nach § 68 VwGO kein Widerspruchsbescheid erforderlich, gilt ein Monat ab Bekanntgabe des Verwaltungsakts. Bei fehlender oder unrichtiger Rechtsbehelfsbelehrung § 58 Abs. 2 VwGO einschließlich seiner Ausnahmen prüfen.
 - Sachliche Zuständigkeit Verwaltungsgericht § 45 VwGO; in Ausnahmefällen Oberverwaltungsgericht erstinstanzlich § 47 VwGO (Normenkontrolle), § 48 VwGO (Hochbauten).
 - Örtliche Zuständigkeit § 52 VwGO: Sitz der Behörde; bei ortsbezogenen Verwaltungsakten (Bau, Immission) Belegenheitsgericht.
 - Streitwert § 52 GKG nach wirtschaftlichem Interesse; bei Bauverwaltungssachen typischerweise 7.500 EUR pro Wohneinheit; bei Versammlungsverboten Auffangstreitwert 5.000 EUR § 52 Abs. 2 GKG.

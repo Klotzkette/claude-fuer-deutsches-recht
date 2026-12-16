@@ -64,6 +64,53 @@ class PreservationTests(unittest.TestCase):
                 geaendert = self.write(name, (root / name).read_bytes() + b"X")
                 self.assertFalse(V["same_stored_blob"](geaendert, expected, root, name, None))
 
+    def test_kalenderkorrekturen_bewahren_maildatum_und_altstand(self):
+        from email import policy
+        from email.parser import BytesParser
+
+        root = V["ROOT"]
+        beleg = V["eml_kalender"](root)
+        self.assertEqual(len(beleg), 45)
+        inventar = json.loads((root / V["INVENTORY"]).read_bytes())
+        blobs = {x["path"]: x["git_blob"] for x in inventar["protected_files"]}
+        for name, row in beleg.items():
+            with self.subTest(name=name):
+                aktuell = (root / name).read_bytes()
+                alt = V["vor_aktenausgabe"](root, name, aktuell)
+                self.assertEqual(V["content_blob"](alt), blobs[name])
+                heute = BytesParser(policy=policy.default).parsebytes(aktuell)
+                vorher = BytesParser(policy=policy.default).parsebytes(alt)
+                self.assertEqual(heute.items(), vorher.items())
+                self.assertEqual(heute["Date"].datetime, vorher["Date"].datetime)
+                self.assertEqual(aktuell.split(b"\n\n", 1)[1], alt.split(b"\n\n", 1)[1])
+                self.assertEqual(len(row["rueckweg"]), 1)
+                self.assertTrue(V["same_stored_blob"](root / name, blobs[name], root, name, None))
+                geaendert = self.write(name, aktuell + b"x")
+                self.assertFalse(V["same_stored_blob"](geaendert, blobs[name], root, name, None))
+
+    def test_sauer_entscheidungsentwurf_unterscheidet_bedarf_und_antrag(self):
+        from decimal import Decimal
+        from pypdf import PdfReader
+
+        akte = V["ROOT"] / "gerichtsplugins/richter-familiengericht/testakte"
+        antrag = (akte / "01-antragsschrift.md").read_text()
+        beschluss = (akte / "08-beschlussentwurf.md").read_text()
+        tenor, gruende = beschluss.split("## Gruende", 1)
+        self.assertIn("monatlich 480 Euro", antrag)
+        frueher = Decimal("558.00") - Decimal("259.00") / 2
+        mai = Decimal("653.00") - Decimal("259.00") / 2
+        self.assertEqual(frueher * 3 + mai, Decimal("1809.00"))
+        self.assertEqual(frueher * 3 + min(mai, Decimal("480.00")), Decimal("1765.50"))
+        self.assertIn("1.765,50 Euro", tenor)
+        self.assertIn("1.809,00 Euro", gruende)
+        self.assertIn("§ 308 Abs. 1 ZPO", gruende)
+        self.assertIn("§§ 130a und 130d ZPO", gruende)
+        self.assertNotIn("§ 14b Abs. 1 FamFG", gruende)
+        pdf = PdfReader(akte / "gesamt-pdf/testakte_gesamt.pdf")
+        text = " ".join(" ".join(page.extract_text() for page in pdf.pages).split())
+        for check in ("1.765,50 Euro", "1.809,00 Euro", "130d ZPO"):
+            self.assertIn(check, text)
+
     def test_beschaedigtes_nachtragsarchiv_faellt_auf(self):
         root = V["ROOT"]
         pfad = "quality/plugin-consolidation/2026-12-15/"

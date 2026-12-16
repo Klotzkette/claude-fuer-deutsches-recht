@@ -66,7 +66,7 @@ DATEV Unternehmen Online (DUO) ist die Standardplattform für Belegtransfer zwis
 ### Phase 6 — Archivierung
 
 - GoBD-konform im Originalformat.
-- 10 Jahre Aufbewahrung.
+- Unterlagen getrennt einordnen. Handelsbücher und Jahresabschlüsse grundsätzlich zehn Jahre, Buchungsbelege regelmäßig acht Jahre, Handels- und Geschäftsbriefe regelmäßig sechs Jahre aufbewahren (§ 257 Abs. 4 HGB, § 147 Abs. 3 AO). Fristbeginn, Übergangsregeln, Sonderregime und noch offene steuerliche Festsetzungsfristen prüfen. [Verkündung, Art. 1 bis 5 BEG IV](https://www.recht.bund.de/bgbl/1/2024/323/VO.html).
 - Belege im Mandanten-Online-Postfach.
 
 ## Strategie und Praxis-Tipps

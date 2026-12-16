@@ -14,7 +14,7 @@ description: "Für Steuerrechtliche Fristen — der Überblick: prüft Frist, Fo
 ## Triage — kläre vor der Bearbeitung
 
 1. Welches Schriftstueck loest die Frist aus (Bescheid, Einspruchsentscheidung, Urteil, Verfuegung)?
-2. Wann ist die Zustellung bewirkt (§ 122 Abs. 2 AO Drei-Tages-Fiktion; § 122a AO Bereitstellung im ELSTER-Postfach)?
+2. Wann wurde der Bescheid wirksam bekannt gegeben? Bei Inlandsaufgabe zur Post ab 1. Januar 2025 gilt grundsätzlich der vierte Tag nach Aufgabe (§ 122 Abs. 2 Nr. 1 AO, Art. 97 § 1 Abs. 15 EGAO). Prüfen Sie den Aufgabezeitpunkt, Nichtzugang, späteren Zugang und im Zweifel die Nachweispflicht der Behörde. Bei der Bereitstellung zum Datenabruf gilt für nach dem 31. Dezember 2025 erlassene Verwaltungsakte grundsätzlich der vierte Tag nach Bereitstellung (§ 122a Abs. 4 AO, Art. 97 § 28 Abs. 2 EGAO). Prüfen Sie bei älteren Bescheiden die damalige Fassung und unterscheiden Sie Datenabruf, elektronische Übermittlung und förmliche Zustellung. [PostModG, BGBl. 2024 I Nr. 236](https://www.recht.bund.de/bgbl/1/2024/236/VO.html) · [BEG IV, BGBl. 2024 I Nr. 323](https://www.recht.bund.de/bgbl/1/2024/323/VO.html)
 3. Faellt das Fristende auf Wochenende oder Feiertag (§ 108 Abs. 3 AO)?
 4. Wurde die Frist bereits versaeumt? Prüfen ob Wiedereinsetzung § 110 AO oder § 56 FGO greift.
 5. Gibt es Hemmungstatbestaende (Aussenpruefung § 171 AO; vorläufige Festsetzung § 165 AO)?

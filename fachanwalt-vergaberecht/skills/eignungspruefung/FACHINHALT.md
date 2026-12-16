@@ -49,7 +49,7 @@ description: "Für Eignungsprüfung: ordnet Norm, Beweislast und Gegenargument; 
 | Gericht | Aktenzeichen | Datum | Kernaussage | Quelle |
 |---|---|---|---|---|
 | EuGH | C-267/18 (Delta) | 03.10.2019 | Bei erheblicher oder fortdauernder mangelhafter Erfüllung eines früheren Auftrags die Zuverlässigkeit eigenständig und verhältnismäßig prüfen und Gelegenheit zur Darlegung von Abhilfemaßnahmen geben (Rn. 25–38) | [amtlicher Volltext](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62018CJ0267) |
-| EuGH | C-66/22 (Infraestruturas) | 21.12.2023 | Ausschluss wegen Wettbewerbsverstoss § 124 Abs. 1 Nr. 4 GWB / Art. 57 Abs. 4 RL — Auslegung „schwerwiegende Verfehlung im beruflichen Bereich" | curia.europa.eu |
+| EuGH | C-66/22 (Infraestruturas de Portugal und Futrifer) | 21.12.2023 | Der öffentliche Auftraggeber bewertet, ob hinreichend plausible Anhaltspunkte für wettbewerbsverzerrende Absprachen vorliegen. Eine Vorentscheidung der Wettbewerbsbehörde ist keine Voraussetzung. Die Entscheidung ist nachvollziehbar zu begründen. | [Amtlicher Volltext, Rn. 67–84, 85–91 und Tenor](https://publications.europa.eu/resource/cellar/bde2cb02-9fe8-11ee-b164-01aa75ed71a1.0009.05/DOC_1) |
 | EuGH | C-124/17 (Vossloh Laeis) | 24.10.2018 | Bei Selbstreinigung nach Art. 57 Abs. 6 der Richtlinie 2014/24/EU darf die Mitwirkung gegenüber dem Auftraggeber nur insoweit verlangt werden, wie sie zur Zuverlässigkeitsprüfung unbedingt erforderlich ist (Rn. 26–33) | [amtlicher Volltext](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62017CJ0124) |
 | VK Bund / OLG Vergabesenate | laufende Senatsrspr. 2023-2025 | — | PQ-Verzeichnis ersetzt Einzelnachweise; Zusatznachweise nur ausnahmsweise zulässig | bundeskartellamt.de/Vergabe + olg-duesseldorf.nrw.de |
 
@@ -265,7 +265,7 @@ Wir fordern Sie auf, die Beigeladene vom Verfahren auszuschließen.
 - VgV §§ 42–48, 50, 56 (Verfahrensregeln Eignung); §§ 47 (Eignungsleihe), 48 (PQ-Verzeichnis)
 - VO (EU) 2014/24, insbes. Art. 57 (Ausschlussgruende); umgesetzt in §§ 123, 124 GWB
 - EuGH 03.10.2019, C-267/18 (Delta), Rn. 25–38: früherer Auftragsmangel. [amtlicher Volltext](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62018CJ0267)
-- EuGH 21.12.2023, C-66/22 (Infraestruturas), Tenor: wettbewerbsbeschränkende Abreden. [amtlicher Volltext](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62022CJ0066)
+- EuGH, Urteil vom 21.12.2023, C-66/22 (Infraestruturas de Portugal und Futrifer). Der öffentliche Auftraggeber bewertet, ob hinreichend plausible Anhaltspunkte für wettbewerbsverzerrende Absprachen vorliegen. Eine Vorentscheidung der Wettbewerbsbehörde ist keine Voraussetzung. Die Entscheidung ist nachvollziehbar zu begründen. [Amtlicher Volltext, Rn. 67–84, 85–91 und Tenor](https://publications.europa.eu/resource/cellar/bde2cb02-9fe8-11ee-b164-01aa75ed71a1.0009.05/DOC_1)
 - EuGH 24.10.2018, C-124/17 (Vossloh Laeis), Rn. 26–33: Zusammenarbeit zur Selbstreinigung. [amtlicher Volltext](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62017CJ0124)
 - OLG-Vergabesenate (öffentliche Datenbanken der Landesjustiz)
 - VK Bund: bundeskartellamt.de/Vergabe
@@ -283,9 +283,9 @@ Wir fordern Sie auf, die Beigeladene vom Verfahren auszuschließen.
 ### Ergaenzende Leitsaetze Eignungspruefung (verifiziert curia.europa.eu)
 
 - EuGH 03.10.2019, C-267/18 (Delta), Rn. 25–38: frühere Vertragsmängel im Einzelfall würdigen und Abhilfemaßnahmen prüfen. Falsche oder zurückgehaltene Angaben gesondert nach § 124 Abs. 1 Nr. 8 GWB einordnen. [amtlicher Volltext](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62018CJ0267)
-- EuGH 21.12.2023, C-66/22 (Infraestruturas) — Auslegung der „schwerwiegenden Verfehlung im beruflichen Bereich"
+- EuGH, Urteil vom 21.12.2023, C-66/22 (Infraestruturas de Portugal und Futrifer). Der öffentliche Auftraggeber bewertet, ob hinreichend plausible Anhaltspunkte für wettbewerbsverzerrende Absprachen vorliegen. Eine Vorentscheidung der Wettbewerbsbehörde ist keine Voraussetzung. Die Entscheidung ist nachvollziehbar zu begründen. [Amtlicher Volltext, Rn. 67–84, 85–91 und Tenor](https://publications.europa.eu/resource/cellar/bde2cb02-9fe8-11ee-b164-01aa75ed71a1.0009.05/DOC_1)
 - EuGH 24.10.2018, C-124/17 (Vossloh Laeis), Rn. 26–33: notwendige Mitwirkung bei der Selbstreinigung nach Art. 57 Abs. 6 der Richtlinie 2014/24/EU. [amtlicher Volltext](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62017CJ0124)
-- EuGH 27.10.2016, C-292/15 — Transparenz auch unterhalb der Schwellenwerte bei grenzueberschreitendem Interesse
+- [EuGH, Urteil vom 06.10.2016, C-318/15, Tecnoedi Costruzioni, Rn. 19–21](https://publications.europa.eu/resource/cellar/1d12b27e-8ba8-11e6-b955-01aa75ed71a1.0004.03/DOC_2). Bei eindeutigem grenzüberschreitendem Interesse gelten auch unterhalb der Schwelle die Grundregeln des AEUV. Bestimme das Interesse anhand der tatsächlichen Auftragsumstände, etwa Volumen, Leistungsort und Technik.
 
 Vor Ausgabe konkrete Aktenzeichen über curia.europa.eu (EuGH) oder olg-... bzw. openjur.de verifizieren.
 

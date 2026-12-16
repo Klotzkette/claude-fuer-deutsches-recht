@@ -38,7 +38,7 @@ Das Jobcenter zahlt nichts mehr. Sie haben kein Geld zum Leben. Gehen Sie schnel
 
 - **§ 86b Abs. 2 SGG** — Einstweilige Anordnung.
 - **§ 39 SGB II** — Aufschiebende Wirkung von Widerspruch entfaellt bei vielen Jobcenter-Bescheiden.
-- **§ 41a SGB II** — Vorlaeufige Bewilligung als Druckmittel.
+- **§ 41a SGB II** — Prüfen Sie die Voraussetzungen einer vorläufigen Entscheidung über den Anspruch.
 - **§ 31 SGB II** — Sanktionen.
 - **§ 7 SGB II** — Leistungsberechtigte.
 - **Art. 1 Abs. 1 GG i.V.m. Art. 20 Abs. 1 GG** — Existenzminimum als Verfassungsanspruch.
@@ -54,7 +54,7 @@ Bei Buergergeld-Stopp gilt: jede Woche zaehlt. Das Geld kommt nicht von alleine 
 Was genau ist passiert?
 
 - **Vollstopp**: Jobcenter hat alles gestrichen (z.B. wegen Verstoss gegen Mitwirkung)
-- **Teilkuerzung**: Sanktion 10/20/30 %
+- **Teilkürzung:** Prüfen Sie den Minderungsbescheid nach §§ 31 bis 32 SGB II und das Datum der Pflichtverletzung oder des Meldeversäumnisses nach § 65a Abs. 2. Bei einer belastenden Minderung mit gesetzlich ausgeschlossener aufschiebender Wirkung prüfen Sie § 86b Abs. 1 Satz 1 Nr. 2 SGG. Für eine vorläufige Leistungsbewilligung kommt § 86b Abs. 2 SGG in Betracht.
 - **Verzoegerung**: Antrag laeuft, nichts kommt seit Wochen
 - **Falsche Berechnung**: Bedarfsgemeinschaft falsch eingeschaetzt
 - **Aufrechnung**: Jobcenter zieht Geld ab wegen alter Forderungen
@@ -141,7 +141,7 @@ Das SG hat einen Eilantragsdezernenten. Anruf ist erlaubt. Sagen Sie: "Mein Eila
 ## Worauf Sie besonders achten müssen
 
 - **Sanktionen:** Aktuelle Grenzen und Folgen nur nach Prüfung von Gesetzesstand, Behördenpraxis und verifizierter Rechtsprechung darstellen.
-- **Schonvermoegen** seit Buergergeld-Reform 2023 erweitert: in der Karenzzeit 40.000 EUR für den ersten und 15.000 EUR für weitere Personen — prüfen Sie aktuelle Werte.
+- **Schonvermögen:** Belegen Sie den Beginn des Bewilligungszeitraums. Für § 12 SGB II hängt die Fassung nach § 65a Abs. 1 davon ab, ob dieser Zeitraum vor dem 1. Juli 2026 begonnen hat. Prüfen Sie anschließend die einschlägigen Freibeträge und Ausnahmen. [BGBl. 2026 I Nr. 107](https://www.recht.bund.de/bgbl/1/2026/107/VO.html)
 - **Vorlaeufige Bewilligung**: Wenn Anspruch nicht klar ist, kann das SG vorläufige Zahlung anordnen. Das ist auch ein Erfolg.
 - **Mitwirkungspflichten** nicht ignorieren: Termine wahrnehmen, Unterlagen einreichen. Sonst verschlechtert sich Ihre Lage.
 

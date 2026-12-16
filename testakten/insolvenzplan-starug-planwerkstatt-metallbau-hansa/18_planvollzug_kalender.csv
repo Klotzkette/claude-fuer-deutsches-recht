@@ -4,14 +4,14 @@ Datum,Meilenstein,Kategorie,Verantwortlich,Nachweis,Status,Abhängigkeit,Puffer_
 2026-05-14,13-Wochen-Liquiditätsplanung durch CFO,Analyse,CFO Hollender,03_liquiditaetsstatus.csv,erledigt,,0,
 2026-05-16,Vorläufiger Ueberschuldungsstatus durch StB Dresen,Analyse,StB Dresen,Ueberschuldungsstatus 11.05.2026,erledigt,,2,Noch nicht abschliessend testiert
 2026-05-19,Gesprach NordBank AG Sanierungsteam,Verhandlung,GF Reimers + RA Westphal,Gesprachsprotokoll,erledigt,,0,NordBank signalisiert Ablehnung; Verhandlung offen
-2026-05-19,Krisenursachen-Workshop,Analyse,RA Westphal (Moderation),06_krisenursachen_workshop.md,erledigt,,0,
-2026-05-26,Investor Term Sheet Nordlicht (Version 0.3),Finanzierung,RA Westphal,08_investor_term_sheet.md,erledigt,,0,Noch nicht bindend
+2026-05-19,Krisenursachen-Workshop,Analyse,RA Westphal (Moderation),06_krisenursachen_workshop.docx,erledigt,,0,
+2026-05-26,Investor Term Sheet Nordlicht (Version 0.3),Finanzierung,RA Westphal,08_investor_term_sheet.docx,erledigt,,0,Noch nicht bindend
 2026-05-28,Projektzahlung Elbe Anlagenbau (380 TEUR) eingegangen,Liquidität,CFO Hollender,Kontoauszug Sparkasse 28.05.2026,erledigt,,0,Kritische Liquiditätssicherung Mai
 2026-05-30,DRV-Zahlung (48 TEUR) veranlasst,Steuern/SV,CFO Hollender,Überweisungsbeleg,erledigt,,0,Strafanzeigenrisiko § 266a StGB abgewendet
 2026-06-02,Antrag § 3a EStG Sanierungsgewinn FA Hamburg-Mitte,Steuern,StB Dresen,Antragsschreiben FA,erledigt,,0,
-2026-06-05,Sicherheitengutachten Brandt endgültiger Entwurf,Bewertung,SV Brandt,14_sicherheitenbewertung.md,erledigt,,3,Abschlussversion bis 10.06.2026
-2026-06-05,Gruppen-/Klassenentwurf fertiggestellt,Plan,RA Westphal,10_gruppen_klassen_entwurf.md,erledigt,,0,
-2026-06-09,Steuer- und SV-Risiken-Memo,Analyse,StB Dresen,13_steuer_sv_risiken.md,erledigt,,0,
+2026-06-05,Sicherheitengutachten Brandt endgültiger Entwurf,Bewertung,SV Brandt,14_sicherheitenbewertung.docx,erledigt,,3,Abschlussversion bis 10.06.2026
+2026-06-05,Gruppen-/Klassenentwurf fertiggestellt,Plan,RA Westphal,10_gruppen_klassen_entwurf.docx,erledigt,,0,
+2026-06-09,Steuer- und SV-Risiken-Memo,Analyse,StB Dresen,13_steuer_sv_risiken.docx,erledigt,,0,
 2026-06-10,Sicherheitengutachten Brandt finalisiert,Bewertung,SV Brandt,Gutachten PDF Anlage 3,offen,2026-06-05,0,
 2026-06-12,Rechtsgutachten Globalzession Priorität (Müller & Fischer),Recht,RA Westphal,Rechtsgutachten,offen,2026-06-09,0,Kritisch für Cram-Down-Vorbereitung
 2026-06-12,Vergleichsrechnung: Übertragungsszenario ergänzt,Plan,CFO Hollender,09_vergleichsrechnung_arbeitsstand.csv,offen,2026-06-10,1,Red-Team-Einwand Nr. 1 schliessen

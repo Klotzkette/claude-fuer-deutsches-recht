@@ -20,7 +20,7 @@ Sichert die Einspruchsfrist nach § 410 StPO (2 Wochen ab Zustellung) und erstel
 ## Triage zu Beginn — Sofort klären
 
 1. **Zugangsdatum Strafbefehl:** Wann wurde der Strafbefehl zugestellt? Postzustellung (§ 37 StPO i.V.m. §§ 177 ff. ZPO) oder persönliche Übergabe?
-2. **Zustellungsfiktion prüfen:** Bei Postzustellung gilt § 418 ZPO — Einwurf-Einschreiben drei Tage nach Aufgabe als zugestellt, es sei denn Mandant weist spaetere Kenntnisnahme nach.
+2. **Zustellungsfiktion prüfen:** Bei Postzustellung förmliche Zustellungsart und Zustellungsurkunde prüfen. Die Ersatzzustellung nach § 180 ZPO wirkt mit der Einlegung in den Briefkasten. Das Datum der persönlichen Kenntnisnahme kann für eine Wiedereinsetzung eine andere Rolle spielen.
 3. **Fristende berechnen:** Tag der Zustellung + 14 Tage (§ 410 Abs. 1 StPO), §§ 42, 43 StPO zur Berechnung; Fristende auf Samstag/Sonntag/Feiertag — naechster Werktag.
 4. **Reaktion des Mandanten bislang:** Hat der Mandant bereits reagiert, einen Pro-forma-Einspruch selbst eingelegt?
 5. **Ziel des Mandanten:** Einstellung (§§ 153, 153a StPO), Verhandlung und Freispruch, Strafmassreduzierung — beeinflusst ob beschraenkt oder unbeschraenkt.
@@ -35,15 +35,15 @@ Sichert die Einspruchsfrist nach § 410 StPO (2 Wochen ab Zustellung) und erstel
 - **§ 410 Abs. 3 StPO** — Strafbefehl wird rechtskraeftig bei Fristversaeumnis (Urteilswirkung)
 - **§ 44 StPO** — Wiedereinsetzung in den vorigen Stand
 - **§ 37 StPO i.V.m. §§ 177 ff. ZPO** — Zustellungsvorschriften
-- **§ 418 ZPO** — Beweis durch Zustellungsurkunde; bei Einwurf-Einschreiben § 180 ZPO
+- **§ 418 ZPO** — Beweiskraft der Zustellungsurkunde. Gegenbeweis gegen die beurkundeten Tatsachen möglich. Für die Ersatzzustellung durch Einlegen gilt § 180 ZPO.
 
 ## Schritt-für-Schritt-Workflow
 
 1. **Frist sofort berechnen und dokumentieren:** Zugangsdatum (aus Zustellungsurkunde oder Mandantenangabe) + 14 Tage = Fristende; in Fristenkalender einpflegen, 3-Tage-Vorlauf-Wiedervorlage setzen.
 2. **Strafbefehl auf Pflichtinhalt prüfen (§ 409 StPO):** Fehlt ein Pflichtbestandteil, kann dies zur Nichtigkeit fuehren — Antrag auf Berichtigung oder Aufhebung.
-3. **Zustellungsfiktion prüfen:** Einwurf-Einschreiben? Mandant über § 180 ZPO aufklaeren; bei Zweifeln Mandant schriftlich bestaetigenden Hinweis geben lassen.
+3. **Zustellung prüfen.** Zustellungsurkunde und Umschlag sichern. Dokumentiere mögliche Formmängel, Heilung bei tatsächlichem Zugang sowie spätere Kenntnis und fehlendes Verschulden getrennt.
 4. **Einspruch formulieren:** Unbeschraenkt als Standardweg — Beschraenkung auf Rechtsfolgen nur wenn Schuldspruch unstreitig und Strafmassreduzierung das einzige Ziel.
-5. **Einspruch per EB oder anwaltlichem Fax einlegen** — Empfangsbekenntnis sichern.
+5. **Einspruch beim erlassenden Gericht einlegen.** Für Verteidiger und Rechtsanwälte § 32d Satz 2 Nr. 3 StPO beachten. Bei vorübergehender technischer Unmöglichkeit die Voraussetzungen der Ersatzeinreichung prüfen. Eingangsnachweis aufbewahren.
 6. **Hauptverhandlung vorbereiten** — nach Einspruch wird Termin bestimmt (§ 411 StPO); Akte anfordern, Einlassung abstimmen.
 
 ## Entscheidungsbaum Einspruchsstrategie

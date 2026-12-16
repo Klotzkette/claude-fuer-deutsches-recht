@@ -22,7 +22,7 @@ description: "Für Online-Gründung nach DiRUG: ordnet Norm, Beweislast und Gege
 
 ## Triage — kläre vor der Online-Gründung
 
-1. Ist es eine Bargründung — keine Sacheinlage? (Online-Gründung setzt Bareinlage voraus, Paragraf 2 Abs. 3 GmbHG.)
+1. Welche Gesellschaft soll gegründet werden und wie wird die Einlage erbracht? Bei Sacheinlagen den Einlagegegenstand und seine Übertragungsform erfassen.
 2. Sind alle Gesellschafter und GF mit Personalausweis (aktiviertes eID) oder kompatiblem Reisepass identifizierbar?
 3. Handelt es sich um eine GmbH oder UG — keine AG?
 4. Haben alle Teilnehmer stabile Internetverbindung, Kamera und Mikrofon?
@@ -31,11 +31,15 @@ description: "Für Online-Gründung nach DiRUG: ordnet Norm, Beweislast und Gege
 
 ## Zentrale Normen
 
-- **Paragraf 2 Abs. 3 GmbHG** — Online-Beurkundung: zulässig für GmbH- und UG-Gründungen; nur Bargründung.
+- [§ 2 Abs. 3 GmbHG](https://www.gesetze-im-internet.de/gmbhg/__2.html). Die Gründung einer GmbH ist auch mit Sacheinlagen per Videokommunikation möglich, soweit keine andere Formvorschrift entgegensteht. Die Übertragung des Einlagegegenstands gesondert prüfen, etwa bei Grundstücken oder Anteilen an einer anderen GmbH. Für die UG bleiben Sacheinlagen ausgeschlossen (§ 5a Abs. 2 Satz 2 GmbHG).
 - **Paragraf 16a-d BeurkG** — Online-Beurkundungsverfahren: technische Standards, qualifizierte elektronische Signatur, Identifikationsanforderungen.
 - **Paragraf 17 BeurkG** — Belehrungspflicht des Notars: gilt auch bei Online-Beurkundung; Notar muss Urkunde vorlesen und erläutern.
-- **Paragraf 40 BeurkG** — Online-Beglaubigungen: HR-Anmeldungen, Anteilsübertragungen auch online möglich.
+- Online-Beglaubigung der Handelsregisteranmeldung nach § 12 Abs. 1 Satz 2 HGB und § 40a BeurkG prüfen. Für die Abtretung eines GmbH-Geschäftsanteils gilt § 15 Abs. 3 GmbHG. Eine Verpflichtung zur Abtretung von Anteilen an der neu gegründeten Gesellschaft kann nach § 2 Abs. 3 Satz 1 GmbHG in den Gesellschaftsvertrag aufgenommen werden.
 - **Paragraf 7 Abs. 2 und 3 GmbHG** — Je Baranteil mindestens ein Viertel. Eingezahltes Geld und Nennbeträge der Sachanteile müssen zusammen mindestens 12.500 EUR erreichen. Sacheinlagen vor Anmeldung vollständig bewirken. Für die UG gilt die volle Bareinzahlung nach Paragraf 5a Abs. 2 GmbHG.
+
+## Stichtag für Aktiengesellschaften und Anteilsübertragungen
+
+Am 1. Januar 2027 erweitert das [Gesetz vom 30. November 2026, BGBl. 2026 I Nr. 361, Art. 4 bis 6](https://www.recht.bund.de/bgbl/1/2026/361/VO.html) die Online-Verfahren. Für ab diesem Tag geplante Vorgänge § 23 Abs. 1 und § 30 Abs. 1 AktG zur AG-Gründung sowie § 15 Abs. 3 und 4 GmbHG für Anteilsabtretungen und entsprechende Verpflichtungen in der ab dann geltenden Fassung prüfen. Notarielle Form, technische Voraussetzungen und entgegenstehende Formvorschriften gesondert klären.
 
 ## Aktuelle Rechtsprechung
 
@@ -45,8 +49,8 @@ description: "Für Online-Gründung nach DiRUG: ordnet Norm, Beweislast und Gege
 
 | Kriterium | Online (DiRUG) | Präsenz |
 |---|---|---|
-| Gründungstyp | Nur Bargründung | Bar und Sachgründung |
-| Gesellschaftsform | GmbH, UG | GmbH, UG, AG, GmbH & Co. KG |
+| Gründungstyp | GmbH bar oder mit formgeeigneter Sacheinlage. UG mit Bareinlage. | GmbH bar oder mit Sacheinlage. UG mit Bareinlage. |
+| Gesellschaftsform | Für die Gründung nach § 2 Abs. 3 GmbHG: GmbH und UG. Für die AG den Stichtag oben beachten. | Gründung und Anmeldung nach Rechtsform getrennt prüfen. |
 | Identifikation | eID oder Reisepass-Online | Personalausweis im Original |
 | Ortsunabhängig | Ja | Nein (Notar-Büro) |
 | Ausländische Gründer | Oft Probleme | Apostille + Übersetzung |
@@ -99,8 +103,8 @@ Online-Termin: [Datum, Uhrzeit]
 Notar: [Name, Online-System-URL]
 
 VORAUSSETZUNGEN PRÜFEN
-[ ] Bargründung (keine Sacheinlage) — Ja
-[ ] GmbH oder UG (kein AG) — Ja
+[ ] Einlage und Übertragungsform geprüft. Bei UG nur Bareinlage.
+[ ] Gesellschaftsform und einschlägige Formvorschriften am Termin geprüft.
 [ ] Personalausweis mit eID aktiviert — alle Gesellschafter + GF: [ ] Ja
 [ ] eID-Test im Bürgeramt: [ ] erledigt / [ ] ausstehend bis [Datum]
 [ ] Stabile Internetverbindung (mind. 10 Mbit/s Upload): [ ] Ja
@@ -120,7 +124,7 @@ NACH BEURKUNDUNG
 
 ## Rote Schwellen
 
-- Sacheinlage bei Online-Gründung → unzulässig; Bargründung zwingend.
+- Abweichende Formvorschriften für die Übertragung des Einlagegegenstands übersehen. Bei der UG die Bareinlage vollständig erbringen.
 - eID nicht aktiviert → Termin scheitert; Aktivierung rechtzeitig veranlassen (bis 2 Wochen).
 - Internetverbindung bricht ab → Termin wird abgebrochen; neuer Termin erforderlich.
 - Ausländischer Gründer ohne kompatibles Identifikationsdokument → Präsenz-Gründung nötig.

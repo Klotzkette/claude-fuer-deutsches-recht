@@ -374,7 +374,7 @@ Jede Eingabe und jede Entscheidung wird protokolliert mit:
 
 - Paragraf 7a SGB IV (Statusfeststellungsverfahren)
 - Paragraf 25 SGB IV (Verjährung SV-Beiträge: 4 Jahre / 30 Jahre)
-- Paragraf 20 GwG (Transparenzregister; Meldefrist 2 Wochen)
+- § 20 Abs. 1 GwG. Angaben zu den wirtschaftlich Berechtigten unverzüglich mitteilen und aktuell halten.
 - Paragraf 192 SGB VII (BG-Anmeldung 1 Woche)
 - Paragraf 138 AO (Steuerliche Anzeige)
 - Paragraf 1365, 1643, 1822 BGB (Ehegattenzustimmung; Minderjährige)

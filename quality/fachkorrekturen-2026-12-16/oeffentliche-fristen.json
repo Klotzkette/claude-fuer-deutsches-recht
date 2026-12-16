@@ -1,0 +1,74 @@
+{
+  "fachanwalt-agrarrecht/skills/eu-agrarfoerderung/FACHINHALT.md": {
+    "nachher": "e8a8693b2d4fa5042033edaa22e9e3d7260fa9635d1f52a462ee144a0e904904",
+    "vorher": "a3bd3949d4f355f756910a3e2c43aef6fd6ba8284d92d9a02d3f177746e7fa40"
+  },
+  "fachanwalt-agrarrecht/skills/fachanwalt-agrarrecht-eu-agrarfoerderung/FACHINHALT.md": {
+    "nachher": "e881f9bfdf71c9cdd0101eb109126f6a7592eec9661775193ed7eba27589be4d",
+    "vorher": "c6c6a461955e16a80c346d0c9a1d8de4fcf600eb2eebe537d3bad98c694dc780"
+  },
+  "fachanwalt-verwaltungsrecht/skills/anfechtungsklage/FACHINHALT.md": {
+    "nachher": "2bb6a2c21579eb756f38408d2afd23a84e3889be10407a99040686603516e73e",
+    "vorher": "75f2c5e810a81bfd0e85fbd6381da254ad6dfd55ac6ffbc6c03c74dfb9b2e4c1"
+  },
+  "fachanwalt-verwaltungsrecht/skills/eilantrag-80-abs-5-vwgo/FACHINHALT.md": {
+    "nachher": "ff57f5a3775994c42a3ae7d7315ae05086919b9af40cb3bc117fc5c4c900755f",
+    "vorher": "ae1c95c43904e1cc75dc7c5e74515498ee80d6f540de3d1e7686dfa2adf1ffa5"
+  },
+  "fachanwalt-verwaltungsrecht/skills/einstweiliger-rechtsschutz/FACHINHALT.md": {
+    "nachher": "d91e1bad661e8c82ded23c255826d9953825f10890af0a98acecc278f29ee82b",
+    "vorher": "1d8772ea535af8ef874135b35efae799daeed1f84af920ed8e9b240542611944"
+  },
+  "fachanwalt-verwaltungsrecht/skills/energieanlagen-bimschg-genehmigung-verfahren/FACHINHALT.md": {
+    "nachher": "e53ca94f6dc44c76c5ea9ae114d71def90fd13e79ece28dfc06a5b81f9d58686",
+    "vorher": "8b07e8abbb6e303fdbb871caf770bef827712d36d0e7fb7f66630b7f8b547609"
+  },
+  "fachanwalt-verwaltungsrecht/skills/fachanwalt-verwaltungsrecht-anfechtungsklage/FACHINHALT.md": {
+    "nachher": "0e5092b1cc0adca97a822366c2a537949a6f7c4cb53a70233ab241ec97ec9e3c",
+    "vorher": "1292fdebfd0e515fa6a53a7badc35f1fb54d08512742823a0b174d436fe5637d"
+  },
+  "fachanwalt-verwaltungsrecht/skills/fachanwalt-verwaltungsrecht-orientierung/FACHINHALT.md": {
+    "nachher": "d3325be471d08b5183e92367a8d1e0ac0adb9ceee9b0c20dc42ab6d2508ea051",
+    "vorher": "60f3bd018a30138393e1ca69289a2e1144f20ecab05aeb1607452633cc3c8973"
+  },
+  "fachanwalt-verwaltungsrecht/skills/mandat-triage-verwaltungsrecht/FACHINHALT.md": {
+    "nachher": "38247f79290d6a467eaa5daed0582771bce6134cb0c518950729079351247d88",
+    "vorher": "487b844e1135e297765ff83ea5e4c429973900052ea240fccc112fc198a3616b"
+  },
+  "fachanwalt-verwaltungsrecht/skills/orientierung-mandat-fachanwaltschaft/FACHINHALT.md": {
+    "nachher": "bd23fed4ac9eb1ffc745af84b3ee2816df56219aa20801e3bcf964282abd9cb4",
+    "vorher": "82121942a8719c2a5c48a3cb1e62fadafe39a72202e36acd1a59cba0bbd33105"
+  },
+  "fachanwalt-verwaltungsrecht/skills/widerspruch-oder-klage-erstpruefung/FACHINHALT.md": {
+    "nachher": "30600559288d16c45ab22c8fd10f1d05feedc9e6ca8df1efb7d58abd500a0692",
+    "vorher": "4a87a3c71ace9f3efd3a485d22ebceb5299ba75fb66f5023cc02e3d07920fc20"
+  },
+  "fachanwalt-verwaltungsrecht/skills/workflow-fristen-und-risikoampel/FACHINHALT.md": {
+    "nachher": "100af367aaf43bacd3875b0c50f3bd86939276472709aa051ec9538866bc3498",
+    "vorher": "56160c483d6a0d4594d1d6b4d74a3851eb44d8dbfdc7dba2e1f1a78e635e445d"
+  },
+  "strafbefehl-verteidiger/skills/strafbefehl-fristen-einspruch/FACHINHALT.md": {
+    "nachher": "2be5980c8ac65b7e0a2abb3a95cd684e39dc6d8277833691c84526c1c1a8de77",
+    "vorher": "042efe0989df264d7a87ab375ad9fca30289d03a3b295c996d973a96680b95e4"
+  },
+  "strafbefehl-verteidiger/skills/strafbefehl-wiedereinsetzung/FACHINHALT.md": {
+    "nachher": "f388c8ba13686a2c4c52cc63127a3b109d989116ab925441bbf6f10249859c11",
+    "vorher": "74e281a323e72468fbd453b2461425071e40eedc0068d1ddc507c236668e2c6d"
+  },
+  "verkehrsowi-verteidiger/skills/simulation-training-verjaehrung-zustellung/FACHINHALT.md": {
+    "nachher": "9dad5e08750b266fdd407cb29ecad0a977a8b70a236b295f8039420bb71fe711",
+    "vorher": "f17babc0c77691f1fb558be53def6a2dc119bb37b3d8baa7abd1b6ad590a3410"
+  },
+  "verkehrsowi-verteidiger/skills/verkehrsowi-anhoerung-bussgeldbescheid/FACHINHALT.md": {
+    "nachher": "9de609033431a90daf5db383cd442149894c637d0d2a21a43c57272d2666ad67",
+    "vorher": "4f2c6d82ea4abd08123ffe21af215b777f38e6e6102369ce152afe66b031e4ec"
+  },
+  "verkehrsowi-verteidiger/skills/verkehrsowi-fristen-einspruch/FACHINHALT.md": {
+    "nachher": "fcd3d6fd72fa15b7793b22ebafc20855be3c92726c61d6e62f339ccd8c114f6a",
+    "vorher": "cf849ca9645a8b355567dc863deca51f9a7b246fbe9b2da86060d745fdfa8bce"
+  },
+  "verkehrsowi-verteidiger/skills/verkehrsowi-quality-gate/FACHINHALT.md": {
+    "nachher": "ef38820b17e69c09e788c2e667df12ad02d5fcb792e52def0c37064f8d5e340f",
+    "vorher": "3ce5f9c75b2372cf481020f535e61f468e4799d74f0d19b02d05ce25f8c29ccb"
+  }
+}

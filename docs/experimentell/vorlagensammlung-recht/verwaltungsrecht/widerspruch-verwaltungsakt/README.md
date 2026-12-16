@@ -51,7 +51,7 @@ Typische Gegnereinwände mit Antwortlinie:
 
 Häufige Fehler:
 
-- Die Frist wird ab Bescheiddatum statt ab Bekanntgabe berechnet; die Drei-Tages-Fiktion der Bekanntgabe wird ungeprüft übernommen, obwohl der Zugang später lag.
+- Die Frist richtet sich nach der Bekanntgabe. Prüfen Sie die einschlägige Fassung der Bekanntgabefiktion, den Versandweg und die Belege zum Zugang. Entscheidend für die Ausnahme sind Nichtzugang oder späterer Zugang.
 - Der Widerspruch wird ausführlich begründet, bevor die Akte vorliegt, und legt sich auf eine angreifbare Linie fest.
 - Bei sofort vollziehbaren Bescheiden wird kein Aussetzungsantrag gestellt, sodass vollendete Tatsachen entstehen.
 

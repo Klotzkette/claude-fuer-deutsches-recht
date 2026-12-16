@@ -43,12 +43,12 @@ Wenn Unterlagen vorhanden sind, arbeite zuerst aus den Unterlagen. Stelle nur R�
 
 | Punkt | Norm | Inhalt |
 | --- | --- | --- |
-| Stammkapital | Paragraf 5 GmbHG | mindestens 25.000 EUR; teilbar in beliebige Stammeinlagen |
+| Stammkapital | § 5 Abs. 1 und 2 GmbHG | Mindestens 25.000 Euro. Nennbetrag jedes Geschäftsanteils in vollen Euro. |
 | Aufbringung bei Bargründung | Paragraf 7 Abs. 2 GmbHG | je Geschäftsanteil mindestens 25 % einbezahlt, mindestens insgesamt 12.500 EUR |
 | Sacheinlagen | Paragraf 5 Abs. 4 GmbHG, Paragraf 9 GmbHG (Differenzhaftung) | vollständig zu erbringen, Sachgründungsbericht nötig |
 | Form Gesellschaftsvertrag | Paragraf 2 GmbHG | notarielle Beurkundung; Musterprotokoll Paragraf 2 Abs. 1a GmbHG bei Einpersonen-/Dreipersonen-Standardgründung |
-| Online-Gründung | Paragraf 2 Abs. 3 GmbHG (DiRUG seit 01.08.2022) | per Videokommunikation beim Notar; Sacheinlagen ausgeschlossen |
-| Anmeldung zum Handelsregister | Paragraf 7 GmbHG | unverzüglich nach Gründung; vor Eintragung haftet "Vorgesellschaft" persönlich |
+| Online-Gründung | § 2 Abs. 3 GmbHG | Die Gründung einer GmbH ist auch mit Sacheinlagen per Videokommunikation möglich, soweit keine andere Formvorschrift entgegensteht. Die Übertragung des Einlagegegenstands gesondert prüfen, etwa bei Grundstücken oder Anteilen an einer anderen GmbH. Für die UG bleiben Sacheinlagen ausgeschlossen (§ 5a Abs. 2 Satz 2 GmbHG). |
+| Anmeldung zum Handelsregister | §§ 7, 8, 11 GmbHG | Einlage- und Anmeldevoraussetzungen zuerst prüfen. Wer vor Eintragung im Namen der Gesellschaft handelt, haftet persönlich und solidarisch (§ 11 Abs. 2 GmbHG). |
 | Geschäftsführerbestellung | Paragraf 6 GmbHG i.V.m. Paragraf 35 GmbHG | natürliche Person, unbeschränkt geschäftsfähig, keine bestimmten Vorstrafen (Paragraf 6 Abs. 2 GmbHG) |
 | Satzungsänderung | Paragraf 53 GmbHG | notarielle Beurkundung, 3/4-Mehrheit, Anmeldung HR |
 | Kapitalerhöhung | Paragraf 55 ff. GmbHG | Beschluss + Übernahmeerklärung + Notar + HR-Anmeldung |

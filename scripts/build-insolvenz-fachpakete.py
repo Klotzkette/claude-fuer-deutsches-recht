@@ -11,6 +11,7 @@ from readme_editions_500 import before_platform500
 from package_readme import render_readme
 from consolidation_editions import before_praxismaterial
 from insolvenzpraxis_paket import BESTAND, PLUGIN
+from main_skill_revisions import before_fachkorrektur
 
 ROOT = Path(__file__).resolve().parents[1]
 TAG = "insolvenz-fachbereich-v445.36.10"
@@ -37,10 +38,15 @@ def package(plugin, root=ROOT, *, portable=False):
     archive = io.BytesIO()
     with ZipFile(archive, "w") as output:
         for name, source in sorted(files.items()):
-            data = (render_readme(root, directory, files, None, name=name, release_tag=TAG,
-                                  read_source=lambda path: before_praxismaterial(
-                                      root, path.relative_to(root).as_posix(), path.read_bytes()))
-                    if source.name == "README.md" else source.read_bytes())
+            if source.name == "README.md":
+                data = render_readme(root, directory, files, None, name=name, release_tag=TAG,
+                                     read_source=lambda path: before_praxismaterial(
+                                         root, path.relative_to(root).as_posix(), path.read_bytes()))
+            else:
+                data = source.read_bytes()
+                if source.name == "FACHINHALT.md":
+                    # Die beiden ZIPs bilden den fest veröffentlichten Tag ab.
+                    data = before_fachkorrektur(root, source, data, plugin=plugin)
             info = ZipInfo(prefix + name, (1980, 1, 1, 0, 0, 0))
             info.create_system = 3
             mode = 0o755 if source.stat().st_mode & 0o111 else 0o644

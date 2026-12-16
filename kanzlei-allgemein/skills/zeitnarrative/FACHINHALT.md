@@ -22,7 +22,7 @@ description: "Für Zeitnarrative und Timesheet: ordnet Norm, Beweislast und Gege
 ## Zentrale Normen
 - § 10 RVG — Pflichtangaben auf der Rechnung: Taetigkeitsnachweis als Faelligkeitsvoraussetzung
 - § 3a RVG — Honorarvereinbarung: Stundensatz-Abrechnung und Dokumentationspflicht
-- § 147 AO — Aufbewahrungspflicht: Zeiterfassungsbelege 10 Jahre
+- § 147 AO. Die Zeiterfassung nach ihrer Funktion einordnen. Für einen Buchungsbeleg gilt regelmäßig die Achtjahresfrist. Für andere Unterlagen, die für die Besteuerung von Bedeutung sind, kann die Sechsjahresfrist gelten. Gesonderte berufs- und arbeitsrechtliche Fristen sowie Beweissicherung prüfen.
 - § 238 HGB — Buchfuehrungspflicht: Zeitnarrative als Teil der betrieblichen Aufzeichnungen
 
 ## Standardfrage

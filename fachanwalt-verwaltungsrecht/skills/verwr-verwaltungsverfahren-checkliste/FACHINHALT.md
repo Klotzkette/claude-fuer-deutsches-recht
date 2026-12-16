@@ -43,7 +43,7 @@ Frage zu Beginn nur ab, was für den naechsten Schritt unverzichtbar ist. Wenn M
  - Schriftform, elektronische Form, muendlich (§ 37 II VwVfG). Bei elektronischem VA: § 37 III, IV VwVfG.
  - **Begruendung** § 39 VwVfG (Ausnahmen § 39 II); fehlende/unzureichende Begruendung heilbar nach § 45 I Nr. 2 VwVfG.
  - **Rechtsbehelfsbelehrung** § 37 VI VwVfG; Folge fehlerhafter Belehrung: Jahresfrist (§ 58 II VwGO).
-4. **Bekanntgabe** § 41 VwVfG — Zugang, Drei-Tages-Fiktion (§ 41 II VwVfG), öffentliche Bekanntgabe (§ 41 III, IV VwVfG); elektronische Bekanntgabe § 41 IIa VwVfG.
+4. **Bekanntgabe:** Prüfen Sie Bekanntgabeform und anwendbares Bundes- oder Landesrecht. § 41 Abs. 2 Satz 1 VwVfG sieht bei Versand durch die Post im Inland seit dem 1. Januar 2025 grundsätzlich den vierten Tag nach Aufgabe zur Post vor. Bei elektronischer Übermittlung gilt nach Satz 2 grundsätzlich der vierte Tag nach Absendung. Satz 3 regelt die Fälle des Nichtzugangs und des späteren Zugangs sowie im Zweifel den Nachweis durch die Behörde. Prüfen Sie § 41 Abs. 2a für die Bekanntgabe durch Abruf und das Verwaltungszustellungsrecht bei förmlicher Zustellung. Für die öffentliche Bekanntgabe beachten Sie § 41 Abs. 3 und 4 VwVfG. [PostModG, BGBl. 2024 I Nr. 236](https://www.recht.bund.de/bgbl/1/2024/236/VO.html)
 
 ## Fehlerfolgen
 
@@ -56,7 +56,7 @@ Frage zu Beginn nur ab, was für den naechsten Schritt unverzichtbar ist. Wenn M
 
 - **Anhörung** wird gerne uebersehen; im Klageverfahren regelmaessig erfolgreich rugbar, wenn keine Heilung nachgeholt wurde.
 - **Begruendungstiefe**: bei Ermessensentscheidungen muss die Begruendung die wesentlichen Ermessensgesichtspunkte erkennen lassen (§ 39 I 3 VwVfG). Fehlende Ermessensausübung = Ermessensnichtgebrauch, nicht durch Begruendungsnachholung heilbar.
-- **Drei-Tages-Fiktion** § 41 II VwVfG nur bei Versendung im Inland; bei Auslandszustellung andere Regeln (§ 41 II 4 VwVfG).
+ - Bei Auslandsfällen den tatsächlich benutzten Bekanntgabe- beziehungsweise Zustellungsweg ermitteln. Die Fiktion des § 41 Abs. 2 Satz 1 VwVfG für die Übermittlung durch die Post gilt im Inland.
 
 ## Plugin-Kontext
 Dieses Fachmodul arbeitet den konkreten Schwerpunkt aus, prüft Aktenlage, Normen, Fristen, Belege und Gegenargumente und erzeugt einen unmittelbar nutzbaren nächsten Schritt.

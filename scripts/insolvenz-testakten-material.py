@@ -15,6 +15,7 @@ from tempfile import TemporaryDirectory
 from xml.sax.saxutils import escape
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
+from akten_erhaltungsfassungen import aktenkorrektur, eml_kalender, vorher as vor_aktenausgabe
 from testakte_disclaimer import NOTICE_MARKDOWN, pdf_content_errors
 from testakte_file_filter import INSOLVENZ_PRUEFMATERIAL, include_in_working_dump
 
@@ -105,16 +106,22 @@ def expected_material():
     return material
 
 
-def evidence_snapshot(case):
-    """Fingerabdruck der nativen Fallunterlagen und nicht ihrer Lesefassungen."""
+def evidence_snapshot(case, *, vorfassung=False):
+    """Erfasst native Belege im aktuellen oder nachgewiesenen früheren Stand."""
     records = []
+    akten = aktenkorrektur(ROOT).get("dateien", {}) if vorfassung else {}
+    kalender = eml_kalender(ROOT) if vorfassung else {}
     for path in sorted(case.rglob("*")):
         rel = path.relative_to(case)
         if (not path.is_file() or INSOLVENZ_PRUEFMATERIAL in rel.parts or rel.parts[0] == "Arbeitsvorlagen"
                 or "gesamt-pdf" in rel.parts or any(part.startswith(".") for part in rel.parts)
                 or path.name in {"README.md", "rubric.yaml"}):
             continue
-        records.append([rel.as_posix(), digest(path)])
+        name = path.relative_to(ROOT).as_posix()
+        data = path.read_bytes()
+        if name in akten or name in kalender:
+            data = vor_aktenausgabe(ROOT, name, data)
+        records.append([rel.as_posix(), hashlib.sha256(data).hexdigest()])
     encoded = json.dumps(records, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     return {"dateien": len(records), "sha256": hashlib.sha256(encoded).hexdigest()}
 
@@ -339,6 +346,22 @@ def build(material):
             update_readme(case, entries)
 
 
+def stale_cases(expected, actual):
+    """Lässt redaktionelle Aktenkorrekturen nur mit bytegenauem Nachweis zu."""
+    stale = []
+    for slug in sorted(expected.keys() | actual.keys()):
+        old = expected.get(slug)
+        current = actual.get(slug)
+        if old == current:
+            continue
+        if (old is not None and current is not None
+                and old["material"] == current["material"]
+                and old["aktenstand"] == evidence_snapshot(CASES / slug, vorfassung=True)):
+            continue
+        stale.append(slug)
+    return stale
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--build", action="store_true", help="Geprüfte Materialquellen setzen und Bestand erfassen")
@@ -352,7 +375,7 @@ def main():
         manifest.write_text(json.dumps(actual, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     else:
         expected = json.loads(manifest.read_text(encoding="utf-8"))
-        stale = [key for key in sorted(expected.keys() | actual.keys()) if expected.get(key) != actual.get(key)]
+        stale = stale_cases(expected, actual)
         if stale:
             raise SystemExit("Akten-, Vorlagen- oder Materialstand geändert. Fachlich abgleichen: " + ", ".join(stale))
     print(f"{len(actual)} Akten, {sum(len(row['material']) for row in actual.values())} Dateien geprüft.")

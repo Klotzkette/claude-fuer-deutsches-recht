@@ -310,7 +310,7 @@ Die wirtschaftliche Aussagekraft einer BWA haengt entscheidend von der Disziplin
 
 **§ 90 AO** — Mitwirkungspflicht des Mandanten (Belegabgabe).
 
-**§ 147 AO / § 257 HGB** — Aufbewahrungsfristen 6 bzw. 10 Jahre.
+Unterlagen getrennt einordnen. Handelsbücher und Jahresabschlüsse grundsätzlich zehn Jahre, Buchungsbelege regelmäßig acht Jahre, Handels- und Geschäftsbriefe regelmäßig sechs Jahre aufbewahren (§ 257 Abs. 4 HGB, § 147 Abs. 3 AO). Fristbeginn, Übergangsregeln, Sonderregime und noch offene steuerliche Festsetzungsfristen prüfen. [Verkündung, Art. 1 bis 5 BEG IV](https://www.recht.bund.de/bgbl/1/2024/323/VO.html).
 
 **§ 33 StBerG** — Aufgaben des Steuerberaters (Buchfuehrung als Hilfeleistung in Steuersachen).
 

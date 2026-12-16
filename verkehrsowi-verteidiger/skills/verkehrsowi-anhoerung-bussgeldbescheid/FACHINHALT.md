@@ -23,7 +23,7 @@ Anhörung vor Bußgeldbescheid und Reaktion auf Bußgeldbescheid: Mandant hat An
 2. **Schweigen oder Stellungnahme?** — § 55 OWiG: Betroffener muss auf Anhörung nicht reagieren; Schweigen kann nicht nachteilig gewertet werden.
 3. **Fahreridentifikation?** — Betroffenen- und Zeugenstellung unterscheiden und die jeweiligen Aussage- und Auskunftsverweigerungsrechte prüfen. § 31a StVZO regelt die Fahrtenbuchauflage und begründet keine allgemeine Pflicht, sich selbst als Fahrer zu benennen.
 4. **Bussgeldbescheid bereits erlassen?** — Wenn ja: Einspruchsfrist 2 Wochen ab Zustellung (§ 67 Abs. 1 OWiG) prüfen.
-5. **Zustellungsfiktion prüfen?** — § 33 Abs. 1 OWiG i.V.m. §§ 177-182 ZPO; Einwurf-Einschreiben.
+5. **Zustellungsweg belegt?** § 51 OWiG und einschlägiges Verwaltungszustellungsrecht prüfen. Bei Ersatzzustellung nach § 180 ZPO zählt die urkundlich festgehaltene Einlegung. Einwurf-Einschreiben gesondert bewerten.
 
 ## Zentrale Normen
 
@@ -32,7 +32,7 @@ Anhörung vor Bußgeldbescheid und Reaktion auf Bußgeldbescheid: Mandant hat An
 - **§ 66 OWiG** — Inhalt des Bussgeldbescheidss; Pflichtangaben nach § 66 Abs. 1 Nr. 1-7 OWiG
 - **§ 67 Abs. 1 OWiG** — Einspruch: 2 Wochen ab Zustellung des Bussgeldbescheids
 - **§ 67 Abs. 2 OWiG** — Beschraenkter Einspruch (nur Rechtsfolgen) möglich
-- **§ 33 OWiG i.V.m. §§ 177-182 ZPO** — Zustellungsvorschriften
+- **§ 51 OWiG** — Zustellung. **§ 33 OWiG** — Unterbrechung der Verfolgungsverjährung. Werkzeuge zur Fristberechnung verwenden jeweils den dafür maßgeblichen Aktenbeleg.
 - **§ 31a StVZO** — Fahrtenbuchauflage bei nicht möglicher Fahrerfeststellung nach Verkehrsverstoß; behördliche Ermittlungen, Ermessen und Verhältnismäßigkeit prüfen, keine automatische Sanktion des Schweigens.
 
 ## Anhörungsbogen — Strategie

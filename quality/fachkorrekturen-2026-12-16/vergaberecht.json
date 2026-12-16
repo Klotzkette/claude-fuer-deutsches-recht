@@ -1,0 +1,46 @@
+{
+  "fachanwalt-vergaberecht/skills/eignungspruefung/FACHINHALT.md": {
+    "nachher": "30184c195007db3a69d20c991aea878d3219cfc5c807976e48705fae30a380d9",
+    "vorher": "9ea0250db96666fc23eecaec5c425e729260afe1e830705dd43109ca03e7f3a0"
+  },
+  "fachanwalt-vergaberecht/skills/fachanwalt-vergaberecht-eignungspruefung/FACHINHALT.md": {
+    "nachher": "28ef35b4706abe58ac120b603d5c57c4ad74b0105a1952920010686cf1e61b4b",
+    "vorher": "5d7b0874cae06153f75e5342fc99186995e7afac42f6a877a16a295dda937757"
+  },
+  "fachanwalt-vergaberecht/skills/fachanwalt-vergaberecht-it-sicherheits-vergabe-bsi-it-sig-2/FACHINHALT.md": {
+    "nachher": "4595379153e0b9f5dbcac8a70048f706e815f383261baf2caf0fb01915385e99",
+    "vorher": "822bbfc3bd52d89459a2aaebdac567e1d98fada8f612e5a725f902daecce8ec3"
+  },
+  "fachanwalt-vergaberecht/skills/fachanwalt-vergaberecht-nachpruefungsantrag-vk/FACHINHALT.md": {
+    "nachher": "d06572ec2138b7a92c44a2c45eb3f6a44dc8e731d907ab883b59e74aa52f5ca7",
+    "vorher": "43b353b34214259fb05db64fe1f36bac94d1f8a5241b75bfacff817200d6dbe4"
+  },
+  "fachanwalt-vergaberecht/skills/fachanwalt-vergaberecht-olg-sofortige-beschwerde/FACHINHALT.md": {
+    "nachher": "13d1641e3cb134f7e4253d15fcaa7b5f8dd64c7ff6094201a217a79733ee0c42",
+    "vorher": "af2c70c368078fb92b865fa61e59268ec0ac6d572e83d8e34e0a229e2caf04cc"
+  },
+  "fachanwalt-vergaberecht/skills/it-sicherheits-vergabe-bsi-it-sig-2/FACHINHALT.md": {
+    "nachher": "3fd19c01032faebe09f26bd34d867d43788f25d5be9227232ef37dd7c2ab4ba8",
+    "vorher": "466341727807c0cf0a244226c8363fce89005004226ff33d4ee10f61475a52b8"
+  },
+  "fachanwalt-vergaberecht/skills/mandat-triage-vergaberecht/FACHINHALT.md": {
+    "nachher": "9f6db220c0a70b62937e68e1cc9044755b2176b46dd4eb0e95a35a449e951d69",
+    "vorher": "1700549fd13be89e49988afd952031b91d25565d100a33d8ad0033ac7392bd79"
+  },
+  "fachanwalt-vergaberecht/skills/nachpruefungsantrag-vk/FACHINHALT.md": {
+    "nachher": "6e3567682d4c6a3e9315d41f0ec97d609bd0edaa32380159e810f401190328db",
+    "vorher": "5280ed1c5bab42dcb957965f74fe1c66a3f258f7bba107527a823ba29ca09e3f"
+  },
+  "fachanwalt-vergaberecht/skills/olg-sofortige-beschwerde/FACHINHALT.md": {
+    "nachher": "633cc989976dae0ac75a9d78291ba7dad0c3ca97c02f467d009281e64ff62de3",
+    "vorher": "65de060e96b6627d41e899085c1f7990ffdba89e228ce74d8b83dc9ee3541471"
+  },
+  "fachanwalt-vergaberecht/skills/ruegeschriftsatz-erstellen/FACHINHALT.md": {
+    "nachher": "06b907c8061da340e9463e12ce2d0e662f0015f74ae506a7b743809c18eb735c",
+    "vorher": "09bc9c9f54db21aa83e0caec9ff1cad72df739ac4e3e6b078bac5c46c6134263"
+  },
+  "fachanwalt-vergaberecht/skills/vergabe-nachpruefung-aussicht/FACHINHALT.md": {
+    "nachher": "80ac40409f64a6ce846ad16c053c3722de7c7fee026f10a595d6bebf9890b6c9",
+    "vorher": "512b4b05a95b1975c2f11cb2937f3226f90fe749e5e6d832e17d6334f1bb877d"
+  }
+}

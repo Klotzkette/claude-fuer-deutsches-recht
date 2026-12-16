@@ -63,8 +63,8 @@ Mit dem Gesetz zur Änderung des Zuständigkeitsstreitwerts der Amtsgerichte (BG
 
 - Sachliche Zuständigkeit Amtsgericht (Paragraf 23 Nr. 1 GVG): bis 10.000 EUR (vorher 5.000 EUR).
 - Berufungssumme (Paragraf 511 Abs. 2 Nr. 1 ZPO): 1.000 EUR (vorher 600 EUR).
-- Wertgrenze Nichtzulassungsbeschwerde (Paragraf 26 EGZPO bzw. Paragraf 544 Abs. 2 Nr. 1 ZPO): 25.000 EUR (vorher 20.000 EUR).
-- Uebergangsvorschrift: Paragraf 47 EGZPO. Massgeblich ist, ob die angegriffene Entscheidung bis 31.12.2025 verkuendet/zugestellt war oder die muendliche Verhandlung vorher geschlossen war.
+- Wertgrenze der Nichtzulassungsbeschwerde nach § 544 Abs. 2 Nr. 1 ZPO: Die mit der Revision geltend zu machende Beschwer muss 25.000 Euro übersteigen. In Übergangsfällen nach § 47 EGZPO gilt die frühere Wertgrenze von über 20.000 Euro. § 544 Abs. 2 Nr. 2 ZPO enthält einen eigenen Zulassungsgrund nach Verwerfung der Berufung als unzulässig.
+- Übergang nach § 47 EGZPO für §§ 511, 544 und 567 ZPO. Maßgeblich sind Verkündung oder bei fehlender Verkündung Übergabe an die Geschäftsstelle jeweils bis einschließlich 31.12.2025. Alternativ kommt es auf den Schluss der mündlichen Verhandlung bis zu diesem Tag an. Im schriftlichen Verfahren gilt der Zeitpunkt, bis zu dem Schriftsätze eingereicht werden konnten. [BGBl. 2025 I Nr. 318](https://www.recht.bund.de/bgbl/1/2025/318/VO.html), Art. 3 Nr. 4–6 und Art. 4.
 
 Quellen:
 - BRAK Mitteilung zur Wertgrenzenreform: https://www.brak.de/newsroom/news/zivilgerichtsbarkeit-hoehere-wertgrenzen-für-zuständigkeit-und-rechtsmittel-ab-112026/

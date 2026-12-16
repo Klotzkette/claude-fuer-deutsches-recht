@@ -313,7 +313,7 @@ Starte mit einem Arbeitsprodukt, nicht mit einer Inventarliste: Kurzvermerk, Fri
 ### Frage 6 — Frist?
 
 - **Widerspruch** ein Monat § 70 VwGO; Bekanntgabe-Fiktion § 41 Abs. 2 VwVfG vier Tage seit 01.01.2025 (PostModG)
-- **Klage** ein Monat § 74 VwGO ab Bekanntgabe Widerspruchsbescheid
+- **Klage nach Vorverfahren.** Ein Monat ab Zustellung des Widerspruchsbescheids (§ 74 Abs. 1 Satz 1, Abs. 2 VwGO).
 - **Untätigkeitsklage** § 75 VwGO nach drei Monaten ohne Bescheid
 - **Verfassungsbeschwerde** ein Monat § 93 BVerfGG
 - **Bei fehlender Rechtsbehelfsbelehrung** ein Jahr § 58 Abs. 2 VwGO
@@ -487,7 +487,7 @@ _Für Orientierung Mandat Fachanwaltschaft: ordnet Norm, Beweislast und Gegenarg
 ## Fristen
 
 - **Widerspruchsfrist** § 70 VwGO — ein Monat.
-- **Klagefrist** § 74 VwGO — ein Monat ab Bekanntgabe.
+- **Klagefrist (§ 74 VwGO).** Ein Monat ab Zustellung des Widerspruchsbescheids. Ist nach § 68 VwGO kein Widerspruchsbescheid erforderlich, gilt ein Monat ab Bekanntgabe des Verwaltungsakts.
 - **Berufungsantrag (Zulassung)** § 124a VwGO — ein Monat.
 - **Eilrechtsschutz** § 80 Abs. 5 VwGO und § 123 VwGO — keine Frist; aber Eilbedürfnis erforderlich.
 - **Normenkontrolle** § 47 VwGO — ein Jahr ab Bekanntmachung der Norm.
@@ -561,7 +561,7 @@ _Für Fachanwalt für Verwaltungsrecht — Orientierung: ordnet Norm, Beweislast
 ## Fristen
 
 - **Widerspruchsfrist** § 70 VwGO — ein Monat.
-- **Klagefrist** § 74 VwGO — ein Monat ab Bekanntgabe.
+- **Klagefrist (§ 74 VwGO).** Ein Monat ab Zustellung des Widerspruchsbescheids. Ist nach § 68 VwGO kein Widerspruchsbescheid erforderlich, gilt ein Monat ab Bekanntgabe des Verwaltungsakts.
 - **Berufungsantrag (Zulassung)** § 124a VwGO — ein Monat.
 - **Eilrechtsschutz** § 80 Abs. 5 VwGO und § 123 VwGO — keine Frist; aber Eilbedürfnis erforderlich.
 - **Normenkontrolle** § 47 VwGO — ein Jahr ab Bekanntmachung der Norm.
@@ -890,7 +890,7 @@ Wenn nein — Realakt informelle Maßnahme — andere Klagearten Feststellungs- 
 ## Schritt 5 — Frist
 
 - **Widerspruch** ein Monat ab Bekanntgabe § 70 VwGO
-- **Klage** ein Monat ab Bekanntgabe Widerspruchsbescheid § 74 VwGO
+- **Klage nach Vorverfahren.** Ein Monat ab Zustellung des Widerspruchsbescheids (§ 74 Abs. 1 Satz 1, Abs. 2 VwGO).
 - **Klage ohne Vorverfahren** ein Monat ab Bekanntgabe VA § 74 VwGO
 - **Bei fehlender Rechtsbehelfsbelehrung** ein Jahr § 58 Abs. 2 VwGO
 - **Wiedereinsetzung** § 60 VwGO innerhalb zwei Wochen ab Wegfall

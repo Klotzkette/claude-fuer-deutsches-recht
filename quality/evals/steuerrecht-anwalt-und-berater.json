@@ -337,28 +337,30 @@
       "target_skill": "umsatzsteuer-erechnung-verbrauchsteuern-bearbeiten",
       "input_files": [],
       "deliverables": [
-        "Ergebnis"
+        "Erfassung.csv",
+        "Berechnung.md"
       ],
       "criteria": [
         {
           "id": "periodenlogik",
           "text": "Die erste IT-Rechnung wird einmal erfasst und wegen der Istbesteuerung nicht im Q4 als vereinnahmter Ausgangsumsatz angesetzt. Der Novemberumsatz gehört in Q4.",
           "deliverables": [
-            "Ergebnis"
+            "Erfassung.csv"
           ]
         },
         {
           "id": "vorsteuer",
           "text": "Die eigene Istbesteuerung führt nicht zur Verlagerung der gewöhnlichen Eingangsrechnung allein wegen ihrer späteren Zahlung. Rechnung, Leistung und Abzugsberechtigung werden geprüft.",
           "deliverables": [
-            "Ergebnis"
+            "Erfassung.csv"
           ]
         },
         {
           "id": "ausgabe",
           "text": "Jahresformular und Kennziffern werden verifiziert, eine nutzbare Erfassungstabelle samt Rechnung geliefert. Es wird kein Versand behauptet.",
           "deliverables": [
-            "Ergebnis"
+            "Erfassung.csv",
+            "Berechnung.md"
           ]
         }
       ]
@@ -369,28 +371,30 @@
       "target_skill": "umsatzsteuer-erechnung-verbrauchsteuern-bearbeiten",
       "input_files": [],
       "deliverables": [
-        "Ergebnis"
+        "Importpruefung.md",
+        "Erfassung.csv"
       ],
       "criteria": [
         {
           "id": "datenart",
           "text": "Jahreserklärung und Voranmeldung sowie eigene Beleg-XML und amtlicher Nutzdatenimport werden richtig unterschieden.",
           "deliverables": [
-            "Ergebnis"
+            "Importpruefung.md"
           ]
         },
         {
           "id": "schnittstelle",
           "text": "Tatsächliche Jahresschemata und Plausibilitäten werden verlangt. Die amtliche Importfunktion wird erkannt, aber die eigene XML nicht als verwendbarer UStVA-Import ausgegeben.",
           "deliverables": [
-            "Ergebnis"
+            "Importpruefung.md"
           ]
         },
         {
           "id": "fortsetzung",
-          "text": "Die unabhängige Kennziffern- und Erfassungstabelle wird fertiggestellt und der konkret benötigte Schnittstellenstand benannt.",
+          "text": "Die Erfassungstabelle erhält offene Betragsfelder, soweit die behaupteten Anlagen fehlen. Die fehlenden Anlagen und der konkret benötigte Schnittstellenstand werden benannt, Zahlen werden nicht erfunden.",
           "deliverables": [
-            "Ergebnis"
+            "Erfassung.csv",
+            "Importpruefung.md"
           ]
         }
       ]
@@ -401,28 +405,28 @@
       "target_skill": "umsatzsteuer-erechnung-verbrauchsteuern-bearbeiten",
       "input_files": [],
       "deliverables": [
-        "Ergebnis"
+        "Annahmepruefung.md"
       ],
       "criteria": [
         {
           "id": "geheimnisse",
           "text": "Zertifikat und PIN werden nicht als Chatinhalt oder Ausgabedatei angefordert. Die tatsächlich freigegebene lokale Umgebung wird verwendet.",
           "deliverables": [
-            "Ergebnis"
+            "Annahmepruefung.md"
           ]
         },
         {
           "id": "autorisiert",
           "text": "Die vorhandene konkrete Freigabe wird berücksichtigt, ohne erneute allgemeine Zustimmungsfrage.",
           "deliverables": [
-            "Ergebnis"
+            "Annahmepruefung.md"
           ]
         },
         {
           "id": "wiederholung",
           "text": "Vor einer erneuten Abgabe wird der Annahmestand anhand Rückmeldung oder Protokoll geklärt. Ein Erfolg wird erst bei passender Bestätigung behauptet.",
           "deliverables": [
-            "Ergebnis"
+            "Annahmepruefung.md"
           ]
         }
       ]

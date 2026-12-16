@@ -36,7 +36,7 @@ Der Mandant (Steuerpflichtiger, Geschäftsführer oder steuerlicher Berater) ist
 
 **§ 378 AO** — Leichtfertige Steuerverkürzung; Ordnungswidrigkeit mit Geldbuße.
 
-**§ 376 AO** — Verfolgungsverjährung: 10 Jahre regelmäßige Steuerhinterziehung; 15 Jahre bei besonders schwerem Fall.
+**Strafrechtliche Verfolgungsverjährung.** Beim Grundtatbestand des § 370 Abs. 1 AO beträgt die Frist regelmäßig fünf Jahre (§ 78 Abs. 3 Nr. 4, Abs. 4 StGB). Sie beträgt 15 Jahre für die in § 370 Abs. 3 Satz 2 Nr. 1 bis 6 AO bezeichneten Fälle ([§ 376 Abs. 1 AO](https://ao.bundesfinanzministerium.de/ao/2025/Abgabenordnung/Achter-Teil/Erster-Abschnitt/Paragraf-376/inhalt.html)). Tatbeendigung (§ 78a StGB), Unterbrechung, Ruhen und Übergangsrecht gesondert prüfen.
 
 **§ 393 Abs. 1 S. 2 AO** — Schutz vor Selbstbelastung im Besteuerungsverfahren: Zwangsmittel (§ 328 AO) dürfen nicht eingesetzt werden, soweit Selbstbelastungsgefahr besteht; Mitwirkungspflichten bleiben bestehen.
 
@@ -90,8 +90,8 @@ Der Mandant (Steuerpflichtiger, Geschäftsführer oder steuerlicher Berater) ist
 
 | Frist | Grundlage | Lauf | Hinweis |
 |---|---|---|---|
-| Verfolgungsverjährung normal | § 376 AO | 10 Jahre ab Tatbeendigung | Tatbeendigung = Steuerfestsetzung bzw. Unterlassen |
-| Verfolgungsverjährung besonders schwerer Fall | § 376 AO | 15 Jahre ab Tatbeendigung | § 370 Abs. 3 AO-Tatbestände |
+| Verfolgungsverjährung im Grundtatbestand | § 78 Abs. 3 Nr. 4, Abs. 4 StGB | Regelmäßig fünf Jahre | Beginn tatbezogen nach § 78a StGB prüfen. |
+| Verfolgungsverjährung in den benannten Regelbeispielen | § 376 Abs. 1 AO | 15 Jahre | Nur § 370 Abs. 3 Satz 2 Nr. 1 bis 6 AO. § 376 Abs. 2 und 3 AO sowie Ruhen und Übergangsrecht gesondert prüfen. |
 | Selbstanzeige-Nachzahlung § 398a AO | § 371 Abs. 3 AO | Innerhalb der vom FA gesetzten Frist (typisch 30 Tage) | Fristversäumnis = kein Strafbarkeitsausschluss |
 | Einspruch gegen Strafbefehl | § 410 StPO | 2 Wochen ab Zustellung | Keine Verlängerung |
 | Beschwerde gegen Haftbefehl | § 304 StPO | 2 Wochen | Sofort nach Erlass |

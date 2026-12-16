@@ -22,7 +22,7 @@ description: "Für E-Rechnung, XRechnung, ZUGFeRD und GoBD: ordnet Norm, Beweisl
 ## Zentrale Normen
 - § 14 UStG — Pflichtangaben auf Rechnungen; Pflicht zur E-Rechnung ab 2025 für B2B
 - EN 16931 — Europaeische Norm für elektronische Kernrechnungen; Grundlage von XRechnung und ZUGFeRD
-- § 14b UStG — Aufbewahrungspflicht für Rechnungen (10 Jahre, GoBD-konform)
+- § 14b Abs. 1 UStG. Ein- und ausgehende Rechnungen grundsätzlich acht Jahre aufbewahren. Strukturierte Teile einer E-Rechnung unverändert im ursprünglichen Format erhalten. Fristbeginn, Übergangsregeln und Sonderfälle prüfen. [BMF-FAQ, Frage 13](https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html).
 - § 10 RVG — Pflichtangaben auf der anwaltlichen Honorarrechnung
 
 ## Grundentscheidung

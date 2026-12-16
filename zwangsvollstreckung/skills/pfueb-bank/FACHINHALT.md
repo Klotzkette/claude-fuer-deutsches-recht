@@ -23,14 +23,14 @@ description: "Für PfÜB Bankkonto: ordnet Norm, Beweislast und Gegenargument; E
 
 - Paragraf 829 ZPO – Pfändung einer Geldforderung
 - Paragraf 835 ZPO – Überweisung an Zahlungs statt oder zur Einziehung
-- Paragraf 833a ZPO – Pfändung eines Kontoguthabens, Moratorium von vier Wochen
+- § 833a ZPO regelt den Umfang der Pfändung eines Kontoguthabens. § 835 Abs. 3 Satz 2 ZPO enthält das einmonatige Leistungsmoratorium bei Zahlungskonten natürlicher Personen. Für künftiges Guthaben auf dem P-Konto gilt § 900 ZPO.
 - Paragraf 850k ZPO – Pfändungsschutzkonto (P-Konto)
 - Paragraf 850c ZPO – Pfändungsfreigrenze für Arbeitseinkommen (mittelbar bei Lohnüberweisung)
 - Paragraf 840 ZPO – Drittschuldnererklärung
 - Paragraf 829a ZPO n.F. – elektronischer Antrag mit elektronisierten Titelunterlagen
 - Paragraf 829 Absatz 5 ZPO n.F. – strukturierter XML-Datensatz für PfÜB-Anträge ab 1.1.2027
 - Paragraf 173 Absatz 2 Nummer 1 ZPO n.F. – sichere Übermittlungswege der Kreditinstitute ab 1.6.2027
-- Pfändungsfreigrenzenbekanntmachung 2025
+- [Pfändungsfreigrenzenbekanntmachung 2026](https://www.recht.bund.de/bgbl/1/2026/80/VO.html), anwendbar ab 1. Juli 2026. Abweichenden Zeitraum gesondert prüfen.
 
 ## Workflow
 
@@ -49,8 +49,8 @@ description: "Für PfÜB Bankkonto: ordnet Norm, Beweislast und Gegenargument; E
  - die Aufforderung zur Drittschuldnererklärung nach Paragraf 840 ZPO muss zusammen mit dem Pfändungsbeschluss übermittelt werden
  - der Zustellungsauftrag nennt den gewünschten elektronischen Weg, den Drittschuldner, den Zustellungsnachweis und den Rücklauf der Drittschuldnererklärung ausdrücklich; ohne eindeutigen Zustellungsnachweis wird keine Auskehrfrist berechnet
 7. **Drittschuldnererklärung nach Paragraf 840 ZPO** abwarten (zwei Wochen). Reaktion auswerten: gepfändet, gesperrt, P-Konto, andere Pfändung vorrangig, Kontobeziehung beendet oder keine Geschäftsverbindung.
-8. **P-Konto-Schutz prüfen**: Schuldner kann binnen vier Wochen nach Zustellung Umwandlung zum P-Konto verlangen, dann bleibt der Sockelbetrag nach Paragraf 850k ZPO frei. Erhöhungsbeträge nach Paragraf 850k Absatz 2 ZPO.
-9. **Auszahlung** ggf. nach Ablauf des Moratoriums nach Paragraf 833a ZPO (vier Wochen) veranlassen; Verbraucher kann in dieser Zeit Vollstreckungsschutz beantragen.
+8. **P-Konto-Schutz prüfen.** Die Umwandlung nach § 850k ZPO kann auch bei bereits gepfändetem Guthaben verlangt werden. Die Monatsfrist des § 899 Abs. 1 ZPO für den Schutz bereits gepfändeten Guthabens anhand der Zustellung an das Kreditinstitut prüfen. Den Grundbetrag nach § 899 ZPO und Erhöhungen nach §§ 902, 903 ZPO gesondert bestimmen.
+9. **Auszahlung prüfen.** Bei Zahlungskonten natürlicher Personen die Monatsfrist ab Zustellung des Überweisungsbeschlusses an das Kreditinstitut (§ 835 Abs. 3 Satz 2 ZPO) und für künftiges Guthaben auf einem P-Konto das gesonderte Moratorium nach § 900 ZPO berücksichtigen. Eingegangene Schutzanträge und Beschlüsse auf ihre Wirkung prüfen.
 
 ## Reform-Stand Digitalisierung der Zwangsvollstreckung (BGBl. 2026 I Nr. 152)
 
@@ -79,7 +79,7 @@ Gepfändet: gesamtes Guthaben + künftige Eingänge / nur Habensaldo / ...
 Antragsweg: Papier / beA / ab 1.1.2027 XML-Datensatz nach Paragraf 829 Abs. 5 ZPO n.F.
 Zustellung Drittsch.: GV Papier / Post / freiwillig elektronisch / ab 1.6.2027 regelmäßig elektronisch an Kreditinstitut
 P-Konto-Hinweis: [ja / nein – Schuldner kann Schutz nach Paragraf 850k ZPO beantragen]
-Moratorium Paragraf 833a ZPO: [4 Wochen – Auszahlung frühestens am DD.MM.JJJJ]
+Leistungsmoratorium: [Zustellungsdatum, frühester Auszahlungszeitpunkt nach § 835 Abs. 3 Satz 2 ZPO oder § 900 ZPO und einschlägige gerichtliche Entscheidung]
 
 NÄCHSTER SCHRITT: Drittschuldnererklärung in 2 Wochen abwarten
 WIEDERVORLAGE: DD.MM.JJJJ
@@ -97,6 +97,6 @@ WIEDERVORLAGE: DD.MM.JJJJ
 
 - Niemals Pfändung der IBAN als Forderung – Drittschuldner ist die Bank.
 - Niemals den Sockelbetrag P-Konto unter den aktuellen Wert legen.
-- Niemals vor Ablauf des Moratoriums nach Paragraf 833a ZPO Auszahlung verlangen.
+- Auszahlung erst nach Ablauf der im konkreten Fall maßgeblichen Sperrfrist prüfen (§ 835 Abs. 3 Satz 2 ZPO oder § 900 ZPO).
 - Bei Pfändungsversuch trotz bekannter Insolvenz: STOPP nach Paragraf 89 InsO.
 - Ab 1.6.2027 bei Kreditinstituten sicheren Übermittlungsweg prüfen und elektronische Zustellung dokumentieren; Papier oder Post nur begründen.

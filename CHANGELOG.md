@@ -1,3 +1,7 @@
+## Fachliche Aktualisierungen und Landesverfassungsrecht 1.0.1
+
+Die Fachtexte berücksichtigen die maßgeblichen Stichtage für Grundsicherung, Bekanntgabe, Vergabeschwellen und gerichtliche Rechtsmittel. Die Fallunterlagen enthalten überprüfbare Kalender- und Belegverweise. Landesverfassungsrecht verweist auf direkt zugängliche amtliche Lesefassungen und ordnet die Nachlieferungen der jeweiligen Eingangs-E-Mail zu. Das Qualitätslabor prüft auch XML-Ergebnisse und erwartet bei ELSTER konkrete Ausgabedateien.
+
 ## Landesverfassungsrecht 1.0.0 und Fallwerkstatt
 
 Die 16 Länderskills verbinden die Prüfung von Organrechten, Grundrechten und Wahlen mit regionalen Entscheidungen, Verfassungstext und je einer zweistufigen Testakte. Jedes Handbuch ist als PDF mit Lesezeichen verfügbar.

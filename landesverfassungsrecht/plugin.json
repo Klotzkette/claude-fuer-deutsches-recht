@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "landesverfassungsrecht",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Landesverfassungsrecht aller 16 Länder für Kanzleien, Parlamente und Verwaltung. Landesgrundrechte, Wahlen, Gesetzgebung und Organstreit an der Akte prüfen, Rechtswege abgrenzen und Stellungnahmen entwerfen.",
   "author": {
     "name": "Klotzkette",

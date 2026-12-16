@@ -7,13 +7,13 @@ description: "Für Grundsicherung im Alter und bei Erwerbsminderung — SGB XII:
 
 ## Fachlicher Anker
 
-- **Normen:** § 7, § 7a, §§ 20.
+- **Normen:** §§ 19, 41 bis 46b, 82 und 90 SGB XII.
 - **Entscheidungs-/Quellenanker:** Tragende Rechtsprechung nur mit Gericht, Datum, Aktenzeichen und frei prüfbarer Quelle einsetzen; keine Entscheidung aus Modellwissen erzwingen.
 - **Quellenhygiene:** `references/quellenhygiene.md` und `references/zitierweise.md` beachten.
 
 ## Worum geht es?
 
-SGB XII ist die Sozialhilfe. Die wichtigste Form ist die Grundsicherung im Alter (ab 65 oder Renteneintritt) und bei dauerhafter Erwerbsminderung. Diese Skill zeigt den Streit mit dem Sozialamt.
+Dieser Leitfaden hilft bei einem Bescheid über Grundsicherung im Alter oder bei Erwerbsminderung nach dem Vierten Kapitel SGB XII. Bestimmen Sie die für den Geburtsjahrgang geltende Altersgrenze oder prüfen Sie bei Volljährigen die Erwerbsminderung nach § 41 Abs. 3 SGB XII.
 
 ## In einfacher Sprache
 
@@ -45,33 +45,21 @@ Sie sind alt oder dauerhaft krank und haben wenig Rente. Dann hilft das Sozialam
 
 ### Schritt 1 — Abgrenzung zum Buergergeld
 
-- **SGB II**: Erwerbsfaehige (15 bis 65 Jahre, mind. 3h taeglich arbeitsfaehig).
-- **SGB XII**: Nicht erwerbsfaehige (Alter, dauerhafte volle EM).
-
-Wer Buergergeld bezieht und Renteneintrittsalter erreicht, wechselt automatisch zur Grundsicherung.
+- **SGB II:** Voraussetzungen nach §§ 7, 7a und 8 prüfen. Beachten Sie die mögliche Leistungsberechtigung eines nicht erwerbsfähigen Mitglieds der Bedarfsgemeinschaft nach § 19 Abs. 1.
+- **SGB XII:** Beim Erreichen der Altersgrenze oder bei dauerhafter voller Erwerbsminderung prüfen Sie das Vierte Kapitel. Bei nur vorübergehender voller Erwerbsminderung prüfen Sie die Hilfe zum Lebensunterhalt und die Abgrenzung zum SGB II. Antrag und Leistungsbeginn richten sich bei Grundsicherung nach § 44 SGB XII.
 
 ### Schritt 2 — Anspruch prüfen
 
-- Wohnsitz in Deutschland
-- Nicht arbeitsfaehig oder im Renteneintrittsalter (67 Jahre regulaer)
-- Bedarf liegt vor (Einkommen / Rente reicht nicht)
-- Vermögen unter Schongrenzen (§ 90 SGB XII)
+- Prüfen Sie den gewöhnlichen Aufenthalt im Inland, die Altersgrenze oder die Voraussetzungen des § 41 Abs. 3 und 3a SGB XII und den ungedeckten Bedarf. Ermitteln Sie einzusetzendes Einkommen und Vermögen unter Berücksichtigung der Ausnahmen.
 
 ### Schritt 3 — Schongrenzen prüfen
 
-Schongrenze ist niedriger als bei Buergergeld:
-
-- Pauschal-Freibetrag (Standard 5.000 EUR, kann aktuell angepasst sein — prüfen)
-- Selbstgenutzte Immobilie in angemessener Groesse
-- Hausrat
-- Auto in angemessenem Wert
-
-Beachten: bei SGB XII strenger als bei Buergergeld in Karenzzeit.
+Prüfen Sie einzeln nach § 90 Abs. 2 und 3 SGB XII, welche Vermögenswerte geschützt sind. Der Freibetrag für kleinere Barbeträge und sonstige Geldwerte beträgt 10.000 Euro je von § 1 Satz 1 Nr. 1 der Verordnung zu § 90 Abs. 2 Nr. 9 SGB XII erfasster Person. Hinzu kommen nach Nr. 2 je 500 Euro für eine von einer solchen Person überwiegend unterhaltene Person. Prüfen Sie außerdem selbstgenutztes angemessenes Wohneigentum, Hausrat, Kraftfahrzeug und Härte. [Verordnung zu § 90 Abs. 2 Nr. 9 SGB XII](https://www.gesetze-im-internet.de/bshg_88abs2dv_1988/__1.html)
 
 ### Schritt 4 — Berechnung
 
 ```
-Regelbedarf (Stufe 1 für Alleinstehende) 563 EUR
+Regelbedarf (einschlägige Stufe und Betrag des Leistungsmonats) ... EUR
 + KdU (Miete und Heizung) ... EUR
 + Mehrbedarf bei Schwerbehinderung ... EUR (§ 30 SGB XII)
 + einmalige Bedarfe ... EUR

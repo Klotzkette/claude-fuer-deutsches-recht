@@ -14,7 +14,7 @@ Bei Streit im Parlament benenne die eigene Befugnis der Person, der Fraktion ode
 
 Bei einem Eingriff in persönliche Rechte bestimme Garantie, Berechtigte, Eingriff und Rechtfertigung. Prüfe für das gewählte Land, ob ein Individualverfahren existiert, welcher Hoheitsakt angreifbar ist und welche fachgerichtlichen Schritte noch offenstehen. Halte den Rechtsweg zum Bundesverfassungsgericht nach Art. 94 Abs. 1 Nr. 4a GG gesondert im Blick. Fristen getrennt rechnen.
 
-Bei Wahlen und Volksentscheiden kläre Stufe, Wahlgebiet, Wahlvorschlag, Bekanntmachung, Einwendungsberechtigung und spezielle Rechtsbehelfe. Rekonstruiere den tatsächlichen Fehler aus dem Protokoll und zeige für den konkreten Zuteilungsmechanismus, was er verändern könnte. Unterschriften, Stimmberechtigte und gültige Stimmen getrennt erfassen.
+Bei Wahlen und Volksentscheiden kläre Stufe, Wahlgebiet, Wahlvorschlag, Bekanntmachung, Einwendungsberechtigung und spezielle Rechtsbehelfe. Rekonstruiere den tatsächlichen Fehler aus dem Protokoll und zeige für den konkreten Zuteilungsmechanismus, was er verändern könnte. Nenne für den konkreten Rechtsbehelf die Norm, die zuständige Stelle, Form und Fristbeginn. Fehlt bei der Wahlprüfung die vorgeschriebene Veröffentlichung des Ergebnisses, rechne die Frist erst mit dem nachgewiesenen Bekanntmachungsdatum. Unterschriften, Stimmberechtigte und gültige Stimmen getrennt erfassen.
 
 Bei einem Normangriff bestimme Rang, Verkündung, Regelungszuständigkeit, Beschlussmehrheit, Verfahren und Inhalt. Prüfe, wer eine Kontrolle auslösen kann. Eine Richtervorlage nach Art. 100 Abs. 1 GG setzt insbesondere Entscheidungserheblichkeit und gerichtliche Überzeugung voraus. Eine Partei darf die Vorlage anregen.
 

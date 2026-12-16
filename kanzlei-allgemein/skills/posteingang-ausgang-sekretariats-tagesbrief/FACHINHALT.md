@@ -19,13 +19,13 @@ Postein- und Postausgangsbuch führen. Posteingang erfasst Empfangstag (relevant
 
 ## Triage zu Beginn
 1. Handelt es sich um einen Eingang (Fristbeginn prüfen) oder einen Ausgang (Versandnachweis sichern)?
-2. Welcher Eingangsweg: Post (Vier-Tages-Fiktion), beA (sofortige Zustellung), E-Mail, Fax, persoenlich?
+2. Welcher Eingangsweg ist belegt? Unterscheiden Sie einfache Post, Zustellungsurkunde, Einschreiben, beA mit elektronischem Empfangsbekenntnis und sonstige elektronische Übermittlung.
 3. Gibt es ein fristwahrendes Dokument (Urteil, Klageschrift, Bescheid) mit sofortigem Fristen-Handlungsbedarf?
 4. Muss der Eintrag per Audit-Trail unveraenderbar dokumentiert werden?
 
 ## Zentrale Normen
 - §§ 187-188 BGB i.V.m. § 222 ZPO — Fristbeginn bei Zustellung
-- Art. 7 PostModG — Vier-Tages-Zustellungsfiktion für Postsendungen ab 01.01.2025
+ - PostModG, BGBl. 2024 I Nr. 236, insbesondere Art. 2, 3, 5, 6 und 20 für die seit dem 1. Januar 2025 geänderten Vorschriften.
 - § 173 ZPO — beA-Zustellungszeitpunkt: Eingang im Empfangspostfach
 - § 51 BRAO — Haftung bei fehlerhafter oder fehlender Postbuchdokumentation
 
@@ -57,7 +57,7 @@ Postein- und Postausgangsbuch führen. Posteingang erfasst Empfangstag (relevant
 
 ### Vier-Tages-Fiktionen (PostModG, seit 1.1.2025)
 
-Bei Postzustellungen verschiedener Verfahrensordnungen gilt die Vier-Tages-Fiktion (§ 270 ZPO, § 122 Abs. 2 AO, § 41 Abs. 2 VwVfG, § 37 Abs. 2 SGB X, § 4 Abs. 2 VwZG — jeweils n.F. durch Postrechtsmodernisierungsgesetz, BGBl. 2024 I Nr. 236) für den Fristbeginn. Für Schriftstücke mit Aufgabe zur Post vor dem 1.1.2025 gilt weiterhin die alte Drei-Tages-Fiktion. Bei nachweislich früherem Zugang gilt der tatsächliche Zugang. Dokumentation des Eingangsdatums daher entscheidend.
+Prüfen Sie die auf den Eingangsweg bezogene Norm. Für einfache finanzbehördliche, allgemeine verwaltungsrechtliche und sozialrechtliche Inlandsbriefpost gelten seit dem 1. Januar 2025 unter den jeweiligen Voraussetzungen § 122 Abs. 2 Nr. 1 AO, § 41 Abs. 2 Satz 1 VwVfG beziehungsweise § 37 Abs. 2 Satz 1 SGB X. Bei Nichtzugang oder späterem Zugang greift die jeweilige Fiktion nicht. Ein früherer Zugang verdrängt diese Fiktionen grundsätzlich nicht. Für die postalische Mitteilung nach § 270 Satz 2 ZPO und für Zustellungen nach dem VwZG gelten eigenständige Voraussetzungen. Prüfen Sie insbesondere die Abgrenzung zwischen § 4 VwZG (Post durch Einschreiben) und § 5 VwZG (Zustellung gegen Empfangsbekenntnis beziehungsweise durch die Behörde). Sichern Sie Aufgabe- und Zugangsdaten gesondert und führen Sie eine frühere interne Vorfrist bei Unsicherheit. [PostModG, BGBl. 2024 I Nr. 236](https://www.recht.bund.de/bgbl/1/2024/236/VO.html)
 
 ## Postausgang
 

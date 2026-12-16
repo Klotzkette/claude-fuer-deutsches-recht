@@ -36,7 +36,7 @@ description: "Für Fachanwalt für Verwaltungsrecht — Orientierung: ordnet Nor
 ## Fristen
 
 - **Widerspruchsfrist** § 70 VwGO — ein Monat.
-- **Klagefrist** § 74 VwGO — ein Monat ab Bekanntgabe.
+- **Klagefrist (§ 74 VwGO).** Ein Monat ab Zustellung des Widerspruchsbescheids. Ist nach § 68 VwGO kein Widerspruchsbescheid erforderlich, gilt ein Monat ab Bekanntgabe des Verwaltungsakts.
 - **Berufungsantrag (Zulassung)** § 124a VwGO — ein Monat.
 - **Eilrechtsschutz** § 80 Abs. 5 VwGO und § 123 VwGO — keine Frist; aber Eilbedürfnis erforderlich.
 - **Normenkontrolle** § 47 VwGO — ein Jahr ab Bekanntmachung der Norm.

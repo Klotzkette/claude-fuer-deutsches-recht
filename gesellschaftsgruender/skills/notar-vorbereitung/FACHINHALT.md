@@ -33,7 +33,7 @@ description: "Für Notar-Vorbereitung: ordnet Norm, Beweislast und Gegenargument
 
 - **Paragraf 2 GmbHG** — Beurkundungspflicht: GmbH-Gründung muss notariell beurkundet werden; Musterprotokoll möglich (Paragraf 2 Abs. 1a GmbHG).
 - **Paragraf 17 BeurkG** — Belehrungspflicht des Notars: Notar muss Inhalt vollständig vorlesen und erläutern; Beteiligten Zeit zu Rückfragen geben.
-- **Paragraf 16a-d BeurkG** — Online-Beurkundung nach DiRUG: Videokonferenz-Verfahren; nur Bargründung.
+- [§ 2 Abs. 3 GmbHG](https://www.gesetze-im-internet.de/gmbhg/__2.html) und §§ 16a bis 16e BeurkG. Die Gründung einer GmbH ist auch mit Sacheinlagen per Videokommunikation möglich, soweit keine andere Formvorschrift entgegensteht. Die Übertragung des Einlagegegenstands gesondert prüfen, etwa bei Grundstücken oder Anteilen an einer anderen GmbH. Für die UG bleiben Sacheinlagen ausgeschlossen (§ 5a Abs. 2 Satz 2 GmbHG).
 - **Paragraf 5 Abs. 4 GmbHG** — Sachgründungsbericht: bei Sacheinlage Werthaltigkeit dokumentieren.
 - **Paragraf 9 GmbHG** — Differenzhaftung: Gesellschafter haftet für Wertunterschied wenn Sacheinlage unter angemeldeten Wert fällt.
 - **Paragraf 23 AktG** — AG-Satzung: notarielle Beurkundung; höhere Anforderungen als GmbH.
@@ -69,7 +69,7 @@ description: "Für Notar-Vorbereitung: ordnet Norm, Beweislast und Gegenargument
 
 1. **Triage** — 6 Triage-Fragen beantworten; Gründungstyp festlegen.
 2. **Notar auswählen** — gesellschaftsrechtlich erfahrenen Notar; Termin 1-2 Wochen vorab buchen.
-3. **Online oder Präsenz?** — DiRUG-Online-Gründung prüfen (nur Bargründung, kein AG).
+3. **Beurkundungsform bestimmen.** Online-Verfahren nach § 2 Abs. 3 GmbHG prüfen. Bei GmbH-Sacheinlage die Form der Übertragung gesondert klären.
 4. **Satzungsentwurf** — Notar übersendet Vorabentwurf ca. 1 Woche vorher; sorgfältig prüfen.
 5. **Unterlagen-Checkliste** — alle Dokumente gemäß Template unten zusammenstellen.
 6. **Test bei Online-Gründung** — technischen Test-Termin ca. 30 Min. vor Haupttermin.
