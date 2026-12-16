@@ -1,5 +1,5 @@
 {
-  "archiv_sha256": "38e75488a3f6f15843f0e38c8c68ba0a92448a786a0d4e231497c0f0146de8f2",
+  "archiv_sha256": "efbe8d4693828bc63158033559b79b65850088eaf862aec58c32958d740c625a",
   "dateien": {
     "gerichtsplugins/richter-familiengericht/testakte/08-beschlussentwurf.md": {
       "nachher": "87cb4f011ee61c78e2ff82f6408011cf9f77df8322295a422de8a288e1563123",
@@ -183,6 +183,22 @@
       "archivposition": [
         3201919,
         9213
+      ]
+    },
+    "testakten/schriftform-maklervertrag-muenchen-eheleute-haspelbeck/Aufstellung_Provisionsstreitwert.xlsx": {
+      "nachher": "2db85132340a68bb07b0a459804cd85269c80512225c4e5e1afd300b0feb966e",
+      "vorher": "a8c5af30706ea0a80c82c3eb0cda94692fcbead6901d3e46a1243471658f7bd9",
+      "archivposition": [
+        3211132,
+        10461
+      ]
+    },
+    "testakten/rechtsberatungsstelle-koeln-quartier-kalk-q3-2026-monatsmix-pellbach/xlsx/statistik-quartal-2026.xlsx": {
+      "nachher": "44e04a96c0a2054645d3870aac859a12b348402c0a21999b45d15c50a9404469",
+      "vorher": "ae797aaf35b19fc38394b0187f78fb5541a3a8f703601d607ae38ae1301f6d90",
+      "archivposition": [
+        3221593,
+        7072
       ]
     }
   }

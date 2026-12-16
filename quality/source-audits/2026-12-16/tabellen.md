@@ -4,7 +4,7 @@ Die Nachrechnung läuft auf Arbeitskopien. Von 899 nach Dateiinhalt unterscheidb
 
 195 von 10.001 numerisch vergleichbaren Zellen wichen von ihren bereits in der Datei gespeicherten Werten ab. Alle Abweichungen liegen in zwei Arbeitsmappen mit `SUMIFS`-Prüfschritten. Die gespeicherten Beträge im Pfister-Bankexport stimmen bei Separierung nach Konto und Kalendermonat auf den Cent mit den 584 Buchungen überein. Im Fall Schnittflug ergibt die Nachrechnung aus den Kosten- und Zahlungspositionen einen Morgenstand von 714,00 Euro, eine Veränderung von −78,72 Euro und einen Gesamtstand von 635,28 Euro. Die Arbeitsmappen benötigten aufgrund dieses Befunds keine Berichtigung.
 
-## Acht korrigierte Arbeitsmappen
+## Zehn korrigierte Arbeitsmappen
 
 | Akte | Korrektur und Gegenprobe |
 | --- | --- |
@@ -16,8 +16,10 @@ Die Nachrechnung läuft auf Arbeitskopien. Von 899 nach Dateiinhalt unterscheidb
 | [Ertragswert KüchenKönig](../../../testakten/gesellschafterstreit-squeeze-out-kuechenkoenig-paderborn/xlsx/ertragswert_bewertung_idw_s1.xlsx) | Zwei als Formeln interpretierte Erläuterungen sind als Text erfasst. |
 | [CMR-Haftungsgrenze](../../../testakten/cmr-transportschaden-pharma-kuehlkette-spedition-schwarmstedt/xlsx/cmr_haftungsberechnung_szr.xlsx) | Eine Formelattrappe ist eine Erläuterung zur Rechnung. Der angesetzte Kurs führt mit den Belegwerten zu 3.602,39 Euro. Der rechtlich relevante Umrechnungstag bleibt ein Prüfpunkt. |
 | [SAP-Statusauszug Meier](../../../projekte/rechtsabteilung-forderungsmanagement-immobilienunternehmen/downloads/testakte-mietrueckstand-meier-wilhelmstrasse.zip) | Vier als Formeln interpretierte Trennzeilen sind Text. Der Exportgenerator reproduziert die Berichtigung aus dem unveränderten Quellarchiv. |
+| [Provisionsstreit Haspelbeck](../../../testakten/schriftform-maklervertrag-muenchen-eheleute-haspelbeck/Aufstellung_Provisionsstreitwert.xlsx) | Zwei Zirkelbezüge sind aufgelöst. Die Rechnung ergibt 8.737,34 Euro, während die Zahlung und der Klageantrag 8.810,76 Euro betragen. Der Unterschied von 73,42 Euro bleibt sichtbar. Gebühren beruhen auf einer ausgewiesenen 1,0-Gebühr der bis Mai 2025 geltenden Fassung als Annahme. Der Zinsansatz wird nach Halbjahreszeiträumen gerechnet. |
+| [Quartiersberatung Kalk](../../../testakten/rechtsberatungsstelle-koeln-quartier-kalk-q3-2026-monatsmix-pellbach/xlsx/statistik-quartal-2026.xlsx) | Die Quartalssumme zählt nur die drei Monatswerte. Daraus ergeben sich im Szenario einschließlich des September-Plans 151 Erstberatungen. |
 
-Die Tabellen wurden nach der Reparatur erneut geöffnet. 112 Formeln wurden mit der zweiten Rechenengine neu ausgewertet und ihre Ergebnisse für lesende Werkzeuge in die Arbeitsmappen geschrieben. Der Versionsnachweis enthält die exakten Ausgangsbytes der acht geänderten Dateien einschließlich des ZIP-Pakets.
+Die Tabellen wurden nach der Reparatur erneut geöffnet. 208 Formeln wurden mit der zweiten Rechenengine neu ausgewertet und ihre Ergebnisse für lesende Werkzeuge in die Arbeitsmappen geschrieben. Der Versionsnachweis enthält die exakten Ausgangsbytes der zehn geänderten Dateien einschließlich des ZIP-Pakets. Für die Zinsrechnung sind Zustellung, Verzug und Anspruch im Einzelfall zu prüfen. [Basiszinssätze der Deutschen Bundesbank](https://www.bundesbank.de/de/bundesbank/organisation/agb-und-regelungen/basiszinssatz-607820) · [§ 13 RVG, Fassung vor dem 1. Juni 2025](https://www.buzer.de/gesetz/6775/al211822-0.htm)
 
 Für die Methodenabgrenzung im Eppendorfer Fall wurden die Normtexte zu Vergleichswert und Ertragswert gegengeprüft. [BR-Drs. 407/21, §§ 24 bis 29 und Begründung zu § 28](https://dserver.bundestag.de/brd/2021/0407-21.pdf) · [§ 28 ImmoWertV](https://www.gesetze-im-internet.de/immowertv_2022/__28.html)
 

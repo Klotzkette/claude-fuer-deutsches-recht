@@ -30,6 +30,10 @@ class WorkbookRevisionTests(unittest.TestCase):
              "CMR-Haftungsberechnung", {"C25": 348 * 8.33 * 1.2427}),
             ("gesellschafterstreit-squeeze-out-kuechenkoenig-paderborn/xlsx/ertragswert_bewertung_idw_s1.xlsx",
              "Ertragswert IDW S1", {"I23": 9208.629335133828}),
+            ("schriftform-maklervertrag-muenchen-eheleute-haspelbeck/Aufstellung_Provisionsstreitwert.xlsx",
+             "Streitwert-Aufstellung", {"G10": 8737.34, "G13": 73.42, "G14": 8810.76, "F39": 2957.4}),
+            ("rechtsberatungsstelle-koeln-quartier-kalk-q3-2026-monatsmix-pellbach/xlsx/statistik-quartal-2026.xlsx",
+             "Monatstrend Q3", {"E5": 151}),
         )
         for path, sheet, expected in examples:
             with self.subTest(path=path):
