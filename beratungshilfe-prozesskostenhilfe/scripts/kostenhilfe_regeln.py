@@ -9,6 +9,27 @@ STICHTAG = date(2025, 12, 31)
 HOECHSTRATEN = 48
 
 
+def nettozufluss(*, erloes: Decimal | None, gebuehren: Decimal | None,
+                 mehrsteuer: Decimal | None) -> Decimal | None:
+    """Frei verfügbare Menge, vor Schonvermögen und Härte. Steuer extern ermitteln."""
+    for wert in (erloes, gebuehren, mehrsteuer):
+        if wert is not None and (not wert.is_finite() or wert < 0):
+            raise ValueError("Nur endliche, nicht negative Beträge")
+    if erloes is None or gebuehren is None or mehrsteuer is None:
+        return None
+    return max(Decimal(0), erloes - gebuehren - mehrsteuer)
+
+
+def kostengrenze(kosten: Decimal, rate: int, vermoegensbeitrag: Decimal | None):
+    """§ 115 Abs. 4 ZPO. Mindestbeitrag und Ausschluss durch diese Grenze allein."""
+    if kosten < 0 or rate < 0 or (vermoegensbeitrag is not None and vermoegensbeitrag < 0):
+        raise ValueError("Kosten, Rate und Beitrag dürfen nicht negativ sein")
+    minimum = max(Decimal(0), kosten - 4 * rate)
+    if vermoegensbeitrag is None:
+        return minimum, True if minimum == 0 else None
+    return minimum, kosten <= 4 * rate + vermoegensbeitrag
+
+
 class Ablehnungsgrund(Enum):
     PERSOENLICH = "persönlich"
     WIRTSCHAFTLICH = "wirtschaftlich"

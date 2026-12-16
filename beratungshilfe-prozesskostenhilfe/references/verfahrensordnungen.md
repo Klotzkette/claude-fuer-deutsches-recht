@@ -18,12 +18,17 @@ Ablehnung von Rechtspfleger oder Richter: Gegen die Zurückweisung des Gesuchs i
 | Gerichtsbarkeit | Verweisung | Rechtsbehelf | Frist | Ausschluss |
 | --- | --- | --- | --- | --- |
 | Zivilgericht | §§ 114 ff. ZPO | sofortige Beschwerde (§ 127 Abs. 2 ZPO) | ein Monat | Streitwert bis zum Betrag des § 511 Abs. 2 Nr. 1 ZPO, außer bei Verneinung nur der persönlichen oder wirtschaftlichen Voraussetzungen; Entscheidungen im höheren Rechtszug |
-| Familiengericht, freiwillige Gerichtsbarkeit | §§ 76 ff. FamFG | sofortige Beschwerde (§ 76 Abs. 2 FamFG) | ein Monat | wie Zivilgericht |
+| Ehe- und Familienstreitsachen | § 113 Abs. 1 FamFG | sofortige Beschwerde (§ 127 ZPO entsprechend) | ein Monat | wie Zivilgericht |
+| Übrige Familiensachen, freiwillige Gerichtsbarkeit | §§ 76 ff. FamFG | sofortige Beschwerde (§ 76 Abs. 2 FamFG) | ein Monat | wie Zivilgericht |
 | Verwaltungsgericht | § 166 Abs. 1 Satz 1 VwGO | Beschwerde (§ 146 Abs. 1 VwGO) | zwei Wochen (§ 147 Abs. 1 Satz 1 VwGO) | § 146 Abs. 2 VwGO; Oberverwaltungsgericht unanfechtbar (§ 152 Abs. 1 VwGO) |
 | Sozialgericht | § 73a Abs. 1 Satz 1 SGG | Beschwerde (§ 172 Abs. 1 SGG) | ein Monat (§ 173 Satz 1 SGG) | § 172 Abs. 3 Nr. 2 SGG |
 | Arbeitsgericht | § 11a Abs. 1 ArbGG | sofortige Beschwerde (§ 78 Satz 1 ArbGG, § 127 Abs. 2 ZPO) | ein Monat | wie Zivilgericht; maßgebliche Wertgrenze an der Rechtsprechung des Landesarbeitsgerichts prüfen |
 | Finanzgericht | § 142 Abs. 1 FGO | keine Beschwerde (§ 128 Abs. 2 FGO) | – | – |
 | Bundesverfassungsgericht | §§ 114 ff. ZPO entsprechend | keine | – | – |
+
+**Nach dem Beschluss im höheren Rechtszug.** Trenne die Ablehnung der Hilfe vom Rechtsmittel in der Hauptsache. Im zivilprozessualen PKH-Verfahren bindet eine wirksame Zulassung der Rechtsbeschwerde den BGH ([§ 574 Abs. 3 Satz 2 ZPO](https://www.gesetze-im-internet.de/zpo/__574.html)). Wegen des BGH-Anwaltszwangs kommt dafür ein eigener PKH-Antrag in Betracht. Für Einlegung und Begründung läuft ab Zustellung jeweils ein Monat (§ 575 Abs. 1 und 2 ZPO). Nur die Einlegungsfrist ist eine Notfrist. Die Zulassung ersetzt weder die sonstige Zulässigkeit noch die eigenständige Prüfung der Erfolgsaussicht des eigenen Rechtsmittels. Eine entscheidungserhebliche schwierige, ungeklärte Rechtsfrage bleibt dem Rechtsmittelverfahren vorbehalten. [BGH, Beschluss vom 03.07.2019 – II ZA 12/19, Rn. 6, 17–20](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2019/II_ZA__12-19.pdf?__blob=publicationFile&v=1)
+
+Bei einer zugelassenen Rechtsbeschwerde **in der familienrechtlichen Hauptsache** prüfe den Verfahrensweg nach §§ 70 ff. FamFG. Die Monatsfristen für Einlegung und Begründung beginnen hier mit der schriftlichen Bekanntgabe (§ 71 Abs. 1 und 2 FamFG). Auch dort bleibt trotz bindender Zulassung eine Versagung der VKH wegen fehlender Erfolgsaussicht möglich, wenn keine entscheidungserhebliche Frage höchstrichterlicher Klärung bedarf. [BGH, Beschluss vom 15.08.2018 – XII ZB 32/18, Rn. 1–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2018/XII_ZB__32-18.pdf?__blob=publicationFile&v=1)
 
 Entscheidungen des Urkundsbeamten über die persönlichen und wirtschaftlichen Verhältnisse: Antrag auf Entscheidung des Gerichts binnen zwei Wochen (§ 166 Abs. 6 VwGO) oder Anrufung des Gerichts binnen eines Monats (§ 73a Abs. 8 SGG).
 

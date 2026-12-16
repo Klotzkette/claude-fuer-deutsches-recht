@@ -2,10 +2,15 @@
 """Prüft Referenzkonsistenz und die deterministischen Kostenhilfe-Gegenproben."""
 from datetime import date, timedelta
 from decimal import Decimal
+import hashlib
 import json
 from pathlib import Path
+import re
 import runpy
+import shutil
+from tempfile import TemporaryDirectory
 import unittest
+import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = runpy.run_path(str(ROOT / "scripts/build-kostenhilfe-release.py"))
@@ -14,6 +19,142 @@ FIXTURES = ROOT / "quality/source-audits/kostenhilfe/eingaben.json"
 
 
 class KostenhilfeTests(unittest.TestCase):
+    def test_release_contains_complete_navigable_references(self):
+        plugin, name = BUILD["PLUGIN"], BUILD["NAME"]
+        refs = sorted((plugin / "references").glob("*.md"))
+        with TemporaryDirectory() as tmp:
+            dest = Path(tmp) / "dist"
+            BUILD["build"](dest)
+            path = dest / f"{name}-referenzen.md"
+            text = path.read_text(encoding="utf-8")
+            self.assertIn(f"{name} {BUILD['version']()}", text)
+            self.assertIn(f"{hashlib.sha256(path.read_bytes()).hexdigest()}  {path.name}",
+                          (dest / "checksums-sha256.txt").read_text())
+            ids = re.findall(r'<a id="([^"]+)"></a>', text)
+            self.assertEqual(len(ids), len(set(ids)))
+            local = [url for url in re.findall(r"\]\(([^)]+)\)", text)
+                     if not url.startswith(("https://", "http://", "mailto:"))]
+            self.assertTrue(local)
+            self.assertFalse(set(local) - {"#" + anchor for anchor in ids})
+            sections = text.split("\nQuelle im Plugin · `references/")[1:]
+            self.assertEqual([s.split("`")[0] for s in sections], [p.name for p in refs])
+            with zipfile.ZipFile(dest / f"{name}.zip") as package:
+                for source, section in zip(refs, sections):
+                    with self.subTest(file=source.name):
+                        raw = source.read_text(encoding="utf-8")
+                        self.assertEqual(package.read(f"references/{source.name}"), source.read_bytes())
+                        # Alle Textzeilen außer umgeschriebenen Querverweisen unverändert.
+                        lines = section.splitlines()[2:]
+                        for i, line in enumerate(raw.rstrip().splitlines()):
+                            if line.startswith('<a id="') or re.search(r"\]\((?!https?://)", line):
+                                continue
+                            self.assertEqual(lines[i], line)
+                        for url in re.findall(r"\]\((https?://[^)]+)\)", raw):
+                            self.assertIn(url, section)
+                        for anchor in re.findall(r'<a id="([^"]+)">', raw):
+                            self.assertIn(f"ref-{source.stem}--{anchor}", ids)
+            self.assertIn("Vollprüfung, Skill `beduerftigkeit-berechnen`", text)
+            self.assertIn(path.name, (plugin / "README.md").read_text())
+
+    def test_reference_regeneration_and_broken_fragment(self):
+        render = BUILD["reference_bundle"]
+        with TemporaryDirectory() as tmp:
+            copy = Path(tmp) / BUILD["NAME"]
+            for part in ("references", "skills"):
+                shutil.copytree(BUILD["PLUGIN"] / part, copy / part)
+            before = render(copy, "test")
+            self.assertEqual(before, render(copy, "test"))
+            added = copy / "references/probe.md"
+            added.write_text("# Probe\n\n[Quelle](quellen.md#insolvenz)\n")
+            after = render(copy, "test")
+            self.assertNotEqual(before, after)
+            self.assertIn("[Quelle](#ref-quellen--insolvenz)", after)
+            added.write_text("# Probe\n\n[Quelle](quellen.md#unbekannt)\n")
+            with self.assertRaisesRegex(ValueError, "unbekanntes Verweisziel"):
+                render(copy, "test")
+
+    def test_declared_policy_without_hardship_statement(self):
+        plugin = BUILD["PLUGIN"]
+        decision = (plugin / "skills/bewilligungsentscheidung-entwerfen/SKILL.md").read_text()
+        self.assertIn("Gelegenheit, Umstände einer Härte", decision)
+        self.assertIn("schon im Formular ausgewiesene Position bleibt offengelegt", decision)
+        form = (plugin / "references/formular-ausfuellhilfe.md").read_text()
+        for condition in ("objektiv unrichtigen Angaben", "Absicht oder grobe Nachlässigkeit",
+                          "soll das Gericht", "§ 120a Abs. 1 Satz 3"):
+            self.assertIn(condition, form)
+        self.assertNotIn("führen zur Aufhebung", form)
+
+    def test_crypto_classification_and_realizable_proceeds(self):
+        rule = (BUILD["PLUGIN"] / "references/vermoegen-und-haerte.md").read_text()
+        crypto = rule.split('id="kryptowerte"')[1].split("## 2.")[0]
+        for term in ("Betriebsvermögen", "§ 20 EStG", "mehr als ein Jahr", "nicht steuerbar",
+                     "keine Abgeltungsteuer", "Tausch", "Sperre", "STRE202310057"):
+            self.assertIn(term, crypto)
+        self.assertNotIn("STRE202310089", crypto)
+        # 1.500 EUR Anschaffungskosten sind kein zweiter Abzug beim Verkauf.
+        for tax, expected in ((Decimal(0), Decimal(2970)), (Decimal(130), Decimal(2840)), (None, None)):
+            self.assertEqual(REGELN["nettozufluss"](erloes=Decimal(3000), gebuehren=Decimal(30),
+                                                   mehrsteuer=tax), expected)
+        self.assertIsNone(REGELN["nettozufluss"](erloes=None, gebuehren=Decimal(30), mehrsteuer=Decimal(0)))
+
+    def test_granted_leave_is_not_legal_aid(self):
+        plugin = BUILD["PLUGIN"]
+        text = (plugin / "skills/pkh-ablehnung-angreifen/SKILL.md").read_text()
+        block = text.split("**Rechtsbeschwerde zum BGH")[1].split("\n2. ")[0]
+        for term in ("Die Zulassung bindet", "Sonstige Zulässigkeit", "Erfolgsaussicht des eigenen",
+                     "Übrige PKH-Voraussetzungen", "BGH-Anwaltszwang", "nicht vorab",
+                     "II ZA 12/19", "§ 119 Abs. 1 Satz 2", "garantiert keine PKH"):
+            self.assertIn(term, block)
+        for path in (plugin / f"{plugin.name}-werkstatt.md", plugin / f"{plugin.name}-kompakt.md",
+                     ROOT / f"testakten/megaprompts/{plugin.name}.md"):
+            self.assertIn("II ZA 12/19", path.read_text())
+
+    def test_notice_alternative_calculation(self):
+        check = REGELN["kostengrenze"]
+        for v, expected in (("800", True), ("750", True), ("749.99", False), ("740", False), (None, None)):
+            contribution = None if v is None else Decimal(v)
+            self.assertEqual(check(Decimal(950), 50, contribution), (Decimal(750), expected))
+        self.assertEqual(check(Decimal(200), 50, None), (Decimal(0), True))
+        skill = (BUILD["PLUGIN"] / "skills/prozesskostenhilfe-beantragen/SKILL.md").read_text()
+        for term in ("feststehend, streitig oder hypothetisch", "Folgefrage", "Beweisgrenze",
+                     "Kein Tatsachenzugeständnis", "Selbst wenn", "K − 4 × R"):
+            self.assertIn(term, skill)
+
+    def test_applicant_guidance_and_pension_scenarios(self):
+        plugin = BUILD["PLUGIN"]
+        for path in [plugin / f"{plugin.name}-{s}.md" for s in ("werkstatt", "schnellstart", "kompakt")] + [
+                plugin / "skills/beduerftigkeit-berechnen/SKILL.md"]:
+            text = path.read_text().lower()
+            for term in ("verschenken", "verschieben", "verschleiern", "verbrauch", "tilgung"):
+                self.assertIn(term, text, path)
+        text = (plugin / "references/vermoegen-und-haerte.md").read_text()
+        estimate = text.split('id="vorsorgevergleich"')[1].split('id="gesundheitsangaben')[0]
+        for term in ("Durchschnittsentgelt", "Zugangsfaktor", "Rentenartfaktor", "Rentenwert",
+                     "Nettoeinkünfte", "keine Rentenauskunft", "Weder ein rechnerischer Fehlbetrag",
+                     "ergeben einen Freibetrag",
+                     "§ 851c Abs. 2 ZPO", "Härtevermutung"):
+            self.assertIn(term, estimate)
+        # Gegenprobe im Referenztext, keine fest hinterlegten amtlichen Rentenwerte.
+        example = estimate.split("**Gegenprobe.**")[1].split("\n")[0]
+        base, share, full, reduced, delta = [
+            Decimal(n.replace(",", ".")) for n in re.findall(r"\d+(?:,\d+)?", example)
+        ]
+        self.assertEqual(full, base + 4 * share / 100)
+        self.assertEqual(reduced, base + 2 * share / 100)
+        self.assertEqual(delta, full - reduced)
+
+    def test_first_pass_and_deadline_scope(self):
+        plugin = BUILD["PLUGIN"]
+        for kind in ("schnellstart", "kompakt"):
+            text = (plugin / f"{plugin.name}-{kind}.md").read_text()
+            self.assertIn("ohne Netz", text)
+            self.assertIn("Ausland", text)
+            self.assertIn("ein Monat", text)
+            self.assertIn("Freigabe", text)
+        limits = json.loads((ROOT / "scripts/prompt-limits.json").read_text())
+        mini = plugin / f"{plugin.name}-schnellstart.md"
+        self.assertLessEqual(len(mini.read_bytes()), limits["mini_max_bytes"])
+
     def test_reference_consistency(self):
         BUILD["check_reference"]()
         plugin = BUILD["PLUGIN"]
