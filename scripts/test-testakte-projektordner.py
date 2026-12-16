@@ -13,7 +13,7 @@ import zipfile
 from docx import Document
 from openpyxl import Workbook
 from reportlab.pdfgen.canvas import Canvas
-from testakte_file_filter import include_in_working_dump
+from testakte_file_filter import include_in_working_dump, is_export_meta_file
 from testakte_zip_common import safe_archive_name, structured_archive_pairs, working_dump_archive_pairs
 from testakte_disclaimer import NOTICE_BYTES
 
@@ -87,6 +87,24 @@ class ProjectDirectories(unittest.TestCase):
             with zipfile.ZipFile(pdf) as archive:
                 self.assertEqual(set(archive.namelist()), {'README.txt', *(str(Path(p).with_suffix('.pdf')) for p in sources)})
             self.assertEqual(len(P.zip_entries(pdf, expected_suffix='.pdf', allow_directories=True)), 3)
+
+    def test_kursstart_is_course_navigation_only_at_its_registered_path(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            case = root / "scheidungsdrama"
+            other = root / "andere-akte"
+            for folder, name, expected in (
+                (case, "Grundakte/Kursstart.md", True),
+                (case, "Grundakte/Vertrag.md", False),
+                (case, "Nachlieferung/Kursstart.md", False),
+                (other, "Grundakte/Kursstart.md", False),
+            ):
+                with self.subTest(folder=folder.name, path=name):
+                    path = folder / name
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    path.write_text("Vergleichen Sie beide Vertragsfassungen.", encoding="utf-8")
+                    self.assertEqual(is_export_meta_file(path, folder), expected)
+                    self.assertFalse(include_in_working_dump(path, folder))
 
     def test_scheidungsdrama_keeps_later_documents_in_all_formats(self):
         from testakte_gestufte_lesefassung import merge_release_pdf

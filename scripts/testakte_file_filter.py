@@ -16,7 +16,7 @@ from pathlib import Path
 import re
 import zipfile
 
-from familienkurs_akten import FAMILIENAKTEN, KURSORDNER
+from familienkurs_akten import FAMILIENAKTEN, KURSORDNER, KURSSTART
 from release_routing import SCHEIDUNGSDRAMA
 
 TEXT_EXTS = {".md", ".txt", ".csv", ".eml"}
@@ -267,6 +267,9 @@ def is_allowed_markdown_aktenstueck(path: Path, testakte_dir: Path) -> bool:
 def is_export_meta_file(path: Path, testakte_dir: Path) -> bool:
     """True, wenn die Datei nicht in PDF/ZIP-Arbeitsmaterial gehoert."""
     relative = path.relative_to(testakte_dir)
+    # Auch bei integrierten Kursbelegen gehört die Anleitung nur in die Kursmappe.
+    if testakte_dir.name in FAMILIENAKTEN and relative == KURSSTART:
+        return True
     # Die separat bezogenen Kursausgaben haben eigene ZIPs. Ihre beiden Stufen
     # gehören nicht zum historischen Bestand der jeweiligen PDF-/ZIP-Fassung.
     if (testakte_dir.name in FAMILIENAKTEN and testakte_dir.name != SCHEIDUNGSDRAMA
