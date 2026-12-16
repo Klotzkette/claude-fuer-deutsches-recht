@@ -2,7 +2,7 @@
   "archiv_sha256": "c035971309a1fb6ea897ae1b5e1c9c7daaaa8e8c796d82b5c617a659aacdb03f",
   "dateien": {
     "gerichtsplugins/richter-familiengericht/testakte/08-beschlussentwurf.md": {
-      "nachher": "ab7da49a4b1ae13f6140e95442bed58b486ab868b386a31801da2d85be91608e",
+      "nachher": "87cb4f011ee61c78e2ff82f6408011cf9f77df8322295a422de8a288e1563123",
       "vorher": "9d555a0a17043543f35dcacbb00fa66df1084d4e20bb766b985fb1cec22791b8",
       "archivposition": [
         0,
@@ -10,7 +10,7 @@
       ]
     },
     "gerichtsplugins/richter-familiengericht/testakte/gesamt-pdf/testakte_gesamt.pdf": {
-      "nachher": "21733c63a72a9df56e9cee56eed127e06273b114cf3f744e4cf6a56c63dec4cb",
+      "nachher": "727a0b73f68862f7ef0f9673d207a38b8b8066f773d4d56f9ebba8beea149f1d",
       "vorher": "c031dcc16e65e40d3bef11ea0a7ec798ff7bacc02385c9f0b52ed2599c41b3a5",
       "archivposition": [
         5544,
@@ -18,7 +18,7 @@
       ]
     },
     "gerichtsplugins/richter-familiengericht/testakte/loesungspfad.md": {
-      "nachher": "2f7d299de72795269b61b1076d7ab7530b8b5ab15132609faed3bb14695265e8",
+      "nachher": "89bd84bffd5a8490f15cf029b1bd9c8b8496474b68f5c5cddf622f13da18a98d",
       "vorher": "9f298b36afeff93ea9aeb6219850e5a7673a37db478ea5bb1bf26799e971395a",
       "archivposition": [
         30009,

@@ -405,15 +405,15 @@ FACHKORREKTUR_HASHES = {
     "oeffentliche-fristen": "772cd9fe508ba8efb34ba959c975131fd8098b449decfd56d62b7e9623adc934",
     "sozialrecht-grundsicherung": "d09548fea605ce3bd59d04042a5339ce22922a6b45e454680ad5a711467dde0f",
     "wirtschaftsrecht-rechtsstand": "4f56eca4e0b360786ae3195eeda6d616e4bd55c2d0e1a8b881e340a86f51658b",
-    "vergaberecht": "a290873f9f5c8e17c49cc8865cc8bad647f2bdffcd629e9a8cdcd9c92db47148",
-    "bekanntgabe-einladung": "5a03f103a0bd928b5c15211497c735c7db6c7399dd8c27e502fd367962663e5e",
+    "vergaberecht": "3d2513bb4872b42b3f366330e3e69a2c4c90ddbd6d8be5690bb407803b478e69",
+    "bekanntgabe-einladung": "e32b4e58bc3aff741996d4a68a7f0b9f3475b6f6eb374b57b5fda3c2deeebfdb",
     "zivilprozess-schwellen": "7b196802211702827a93ac7f403346e72927c9dd1f6111c089ee6fa1a7f2c167",
     "steuerrecht": "80d9f568a8236b16cd332c1c3cf3ae0b6fb13576914cfa222603ad135eba79c4",
     "kostenhilfe": "828a1acadc10db143e884876da2aed70c5d06a42c43a4afca23546b27197c389",
     "schufa": "1f0810eebe0f78a19e2d15f038c93e43eb3f2def09c69791b7eb885edca03dd1",
     "sozialrecht-erstattung": "b87b3e34cfd940cd967a88f2edd3df9569f85f8d09f89c68b6a52e657f6fb7f8",
     "aufbewahrung-und-gruender": "01478a5d5aecac24b999de7ab80a14baac5371910d1c26c8320c54510e4ba973",
-    "gesellschaft-und-gruendung": "246c7a6cfd17fb8470277198ee57668010931110de667d681e146e3b60a9a3d9",
+    "gesellschaft-und-gruendung": "68e1e23066597ccca907d398ed1457a95de3652968f8a44186e2519944e8d1d9",
     "migrationsrecht": "61cecdf004720d51106a5b10483a4fc6690cd7cbb9283237438ea75bbc59f21f",
 }
 

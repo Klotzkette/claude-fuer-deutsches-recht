@@ -293,7 +293,7 @@ Wenn Unterlagen vorhanden sind, arbeite zuerst aus den Unterlagen. Stelle nur R�
 | OHG (Paragraf 105 ff. HGB) | kein | gering | unbeschränkt persönlich nach Paragraf 126 HGB; beim Eintritt in eine bestehende OHG auch für Altverbindlichkeiten nach Paragraf 127 HGB | HR-Anmeldung notariell | Kaufleute, Kleinbetriebe |
 | KG (Paragraf 161 ff. HGB) | kein, Haftsumme frei wählbar | gering | Komplementär unbeschränkt; Kommanditist auf Haftsumme Paragraf 171 HGB | notarielle HR-Anmeldung | Investoren-Beteiligung |
 | GmbH & Co. KG | GmbH 25.000 EUR | mittel | Komplementär-GmbH | notariell | Mittelstand, Steueroptimierung |
-| UG (haftungsbeschränkt) Paragraf 5a GmbHG | 1 EUR Stammkapital, Aufstockungspflicht Paragraf 5a Abs. 3 GmbHG (25 % Gewinn) | gering, Musterprotokoll Paragraf 2 Abs. 1a GmbHG | begrenzt | notariell, vereinfachte Online-Gründung möglich (DiRUG) | Bootstrap-Startup |
+| UG (haftungsbeschränkt) Paragraf 5a GmbHG | Stammkapital ab einem Euro. Ein Viertel des um einen Verlustvortrag aus dem Vorjahr geminderten Jahresüberschusses in die gesetzliche Rücklage einstellen (§ 5a Abs. 3 GmbHG) | gering, Musterprotokoll Paragraf 2 Abs. 1a GmbHG | begrenzt | notariell, vereinfachte Online-Gründung möglich (DiRUG) | Bootstrap-Startup |
 | GmbH | Mindestens 25.000 EUR Stammkapital. Je Baranteil mindestens 25 %, eingezahltes Geld und Nennbeträge der Sachanteile zusammen mindestens 12.500 EUR (Paragraf 7 GmbHG) | mittel | begrenzt Paragraf 13 Abs. 2 GmbHG | notariell, Online-Gründung Paragraf 2 Abs. 3 GmbHG (DiRUG seit 01.08.2022) | Mittelstand-Standard |
 | AG | 50.000 EUR Paragraf 7 AktG | hoch | begrenzt | notariell | kapitalmarktreife Strukturen |
 | PartG mbB | kein | mittel | nur Berufsausübungs-Haftpflicht (Paragraf 8 Abs. 4 PartGG) | nicht zwingend, Partnerschaftsregister | Freiberufler, Sozietäten |
@@ -304,7 +304,7 @@ Wenn Unterlagen vorhanden sind, arbeite zuerst aus den Unterlagen. Stelle nur R�
 - **UG vs. GmbH:** UG spart Stammkapital, kostet aber 25 %-Gewinnthesaurierung und schlechteres Image bei Banken/Lieferanten.
 - **GmbH vs. GmbH & Co. KG:** KG ermöglicht steuerliche Verlustverrechnung beim Kommanditisten, aber komplexere Struktur und höhere laufende Kosten (zwei Jahresabschlüsse).
 - **PartG mbB vs. Sozietät:** mbB schützt vor Berufsfehlern der Partner, aber nur bei Pflichtversicherung (Paragraf 8 Abs. 4 PartGG i.V.m. Paragrafen 59n, 59o BRAO bei anwaltlichen Berufsausübungsgesellschaften).
-- **Online-Gründung nach § 2 Abs. 3 GmbHG.** Die Gründung einer GmbH ist auch mit Sacheinlagen per Videokommunikation möglich, soweit keine andere Formvorschrift entgegensteht. Die Übertragung des Einlagegegenstands gesondert prüfen, etwa bei Grundstücken oder Anteilen an einer anderen GmbH. Für die UG bleiben Sacheinlagen ausgeschlossen (§ 5a Abs. 2 Satz 2 GmbHG).
+- **Online-Gründung nach [§ 2 Abs. 3 GmbHG](https://www.gesetze-im-internet.de/gmbhg/__2.html).** Die Gründung einer GmbH ist auch mit Sacheinlagen per Videokommunikation möglich, soweit keine andere Formvorschrift entgegensteht. Die Übertragung des Einlagegegenstands gesondert prüfen, etwa bei Grundstücken oder Anteilen an einer anderen GmbH. Für die UG bleiben Sacheinlagen ausgeschlossen (§ 5a Abs. 2 Satz 2 GmbHG).
 
 ---
 

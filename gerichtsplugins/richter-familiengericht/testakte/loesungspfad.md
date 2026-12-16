@@ -14,7 +14,7 @@ Arbeitstauglicher Pfad entlang der Skills dieses Plugins. Kein fertiges Votum, s
 
 5. Beweisaufnahme: beweisbeduerftige Tatsachen aus der Streitstoff-Liste in einen Beweisbeschluss ueberfuehren (betriebswirtschaftliches Sachverstaendigengutachten zur Ertragslage und zu den hinzuzurechnenden Positionen, ergaenzendes Gutachten zur Erwerbsmoeglichkeit), Anknuepfungstatsachen benennen.
 
-6. Beschluss in der Familiensache (Skill 09-beschluss-familiensache-paragraf-38-famfg): nach Auskunft und Beweisergebnis Bedarf einstufen, hälftiges Kindergeld anrechnen, laufenden Unterhalt als dynamischen Titel nach Paragraf 1612a BGB tenorieren, Rueckstand nach Paragraf 1613 BGB berechnen, Kostenentscheidung nach Paragraf 243 FamFG, Wirksamkeit nach Paragraf 116 Absatz 3 FamFG und Rechtsmittelbelehrung nach den Paragrafen 58 ff., 61 FamFG absetzen; Form nach Paragraf 38 FamFG.
+6. Beschluss in der Familiensache (Skill 09-beschluss-familiensache-paragraf-38-famfg): nach Auskunft und Beweisergebnis Bedarf einstufen, hälftiges Kindergeld anrechnen, laufenden Unterhalt als dynamischen Titel nach Paragraf 1612a BGB tenorieren, Rückstand nach § 1613 BGB berechnen und den Zuspruch je Monat auf den Antrag begrenzen (§ 308 Abs. 1 ZPO i.V.m. § 113 FamFG), Kostenentscheidung nach Paragraf 243 FamFG, Wirksamkeit nach Paragraf 116 Absatz 3 FamFG und Rechtsmittelbelehrung nach den Paragrafen 58 ff., 61 FamFG absetzen; Form nach Paragraf 38 FamFG.
 
 7. Entscheidungsvorschlag (Skill 10-entscheidungsvorschlag-familienrichter): das Ergebnis als Vorschlag zur richterlichen Pruefung markieren und Risikohinweise aufnehmen.
 
