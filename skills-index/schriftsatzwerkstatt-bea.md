@@ -1,6 +1,6 @@
 # schriftsatzwerkstatt-bea
 
-**Hauptskill** · [beA-Werkstatt vom Dateiordner zur geprüften Mappe führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=schriftsatzwerkstatt-bea/skills/01-bea-ordner-annahme/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/heizkosten/README.md)
+**Hauptskill** · [beA-Werkstatt vom Dateiordner zur geprüften Mappe führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=schriftsatzwerkstatt-bea/skills/01-bea-ordner-annahme/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/docs/fallwerkstatt/heizkosten/README.md)
 
 **9 Skills** · Stand `v445.36.9`
 

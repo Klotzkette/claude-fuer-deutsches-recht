@@ -1,7 +1,7 @@
 # Jugendmedienschutz und Medienangebote
 
 <!-- BEGIN skill-einstieg -->
-**Hauptskill** · [Medienangebot bis zum begründeten Betriebsschritt prüfen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=jugendmedienschutz-und-medienangebote/skills/medienangebot-pruefen/SKILL.md) · [Einzelaufgabe wählen](../skills-index/jugendmedienschutz-und-medienangebote.md#skills-in-diesem-plugin) · [Testakten](testakte/README.md)
+**Hauptskill** · [Medienangebot bis zum begründeten Betriebsschritt prüfen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=jugendmedienschutz-und-medienangebote/skills/medienangebot-pruefen/SKILL.md) · [Einzelaufgabe wählen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/skills-index/jugendmedienschutz-und-medienangebote.md#skills-in-diesem-plugin) · [Testakten](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/jugendmedienschutz-und-medienangebote/testakte/README.md)
 <!-- END skill-einstieg -->
 
 Dieses Plugin führt Produktverantwortliche, Rechtsabteilungen und beratende Kanzleien durch die Prüfung von Browsergames, Medienangeboten, KI-Szenarien und Nutzerkommunikation. Es verbindet JuSchG, JMStV und MStV mit den jeweils einschlägigen Pflichten aus DSA, Datenschutz und KI-Verordnung. Das Ergebnis ist ein begründeter Freigabevermerk, eine umsetzbare Produktänderung oder ein vollständiges Schreiben an die Aufsicht.

@@ -38,15 +38,31 @@ def case_routes(root):
     return result
 
 
+# Diese eigenständigen Pakete enthalten weder den zentralen Skill-Index
+# noch die getrennten Übungsakten. Querverweise bleiben auch im Archiv nutzbar.
+SEPARATE_PACKAGES = {
+    "rechtsabteilung-forderungsmanagement-immobilienunternehmen",
+    "schriftsatzwerkstatt-bea",
+    "jugendmedienschutz-und-medienangebote",
+}
+
+
+def guide_target(root, directory, page, target):
+    if directory.name in SEPARATE_PACKAGES:
+        url = "https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/"
+        return url + quote(target.relative_to(root).as_posix(), safe="/")
+    return Path(relpath(target, page.parent)).as_posix()
+
+
 def practice_link(root, name, directory, page):
     """Fallseiten verlinken. Die Downloadgruppen mit den Hinweisen bleiben beim Fall."""
     target = case_routes(root).get(name)
     if target:
-        return f"[Testakte mit Grundakte und Nachlieferung]({Path(relpath(target, page.parent)).as_posix()})"
+        return f"[Testakte mit Grundakte und Nachlieferung]({guide_target(root, directory, page, target)})"
     for folder in ("testakten", "testakte"):
         local = directory / folder / "README.md"
         if local.is_file():
-            return f"[Testakten]({Path(relpath(local, page.parent)).as_posix()})"
+            return f"[Testakten]({guide_target(root, directory, page, local)})"
     readme = directory / "README.md"
     text = readme.read_text(encoding="utf-8")
     section = SPECIAL_CASES.get(name)
@@ -70,7 +86,7 @@ def guide(root, directory, page):
         raise ValueError(f"{source}: Titel des Hauptskills fehlt")
     main_title = title_text(heading[1])
     link = DOWNLOAD + quote(source.relative_to(root).as_posix(), safe="/")
-    choices = (Path(relpath(root / "skills-index" / f"{name}.md", directory)).as_posix()
+    choices = (guide_target(root, directory, page, root / "skills-index" / f"{name}.md")
                if page.parent == directory else "") + "#skills-in-diesem-plugin"
     if name == "landesverfassungsrecht":
         start = (f"**Hauptskill nach Bundesland wählen** · [Alle 16 Länder]({choices}). "

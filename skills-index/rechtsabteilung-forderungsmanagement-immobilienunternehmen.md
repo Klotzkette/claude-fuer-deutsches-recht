@@ -1,6 +1,6 @@
 # rechtsabteilung-forderungsmanagement-immobilienunternehmen
 
-**Hauptskill** · [Immobilienforderung intern bis zum verwendbaren Schreiben oder Klageentwurf führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=rechtsabteilung-forderungsmanagement-immobilienunternehmen/skills/06-fallziel-renofa-triage/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/heizkosten/README.md)
+**Hauptskill** · [Immobilienforderung intern bis zum verwendbaren Schreiben oder Klageentwurf führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=rechtsabteilung-forderungsmanagement-immobilienunternehmen/skills/06-fallziel-renofa-triage/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/docs/fallwerkstatt/heizkosten/README.md)
 
 **9 Skills** · Stand `v445.36.9`
 
