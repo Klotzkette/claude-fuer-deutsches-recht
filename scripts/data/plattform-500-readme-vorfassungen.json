@@ -948,6 +948,17 @@
       ]
     ]
   },
+  "betriebsvereinbarungen/README.md": {
+    "after_sha256": "0ef86128d2a71272086bf08018f212eb3232450a79e9e4f09909be45d4c069cc",
+    "before_sha256": "8f98027ebc3e4f6211be962ec5de0d4ee5a4e45eb25fff90a16d6e80005051b5",
+    "reverse": [
+      [
+        25,
+        445,
+        ""
+      ]
+    ]
+  },
   "commercial-courts-deutschland/README.md": {
     "after_sha256": "9c6504ae477177c0312977ea5c6480e6c8f5f51e32b8eb295cdf0052a2daccc7",
     "before_sha256": "22868e211c4eb9c3bfdcb6fa6e966332d0a7a9a8162e363ea9ae560a9dfb36bb",
@@ -1893,6 +1904,42 @@
       ]
     ]
   },
+  "gerichtsplugins/richter-amtsgericht-insolvenz-restrukturierung/README.md": {
+    "after_sha256": "0fa89395ce0e3d320196a435d9e5be25259a225a7d109f0cf9bcf56c5cdb5cde",
+    "before_sha256": "0c4a9bebf271aa982151b015425fbd3e13ed73a9464443017308b39e9151c28a",
+    "reverse": [
+      [
+        57,
+        558,
+        ""
+      ],
+      [
+        4958,
+        5269,
+        "fCBBdXNnYW5nc2xhZ2UgfCBTY2huZWxsc3RlciBXZWcgfAp8IC0tLSB8IC0tLSB8CnwgUGx1Z2luIGluc3RhbGxpZXJ0IHwgUGFzc2VuZGVuIEZhY2hza2lsbCBpbiBkZXIgW2FscGhhYmV0aXNjaCBzb3J0aWVydGVuIFNraWxsLUxpc3RlXSguLi8uLi9za2lsbHMtaW5kZXgvcmljaHRlci1hbXRzZ2VyaWNodC1pbnNvbHZlbnotcmVzdHJ1a3R1cmllcnVuZy5tZCkgd8OkaGxlbiB1bmQgZGVuIHVudGVuc3RlaGVuZGVuIFN0YXJ0c2F0eiBtaXQgZGVtIEFyYmVpdHNvcmRuZXIgYWJzZW5kZW4uIHwKfCBOb2NoIGtlaW5lIEluc3RhbGxhdGlvbiB8IERlbiBTY2huZWxsc3RhcnQgdW50ZW4gYWxzIE1hcmtkb3duIGhlcnVudGVybGFkZW4gdW5kIG1pdCBkZW4gVW50ZXJsYWdlbiBpbiBlaW5lciBmcmVpZ2VnZWJlbmVuIEFyYmVpdHNvYmVyZmzDpGNoZSBiZXJlaXRzdGVsbGVuLiB8CnwgVW1mYW5ncmVpY2hlciBvZGVyIG1laHJzdHVmaWdlciBWb3JnYW5nIHwgRGllIFdlcmtzdGF0dCBsYWRlbjsgc2llIGbDvGhydCB0aWVmZXIgZHVyY2ggRmFjaHJvdXRlbiwgR2VnZW5wb3NpdGlvbiB1bmQgRW5kcHJvZHVrdC4gfA=="
+      ],
+      [
+        5271,
+        5441,
+        "U3RhcnRzYXR6IGbDvHIgSW5zb2x2ZW56LSB1bmQgUmVzdHJ1a3R1cmllcnVuZ3NnZXJpY2h0IGFtIEFtdHNnZXJpY2h0Og=="
+      ],
+      [
+        5443,
+        5521,
+        "PiBTaWNodGUgZGVuIGF1c2dld8OkaGx0ZW4gT3JkbmVyIGludGVybiwgb2huZSBzZWluZSBJbmhhbHRlIHVuZ2VmcmFndCBhdWZ6dWxpc3Rlbi4gTGllcyBkaWUgZsO8ciBkZW4gQXVmdHJhZyB0cmFnZW5kZW4gVW50ZXJsYWdlbjsgZXJnw6RuemUgZGllIExla3TDvHJlIGdlemllbHQgYmVpIG9mZmVuZW4gQmVsZWdmcmFnZW4uIEJlZ2lubmUgbWl0IGZvbGdlbmRlbSBBcmJlaXRzc2Nocml0dDogZWluZW4gZmFjaGJlem9nZW5lbiBFcnN0c3RhbmQgbWl0IEVyZ2VibmlzcmljaHR1bmcsIEtlcm5iZWxlZyB1bmQgbsOkY2hzdGVtIERva3VtZW50LiBXZW5uIGJlcmVpdHMgZWluIGtvbmtyZXRlcyBEb2t1bWVudCB2ZXJsYW5ndCBpc3QsIGJlZ2lubmUgdW5taXR0ZWxiYXIgZGFtaXQuIEZyYWdlIGdlemllbHQgbmFjaCBlbnRzY2hlaWRlbmRlbiBvZmZlbmVuIFB1bmt0ZW4gdW5kIGFyYmVpdGUgYW4gZGVuIHVuYWJow6RuZ2lnZW4gVGVpbGVuIHdlaXRlci4gVmVyYXJiZWl0ZSBkaWUgQW50d29ydCBpbSBiZXN0ZWhlbmRlbiBFbnR3dXJmOyB3ZWl0ZXJlIFLDvGNrZnJhZ2VuIG51ciBiZWkgbmV1ZW4gZW50c2NoZWlkZW5kZW4gTMO8Y2tlbi4="
+      ],
+      [
+        5523,
+        5909,
+        "QmVpIGVpbmVtIEZvbGdld3Vuc2NoIGRlbiBiaXNoZXJpZ2VuIEFrdGVuc3RhbmQgZm9ydGbDvGhyZW4uIEJlcmVpdHMgZmVzdGdlc3RlbGx0ZSBUYXRzYWNoZW4sIEJlcmVjaG51bmdlbiB1bmQgUXVlbGxlbiBuaWNodCBlcm5ldXQgYWJmcmFnZW4gb2RlciBvaG5lIEFubGFzcyBuZXUgYXVmYmF1ZW4="
+      ],
+      [
+        23826,
+        23859,
+        "Li4="
+      ]
+    ]
+  },
   "gerichtsplugins/richter-familiengericht/README.md": {
     "after_sha256": "38b85348d5dc3e52a53beacc8c95d0463dc03a76a0a17ca822d95b0fcaf08e98",
     "before_sha256": "74bea08c4179e67736a50774c7532a0918b6fb2bc1281912b1d2994cfa0ca6ab",
@@ -2129,6 +2176,72 @@
       ]
     ]
   },
+  "insolvenzplan-starug-planwerkstatt/README.md": {
+    "after_sha256": "05645dcbd3ff6c22de2fd17e8482904a366a2d116dac2a9239bdb22c597e2fba",
+    "before_sha256": "21f6c02fdb5e165d563b6a6eb34b08125d4690d671593b918461f8584e51323c",
+    "reverse": [
+      [
+        42,
+        490,
+        ""
+      ],
+      [
+        4731,
+        5027,
+        "fCBBdXNnYW5nc2xhZ2UgfCBTY2huZWxsc3RlciBXZWcgfAp8IC0tLSB8IC0tLSB8CnwgUGx1Z2luIGluc3RhbGxpZXJ0IHwgUGFzc2VuZGVuIEZhY2hza2lsbCBpbiBkZXIgW2FscGhhYmV0aXNjaCBzb3J0aWVydGVuIFNraWxsLUxpc3RlXSguLi9za2lsbHMtaW5kZXgvaW5zb2x2ZW56cGxhbi1zdGFydWctcGxhbndlcmtzdGF0dC5tZCkgd8OkaGxlbiB1bmQgZGVuIHVudGVuc3RlaGVuZGVuIFN0YXJ0c2F0eiBtaXQgZGVtIEFyYmVpdHNvcmRuZXIgYWJzZW5kZW4uIHwKfCBOb2NoIGtlaW5lIEluc3RhbGxhdGlvbiB8IERlbiBTY2huZWxsc3RhcnQgdW50ZW4gYWxzIE1hcmtkb3duIGhlcnVudGVybGFkZW4gdW5kIG1pdCBkZW4gVW50ZXJsYWdlbiBpbiBlaW5lciBmcmVpZ2VnZWJlbmVuIEFyYmVpdHNvYmVyZmzDpGNoZSBiZXJlaXRzdGVsbGVuLiB8CnwgVW1mYW5ncmVpY2hlciBvZGVyIG1laHJzdHVmaWdlciBWb3JnYW5nIHwgRGllIFdlcmtzdGF0dCBsYWRlbjsgc2llIGbDvGhydCB0aWVmZXIgZHVyY2ggRmFjaHJvdXRlbiwgR2VnZW5wb3NpdGlvbiB1bmQgRW5kcHJvZHVrdC4gfA=="
+      ],
+      [
+        5029,
+        5199,
+        "U3RhcnRzYXR6IGbDvHIgSW5zb2x2ZW56cGxhbi0gdW5kIFN0YVJVRy1QbGFud2Vya3N0YXR0Og=="
+      ],
+      [
+        5201,
+        5264,
+        "PiBTaWNodGUgZGVuIGF1c2dld8OkaGx0ZW4gT3JkbmVyIGludGVybiwgb2huZSBzZWluZSBJbmhhbHRlIHVuZ2VmcmFndCBhdWZ6dWxpc3Rlbi4gTGllcyBkaWUgZsO8ciBkZW4gQXVmdHJhZyB0cmFnZW5kZW4gVW50ZXJsYWdlbjsgZXJnw6RuemUgZGllIExla3TDvHJlIGdlemllbHQgYmVpIG9mZmVuZW4gQmVsZWdmcmFnZW4uIEJlZ2lubmUgbWl0IGZvbGdlbmRlbSBBcmJlaXRzc2Nocml0dDogZWluZW4gZmFjaGJlem9nZW5lbiBFcnN0c3RhbmQgbWl0IEVyZ2VibmlzcmljaHR1bmcsIEtlcm5iZWxlZyB1bmQgbsOkY2hzdGVtIERva3VtZW50LiBXZW5uIGJlcmVpdHMgZWluIGtvbmtyZXRlcyBEb2t1bWVudCB2ZXJsYW5ndCBpc3QsIGJlZ2lubmUgdW5taXR0ZWxiYXIgZGFtaXQuIEZyYWdlIGdlemllbHQgbmFjaCBlbnRzY2hlaWRlbmRlbiBvZmZlbmVuIFB1bmt0ZW4gdW5kIGFyYmVpdGUgYW4gZGVuIHVuYWJow6RuZ2lnZW4gVGVpbGVuIHdlaXRlci4gVmVyYXJiZWl0ZSBkaWUgQW50d29ydCBpbSBiZXN0ZWhlbmRlbiBFbnR3dXJmOyB3ZWl0ZXJlIFLDvGNrZnJhZ2VuIG51ciBiZWkgbmV1ZW4gZW50c2NoZWlkZW5kZW4gTMO8Y2tlbi4="
+      ],
+      [
+        5266,
+        5631,
+        "QmVpIGVpbmVtIEZvbGdld3Vuc2NoIGRlbiBiaXNoZXJpZ2VuIEFrdGVuc3RhbmQgZm9ydGbDvGhyZW4uIEJlcmVpdHMgZmVzdGdlc3RlbGx0ZSBUYXRzYWNoZW4sIEJlcmVjaG51bmdlbiB1bmQgUXVlbGxlbiBuaWNodCBlcm5ldXQgYWJmcmFnZW4gb2RlciBvaG5lIEFubGFzcyBuZXUgYXVmYmF1ZW4="
+      ],
+      [
+        18693,
+        18693,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        19945,
+        20055,
+        "Li4="
+      ],
+      [
+        20590,
+        20590,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        21111,
+        21111,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        21649,
+        21649,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        22200,
+        22200,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        22736,
+        22736,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ]
+    ]
+  },
   "insolvenzsachbearbeitung/README.md": {
     "after_sha256": "9ebdeab7db8881342d267166a1a6754342b7c78cd6895c7af96926eb656c6bb0",
     "before_sha256": "cc6d1586a1ded4d74c48a252f298a63e25a7d8f2e888b9fc7931c89c3a2aad4b",
@@ -2213,6 +2326,77 @@
         21713,
         21754,
         "Li4="
+      ]
+    ]
+  },
+  "insolvenzverwaltung/README.md": {
+    "after_sha256": "5287e886d523ae00baf757729806c19c666d1ddd03d07f29856d0c4cf5491b2b",
+    "before_sha256": "5d86a6f382165fad305f582b5c5fe252a4d12b245da558713a2bd30944980c60",
+    "reverse": [
+      [
+        35,
+        442,
+        ""
+      ],
+      [
+        4609,
+        4890,
+        "fCBBdXNnYW5nc2xhZ2UgfCBTY2huZWxsc3RlciBXZWcgfAp8IC0tLSB8IC0tLSB8CnwgUGx1Z2luIGluc3RhbGxpZXJ0IHwgUGFzc2VuZGVuIEZhY2hza2lsbCBpbiBkZXIgW2FscGhhYmV0aXNjaCBzb3J0aWVydGVuIFNraWxsLUxpc3RlXSguLi9za2lsbHMtaW5kZXgvaW5zb2x2ZW56dmVyd2FsdHVuZy5tZCkgd8OkaGxlbiB1bmQgZGVuIHVudGVuc3RlaGVuZGVuIFN0YXJ0c2F0eiBtaXQgZGVtIEFyYmVpdHNvcmRuZXIgYWJzZW5kZW4uIHwKfCBOb2NoIGtlaW5lIEluc3RhbGxhdGlvbiB8IERlbiBTY2huZWxsc3RhcnQgdW50ZW4gYWxzIE1hcmtkb3duIGhlcnVudGVybGFkZW4gdW5kIG1pdCBkZW4gVW50ZXJsYWdlbiBpbiBlaW5lciBmcmVpZ2VnZWJlbmVuIEFyYmVpdHNvYmVyZmzDpGNoZSBiZXJlaXRzdGVsbGVuLiB8CnwgVW1mYW5ncmVpY2hlciBvZGVyIG1laHJzdHVmaWdlciBWb3JnYW5nIHwgRGllIFdlcmtzdGF0dCBsYWRlbjsgc2llIGbDvGhydCB0aWVmZXIgZHVyY2ggRmFjaHJvdXRlbiwgR2VnZW5wb3NpdGlvbiB1bmQgRW5kcHJvZHVrdC4gfA=="
+      ],
+      [
+        4892,
+        5062,
+        "U3RhcnRzYXR6IGbDvHIgSW5zb2x2ZW56dmVyd2FsdHVuZyAtIElWLUNvY2twaXQ6"
+      ],
+      [
+        5064,
+        5120,
+        "PiBTaWNodGUgZGVuIGF1c2dld8OkaGx0ZW4gT3JkbmVyIGludGVybiwgb2huZSBzZWluZSBJbmhhbHRlIHVuZ2VmcmFndCBhdWZ6dWxpc3Rlbi4gTGllcyBkaWUgZsO8ciBkZW4gQXVmdHJhZyB0cmFnZW5kZW4gVW50ZXJsYWdlbjsgZXJnw6RuemUgZGllIExla3TDvHJlIGdlemllbHQgYmVpIG9mZmVuZW4gQmVsZWdmcmFnZW4uIEJlZ2lubmUgbWl0IGZvbGdlbmRlbSBBcmJlaXRzc2Nocml0dDogZWluZW4gZmFjaGJlem9nZW5lbiBFcnN0c3RhbmQgbWl0IEVyZ2VibmlzcmljaHR1bmcsIEtlcm5iZWxlZyB1bmQgbsOkY2hzdGVtIERva3VtZW50LiBXZW5uIGJlcmVpdHMgZWluIGtvbmtyZXRlcyBEb2t1bWVudCB2ZXJsYW5ndCBpc3QsIGJlZ2lubmUgdW5taXR0ZWxiYXIgZGFtaXQuIEZyYWdlIGdlemllbHQgbmFjaCBlbnRzY2hlaWRlbmRlbiBvZmZlbmVuIFB1bmt0ZW4gdW5kIGFyYmVpdGUgYW4gZGVuIHVuYWJow6RuZ2lnZW4gVGVpbGVuIHdlaXRlci4gVmVyYXJiZWl0ZSBkaWUgQW50d29ydCBpbSBiZXN0ZWhlbmRlbiBFbnR3dXJmOyB3ZWl0ZXJlIFLDvGNrZnJhZ2VuIG51ciBiZWkgbmV1ZW4gZW50c2NoZWlkZW5kZW4gTMO8Y2tlbi4="
+      ],
+      [
+        5122,
+        5509,
+        "QmVpIGVpbmVtIEZvbGdld3Vuc2NoIGRlbiBiaXNoZXJpZ2VuIEFrdGVuc3RhbmQgZm9ydGbDvGhyZW4uIEJlcmVpdHMgZmVzdGdlc3RlbGx0ZSBUYXRzYWNoZW4sIEJlcmVjaG51bmdlbiB1bmQgUXVlbGxlbiBuaWNodCBlcm5ldXQgYWJmcmFnZW4gb2RlciBvaG5lIEFubGFzcyBuZXUgYXVmYmF1ZW4="
+      ],
+      [
+        47148,
+        47148,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        47629,
+        47629,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        48123,
+        48123,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        49305,
+        49385,
+        "Li4="
+      ],
+      [
+        49851,
+        49851,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        50322,
+        50322,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        50778,
+        50778,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        51261,
+        51261,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
       ]
     ]
   },
@@ -2309,6 +2493,133 @@
         29898,
         29902,
         "Li4="
+      ]
+    ]
+  },
+  "krisenfrueherkennung-starug/README.md": {
+    "after_sha256": "55300f3e19796015cfbafec87a450512ab69fbdcb78fb5bf436281560085a4c3",
+    "before_sha256": "f02de2e0697eda77f52dd5cced488e483063fdca4deb6d7aced0f6ca23be0330",
+    "reverse": [
+      [
+        45,
+        495,
+        ""
+      ],
+      [
+        4664,
+        4953,
+        "fCBBdXNnYW5nc2xhZ2UgfCBTY2huZWxsc3RlciBXZWcgfAp8IC0tLSB8IC0tLSB8CnwgUGx1Z2luIGluc3RhbGxpZXJ0IHwgUGFzc2VuZGVuIEZhY2hza2lsbCBpbiBkZXIgW2FscGhhYmV0aXNjaCBzb3J0aWVydGVuIFNraWxsLUxpc3RlXSguLi9za2lsbHMtaW5kZXgva3Jpc2VuZnJ1ZWhlcmtlbm51bmctc3RhcnVnLm1kKSB3w6RobGVuIHVuZCBkZW4gdW50ZW5zdGVoZW5kZW4gU3RhcnRzYXR6IG1pdCBkZW0gQXJiZWl0c29yZG5lciBhYnNlbmRlbi4gfAp8IE5vY2gga2VpbmUgSW5zdGFsbGF0aW9uIHwgRGVuIFNjaG5lbGxzdGFydCB1bnRlbiBhbHMgTWFya2Rvd24gaGVydW50ZXJsYWRlbiB1bmQgbWl0IGRlbiBVbnRlcmxhZ2VuIGluIGVpbmVyIGZyZWlnZWdlYmVuZW4gQXJiZWl0c29iZXJmbMOkY2hlIGJlcmVpdHN0ZWxsZW4uIHwKfCBVbWZhbmdyZWljaGVyIG9kZXIgbWVocnN0dWZpZ2VyIFZvcmdhbmcgfCBEaWUgV2Vya3N0YXR0IGxhZGVuOyBzaWUgZsO8aHJ0IHRpZWZlciBkdXJjaCBGYWNocm91dGVuLCBHZWdlbnBvc2l0aW9uIHVuZCBFbmRwcm9kdWt0LiB8"
+      ],
+      [
+        4955,
+        5125,
+        "U3RhcnRzYXR6IGbDvHIgS3Jpc2VuZnLDvGhlcmtlbm51bmcgdW5kIFN0YVJVRy1NYW5hZ2VtZW50Og=="
+      ],
+      [
+        5127,
+        5193,
+        "PiBTaWNodGUgZGVuIGF1c2dld8OkaGx0ZW4gT3JkbmVyIGludGVybiwgb2huZSBzZWluZSBJbmhhbHRlIHVuZ2VmcmFndCBhdWZ6dWxpc3Rlbi4gTGllcyBkaWUgZsO8ciBkZW4gQXVmdHJhZyB0cmFnZW5kZW4gVW50ZXJsYWdlbjsgZXJnw6RuemUgZGllIExla3TDvHJlIGdlemllbHQgYmVpIG9mZmVuZW4gQmVsZWdmcmFnZW4uIEJlZ2lubmUgbWl0IGZvbGdlbmRlbSBBcmJlaXRzc2Nocml0dDogZWluZW4gZmFjaGJlem9nZW5lbiBFcnN0c3RhbmQgbWl0IEVyZ2VibmlzcmljaHR1bmcsIEtlcm5iZWxlZyB1bmQgbsOkY2hzdGVtIERva3VtZW50LiBXZW5uIGJlcmVpdHMgZWluIGtvbmtyZXRlcyBEb2t1bWVudCB2ZXJsYW5ndCBpc3QsIGJlZ2lubmUgdW5taXR0ZWxiYXIgZGFtaXQuIEZyYWdlIGdlemllbHQgbmFjaCBlbnRzY2hlaWRlbmRlbiBvZmZlbmVuIFB1bmt0ZW4gdW5kIGFyYmVpdGUgYW4gZGVuIHVuYWJow6RuZ2lnZW4gVGVpbGVuIHdlaXRlci4gVmVyYXJiZWl0ZSBkaWUgQW50d29ydCBpbSBiZXN0ZWhlbmRlbiBFbnR3dXJmOyB3ZWl0ZXJlIFLDvGNrZnJhZ2VuIG51ciBiZWkgbmV1ZW4gZW50c2NoZWlkZW5kZW4gTMO8Y2tlbi4="
+      ],
+      [
+        5195,
+        5596,
+        "QmVpIGVpbmVtIEZvbGdld3Vuc2NoIGRlbiBiaXNoZXJpZ2VuIEFrdGVuc3RhbmQgZm9ydGbDvGhyZW4uIEJlcmVpdHMgZmVzdGdlc3RlbGx0ZSBUYXRzYWNoZW4sIEJlcmVjaG51bmdlbiB1bmQgUXVlbGxlbiBuaWNodCBlcm5ldXQgYWJmcmFnZW4gb2RlciBvaG5lIEFubGFzcyBuZXUgYXVmYmF1ZW4="
+      ],
+      [
+        18917,
+        18917,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        19548,
+        19592,
+        "Li4="
+      ],
+      [
+        20110,
+        20110,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        20628,
+        20628,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        21159,
+        21159,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        21688,
+        21688,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ]
+    ]
+  },
+  "liquiditaetsplanung/README.md": {
+    "after_sha256": "6a0e36a5cc90b6087b26d2603b4d505787640bb5d825dd8ad8e4471410f2eb44",
+    "before_sha256": "8f8c6aad419a76aafd0bbfb346eda228171ee4ea29572c843c8a93b976abcfb5",
+    "reverse": [
+      [
+        253,
+        700,
+        ""
+      ],
+      [
+        5182,
+        5463,
+        "fCBBdXNnYW5nc2xhZ2UgfCBTY2huZWxsc3RlciBXZWcgfAp8IC0tLSB8IC0tLSB8CnwgUGx1Z2luIGluc3RhbGxpZXJ0IHwgUGFzc2VuZGVuIEZhY2hza2lsbCBpbiBkZXIgW2FscGhhYmV0aXNjaCBzb3J0aWVydGVuIFNraWxsLUxpc3RlXSguLi9za2lsbHMtaW5kZXgvbGlxdWlkaXRhZXRzcGxhbnVuZy5tZCkgd8OkaGxlbiB1bmQgZGVuIHVudGVuc3RlaGVuZGVuIFN0YXJ0c2F0eiBtaXQgZGVtIEFyYmVpdHNvcmRuZXIgYWJzZW5kZW4uIHwKfCBOb2NoIGtlaW5lIEluc3RhbGxhdGlvbiB8IERlbiBTY2huZWxsc3RhcnQgdW50ZW4gYWxzIE1hcmtkb3duIGhlcnVudGVybGFkZW4gdW5kIG1pdCBkZW4gVW50ZXJsYWdlbiBpbiBlaW5lciBmcmVpZ2VnZWJlbmVuIEFyYmVpdHNvYmVyZmzDpGNoZSBiZXJlaXRzdGVsbGVuLiB8CnwgVW1mYW5ncmVpY2hlciBvZGVyIG1laHJzdHVmaWdlciBWb3JnYW5nIHwgRGllIFdlcmtzdGF0dCBsYWRlbjsgc2llIGbDvGhydCB0aWVmZXIgZHVyY2ggRmFjaHJvdXRlbiwgR2VnZW5wb3NpdGlvbiB1bmQgRW5kcHJvZHVrdC4gfA=="
+      ],
+      [
+        5465,
+        5635,
+        "U3RhcnRzYXR6IGbDvHIgTGlxdWlkaXTDpHRzcGxhbnVuZyDigJQgUG93ZXItUGx1Z2luOg=="
+      ],
+      [
+        5637,
+        5697,
+        "PiBTaWNodGUgZGVuIGF1c2dld8OkaGx0ZW4gT3JkbmVyIGludGVybiwgb2huZSBzZWluZSBJbmhhbHRlIHVuZ2VmcmFndCBhdWZ6dWxpc3Rlbi4gTGllcyBkaWUgZsO8ciBkZW4gQXVmdHJhZyB0cmFnZW5kZW4gVW50ZXJsYWdlbjsgZXJnw6RuemUgZGllIExla3TDvHJlIGdlemllbHQgYmVpIG9mZmVuZW4gQmVsZWdmcmFnZW4uIEJlZ2lubmUgbWl0IGZvbGdlbmRlbSBBcmJlaXRzc2Nocml0dDogZWluZW4gZmFjaGJlem9nZW5lbiBFcnN0c3RhbmQgbWl0IEVyZ2VibmlzcmljaHR1bmcsIEtlcm5iZWxlZyB1bmQgbsOkY2hzdGVtIERva3VtZW50LiBXZW5uIGJlcmVpdHMgZWluIGtvbmtyZXRlcyBEb2t1bWVudCB2ZXJsYW5ndCBpc3QsIGJlZ2lubmUgdW5taXR0ZWxiYXIgZGFtaXQuIEZyYWdlIGdlemllbHQgbmFjaCBlbnRzY2hlaWRlbmRlbiBvZmZlbmVuIFB1bmt0ZW4gdW5kIGFyYmVpdGUgYW4gZGVuIHVuYWJow6RuZ2lnZW4gVGVpbGVuIHdlaXRlci4gVmVyYXJiZWl0ZSBkaWUgQW50d29ydCBpbSBiZXN0ZWhlbmRlbiBFbnR3dXJmOyB3ZWl0ZXJlIFLDvGNrZnJhZ2VuIG51ciBiZWkgbmV1ZW4gZW50c2NoZWlkZW5kZW4gTMO8Y2tlbi4="
+      ],
+      [
+        5699,
+        6079,
+        "QmVpIGVpbmVtIEZvbGdld3Vuc2NoIGRlbiBiaXNoZXJpZ2VuIEFrdGVuc3RhbmQgZm9ydGbDvGhyZW4uIEJlcmVpdHMgZmVzdGdlc3RlbGx0ZSBUYXRzYWNoZW4sIEJlcmVjaG51bmdlbiB1bmQgUXVlbGxlbiBuaWNodCBlcm5ldXQgYWJmcmFnZW4gb2RlciBvaG5lIEFubGFzcyBuZXUgYXVmYmF1ZW4="
+      ],
+      [
+        21067,
+        21067,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        22085,
+        22085,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        22613,
+        22613,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        23236,
+        23305,
+        "Li4="
+      ],
+      [
+        25419,
+        25419,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        25930,
+        25930,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        26405,
+        26405,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
       ]
     ]
   },
@@ -4231,6 +4542,138 @@
       ]
     ]
   },
+  "us-bankruptcy-code/README.md": {
+    "after_sha256": "0f3e64d0f56119dc356d0b83550ddfa90c7841825160c15604a1754f706cf743",
+    "before_sha256": "50e48b58ab757104de402210f58b228fd1136904e707139d2eb8edcbab327491",
+    "reverse": [
+      [
+        21,
+        508,
+        ""
+      ],
+      [
+        4487,
+        4767,
+        "fCBBdXNnYW5nc2xhZ2UgfCBTY2huZWxsc3RlciBXZWcgfAp8IC0tLSB8IC0tLSB8CnwgUGx1Z2luIGluc3RhbGxpZXJ0IHwgUGFzc2VuZGVuIEZhY2hza2lsbCBpbiBkZXIgW2FscGhhYmV0aXNjaCBzb3J0aWVydGVuIFNraWxsLUxpc3RlXSguLi9za2lsbHMtaW5kZXgvdXMtYmFua3J1cHRjeS1jb2RlLm1kKSB3w6RobGVuIHVuZCBkZW4gdW50ZW5zdGVoZW5kZW4gU3RhcnRzYXR6IG1pdCBkZW0gQXJiZWl0c29yZG5lciBhYnNlbmRlbi4gfAp8IE5vY2gga2VpbmUgSW5zdGFsbGF0aW9uIHwgRGVuIFNjaG5lbGxzdGFydCB1bnRlbiBhbHMgTWFya2Rvd24gaGVydW50ZXJsYWRlbiB1bmQgbWl0IGRlbiBVbnRlcmxhZ2VuIGluIGVpbmVyIGZyZWlnZWdlYmVuZW4gQXJiZWl0c29iZXJmbMOkY2hlIGJlcmVpdHN0ZWxsZW4uIHwKfCBVbWZhbmdyZWljaGVyIG9kZXIgbWVocnN0dWZpZ2VyIFZvcmdhbmcgfCBEaWUgV2Vya3N0YXR0IGxhZGVuOyBzaWUgZsO8aHJ0IHRpZWZlciBkdXJjaCBGYWNocm91dGVuLCBHZWdlbnBvc2l0aW9uIHVuZCBFbmRwcm9kdWt0LiB8"
+      ],
+      [
+        4769,
+        4939,
+        "U3RhcnRzYXR6IGbDvHIgVVMgQmFua3J1cHRjeSBDb2RlOg=="
+      ],
+      [
+        4941,
+        4983,
+        "PiBTaWNodGUgZGVuIGF1c2dld8OkaGx0ZW4gT3JkbmVyIGludGVybiwgb2huZSBzZWluZSBJbmhhbHRlIHVuZ2VmcmFndCBhdWZ6dWxpc3Rlbi4gTGllcyBkaWUgZsO8ciBkZW4gQXVmdHJhZyB0cmFnZW5kZW4gVW50ZXJsYWdlbjsgZXJnw6RuemUgZGllIExla3TDvHJlIGdlemllbHQgYmVpIG9mZmVuZW4gQmVsZWdmcmFnZW4uIEJlZ2lubmUgbWl0IGZvbGdlbmRlbSBBcmJlaXRzc2Nocml0dDogZWluZW4gZmFjaGJlem9nZW5lbiBFcnN0c3RhbmQgbWl0IEVyZ2VibmlzcmljaHR1bmcsIEtlcm5iZWxlZyB1bmQgbsOkY2hzdGVtIERva3VtZW50LiBXZW5uIGJlcmVpdHMgZWluIGtvbmtyZXRlcyBEb2t1bWVudCB2ZXJsYW5ndCBpc3QsIGJlZ2lubmUgdW5taXR0ZWxiYXIgZGFtaXQuIEZyYWdlIGdlemllbHQgbmFjaCBlbnRzY2hlaWRlbmRlbiBvZmZlbmVuIFB1bmt0ZW4gdW5kIGFyYmVpdGUgYW4gZGVuIHVuYWJow6RuZ2lnZW4gVGVpbGVuIHdlaXRlci4gVmVyYXJiZWl0ZSBkaWUgQW50d29ydCBpbSBiZXN0ZWhlbmRlbiBFbnR3dXJmOyB3ZWl0ZXJlIFLDvGNrZnJhZ2VuIG51ciBiZWkgbmV1ZW4gZW50c2NoZWlkZW5kZW4gTMO8Y2tlbi4="
+      ],
+      [
+        4985,
+        5378,
+        "QmVpIGVpbmVtIEZvbGdld3Vuc2NoIGRlbiBiaXNoZXJpZ2VuIEFrdGVuc3RhbmQgZm9ydGbDvGhyZW4uIEJlcmVpdHMgZmVzdGdlc3RlbGx0ZSBUYXRzYWNoZW4sIEJlcmVjaG51bmdlbiB1bmQgUXVlbGxlbiBuaWNodCBlcm5ldXQgYWJmcmFnZW4gb2RlciBvaG5lIEFubGFzcyBuZXUgYXVmYmF1"
+      ],
+      [
+        19202,
+        19219,
+        "Li4="
+      ],
+      [
+        19817,
+        19817,
+        "Vm9sbHN0w6RuZGlnZSBGYWNoYW53Li4uIA=="
+      ],
+      [
+        20414,
+        20507,
+        "Li4="
+      ],
+      [
+        21536,
+        21536,
+        "Vm9sbHN0w6RuZGlnZSBGYWNoYW53ZWlzdW5nZW4gdW5kIGxva2FsZS4uLiA="
+      ],
+      [
+        22074,
+        22074,
+        "Vm9sbHN0w6RuZGlnZSBGYWNoYW53ZWlzdW5nZW4gdW5kIGxva2FsZSBWb3JsYWdlbiB3ZXIuLi4g"
+      ],
+      [
+        22642,
+        22642,
+        "Vm9sbHN0w6RuZGlnZSBGYWNoYW53ZWlzdW5nZW4uLi4g"
+      ],
+      [
+        23191,
+        23191,
+        "Vm9sbHN0w6RuZGlnZSBGYWNoYW53ZWlzdW5nZW4gdW5kIGxva2FsZSBWby4uLiA="
+      ]
+    ]
+  },
+  "verbraucherinsolvenz-schuldenbereinigung/README.md": {
+    "after_sha256": "526d1bc4893f5f61eb745925097d0858c0c461eeeb86911ae45f0701dd919d3b",
+    "before_sha256": "a0b51450d1316eea1572dc1be2077b8793ab5132a7318899f3adcf296f523364",
+    "reverse": [
+      [
+        47,
+        536,
+        ""
+      ],
+      [
+        4791,
+        5093,
+        "fCBBdXNnYW5nc2xhZ2UgfCBTY2huZWxsc3RlciBXZWcgfAp8IC0tLSB8IC0tLSB8CnwgUGx1Z2luIGluc3RhbGxpZXJ0IHwgUGFzc2VuZGVuIEZhY2hza2lsbCBpbiBkZXIgW2FscGhhYmV0aXNjaCBzb3J0aWVydGVuIFNraWxsLUxpc3RlXSguLi9za2lsbHMtaW5kZXgvdmVyYnJhdWNoZXJpbnNvbHZlbnotc2NodWxkZW5iZXJlaW5pZ3VuZy5tZCkgd8OkaGxlbiB1bmQgZGVuIHVudGVuc3RlaGVuZGVuIFN0YXJ0c2F0eiBtaXQgZGVtIEFyYmVpdHNvcmRuZXIgYWJzZW5kZW4uIHwKfCBOb2NoIGtlaW5lIEluc3RhbGxhdGlvbiB8IERlbiBTY2huZWxsc3RhcnQgdW50ZW4gYWxzIE1hcmtkb3duIGhlcnVudGVybGFkZW4gdW5kIG1pdCBkZW4gVW50ZXJsYWdlbiBpbiBlaW5lciBmcmVpZ2VnZWJlbmVuIEFyYmVpdHNvYmVyZmzDpGNoZSBiZXJlaXRzdGVsbGVuLiB8CnwgVW1mYW5ncmVpY2hlciBvZGVyIG1laHJzdHVmaWdlciBWb3JnYW5nIHwgRGllIFdlcmtzdGF0dCBsYWRlbjsgc2llIGbDvGhydCB0aWVmZXIgZHVyY2ggRmFjaHJvdXRlbiwgR2VnZW5wb3NpdGlvbiB1bmQgRW5kcHJvZHVrdC4gfA=="
+      ],
+      [
+        5095,
+        5265,
+        "U3RhcnRzYXR6IGbDvHIgVmVyYnJhdWNoZXJpbnNvbHZlbnogdW5kIFNjaHVsZGVuYmVyZWluaWd1bmc6"
+      ],
+      [
+        5267,
+        5335,
+        "PiBTaWNodGUgZGVuIGF1c2dld8OkaGx0ZW4gT3JkbmVyIGludGVybiwgb2huZSBzZWluZSBJbmhhbHRlIHVuZ2VmcmFndCBhdWZ6dWxpc3Rlbi4gTGllcyBkaWUgZsO8ciBkZW4gQXVmdHJhZyB0cmFnZW5kZW4gVW50ZXJsYWdlbjsgZXJnw6RuemUgZGllIExla3TDvHJlIGdlemllbHQgYmVpIG9mZmVuZW4gQmVsZWdmcmFnZW4uIEJlZ2lubmUgbWl0IGZvbGdlbmRlbSBBcmJlaXRzc2Nocml0dDogZWluZW4gZmFjaGJlem9nZW5lbiBFcnN0c3RhbmQgbWl0IEVyZ2VibmlzcmljaHR1bmcsIEtlcm5iZWxlZyB1bmQgbsOkY2hzdGVtIERva3VtZW50LiBXZW5uIGJlcmVpdHMgZWluIGtvbmtyZXRlcyBEb2t1bWVudCB2ZXJsYW5ndCBpc3QsIGJlZ2lubmUgdW5taXR0ZWxiYXIgZGFtaXQuIEZyYWdlIGdlemllbHQgbmFjaCBlbnRzY2hlaWRlbmRlbiBvZmZlbmVuIFB1bmt0ZW4gdW5kIGFyYmVpdGUgYW4gZGVuIHVuYWJow6RuZ2lnZW4gVGVpbGVuIHdlaXRlci4gVmVyYXJiZWl0ZSBkaWUgQW50d29ydCBpbSBiZXN0ZWhlbmRlbiBFbnR3dXJmOyB3ZWl0ZXJlIFLDvGNrZnJhZ2VuIG51ciBiZWkgbmV1ZW4gZW50c2NoZWlkZW5kZW4gTMO8Y2tlbi4="
+      ],
+      [
+        5337,
+        5754,
+        "QmVpIGVpbmVtIEZvbGdld3Vuc2NoIGRlbiBiaXNoZXJpZ2VuIEFrdGVuc3RhbmQgZm9ydGbDvGhyZW4uIEJlcmVpdHMgZmVzdGdlc3RlbGx0ZSBUYXRzYWNoZW4sIEJlcmVjaG51bmdlbiB1bmQgUXVlbGxlbiBuaWNodCBlcm5ldXQgYWJmcmFnZW4gb2RlciBvaG5lIEFubGFzcyBuZXUgYXVmYmF1ZW4="
+      ],
+      [
+        12495,
+        12495,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        13015,
+        13015,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        13671,
+        13755,
+        "Li4="
+      ],
+      [
+        14308,
+        14308,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        14883,
+        14883,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        15406,
+        15406,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ],
+      [
+        15933,
+        15933,
+        "RGllIHZvbGxzdMOkbmRpZ2VuIEZhY2hhbndlaXN1bmdlbiB3ZXJkZW4gcGFzc2VuZCB6dW0ga29ua3JldGVuIFZvcmdhbmcgZ2VsZXNlbiB1bmQgZ2VtZWluc2FtIHVtZ2VzZXR6dC4g"
+      ]
+    ]
+  },
   "verfassungsrecht/README.md": {
     "after_sha256": "11690cdd1c2b8d26c5bcaef74333bb4fa14e578ed998d6a3afb5d974a6ddd661",
     "before_sha256": "a09849f6bc66e13486c7d0d31815906de7cc1f28bce97e8aaef5603d0f0ab498",
@@ -4696,6 +5139,77 @@
         12902,
         12977,
         "Li4="
+      ]
+    ]
+  },
+  "zwangsverwaltung-zvg/README.md": {
+    "after_sha256": "5be4997f9fc285720301790bb5d9309a50b5408bab47d43e1a428e303e667ea8",
+    "before_sha256": "e3f9d1915d3a6ea0238e35bdeefed3f4471c96675d74624e050222bdef23b2be",
+    "reverse": [
+      [
+        43,
+        467,
+        ""
+      ],
+      [
+        4543,
+        4825,
+        "fCBBdXNnYW5nc2xhZ2UgfCBTY2huZWxsc3RlciBXZWcgfAp8IC0tLSB8IC0tLSB8CnwgUGx1Z2luIGluc3RhbGxpZXJ0IHwgUGFzc2VuZGVuIEZhY2hza2lsbCBpbiBkZXIgW2FscGhhYmV0aXNjaCBzb3J0aWVydGVuIFNraWxsLUxpc3RlXSguLi9za2lsbHMtaW5kZXgvendhbmdzdmVyd2FsdHVuZy16dmcubWQpIHfDpGhsZW4gdW5kIGRlbiB1bnRlbnN0ZWhlbmRlbiBTdGFydHNhdHogbWl0IGRlbSBBcmJlaXRzb3JkbmVyIGFic2VuZGVuLiB8CnwgTm9jaCBrZWluZSBJbnN0YWxsYXRpb24gfCBEZW4gU2NobmVsbHN0YXJ0IHVudGVuIGFscyBNYXJrZG93biBoZXJ1bnRlcmxhZGVuIHVuZCBtaXQgZGVuIFVudGVybGFnZW4gaW4gZWluZXIgZnJlaWdlZ2ViZW5lbiBBcmJlaXRzb2JlcmZsw6RjaGUgYmVyZWl0c3RlbGxlbi4gfAp8IFVtZmFuZ3JlaWNoZXIgb2RlciBtZWhyc3R1ZmlnZXIgVm9yZ2FuZyB8IERpZSBXZXJrc3RhdHQgbGFkZW47IHNpZSBmw7xocnQgdGllZmVyIGR1cmNoIEZhY2hyb3V0ZW4sIEdlZ2VucG9zaXRpb24gdW5kIEVuZHByb2R1a3QuIHw="
+      ],
+      [
+        4827,
+        4997,
+        "U3RhcnRzYXR6IGbDvHIgWlZHLVp3YW5nc3ZlcndhbHR1bmcgLSBWZXJ3YWx0ZXItQ29ja3BpdDo="
+      ],
+      [
+        4999,
+        5063,
+        "PiBTaWNodGUgZGVuIGF1c2dld8OkaGx0ZW4gT3JkbmVyIGludGVybiwgb2huZSBzZWluZSBJbmhhbHRlIHVuZ2VmcmFndCBhdWZ6dWxpc3Rlbi4gTGllcyBkaWUgZsO8ciBkZW4gQXVmdHJhZyB0cmFnZW5kZW4gVW50ZXJsYWdlbjsgZXJnw6RuemUgZGllIExla3TDvHJlIGdlemllbHQgYmVpIG9mZmVuZW4gQmVsZWdmcmFnZW4uIEJlZ2lubmUgbWl0IGZvbGdlbmRlbSBBcmJlaXRzc2Nocml0dDogZWluZW4gZmFjaGJlem9nZW5lbiBFcnN0c3RhbmQgbWl0IEVyZ2VibmlzcmljaHR1bmcsIEtlcm5iZWxlZyB1bmQgbsOkY2hzdGVtIERva3VtZW50LiBXZW5uIGJlcmVpdHMgZWluIGtvbmtyZXRlcyBEb2t1bWVudCB2ZXJsYW5ndCBpc3QsIGJlZ2lubmUgdW5taXR0ZWxiYXIgZGFtaXQuIEZyYWdlIGdlemllbHQgbmFjaCBlbnRzY2hlaWRlbmRlbiBvZmZlbmVuIFB1bmt0ZW4gdW5kIGFyYmVpdGUgYW4gZGVuIHVuYWJow6RuZ2lnZW4gVGVpbGVuIHdlaXRlci4gVmVyYXJiZWl0ZSBkaWUgQW50d29ydCBpbSBiZXN0ZWhlbmRlbiBFbnR3dXJmOyB3ZWl0ZXJlIFLDvGNrZnJhZ2VuIG51ciBiZWkgbmV1ZW4gZW50c2NoZWlkZW5kZW4gTMO8Y2tlbi4="
+      ],
+      [
+        5065,
+        5461,
+        "QmVpIGVpbmVtIEZvbGdld3Vuc2NoIGRlbiBiaXNoZXJpZ2VuIEFrdGVuc3RhbmQgZm9ydGbDvGhyZW4uIEJlcmVpdHMgZmVzdGdlc3RlbGx0ZSBUYXRzYWNoZW4sIEJlcmVjaG51bmdlbiB1bmQgUXVlbGxlbiBuaWNodCBlcm5ldXQgYWJmcmFnZW4gb2RlciBvaG5lIEFubGFzcyBuZXUgYXVmYmF1ZW4="
+      ],
+      [
+        21526,
+        21539,
+        "Li4="
+      ],
+      [
+        22122,
+        22122,
+        "Vm9sbHN0w6RuZGlnZSBGYWNoYW53ZWlzdW5nZW4gdW5kIGxva2FsZS4uLiA="
+      ],
+      [
+        22702,
+        22702,
+        "Vm9sbHN0w6RuZGlnZSBGYWNoYW53ZWlzdW5nZW4gdW5kIGxva2FsZSBWb3JsYS4uLiA="
+      ],
+      [
+        23287,
+        23287,
+        "Vm9sbHN0w6RuZGlnZSBGYWNoYW53ZWlzdW5nZW4gdW5kIGxva2FsLi4uIA=="
+      ],
+      [
+        23852,
+        23852,
+        "Vm9sbHN0w6RuZGlnZSBGYWNoYW53ZWlzdW5nZW4gdW5kIGxva2EuLi4g"
+      ],
+      [
+        25010,
+        25010,
+        "Vm9sbHN0w6RuZGlnZSBGYWNoYW53ZWlzdW5nZW4gdW5kIGxva2FsZSBWb3JsLi4uIA=="
+      ],
+      [
+        25586,
+        25639,
+        "Li4="
+      ],
+      [
+        26237,
+        26237,
+        "Vm9sbHN0w6RuZGlnZSBGYWNoYW53ZS4uLiA="
       ]
     ]
   }

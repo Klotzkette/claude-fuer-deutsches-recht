@@ -35,6 +35,16 @@ REVIEWED_SOURCE_PARAGRAPHS: dict[str, dict[str, str]] = {
         "8036fe6391dbabd691b360b7cc8f5c8a914602ac60acbc4d906f8f62c44d7dbf":
             "Amtliche Fundstellen lesen; blockierte Volltexte und offenen Quellenstatus intern dokumentieren.",
     },
+    "beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.md": {
+        "5334829c1d0201d95ee72ff112a10d88620c992348a751e8a9efe2a0ad9a819a":
+            "Konkrete Fundstelle zu 10 UF 1456/15 zur Altersvorsorge Selbständiger mit Randnummern.",
+        "aa427de7c9225c4b5f3cb750c053b710b1e08fbf2ecd158d06b3633671503a3e":
+            "Konkrete Fundstelle zu 11 WF 1590/10 zur Anzahl der Angelegenheiten mit Randnummern.",
+        "6cdbe70c9c410cb5818a6aabd7eb53f6292fdc7637a27174ab749f3bc7cd935f":
+            "Konkrete Fundstelle zu 2 W 45/11 zur freiwilligen Gerichtsbarkeit mit Randnummern.",
+        "1bbb733be8d66c71588310e03c95c2883664a96336406a27ed2d4f2834cde927":
+            "Konkrete Fundstelle zu 8 EK 76/20 zur Verzögerung mit Randnummern.",
+    },
     "geldwaeschebeauftragter/geldwaeschebeauftragter-werkstatt.md": {
         "238691dbc79ffe8cb926c289680ee0e16ec486139694690fcee6e590c92d6548":
             "Bundes- und Unionsrecht am Volltext prüfen; Aufsichtshinweise und Portalhilfe nach ihrer Reichweite einordnen.",
