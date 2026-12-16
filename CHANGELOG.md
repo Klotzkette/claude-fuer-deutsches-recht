@@ -1,3 +1,7 @@
+## Beratungshilfe und Prozesskostenhilfe 1.1.0
+
+Das [Fachrelease](docs/releases/beratungshilfe-prozesskostenhilfe-v1.1.0.md) liefert die sieben Referenzen der Vollprüfung als gemeinsames Chat-Dokument. Werkstatt und Skills prüfen gerichtliche Hinweise mit Gegenrechnung, die zugelassene Rechtsbeschwerde, Kryptowerte und die Folgen einer Verwertung für die Altersvorsorge. Die Ausfüllhilfe trennt fehlende Begründung und unrichtige Angaben. Die [fachlichen Gegenproben](quality/source-audits/kostenhilfe/nachpruefung-1.1.0.md) dokumentieren die Anregungen von psysm und die Grenzen der Schätzungen.
+
 ## Fachliche Aktualisierungen und Landesverfassungsrecht 1.0.1
 
 Die Fachtexte berücksichtigen die maßgeblichen Stichtage für Grundsicherung, Bekanntgabe, Vergabeschwellen und gerichtliche Rechtsmittel. Die Fallunterlagen enthalten überprüfbare Kalender- und Belegverweise. Landesverfassungsrecht verweist auf direkt zugängliche amtliche Lesefassungen und ordnet die Nachlieferungen der jeweiligen Eingangs-E-Mail zu. Das Qualitätslabor prüft auch XML-Ergebnisse und erwartet bei ELSTER konkrete Ausgabedateien.

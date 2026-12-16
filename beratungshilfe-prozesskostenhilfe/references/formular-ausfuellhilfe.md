@@ -33,7 +33,7 @@ Die Erklärung in Abschnitt K ist die Erklärung im amtlichen Formular. Eine Ver
 7. Rechtsschutzversicherung ohne Deckung. Trotzdem angeben und die Ablehnung beifügen.
 8. Unsichere Werte. Als „geschätzt“ kennzeichnen und die Grundlage der Schätzung nennen.
 
-Vollständige und wahre Angaben mit Erläuterung haben keine nachteiligen Folgen. Bewusst unrichtige oder unvollständige Angaben können nach dem Hinweisblatt als Straftat verfolgt werden und führen zur Aufhebung (§ 124 Abs. 1 Nr. 2 ZPO).
+Trenne die Richtigkeit der Angaben vom Ergebnis der Bedürftigkeitsprüfung. Auch ein vollständig erklärter Gegenstand kann einzusetzen sein. Bei objektiv unrichtigen Angaben, auch infolge einer Auslassung, kläre Absicht oder grobe Nachlässigkeit gesondert. Sind die Voraussetzungen erfüllt, soll das Gericht die Bewilligung aufheben. Prüfe atypische Umstände. Die unterbliebene oder ungenügende Erklärung auf Verlangen nach § 120a Abs. 1 Satz 3 ist ein eigener Fall des [§ 124 Abs. 1 Nr. 2 ZPO](https://www.gesetze-im-internet.de/zpo/__124.html). Prüfe einen strafrechtlichen Verdacht nur bei konkretem Anlass getrennt.
 
 ## 3. Getrennt einreichen
 

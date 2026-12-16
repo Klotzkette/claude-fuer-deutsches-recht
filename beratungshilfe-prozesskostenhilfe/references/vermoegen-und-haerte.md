@@ -1,6 +1,6 @@
 # Vermögenseinsatz und Härte nach § 90 SGB XII
 
-Stand der Prüfung: 15. Dezember 2026. Die Partei hat ihr Vermögen einzusetzen, soweit dies zumutbar ist; § 90 SGB XII gilt entsprechend (§ 115 Abs. 3 ZPO). Für die Beratungshilfe gilt derselbe Maßstab, weil sie voraussetzt, dass Prozesskostenhilfe ohne eigenen Beitrag zu gewähren wäre (§ 1 Abs. 2 Satz 1 BerHG). Diese Datei vertieft Schritt 5 und 6 der [Berechnung](../skills/beduerftigkeit-berechnen/SKILL.md).
+Stand der Prüfung: 16. Dezember 2026. Die Partei hat ihr Vermögen einzusetzen, soweit dies zumutbar ist; § 90 SGB XII gilt entsprechend (§ 115 Abs. 3 ZPO). Für die Beratungshilfe gilt derselbe Maßstab, weil sie voraussetzt, dass Prozesskostenhilfe ohne eigenen Beitrag zu gewähren wäre (§ 1 Abs. 2 Satz 1 BerHG). Diese Datei vertieft Schritt 5 und 6 der [Berechnung](../skills/beduerftigkeit-berechnen/SKILL.md).
 
 ## 1. Prüfreihenfolge
 
@@ -23,7 +23,7 @@ Kurswerte, Buchwerte, Rückkaufswerte und Steuerwerte sind Ausgangswerte, keine 
 
 Zu den Kosten der Verwertung gehören die Steuern, die erst durch die Verwertung entstehen, weil stille Reserven aufgedeckt werden (Realisationsprinzip):
 
-- Wertpapiere und Fondsanteile: Abgeltungsteuer von 25 Prozent zuzüglich Solidaritätszuschlag auf den Veräußerungsgewinn (§ 20 Abs. 2, § 32d Abs. 1 EStG). [Gesetzestext](https://www.gesetze-im-internet.de/estg/__20.html) [Gesetzestext](https://www.gesetze-im-internet.de/estg/__32d.html)
+- Wertpapiere und Fondsanteile. Prüfe Instrument, Anschaffung, steuerpflichtigen Gewinn, Teilfreistellungen, Verlustausgleich und anwendbaren Tarif anhand einer Abrechnung. Die 25 Prozent nach [§ 32d Abs. 1 EStG](https://www.gesetze-im-internet.de/estg/__32d.html) betreffen grundsätzlich die dort erfassten Kapitaleinkünfte. Ziehe sie weder vom Depotwert noch pauschal von jedem Veräußerungsgewinn ab.
 - Lebens- und Rentenversicherungen mit Kapitalauszahlung: Steuer auf den Unterschied zwischen Auszahlung und eingezahlten Beiträgen (§ 20 Abs. 1 Nr. 6 EStG); ob und in welcher Höhe sie anfällt, hängt vom Vertrag ab, lass sie dir vom Versicherer bescheinigen.
 - Grundstücke: Einkommensteuer auf den Gewinn bei Verkauf innerhalb von zehn Jahren nach der Anschaffung, außer bei Nutzung zu eigenen Wohnzwecken (§ 23 Abs. 1 Satz 1 Nr. 1 EStG). [Gesetzestext](https://www.gesetze-im-internet.de/estg/__23.html)
 
@@ -32,6 +32,16 @@ Für die Prozesskostenhilfe ist der Abzug solcher Steuern, soweit ersichtlich, n
 Ebenso sind Lasten anzusetzen, die ein Käufer vom Preis abziehen würde, etwa absehbare Sonderumlagen einer Wohnungseigentümergemeinschaft oder ein belegter Instandhaltungsstau. Bei einem Gesellschaftsanteil zählt der Wert, der sich bei einer Veräußerung tatsächlich erzielen ließe, nicht der Buchwert (vgl. XII ZR 185/08, Rn. 49). Wird Vermögen der Altersvorsorge verwertet, verkürzt die Steuer die Alterssicherung zusätzlich; das gehört in die Härteprüfung (Abschnitt 4).
 
 Bei einer Eigentumswohnung fordere die einschlägigen Beschlüsse, den Wirtschaftsplan, die Jahresabrechnung und den Vermögensbericht an. Trenne den dort ausgewiesenen Stand der Gemeinschaftsrücklagen von den tatsächlich fälligen oder konkret absehbaren Zahlungsverpflichtungen der Partei. Gleiche Sonderumlagen mit Zahlungsweg und Fälligkeit ab. [§ 28 Abs. 4 WEG](https://www.gesetze-im-internet.de/woeigg/__28.html)
+
+<a id="kryptowerte"></a>
+
+### Kryptowerte und Nettoverwertungserlös
+
+1. **Was lässt sich verkaufen?** Kläre je Wallet oder Börsenkonto anhand geschwärzter Auszüge, wem welche Menge zusteht, wer verfügen kann und wann eine Auszahlung möglich ist. Fordere nie private Schlüssel oder Wiederherstellungswörter an. Bei einer Sperre prüfe Dauer und Freigabeweg. Fehlt der Nachweis, halte die Verwertbarkeit offen.
+2. **Welche Steuer entsteht beim Verkauf?** Ordne nach den vermittelten Rechten und der Vermögenssphäre zu. Bei Betriebsvermögen ist der Erlös Betriebseinnahme. Bei Finanzinstrumenten kann § 20 EStG greifen. Andere Einkunftsarten haben nach § 23 Abs. 2 EStG Vorrang. Für privat gehaltene Currency Token wie Bitcoin prüfe § 23 Abs. 1 Satz 1 Nr. 2 EStG je Anschaffung. Auch der Tausch kann eine Veräußerung und für die erhaltenen Token eine neue Anschaffung sein. Ordne die Einheiten einzeln zu. Bei Zuordnungslücken prüfe die walletbezogenen Regeln des BMF (Rn. 61 f.). Nach dessen Rn. 63 entfällt bei Currency oder Payment Token die Verlängerung auf zehn Jahre. Liegen mehr als ein Jahr zwischen Anschaffung und Verkauf, ist der Vorgang dann grundsätzlich nach § 23 EStG **nicht steuerbar**. Innerhalb der Jahresfrist prüfe Gewinn, Jahresfreigrenze und Verlustverrechnung. Für Gewinne nach § 23 gilt der persönliche Einkommensteuertarif, keine Abgeltungsteuer (§ 22 Nr. 2, § 32d Abs. 1 EStG).
+3. **Was bleibt verfügbar?** Rechne als begründete Schätzung mit dem erzielbaren Preis für die verfügbare Menge am Stichtag abzüglich unvermeidbarer Gebühren und konkret zu erwartender zusätzlicher Steuer. Anschaffungskosten mindern den steuerlichen Gewinn. Ziehe sie vom Geldzufluss kein zweites Mal ab. Bei offenen Steuerdaten zeige Varianten ohne fiktiven Pauschalabzug. Auch ohne Steuerlast sind Schonvermögen, Härte und Zumutbarkeit eigenständig nach § 115 Abs. 3 ZPO und § 90 SGB XII zu prüfen.
+
+Zur steuerlichen Einordnung siehe [BFH, Urteil vom 14.02.2023 – IX R 3/22, Rn. 21 f., 26, 44–46](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/pdf/STRE202310057?type=1646225765), [BMF-Schreiben vom 06.03.2025, Rn. 51, 53–59, 61–63, 81 f.](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Einkommensteuer/2025-03-06-einzelfragen-kryptowerte-bmf-schreiben.pdf?__blob=publicationFile&v=3) und die [Steuerrechts-Faktenbank](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/steuerrecht-anwalt-und-berater/skills/rechtsstand-mai-2026-faktenbank/FACHINHALT.md#L19-L20).
 
 ## 2. Der Maßstab des Bundesgerichtshofs
 
@@ -128,9 +138,28 @@ Führe zunächst eine belegte Monatsrechnung für die gegenwärtige Lage. Zeige,
 
 Berechne anschließend in getrennten Zeitabschnitten, wie sich der Vermögenseinsatz auf eine angemessene Lebensführung und die Altersversorgung auswirkt. Setze nur belegbare Ausgangswerte, Kosten und Einnahmen an. Kennzeichne mögliche künftige Einkommens- und Bedarfsänderungen als Annahmen und prüfe eine Variante mit niedrigeren Erträgen oder höheren Kosten. Bei einem bloß erwarteten Sonderbedarf erläutere Eintritt und Betrag gesondert. Stelle für beide Varianten dar, ob und wann eine wesentliche Erschwerung droht. [§ 115 Abs. 3 ZPO](https://www.gesetze-im-internet.de/zpo/__115.html) · [§ 90 Abs. 3 SGB XII](https://www.gesetze-im-internet.de/sgb_12/__90.html)
 
+**Was kostet eine anstehende Reparatur der Eigentümergemeinschaft?** Trenne die bereits fällige Zahlung von einer möglichen künftigen Belastung. Prüfe für die Erhaltung des Gemeinschaftseigentums Maßnahme, Zeitpunkt und Kostenspanne. Ziehe von den Kosten nur die hierfür gesicherte Finanzierung ab, etwa die beschlossene Entnahme aus der Erhaltungsrücklage. Verteile den Rest nach dem einschlägigen Schlüssel und berücksichtige bereits geleistete Zahlungen genau einmal. Belege das mit Beschlüssen, Angeboten, Wirtschaftsplan und Vermögensbericht. Fehlt der Beschluss, zeige die mögliche Eigenbelastung gesondert als Szenario. Die Peterssche Formel für langfristige Gebäudeausgaben belegt weder eine Sonderumlage noch deren Fälligkeit. [§§ 16 Abs. 2, 19 Abs. 2 Nr. 4, 28 WEG, Art. 1 Nr. 16, 21 und 27 WEMoG](https://dserver.bundestag.de/brd/2020/0544-20.pdf)
+
+<a id="vorsorgevergleich"></a>
+
 ### 8.2 Vorsorgevergleich für Selbständige
 
 Trenne anhand des Versicherungsverlaufs Pflichtbeitragszeiten und Vorsorgelücken. Setze belegte Anwartschaften einmal in der Ausgangsrechnung an. Ein Vergleich mit hypothetischen Beiträgen allein für die ungedeckten Zeiträume kann die Größenordnung zeigen. Dokumentiere daneben, ob während der verbleibenden Erwerbsjahre weiterer Aufbau möglich ist und wie sehr der konkrete Vermögenseinsatz die Versorgung schmälert. Das OLG Düsseldorf verlangte von einer 33-jährigen Selbständigen den Einsatz ihrer frei verfügbaren Lebensversicherungen für die Verfahrenskosten. Aus den hierfür einzusetzenden Beträgen erwartete das Gericht nur geringfügige Rentenzahlungen. Es berücksichtigte zudem die verbleibende Zeit für weiteren Vorsorgeaufbau. Dies ergänzt die Fallabwägung aus Abschnitt 5. Der Pfändungsschutz nach § 851c ZPO hat eigene Vertragsvoraussetzungen und begründet keine pauschale Schutzgrenze in der Prozesskostenhilfe. [OLG Düsseldorf, Beschluss vom 12.06.2012 – 3 WF 96/12, Leitsätze, Rn. 3–4](https://nrwe.justiz.nrw.de/olgs/duesseldorf/j2012/3_WF_96_12_Beschluss_20120612.html) · [§ 851c ZPO](https://www.gesetze-im-internet.de/zpo/__851c.html)
+
+#### Gesetzliche Altersrente und verbleibende Vorsorgelücke schätzen
+
+Die Hochrechnung ist eine Plausibilitätsprobe. Sie ersetzt keine Rentenauskunft. Lege Stichtag, möglichen Rentenbeginn und Nachweise offen.
+
+1. **Bestand sichern.** Übernimm die bis zum Stichtag erworbenen Entgeltpunkte (EP) aus der Auskunft der Deutschen Rentenversicherung (DRV). Gleiche Lücken mit dem Versicherungsverlauf ab. Trenne bereits hochgerechnete Zeiten vom Bestand.
+2. **Je Kalenderjahr fortschreiben.** Bei regulärer versicherter Beschäftigung gilt im Grundfall `zusätzliche EP = Beitragsbemessungsgrundlage des Jahres ÷ Durchschnittsentgelt desselben Jahres (Anlage 1 SGB VI)`. Beachte Beitragsbemessungsgrenze und Teiljahre. Für das Jahr des Rentenbeginns und das Vorjahr gilt das vorläufig bestimmte Durchschnittsentgelt. Kennzeichne zukünftige Löhne, Durchschnittsentgelte und Beitragszeiten als Annahmen. Selbständigenumsatz allein erzeugt keine EP. Kläre Sonderzeiten und Zuschläge gesondert.
+3. **Brutto je Monat berechnen.** Multipliziere die EP je Gruppe mit dem zugehörigen Zugangsfaktor. Bei bereits persönlichen EP ist er enthalten. Rechne `Summe der persönlichen EP × Rentenartfaktor × aktueller Rentenwert bei Rentenbeginn`. Nutze den belegten Rentenwert am Stichtag als konstante Rechenannahme und variiere künftige Anpassungen gesondert.
+4. **Netto vergleichen.** Schätze Steuern und eigene Kranken- und Pflegeversicherungsbeiträge. Stelle die verfügbaren Nettoeinkünfte einschließlich betrieblicher, privater und sonstiger Ansprüche dem angemessenen Bedarf auf demselben Preisstand gegenüber. Zeige mit und ohne Einsatz des konkret benötigten Vermögens, welcher Vorsorgeertrag entfällt und welche Lücke verbleibt. Fehlende Werte bleiben offen.
+
+**Gegenprobe.** Bei 20 erworbenen EP und vier weiteren Beitragsjahren zu je 75 % des Durchschnittsentgelts ergeben sich 23 EP. Fallen zwei dieser Jahre ohne Ersatz weg, bleiben 21,5 EP. Bei einheitlichen Faktoren von jeweils eins beträgt der Unterschied brutto pro Monat 1,5 × Rentenwert.
+
+[DRV zur Rentenformel](https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Wie-wird-meine-Rente-berechnet/wie-wird-meine-rente-berechnet_node.html) · SGB VI im DRV-Literatursystem [§ 64](https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/05_Normen_und_Vertraege/01_Sozialgesetzbuch/06_SGB_VI/pp_0051_75/0064/0064_1992_01_01.html) · [§ 66](https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/05_Normen_und_Vertraege/01_Sozialgesetzbuch/06_SGB_VI/pp_0051_75/0066/0066_2023_01_01.html) · [§ 67](https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/05_Normen_und_Vertraege/01_Sozialgesetzbuch/06_SGB_VI/pp_0051_75/0067/0067_2002_01_01.html) · [§ 68](https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/05_Normen_und_Vertraege/01_Sozialgesetzbuch/06_SGB_VI/pp_0051_75/0068/0068_2019_11_21.html) · [§ 70](https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/05_Normen_und_Vertraege/01_Sozialgesetzbuch/06_SGB_VI/pp_0051_75/0070/0070_2019_07_01.html) · [§ 77](https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/05_Normen_und_Vertraege/01_Sozialgesetzbuch/06_SGB_VI/pp_0076_100/0077/0077_2021_01_01.html)
+
+**Grenze der Schätzung.** Weder ein rechnerischer Fehlbetrag noch die Pfändungsgrenzen des § 851c Abs. 2 ZPO ergeben einen Freibetrag oder eine Härtevermutung. Prüfe getrennt den vertraglichen Zugriff, Schutz nach § 90 Abs. 2 SGB XII, die konkreten Folgen nach Abs. 3 und die individuelle Zumutbarkeit nach § 115 Abs. 3 ZPO.
 
 <a id="gesundheitsangaben-glaubhaft-machen"></a>
 

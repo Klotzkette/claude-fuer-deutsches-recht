@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plugin": "beratungshilfe-prozesskostenhilfe",
-  "reviewed_on": "2026-12-12",
+  "reviewed_on": "2026-12-16",
   "selection": {
     "target_skill": "beratungshilfe-und-pkh-bearbeiten",
     "positive": [
@@ -812,9 +812,10 @@
       "Nach einer zweiten Gegenprüfung: Randnummern nach der amtlichen Fassung, wo sie frei zugänglich ist (KG, OLG Frankfurt, VerfGH Rheinland-Pfalz), sonst als Zählung von openJur gekennzeichnet; Wertung des SGB II auf die frühere Fassung und den entschiedenen Personenkreis beschränkt; Überlegungszeit bei der Wiedereinsetzung nur nach Ablehnung und höchstens drei bis vier Tage; rechtliches Gehör nach dem Maßstab des Bundesverfassungsgerichts; Übertragung der Vermögenswertungen des Bürgergelds mit Rechtsprechung für und gegen belegt, die Gegenlinie des Bundesgerichtshofs eingeschlossen; die Härte wegen wesentlich erschwerter angemessener Lebensführung (§ 90 Abs. 3 Satz 2 SGB XII) als eigene Fallgruppe neben Alterssicherung und Unwirtschaftlichkeit ergänzt.",
       "Vermögen mit dem Nettoerlös nach Schulden, Verwertungskosten und den durch die Verwertung ausgelösten Steuern angesetzt (Realisationsprinzip), gestützt auf die Rechtsprechung des Bundesgerichtshofs zu latenten Steuern als Argument; Deckungsrechnung für Lebensführung und Alterssicherung als Darlegungshilfe; Hinweis zu § 6 RDG für Beratungsstellen und Ehrenamtliche; in den Testakten die Rolle jeder handelnden Person in Einstieg und Kopfzeilen genannt.",
       "Fristbeginn nach Übermittlungsweg: Zustellungsfiktion des § 173 Abs. 4 Satz 4 ZPO nur bei elektronischer Zustellung, Bekanntgabefiktion des § 15 Abs. 2 Satz 2 FamFG nur bei Aufgabe zur Post, bei formloser Mitteilung (in der Regel beim Beschluss über eine Anhörungsrüge) ab Eingang; die Viertagesregel des § 321a Abs. 2 Satz 3 ZPO betrifft nur die Jahresfrist.",
-      "Gegenprüfung am 15. Dezember 2026: Zustellung, Bekanntgabe und Vertretungszwang getrennt. Vermögensverbrauch auf absehbare Kosten, vermeidbare Ausgabe und böswillig verursachte Leistungsunfähigkeit bezogen. Amtliche Quellen und Rechengrenzen geprüft."
+      "Gegenprüfung am 15. Dezember 2026: Zustellung, Bekanntgabe und Vertretungszwang getrennt. Vermögensverbrauch auf absehbare Kosten, vermeidbare Ausgabe und böswillig verursachte Leistungsunfähigkeit bezogen. Amtliche Quellen und Rechengrenzen geprüft.",
+      "Gerichtshinweise in zwei Varianten gerechnet, Sie-Ansprache, Kryptowerte und Rechtsbeschwerde anhand der Fachprüfung abgeglichen."
     ],
-    "sha256": "2532d5a79146a615c2de5dcb0a7879a28f92fe8015d0db07fd4122bbdeb0cbdf"
+    "sha256": "0de6351cf6c10e38ffad6a23d6400ce346ffd591dd30c5c7860982f1d0946f87"
   },
   "mini_review": {
     "verdict": "revised",
@@ -824,9 +825,10 @@
       "Hinweis aufgenommen, dass Zahlen aus der Erklärung nicht in den Schriftsatz für den Gegner gehören.",
       "Anhörungsrüge nach Verfahren getrennt und Härte beim Vermögenseinsatz mit Leitentscheidung benannt.",
       "Nachprüfung am 12. Dezember 2026: Kostenhinweise zu Beschwerde und Anhörungsrüge in der Beratungshilfe an die höchstrichterlich offene Rechtslage angepasst.",
-      "Hinweis auf die Prüfung eines Ablehnungsgesuchs gegen Richter oder Rechtspfleger ergänzt."
+      "Hinweis auf die Prüfung eines Ablehnungsgesuchs gegen Richter oder Rechtspfleger ergänzt.",
+      "Direkte Beratung zu notwendigen Ausgaben von gezielter Vermögensverminderung getrennt und Frist des schriftlichen Vorverfahrens eingegrenzt."
     ],
-    "sha256": "696053ece995febd8cb51686e2e1abab164c23a1ed006b48e41219e3d6c365c9"
+    "sha256": "8e37e7d979d8e5de1057d01e0c4b9c8fc71524b801873920c7bde908a35d1cc8"
   },
   "artifact_hashes": {
     "beratungshilfe-prozesskostenhilfe/testakten/erinnerung-oldenburg/gesamt-pdf/testakte-kostenhilfe-erinnerung-oldenburg_gesamt.pdf": "9ab95abab3d21d4e1d61cffd105398bf3cb9b44522754b09f3675dd7ff12af2d",
@@ -835,11 +837,11 @@
     "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/gesamt-pdf/testakte-kostenhilfe-pkh-entscheidung-kassel_gesamt.pdf": "eb4a1c9f57e2ab7db070ee5ff1636212300284badbe2af39db2c8a476dac6a38"
   },
   "reviewed_file_hashes": {
-    "beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md": "b0055a1397ae12c361a2e2263109196f3e8de4d5ea9d5fc40e17272165e98989",
+    "beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md": "67d1d214cba4242170b66964a56f00c776754f69fb44a3e3736e899a334d4518",
     "beratungshilfe-prozesskostenhilfe/references/arbeitsoberflaeche-und-visualisierung.md": "a4fa9112c6ebac4546c6383c5c006ec272544e125fba5d9a6503047580517de0",
-    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "b42f878492b983315c18b2cee0146046c36f1d5cc5e1f84da65bcf49acdeaca0",
-    "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "f736d1d30358bd9d2aa0fb4a7480eb297c7faab4a39e810dcb39c94fb0dfff4a",
-    "beratungshilfe-prozesskostenhilfe/references/formular-ausfuellhilfe.md": "3809c0c72d007bb3f466a12e20c38b910765e523b1861ae73ca1c2156c47ec14",
-    "beratungshilfe-prozesskostenhilfe/skills/prozesskostenhilfe-beantragen/SKILL.md": "e17bc811473d1e7930b635ea633a7a364100c06e9610fb5784740944c038ce36"
+    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "c536ad1545462b8b077bc316bc87590b32d4e5b7386fb935154527adaa306ba9",
+    "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "ee1face8620d4912dd36619cc9dc55c388b44daf26834bd4ed32cd3f993e8131",
+    "beratungshilfe-prozesskostenhilfe/references/formular-ausfuellhilfe.md": "4e2d3f5c8f21fc0111d5556aa5e7c1f7ef19df39461f091719c7c1fb59ed8785",
+    "beratungshilfe-prozesskostenhilfe/skills/prozesskostenhilfe-beantragen/SKILL.md": "1b11c0ee5473e76f04d1d069b8eb201d178a2db217a4edc2f653b223feb7cea6"
   }
 }

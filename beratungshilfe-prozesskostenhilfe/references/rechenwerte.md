@@ -119,7 +119,7 @@ Ermittle die Einzelgebühr aus dem maßgeblichen Wert und der zeitlich geltenden
 | sofortige Beschwerde, Prozesskostenhilfe im Zivilprozess | ein Monat | § 127 Abs. 2 Satz 3 ZPO |
 | Beschwerde der Staatskasse gegen eine Bewilligung ohne Raten und Vermögensbeiträge | ein Monat ab Bekanntgabe; nach drei Monaten ausgeschlossen | § 127 Abs. 3 ZPO |
 | Ergänzung eines Bewilligungsbeschlusses, der einen Antrag übergeht | vorsorglich zwei Wochen ab Zugang, auch bei formloser Mitteilung | § 321 Abs. 2 ZPO entsprechend; BGH II ZB 21/16 (Leitsatz), Nachweis in der Quellenkarte |
-| Verteidigungsanzeige der beklagten Partei im schriftlichen Vorverfahren | zwei Wochen ab Zustellung (Notfrist) | § 276 Abs. 1 Satz 1 ZPO |
+| Verteidigungsanzeige der beklagten Partei im schriftlichen Vorverfahren | Inland zwei Wochen ab Zustellung (Notfrist), Ausland ein Monat oder längere richterliche Frist | § 276 Abs. 1 Satz 1, 3 und 4 ZPO |
 | Beschwerde, Verwaltungsgericht | zwei Wochen | § 147 Abs. 1 Satz 1 VwGO |
 | Beschwerde, Sozialgericht | ein Monat | § 173 Satz 1 SGG |
 | Beschwerde in Vergütungssachen | zwei Wochen | § 33 Abs. 3 Satz 3 RVG |

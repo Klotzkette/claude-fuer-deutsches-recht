@@ -5,6 +5,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 
@@ -20,12 +21,55 @@ def version():
 
 def check_reference():
     compact = PLUGIN / f"{NAME}-kompakt.md"
-    if compact.read_bytes() != compact.with_suffix(".txt").read_bytes():
-        raise ValueError("Markdown und TXT der Kompaktprüfung weichen ab")
+    for kind in ("schnellstart", "kompakt", "werkstatt"):
+        source = PLUGIN / f"{NAME}-{kind}.md"
+        if source.read_bytes() != source.with_suffix(".txt").read_bytes():
+            raise ValueError(f"Markdown und TXT weichen ab: {kind}")
     reference = (PLUGIN / "references/rechenwerte.md").read_text(encoding="utf-8")
     table = reference[reference.index("| Freibetrag | Bund |"):].split("\n\n", 1)[0]
     if table not in compact.read_text(encoding="utf-8"):
         raise ValueError("Kompaktprüfung und kanonische Freibetragstabelle weichen ab")
+
+
+def reference_bundle(plugin, release):
+    """Einzelquellen zu einem eigenständig navigierbaren Begleitdokument verbinden."""
+    directory = plugin / "references"
+    sources = {p.name: p.read_text(encoding="utf-8") for p in sorted(directory.glob("*.md"))}
+    if not sources or any(not text.startswith("# ") for text in sources.values()):
+        raise ValueError("Referenz fehlt oder hat keine Überschrift")
+    ids = {file: f"ref-{Path(file).stem}" for file in sources}
+    anchors = {file: re.findall(r'<a id="([^"]+)"></a>', text) for file, text in sources.items()}
+    lines = [
+        f"# Referenzen zur Vollprüfung · {plugin.name} {release}", "",
+        "Laden Sie diese Datei zusammen mit der Vollprüfung derselben Version hoch. "
+        "Suchen Sie bei einem Verweis nach dem Dateinamen und gegebenenfalls der Abschnittskennung. "
+        "Die einzelnen Quellenstände gelten weiter. Ein beigefügter Text ist bereitgestelltes "
+        "Material (B). Für Status A muss die amtliche Quelle im laufenden Fall geprüft werden.", "",
+    ]
+    for file, text in sources.items():
+        title = text.splitlines()[0][2:]
+        lines.append(f"- [{title}](#{ids[file]}) · `references/{file}`")
+    for file, text in sources.items():
+        # Auch gleichnamige Ziele wie „insolvenz“ müssen dateibezogen bleiben.
+        def link(match):
+            label, dest = match.groups()
+            if dest.startswith(("https://", "http://", "mailto:")):
+                return match.group()
+            path, _, fragment = dest.partition("#")
+            skill = re.fullmatch(r"\.\./skills/([a-z0-9-]+)/SKILL\.md", path)
+            if skill and not fragment and (directory / path).is_file():
+                return f"{label} (Vollprüfung, Skill `{skill[1]}`)"
+            target = path or file
+            if target not in ids or (fragment and fragment not in anchors[target]):
+                raise ValueError(f"{file}: unbekanntes Verweisziel {dest}")
+            suffix = f"--{fragment}" if fragment else ""
+            return f"[{label}](#{ids[target]}{suffix})"
+
+        text = re.sub(r'<a id="([^"]+)"></a>', rf'<a id="{ids[file]}--\1"></a>', text)
+        text = re.sub(r"\[([^\]\n]+)\]\(([^)\n]+)\)", link, text)
+        lines.extend(["", "---", "", f'<a id="{ids[file]}"></a>', "",
+                      f"Quelle im Plugin · `references/{file}`", "", text.rstrip()])
+    return "\n".join(lines) + "\n"
 
 
 def build(dest):
@@ -45,6 +89,7 @@ def build(dest):
             shutil.copyfile(source, dest / source.name)
     source = ROOT / "testakten/megaprompts" / f"{NAME}.md"
     shutil.copyfile(source, dest / f"{NAME}-vollpruefung.md")
+    (dest / f"{NAME}-referenzen.md").write_bytes(reference_bundle(PLUGIN, version()).encode("utf-8"))
     sums = "".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n"
                    for p in sorted(dest.iterdir()))
     (dest / "checksums-sha256.txt").write_text(sums, encoding="utf-8")

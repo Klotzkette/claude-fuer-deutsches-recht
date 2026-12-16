@@ -4,6 +4,8 @@ Abruf der folgenden Norm- und Entscheidungstexte am 11. und 12. Dezember 2026. A
 
 Gesetze: [BerHG](https://www.gesetze-im-internet.de/berathig/) · [ZPO](https://www.gesetze-im-internet.de/zpo/) · [FamFG](https://www.gesetze-im-internet.de/famfg/) · [RPflG](https://www.gesetze-im-internet.de/rpflg_1969/) · [RVG](https://www.gesetze-im-internet.de/rvg/) · [SGB XII](https://www.gesetze-im-internet.de/sgb_12/) · [GKG](https://www.gesetze-im-internet.de/gkg_2004/) · [FamGKG](https://www.gesetze-im-internet.de/famgkg/) · [GNotKG](https://www.gesetze-im-internet.de/gnotkg/) · [GVG](https://www.gesetze-im-internet.de/gvg/) · [VwGO](https://www.gesetze-im-internet.de/vwgo/) · [SGG](https://www.gesetze-im-internet.de/sgg/) · [ArbGG](https://www.gesetze-im-internet.de/arbgg/) · [FGO](https://www.gesetze-im-internet.de/fgo/) · [BVerfGG](https://www.gesetze-im-internet.de/bverfgg/) · [InsO](https://www.gesetze-im-internet.de/inso/) · [PKHFV](https://www.gesetze-im-internet.de/pkhfv/)
 
+**Ergänzende Fundstellen vom 16. Dezember 2026.** Zur Einordnung von [Kryptowerten](vermoegen-und-haerte.md#kryptowerte) und zur [Vorsorgeprognose](vermoegen-und-haerte.md#vorsorgevergleich) stehen die Einzelnachweise direkt bei der jeweiligen Rechnung. Für den BGH sind PKH-Rechtsbeschwerde und familienrechtliche Hauptsache [getrennt zu prüfen](verfahrensordnungen.md). Die Prüfung gerichtlicher Hinweise folgt im Zivilprozess [§ 139 ZPO](https://www.gesetze-im-internet.de/zpo/__139.html), für die Mitwirkung bei der PKH insbesondere [§ 118 Abs. 2 ZPO](https://www.gesetze-im-internet.de/zpo/__118.html). Die Gegenrechnung ist eine Arbeitshilfe.
+
 <a id="ueberblick"></a>
 
 ## 1. Überblick
