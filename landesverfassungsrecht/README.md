@@ -39,7 +39,7 @@ Geben Sie dann die Nachlieferung hinzu.
 
 ## Ohne Installation arbeiten
 
-Nutzen Sie den Mini-Prompt für eine einzelne Frage. Die Werkstatt hilft bei mehreren Beteiligten, streitigen Belegen und aufeinanderfolgenden Fassungen. Laden Sie im Chat zusätzlich den Länderskill als Markdown und die ausgewählten Aktenstücke hoch, wenn das System keine Links öffnen kann.
+Nutzen Sie den Mini-Prompt für eine einzelne Frage. Die Werkstatt hilft bei mehreren Beteiligten, streitigen Belegen und aufeinanderfolgenden Fassungen. Kann der Chat keine Links öffnen, laden Sie das PDF-Handbuch Ihres Landes und die ausgewählten Aktenstücke hoch. Das PDF vereint den vollständigen Skill und die zugehörige Verfassung. Das Plugin lädt die Artikel bei Bedarf aus der lokalen Referenz.
 
 | Arbeitsweg | Wofür? | Direkter Download |
 | --- | --- | --- |

@@ -1,4 +1,4 @@
-"""Länderhandbücher setzen. Die vollständige fachliche Quelle ist jeweils SKILL.md."""
+"""Länderhandbücher setzen. Verbindet SKILL.md und die lokale Verfassungslesefassung."""
 from argparse import ArgumentParser
 from io import BytesIO
 from pathlib import Path
@@ -138,7 +138,13 @@ def main():
     for row in LAENDER:
         code = row["id"]
         folder = FACH / "skills" / (code + "-verfassung-pruefen")
-        source = (folder / "SKILL.md").read_text()
+        skill = (folder / "SKILL.md").read_text()
+        reference = folder / "references/verfassung.md"
+        if "(references/verfassung.md)" not in skill or f"({code}.pdf)" not in skill:
+            raise ValueError(f"{code}: Handbuch oder Referenz nicht verknüpft")
+        start = skill.index("## 9. Verfassungstext und Handbuch")
+        end = skill.index("<!-- BEGIN werkstatt-visualisierung", start)
+        source = skill[:start] + reference.read_text().rstrip() + "\n\n" + skill[end:]
         path = folder / (code + ".pdf")
         if not opt.check:
             path.write_bytes(render(source, row["land"]))
