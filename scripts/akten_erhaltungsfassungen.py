@@ -13,7 +13,7 @@ from readme_editions_500 import before_platform500
 FALLNACHTRAG = Path("quality/plugin-consolidation/2026-12-15")
 FALLNACHTRAG_SHA256 = "8770e5a1e5a35f73bb6d7e51e8c1f59fdeaee4f91b9d2defc12a4fdcc106b59f"
 AKTENKORREKTUR = Path("quality/plugin-consolidation/2026-12-16/akten")
-AKTENKORREKTUR_SHA256 = "824617481e8c6548fc0fb23cc1bdae7649cb4912c5bacb2cae76474d80ac6c57"
+AKTENKORREKTUR_SHA256 = "714c99aab2d35bff3963736d9ed9967a32e4f648d42bec24d0fd4f9d8674908b"
 NACHWEIS = Path("quality/plugin-consolidation/2026-11-27")
 EML_KALENDER = Path("quality/plugin-consolidation/2026-12-16/eml-kalender.json")
 EML_KALENDER_SHA256 = "64f548fb51b5889898f7f9519923035b16274e8446afec88a60d657d49b49778"

@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import json
 import shutil
 import subprocess
@@ -107,6 +108,26 @@ def unpack_snapshot(destination: Path) -> dict[str, str]:
     return hashes
 
 
+def repair_sap_separators(data: bytes) -> bytes:
+    """Keep the original SAP export's four divider lines as literal text."""
+    sheet = "xl/worksheets/sheet1.xml"
+    separator = b"=" * 72
+    with zipfile.ZipFile(io.BytesIO(data)) as original:
+        xml = original.read(sheet)
+        for coordinate in (b"A2", b"A5", b"A74", b"A76"):
+            cell = b'<c r="' + coordinate + b'" s="2"'
+            old = cell + b"><f>" + separator + b"</f><v></v></c>"
+            new = cell + b' t="inlineStr"><is><t>=' + separator + b"</t></is></c>"
+            if xml.count(old) != 1:
+                raise ValueError(f"SAP-Statusauszug: Trennzeile {coordinate.decode()} fehlt")
+            xml = xml.replace(old, new, 1)
+        result = io.BytesIO()
+        with zipfile.ZipFile(result, "w") as corrected:
+            for entry in original.infolist():
+                corrected.writestr(entry, xml if entry.filename == sheet else original.read(entry))
+        return result.getvalue()
+
+
 def adapt_case_zip(source: Path, target: Path, *, pdf_only: bool) -> int:
     allowed = {".pdf"} if pdf_only else {".docx", ".xlsx", ".pdf"}
     seen = set()
@@ -119,7 +140,10 @@ def adapt_case_zip(source: Path, target: Path, *, pdf_only: bool) -> int:
             if Path(name).suffix.lower() not in allowed or name.casefold() in seen:
                 raise ValueError(f"Unerwartete oder doppelte Arbeitsdatei: {name}")
             seen.add(name.casefold())
-            write_member(output, name, original.read(item))
+            data = original.read(item)
+            if source.name == "testakte-mietrueckstand-meier-wilhelmstrasse.zip" and name == "sap__sap-statusauszug.xlsx":
+                data = repair_sap_separators(data)
+            write_member(output, name, data)
     return len(seen)
 
 
