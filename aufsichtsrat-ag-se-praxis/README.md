@@ -1,5 +1,9 @@
 # AG/SE-Aufsichtsrat Praxis
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Aufsichtsratsentscheidung mit Informations- und Haftungsprüfung vorbereiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/aufsichtsrat-ag-se-praxis.md#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/protokoll/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/aufsichtsrat-ag-se-praxis.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/aufsichtsrat-ag-se-praxis.md).
 
-Startsatz für AG/SE-Aufsichtsrat Praxis:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für AG/SE-Aufsichtsrat Praxis**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Prüfen Sie die Beschlussreife einer Investitionszustimmung unseres AG-Aufsichtsrats.
 
 ## Downloads
 
@@ -120,7 +124,7 @@ English: Complete list of all 9 skills in this plugin. Both links in each row do
 | [`gesellschafter-und-beschlussfassung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/gesellschafter-und-beschlussfassung-bearbeiten/SKILL.md) | AG/SE-Aufsichtsrat Praxis: Gesellschafter und Beschlussfassung: Einladung, Stimmrecht, Mehrheiten, Informationsrecht, Treuepflicht und Minderheitenschutz im konkreten Konflikt bearbeiten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/gesellschafter-und-beschlussfassung-bearbeiten/SKILL.md) |
 | [`gruendung-und-gesellschaftsvertrag-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/gruendung-und-gesellschaftsvertrag-bearbeiten/SKILL.md) | AG/SE-Aufsichtsrat Praxis: Gründung und Gesellschaftsvertrag: Rechtsform, Kapital, Satzung, Beteiligung und Vollzug bis zum abgestimmten Gründungstext führen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/gruendung-und-gesellschaftsvertrag-bearbeiten/SKILL.md) |
 | [`haftung-und-gesellschaftsstreit-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/haftung-und-gesellschaftsstreit-bearbeiten/SKILL.md) | AG/SE-Aufsichtsrat Praxis: Haftung und Gesellschaftsstreit: Pflichtverletzung, Anspruchsinhaber, Darlegung, Eilrechtsschutz und Einigung zu einem begründeten Arbeitsprodukt führen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/haftung-und-gesellschaftsstreit-bearbeiten/SKILL.md) |
-| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/juristischer-argumentationskern/SKILL.md) | Aufsichtsratsentscheidung mit Informations- und Haftungsprüfung vorbereiten. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert beschlussfähige Aufsichtsratsvorlage mit konkretem Beschlusstext, Bedingungen,... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/juristischer-argumentationskern/SKILL.md) |
+| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/juristischer-argumentationskern/SKILL.md) | Aufsichtsratsentscheidung mit Informations- und Haftungsprüfung vorbereiten. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert beschlussfähige Aufsichtsratsvorlage mit konkretem Beschlusstext, Bedingungen, Informationslücken und dokumentierter Überwachungs- oder Regressentscheidung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/juristischer-argumentationskern/SKILL.md) |
 | [`kapital-und-strukturmassnahmen-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/kapital-und-strukturmassnahmen-bearbeiten/SKILL.md) | AG/SE-Aufsichtsrat Praxis: Kapital und Strukturmaßnahmen: Finanzierung, Kapitalerhaltung, Umwandlung, Übertragung und Ausscheiden mit den Vertrags- und Registerunterlagen abgleichen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/kapital-und-strukturmassnahmen-bearbeiten/SKILL.md) |
 | [`organe-und-vertretung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/organe-und-vertretung-bearbeiten/SKILL.md) | AG/SE-Aufsichtsrat Praxis: Organe und Vertretung: Geschäftsführung, Aufsichtsrat, Bestellung, Abberufung, Vollmacht und Vertretungsmacht anhand der Beschlüsse prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/organe-und-vertretung-bearbeiten/SKILL.md) |
 | [`register-und-vollzug-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/register-und-vollzug-bearbeiten/SKILL.md) | AG/SE-Aufsichtsrat Praxis: Register und Vollzug: Anmeldung, Gesellschafterliste, Publizität, Nachweise und Zwischenverfügung bis zum einreichbaren Dokument bearbeiten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=aufsichtsrat-ag-se-praxis/skills/register-und-vollzug-bearbeiten/SKILL.md) |

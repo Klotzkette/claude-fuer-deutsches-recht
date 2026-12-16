@@ -1,5 +1,7 @@
 # jurastudium
 
+**Hauptskill** · [Juristischen Lernfall schrittweise lösen und erklären (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=jurastudium/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../jurastudium/README.md#zugeordnete-testakten)
+
 **8 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../jurastudium/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

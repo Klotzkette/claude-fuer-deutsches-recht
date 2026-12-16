@@ -1,5 +1,7 @@
 # bauwirtschaft-fortgeschrittene
 
+**Hauptskill** · [Komplexen Bauvorgang entscheidungsreif bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauwirtschaft-rundum/bauwirtschaft-fortgeschrittene/skills/projektvorgang-steuern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../bauwirtschaft-rundum/bauwirtschaft-fortgeschrittene/README.md#zugeordnete-testakten)
+
 **8 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../bauwirtschaft-rundum/bauwirtschaft-fortgeschrittene/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

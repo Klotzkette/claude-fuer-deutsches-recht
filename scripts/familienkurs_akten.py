@@ -1,6 +1,6 @@
 """Quellen und Navigation der fallweise gestuften Familienrechts-Kursausgabe."""
 
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
 import re
 
 from testakte_disclaimer import NOTICE_MARKDOWN
@@ -54,6 +54,7 @@ ORIGINALKOPIEN = {
     },
 }
 KURSORDNER = {"Grundakte", "Nachlieferung"}
+KURSSTART = Path("Grundakte/Kursstart.md")
 DOWNLOADS = "docs/downloads/familienrecht"
 PAKET = "familienrecht-einfuehrungskurs.zip"
 README_START = "<!-- BEGIN familienrecht-kursakte -->"

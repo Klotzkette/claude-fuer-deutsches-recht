@@ -84,6 +84,12 @@ def fallquellen(root: Path = ROOT) -> dict[str, dict]:
                     for p in folder.rglob("*")
                 ):
                     katalog.setdefault(folder.relative_to(root).as_posix(), {"id": folder.name})
+    for page in (root / "docs/fallwerkstatt").glob("*/README.md"):
+        folder = page.parent
+        ident = "fallwerkstatt-" + folder.name
+        if not (folder / "downloads" / f"testakte-{ident}.zip").is_file():
+            raise ValueError(f"{ident}: Originalakte fehlt")
+        katalog[folder.relative_to(root).as_posix()] = {"id": ident}
     if (root / GVB / "README.md").is_file():
         katalog[GVB] = {"id": "sektorenvergabe-gvb-berlin"}
 

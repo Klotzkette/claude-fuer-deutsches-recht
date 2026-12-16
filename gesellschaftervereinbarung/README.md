@@ -1,5 +1,9 @@
 # Gesellschaftervereinbarung
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Gesellschaftervereinbarung vom Interessenkonflikt zum Vertrag ausarbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gesellschaftervereinbarung/skills/vereinbarung-erstellen/SKILL.md) · [Einzelaufgabe wählen](../skills-index/gesellschaftervereinbarung.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/gesellschaftervereinbarung.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/gesellschaftervereinbarung.md).
 
-Startsatz für Gesellschaftervereinbarung:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Gesellschaftervereinbarung**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Entwirf aus diesem Term Sheet die Gesellschaftervereinbarung für unsere GmbH.
 
 ## Downloads
 
@@ -158,6 +162,6 @@ English: Complete list of all 11 skills in this plugin. Both links in each row d
 | [`mitspracherechte-gestalten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gesellschaftervereinbarung/skills/mitspracherechte-gestalten/SKILL.md) | Gestaltet Gesellschaftermehrheiten, Beirat, Informationsrechte und Zustimmungsvorbehalte für konkrete GmbH-Beteiligungen. Prüft Nenner, Interessenkonflikte und die Abstimmung von Satzung und Nebenvereinbarung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gesellschaftervereinbarung/skills/mitspracherechte-gestalten/SKILL.md) |
 | [`rechte-und-gruenderleistungen-sichern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gesellschaftervereinbarung/skills/rechte-und-gruenderleistungen-sichern/SKILL.md) | Klärt Software, Erfindungen, Marken, Gründerleistungen und Wettbewerbsbindungen vor einer Beteiligungsrunde. Erstellt konkrete Rechteübertragungen, Nachforderungen und Vollzugsbedingungen statt pauschaler Eigentumsgarantien. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gesellschaftervereinbarung/skills/rechte-und-gruenderleistungen-sichern/SKILL.md) |
 | [`term-sheet-verhandeln`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gesellschaftervereinbarung/skills/term-sheet-verhandeln/SKILL.md) | Entwirft und überarbeitet Term Sheets für GmbH-Beteiligungen. Trennt unverbindliche Eckpunkte von bindenden Nebenabreden und übersetzt widersprüchliche Investorenwünsche in konkrete verhandelbare Regelungen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gesellschaftervereinbarung/skills/term-sheet-verhandeln/SKILL.md) |
-| [`vereinbarung-erstellen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gesellschaftervereinbarung/skills/vereinbarung-erstellen/SKILL.md) | Gesellschaftervereinbarung vom Interessenkonflikt zum Vertrag ausarbeiten. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert zusammenhängenden Vereinbarungsentwurf mit Definitionen, konkreten Auslösern, Rec... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gesellschaftervereinbarung/skills/vereinbarung-erstellen/SKILL.md) |
+| [`vereinbarung-erstellen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gesellschaftervereinbarung/skills/vereinbarung-erstellen/SKILL.md) | Gesellschaftervereinbarung vom Interessenkonflikt zum Vertrag ausarbeiten. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert zusammenhängenden Vereinbarungsentwurf mit Definitionen, konkreten Auslösern, Rechtsfolgen und abgestimmtem Verhältnis zur Satzung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gesellschaftervereinbarung/skills/vereinbarung-erstellen/SKILL.md) |
 
 <!-- END SKILLS-OVERVIEW (auto-generated) -->

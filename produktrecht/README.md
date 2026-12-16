@@ -1,5 +1,9 @@
 # Produkthaftung und Produktrecht (Plugin `produktrecht`)
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Produktfall bis zur begründeten Sicherheitsmaßnahme führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/produktrecht.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/produktrecht.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/produktrecht.md).
 
-Startsatz für Produkthaftung und Produktrecht (Plugin `produktrecht`):
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Produkthaftung und Produktrecht (Plugin `produktrecht`)**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Entwirf Rückruf und Maßnahmenplan für unsere gefährliche Produktcharge.
 
 ## Downloads
 
@@ -249,7 +253,7 @@ English: Complete list of all 10 skills in this plugin. Both links in each row d
 | [`fehler-und-risiko-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/fehler-und-risiko-bearbeiten/SKILL.md) | Produkthaftung und Produktrecht: Fehler und Risiko: Konstruktion, Fabrikation, Instruktion, Software, Update, Cyberrisiko und vorhersehbare Verwendung trennen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/fehler-und-risiko-bearbeiten/SKILL.md) |
 | [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/juristischer-argumentationskern/SKILL.md) | Produktfall bis zur begründeten Sicherheitsmaßnahme führen. Verarbeitet vorhandene Unterlagen, verbindet entscheidende Fachprüfungen und belegte Quellen, erstellt das beauftragte Ergebnis und führt denselben Vorgang nach neuen Angaben fort. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/juristischer-argumentationskern/SKILL.md) |
 | [`pflichten-und-belege-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/pflichten-und-belege-bearbeiten/SKILL.md) | Produkthaftung und Produktrecht: Pflichten und Belege: technische Norm, Test, Anleitung, Warnung, Reklamation, Produktbeobachtung und Marktüberwachung prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/pflichten-und-belege-bearbeiten/SKILL.md) |
-| [`produkt-und-rolle-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/produkt-und-rolle-bearbeiten/SKILL.md) | Für Produktrecht und Produkthaftung: Produkt und Rolle: Hersteller, Importeur, Händler, Fulfilment, Plattform, Betreiber oder Geschädigter bestimmen. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach dem konkreten Auft... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/produkt-und-rolle-bearbeiten/SKILL.md) |
+| [`produkt-und-rolle-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/produkt-und-rolle-bearbeiten/SKILL.md) | Für Produktrecht und Produkthaftung: Produkt und Rolle: Hersteller, Importeur, Händler, Fulfilment, Plattform, Betreiber oder Geschädigter bestimmen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/produkt-und-rolle-bearbeiten/SKILL.md) |
 | [`reaktion-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/reaktion-bearbeiten/SKILL.md) | Produkthaftung und Produktrecht: Reaktion: Korrektur, Warnung, Rückruf, Behördenmeldung, Kundenkommunikation und Beweissicherung planen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/reaktion-bearbeiten/SKILL.md) |
 | [`unterlagen-und-quellen-auswerten-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) | Produkthaftung und Produktrecht: Unterlagen und Quellen auswerten: Akte, Belege, Chronologie, Recherche und entscheidende Lücken für den konkreten Fachauftrag nachvollziehbar erschließen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) |
 | [`workflow-kaltstart-und-routing`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/workflow-kaltstart-und-routing/SKILL.md) | Für Kaltstart und Routing: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: Produkthaftung und Produktrecht. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=produktrecht/skills/workflow-kaltstart-und-routing/SKILL.md) |

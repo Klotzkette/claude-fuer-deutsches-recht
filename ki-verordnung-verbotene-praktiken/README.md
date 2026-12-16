@@ -1,5 +1,9 @@
 # KI-Verordnung: Verbotene Praktiken
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Verbotene KI-Praktiken anhand der tatsächlichen Wirkung prüfen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-verordnung-verbotene-praktiken/skills/verbotene-ki-praktiken-loesen/SKILL.md) · [Einzelaufgabe wählen](../skills-index/ki-verordnung-verbotene-praktiken.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/ki-verordnung-verbotene-praktiken.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/ki-verordnung-verbotene-praktiken.md).
 
-Startsatz für KI-Verordnung: Verbotene Praktiken:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für KI-Verordnung: Verbotene Praktiken**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Prüfen Sie, ob unser KI-Assistent durch die beschriebenen Druckdialoge eine verbotene Praxis ausübt, und entwerfen Sie den Anbieterbrief.
 
 ## Downloads
 
@@ -168,6 +172,6 @@ English: Complete list of all 11 skills in this plugin. Both links in each row d
 | [`schutzbeduerftigkeit-ausnutzung-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-verordnung-verbotene-praktiken/skills/schutzbeduerftigkeit-ausnutzung-pruefen/SKILL.md) | Prüft KI-Ausnutzung von Alter, Behinderung oder sozialer beziehungsweise wirtschaftlicher Schutzbedürftigkeit, wesentliche Verhaltensänderung und erheblichen Schaden. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-verordnung-verbotene-praktiken/skills/schutzbeduerftigkeit-ausnutzung-pruefen/SKILL.md) |
 | [`soziale-bewertung-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-verordnung-verbotene-praktiken/skills/soziale-bewertung-pruefen/SKILL.md) | Prüft KI-gestützte soziale Bewertung über Zeit, kontextfremde Nachteile sowie ungerechtfertigte oder unverhältnismäßige Benachteiligung und erstellt eine Daten-Verwendungs-Matrix. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-verordnung-verbotene-praktiken/skills/soziale-bewertung-pruefen/SKILL.md) |
 | [`straftatprognosen-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-verordnung-verbotene-praktiken/skills/straftatprognosen-pruefen/SKILL.md) | Prüft personenbezogene KI-Straftatprognosen, die ausschließliche Grundlage in Profiling oder persönlichen Merkmalen sowie die eng begrenzte Unterstützung tatsachengestützter menschlicher Bewertung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-verordnung-verbotene-praktiken/skills/straftatprognosen-pruefen/SKILL.md) |
-| [`verbotene-ki-praktiken-loesen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-verordnung-verbotene-praktiken/skills/verbotene-ki-praktiken-loesen/SKILL.md) | Verbotene KI-Praktiken anhand der tatsächlichen Wirkung prüfen. Verarbeitet vorhandene Unterlagen, verbindet entscheidende Fachprüfungen und belegte Quellen, erstellt das beauftragte Ergebnis und führt denselben Vorgang nach neuen Angabe... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-verordnung-verbotene-praktiken/skills/verbotene-ki-praktiken-loesen/SKILL.md) |
+| [`verbotene-ki-praktiken-loesen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-verordnung-verbotene-praktiken/skills/verbotene-ki-praktiken-loesen/SKILL.md) | Verbotene KI-Praktiken anhand der tatsächlichen Wirkung prüfen. Verarbeitet vorhandene Unterlagen, verbindet entscheidende Fachprüfungen und belegte Quellen, erstellt das beauftragte Ergebnis und führt denselben Vorgang nach neuen Angaben fort. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=ki-verordnung-verbotene-praktiken/skills/verbotene-ki-praktiken-loesen/SKILL.md) |
 
 <!-- END SKILLS-OVERVIEW (auto-generated) -->

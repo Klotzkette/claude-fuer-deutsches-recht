@@ -1,5 +1,9 @@
 # Kommunalrecht der Länder
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Kommunalen Vorgang bis zum wirksamen Beschluss bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/kommunalrecht-laender.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/kommunalrecht-laender.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/kommunalrecht-laender.md).
 
-Startsatz für Kommunalrecht der Länder:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Kommunalrecht der Länder**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Prüfe eine Ratsabstimmung in NRW mit Enthaltungen.
 
 ## Downloads
 
@@ -133,12 +137,12 @@ English: Complete list of all 7 skills in this plugin. Both links in each row do
 
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
-| [`abgaben-haushalt-und-unternehmen-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/abgaben-haushalt-und-unternehmen-bearbeiten/SKILL.md) | Für Kommunalverfassungs-, Satzungs- und Kommunalabgabenrecht: Abgaben Haushalt und Unternehmen: Gebühr, Abgabe, Haushalt, Unternehmen und interkommunale Zusammenarbeit nachvollziehbar prüfen. Vollständige Fachanweisungen und lokale Vorla... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/abgaben-haushalt-und-unternehmen-bearbeiten/SKILL.md) |
-| [`aufsicht-und-rechtsschutz-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/aufsicht-und-rechtsschutz-bearbeiten/SKILL.md) | Für Kommunalverfassungs-, Satzungs- und Kommunalabgabenrecht: Aufsicht und Rechtsschutz: Aufsicht, Kommunalstreit und Eilrechtsschutz mit Zuständigkeit, Antrag und Belegen vorbereiten. Vollständige Fachanweisungen und lokale Vorlagen wer... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/aufsicht-und-rechtsschutz-bearbeiten/SKILL.md) |
-| [`beschluss-sitzung-und-beteiligung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/beschluss-sitzung-und-beteiligung-bearbeiten/SKILL.md) | Für Kommunalverfassungs-, Satzungs- und Kommunalabgabenrecht: Beschluss Sitzung und Beteiligung: Beschluss, Sitzung, Befangenheit, Informationsrecht und Bürgerbeteiligung verfahrensrichtig bearbeiten. Vollständige Fachanweisungen und lok... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/beschluss-sitzung-und-beteiligung-bearbeiten/SKILL.md) |
+| [`abgaben-haushalt-und-unternehmen-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/abgaben-haushalt-und-unternehmen-bearbeiten/SKILL.md) | Für Kommunalverfassungs-, Satzungs- und Kommunalabgabenrecht: Abgaben Haushalt und Unternehmen: Gebühr, Abgabe, Haushalt, Unternehmen und interkommunale Zusammenarbeit nachvollziehbar prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/abgaben-haushalt-und-unternehmen-bearbeiten/SKILL.md) |
+| [`aufsicht-und-rechtsschutz-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/aufsicht-und-rechtsschutz-bearbeiten/SKILL.md) | Für Kommunalverfassungs-, Satzungs- und Kommunalabgabenrecht: Aufsicht und Rechtsschutz: Aufsicht, Kommunalstreit und Eilrechtsschutz mit Zuständigkeit, Antrag und Belegen vorbereiten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/aufsicht-und-rechtsschutz-bearbeiten/SKILL.md) |
+| [`beschluss-sitzung-und-beteiligung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/beschluss-sitzung-und-beteiligung-bearbeiten/SKILL.md) | Für Kommunalverfassungs-, Satzungs- und Kommunalabgabenrecht: Beschluss Sitzung und Beteiligung: Beschluss, Sitzung, Befangenheit, Informationsrecht und Bürgerbeteiligung verfahrensrichtig bearbeiten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/beschluss-sitzung-und-beteiligung-bearbeiten/SKILL.md) |
 | [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/juristischer-argumentationskern/SKILL.md) | Kommunalen Vorgang bis zum wirksamen Beschluss bearbeiten. Verarbeitet vorhandene Unterlagen, prüft entscheidende Fachfragen und führt den Auftrag zum vollständig formulierten Ergebnis. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/juristischer-argumentationskern/SKILL.md) |
 | [`kaltstart-triage`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/kaltstart-triage/SKILL.md) | Für Kommunalrecht der Länder - Allgemeiner Einstieg: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/kaltstart-triage/SKILL.md) |
-| [`landesrecht-und-zustaendigkeit-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/landesrecht-und-zustaendigkeit-bearbeiten/SKILL.md) | Für Kommunalverfassungs-, Satzungs- und Kommunalabgabenrecht: Landesrecht und Zuständigkeit: Maßgebliches Landesrecht, Kommunalorgan, Kompetenz und Rechtsverhältnis bestimmen. Vollständige Fachanweisungen und lokale Vorlagen werden gezie... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/landesrecht-und-zustaendigkeit-bearbeiten/SKILL.md) |
-| [`satzung-und-oeffentliche-einrichtung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/satzung-und-oeffentliche-einrichtung-bearbeiten/SKILL.md) | Für Kommunalverfassungs-, Satzungs- und Kommunalabgabenrecht: Satzung und öffentliche Einrichtung: Einrichtung, Satzung, Benutzung und fachliche Aufgaben mit Landes- und Kommunalrecht abgleichen. Vollständige Fachanweisungen und lokale V... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/satzung-und-oeffentliche-einrichtung-bearbeiten/SKILL.md) |
+| [`landesrecht-und-zustaendigkeit-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/landesrecht-und-zustaendigkeit-bearbeiten/SKILL.md) | Für Kommunalverfassungs-, Satzungs- und Kommunalabgabenrecht: Landesrecht und Zuständigkeit: Maßgebliches Landesrecht, Kommunalorgan, Kompetenz und Rechtsverhältnis bestimmen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/landesrecht-und-zustaendigkeit-bearbeiten/SKILL.md) |
+| [`satzung-und-oeffentliche-einrichtung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/satzung-und-oeffentliche-einrichtung-bearbeiten/SKILL.md) | Für Kommunalverfassungs-, Satzungs- und Kommunalabgabenrecht: Satzung und öffentliche Einrichtung: Einrichtung, Satzung, Benutzung und fachliche Aufgaben mit Landes- und Kommunalrecht abgleichen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=kommunalrecht-laender/skills/satzung-und-oeffentliche-einrichtung-bearbeiten/SKILL.md) |
 
 <!-- END SKILLS-OVERVIEW (auto-generated) -->

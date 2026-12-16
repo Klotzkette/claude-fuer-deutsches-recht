@@ -1,5 +1,9 @@
 # Staatsanwaltschaft und Amtsanwaltschaft
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Ermittlungsverfahren bis zur begründeten Abschlussverfügung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/staatsanwaltschaft-amtsanwaltschaft/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../../skills-index/staatsanwaltschaft-amtsanwaltschaft.md#skills-in-diesem-plugin) · [Testakten](testakte/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

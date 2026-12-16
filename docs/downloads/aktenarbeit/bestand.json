@@ -1221,6 +1221,652 @@
       ]
     },
     {
+      "id": "fallwerkstatt-anschluss",
+      "titel": "Der Anschluss über dem Laden",
+      "quelle": "docs/fallwerkstatt/anschluss/README.md",
+      "fallpfad": "docs/fallwerkstatt/anschluss",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-anschluss/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "c49ec6bb166b130f879d05a95fd0b7a72a9e4764f8cc5a70e8fd5075060c68e5"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-anschluss/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "abcd0eb7f7845dfd477e360822cc0863ecb46fb739de0e3822d715a62f752213"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-anschluss/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "34b252d8de6d111f4c87a0bac053bf844240738c81aa536d139269821bd9ced5"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-anschluss/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "46d11d868c0e68fd0f21dfd832e92d081128c78acb04bcfa2c3a21d067f4b9a7"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/anschluss/downloads/testakte-fallwerkstatt-anschluss.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/anschluss/downloads/testakte-fallwerkstatt-anschluss.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/anschluss/downloads/testakte-fallwerkstatt-anschluss.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-delegierte",
+      "titel": "Die Liste vor der Saaltür",
+      "quelle": "docs/fallwerkstatt/delegierte/README.md",
+      "fallpfad": "docs/fallwerkstatt/delegierte",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-delegierte/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "df1e7d89ec2757d5b260902bc45ee5b6c4c21c9a7215e8237566155950117087"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-delegierte/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "f8304039cdea72a2b949e4ffeaeb47f9a31d1d332cf26ce6faf5ba7ffa1426d3"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-delegierte/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "8b946f167f36a918a6fa248aebd4967c157fa6d33aabed3953a4bd57e7c1d75a"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-delegierte/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "a7028f3c26402f277a13eafbc5bb6245dce66b37d06535f9f0946026f0f20611"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/delegierte/downloads/testakte-fallwerkstatt-delegierte.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/delegierte/downloads/testakte-fallwerkstatt-delegierte.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/delegierte/downloads/testakte-fallwerkstatt-delegierte.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-depotreinigung",
+      "titel": "Nachtschicht im Betriebshof Kranich",
+      "quelle": "docs/fallwerkstatt/depotreinigung/README.md",
+      "fallpfad": "docs/fallwerkstatt/depotreinigung",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-depotreinigung/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "99dcbfd46fce9142ba89d94c720cd77a72385a44504e447f37bc646d5614fc54"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-depotreinigung/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "d91573587a02305fb7e93ea7278a12e323a93aa4f600772cb455e0e0da66fc15"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-depotreinigung/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "7ba8d8ea062040c38bb95bbe007b626e84a0aab3396c0657cdbfff82de315311"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-depotreinigung/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "98c0c9e020259b6e7f550521ff9d5229bb2310f655e15b34627805e5716efb59"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/depotreinigung/downloads/testakte-fallwerkstatt-depotreinigung.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/depotreinigung/downloads/testakte-fallwerkstatt-depotreinigung.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/depotreinigung/downloads/testakte-fallwerkstatt-depotreinigung.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-druckrechte",
+      "titel": "Die US-Ausgabe von „Harbor Lights“",
+      "quelle": "docs/fallwerkstatt/druckrechte/README.md",
+      "fallpfad": "docs/fallwerkstatt/druckrechte",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-druckrechte/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "b98cdefecc5299a74335105f47ad9689e66b206cd4427a7e9b2244c6f0ab7065"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-druckrechte/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "382c0008b659cd60db5e5316ff9ee9eda79d77064c273d8ca08a3482b4d92eef"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-druckrechte/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "29625bdb1afea85f0b3c16759a409a7dcffb46599811cb6e387d0961490c6a7c"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-druckrechte/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "888ade930d6379e3ec28314be0a9b1c36f64f24699aaaddaf9a517e7f1313447"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/druckrechte/downloads/testakte-fallwerkstatt-druckrechte.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/druckrechte/downloads/testakte-fallwerkstatt-druckrechte.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/druckrechte/downloads/testakte-fallwerkstatt-druckrechte.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-heizkosten",
+      "titel": "Der Brief an die falsche Etage",
+      "quelle": "docs/fallwerkstatt/heizkosten/README.md",
+      "fallpfad": "docs/fallwerkstatt/heizkosten",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-heizkosten/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "910e3c460c037bd96eb204fa325e95dc6b4b791574a667c8ffd77b75725d43d3"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-heizkosten/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "1263f4c9ad8771336a10fa3634f8b6e1e54c469ac57afd1aec22e96d526eaa0d"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-heizkosten/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "0768dc2863e9ff037b746427534de86884234211edea0ef60ac5287ff948dcba"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-heizkosten/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "02e560798c83734187bb4c3f90b79c93a728f90a988f37b62739419239bf7c80"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/heizkosten/downloads/testakte-fallwerkstatt-heizkosten.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/heizkosten/downloads/testakte-fallwerkstatt-heizkosten.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/heizkosten/downloads/testakte-fallwerkstatt-heizkosten.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-hofzufahrt",
+      "titel": "Das Tor zur alten Färberei",
+      "quelle": "docs/fallwerkstatt/hofzufahrt/README.md",
+      "fallpfad": "docs/fallwerkstatt/hofzufahrt",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-hofzufahrt/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "4f6c99ee64d33ec2ea4bd55b4779754ceb06cf49872e629562e22fffcd28fdff"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-hofzufahrt/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "a6a9f849d75bf09a8997f827bcc3024608d4e135c206c3a1ab87e44671e709c4"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-hofzufahrt/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "e08649bb91eabf53fac23d8716aa700f84728fd7d6ca515d3c6f1020206c86e5"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-hofzufahrt/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "4cfc96a503eef3a94f4f29fad272175d640130f3ca023078a90fe857e58bbc57"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/hofzufahrt/downloads/testakte-fallwerkstatt-hofzufahrt.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/hofzufahrt/downloads/testakte-fallwerkstatt-hofzufahrt.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/hofzufahrt/downloads/testakte-fallwerkstatt-hofzufahrt.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-laborzeiten",
+      "titel": "Die Messreihe am Deich",
+      "quelle": "docs/fallwerkstatt/laborzeiten/README.md",
+      "fallpfad": "docs/fallwerkstatt/laborzeiten",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-laborzeiten/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "1e7e21e330189cefa21e00f67749d2432552e948ff3396c5f07a9d4608aae82f"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-laborzeiten/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "5e964b5da9d0bee535800cf9c76b1bb15e591bc0d77d33465af5b2cc15f42ced"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-laborzeiten/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "f70a62114eb1959316a317211547886063b82101ad29cd82e5d0de897172676e"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-laborzeiten/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "d5ea826343159efde7c9786f1de7c9e0b225d023a59780968c88db52cd307da6"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/laborzeiten/downloads/testakte-fallwerkstatt-laborzeiten.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/laborzeiten/downloads/testakte-fallwerkstatt-laborzeiten.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/laborzeiten/downloads/testakte-fallwerkstatt-laborzeiten.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-meldung",
+      "titel": "Die Nachricht für den Mietertreff",
+      "quelle": "docs/fallwerkstatt/meldung/README.md",
+      "fallpfad": "docs/fallwerkstatt/meldung",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-meldung/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "d5445351fcccf83dc314c6e8b0191a6e8d6ebc52aa18d2bb8daed087302ef0b6"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-meldung/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "1e027eb1aabbe10b1b52e55165ede480cd8d359625077f0acd290dae571303e5"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-meldung/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "d94e09d258243b172809551d9ab1f67dbf8242e059a255be7fea25f43df83261"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-meldung/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "c6e41ef82f45bd107812498a098bcd7bf18de72ca37beab2a1902dcb9f545769"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/meldung/downloads/testakte-fallwerkstatt-meldung.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/meldung/downloads/testakte-fallwerkstatt-meldung.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/meldung/downloads/testakte-fallwerkstatt-meldung.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-nachweise",
+      "titel": "Der zweite Umschlag",
+      "quelle": "docs/fallwerkstatt/nachweise/README.md",
+      "fallpfad": "docs/fallwerkstatt/nachweise",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-nachweise/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "4924442d76286c40a1e5047f7eecef6cb4881906b73c67a201bfe3f2c7cb044f"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-nachweise/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "e8691ab44edf013bbb6cb4996105f9ddc539d51f1688bf3510fd615e16c2eda3"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-nachweise/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "02771d09540e426a0bf506cb858a40dae245ef9ffb0dc36607ac0d7c73c61d4f"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-nachweise/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "0a2bbe360b0e12cba9540697b5d0400df873db5fc0d214627074b248cf16b60f"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/nachweise/downloads/testakte-fallwerkstatt-nachweise.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/nachweise/downloads/testakte-fallwerkstatt-nachweise.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/nachweise/downloads/testakte-fallwerkstatt-nachweise.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-nebenraum",
+      "titel": "Die Besprechung im Nebenraum",
+      "quelle": "docs/fallwerkstatt/nebenraum/README.md",
+      "fallpfad": "docs/fallwerkstatt/nebenraum",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-nebenraum/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "857a17f835bdae59c182c4e69040a053abd173198f035822e46d4ced38704b17"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-nebenraum/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "80c8993d6133316d090ff8cbd9ae958530c9b5bfd70cc1a98116159cdd3cd7bb"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-nebenraum/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "400bf3a9f3c42404681d9082cf50c537b5e0ab21f049577906f1c09e3e7f254b"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-nebenraum/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "05339b12a6a253bcfd3e00b06bd43860328aacbc93a673c529ba85d3fe1256db"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/nebenraum/downloads/testakte-fallwerkstatt-nebenraum.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/nebenraum/downloads/testakte-fallwerkstatt-nebenraum.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/nebenraum/downloads/testakte-fallwerkstatt-nebenraum.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-praxisrechnung",
+      "titel": "Eine Rechnung nach dem Kontrolltermin",
+      "quelle": "docs/fallwerkstatt/praxisrechnung/README.md",
+      "fallpfad": "docs/fallwerkstatt/praxisrechnung",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-praxisrechnung/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "404f509d162ff325b221e4e24077c9099078ae88b3fcec38951fbd13debb3a4b"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-praxisrechnung/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "666b6e213a8009745508b4f11a10da0ca52cbee8e059fa4bc54d078292164b3b"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-praxisrechnung/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "ab294e7ba7dde1cce5701080ab7acfa7fb60912c47742505824db0cfdaa8ee02"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-praxisrechnung/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "1f23c602dce71fa74dd6b7cad5885c9b40e4daa47d3085d308d2c995fd64ff92"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/praxisrechnung/downloads/testakte-fallwerkstatt-praxisrechnung.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/praxisrechnung/downloads/testakte-fallwerkstatt-praxisrechnung.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/praxisrechnung/downloads/testakte-fallwerkstatt-praxisrechnung.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-protokoll",
+      "titel": "Die Bürgschaft der Tochter",
+      "quelle": "docs/fallwerkstatt/protokoll/README.md",
+      "fallpfad": "docs/fallwerkstatt/protokoll",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-protokoll/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "07a8cb5ca8e196334f4d9fbf1d425b8271a217bc096352e0d18e319b6d2fbf0c"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-protokoll/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "86fc705d6fa37dc3040c06b0898fa41c733b1eedbb7185d609a1d749548c67a4"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-protokoll/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "8bb8b31086c5ca7f4421e1867bd7c387e1c7de366be7298ed7b4ee04eec25e62"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-protokoll/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "a194952279c009d0b97f06b8bfb1164d0a34a136a68d00c1911cb45efa225a98"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/protokoll/downloads/testakte-fallwerkstatt-protokoll.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/protokoll/downloads/testakte-fallwerkstatt-protokoll.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/protokoll/downloads/testakte-fallwerkstatt-protokoll.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-schichtzulage",
+      "titel": "Nachtschicht im Pilotbetrieb",
+      "quelle": "docs/fallwerkstatt/schichtzulage/README.md",
+      "fallpfad": "docs/fallwerkstatt/schichtzulage",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-schichtzulage/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "1f2ad45f766c9b5a47c1dd78e1d81fb840acd51e4d0e6310e6e80c104f9ac559"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-schichtzulage/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "9f88683a0d7fa6d0e27e1cdb4f11145365d4172bc4dc5778edf8a6a3781736eb"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-schichtzulage/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "00f7ff1694c44d121bb4814bb739d2b055558e7082c469843ed108640656320f"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-schichtzulage/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "670557228fcd6d3765e99a028ddec3e913373aa62847ebd5d6f88a98dd97bd31"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/schichtzulage/downloads/testakte-fallwerkstatt-schichtzulage.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/schichtzulage/downloads/testakte-fallwerkstatt-schichtzulage.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/schichtzulage/downloads/testakte-fallwerkstatt-schichtzulage.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-schlussrate",
+      "titel": "The Baltic kiln project",
+      "quelle": "docs/fallwerkstatt/schlussrate/README.md",
+      "fallpfad": "docs/fallwerkstatt/schlussrate",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-schlussrate/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "65a2275d12d27c3de6dc4eef523147c648545b02bc1a3a849485502d92a44bab"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-schlussrate/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "3f52b953b5fef82c79f9d3669bbdaae7f3552eb1c8420809200fe0e5cb2bd386"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-schlussrate/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "ad628c51d55fdc400fab60d1f9e94a1b5602881990ecb86813b52b993c4b99bc"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-schlussrate/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "e43e5b354d66d71acf2592d3cae05419a03a297e32b69124eb811f1497df2a89"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/schlussrate/downloads/testakte-fallwerkstatt-schlussrate.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/schlussrate/downloads/testakte-fallwerkstatt-schlussrate.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/schlussrate/downloads/testakte-fallwerkstatt-schlussrate.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-umleitung",
+      "titel": "Das verschwundene Mischpult",
+      "quelle": "docs/fallwerkstatt/umleitung/README.md",
+      "fallpfad": "docs/fallwerkstatt/umleitung",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-umleitung/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "b491a48676f4fdc8666d2191a4b1a41b68054bfd8829f75d047b987ed41f741f"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-umleitung/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "f5969fb3df39d07292c0f6090e36dfccc1c18f8e013882e573ecc6771813da16"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-umleitung/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "0a0b61e79d1f662fdec5d290a066a399164cae6947e637e953d05021daab217d"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-umleitung/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "95f81a5a1f0615373cc73f9e66c0abbc265957ba32e91e7b34be81a847ba6e8a"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/umleitung/downloads/testakte-fallwerkstatt-umleitung.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/umleitung/downloads/testakte-fallwerkstatt-umleitung.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/umleitung/downloads/testakte-fallwerkstatt-umleitung.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-umstieg",
+      "titel": "Die letzte Verbindung nach Coburg",
+      "quelle": "docs/fallwerkstatt/umstieg/README.md",
+      "fallpfad": "docs/fallwerkstatt/umstieg",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-umstieg/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "f8720a836e30f6a7ee9bf9e78979f5b14fb646ee06d2000ac43ccaab1324577a"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-umstieg/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "5ca1a12a7b80494b6e416fd4d38008e43d5fc28a377ed0e5569c3fc8a0c7e6ba"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-umstieg/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "c54400db7fa8ccd14eec398beb878197e87637a8de0d08a254e0625363f639e7"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-umstieg/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "1131b5962d77f5e2baa183d37cfe1f083da7a210b26760f76d49e6a592ad50d2"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/umstieg/downloads/testakte-fallwerkstatt-umstieg.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/umstieg/downloads/testakte-fallwerkstatt-umstieg.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/umstieg/downloads/testakte-fallwerkstatt-umstieg.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
+      "id": "fallwerkstatt-verpackung",
+      "titel": "Die zwei Paletten mit der grünen Banderole",
+      "quelle": "docs/fallwerkstatt/verpackung/README.md",
+      "fallpfad": "docs/fallwerkstatt/verpackung",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-verpackung/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "4bf49c0a5851c2e3d2f422a0963572ba98b7c9525e3ce8ce8376288185e010b5"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-verpackung/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "6dc76e1be0b5fd30494b144e8be6e7ef23ee5ca3eda511ce11b197a13c69fc3c"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-verpackung/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "b78a38fd8968b08ca36c1c61ca1ce326339994ef3f032f459a1173a61bb1a27f"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/fallwerkstatt-verpackung/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "56f5dfed3fad001c54135a4fb66aa933c5e68e35b81603a6f12064f097052236"
+        }
+      ],
+      "fundstellen": [
+        "docs/fallwerkstatt/verpackung/downloads/testakte-fallwerkstatt-verpackung.zip!Grundakte/01_Auftrag.eml",
+        "docs/fallwerkstatt/verpackung/downloads/testakte-fallwerkstatt-verpackung.zip!Grundakte/02_Unterlage.pdf",
+        "docs/fallwerkstatt/verpackung/downloads/testakte-fallwerkstatt-verpackung.zip!Grundakte/03_Liste.xlsx"
+      ]
+    },
+    {
       "id": "schufa-meldeakte",
       "titel": "Mara Vogt und die gemeldete Stromrechnung",
       "quelle": "fachanwalt-bank-kapitalmarktrecht/testakten/schufa-meldeakte/README.md",
@@ -1880,6 +2526,614 @@
         "scripts/data/grundakten-lebenswelt/lokal.json#/jugendmedienschutz-und-medienangebote~1testakte/unterlagen/0",
         "jugendmedienschutz-und-medienangebote/testakte/lesefassung/G03_Produkthandbuch_Inselatlas.pdf",
         "jugendmedienschutz-und-medienangebote/testakte/lesefassung/G04_Registrierung_Alter_und_Gastzugang.pdf"
+      ]
+    },
+    {
+      "id": "landesrecht-baden-wuerttemberg",
+      "titel": "Anlage zum Schulgesetz · Stuttgart",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-baden-wuerttemberg/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-baden-wuerttemberg",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-baden-wuerttemberg/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "e359e26976835b0f1de0f5b6ddec78d5eb64041d301642b2c4ee226c0e06932e"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-baden-wuerttemberg/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "5f9c48d35a392c7019989f65205273e582f1ed2eb1d7006402a0e95148b14601"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-baden-wuerttemberg/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "8c8d58b560092cc362560bfad4de04afbd6af1d1c1a2d660e4c3eb87ed4f5c63"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-baden-wuerttemberg/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "d635e6893f65e765f8435fbb6d2431ca1a936cb7f1a5c010d7f6fcd1db0eb939"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-baden-wuerttemberg/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-baden-wuerttemberg/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-baden-wuerttemberg/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-bayern",
+      "titel": "Lesungen am Stadtgraben · Augsburg",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-bayern/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-bayern",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-bayern/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "fbe177f76b213098afcd2d8ed565f3c7609493a1bd8faa417936c8d03fe2f477"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-bayern/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "0aba4e0c581083fd04f459bfddd6031718eba31840c98944937bc2d01274e22b"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-bayern/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "7df39611a49e16ca40905b37a76c5b26884bf50301c7cffe11bfa3bdbcfcf00e"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-bayern/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "1656c52c4bf99150b1e746a14f206e6b2fde4731d938b12f3430ed8d327440a0"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-bayern/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-bayern/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-bayern/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-berlin",
+      "titel": "Die vertauschten Umschläge · Berlin",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-berlin/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-berlin",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-berlin/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "753f56d5b64deed05502bb053a67ba1e6acd77323cf03ff92e09b4ec79b2d884"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-berlin/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "889054fa77e678f1349a0fb35a349a4a8a8406f1772667d47d1263d009bde482"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-berlin/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "1380f5e1939e97f83951a91fcd2f6d844d1ce9c1a977c6548f9554a674851a0d"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-berlin/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "ccd74bcba03440d8398bb874ab03d3a2249cb03b48cd0b8ed071f105ee2e438a"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-berlin/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-berlin/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-berlin/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-brandenburg",
+      "titel": "Hinweisschilder am Bahnhof · Cottbus",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-brandenburg/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-brandenburg",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-brandenburg/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "de6661aca83b9b6a2993066a1088761ea24f08a4d35d6a4fa2c6b58e7174f95a"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-brandenburg/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "0c24b3725afde6201d468450ed7adde8046707270331c72438ad5050593d18f3"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-brandenburg/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "0419e7025a0583476ff8078294ccd2d22f055359045e5a5fc9e0b4895be22f19"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-brandenburg/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "b89ebe97ce49c9f8cceb230d6b585ae547147e6e9e53a0fb077f5720cec54fd4"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-brandenburg/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-brandenburg/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-brandenburg/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-bremen",
+      "titel": "Stimmen aus zwei Wahlbereichen · Bremerhaven",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-bremen/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-bremen",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-bremen/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "2e1572d8f3ca41beea372b6e52b04f54193b90f3dd00901f12eaf563b4509d88"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-bremen/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "277ddb4371aead2d0adbb560b01c0b6c616f1f84d62543c1e025639c4a45435b"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-bremen/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "6f92af92a6489c17addd954f98dc7be427d29e70756318f644da74e1ed7a7001"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-bremen/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "d1909ad299e88de7f9a5da94fcdb7ff13efe8671d6b6f3efcac8d8c47f1f7316"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-bremen/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-bremen/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-bremen/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-hamburg",
+      "titel": "Eine Vorlage mit zwei Zielen · Hamburg",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-hamburg/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-hamburg",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-hamburg/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "0d57b38dfb86e82ff7e3fd50a0e117353303c5b6028055181f1bf3a81a4105ff"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-hamburg/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "68617b6a2756e11fbf66aeb9347e5e082d79ae483e7401a33c7a1599406b3c92"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-hamburg/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "444cb6b12388f83175570c543551f20f5c902a77310dd61b4087d9da44a83d8d"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-hamburg/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "187fb714dd5e5f1cb037ae5bb2e256301baaa7c34013545cfbf4e20bb9c5caf0"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-hamburg/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-hamburg/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-hamburg/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-hessen",
+      "titel": "Eine Datei im Gerichtsfach · Kassel",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-hessen/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-hessen",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-hessen/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "f4da773a438d8f5b9330dc15c0885cb3189004decc972928fa7454f03b79ca75"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-hessen/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "5ef53102f2cb506030a51a2f8502b09bf440495793e40d0a74246ef13fe13463"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-hessen/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "e72c9d43f5c96b83d865573f52f4d2a0824ef3c46226971b63a4caf7f85d10b6"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-hessen/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "f4dee896d2576cb4188fbd2e0968167e21a7241f42afa7edc8edc83316dbe57b"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-hessen/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-hessen/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-hessen/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-mecklenburg-vorpommern",
+      "titel": "Öffnungszeiten am See · Schwerin",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-mecklenburg-vorpommern/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-mecklenburg-vorpommern",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-mecklenburg-vorpommern/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "11f250407a903c82433e8af1068ba42eaf9e9574c953fa2218829e42d19fb4da"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-mecklenburg-vorpommern/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "2d025eafcf7b967c464e40cd32dceccd5fd0f7bddfaa6c773e7755f53cbd12db"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-mecklenburg-vorpommern/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "f452d8b090f14349468195730fc9be5d3c5dacdbea99f0a05b3fc13fc8ed730e"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-mecklenburg-vorpommern/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "3b439ac9d5c265f2a5acf8e6bd38c83007251bce7f531b832f851e960b50081f"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-mecklenburg-vorpommern/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-mecklenburg-vorpommern/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-mecklenburg-vorpommern/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-niedersachsen",
+      "titel": "Namen im Ausschussprotokoll · Hannover",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-niedersachsen/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-niedersachsen",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-niedersachsen/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "22d5bb1f4de1542c6661f786e49a83bcaabea651a012c827b9426e8a86ec5e11"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-niedersachsen/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "bb6653ccf8179016ba760ba34dce69957d3d8c1e3cb1f1147ace03460a60bcae"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-niedersachsen/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "dd07ad30cda7af505024a26843ea11fb63013cd7e6ca4a59602e92fd872f9e5b"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-niedersachsen/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "1c80a33f14a70fc7ae931a0faaa985ede24302ae3048e382368480dee14dd88e"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-niedersachsen/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-niedersachsen/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-niedersachsen/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-nordrhein-westfalen",
+      "titel": "Zwei Termine für die Aula · Dortmund",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-nordrhein-westfalen/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-nordrhein-westfalen",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-nordrhein-westfalen/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "2c9237448b78bd2b4cc3d644225cdef96ca1250ceaf3a7a4c7797f6e7b68d8c9"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-nordrhein-westfalen/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "1f37a5a1f37750dbb97548f9fae5a38acab3a6b17647b37b3492b495027206ec"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-nordrhein-westfalen/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "158638c7f3b5040af7ebce61daf6091d7e2de97a59c21fe87b77a06ceb4700f4"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-nordrhein-westfalen/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "d1013c2d84bd2daf2b2ea259317e1921b3eaee6a002f89417e4943a09eea7355"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-nordrhein-westfalen/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-nordrhein-westfalen/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-nordrhein-westfalen/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-rheinland-pfalz",
+      "titel": "Die dritte Unterschrift · Mainz",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-rheinland-pfalz/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-rheinland-pfalz",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-rheinland-pfalz/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "c042e4fd174e02fd0d7e1295dacef732ecf528a17d0772e2b6c2719e9eb21e77"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-rheinland-pfalz/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "304b54506d80254efcf62dee2b1c2026bb97165c1e230cb9022f290bd68fd43d"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-rheinland-pfalz/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "9c8f09e9d9cc2cf2135f0c1f87959f38726ef44be2c47eabc9c3a4d578ca17b5"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-rheinland-pfalz/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "eebb8a36328cbc3d8f5a9733acb463b2951fb297caa46537bf810c646000f27b"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-rheinland-pfalz/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-rheinland-pfalz/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-rheinland-pfalz/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-saarland",
+      "titel": "Die Seite des Ministeriums · Saarbrücken",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-saarland/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-saarland",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-saarland/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "14604d4027ad32b18cdd37e585b1d938a935fdcbc3d6820d83aa8dc77e191026"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-saarland/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "14425ba0965ea3166ddca7beaf9a9defd458e611c65945d17f127b2e76c21d6c"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-saarland/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "910fa1539a685e3da8aecdd57e5de50e1d6d6e89608edbcfac6e31ca5bd928d4"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-saarland/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "3c893dfc4e7fbb559c203c2d703212b76d8c51ea13af4c260070cca50fc1c422"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-saarland/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-saarland/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-saarland/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-sachsen",
+      "titel": "Vortrag im falschen Band · Leipzig",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-sachsen/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-sachsen",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-sachsen/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "a7d27899e9e1095340cd3ea086902f46e7838e81605eb6e1d79ef165d5dccd51"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-sachsen/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "0d93b982928ddcdc384fa0ff6bcdae73a360bb3378a1a9647e0f8385f2f7a26b"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-sachsen/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "f277e31d7162231a4bbde36fb27384acdc60c596694524c228ce5074a46d5f01"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-sachsen/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "a9002d02c70c13853fbe667376c15a51e63a04fad691304504347bb087adfd4a"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-sachsen/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-sachsen/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-sachsen/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-sachsen-anhalt",
+      "titel": "Sitz im Kontrollgremium · Magdeburg",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-sachsen-anhalt/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-sachsen-anhalt",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-sachsen-anhalt/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "f892a3063139cc6ecd79e0d87ed046c692e8c5740bbcfb63d9ade82588a9d388"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-sachsen-anhalt/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "6963837ba902302646936e3a649148f4840552a6036b6aa0a88f548852ad8b7e"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-sachsen-anhalt/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "15f105b57b41784c3d2ff2b0d95c8a01cc4a4aaa73b822b8b2a58024d1f7da93"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-sachsen-anhalt/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "163c05de4999db54c4a432c5fcf4aa3f67207b2a75ea88d08e0d39bfbcaa9a11"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-sachsen-anhalt/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-sachsen-anhalt/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-sachsen-anhalt/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-schleswig-holstein",
+      "titel": "Kleine Listen im Gemeinderat · Kiel",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-schleswig-holstein/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-schleswig-holstein",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-schleswig-holstein/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "9a6a0d846e0ecfe85c29f39900658054a74f299d9998b78d64d707782939305e"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-schleswig-holstein/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "296caa1693052fe19b63f372e31c8859e0ed06b23d7ce8c200d8bf7484853290"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-schleswig-holstein/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "5b0dfb91093d88797ba16062357b5437c853233967d04ef3efb87b69e440807e"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-schleswig-holstein/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "ab5106f8914d710e0699de900b36e7e4be86f864c368dfeae4c17367692de8fa"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-schleswig-holstein/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-schleswig-holstein/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-schleswig-holstein/Grundakte/03-Auszug.csv"
+      ]
+    },
+    {
+      "id": "landesrecht-thueringen",
+      "titel": "Beratung am ersten Sitzungstag · Erfurt",
+      "quelle": "landesverfassungsrecht/testakten/landesrecht-thueringen/README.md",
+      "fallpfad": "landesverfassungsrecht/testakten/landesrecht-thueringen",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-thueringen/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "c1e94913fddf70f9a131bf970e9fc3a4f87ae2af5bac800d6a2521d5ecb62f2e"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-thueringen/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "1a5e79f9e862a9f72c580043ffb4d301c8009a3ab2bdcc5a73ddd74180cd870c"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-thueringen/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "23ccefd5e11985ba50cb2ec51b63c385d96c22be67fd9591dabbbcdc378850d6"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/landesrecht-thueringen/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "85ed7d4c0ca10b0e6ec9e2e264a5f92a1bc326691402192db6cbf26ad383cfd7"
+        }
+      ],
+      "fundstellen": [
+        "landesverfassungsrecht/testakten/landesrecht-thueringen/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-thueringen/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-thueringen/Grundakte/03-Auszug.csv"
       ]
     },
     {

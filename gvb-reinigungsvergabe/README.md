@@ -1,5 +1,9 @@
 # 1. GVB Reinigungsvergabe
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Reinigungsbeschaffung vom Bedarf zur nachvollziehbaren Vergabeentscheidung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gvb-reinigungsvergabe/skills/a1-reinigungsauftrag-und-vergabeverfahren/SKILL.md) · [Einzelaufgabe wählen](../skills-index/gvb-reinigungsvergabe.md#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/depotreinigung/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/gvb-reinigungsvergabe.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/gvb-reinigungsvergabe.md).
 
-Startsatz für 1. GVB Reinigungsvergabe:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für 1. GVB Reinigungsvergabe**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Bereite die Reinigung unserer Berliner Verkehrsanlagen ab Januar vor. Bedarf und Kostenblatt liegen im Ordner.
 
 ## Downloads
 
@@ -94,7 +98,7 @@ English: Complete list of all 10 skills in this plugin. Both links in each row d
 
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
-| [`a1-reinigungsauftrag-und-vergabeverfahren`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gvb-reinigungsvergabe/skills/a1-reinigungsauftrag-und-vergabeverfahren/SKILL.md) | Reinigungsbeschaffung vom Bedarf zur nachvollziehbaren Vergabeentscheidung führen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeitet... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gvb-reinigungsvergabe/skills/a1-reinigungsauftrag-und-vergabeverfahren/SKILL.md) |
+| [`a1-reinigungsauftrag-und-vergabeverfahren`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gvb-reinigungsvergabe/skills/a1-reinigungsauftrag-und-vergabeverfahren/SKILL.md) | Reinigungsbeschaffung vom Bedarf zur nachvollziehbaren Vergabeentscheidung führen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gvb-reinigungsvergabe/skills/a1-reinigungsauftrag-und-vergabeverfahren/SKILL.md) |
 | [`a2-reinigungsleistung-und-mengen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gvb-reinigungsvergabe/skills/a2-reinigungsleistung-und-mengen/SKILL.md) | Erstellt Leistungsbeschreibung, objektbezogenes Leistungsverzeichnis und Mengenherleitung für Stations-, Fahrzeug- und Betriebsraumreinigung. Klärt Sperrfenster, Flächenabgrenzung und abrechenbare Sonderleistungen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gvb-reinigungsvergabe/skills/a2-reinigungsleistung-und-mengen/SKILL.md) |
 | [`a3-eignung-wertung-reinigungsvertrag`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gvb-reinigungsvergabe/skills/a3-eignung-wertung-reinigungsvertrag/SKILL.md) | Gestaltet Eignungsnachweise, transparente Preis- und Qualitätswertung und vollständige Reinigungsverträge. Verknüpft Berliner Tarifvorgaben mit Nachtarbeit, Vertretung, Versicherung und kontrollierbarer Abrechnung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gvb-reinigungsvergabe/skills/a3-eignung-wertung-reinigungsvertrag/SKILL.md) |
 | [`a4-unterlagen-und-preisblatt-abgleichen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gvb-reinigungsvergabe/skills/a4-unterlagen-und-preisblatt-abgleichen/SKILL.md) | Prüft Reinigungsvergabeunterlagen auf Widersprüche zwischen Mengen, Zeitfenstern, Vertrag, Preisblatt und Bekanntmachung. Rechnet Positionen und Optionen nach und liefert berichtigte Fassungen mit Freigabeübersicht. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gvb-reinigungsvergabe/skills/a4-unterlagen-und-preisblatt-abgleichen/SKILL.md) |

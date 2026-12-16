@@ -1,5 +1,7 @@
 # patentrecherche
 
+**Hauptskill** · [Technische Recherche bis zum nachvollziehbaren Befund durchführen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=patentrecherche/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../patentrecherche/README.md#zugeordnete-testakten)
+
 **9 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../patentrecherche/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

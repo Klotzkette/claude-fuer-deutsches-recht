@@ -4,6 +4,10 @@
 
 # 1. Berliner Schulrecht für Eltern und Schüler
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Berliner Bildungsmandat bis zum vollständigen Elternschreiben führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=berliner-schulrecht-eltern-schueler/skills/berlin-bildungsmandat-steuern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/berliner-schulrecht-eltern-schueler.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 <!-- decimal-anchor --> <a id="was-ist-das-hier"></a>
 

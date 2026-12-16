@@ -1,5 +1,9 @@
 # Arbeitszeugnisgenerator
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Arbeitszeugnis anhand belegter Leistungen ausformulieren (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitszeugnisgenerator/skills/arbeitszeugnis-erstellen/SKILL.md) · [Einzelaufgabe wählen](../skills-index/arbeitszeugnisgenerator.md#skills-in-diesem-plugin) · [Testakten](#personalakten-für-die-zeugniserstellung)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/arbeitszeugnisgenerator.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/arbeitszeugnisgenerator.md).
 
-Startsatz für Arbeitszeugnisgenerator:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Arbeitszeugnisgenerator**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Erstellen Sie ein qualifiziertes Endzeugnis aus den bestätigten Personal- und Beurteilungsdaten.
 
 ## Downloads
 
@@ -150,7 +154,7 @@ English: Complete list of all 5 skills in this plugin. Both links in each row do
 
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
-| [`arbeitszeugnis-erstellen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitszeugnisgenerator/skills/arbeitszeugnis-erstellen/SKILL.md) | Arbeitszeugnis anhand belegter Leistungen ausformulieren. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert zusammenhängendes unterschriftsreifes Zeugnis mit individueller Tätigkeitsdarstellung und konsiste... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitszeugnisgenerator/skills/arbeitszeugnis-erstellen/SKILL.md) |
+| [`arbeitszeugnis-erstellen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitszeugnisgenerator/skills/arbeitszeugnis-erstellen/SKILL.md) | Arbeitszeugnis anhand belegter Leistungen ausformulieren. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert zusammenhängendes unterschriftsreifes Zeugnis mit individueller Tätigkeitsdarstellung und konsistenter Leistungs- und Verhaltensbewertung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitszeugnisgenerator/skills/arbeitszeugnis-erstellen/SKILL.md) |
 | [`ausbildungs-und-praktikumszeugnis-erstellen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitszeugnisgenerator/skills/ausbildungs-und-praktikumszeugnis-erstellen/SKILL.md) | Erstellt Ausbildungszeugnisse und Praktikumsnachweise nach dem tatsächlichen Rechtsstatus. Trennt gesetzlichen Grundinhalt, gewünschte Bewertung und Prüfungszeugnis und formuliert belegte Lernfortschritte. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitszeugnisgenerator/skills/ausbildungs-und-praktikumszeugnis-erstellen/SKILL.md) |
 | [`leistung-und-verhalten-formulieren`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitszeugnisgenerator/skills/leistung-und-verhalten-formulieren/SKILL.md) | Formuliert belegte Leistungs-, Führungs- und Verhaltensbeurteilungen. Gewichtet Ergebnisse und Gegenbelege, wählt passende Gesamtformeln und erhält sachliche Unterschiede statt alle Sätze auf eine Wunschnote zu bringen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitszeugnisgenerator/skills/leistung-und-verhalten-formulieren/SKILL.md) |
 | [`zeugnis-pruefen-und-berichtigen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitszeugnisgenerator/skills/zeugnis-pruefen-und-berichtigen/SKILL.md) | Prüft und berichtigt vorhandene Zeugnisse anhand von Wortlaut, Akte und Rechtslage. Liefert gezielte Änderungen oder Anspruchsschreiben und trennt Bewertungsstreit, Maßregelung, Vergleich und Vollstreckung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitszeugnisgenerator/skills/zeugnis-pruefen-und-berichtigen/SKILL.md) |

@@ -1,5 +1,9 @@
 # Bauvergabe Bieter
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Bauangebot von den Vergabeunterlagen bis zur fristgerechten Abgabe führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/bauangebot-steuern/SKILL.md) · [Einzelaufgabe wählen](../../skills-index/bauvergabe-bieter.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../../skills-index/bauvergabe-bieter.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../../skills-index/bauvergabe-bieter.md).
 
-Startsatz für Bauvergabe Bieter:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Bauvergabe Bieter**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Vergleiche die Eignungskriterien mit unseren Referenzen und entwirf die noch nötige Bieterfrage.
 
 ## Downloads
 
@@ -127,7 +131,7 @@ English: Complete list of all 11 skills in this plugin. Both links in each row d
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
 | [`angebot-nebenangebote-und-abgabe-sichern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/angebot-nebenangebote-und-abgabe-sichern/SKILL.md) | Hauptangebot, Nebenangebote und Abgabe sichern in öffentlichen Bauvergaben. Erstellt ein konkretes Arbeitsprodukt aus den vorhandenen Unterlagen und prüft Rolle, Rechtsgrundlage, Belege und nächste Handlung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/angebot-nebenangebote-und-abgabe-sichern/SKILL.md) |
-| [`bauangebot-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/bauangebot-steuern/SKILL.md) | Bauangebot von den Vergabeunterlagen bis zur fristgerechten Abgabe führen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergeb... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/bauangebot-steuern/SKILL.md) |
+| [`bauangebot-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/bauangebot-steuern/SKILL.md) | Bauangebot von den Vergabeunterlagen bis zur fristgerechten Abgabe führen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/bauangebot-steuern/SKILL.md) |
 | [`baukalkulation-und-preisblatt-erstellen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/baukalkulation-und-preisblatt-erstellen/SKILL.md) | Baukalkulation und Preisblatt erstellen in öffentlichen Bauvergaben. Erstellt ein konkretes Arbeitsprodukt aus den vorhandenen Unterlagen und prüft Rolle, Rechtsgrundlage, Belege und nächste Handlung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/baukalkulation-und-preisblatt-erstellen/SKILL.md) |
 | [`bid-no-bid-entscheiden`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/bid-no-bid-entscheiden/SKILL.md) | Teilnahme und Angebotsbudget entscheiden in öffentlichen Bauvergaben. Erstellt ein konkretes Arbeitsprodukt aus den vorhandenen Unterlagen und prüft Rolle, Rechtsgrundlage, Belege und nächste Handlung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/bid-no-bid-entscheiden/SKILL.md) |
 | [`bieterfragen-und-ruegen-formulieren`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/bieterfragen-und-ruegen-formulieren/SKILL.md) | Bieterfragen und Rügen formulieren in öffentlichen Bauvergaben. Erstellt ein konkretes Arbeitsprodukt aus den vorhandenen Unterlagen und prüft Rolle, Rechtsgrundlage, Belege und nächste Handlung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bauvergabe/bauvergabe-bieter/skills/bieterfragen-und-ruegen-formulieren/SKILL.md) |

@@ -1,5 +1,7 @@
 # agb-werkstatt
 
+**Hauptskill** · [AGB prüfen, überarbeiten und im Vertrag fortführen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=agb-werkstatt/skills/agb-hauptproblem-loesen/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../agb-werkstatt/README.md#zugeordnete-testakten)
+
 **11 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../agb-werkstatt/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

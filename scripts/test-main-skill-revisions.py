@@ -132,6 +132,21 @@ class VergabestellenRevisionTests(unittest.TestCase):
 
 
 class FachkorrekturTests(unittest.TestCase):
+    def test_bfh_kryptowerte_belegt_ix_r_3_22_und_nur_der_link_aendert_sich(self):
+        root = Path(__file__).resolve().parents[1]
+        plugin = "steuerrecht-anwalt-und-berater"
+        path = root / plugin / "skills/rechtsstand-mai-2026-faktenbank/FACHINHALT.md"
+        live = path.read_bytes()
+        rows = [line for line in live.splitlines() if b"BFH, Urteil vom 14.02.2023, IX R 3/22" in line]
+        self.assertEqual(len(rows), 1)
+        # Leitsatz 1 des BFH zum Tausch von Currency Token. STRE202310089 betrifft VI R 13/21.
+        url = b"https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/pdf/STRE202310057?type=1646225765"
+        self.assertEqual(rows[0].split(b"|")[-2].strip(), url)
+        old = live.replace(b"STRE202310057", b"STRE202310089", 1)
+        self.assertEqual(rev.before_fachkorrektur(root, path, live, plugin=plugin), old)
+        with self.assertRaises(ValueError):
+            rev.before_fachkorrektur(root, path, live + b"X", plugin=plugin)
+
     def test_unveraenderte_vorlage_und_gepruefter_nachfolger(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

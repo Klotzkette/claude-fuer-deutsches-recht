@@ -1,5 +1,7 @@
 # handelsrecht-hgb
 
+**Hauptskill** · [Handelsrechtlichen Vorgang vom Geschäft zum Anspruch bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsrecht-hgb/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/verpackung/README.md)
+
 **9 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../handelsrecht-hgb/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

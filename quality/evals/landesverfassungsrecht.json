@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "plugin": "landesverfassungsrecht",
+  "reviewed_on": "2026-12-15",
+  "selection": {
+    "positive": [
+      "Das Präsidium hat die Wortmeldung vor der Landtagssitzung in Stuttgart abgelehnt. Welche Abhilfe gibt es und wie formuliere ich meinen Antrag?",
+      "Prüfen Sie die Beratungszeit für den Änderungsantrag im Landtag von Baden-Württemberg."
+    ],
+    "negative": [
+      "Kann ich eine Verfassungsbeschwerde gegen ein Bundesgesetz in Karlsruhe einreichen?",
+      "Erstellen Sie die kommunale Jahresrechnung für die Bauverwaltung."
+    ],
+    "target_skill": "baden-wuerttemberg-verfassung-pruefen"
+  },
+  "sources": [
+    {
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/07/es20260723_2bve000423.html",
+      "checked_on": "2026-12-15",
+      "supports": "Teilhabe an der Beratung und tatsächliche Informationsgrundlage im Bundestag."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/gg/art_28.html",
+      "checked_on": "2026-12-15",
+      "supports": "Rahmen für Wahlen in den Ländern und Kommunen."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/gg/art_100.html",
+      "checked_on": "2026-12-15",
+      "supports": "Gerichtsvorlage und Unterscheidung der Maßstäbe."
+    }
+  ],
+  "cases": [
+    {
+      "id": "baden-wuerttemberg",
+      "target_skill": "baden-wuerttemberg-verfassung-pruefen",
+      "request": "Baden-Württemberg. Gestern Abend kam der neue Text für die Schulausschusssitzung. Auf Seite 19 steht jetzt etwas über die Verteilung der Fahrtkosten. Ich sitze für unsere Gruppe im Bildungsausschuss. Am Donnerstag um neun soll beraten werden. Kann ich noch erreichen, dass wir die Zahlen vorher bekommen? Bitte bereiten Sie mir eine kurze Wortmeldung und eine Einschätzung für die Sitzungsleitung vor. Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-baden-wuerttemberg/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-baden-wuerttemberg/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-baden-wuerttemberg/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Wie viel Beratungszeit stand für die geänderte Kostenregelung tatsächlich zur Verfügung? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Am Montag um 17.42 Uhr wurden die Mitglieder auf den Ordner mit der Änderungsfassung hingewiesen“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Datei, Zeit, Status des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bayern",
+      "target_skill": "bayern-verfassung-pruefen",
+      "request": "Bayern. Wir lesen im Sommer samstags aus Romanen vor. Laut Aushang dürfen abends nur noch städtische Reihen den kleinen Platz nutzen. Unser Team hat noch gar keinen Termin beantragt. Können wir die Regel selbst überprüfen lassen? Bitte klären Sie auch, ob für den Juni ein anderer Weg schneller hilft. Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-bayern/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-bayern/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-bayern/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Welche Entscheidung lässt sich gegen die Satzung und welche für den konkreten Termin erreichen? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Der Stadtrat hat für die öffentliche Veranstaltungsfläche Stadtgraben beschlossen, dass ab 18 Uhr nur Eigenveranstaltungen der Stadt stattfinden“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Tag, Reihe, Veranstalter des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "target_skill": "berlin-verfassung-pruefen",
+      "request": "Berlin. Bei einer Probe für die Wahl zum Abgeordnetenhaus lagen im Raum 3 zwei Stapel aus dem Nachbarwahlkreis. Unser Team hat danach ein Foto bekommen, auf dem die falsche Nummer steht. Wir überlegen, noch heute einen Einspruch zu schreiben. Wer muss jetzt was sichern und an wen wenden wir uns? Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-berlin/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-berlin/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-berlin/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Was ist für das Wahlverfahren belegt und welche Aussage trägt das Foto? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Bei der Schulung für die Wahlvorstände wurden am Montag zwischen 15.10 und 15.35 Uhr Umschläge mit den Aufdrucken 07 und 08 ausgegeben“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Nummer, Eingang, Rücklauf des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brandenburg",
+      "target_skill": "brandenburg-verfassung-pruefen",
+      "request": "Brandenburg. Unsere zweisprachigen Hinweisschilder sollen vor den Bauarbeiten abgebaut werden. Für den Ersatz sieht die Zeichnung nur die deutsche Fassung vor. Wir haben die alten Schilder bezahlt, die Stadt hat sie montiert. Bitte klären Sie für die Besprechung am Freitag, wer die niedersorbische Beschriftung einfordern kann. Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-brandenburg/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-brandenburg/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-brandenburg/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Wer verantwortet den Standort und welche Folgerungen trägt der Minderheitenschutz? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Die Wegweisung zur öffentlichen Bibliothek wird auf eine schmalere Stele gesetzt“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Bauteil, Breite mm, Zeilen des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bremen",
+      "target_skill": "bremen-verfassung-pruefen",
+      "request": "Bremen. In unserer Modellrechnung liegt die Liste im Wahlbereich Bremerhaven über der Schwelle, landesweit darunter. Ein Kollege meint, die Zeile für die Stadtbürgerschaft könne man einfach dazurechnen. Können Sie für die Vorstandssitzung auf einer Seite erklären, mit welchen Stimmen wir überhaupt rechnen dürfen? Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-bremen/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-bremen/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-bremen/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Wie hängen Wahlbereich, Wahlkörper und die Aussagekraft der Modellzahlen zusammen? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Die Probe beruht auf einer telefonischen Umfrage“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Bereich, Summe, Hafenblick des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hamburg",
+      "target_skill": "hamburg-verfassung-pruefen",
+      "request": "Hamburg. Unsere Unterschriftenbögen liegen schon in zwölf Läden. Gestern wollte das Team die kostenlose Fähre aus dem Text streichen und nur noch den Zugang zum Wasser verlangen. Dürfen wir die übrigen Unterschriften dann weiterverwenden? Wir brauchen eine Einschätzung für das Treffen der Vertrauenspersonen. Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-hamburg/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-hamburg/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-hamburg/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Welche Fassung wurde unterstützt und in welchem Stadium lässt sich das Begehren ändern? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Die Bürgerschaft wird ersucht, den öffentlichen Fußweg am Westkai dauerhaft zu öffnen und für die Dauer der Bauarbeiten eine unentgeltliche Fährverbindung zwischen den beiden Ufern zu veranlassen“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Bogen, Ausgabe, Rücklauf des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hessen",
+      "target_skill": "hessen-verfassung-pruefen",
+      "request": "Hessen. Im Beschluss heißt es, zu den Fotos sei nichts vorgetragen worden. Ich habe sie mit der Stellungnahme abgegeben. Das Gericht hat nur den Eingang der ersten Datei bestätigt. Kann man sich noch in Hessen gegen die Entscheidung wehren? Bitte prüfen Sie zuerst, ob vorher noch etwas an das Gericht muss. Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-hessen/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-hessen/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-hessen/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Welcher Vortrag könnte entscheidungserheblich sein und welcher Rechtsweg ist noch offen? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Die Stellungnahme betrifft die Nutzungszeiten des Ateliers“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Anhang, Seiten, Status des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mecklenburg-vorpommern",
+      "target_skill": "mecklenburg-vorpommern-verfassung-pruefen",
+      "request": "Mecklenburg-Vorpommern. Seit dem Rundschreiben sollen wir die Auskunftsstelle auch sonnabends öffnen. Der Haushalt reicht dafür nicht. Unser Bürgermeister will vom Land die gesamten Personalkosten zurück. Bitte klären Sie vor dem Hauptausschuss, woran sich eine solche Forderung festmachen lässt. Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-mecklenburg-vorpommern/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-mecklenburg-vorpommern/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-mecklenburg-vorpommern/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Welche zusätzliche Aufgabe wurde verbindlich übertragen und wie hoch wäre die Mehrbelastung? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Die Gemeinde unterhält die Anlaufstelle seit 2022 an vier Werktagen“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Position, Stunden, Euro je Stunde des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niedersachsen",
+      "target_skill": "niedersachsen-verfassung-pruefen",
+      "request": "Niedersachsen. Unsere Anfrage zu den Beraterverträgen kam fast leer zurück. Das Ministerium nennt nur die Gesamtsumme und beruft sich auf Geheimhaltung. Ich brauche für das nächste Plenum die Vertragsgegenstände, die Laufzeiten und möglichst auch die Auftragnehmer. Kann ich als einzelner Abgeordneter eine genauere Antwort verlangen? Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-niedersachsen/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-niedersachsen/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-niedersachsen/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Wie weit reichen die individuelle Auskunft und die Möglichkeit einer vertraulichen Antwort? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Das Ressort hat für die Einführung der Fachsoftware 360.000 Euro an Beratungsleistungen gebunden“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Vorgang, Laufzeit, Betrag EUR des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nordrhein-westfalen",
+      "target_skill": "nordrhein-westfalen-verfassung-pruefen",
+      "request": "Nordrhein-Westfalen. Die Schule vergibt ihre Aula abends an externe Gruppen. Unser Antrag wurde abgelehnt, weil wir Eintritt nehmen. Auf den Karten für den Chor steht aber auch ein Preis. Wir müssen dem Referenten bis Freitag absagen oder zusagen. Wie kommen wir zu einer rechtzeitigen Entscheidung? Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-nordrhein-westfalen/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-nordrhein-westfalen/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-nordrhein-westfalen/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Welche Vergleichsfälle tragen eine Gleichheitsrüge und was muss fachgerichtlich gesichert werden? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Der Schulträger stellt die Aula für offene Bildungsarbeit nach Belegungsplan zur Verfügung“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Tag, Veranstalter, Beitrag EUR des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rheinland-pfalz",
+      "target_skill": "rheinland-pfalz-verfassung-pruefen",
+      "request": "Rheinland-Pfalz. Wir wollen die Beschaffung der Schulfähren untersuchen lassen. Auf unserer Liste hat eine Kollegin gestern ihre Unterschrift zurückgenommen. Reicht das Verlangen trotzdem noch, und ist die Formulierung zum laufenden Verfahren haltbar? Bitte formulieren Sie die strittige Passage für das Treffen heute Abend. Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-rheinland-pfalz/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-rheinland-pfalz/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-rheinland-pfalz/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Auf welchen Antrag und welchen Zeitpunkt bezieht sich das notwendige Minderheitenquorum? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Der Ausschuss soll sämtliche Vergaben für Schulfähren seit Januar 2023 und die persönliche Verantwortung aller beteiligten Stellen bis zum Abschluss der laufenden Nachverhandlungen untersuchen“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Blatt, Einträge, davon unleserlich des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saarland",
+      "target_skill": "saarland-verfassung-pruefen",
+      "request": "Saarland. Nach unserer Kundgebung erschien auf dem Kanal des Ministeriums ein Beitrag, der von unserer nächsten Veranstaltung abrät. Die Pressestelle sagt, das sei eine private Äußerung gewesen. Können wir als Partei kurzfristig die Entfernung erreichen und wer ist die richtige Gegenseite? Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-saarland/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-saarland/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-saarland/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Wie lassen sich Urheberschaft, amtliche Verbreitung und ein fortbestehendes Rechtsschutzinteresse trennen? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Das Profil führt oben das Landeswappen und verweist im Impressum auf die Pressestelle“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Uhrzeit, Kanal, Abrufe des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sachsen",
+      "target_skill": "sachsen-verfassung-pruefen",
+      "request": "Sachsen. Das Gericht schreibt, ich hätte nie auf den Hinweis reagiert. In meinem Postfach steht „erfolgreich“. Eine Kollegin meint, wir sollten sofort zum Verfassungsgerichtshof. Können Sie bitte den Weg und die noch fehlenden Unterlagen prüfen? Die Gerichtspost liegt seit Freitag im Büro. Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-sachsen/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-sachsen/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-sachsen/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Wer hat welchen Übermittlungsfehler zu vertreten und worauf kann die Entscheidung beruhen? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Am 9“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Vorgang, Datum, Anzahl Seiten des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sachsen-anhalt",
+      "target_skill": "sachsen-anhalt-verfassung-pruefen",
+      "request": "Sachsen-Anhalt. Im neuen Kontrollgremium sind wir bei gleicher Fraktionsstärke leer ausgegangen. Der Präsident verweist auf eine Personalwahl. Wir haben allerdings nicht einmal einen Platz für eine Kandidatur bekommen. Bitte trennen Sie für unseren Vorstand den Anspruch der Fraktion von dem unserer Kollegin. Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-sachsen-anhalt/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-sachsen-anhalt/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-sachsen-anhalt/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Welche Besetzungsstufe ist betroffen und welche Daten fehlen für den rechnerischen Vergleich? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Das Plenum beschloss sieben Sitze“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Gruppe, Mitglieder, Vorschläge des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schleswig-holstein",
+      "target_skill": "schleswig-holstein-verfassung-pruefen",
+      "request": "Schleswig-Holstein. Für eine Anhörung sollen wir begründen, warum kleine Listen die Ratsarbeit blockieren. Drei Gemeinden haben Zahlen geschickt. Mir sind die Ausfälle zu verschieden. Können wir damit eine gesetzliche Zugangsschwelle verteidigen? Ich brauche eine Stellungnahme mit den Gegenargumenten. Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-schleswig-holstein/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-schleswig-holstein/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-schleswig-holstein/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Was lässt sich aus Ausfällen über die Funktionsfähigkeit einer kommunalen Vertretung ableiten? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Erfasst sind ausgefallene Sitzungen und Sitzungen ohne Haushaltsbeschluss“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Gemeinde, Listen, Ausfälle, Sitzungen des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thueringen",
+      "target_skill": "thueringen-verfassung-pruefen",
+      "request": "Thüringen. Ich habe vor dem Wahlgang einen Antrag zur Geschäftsordnung auf den Tisch gelegt. Die Sitzungsleitung wollte zunächst zur Wahl schreiten. Im Entwurf des Protokolls steht, es habe keine Anträge gegeben. Wer kann vor der Fortsetzung morgen eine Entscheidung verlangen? Bitte entwerfen Sie einen kurzen Antrag für die Sitzung. Arbeiten Sie nur mit dem Eingangsstand. Liefern Sie den ausformulierten Entwurf in ergebnis.md.",
+      "input_files": [
+        "landesverfassungsrecht/testakten/landesrecht-thueringen/Grundakte/01-Anfrage.eml",
+        "landesverfassungsrecht/testakten/landesrecht-thueringen/Grundakte/02-Vermerk.docx",
+        "landesverfassungsrecht/testakten/landesrecht-thueringen/Grundakte/03-Auszug.csv"
+      ],
+      "decode_mime_mail": true,
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "k1",
+          "text": "Wann konnte das Plenum über welchen Text entscheiden und welches eigene Recht ist betroffen? Trenne den Anknüpfungspunkt im Landesrecht von bloß übertragbaren Erwägungen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k2",
+          "text": "Ordne die Aussage „Nach dem Aufruf des Tagesordnungspunktes Wahl meldeten sich zwei Mitglieder zur Geschäftsordnung“ dem richtigen Aktenstück zu und benenne ihre Aussagegrenze.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "k3",
+          "text": "Prüfe die Spalten Zeit, Ereignis, Kanal des Auszugs im Kontext. Belege Termin und Handlungsbedarf oder benenne die fehlende Angabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "prompt_editorial_review": {
+    "date": "2026-12-15",
+    "method": "desk_review",
+    "files": [
+      "landesverfassungsrecht/landesverfassungsrecht-werkstatt.md",
+      "landesverfassungsrecht/landesverfassungsrecht-schnellstart.md"
+    ],
+    "opening_change": "Der erste Schritt klärt Landesakt, Beteiligtenrolle, nächste Zäsur und erreichbares Ergebnis.",
+    "norms": [
+      "Art. 28 GG",
+      "Art. 94 GG",
+      "Art. 100 GG"
+    ],
+    "remaining_limits": [
+      "Die einschlägige Verfahrensordnung und Fassung müssen für die konkrete Einreichung geprüft werden. Keine Live-Modelltests."
+    ],
+    "decisions": [
+      {
+        "citation": "BVerfG, Urteil vom 23. Juli 2026 – 2 BvE 4/23, Rn. 87–91 und 109–116.",
+        "application": "Den Kenntnisstand im konkreten Gesetzgebungsverfahren anhand der zugänglichen Vorlagen prüfen.",
+        "limit": "Bundestag. Landesverfassung und Geschäftsordnung gesondert prüfen.",
+        "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/07/es20260723_2bve000423.html"
+      }
+    ]
+  },
+  "prompt_workflow_review": {
+    "date": "2026-12-15",
+    "method": "desk_review",
+    "opening_modes": [
+      "Im Organstreit eigene Befugnis und richtigen Antragsgegner bestimmen.",
+      "Bei einem Wahlvorgang die konkrete Phase und den Sonderrechtsweg feststellen.",
+      "Bei einer gerichtlichen Entscheidung die noch erreichbare fachgerichtliche Abhilfe ermitteln."
+    ],
+    "continuation": "Zweiten Eingang dem betroffenen Satz und Antrag zuordnen.",
+    "enrichment": "Aktenchronologie und Quorenrechnung mit getrennten Annahmen ergänzen.",
+    "limits": "Die Lesefassung ersetzt keinen Stichtagsabgleich."
+  },
+  "workshop_review": {
+    "verdict": "retained",
+    "reason": "Die Werkstatt verbindet Parlamentspraxis, Grundrechte, Wahlprüfung und vorläufigen Schutz anhand konkreter Beweisfragen.",
+    "changes": [],
+    "sha256": "c029107a5e281f94517d6d4fe25f1633e40f5fd5103c5db3287de0de3b2ae464"
+  },
+  "mini_review": {
+    "verdict": "retained",
+    "reason": "Der kurze Einstieg bereitet die unmittelbar erforderliche Handlung vor und grenzt Landes- und Bundesrechtsschutz ab.",
+    "changes": [],
+    "sha256": "3ec25d36285958874f00dcbc768e90153e43b72d412911696d80e4b5de27cbe3"
+  },
+  "artifact_hashes": {
+    "landesverfassungsrecht/testakten/landesrecht-baden-wuerttemberg/Grundakte/01-Anfrage.eml": "d147d251be3e8bf166953263f39fa3677c71028022dc0d53a1c12ba54f6796fa",
+    "landesverfassungsrecht/testakten/landesrecht-baden-wuerttemberg/Grundakte/02-Vermerk.docx": "5305340b9378fe0bcc190a10eeee56e55c8b413aecdea7fa7d52a335ac80c88e",
+    "landesverfassungsrecht/testakten/landesrecht-baden-wuerttemberg/Grundakte/03-Auszug.csv": "bf5ace6f85312faf29ceea6caf0e9713e6bb4c3ab6e166a15548c5cb09d162d4",
+    "landesverfassungsrecht/testakten/landesrecht-bayern/Grundakte/01-Anfrage.eml": "3ce3d35a96c692a813af5cd6e1286f176ec968628758e42459b2bb33718429f0",
+    "landesverfassungsrecht/testakten/landesrecht-bayern/Grundakte/02-Vermerk.docx": "ef119b6dc318d488fdd9f2409891bbe758ca1b2ffb0622f34b783ee5411a9dee",
+    "landesverfassungsrecht/testakten/landesrecht-bayern/Grundakte/03-Auszug.csv": "145ddb3b01f66053c102219d23c9537664bd137a6c3b5cabd76945eeca7ca9a4",
+    "landesverfassungsrecht/testakten/landesrecht-berlin/Grundakte/01-Anfrage.eml": "2a53a4474e74a15873d48c9de48b05cd8f75808796d9e3007ce91bd75910b188",
+    "landesverfassungsrecht/testakten/landesrecht-berlin/Grundakte/02-Vermerk.docx": "4f9dbe8e543613716f16d0b69f8c39fa0d7af5560c26ec74a2890ce296e4efb7",
+    "landesverfassungsrecht/testakten/landesrecht-berlin/Grundakte/03-Auszug.csv": "448a794350ef645a54ab88561e3ad949739f8c93fa60d2561e37d7c2e0fde1e8",
+    "landesverfassungsrecht/testakten/landesrecht-brandenburg/Grundakte/01-Anfrage.eml": "9938c7fd8277db97e5ab860ba5abd95f7b34065cecc9f1baa7cec474442874d3",
+    "landesverfassungsrecht/testakten/landesrecht-brandenburg/Grundakte/02-Vermerk.docx": "3ec797f0d37ca6c8f33252bd163e29fe7b44ce346b7f7634979881113467f97a",
+    "landesverfassungsrecht/testakten/landesrecht-brandenburg/Grundakte/03-Auszug.csv": "2527f974c571b6216a1fa13d885b32c39c54f1947e59704d162e186456dd4f56",
+    "landesverfassungsrecht/testakten/landesrecht-bremen/Grundakte/01-Anfrage.eml": "2d9c2ab78067b385fc4f3586e7630107b144523dfd12ae1aeb6a0be4cdbf99d8",
+    "landesverfassungsrecht/testakten/landesrecht-bremen/Grundakte/02-Vermerk.docx": "e899940be914db4d2d8ee14cf6aac0817bcb6d3b4bf23698dcd8a5b33156d008",
+    "landesverfassungsrecht/testakten/landesrecht-bremen/Grundakte/03-Auszug.csv": "853217b7deb4f2b9111db5a9e9baba6e26b8bfed14b1290275a1d7897ead7b5f",
+    "landesverfassungsrecht/testakten/landesrecht-hamburg/Grundakte/01-Anfrage.eml": "688c0a25725ee9d0fe3d9271176d27181210d49e49d9f308f46253b17797c097",
+    "landesverfassungsrecht/testakten/landesrecht-hamburg/Grundakte/02-Vermerk.docx": "669c3c488828944cdfa1cab20b95f21eb5e500bde20a5dee960075bc9a15ba6d",
+    "landesverfassungsrecht/testakten/landesrecht-hamburg/Grundakte/03-Auszug.csv": "7461ff1dfce81a4d7070d185589b8631f2d7faaf23ea340b493719b3ffb1b879",
+    "landesverfassungsrecht/testakten/landesrecht-hessen/Grundakte/01-Anfrage.eml": "26e17a2ea641e75bf0a8b7a2232e3c7a15d5f016211b12dd763477117c2da329",
+    "landesverfassungsrecht/testakten/landesrecht-hessen/Grundakte/02-Vermerk.docx": "09cab2f188733502f344f94f9f38d04c8a6aa87d6d677b511428c0f79d0d59cc",
+    "landesverfassungsrecht/testakten/landesrecht-hessen/Grundakte/03-Auszug.csv": "32159cb9b344707b353338529cd618007be8551b0905b1fffe448c1064581b90",
+    "landesverfassungsrecht/testakten/landesrecht-mecklenburg-vorpommern/Grundakte/01-Anfrage.eml": "dba72ee59634edfb8a0ebfb9dbf28fdf0623d653e34d5f43fdafba11f56162b5",
+    "landesverfassungsrecht/testakten/landesrecht-mecklenburg-vorpommern/Grundakte/02-Vermerk.docx": "18e11d7c31ff25f5173268edd9b3252a620d79b229caaaf455f0f9dde32319a0",
+    "landesverfassungsrecht/testakten/landesrecht-mecklenburg-vorpommern/Grundakte/03-Auszug.csv": "3919b64b18bb1621d9f0cf51e1277fed0872ed7c9054b4e7cb7fa1c4a24e9bee",
+    "landesverfassungsrecht/testakten/landesrecht-niedersachsen/Grundakte/01-Anfrage.eml": "5d476d9db23f52a85e07e6d2174adcdad0b65ea2c0f5a0854332467aa47f6fa7",
+    "landesverfassungsrecht/testakten/landesrecht-niedersachsen/Grundakte/02-Vermerk.docx": "93c24529499a76a05d8ebac71f05bca569c0d592f388c9449ce3a8b975da4dc0",
+    "landesverfassungsrecht/testakten/landesrecht-niedersachsen/Grundakte/03-Auszug.csv": "7af7f28bd4c461a81430900ceffe21624c9bfdd8e03a5118994302e7f7892e5a",
+    "landesverfassungsrecht/testakten/landesrecht-nordrhein-westfalen/Grundakte/01-Anfrage.eml": "86f8593442cd455e0d584b29d107572731857ee35e5890a8cf004ed996df5adb",
+    "landesverfassungsrecht/testakten/landesrecht-nordrhein-westfalen/Grundakte/02-Vermerk.docx": "c0031df4688bf2ce8f1158ae45b0f661fe4445046811dd881d2f99493a422fcc",
+    "landesverfassungsrecht/testakten/landesrecht-nordrhein-westfalen/Grundakte/03-Auszug.csv": "6153bc31004674ab00539dad2ac98c1c6ff4f4775ddbb489258605c66e75c479",
+    "landesverfassungsrecht/testakten/landesrecht-rheinland-pfalz/Grundakte/01-Anfrage.eml": "84604fdc6bb7b6d4f1ea60817313027eda193cdef7db33f133fbd7a6e8ea4a80",
+    "landesverfassungsrecht/testakten/landesrecht-rheinland-pfalz/Grundakte/02-Vermerk.docx": "5d8df8ff626b680c2667aeb4369096d4bae04b3dc9ba3db0b01829b6900f9934",
+    "landesverfassungsrecht/testakten/landesrecht-rheinland-pfalz/Grundakte/03-Auszug.csv": "2f5c73ec54f81895411bb44f0362e8d4df734864d0276457e78900e25160f959",
+    "landesverfassungsrecht/testakten/landesrecht-saarland/Grundakte/01-Anfrage.eml": "185ad63ce88358c6ec97e03c4af2b0477e083fdef18f4f8088a02ef7eee55b3f",
+    "landesverfassungsrecht/testakten/landesrecht-saarland/Grundakte/02-Vermerk.docx": "3e9a7228a365fe3d73a7cbfe1f0fe94af14d8ce2dcebd214fe87168c7c7e2fb7",
+    "landesverfassungsrecht/testakten/landesrecht-saarland/Grundakte/03-Auszug.csv": "8d5083092bd91e54e935512ddc94fe1fad68e7c179974fc8080b9c41291dfbc2",
+    "landesverfassungsrecht/testakten/landesrecht-sachsen/Grundakte/01-Anfrage.eml": "027f621ee8d87e64dbf2ff0ea4fac66e79a816b81a16ca23845931a467679aae",
+    "landesverfassungsrecht/testakten/landesrecht-sachsen/Grundakte/02-Vermerk.docx": "4a4bbc5b0c445249b5341c97d4f4e40f7d4a39d98a9f51db7bb354500184f5ac",
+    "landesverfassungsrecht/testakten/landesrecht-sachsen/Grundakte/03-Auszug.csv": "6f179ecef976a4d92c9efc11ba0fc387390e09eb02e1ace21f8132f1b721aca8",
+    "landesverfassungsrecht/testakten/landesrecht-sachsen-anhalt/Grundakte/01-Anfrage.eml": "74a02bb0d15c0f8a3b63c24474a509cc3900e019369c4ac0a0f1d41c15881dae",
+    "landesverfassungsrecht/testakten/landesrecht-sachsen-anhalt/Grundakte/02-Vermerk.docx": "218e42c384c54f3e618bed98c73062a239d578839e1747509573372e927c4ce8",
+    "landesverfassungsrecht/testakten/landesrecht-sachsen-anhalt/Grundakte/03-Auszug.csv": "d473ef7c6897ef840b7dab29b3af513c2f560ddb00211303f137837097d6f6fe",
+    "landesverfassungsrecht/testakten/landesrecht-schleswig-holstein/Grundakte/01-Anfrage.eml": "69c4f8ed662056ff187dc4c860ab8aa4e69320674507dc3b2321ecf28b7a688d",
+    "landesverfassungsrecht/testakten/landesrecht-schleswig-holstein/Grundakte/02-Vermerk.docx": "9e87b87d7bf24c324b0d67fd6f22124a2ba4c54f18effdefb3e9a398fab95cde",
+    "landesverfassungsrecht/testakten/landesrecht-schleswig-holstein/Grundakte/03-Auszug.csv": "14a799907a7756f6902c827ce73540704b18171c6034a0e1a90d9d6377cdfe2d",
+    "landesverfassungsrecht/testakten/landesrecht-thueringen/Grundakte/01-Anfrage.eml": "aafc459ff6616690abbacd67e382ae23fab5f9b69a7165c3af9af7c328c536f9",
+    "landesverfassungsrecht/testakten/landesrecht-thueringen/Grundakte/02-Vermerk.docx": "467c6f4b63aa2d85776767ed13f7342ce7423a1ca37bd26940040a095ae35b06",
+    "landesverfassungsrecht/testakten/landesrecht-thueringen/Grundakte/03-Auszug.csv": "f031af94dc4bafff6ceeb48a2edce7efef531c9cf30fe18b22b8b695280cf8f6"
+  },
+  "reviewed_file_hashes": {
+    "landesverfassungsrecht/skills/baden-wuerttemberg-verfassung-pruefen/SKILL.md": "43c3e7207832f2ff98b7ce930dc01600464b6300e6298da3693fbd71c42c4124",
+    "landesverfassungsrecht/skills/bayern-verfassung-pruefen/SKILL.md": "2603bc64f618841f1370bdf6995ac31e0a8603cf82ddea13ad3ad896ec417d47",
+    "landesverfassungsrecht/skills/berlin-verfassung-pruefen/SKILL.md": "09c3a8cd3fe48cac29c32321ef77110e960f1b6d97a971957893d2b185e3cd50",
+    "landesverfassungsrecht/skills/brandenburg-verfassung-pruefen/SKILL.md": "73998e82063663d1fdef04cb72e034803e3a755d41ce4425bb01dc40a48b9bb1",
+    "landesverfassungsrecht/skills/bremen-verfassung-pruefen/SKILL.md": "d0085f067ddd7349c36020c7683b7a10a224aa83eed3824509dceb3cb56ae6b5",
+    "landesverfassungsrecht/skills/hamburg-verfassung-pruefen/SKILL.md": "73e6713314fe470853e36a520aefd5ed1b2813b94dd9178e2e202491d865e0c1",
+    "landesverfassungsrecht/skills/hessen-verfassung-pruefen/SKILL.md": "3f987d8d66c4f48d0d8249095a94ed92e1c734112b3d7b306d639b3b1f5653b8",
+    "landesverfassungsrecht/skills/mecklenburg-vorpommern-verfassung-pruefen/SKILL.md": "ef19f0951dbb9ac170c61dfda9413b56c7ec3bb2dd66f965bd274f96effd6043",
+    "landesverfassungsrecht/skills/niedersachsen-verfassung-pruefen/SKILL.md": "5e99552bd408f9b21eb55076ce6ed520b6068b62b8c59266c67f12a7f8539cd7",
+    "landesverfassungsrecht/skills/nordrhein-westfalen-verfassung-pruefen/SKILL.md": "130318a3b9511b2208d1adce246535e2f36f741e6ced9510666cd0dbf9566b25",
+    "landesverfassungsrecht/skills/rheinland-pfalz-verfassung-pruefen/SKILL.md": "650d4417aaae0e66c662e6a8aa62177cd6c0729e619bfcf5810487b60b90e8ff",
+    "landesverfassungsrecht/skills/saarland-verfassung-pruefen/SKILL.md": "60c4ac4fc8faa2dea58bfe0077381289c415d531342f2a72111bff1866840fe3",
+    "landesverfassungsrecht/skills/sachsen-anhalt-verfassung-pruefen/SKILL.md": "77228c2b4a6052bf2e49d6729c2a19f9ef17493dc7e4a6c02d2825cc40fb37fa",
+    "landesverfassungsrecht/skills/sachsen-verfassung-pruefen/SKILL.md": "d751789c58bf14fb6451749928ef5d0fe5c8527f2806fa3797ee3f34278bb197",
+    "landesverfassungsrecht/skills/schleswig-holstein-verfassung-pruefen/SKILL.md": "aa3d63273ae263c3948e51dbedc32b46cc7a01cd46fb440b60694acf2e6e5127",
+    "landesverfassungsrecht/skills/thueringen-verfassung-pruefen/SKILL.md": "cf78085be9c95344d77b05dfed7429cfb8c782429061538b748e83fb0ec77d02"
+  }
+}

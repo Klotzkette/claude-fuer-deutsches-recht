@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "landesverfassungsrecht",
+  "version": "1.0.0",
+  "description": "Landesverfassungsrecht aller 16 Länder für Kanzleien, Parlamente und Verwaltung. Landesgrundrechte, Wahlen, Gesetzgebung und Organstreit an der Akte prüfen, Rechtswege abgrenzen und Stellungnahmen entwerfen.",
+  "author": {
+    "name": "Klotzkette",
+    "email": "39582916+Klotzkette@users.noreply.github.com"
+  },
+  "repository": "https://github.com/Klotzkette/claude-fuer-deutsches-recht",
+  "license": "Apache-2.0 OR MIT",
+  "keywords": [
+    "landesverfassung",
+    "landtag",
+    "wahlpruefung",
+    "organstreit",
+    "grundrechte",
+    "volksbegehren",
+    "verfassungsbeschwerde"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Landesverfassungsrecht",
+        "shortDescription": "Die Verfassung eines Bundeslandes anwenden",
+        "longDescription": "Landesverfassungsrecht aller 16 Länder für Kanzleien, Parlamente und Verwaltung. Landesgrundrechte, Wahlen, Gesetzgebung und Organstreit an der Akte prüfen, Rechtswege abgrenzen und Stellungnahmen entwerfen.",
+        "developerName": "Klotzkette"
+      }
+    }
+  }
+}

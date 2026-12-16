@@ -1,5 +1,9 @@
 # 1. DD – Due Diligence
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Due Diligence in Vertrags- und Entscheidungsfolgen übersetzen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/due-diligence-steuern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/due-diligence.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/due-diligence.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/due-diligence.md).
 
-Startsatz für 1. DD – Due Diligence:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für 1. DD – Due Diligence**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Prüfe den Datenraum vor unserem Unternehmenskauf.
 
 ## Downloads
 
@@ -148,12 +152,12 @@ English: Complete list of all 11 skills in this plugin. Both links in each row d
 | [`befunde-qa-verfolgen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/befunde-qa-verfolgen/SKILL.md) | Konsolidiert DD-Feststellungen zu belegten Befunden und präzisen Rückfragen. Prüft Antworten gegen Originalunterlagen, verfolgt Zuständigkeit und Nachweise und verhindert unbegründete Erledigung oder doppelte Risikozählung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/befunde-qa-verfolgen/SKILL.md) |
 | [`bilanz-finanzierung-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/bilanz-finanzierung-pruefen/SKILL.md) | Gleicht Jahresabschluss, Konten, offene Posten und Zahlungsbelege ab. Trennt Buchwert, Liquidität und Unternehmenswert und erstellt erklärte Excel-Brücken für Nettoverschuldung, Betriebskapital und erkennbare Finanzierungsrisiken. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/bilanz-finanzierung-pruefen/SKILL.md) |
 | [`datenraum-belege-ordnen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/datenraum-belege-ordnen/SKILL.md) | Erfasst Datenraumdateien, Originale, Anhänge, Fassungen und Offenlegungszeitpunkte. Erstellt einen belastbaren Index mit Lücken und Nachweisen, damit jede DD-Aussage auf eine auffindbare Quelle zurückgeführt werden kann. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/datenraum-belege-ordnen/SKILL.md) |
-| [`due-diligence-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/due-diligence-steuern/SKILL.md) | Due Diligence in Vertrags- und Entscheidungsfolgen übersetzen. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert einen ausformulierten DD-Bericht mit konkreten Vertragsformulierungen für die priorisierten F... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/due-diligence-steuern/SKILL.md) |
+| [`due-diligence-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/due-diligence-steuern/SKILL.md) | Due Diligence in Vertrags- und Entscheidungsfolgen übersetzen. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert einen ausformulierten DD-Bericht mit konkreten Vertragsformulierungen für die priorisierten Findings und dokumentierter Reichweite der Prüfung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/due-diligence-steuern/SKILL.md) |
 | [`gesellschaft-beteiligungen-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/gesellschaft-beteiligungen-pruefen/SKILL.md) | Prüft Gesellschaftsbestand, Beteiligungskette, Gesellschafterlisten, Einlagen, Beschlüsse und Vertretungsmacht für Unternehmens- und Beteiligungskäufe. Übersetzt ungeklärte Eigentums- und Zustimmungslagen in konkrete Vollzugsbedingungen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/gesellschaft-beteiligungen-pruefen/SKILL.md) |
 | [`kaufentscheidung-absichern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/kaufentscheidung-absichern/SKILL.md) | Übersetzt verifizierte DD-Befunde in eine verständliche Kaufentscheidung, Preisfolgen, Garantien, Freistellungen und Vollzugsbedingungen. Erstellt vollständige Entwürfe und verfolgt den Nachweis ihrer Erfüllung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/kaufentscheidung-absichern/SKILL.md) |
 | [`kreditportfolio-uebertragen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/kreditportfolio-uebertragen/SKILL.md) | Prüft Übertragungsgegenstand, Abtretungskette, Sicherheiten, Kreditdienstleistung und Vollzugsorganisation eines Kreditportfolios. Trennt leistungsfähige und notleidende Kredite, Erlaubnisfragen, Schuldnerschutz und Datenübergabe. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/kreditportfolio-uebertragen/SKILL.md) |
 | [`personal-arbeitsvertraege-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/personal-arbeitsvertraege-pruefen/SKILL.md) | Prüft jeden vorgelegten Arbeitsvertrag samt Nachträgen, Personalkosten und Zuordnung beim Betriebsübergang. Erkennt Nebenabreden, Übernahmerisiken und Datenlücken und erstellt eine erklärte Excel-Personalübersicht. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/personal-arbeitsvertraege-pruefen/SKILL.md) |
 | [`verbraucherdarlehen-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/verbraucherdarlehen-pruefen/SKILL.md) | Prüft Verbraucherdarlehen vom Vertrag über Zahlung, Stundung und Kündigung bis Titel oder Insolvenz. Rekonstruiert den rechtlich prüfbaren Saldo und trennt Forderungsbestand, Durchsetzbarkeit und wirtschaftlichen Rückfluss. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/verbraucherdarlehen-pruefen/SKILL.md) |
-| [`vertraege-vermoegen-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/vertraege-vermoegen-pruefen/SKILL.md) | Prüft wesentliche Kunden-, Liefer-, Miet-, IT- und Finanzierungsverträge sowie Vermögensrechte. Erkennt Übertragungs- und Kontrollwechselhindernisse, Abhängigkeiten und fehlende Rechte und bereitet konkrete Zustimmungen und Schutzklausel... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/vertraege-vermoegen-pruefen/SKILL.md) |
+| [`vertraege-vermoegen-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/vertraege-vermoegen-pruefen/SKILL.md) | Prüft wesentliche Kunden-, Liefer-, Miet-, IT- und Finanzierungsverträge sowie Vermögensrechte. Erkennt Übertragungs- und Kontrollwechselhindernisse, Abhängigkeiten und fehlende Rechte und bereitet konkrete Zustimmungen und Schutzklauseln vor. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=due-diligence/skills/vertraege-vermoegen-pruefen/SKILL.md) |
 
 <!-- END SKILLS-OVERVIEW (auto-generated) -->

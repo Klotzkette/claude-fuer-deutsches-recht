@@ -6,6 +6,8 @@ Diese Sammlung bietet künstlich erzeugte Übungsakten für die juristische Arbe
 
 Für eine Vorführung mit zwei Aktenständen bietet die [Auswahl von 29 Workshopakten](../docs/releases/testakten-praxis-v1.0.0.md) zu jedem Fall eine konkrete Frage und den passenden Download.
 
+In der [Fallwerkstatt](../docs/fallwerkstatt/README.md) können Sie denselben Vorgang aus verschiedenen beruflichen Perspektiven prüfen. Für eine zweite Runde gibt es [16 Nachlieferungen zu bestehenden Akten](../docs/fallwerkstatt/Nachlieferungen.md). Im [Landesverfassungsrecht](../landesverfassungsrecht/README.md) führt jedes Bundesland zu einer eigenen Akte und einem Handbuch.
+
 ## 1. So benutzen Sie die Testakten
 
 1. **Fall auswählen:** Nutzen Sie die Themenauswahl unten oder suchen Sie einen Aktennamen in der alphabetischen Liste. Öffnen Sie die Fallseite und lesen Sie den Arbeitsauftrag.

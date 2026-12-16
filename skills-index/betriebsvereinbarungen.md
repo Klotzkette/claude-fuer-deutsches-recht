@@ -1,5 +1,7 @@
 # betriebsvereinbarungen
 
+**Hauptskill** · [Betriebsvereinbarung verhandeln und abschließen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=betriebsvereinbarungen/skills/betriebsvereinbarung-verhandeln/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../betriebsvereinbarungen/README.md#zugeordnete-testakten)
+
 **10 Skills** · Stand `v1.0.0`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../betriebsvereinbarungen/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

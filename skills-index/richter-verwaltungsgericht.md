@@ -1,5 +1,7 @@
 # richter-verwaltungsgericht
 
+**Hauptskill** · [Verwaltungsstreit bis zum entscheidungsreifen Beschluss oder Urteil führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gerichtsplugins/richter-verwaltungsgericht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../gerichtsplugins/richter-verwaltungsgericht/testakte/README.md)
+
 **14 Skills** · Stand `v445.36.20`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../gerichtsplugins/richter-verwaltungsgericht/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

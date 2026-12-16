@@ -1,5 +1,7 @@
 # meinungspruefer
 
+**Hauptskill** · [Äußerung vom vollständigen Kontext bis zur rechtssicheren Fassung prüfen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=meinungspruefer/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../meinungspruefer/README.md#zugeordnete-testakten)
+
 **8 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../meinungspruefer/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

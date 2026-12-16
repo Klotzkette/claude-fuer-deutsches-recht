@@ -1,5 +1,7 @@
 # berufsrecht-notare
 
+**Hauptskill** · [Notariellen Amtspflichtfall bis zur begründeten Abhilfe führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=berufsrecht-notare/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../berufsrecht-notare/README.md#zugeordnete-testakten)
+
 **9 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../berufsrecht-notare/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

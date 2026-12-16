@@ -1,9 +1,13 @@
 # Apothekenrecht
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Apothekenvorgang von Betriebsakte bis Stellungnahme bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/apothekenrecht.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
-Super-Plugin für Apothekenrecht: Betriebserlaubnis, ApBetrO, Versand, E-Rezept, BtM, Retaxation, Aufsicht und Compliance.
+Apotheken und Kanzleien können Betriebserlaubnis, Rezeptabgabe, Versand und Abrechnung prüfen. Legen Sie die betroffene Verordnung, den Arbeitsablauf oder das Schreiben der Aufsicht vor, um eine begründete Antwort oder Verfahrensanweisung zu entwerfen.
 
 Zur Installation laden Sie das Einzel-ZIP herunter. Ohne Installation genügt zum Einstieg einer der beiden eigenständigen Markdown-Prompts: Schnellstart für den Kernvorgang, Werkstatt für die ausführliche Bearbeitung. Die Prompts ersetzen nicht sämtliche Spezialskills und Hilfsdateien des Plugins.
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/apothekenrecht.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/apothekenrecht.md).
 
-Startsatz für Apothekenrecht:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Apothekenrecht**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Prüfen Sie unsere SOP für dringende Abgaben bei fehlendem Rezept.
 
 ## Downloads
 
@@ -139,13 +143,13 @@ English: Complete list of all 8 skills in this plugin. Both links in each row do
 
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
-| [`arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) | Für Apotheken-, Arzneimittelabgabe- und Versorgungsrecht: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) |
-| [`arbeitsprodukt-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/arbeitsprodukt-bearbeiten/SKILL.md) | Für Apotheken-, Arzneimittelabgabe- und Versorgungsrecht: Arbeitsprodukt: Erlaubnis- oder Anzeigeunterlage, SOP, Versorgungsvertrag, Retaxationswiderspruch, Aufsichtsantwort oder Maßnahmenplan erstellen. Vollständige Fachanweisungen und... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/arbeitsprodukt-bearbeiten/SKILL.md) |
-| [`betrieb-und-rolle-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/betrieb-und-rolle-bearbeiten/SKILL.md) | Für Apotheken-, Arzneimittelabgabe- und Versorgungsrecht: Betrieb und Rolle: Inhaber, Erlaubnis, Filiale, Leitung, Personal, Verantwortlichkeit und konkrete Betriebsstätte feststellen. Vollständige Fachanweisungen und lokale Vorlagen wer... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/betrieb-und-rolle-bearbeiten/SKILL.md) |
-| [`betriebsablauf-und-nachweis-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/betriebsablauf-und-nachweis-bearbeiten/SKILL.md) | Für Apotheken-, Arzneimittelabgabe- und Versorgungsrecht: Betriebsablauf und Nachweis: Beschaffung, Prüfung, Lagerung, Herstellung, Beratung, Abgabe, Dokumentation und Rückruf nachvollziehen. Vollständige Fachanweisungen und lokale Vorla... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/betriebsablauf-und-nachweis-bearbeiten/SKILL.md) |
+| [`arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) | Für Apotheken-, Arzneimittelabgabe- und Versorgungsrecht: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) |
+| [`arbeitsprodukt-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/arbeitsprodukt-bearbeiten/SKILL.md) | Für Apotheken-, Arzneimittelabgabe- und Versorgungsrecht: Arbeitsprodukt: Erlaubnis- oder Anzeigeunterlage, SOP, Versorgungsvertrag, Retaxationswiderspruch, Aufsichtsantwort oder Maßnahmenplan erstellen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/arbeitsprodukt-bearbeiten/SKILL.md) |
+| [`betrieb-und-rolle-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/betrieb-und-rolle-bearbeiten/SKILL.md) | Für Apotheken-, Arzneimittelabgabe- und Versorgungsrecht: Betrieb und Rolle: Inhaber, Erlaubnis, Filiale, Leitung, Personal, Verantwortlichkeit und konkrete Betriebsstätte feststellen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/betrieb-und-rolle-bearbeiten/SKILL.md) |
+| [`betriebsablauf-und-nachweis-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/betriebsablauf-und-nachweis-bearbeiten/SKILL.md) | Für Apotheken-, Arzneimittelabgabe- und Versorgungsrecht: Betriebsablauf und Nachweis: Beschaffung, Prüfung, Lagerung, Herstellung, Beratung, Abgabe, Dokumentation und Rückruf nachvollziehen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/betriebsablauf-und-nachweis-bearbeiten/SKILL.md) |
 | [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/juristischer-argumentationskern/SKILL.md) | Apothekenvorgang von Betriebsakte bis Stellungnahme bearbeiten. Verarbeitet vorhandene Unterlagen, prüft entscheidende Fachfragen und führt den Auftrag zum vollständig formulierten Ergebnis. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/juristischer-argumentationskern/SKILL.md) |
 | [`kaltstart-triage`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/kaltstart-triage/SKILL.md) | Für Apothekenrecht — Allgemein: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/kaltstart-triage/SKILL.md) |
-| [`leistungs-und-aufsichtsweg-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/leistungs-und-aufsichtsweg-bearbeiten/SKILL.md) | Für Apotheken-, Arzneimittelabgabe- und Versorgungsrecht: Leistungs- und Aufsichtsweg: SGB-V-Abgabe, Retaxation, Erlaubnis, Anzeige, Beanstandung, Ordnungsverfügung oder Strafbezug trennen. Vollständige Fachanweisungen und lokale Vorlage... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/leistungs-und-aufsichtsweg-bearbeiten/SKILL.md) |
-| [`produkt-und-vorgang-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/produkt-und-vorgang-bearbeiten/SKILL.md) | Für Apotheken-, Arzneimittelabgabe- und Versorgungsrecht: Produkt und Vorgang: Arzneimittel, Rezeptur, Defektur, Verschreibung, Abgabe, Substitution, Import, Versand oder Heimversorgung einordnen. Vollständige Fachanweisungen und lokale... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/produkt-und-vorgang-bearbeiten/SKILL.md) |
+| [`leistungs-und-aufsichtsweg-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/leistungs-und-aufsichtsweg-bearbeiten/SKILL.md) | Für Apotheken-, Arzneimittelabgabe- und Versorgungsrecht: Leistungs- und Aufsichtsweg: SGB-V-Abgabe, Retaxation, Erlaubnis, Anzeige, Beanstandung, Ordnungsverfügung oder Strafbezug trennen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/leistungs-und-aufsichtsweg-bearbeiten/SKILL.md) |
+| [`produkt-und-vorgang-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/produkt-und-vorgang-bearbeiten/SKILL.md) | Für Apotheken-, Arzneimittelabgabe- und Versorgungsrecht: Produkt und Vorgang: Arzneimittel, Rezeptur, Defektur, Verschreibung, Abgabe, Substitution, Import, Versand oder Heimversorgung einordnen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=apothekenrecht/skills/produkt-und-vorgang-bearbeiten/SKILL.md) |
 
 <!-- END SKILLS-OVERVIEW (auto-generated) -->

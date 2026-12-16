@@ -150,7 +150,7 @@ def platform_plugin_asset_url(slug: str, version: str) -> str:
 
 def catalog_plugin_asset_url(slug: str, version: str, *, root: Path = ROOT) -> str:
     """Use a component release for plugins added after the platform snapshot."""
-    if version == "500.0.0" and slug == "beratungshilfe-prozesskostenhilfe":
+    if version == "500.0.0" and slug in {"beratungshilfe-prozesskostenhilfe", "landesverfassungsrecht"}:
         asset = f"{slug}.zip"
         url = scoped_asset_url(asset, root=root)
         if url is None:

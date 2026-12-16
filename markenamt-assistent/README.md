@@ -4,6 +4,10 @@
 
 # 1. Markenamt-Assistent – DPMA und EUIPO
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Markenverfahren vom Zeichen bis zum begründeten Antrag führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/marke-sichern-trotz-offener-rechte/SKILL.md) · [Einzelaufgabe wählen](../skills-index/markenamt-assistent.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 <!-- decimal-anchor --> <a id="was-ist-das-hier"></a>
 
@@ -39,17 +43,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## 1.3. In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/markenamt-assistent.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/markenamt-assistent.md).
 
-Startsatz für Markenamt-Assistent – DPMA und EUIPO:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Markenamt-Assistent – DPMA und EUIPO**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Meine Markenanmeldung beim DPMA hat falsche Inhaberdaten. Bitte bereinigen.
 
 <!-- decimal-anchor --> <a id="downloads"></a>
 
@@ -159,7 +163,7 @@ English: Complete list of all 11 skills in this plugin. Both links in each row d
 | --- | --- | --- |
 | [`dpma-marke-anmelden`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/dpma-marke-anmelden/SKILL.md) | Eine Markenanmeldung beim DPMA mit Inhaber, Darstellung, Verzeichnis, Priorität, Gebühren und Eingangskontrolle vorbereiten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/dpma-marke-anmelden/SKILL.md) |
 | [`euipo-unionsmarke-anmelden`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/euipo-unionsmarke-anmelden/SKILL.md) | Eine EUIPO-Anmeldung mit unionsweiter Schutzstrategie, Sprachen, Inhaber, Warenverzeichnis und Gebühren steuern. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/euipo-unionsmarke-anmelden/SKILL.md) |
-| [`marke-sichern-trotz-offener-rechte`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/marke-sichern-trotz-offener-rechte/SKILL.md) | Markenverfahren vom Zeichen bis zum begründeten Antrag führen. Verarbeitet vorhandene Unterlagen, verbindet entscheidende Fachprüfungen und belegte Quellen, erstellt das beauftragte Ergebnis und führt denselben Vorgang nach neuen Angaben... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/marke-sichern-trotz-offener-rechte/SKILL.md) |
+| [`marke-sichern-trotz-offener-rechte`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/marke-sichern-trotz-offener-rechte/SKILL.md) | Markenverfahren vom Zeichen bis zum begründeten Antrag führen. Verarbeitet vorhandene Unterlagen, verbindet entscheidende Fachprüfungen und belegte Quellen, erstellt das beauftragte Ergebnis und führt denselben Vorgang nach neuen Angaben fort. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/marke-sichern-trotz-offener-rechte/SKILL.md) |
 | [`markenauftrag-und-fristen-klaeren`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/markenauftrag-und-fristen-klaeren/SKILL.md) | Markenverfahren beim DPMA oder EUIPO aufnehmen und Zustellung, Vollmacht, Gebühren sowie den passenden Verfahrensweg prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/markenauftrag-und-fristen-klaeren/SKILL.md) |
 | [`markenbeanstandung-beantworten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/markenbeanstandung-beantworten/SKILL.md) | Formelle und materielle DPMA- oder EUIPO-Beanstandungen anhand der konkreten Waren und Belege beantworten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/markenbeanstandung-beantworten/SKILL.md) |
 | [`markeninhaber-und-lizenzen-umschreiben`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/markeninhaber-und-lizenzen-umschreiben/SKILL.md) | Übertragung, Namensänderung, Lizenz, Vertretung und Berichtigungen in DPMA- und EUIPO-Registern sauber nachhalten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/markeninhaber-und-lizenzen-umschreiben/SKILL.md) |

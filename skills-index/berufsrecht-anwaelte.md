@@ -1,5 +1,7 @@
 # berufsrecht-anwaelte
 
+**Hauptskill** · [Anwaltlichen Berufspflichtfall bis zur belastbaren Entscheidung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=berufsrecht-anwaelte/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../berufsrecht-anwaelte/README.md#zugeordnete-testakten)
+
 **9 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../berufsrecht-anwaelte/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

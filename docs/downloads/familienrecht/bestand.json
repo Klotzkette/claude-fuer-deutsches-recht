@@ -44,10 +44,10 @@
     },
     "scheidungsdrama": {
       "datei": "kursakte-scheidungsdrama.zip",
-      "sha256": "aae3bf42fcec537a16d6e0dd994480d58365e748528a3c764b58645649926ebc",
-      "grundakte": 3,
+      "sha256": "b05d75a60309ff2bbf5a82d0cd962dcaaaa48e20409d8e22a7bb9457c3d30383",
+      "grundakte": 14,
       "nachlieferung": 1,
-      "bestandsakte": 23
+      "bestandsakte": 104
     },
     "strafrecht-stalking-digitales-kontaktverbot-hannover": {
       "datei": "kursakte-strafrecht-stalking-digitales-kontaktverbot-hannover.zip",
@@ -87,6 +87,6 @@
   },
   "kursmappe": {
     "datei": "familienrecht-einfuehrungskurs.zip",
-    "sha256": "ff4112555b59f20b67ff25a36f95d700db7d971b4950ac0e1b36be16dd57f318"
+    "sha256": "9340ac2ec938b9a5b8a7c1c7c08cb9f90704cbef96473517bbce828e69b0b7fb"
   }
 }

@@ -1,5 +1,9 @@
 # Europäisches Prozessrecht
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Europäischen Prozess vom Rechtsschutzziel zur zulässigen Vorlage oder Klage führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/europaeisches-prozessrecht.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/europaeisches-prozessrecht.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/europaeisches-prozessrecht.md).
 
-Startsatz für Europäisches Prozessrecht:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Europäisches Prozessrecht**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Entwirf eine Vorlageanregung für ein Finanzgerichtsverfahren.
 
 ## Downloads
 
@@ -121,11 +125,11 @@ English: Complete list of all 6 skills in this plugin. Both links in each row do
 
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
-| [`arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) | Für Europäisches Prozessrecht: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären. Vollständige Fac... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) |
-| [`begruendung-und-gegenposition-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/begruendung-und-gegenposition-bearbeiten/SKILL.md) | Für Europäisches Prozessrecht: Begründung und Gegenposition: Klagegründe, Verteidigung, Beweisangebot, Unionsgrundrechte, Verhältnismäßigkeit und stärkstes Gegenargument ordnen. Vollständige Fachanweisungen und lokale Vorlagen werden gez... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/begruendung-und-gegenposition-bearbeiten/SKILL.md) |
-| [`einreichung-und-anlagen-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/einreichung-und-anlagen-bearbeiten/SKILL.md) | Für Europäisches Prozessrecht: Einreichung und Anlagen: e-Curia, Dateibenennung, Anlagenverzeichnis, vertrauliche Fassung, Schwärzung und Zustellungsnachweise vorbereiten. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt n... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/einreichung-und-anlagen-bearbeiten/SKILL.md) |
-| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/juristischer-argumentationskern/SKILL.md) | Europäischen Prozess vom Rechtsschutzziel zur zulässigen Vorlage oder Klage führen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeite... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/juristischer-argumentationskern/SKILL.md) |
-| [`verfahrensroute-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/verfahrensroute-bearbeiten/SKILL.md) | Für Europäisches Prozessrecht: Verfahrensroute: Vorabentscheidung, Nichtigkeitsklage, Untätigkeit, Vertragsverletzung, Amtshaftung, einstweiliger Rechtsschutz, Rechtsmittel oder EUIPO-Folgeweg festlegen. Vollständige Fachanweisungen und... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/verfahrensroute-bearbeiten/SKILL.md) |
-| [`zustaendigkeit-und-rolle-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/zustaendigkeit-und-rolle-bearbeiten/SKILL.md) | Für Europäisches Prozessrecht: Zuständigkeit und Rolle: Gerichtshof, Gericht, Beschwerdekammer oder nationales Gericht sowie Partei-, Organ- oder Interventionsrolle trennen. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/zustaendigkeit-und-rolle-bearbeiten/SKILL.md) |
+| [`arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) | Für Europäisches Prozessrecht: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) |
+| [`begruendung-und-gegenposition-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/begruendung-und-gegenposition-bearbeiten/SKILL.md) | Für Europäisches Prozessrecht: Begründung und Gegenposition: Klagegründe, Verteidigung, Beweisangebot, Unionsgrundrechte, Verhältnismäßigkeit und stärkstes Gegenargument ordnen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/begruendung-und-gegenposition-bearbeiten/SKILL.md) |
+| [`einreichung-und-anlagen-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/einreichung-und-anlagen-bearbeiten/SKILL.md) | Für Europäisches Prozessrecht: Einreichung und Anlagen: e-Curia, Dateibenennung, Anlagenverzeichnis, vertrauliche Fassung, Schwärzung und Zustellungsnachweise vorbereiten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/einreichung-und-anlagen-bearbeiten/SKILL.md) |
+| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/juristischer-argumentationskern/SKILL.md) | Europäischen Prozess vom Rechtsschutzziel zur zulässigen Vorlage oder Klage führen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/juristischer-argumentationskern/SKILL.md) |
+| [`verfahrensroute-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/verfahrensroute-bearbeiten/SKILL.md) | Für Europäisches Prozessrecht: Verfahrensroute: Vorabentscheidung, Nichtigkeitsklage, Untätigkeit, Vertragsverletzung, Amtshaftung, einstweiliger Rechtsschutz, Rechtsmittel oder EUIPO-Folgeweg festlegen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/verfahrensroute-bearbeiten/SKILL.md) |
+| [`zustaendigkeit-und-rolle-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/zustaendigkeit-und-rolle-bearbeiten/SKILL.md) | Für Europäisches Prozessrecht: Zuständigkeit und Rolle: Gerichtshof, Gericht, Beschwerdekammer oder nationales Gericht sowie Partei-, Organ- oder Interventionsrolle trennen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=europaeisches-prozessrecht/skills/zustaendigkeit-und-rolle-bearbeiten/SKILL.md) |
 
 <!-- END SKILLS-OVERVIEW (auto-generated) -->

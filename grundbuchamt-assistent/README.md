@@ -4,6 +4,10 @@
 
 # 1. Grundbuchamt-Assistent
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Grundbuchvorgang von der Urkunde zum vollziehbaren Ergebnis führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundbuchvorgang-zum-ergebnis-fuehren/SKILL.md) · [Einzelaufgabe wählen](../skills-index/grundbuchamt-assistent.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 <!-- decimal-anchor --> <a id="was-ist-das-hier"></a>
 
@@ -39,17 +43,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## 1.3. In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/grundbuchamt-assistent.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/grundbuchamt-assistent.md).
 
-Startsatz für Grundbuchamt-Assistent:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Grundbuchamt-Assistent**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Der Grundschuldbrief ist nach dem Ersatzverfahren wieder aufgetaucht. Bitte mache die Schreiben.
 
 <!-- decimal-anchor --> <a id="downloads"></a>
 
@@ -178,7 +182,7 @@ English: Complete list of all 11 skills in this plugin. Both links in each row d
 | [`grundbuch-und-bezugsurkunden-lesen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundbuch-und-bezugsurkunden-lesen/SKILL.md) | Bestandsverzeichnis, Eigentümer, Belastungen, Rang und Urkundenverweise in eine belastbare Bestandsaufnahme überführen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundbuch-und-bezugsurkunden-lesen/SKILL.md) |
 | [`grundbuchantrag-und-form-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundbuchantrag-und-form-pruefen/SKILL.md) | Antragsberechtigung, Betroffenenbewilligung, materielle Erklärung und Nachweisform zu einem vollziehbaren Paket ordnen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundbuchantrag-und-form-pruefen/SKILL.md) |
 | [`grundbucheinsicht-begruenden`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundbucheinsicht-begruenden/SKILL.md) | Einsichtsbegehren, berechtigtes Interesse, Umfang und zulässigen Abrufweg bis zum fertigen Antrag bearbeiten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundbucheinsicht-begruenden/SKILL.md) |
-| [`grundbuchvorgang-zum-ergebnis-fuehren`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundbuchvorgang-zum-ergebnis-fuehren/SKILL.md) | Grundbuchvorgang von der Urkunde zum vollziehbaren Ergebnis führen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis ein... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundbuchvorgang-zum-ergebnis-fuehren/SKILL.md) |
+| [`grundbuchvorgang-zum-ergebnis-fuehren`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundbuchvorgang-zum-ergebnis-fuehren/SKILL.md) | Grundbuchvorgang von der Urkunde zum vollziehbaren Ergebnis führen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundbuchvorgang-zum-ergebnis-fuehren/SKILL.md) |
 | [`grundschuld-rang-und-loeschung`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundschuld-rang-und-loeschung/SKILL.md) | Brief- und Buchgrundschuld, Abtretung, Rangänderung, Rückgewähr und Löschungsunterlagen fallbezogen prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundschuld-rang-und-loeschung/SKILL.md) |
 | [`grundschuldbrief-aufgebot-und-wiederfund`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundschuldbrief-aufgebot-und-wiederfund/SKILL.md) | Verlorenen Grundschuldbrief, Aufgebot, Ersatzbrief und späteren Wiederfund vom Belegabgleich bis zur Kommunikation bearbeiten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/grundschuldbrief-aufgebot-und-wiederfund/SKILL.md) |
 | [`vertretung-und-urkundenkette-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/vertretung-und-urkundenkette-pruefen/SKILL.md) | Vollmacht, Organvertretung, Nachfolge und Identität mit den für den Vollzug erforderlichen Nachweisen abgleichen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundbuchamt-assistent/skills/vertretung-und-urkundenkette-pruefen/SKILL.md) |

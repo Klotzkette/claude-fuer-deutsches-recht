@@ -15,7 +15,7 @@ from zipfile import ZipFile
 
 from akteneingang.ausgabe import archive
 from familienkurs_akten import (
-    DOWNLOADS, FAMILIENAKTEN, KURSORDNER, PAKET, README_ENDE, README_START, aktenzip,
+    DOWNLOADS, FAMILIENAKTEN, KURSORDNER, KURSSTART, PAKET, README_ENDE, README_START, aktenzip,
     bestandsakte_url, kursabschnitt,
 )
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_FILENAME
@@ -26,7 +26,6 @@ from testakte_zip_common import safe_archive_name
 ROOT = Path(__file__).resolve().parents[1]
 PLUGIN = ROOT / "fachanwalt-familienrecht"
 ZIEL = ROOT / DOWNLOADS
-KURSSTART = Path("Grundakte/Kursstart.md")
 MARKDOWN_ZIEL = re.compile(r"\]\(([^\s()]+)\)")
 PROMPT_DATEI = "Kurs-Prompts.txt"
 

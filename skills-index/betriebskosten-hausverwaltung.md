@@ -1,5 +1,7 @@
 # betriebskosten-hausverwaltung
 
+**Hauptskill** · [Betriebskosten von Belegen bis zur geprüften Abrechnung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=betriebskosten-hausverwaltung/skills/belege-bis-zur-abrechnung/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../betriebskosten-hausverwaltung/README.md#zugeordnete-testakten)
+
 **10 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../betriebskosten-hausverwaltung/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

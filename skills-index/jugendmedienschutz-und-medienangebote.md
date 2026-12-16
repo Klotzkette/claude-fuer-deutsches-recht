@@ -1,5 +1,7 @@
 # jugendmedienschutz-und-medienangebote
 
+**Hauptskill** · [Medienangebot bis zum begründeten Betriebsschritt prüfen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=jugendmedienschutz-und-medienangebote/skills/medienangebot-pruefen/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/jugendmedienschutz-und-medienangebote/testakte/README.md)
+
 **10 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../jugendmedienschutz-und-medienangebote/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

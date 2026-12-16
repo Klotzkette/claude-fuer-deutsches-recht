@@ -1,5 +1,9 @@
 # Vertragsausfüller
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Vertragsvorlage aus vorhandenen Angaben bis zur konsistenten Endfassung ausfüllen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/kommandocenter-mehrsprachige-vertraege/SKILL.md) · [Einzelaufgabe wählen](../skills-index/vertragsausfueller.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/vertragsausfueller.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/vertragsausfueller.md).
 
-Startsatz für Vertragsausfüller:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Vertragsausfüller**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Übertrage die freigegebenen Eckdaten in unsere Vertragsvorlage und protokolliere offene Felder.
 
 ## Downloads
 
@@ -167,7 +171,7 @@ English: Complete list of all 9 skills in this plugin. Both links in each row do
 | [`geheimnis-daten-und-rechte-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/geheimnis-daten-und-rechte-bearbeiten/SKILL.md) | Vertragsausfüller: Geheimnis Daten und Rechte: Geheimnisse, Daten, Nutzungsrechte und Weitergabe im tatsächlichen Geschäftsvorgang absichern. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/geheimnis-daten-und-rechte-bearbeiten/SKILL.md) |
 | [`haftung-sicherheiten-und-stoerung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/haftung-sicherheiten-und-stoerung-bearbeiten/SKILL.md) | Vertragsausfüller: Haftung Sicherheiten und Störung: Haftung, Mängel, Sicherheit, Leistungsstörung und wirtschaftliche Risikozuordnung gestalten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/haftung-sicherheiten-und-stoerung-bearbeiten/SKILL.md) |
 | [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/juristischer-argumentationskern/SKILL.md) | Schaltet sich ein, wenn in Vertragsausfüller ein juristisches Arbeitsprodukt tragfähig begründet werden muss; verbindet konkrete Aktenfundstellen mit Tatbestandsmerkmal, Beweislast, stärkster Gegenposition und Rechtsfolge. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/juristischer-argumentationskern/SKILL.md) |
-| [`kommandocenter-mehrsprachige-vertraege`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/kommandocenter-mehrsprachige-vertraege/SKILL.md) | Vertragsvorlage aus vorhandenen Angaben bis zur konsistenten Endfassung ausfüllen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeitet... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/kommandocenter-mehrsprachige-vertraege/SKILL.md) |
+| [`kommandocenter-mehrsprachige-vertraege`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/kommandocenter-mehrsprachige-vertraege/SKILL.md) | Vertragsvorlage aus vorhandenen Angaben bis zur konsistenten Endfassung ausfüllen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/kommandocenter-mehrsprachige-vertraege/SKILL.md) |
 | [`laufzeit-beendigung-und-streit-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/laufzeit-beendigung-und-streit-bearbeiten/SKILL.md) | Vertragsausfüller: Laufzeit Beendigung und Streit: Laufzeit, Kündigung, Abwicklung, Rückgabe und Streitbeilegung mit den übrigen Klauseln abstimmen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/laufzeit-beendigung-und-streit-bearbeiten/SKILL.md) |
 | [`leistung-verguetung-und-abwicklung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/leistung-verguetung-und-abwicklung-bearbeiten/SKILL.md) | Vertragsausfüller: Leistung Vergütung und Abwicklung: Leistung, Gegenleistung, Abnahme, laufende Pflichten und Abrechnung konkret ausformulieren. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/leistung-verguetung-und-abwicklung-bearbeiten/SKILL.md) |
 | [`unterlagen-und-quellen-auswerten-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) | Vertragsausfüller: Unterlagen und Quellen auswerten: Akte, Belege, Chronologie, Recherche und entscheidende Lücken für den konkreten Fachauftrag nachvollziehbar erschließen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vertragsausfueller/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) |

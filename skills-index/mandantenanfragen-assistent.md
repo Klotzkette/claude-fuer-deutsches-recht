@@ -1,5 +1,7 @@
 # mandantenanfragen-assistent
 
+**Hauptskill** · [Mandantenanfrage zum konkreten Antwortentwurf führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mandantenanfragen-assistent/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../mandantenanfragen-assistent/README.md#zugeordnete-testakten)
+
 **10 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../mandantenanfragen-assistent/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

@@ -4,6 +4,10 @@
 
 # 1. Handelsregister-Assistent
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Registervorgang vom Nachweis zur vollzugsfähigen Anmeldung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/hauptproblem-registervorgang-zum-vollzug/SKILL.md) · [Einzelaufgabe wählen](../skills-index/handelsregister-assistent.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 <!-- decimal-anchor --> <a id="was-ist-das-hier"></a>
 
@@ -39,17 +43,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## 1.3. In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/handelsregister-assistent.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/handelsregister-assistent.md).
 
-Startsatz für Handelsregister-Assistent:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Handelsregister-Assistent**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Die neue Gesellschafterin kommt aus Sri Lanka. Das Registergericht verlangt Vertretungsnachweise. Fertige unsere Antwort.
 
 <!-- decimal-anchor --> <a id="downloads"></a>
 
@@ -186,7 +190,7 @@ English: Complete list of all 11 skills in this plugin. Both links in each row d
 | [`einreichung-und-vollzug-nachhalten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/einreichung-und-vollzug-nachhalten/SKILL.md) | Stellt Anmeldung und Anlagen versandfertig zusammen, prüft Notariats- und Zugangsvoraussetzungen und dokumentiert belegten Eingang und Eintragungsstand. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/einreichung-und-vollzug-nachhalten/SKILL.md) |
 | [`gesellschafterliste-erstellen-und-abgleichen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/gesellschafterliste-erstellen-und-abgleichen/SKILL.md) | Erstellt oder korrigiert GmbH- und UG-Gesellschafterlisten und trennt materielle Beteiligung, formelle Legitimation und Einreichungszuständigkeit. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/gesellschafterliste-erstellen-und-abgleichen/SKILL.md) |
 | [`gruendung-satzung-und-kapital-anmelden`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/gruendung-satzung-und-kapital-anmelden/SKILL.md) | Führt Gründungen, Satzungsänderungen und Kapitalmaßnahmen zum vollständigen rechtsformspezifischen Notariatspaket. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/gruendung-satzung-und-kapital-anmelden/SKILL.md) |
-| [`hauptproblem-registervorgang-zum-vollzug`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/hauptproblem-registervorgang-zum-vollzug/SKILL.md) | Registervorgang vom Nachweis zur vollzugsfähigen Anmeldung führen. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert vollständigen Anmeldungs- oder Erwiderungsentwurf mit passender Anlagenliste und konkrete... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/hauptproblem-registervorgang-zum-vollzug/SKILL.md) |
+| [`hauptproblem-registervorgang-zum-vollzug`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/hauptproblem-registervorgang-zum-vollzug/SKILL.md) | Registervorgang vom Nachweis zur vollzugsfähigen Anmeldung führen. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert vollständigen Anmeldungs- oder Erwiderungsentwurf mit passender Anlagenliste und konkreter Beseitigung jedes Eintragungshindernisses. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/hauptproblem-registervorgang-zum-vollzug/SKILL.md) |
 | [`organwechsel-und-prokura`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/organwechsel-und-prokura/SKILL.md) | Bereitet Geschäftsführerwechsel, Vertretungsänderung sowie Erteilung und Widerruf von Prokura mit datierter Wirksamkeits- und Nachweisfolge vor. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/organwechsel-und-prokura/SKILL.md) |
 | [`registerdaten-und-datenschutz`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/registerdaten-und-datenschutz/SKILL.md) | Prüft falsche Registerdaten und überschießende personenbezogene Angaben und erstellt einen konkreten Berichtigungs- oder Austauschauftrag. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/registerdaten-und-datenschutz/SKILL.md) |
 | [`registerrecherche-und-auszuege`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/registerrecherche-und-auszuege/SKILL.md) | Sucht die richtige Gesellschaft, liest aktuelle und chronologische Auszüge sowie Registerdokumente und erstellt einen datierten Recherchebericht mit gezielten Nachabrufen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=handelsregister-assistent/skills/registerrecherche-und-auszuege/SKILL.md) |

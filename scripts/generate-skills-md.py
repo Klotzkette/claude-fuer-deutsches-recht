@@ -33,6 +33,7 @@ from prompt_profiles import enabled, formats, standalone_kinds
 from urllib.parse import quote
 
 from skill_overview_text import description
+from skill_guide import guide
 from werkstatt_visualisierung import load_profiles as load_workflow_profiles
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -223,6 +224,9 @@ def plugin_detail_page(name: str, skills: list[str], version: str) -> str:
         "| Skill | Beschreibung | Markdown-Datei |",
         "| --- | --- | --- |",
     ]
+    entry = guide(REPO_ROOT, skills_dir.parent, SKILLS_INDEX_DIR / f"{name}.md")
+    if entry:
+        lines[2:2] = [entry, ""]
     if name == "vergabestelle-behoerden":
         start = lines.index("## Downloads")
         lines[start:start] = [
@@ -263,7 +267,7 @@ def plugin_detail_page(name: str, skills: list[str], version: str) -> str:
                 index += 1
     for s in skills:
         skill_md = skills_dir / s / "SKILL.md"
-        desc = description(skill_md, limit=280)
+        desc = description(skill_md)
         rel_md = f"{_source_rel}/skills/{s}/SKILL.md"
         download_url = markdown_download_url(rel_md)
         label = f"`{s}`"
@@ -309,6 +313,10 @@ def write_detail_index(plugins: list[tuple[str, list[str]]], version: str) -> st
         "| Plugin | Hauptskill als Markdown |",
         "| --- | --- |",
     ])
+    if "landesverfassungsrecht" in workflow_profiles:
+        lines[-2:-2] = [
+            "Beim [Landesverfassungsrecht](./landesverfassungsrecht.md) hat jedes Bundesland einen eigenen Hauptskill. Der Tabelleneintrag führt zur Länderwahl.", "",
+        ]
     for name, skills in plugins:
         entry_skill = workflow_profiles[name]["entry_skills"][0]
         if entry_skill not in skills:

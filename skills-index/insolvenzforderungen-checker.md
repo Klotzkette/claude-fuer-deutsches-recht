@@ -1,5 +1,7 @@
 # insolvenzforderungen-checker
 
+**Hauptskill** · [Insolvenzforderungen einzeln prüfen und tabellenfähig aufbereiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=insolvenzforderungen-checker/skills/forderungen-pruefen-und-tabelle-vorbereiten/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../insolvenzforderungen-checker/README.md#zugeordnete-testakten)
+
 **12 Skills** · Stand `v445.36.10`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../insolvenzforderungen-checker/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

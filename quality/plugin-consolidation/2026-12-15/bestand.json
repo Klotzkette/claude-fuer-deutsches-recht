@@ -1,0 +1,108 @@
+{
+  "dateien": {
+    "gerichtsplugins/richter-bverfg-verfassungsbeschwerden/testakte/00-rubrum.md": {
+      "nachher": "e89a0e63b8e57cb3fee38e51c72c74999885635fc35d4f573807f8e26e82c780",
+      "vorher": "e2bdab124f1caaa5c7440a1268800057c535dbb27d38b6c86e3d0bde8ac51103",
+      "archivposition": [
+        0,
+        2693
+      ],
+      "commit": "d3afc32b3723be2a2541af2ea0e85b9e01accc1a",
+      "vorgaenger": "8e2ebbb00a07878d67d0a0d3749c961b2ca1ef5b"
+    },
+    "gerichtsplugins/richter-bverfg-verfassungsbeschwerden/testakte/02-stellungnahme-landesregierung.md": {
+      "nachher": "b2c689a24aa98a6dfafb16b018845a81e91e9cdf48ccda27373ff6c345b4c44a",
+      "vorher": "cbeef1a8216f9e1fede7de85e3cd2fc274c47d53ec263f9dbb1f6d0caff95ed4",
+      "archivposition": [
+        2693,
+        2298
+      ],
+      "commit": "d3afc32b3723be2a2541af2ea0e85b9e01accc1a",
+      "vorgaenger": "8e2ebbb00a07878d67d0a0d3749c961b2ca1ef5b"
+    },
+    "gerichtsplugins/richter-bverfg-verfassungsbeschwerden/testakte/07-hinweis-und-stellungnahmeverfuegung.md": {
+      "nachher": "df663bb50b7f11b75d6854a99741014bcb61be8bfb66833a4050a31b670d0cfc",
+      "vorher": "82697bacdb889fdb75119c273ed3965371a5f54a4831a20962e51b0140f87197",
+      "archivposition": [
+        4991,
+        2507
+      ],
+      "commit": "d3afc32b3723be2a2541af2ea0e85b9e01accc1a",
+      "vorgaenger": "8e2ebbb00a07878d67d0a0d3749c961b2ca1ef5b"
+    },
+    "gerichtsplugins/richter-bverfg-verfassungsbeschwerden/testakte/08-votum-mit-tenorvorschlag.md": {
+      "nachher": "fd30d6fc13aa55a987b95b36c9fc5ba41768321a025852539ed5d4805856824e",
+      "vorher": "41c40cf6db02befdf66339e69087df18746a3ac254286658d61815d6822db14b",
+      "archivposition": [
+        7498,
+        6035
+      ],
+      "commit": "d3afc32b3723be2a2541af2ea0e85b9e01accc1a",
+      "vorgaenger": "8e2ebbb00a07878d67d0a0d3749c961b2ca1ef5b"
+    },
+    "gerichtsplugins/richter-bverfg-verfassungsbeschwerden/testakte/README.md": {
+      "nachher": "3d0b6c286569b09044dbc3140cf2dec5c4e11d12fb950541c910802593177aa4",
+      "vorher": "4e8553a5eddea9f8e19efb12c6846f361ac76a59c999380907ce4f678fbb5eb3",
+      "archivposition": [
+        13533,
+        5033
+      ],
+      "commit": "d3afc32b3723be2a2541af2ea0e85b9e01accc1a",
+      "vorgaenger": "8e2ebbb00a07878d67d0a0d3749c961b2ca1ef5b"
+    },
+    "gerichtsplugins/richter-bverfg-verfassungsbeschwerden/testakte/gesamt-pdf/testakte_gesamt.pdf": {
+      "nachher": "68975e46bce58803f7c0d15b765b77036f74bb58c6fcfbe6f4e504595afbd52c",
+      "vorher": "4639eec25a0a81d882eb6d20a08fdd0892c37c4c710fce83c6f8c7e54be2ba97",
+      "archivposition": [
+        18566,
+        24441
+      ],
+      "commit": "d3afc32b3723be2a2541af2ea0e85b9e01accc1a",
+      "vorgaenger": "8e2ebbb00a07878d67d0a0d3749c961b2ca1ef5b"
+    },
+    "gerichtsplugins/richter-bverfg-verfassungsbeschwerden/testakte/loesungspfad.md": {
+      "nachher": "1c26e71769a1ed975d7959e27633ed9744f5b8d37176eb7274f8de228f344699",
+      "vorher": "a8e7dca130ea4fbce8857f7a3054fba7c8d33870e39611159881fe0dc0457c0a",
+      "archivposition": [
+        43007,
+        3852
+      ],
+      "commit": "d3afc32b3723be2a2541af2ea0e85b9e01accc1a",
+      "vorgaenger": "8e2ebbb00a07878d67d0a0d3749c961b2ca1ef5b"
+    },
+    "gerichtsplugins/richter-bverfg-verfassungsbeschwerden/testakte/pflichtanker.md": {
+      "nachher": "a54b895063a18f3f0c26cc7e80d3aa7525aa8a636c466f95a0b82f577c1db4b5",
+      "vorher": "0be1ebd46d0c7f01094a600dcf0e69037ec4c671a8b09776b597e36f63c3b828",
+      "archivposition": [
+        46859,
+        1992
+      ],
+      "commit": "d3afc32b3723be2a2541af2ea0e85b9e01accc1a",
+      "vorgaenger": "8e2ebbb00a07878d67d0a0d3749c961b2ca1ef5b"
+    },
+    "gerichtsplugins/richter-bverfg-verfassungsbeschwerden/testakte/streitstoff-liste.md": {
+      "nachher": "bef1079405b1c7fa59b69a721afd08121a7910e8de65f349dce69e743d02f4ba",
+      "vorher": "9a3ab2c4f32b4ae85fa4add1850bad6bf4f1fbb6899a146b4868b961ebf8d0dd",
+      "archivposition": [
+        48851,
+        3222
+      ],
+      "commit": "d3afc32b3723be2a2541af2ea0e85b9e01accc1a",
+      "vorgaenger": "8e2ebbb00a07878d67d0a0d3749c961b2ca1ef5b"
+    },
+    "testakten/scheidungsdrama/gesamt-pdf/scheidungsdrama_gesamt.pdf": {
+      "nachher": "fe4d9efeab1830d1327f3d953f1be2b488027a7b5b577416871504ca0b620a18",
+      "vorher": "54d760fd8f53b495c774f540e8fb308c3abc3d8f7218346230a513d2542fb55c",
+      "archivposition": [
+        52073,
+        2795931
+      ],
+      "commit": "8af94edac83bad644a0b2b6729d38a70a7e00568",
+      "vorgaenger": "704014ada1a48cd522a632092ef741ad61e7358a"
+    }
+  },
+  "eingangszeilen": {
+    "testakten/scheidungsdrama/README.md": "f572f4000d41c65f7f63623642534d1a523073ae00de0363e2bf219e9acd20b5"
+  },
+  "archiv_sha256": "50f5634a6a0fb189297e3ac5f7f490cd9d2c8801be52ee38f503c5b1200bac0f"
+}

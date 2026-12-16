@@ -1,5 +1,9 @@
 # Verkehrs- und Infrastrukturrecht
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Verkehrsprojekt von Planung bis zur begründeten Einwendung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/verkehr-infrastrukturrecht.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/verkehr-infrastrukturrecht.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/verkehr-infrastrukturrecht.md).
 
-Startsatz für Verkehrs- und Infrastrukturrecht:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Verkehrs- und Infrastrukturrecht**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Prüfe, welche Bauarbeiten unsere vorläufige Straßenbahnanordnung tatsächlich erlaubt.
 
 ## Downloads
 
@@ -159,8 +163,8 @@ English: Complete list of all 9 skills in this plugin. Both links in each row do
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
 | [`arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) | Verkehrs- und Infrastrukturrecht: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) |
-| [`arbeitsprodukt-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/arbeitsprodukt-bearbeiten/SKILL.md) | Für Umwelt-, Planungs- und Infrastrukturrecht: Arbeitsprodukt: Einwendung, Klagebegründung, Erwiderung, Nebenbestimmungsvorschlag oder Behördenvermerk ausformulieren. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach d... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/arbeitsprodukt-bearbeiten/SKILL.md) |
-| [`beteiligung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/beteiligung-bearbeiten/SKILL.md) | Für Umwelt-, Planungs- und Infrastrukturrecht: Beteiligung: Öffentlichkeit, Träger öffentlicher Belange, Verbände, Einwendungsfristen und Präklusionsrisiken sichern. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach de... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/beteiligung-bearbeiten/SKILL.md) |
+| [`arbeitsprodukt-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/arbeitsprodukt-bearbeiten/SKILL.md) | Für Umwelt-, Planungs- und Infrastrukturrecht: Arbeitsprodukt: Einwendung, Klagebegründung, Erwiderung, Nebenbestimmungsvorschlag oder Behördenvermerk ausformulieren. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/arbeitsprodukt-bearbeiten/SKILL.md) |
+| [`beteiligung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/beteiligung-bearbeiten/SKILL.md) | Für Umwelt-, Planungs- und Infrastrukturrecht: Beteiligung: Öffentlichkeit, Träger öffentlicher Belange, Verbände, Einwendungsfristen und Präklusionsrisiken sichern. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/beteiligung-bearbeiten/SKILL.md) |
 | [`einstieg-routing`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/einstieg-routing/SKILL.md) | Für Einstieg und Routing: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: Verkehrs- und Infrastrukturrecht. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/einstieg-routing/SKILL.md) |
 | [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/juristischer-argumentationskern/SKILL.md) | Verkehrsprojekt von Planung bis zur begründeten Einwendung führen. Verarbeitet vorhandene Unterlagen, prüft entscheidende Fachfragen und führt den Auftrag zum vollständig formulierten Ergebnis. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/juristischer-argumentationskern/SKILL.md) |
 | [`rechtsschutz-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/rechtsschutz-bearbeiten/SKILL.md) | Verkehrs- und Infrastrukturrecht: Rechtsschutz: Klagebefugnis, Verbandsklage, Eilverfahren und Fehlerfolgen (Heilung, Planergänzung) bewerten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=verkehr-infrastrukturrecht/skills/rechtsschutz-bearbeiten/SKILL.md) |

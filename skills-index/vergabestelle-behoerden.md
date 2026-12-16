@@ -1,5 +1,7 @@
 # vergabestelle-behoerden
 
+**Hauptskill** · [Beschaffungsvorgang übernehmen und entscheiden (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=vergaberecht-werkstatt/vergabestelle-behoerden/skills/vergabe-os-master-orchestrator/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/depotreinigung/README.md)
+
 **8 Skills** · Stand `v445.36.19`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../vergaberecht-werkstatt/vergabestelle-behoerden/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

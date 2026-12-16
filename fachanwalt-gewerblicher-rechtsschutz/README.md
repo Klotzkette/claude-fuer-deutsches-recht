@@ -1,5 +1,9 @@
 # Fachanwalt Gewerblicher Rechtsschutz
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Schutzrechtsmandat zur durchsetzbaren Position führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/fachanwalt-gewerblicher-rechtsschutz.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -30,17 +34,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/fachanwalt-gewerblicher-rechtsschutz.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/fachanwalt-gewerblicher-rechtsschutz.md).
 
-Startsatz für Fachanwalt Gewerblicher Rechtsschutz:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Fachanwalt Gewerblicher Rechtsschutz**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Prüfen Sie die Abrechnung zur Nutzung unseres Möbeldesigns und berücksichtigen Sie dabei Retouren und Gemeinkosten. Entwerfen Sie eine Zahlungsaufforderung, soweit die Zahlen sie tragen.
 
 ## Downloads
 
@@ -135,7 +139,7 @@ English: Complete list of all 11 skills in this plugin. Both links in each row d
 | --- | --- | --- |
 | [`arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) | Fachanwalt für gewerblichen Rechtsschutz: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) |
 | [`arbeitsprodukt-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/arbeitsprodukt-bearbeiten/SKILL.md) | Fachanwalt für gewerblichen Rechtsschutz: Arbeitsprodukt: Portfoliovermerk, Anspruchsmatrix, Abmahnung, Unterlassungserklärung, Antrag, Erwiderung, Vergleich oder Lizenz erstellen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/arbeitsprodukt-bearbeiten/SKILL.md) |
-| [`design-verletzergewinn-kostenabgleich`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/design-verletzergewinn-kostenabgleich/SKILL.md) | Prüft Rechnungslegung und Verletzergewinn bei Verletzung eines deutschen eingetragenen Designs anhand von Artikeln, Retouren, Kostenbelegen und Gewinnzurechnung. Liefert eine belastbare Betragsbrücke für Zahlungsforderung oder Verteidigu... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/design-verletzergewinn-kostenabgleich/SKILL.md) |
+| [`design-verletzergewinn-kostenabgleich`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/design-verletzergewinn-kostenabgleich/SKILL.md) | Prüft Rechnungslegung und Verletzergewinn bei Verletzung eines deutschen eingetragenen Designs anhand von Artikeln, Retouren, Kostenbelegen und Gewinnzurechnung. Liefert eine belastbare Betragsbrücke für Zahlungsforderung oder Verteidigung; keine allgemeine Designanmeldung oder Patentprüfung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/design-verletzergewinn-kostenabgleich/SKILL.md) |
 | [`einstieg-routing`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/einstieg-routing/SKILL.md) | Für Einstieg und Routing: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: Fachanwalt Gewerblicher Rechtsschutz. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/einstieg-routing/SKILL.md) |
 | [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/juristischer-argumentationskern/SKILL.md) | Schutzrechtsmandat zur durchsetzbaren Position führen. Verarbeitet vorhandene Unterlagen, verbindet entscheidende Fachprüfungen und belegte Quellen, erstellt das beauftragte Ergebnis und führt denselben Vorgang nach neuen Angaben fort. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/juristischer-argumentationskern/SKILL.md) |
 | [`rechtsbestand-und-register-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/rechtsbestand-und-register-bearbeiten/SKILL.md) | Fachanwalt für gewerblichen Rechtsschutz: Rechtsbestand und Register: Eintragung, Benutzung, Jahresgebühr, Nichtigkeits- oder Löschungsangriff und Parallelverfahren prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-gewerblicher-rechtsschutz/skills/rechtsbestand-und-register-bearbeiten/SKILL.md) |

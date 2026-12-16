@@ -1,5 +1,7 @@
 # memorandums-ersteller
 
+**Hauptskill** · [Rechtsfrage in ein entscheidungsfähiges Memo überführen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=memorandums-ersteller/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../memorandums-ersteller/README.md#zugeordnete-testakten)
+
 **10 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../memorandums-ersteller/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

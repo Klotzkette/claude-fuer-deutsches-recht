@@ -1,5 +1,7 @@
 # strafvollzug-jva
 
+**Hauptskill** · [Vollzugsfall bis zur konkreten Abhilfe oder Gerichtsentscheidung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strafvollzug-jva/skills/strafvollzug-fall-steuern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../strafvollzug-jva/README.md#zugeordnete-testakten)
+
 **11 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../strafvollzug-jva/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

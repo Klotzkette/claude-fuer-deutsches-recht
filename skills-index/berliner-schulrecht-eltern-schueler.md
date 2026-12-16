@@ -1,5 +1,7 @@
 # berliner-schulrecht-eltern-schueler
 
+**Hauptskill** · [Berliner Bildungsmandat bis zum vollständigen Elternschreiben führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=berliner-schulrecht-eltern-schueler/skills/berlin-bildungsmandat-steuern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../berliner-schulrecht-eltern-schueler/README.md#zugeordnete-testakten)
+
 **11 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../berliner-schulrecht-eltern-schueler/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

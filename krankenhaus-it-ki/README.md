@@ -1,5 +1,9 @@
 # Krankenhaus-IT und KI
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Krankenhausdigitalisierung bis zur belastbaren Betriebsentscheidung begleiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/krankenhaus-digitalisierung-steuern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/krankenhaus-it-ki.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/krankenhaus-it-ki.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/krankenhaus-it-ki.md).
 
-Startsatz für Krankenhaus-IT und KI:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Krankenhaus-IT und KI**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Bereiten Sie die Einführung eines KI-Arztbriefassistenten in unserem Thüringer Krankenhauskonzern vor, mit Datenschutz, Anbieterprüfung und begründeter Pilotentscheidung.
 
 ## Downloads
 
@@ -160,7 +164,7 @@ English: Complete list of all 11 skills in this plugin. Both links in each row d
 | [`dsfa-schutzmassnahmen-erarbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/dsfa-schutzmassnahmen-erarbeiten/SKILL.md) | Erstellt eine Datenschutz-Folgenabschätzung für Krankenhaus-IT und KI mit patientenbezogenen Risiken, überprüfbaren Schutzmaßnahmen und begründeter Restrisikobewertung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/dsfa-schutzmassnahmen-erarbeiten/SKILL.md) |
 | [`forschung-sekundaernutzung-abgrenzen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/forschung-sekundaernutzung-abgrenzen/SKILL.md) | Prüft retrospektive Versorgungsforschung und andere Sekundärnutzung von Krankenhausdaten. Trennt Forschungsprojekt, Qualitätssicherung, Anonymisierung und Anbietertraining mit konkreter Datenfreigabestrecke. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/forschung-sekundaernutzung-abgrenzen/SKILL.md) |
 | [`ki-medizinprodukt-konformitaet`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/ki-medizinprodukt-konformitaet/SKILL.md) | Ordnet Krankenhaus-KI nach Zweckbestimmung, KI-Verordnung und Medizinprodukterecht ein. Erstellt eine Konformitätsbetrachtung und Nachweisliste ohne eine Zertifizierung oder klinische Freigabe vorzutäuschen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/ki-medizinprodukt-konformitaet/SKILL.md) |
-| [`krankenhaus-digitalisierung-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/krankenhaus-digitalisierung-steuern/SKILL.md) | Krankenhausdigitalisierung bis zur belastbaren Betriebsentscheidung begleiten. Verarbeitet vorhandene Unterlagen, verbindet entscheidende Fachprüfungen und belegte Quellen, erstellt das beauftragte Ergebnis und führt denselben Vorgang na... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/krankenhaus-digitalisierung-steuern/SKILL.md) |
+| [`krankenhaus-digitalisierung-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/krankenhaus-digitalisierung-steuern/SKILL.md) | Krankenhausdigitalisierung bis zur belastbaren Betriebsentscheidung begleiten. Verarbeitet vorhandene Unterlagen, verbindet entscheidende Fachprüfungen und belegte Quellen, erstellt das beauftragte Ergebnis und führt denselben Vorgang nach neuen Angaben fort. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/krankenhaus-digitalisierung-steuern/SKILL.md) |
 | [`lieferanten-avv-geheimnisschutz`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/lieferanten-avv-geheimnisschutz/SKILL.md) | Prüft Krankenhaus-IT-Verträge auf Rollen, Auftragsverarbeitung, Unterauftragnehmer, Geheimnisschutz, Trainingsnutzung und Ausstieg. Formuliert konkrete Vertragsänderungen und Nachfragen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/lieferanten-avv-geheimnisschutz/SKILL.md) |
 | [`pilot-schulung-betrieb`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/pilot-schulung-betrieb/SKILL.md) | Plant begrenzte Krankenhaus-KI-Piloten mit kompetenten Nutzern, Beschäftigtenbeteiligung, Freigabekriterien und Rückfallbetrieb. Erstellt Betriebsregeln, Schulung und nachvollziehbare Fortführungsentscheidungen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/pilot-schulung-betrieb/SKILL.md) |
 | [`rechtsgrundlagen-vvt-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/rechtsgrundlagen-vvt-pruefen/SKILL.md) | Prüft Zweck und Rechtsgrundlage neuer Krankenhausverarbeitungen einschließlich Gesundheitsdaten und Landesrecht. Erstellt oder aktualisiert das VVT ohne pauschale Einwilligung für sämtliche KI-Nutzung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=krankenhaus-it-ki/skills/rechtsgrundlagen-vvt-pruefen/SKILL.md) |

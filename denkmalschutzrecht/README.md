@@ -1,5 +1,9 @@
 # Denkmalschutzrecht — Bundesweiter Rahmen und sechzehn Landesgesetze
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Denkmalvorgang bis zur genehmigungsfähigen Variante bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/denkmalschutzrecht.md#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/hofzufahrt/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/denkmalschutzrecht.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/denkmalschutzrecht.md).
 
-Startsatz für Denkmalschutzrecht — Bundesweiter Rahmen und sechzehn Landesgesetze:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Denkmalschutzrecht — Bundesweiter Rahmen und sechzehn Landesgesetze**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Prüfe eine Baderneuerung im bayerischen Baudenkmal.
 
 ## Downloads
 
@@ -113,13 +117,13 @@ English: Complete list of all 8 skills in this plugin. Both links in each row do
 
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
-| [`arbeitsprodukt-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/arbeitsprodukt-bearbeiten/SKILL.md) | Für Denkmalschutz- und Denkmalpflegerecht der Länder: Arbeitsprodukt: Erlaubnisantrag, Maßnahmenbeschreibung, Zumutbarkeitsrechnung, Behördenantwort, Widerspruch oder Steuerbescheinigungsunterlage erstellen. Vollständige Fachanweisungen... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/arbeitsprodukt-bearbeiten/SKILL.md) |
+| [`arbeitsprodukt-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/arbeitsprodukt-bearbeiten/SKILL.md) | Für Denkmalschutz- und Denkmalpflegerecht der Länder: Arbeitsprodukt: Erlaubnisantrag, Maßnahmenbeschreibung, Zumutbarkeitsrechnung, Behördenantwort, Widerspruch oder Steuerbescheinigungsunterlage erstellen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/arbeitsprodukt-bearbeiten/SKILL.md) |
 | [`einstieg-routing`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/einstieg-routing/SKILL.md) | Für Einstieg — Routing im Denkmalschutzrecht: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/einstieg-routing/SKILL.md) |
-| [`erlaubnis-und-abwaegung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/erlaubnis-und-abwaegung-bearbeiten/SKILL.md) | Für Denkmalschutz- und Denkmalpflegerecht der Länder: Erlaubnis und Abwägung: Tatbestand, Belange, Eigentümerinteresse, Erhaltungsoption, Wirtschaftlichkeit, Förderung und Zumutbarkeit prüfen. Vollständige Fachanweisungen und lokale Vorl... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/erlaubnis-und-abwaegung-bearbeiten/SKILL.md) |
+| [`erlaubnis-und-abwaegung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/erlaubnis-und-abwaegung-bearbeiten/SKILL.md) | Für Denkmalschutz- und Denkmalpflegerecht der Länder: Erlaubnis und Abwägung: Tatbestand, Belange, Eigentümerinteresse, Erhaltungsoption, Wirtschaftlichkeit, Förderung und Zumutbarkeit prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/erlaubnis-und-abwaegung-bearbeiten/SKILL.md) |
 | [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/juristischer-argumentationskern/SKILL.md) | Denkmalvorgang bis zur genehmigungsfähigen Variante bearbeiten. Verarbeitet vorhandene Unterlagen, prüft entscheidende Fachfragen und führt den Auftrag zum vollständig formulierten Ergebnis. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/juristischer-argumentationskern/SKILL.md) |
 | [`kaltstart-triage`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/kaltstart-triage/SKILL.md) | Für Kaltstart — Denkmalschutzrechtliche Triage: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/kaltstart-triage/SKILL.md) |
-| [`objekt-und-landesrecht-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/objekt-und-landesrecht-bearbeiten/SKILL.md) | Für Denkmalschutz- und Denkmalpflegerecht der Länder: Objekt und Landesrecht: Adresse, Flurstück, Denkmalart, Listeneintrag, Schutzumfang, Umgebung und zuständige Behörden feststellen. Vollständige Fachanweisungen und lokale Vorlagen wer... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/objekt-und-landesrecht-bearbeiten/SKILL.md) |
-| [`unterlagen-und-quellen-auswerten-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) | Für Denkmalschutz- und Denkmalpflegerecht der Länder: Unterlagen und Quellen auswerten: Akte, Belege, Chronologie, Recherche und entscheidende Lücken für den konkreten Fachauftrag nachvollziehbar erschließen. Vollständige Fachanweisungen... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) |
-| [`verfahren-und-beweis-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/verfahren-und-beweis-bearbeiten/SKILL.md) | Für Denkmalschutz- und Denkmalpflegerecht der Länder: Verfahren und Beweis: Gutachten, Befunduntersuchung, Fotos, Kostenangebote, Abstimmung, Nebenbestimmungen, Baustopp und Rechtsbehelf ordnen. Vollständige Fachanweisungen und lokale Vo... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/verfahren-und-beweis-bearbeiten/SKILL.md) |
+| [`objekt-und-landesrecht-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/objekt-und-landesrecht-bearbeiten/SKILL.md) | Für Denkmalschutz- und Denkmalpflegerecht der Länder: Objekt und Landesrecht: Adresse, Flurstück, Denkmalart, Listeneintrag, Schutzumfang, Umgebung und zuständige Behörden feststellen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/objekt-und-landesrecht-bearbeiten/SKILL.md) |
+| [`unterlagen-und-quellen-auswerten-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) | Für Denkmalschutz- und Denkmalpflegerecht der Länder: Unterlagen und Quellen auswerten: Akte, Belege, Chronologie, Recherche und entscheidende Lücken für den konkreten Fachauftrag nachvollziehbar erschließen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/unterlagen-und-quellen-auswerten-bearbeiten/SKILL.md) |
+| [`verfahren-und-beweis-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/verfahren-und-beweis-bearbeiten/SKILL.md) | Für Denkmalschutz- und Denkmalpflegerecht der Länder: Verfahren und Beweis: Gutachten, Befunduntersuchung, Fotos, Kostenangebote, Abstimmung, Nebenbestimmungen, Baustopp und Rechtsbehelf ordnen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=denkmalschutzrecht/skills/verfahren-und-beweis-bearbeiten/SKILL.md) |
 
 <!-- END SKILLS-OVERVIEW (auto-generated) -->

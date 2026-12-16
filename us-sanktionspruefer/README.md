@@ -1,5 +1,9 @@
 # 1. US-Sanktionsprüfer für Unternehmen und Kanzleien
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [US-Sanktionsmandat zur begrenzten und belegten Handlungsentscheidung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-sanktionsmandat-steuern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/us-sanktionspruefer.md#skills-in-diesem-plugin) · [Testakten](testakte/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -30,17 +34,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/us-sanktionspruefer.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/us-sanktionspruefer.md).
 
-Startsatz für 1. US-Sanktionsprüfer für Unternehmen und Kanzleien:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für 1. US-Sanktionsprüfer für Unternehmen und Kanzleien**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Die US-Korrespondenzbank hält unsere Lieferantenzahlung wegen eines OFAC-Treffers an. Bitte prüfen Sie Identität und Eigentum und schreiben Sie eine begründete Antwort an die Bank.
 
 ## Downloads
 
@@ -119,10 +123,10 @@ English: Complete list of all 10 skills in this plugin. Both links in each row d
 | [`ofac-sperrung-meldungen-dokumentieren`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/ofac-sperrung-meldungen-dokumentieren/SKILL.md) | Unterscheidet OFAC-Blockierung, Zurückweisung und reine Bankprüfung. Bereitet Meldungen, Fristen und Aufbewahrung nach Part 501 vor und erstellt konkrete Anweisungs- und Berichtsentwürfe ohne selbst Zahlungen oder Meldungen auszulösen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/ofac-sperrung-meldungen-dokumentieren/SKILL.md) |
 | [`ofac-treffer-identitaet-klaeren`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/ofac-treffer-identitaet-klaeren/SKILL.md) | Klärt OFAC-Namens- und Identitätstreffer mit amtlichen Datensätzen und belegten Identifikatoren. Unterscheidet echte Listung, ungeklärten Treffer und Namensgleichheit und erstellt Bankanschreiben oder dokumentierte Trefferentscheidung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/ofac-treffer-identitaet-klaeren/SKILL.md) |
 | [`us-bezug-zustaendigkeit-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-bezug-zustaendigkeit-pruefen/SKILL.md) | Prüft den konkreten US-Bezug deutscher Unternehmen und Kanzleien, beteiligte US-Personen, Zahlungswege und besondere Programmregeln. Trennt primäre Verbote von sekundären Sanktionsrisiken und erstellt ein belastbares Zuständigkeitsmemo. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-bezug-zustaendigkeit-pruefen/SKILL.md) |
-| [`us-eu-rechtskonflikte-loesen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-eu-rechtskonflikte-loesen/SKILL.md) | Bearbeitet Konflikte zwischen konkreten US-Sanktionsanforderungen und europäischem Recht für deutsche Unternehmen und Kanzleien. Prüft Blocking Statute, Vertragsgründe und Genehmigungswege und entwirft eine begründete Entscheidung statt... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-eu-rechtskonflikte-loesen/SKILL.md) |
-| [`us-regime-transaktionen-abgrenzen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-regime-transaktionen-abgrenzen/SKILL.md) | Ordnet konkrete Waren-, Dienstleistungs-, Finanzierungs- und Kryptogeschäfte dem einschlägigen US-Sanktionsprogramm zu. Trennt SDN, Non-SDN und Exportkontrolle und erstellt eine transaktionsbezogene Entscheidungsvorlage statt einer Lände... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-regime-transaktionen-abgrenzen/SKILL.md) |
-| [`us-sanktionsmandat-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-sanktionsmandat-steuern/SKILL.md) | US-Sanktionsmandat zur begrenzten und belegten Handlungsentscheidung führen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Erg... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-sanktionsmandat-steuern/SKILL.md) |
-| [`us-terrorismus-unterstuetzung-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-terrorismus-unterstuetzung-pruefen/SKILL.md) | Unterscheidet FTO-Designation, SDGT-Blockierung und den Straftatbestand materieller Unterstützung. Prüft Empfänger, konkrete Leistung, Koordination und US-Zuständigkeit und erstellt eine sachliche Entscheidungsvorlage ohne Herkunftszusch... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-terrorismus-unterstuetzung-pruefen/SKILL.md) |
+| [`us-eu-rechtskonflikte-loesen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-eu-rechtskonflikte-loesen/SKILL.md) | Bearbeitet Konflikte zwischen konkreten US-Sanktionsanforderungen und europäischem Recht für deutsche Unternehmen und Kanzleien. Prüft Blocking Statute, Vertragsgründe und Genehmigungswege und entwirft eine begründete Entscheidung statt pauschaler US-Befolgung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-eu-rechtskonflikte-loesen/SKILL.md) |
+| [`us-regime-transaktionen-abgrenzen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-regime-transaktionen-abgrenzen/SKILL.md) | Ordnet konkrete Waren-, Dienstleistungs-, Finanzierungs- und Kryptogeschäfte dem einschlägigen US-Sanktionsprogramm zu. Trennt SDN, Non-SDN und Exportkontrolle und erstellt eine transaktionsbezogene Entscheidungsvorlage statt einer Länderampel. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-regime-transaktionen-abgrenzen/SKILL.md) |
+| [`us-sanktionsmandat-steuern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-sanktionsmandat-steuern/SKILL.md) | US-Sanktionsmandat zur begrenzten und belegten Handlungsentscheidung führen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-sanktionsmandat-steuern/SKILL.md) |
+| [`us-terrorismus-unterstuetzung-pruefen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-terrorismus-unterstuetzung-pruefen/SKILL.md) | Unterscheidet FTO-Designation, SDGT-Blockierung und den Straftatbestand materieller Unterstützung. Prüft Empfänger, konkrete Leistung, Koordination und US-Zuständigkeit und erstellt eine sachliche Entscheidungsvorlage ohne Herkunftszuschreibungen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=us-sanktionspruefer/skills/us-terrorismus-unterstuetzung-pruefen/SKILL.md) |
 
 <!-- END SKILLS-OVERVIEW (auto-generated) -->
 

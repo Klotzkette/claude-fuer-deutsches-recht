@@ -1,5 +1,9 @@
 # Plugin: status-navigator-step-plan
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Vorgang aus Belegen in einen belastbaren Arbeitsstand überführen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/status-navigator-step-plan.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/status-navigator-step-plan.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/status-navigator-step-plan.md).
 
-Startsatz für Plugin: status-navigator-step-plan:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Plugin: status-navigator-step-plan**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Ordnen Sie unsere widersprüchlichen Vertragsfassungen und erstellen Sie einen belegbaren nächsten Arbeitsplan.
 
 ## Downloads
 
@@ -218,11 +222,11 @@ English: Complete list of all 6 skills in this plugin. Both links in each row do
 
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
-| [`auftrag-inventur-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/auftrag-inventur-bearbeiten/SKILL.md) | Bestimme den beauftragten Vorgang und erfasse vorhandene Dokumente, Beteiligte und Fassungen ohne schon eine Lösung zu unterstellen. Die zugeordneten Fachmodule und Vorlagen werden nach dem konkreten Auftrag gelesen und zusammengeführt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/auftrag-inventur-bearbeiten/SKILL.md) |
-| [`beleg-vollzug-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/beleg-vollzug-bearbeiten/SKILL.md) | Prüfe ob erforderliche Dokumente vorliegen, zusammenpassen und wirksam unterzeichnet oder zugegangen sind; bloßes Vorhandensein nicht mit Wirksamkeit gleichsetzen. Die zugeordneten Fachmodule und Vorlagen werden nach dem konkreten Auftra... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/beleg-vollzug-bearbeiten/SKILL.md) |
-| [`excel-padlet-struktur-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/excel-padlet-struktur-bearbeiten/SKILL.md) | Strukturiere Überblick, Dokumentbezug, Lücken und Arbeitsschritte in einer nutzbaren Tabelle oder Übersicht; keinen technischen Export ohne erzeugte Datei behaupten. Die zugeordneten Fachmodule und Vorlagen werden nach dem konkreten Auft... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/excel-padlet-struktur-bearbeiten/SKILL.md) |
-| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/juristischer-argumentationskern/SKILL.md) | Vorgang aus Belegen in einen belastbaren Arbeitsstand überführen. Verarbeitet vorhandene Unterlagen, verbindet entscheidende Fachprüfungen und belegte Quellen, erstellt das beauftragte Ergebnis und führt denselben Vorgang nach neuen Anga... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/juristischer-argumentationskern/SKILL.md) |
-| [`transaktion-forderung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/transaktion-forderung-bearbeiten/SKILL.md) | Wende den Statusplan auf Beteiligung, Finanzierung, Due Diligence oder Fälligstellung an und benenne den nächsten belegten Arbeitsschritt. Die zugeordneten Fachmodule und Vorlagen werden nach dem konkreten Auftrag gelesen und zusammengef... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/transaktion-forderung-bearbeiten/SKILL.md) |
-| [`workflow-aktualisierung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/workflow-aktualisierung-bearbeiten/SKILL.md) | Überführe Befunde in priorisierte Schritte und Verantwortlichkeiten und aktualisiere denselben Plan bei neuen Unterlagen. Die zugeordneten Fachmodule und Vorlagen werden nach dem konkreten Auftrag gelesen und zusammengeführt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/workflow-aktualisierung-bearbeiten/SKILL.md) |
+| [`auftrag-inventur-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/auftrag-inventur-bearbeiten/SKILL.md) | Bestimme den beauftragten Vorgang und erfasse vorhandene Dokumente, Beteiligte und Fassungen ohne schon eine Lösung zu unterstellen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/auftrag-inventur-bearbeiten/SKILL.md) |
+| [`beleg-vollzug-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/beleg-vollzug-bearbeiten/SKILL.md) | Prüfe ob erforderliche Dokumente vorliegen, zusammenpassen und wirksam unterzeichnet oder zugegangen sind; bloßes Vorhandensein nicht mit Wirksamkeit gleichsetzen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/beleg-vollzug-bearbeiten/SKILL.md) |
+| [`excel-padlet-struktur-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/excel-padlet-struktur-bearbeiten/SKILL.md) | Strukturiere Überblick, Dokumentbezug, Lücken und Arbeitsschritte in einer nutzbaren Tabelle oder Übersicht; keinen technischen Export ohne erzeugte Datei behaupten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/excel-padlet-struktur-bearbeiten/SKILL.md) |
+| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/juristischer-argumentationskern/SKILL.md) | Vorgang aus Belegen in einen belastbaren Arbeitsstand überführen. Verarbeitet vorhandene Unterlagen, verbindet entscheidende Fachprüfungen und belegte Quellen, erstellt das beauftragte Ergebnis und führt denselben Vorgang nach neuen Angaben fort. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/juristischer-argumentationskern/SKILL.md) |
+| [`transaktion-forderung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/transaktion-forderung-bearbeiten/SKILL.md) | Wende den Statusplan auf Beteiligung, Finanzierung, Due Diligence oder Fälligstellung an und benenne den nächsten belegten Arbeitsschritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/transaktion-forderung-bearbeiten/SKILL.md) |
+| [`workflow-aktualisierung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/workflow-aktualisierung-bearbeiten/SKILL.md) | Überführe Befunde in priorisierte Schritte und Verantwortlichkeiten und aktualisiere denselben Plan bei neuen Unterlagen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=status-navigator-step-plan/skills/workflow-aktualisierung-bearbeiten/SKILL.md) |
 
 <!-- END SKILLS-OVERVIEW (auto-generated) -->

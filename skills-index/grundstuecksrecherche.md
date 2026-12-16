@@ -1,5 +1,7 @@
 # grundstuecksrecherche
 
+**Hauptskill** · [Grundstücksrecherche bis zum belegten Ergebnis steuern (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grundstuecksrecherche/skills/grundstuecksrecherche-starten/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/hofzufahrt/README.md)
+
 **2 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../grundstuecksrecherche/README.md) · [Download-Index](../ASSET_INDEX.md)

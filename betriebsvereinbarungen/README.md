@@ -1,5 +1,9 @@
 # Betriebsvereinbarungen
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Betriebsvereinbarung verhandeln und abschließen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=betriebsvereinbarungen/skills/betriebsvereinbarung-verhandeln/SKILL.md) · [Einzelaufgabe wählen](../skills-index/betriebsvereinbarungen.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

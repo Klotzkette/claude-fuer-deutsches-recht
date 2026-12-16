@@ -1,5 +1,9 @@
 # BGB AT Prüfer
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [BGB-Grundfragen bis zur tragfähigen Erklärung oder Anspruchsprüfung klären (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/bgb-at-pruefer.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/bgb-at-pruefer.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/bgb-at-pruefer.md).
 
-Startsatz für BGB AT Prüfer:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für BGB AT Prüfer**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Prüfen Sie einen Vertrag, den ein Mitarbeiter erkennbar ohne Vollmacht für uns geschlossen hat.
 
 ## Downloads
 
@@ -164,7 +168,7 @@ English: Complete list of all 9 skills in this plugin. Both links in each row do
 | [`bereicherung-und-rueckabwicklung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/bereicherung-und-rueckabwicklung-bearbeiten/SKILL.md) | BGB AT Prüfer: Bereicherung und Rückabwicklung: Entreicherung, Leistungsbeziehung, Eingriff und Rückabwicklung nach dem richtigen Anspruch prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/bereicherung-und-rueckabwicklung-bearbeiten/SKILL.md) |
 | [`delikt-und-gesetzliche-ansprueche-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/delikt-und-gesetzliche-ansprueche-bearbeiten/SKILL.md) | BGB AT Prüfer: Delikt und gesetzliche Ansprüche: Delikt, Geschäftsführung ohne Auftrag und weitere gesetzliche Ansprüche mit Zurechnung und Schaden prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/delikt-und-gesetzliche-ansprueche-bearbeiten/SKILL.md) |
 | [`einwendungen-fristen-und-durchsetzung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/einwendungen-fristen-und-durchsetzung-bearbeiten/SKILL.md) | BGB AT Prüfer: Einwendungen Fristen und Durchsetzung: Einwendungen, Einreden, Fristen, Beweislast und Durchsetzung bis zum konkreten Arbeitsprodukt verbinden. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/einwendungen-fristen-und-durchsetzung-bearbeiten/SKILL.md) |
-| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/juristischer-argumentationskern/SKILL.md) | BGB-Grundfragen bis zur tragfähigen Erklärung oder Anspruchsprüfung klären. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Erge... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/juristischer-argumentationskern/SKILL.md) |
+| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/juristischer-argumentationskern/SKILL.md) | BGB-Grundfragen bis zur tragfähigen Erklärung oder Anspruchsprüfung klären. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/juristischer-argumentationskern/SKILL.md) |
 | [`kaltstart-triage`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/kaltstart-triage/SKILL.md) | Für Kaltstart Triage: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: BGB AT Prüfer. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/kaltstart-triage/SKILL.md) |
 | [`rechtsgeschaeft-und-wirksamkeit-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/rechtsgeschaeft-und-wirksamkeit-bearbeiten/SKILL.md) | BGB AT Prüfer: Rechtsgeschäft und Wirksamkeit: Erklärung, Geschäftsfähigkeit, Vertretung, Form, Irrtum und Wirksamkeit anhand des Geschehens prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/rechtsgeschaeft-und-wirksamkeit-bearbeiten/SKILL.md) |
 | [`sachen-sicherung-und-forderungswechsel-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/sachen-sicherung-und-forderungswechsel-bearbeiten/SKILL.md) | BGB AT Prüfer: Sachen Sicherung und Forderungswechsel: Eigentum, Besitz, Sicherung, Abtretung, Aufrechnung und Schuldwechsel anhand der Rechtsbeziehungen klären. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bgb-at-pruefer/skills/sachen-sicherung-und-forderungswechsel-bearbeiten/SKILL.md) |

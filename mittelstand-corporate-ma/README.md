@@ -1,5 +1,9 @@
 # Mittelständische Kanzlei – Corporate/M&A-Plugin
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Mittelstandsverkauf vom Unternehmerziel zum Vertrags- und Closingtext führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/deal-kommandocenter/SKILL.md) · [Einzelaufgabe wählen](../skills-index/mittelstand-corporate-ma.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/mittelstand-corporate-ma.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/mittelstand-corporate-ma.md).
 
-Startsatz für Mittelständische Kanzlei – Corporate/M&A-Plugin:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Mittelständische Kanzlei – Corporate/M&A-Plugin**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Prüfen Sie den Vollzugsstatus unseres mittelständischen GmbH-Kaufs anhand der Bedingungen.
 
 ## Downloads
 
@@ -210,8 +214,8 @@ English: Complete list of all 11 skills in this plugin. Both links in each row d
 
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
-| [`arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) | Corporate und M&A in der mittelständischen Kanzlei: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklä... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) |
-| [`deal-kommandocenter`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/deal-kommandocenter/SKILL.md) | Mittelstandsverkauf vom Unternehmerziel zum Vertrags- und Closingtext führen. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert vollständigen Unternehmervermerk oder Vertragsteil mit klaren Alternativen, ve... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/deal-kommandocenter/SKILL.md) |
+| [`arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) | Corporate und M&A in der mittelständischen Kanzlei: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) |
+| [`deal-kommandocenter`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/deal-kommandocenter/SKILL.md) | Mittelstandsverkauf vom Unternehmerziel zum Vertrags- und Closingtext führen. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert vollständigen Unternehmervermerk oder Vertragsteil mit klaren Alternativen, verständlicher Preis-/Haftungsfolge und ausformulierten Vollzugsschritten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/deal-kommandocenter/SKILL.md) |
 | [`due-diligence-und-risikopruefung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/due-diligence-und-risikopruefung-bearbeiten/SKILL.md) | Corporate und M&A in der mittelständischen Kanzlei: Due Diligence und Risikoprüfung: Datenraum, Verträge, Personal, IP, IT, Compliance und erkennbare Risiken belegen und für die Transaktion bewerten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/due-diligence-und-risikopruefung-bearbeiten/SKILL.md) |
 | [`finanzierung-und-beteiligung-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/finanzierung-und-beteiligung-bearbeiten/SKILL.md) | Corporate und M&A in der mittelständischen Kanzlei: Finanzierung und Beteiligung: Equity, Darlehen, Wandlung, Sicherheiten, Gesellschafterdarlehen und Kapitalmaßnahmen anhand der Vertragsunterlagen gestalten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/finanzierung-und-beteiligung-bearbeiten/SKILL.md) |
 | [`governance-und-gesellschafter-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/governance-und-gesellschafter-bearbeiten/SKILL.md) | Corporate und M&A in der mittelständischen Kanzlei: Governance und Gesellschafter: Beteiligungsrechte, Organe, Beirat, Management, Vergütung und Exit im Gesellschaftsvertrag abstimmen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=mittelstand-corporate-ma/skills/governance-und-gesellschafter-bearbeiten/SKILL.md) |

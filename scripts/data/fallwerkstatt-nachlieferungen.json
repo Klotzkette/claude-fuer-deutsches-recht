@@ -1,0 +1,833 @@
+{
+  "gruppenregel": {
+    "akte": "ki-richtlinie-musterkanzlei",
+    "ausgang": "09_chatprotokoll_ticket68419_2026-05-21.txt",
+    "stelle": "RG-Gesellschaftsrecht",
+    "titel": "Kanzleizugänge",
+    "eingang": {
+      "zeit": "2026-05-29 09:14",
+      "absender": "Daniel Voss · IT-Service Havel",
+      "titel": "Ticket 68419 – die drei weiteren Konten",
+      "text": [
+        "Guten Morgen Frau Schulte, Sie hatten nach dem Bibliothekskonto gefragt. Hier ist die verdichtete Liste aus der Nebenaufzeichnung vom 21. Mai. Die in der letzten Zeile protokollierte Korrektur betrifft die Gruppenregel. Sie sagt nichts darüber, wann die einzelnen Personen sich wieder anmelden durften.",
+        "Ich habe die Kennung aus der Schicht vor zwölf mit der Geräteausgabe verglichen. Dort steht nur „Leseraum“. Die Datei enthält Uhrzeiten des Servers in UTC, während in unserem Chat die Ortszeit angezeigt wurde. Die Anzeige eines Ordnernamens wird bei uns anders erfasst als der Abruf einer Datei.",
+        "Wenn Sie den Auszug im Partnerkreis besprechen, verwenden Sie bitte diese Fassung ohne Dateinamen. Die weitergehenden Daten habe ich an die interne Datenschutzstelle zur Prüfung gegeben. Viele Grüße, Daniel Voss"
+      ]
+    },
+    "domain": "ithavel",
+    "empfaenger": "Kanzleiverwaltung König Brehm",
+    "blatt": "Ticket 68419",
+    "liste": [
+      [
+        "UTC am 21.05.",
+        "Konto",
+        "Ereignis",
+        "Quelle"
+      ],
+      [
+        "06:12",
+        "rahmani-n",
+        "Ordnerliste",
+        "Portal"
+      ],
+      [
+        "09:52",
+        "bibliothek",
+        "Protokollierung an",
+        "Service"
+      ],
+      [
+        "10:05",
+        "bibliothek",
+        "Ordnerliste",
+        "Leseraum"
+      ],
+      [
+        "13:36",
+        "RG-Gesellschaftsrecht",
+        "Regel ersetzt",
+        "Verwaltung"
+      ]
+    ],
+    "frage": "Gleiche UTC mit der Chatzeit ab. Was lässt sich über Rechte, Nutzer und Inhalte sagen? Überarbeite nur die davon abhängige Freigabe und Vorfallsnotiz."
+  },
+  "seehof": {
+    "akte": "internal-investigation-vertriebsbonus-staatsanwaltschaft-honeypot",
+    "ausgang": "09-spesenabrechnung-seminar-november-2025.csv",
+    "stelle": "RG 2025-1188",
+    "titel": "Anwenderseminar am See",
+    "eingang": {
+      "zeit": "2026-07-02 14:25",
+      "absender": "Jutta Weirich · Hotel Seehof",
+      "titel": "Ihre Bitte um einen Beleg zur Tagung im November",
+      "text": [
+        "Guten Tag, aus der Rechnung 2025-1188 allein kann ich Ihnen keine unterschriebene Teilnehmerliste für das Anwenderseminar geben. Der Seminarraum war für vier Personen bestellt. Unser Haus rechnet die bestätigte Pauschale auch dann ab, wenn am Morgen zwei Plätze frei bleiben.",
+        "Im Küchenbuch sind zwei weitere Frühstücke unter derselben Gruppe erfasst. Sie gehören zu den Doppelzimmern der Rechnung 2025-1187. Bitte rechnen Sie sie nicht noch einmal zur Tagung. Im Servicebuch wurde für die erste Pause Kaffee für zwei und mittags ein Tisch für vier gedeckt.",
+        "Über den Bootsverleih haben wir keine Aufzeichnungen. Er wird von der Nachbarfamilie geführt. Freundliche Grüße vom See, Jutta Weirich"
+      ]
+    },
+    "domain": "seehofbuchung",
+    "empfaenger": "Reisekosten Falkenried",
+    "blatt": "Seehof Tagungsservice",
+    "liste": [
+      [
+        "Datum",
+        "Vorgang",
+        "Anzahl",
+        "Bezug"
+      ],
+      [
+        "04.11.2025",
+        "Bestätigung",
+        "4",
+        "Tagung"
+      ],
+      [
+        "07.11.2025",
+        "Kaffeegedecke",
+        "2",
+        "Raum 2"
+      ],
+      [
+        "07.11.2025",
+        "Mittag Plätze",
+        "4",
+        "Reservierung"
+      ],
+      [
+        "07.11.2025",
+        "Pauschalen",
+        "4",
+        "95 EUR pro Platz"
+      ]
+    ],
+    "frage": "Stelle Bestellungen, abgerechnete Plätze und nachgewiesene Anwesenheit getrennt dar. Welche Nachfrage an die Buchhaltung ist jetzt noch nötig?"
+  },
+  "handelsjournal": {
+    "akte": "insiderrecht-meridian-medtech-ad-hoc-ma-leak",
+    "ausgang": "05-trading-stop-und-freigaben.csv",
+    "stelle": "Tilo Breisach",
+    "titel": "Mitarbeiterorders Meridian",
+    "eingang": {
+      "zeit": "2026-06-05 11:21",
+      "absender": "Sigrun Habermaas · Wertpapierservice",
+      "titel": "Teilumsatz und Sperrlauf – Zahl der ausgeführten Stücke",
+      "text": [
+        "Sehr geehrte Frau Plessner, meine Formulierung „Rest offen“ in der gestrigen Auskunft bezog sich auf den Stand nach der Ausführung vom Dienstag. Der beigefügte Auszug enthält die anschließende Streichung. Die zweite Depotnummer steht darin nicht. Ihre Rückfrage betraf ausschließlich den Auftrag über 2.000 Stück.",
+        "Der Kundendienst hatte beim Ausdruck die Spalte „erfasste Stücke“ mit der Menge im Handelstagebuch verwechselt. Die beiden Spalten werden mit jedem Ereignis fortgeschrieben. Auf der Zeile zur Streichung steht in unserem Export deshalb noch einmal die ursprüngliche Ordergröße.",
+        "Die Rückfrage zu einer Tätigkeit des Kunden im Projekt können wir aus dem Handelstagebuch nicht beantworten. Freundliche Grüße, Sigrun Habermaas"
+      ]
+    },
+    "domain": "croneggpost",
+    "empfaenger": "Compliance Meridian",
+    "blatt": "Orderverlauf Breisach",
+    "liste": [
+      [
+        "Zeit MESZ",
+        "Ereignis",
+        "Menge erfasst",
+        "Menge gehandelt gesamt",
+        "Menge offen"
+      ],
+      [
+        "31.05. 22:03",
+        "Eingang",
+        "2000",
+        "0",
+        "2000"
+      ],
+      [
+        "02.06. 09:04",
+        "Teil 44,72 EUR",
+        "2000",
+        "1200",
+        "800"
+      ],
+      [
+        "04.06. 09:26",
+        "Sperrliste",
+        "2000",
+        "1200",
+        "800"
+      ],
+      [
+        "04.06. 09:27",
+        "Rest gelöscht",
+        "2000",
+        "1200",
+        "0"
+      ]
+    ],
+    "frage": "Unterscheide Auftrag, Teilausführung und Streichung. Ordne die Ereignisse der Informationschronik zu, ohne aus einer Order auf Projektkenntnis zu schließen."
+  },
+  "feldliste": {
+    "akte": "datenbankrecht-datenabruf-plattform-investitionsschutz",
+    "ausgang": "10_crm_feldliste_abgleich.csv",
+    "stelle": "E_Mail_Ansprechpartner",
+    "titel": "CRM-Felder und Bestandsabgleich",
+    "eingang": {
+      "zeit": "2026-07-06 15:07",
+      "absender": "S. Kern · Datenpflege",
+      "titel": "Kontaktfelder – vier Zeilen aus dem Altbestand",
+      "text": [
+        "Hallo, ich habe den Februar-Export und die im Juni an mich weitergeleitete Arbeitskopie nebeneinander geöffnet. Die zweite Datei heißt „bereinigt“, stammt aber von einem gemeinsamen Laufwerk. Ob das die Datei ist, die Herr Rüß beschrieben hat, weiß ich nicht. Der Brief an QuadratLotse nennt nur die Spaltenbezeichnungen.",
+        "In den vier ausgesuchten Fällen enthält der Februar-Export dreimal eine direkte Adresse. Später sehe ich einmal nur ein Leerzeichen und einmal die Zentrale. Den vierten Eintrag haben wir schon im Januar manuell angelegt.",
+        "Meine Übersicht ist ein Auszug für die Rückfrage. Ich habe dafür bewusst auch eine unvollständige Adresse gewählt. Die Anzahl lässt sich daher schlecht auf die Gesamtliste hochrechnen. Gruß, S. Kern"
+      ]
+    },
+    "domain": "objektpflege",
+    "empfaenger": "Rechtsabteilung",
+    "blatt": "Stichprobe CRM",
+    "liste": [
+      [
+        "Satz",
+        "Kontakt Februar",
+        "Arbeitskopie Juni",
+        "Herkunft laut Notiz"
+      ],
+      [
+        "R-117",
+        "direkt",
+        "leer",
+        "Rückruf"
+      ],
+      [
+        "R-194",
+        "direkt",
+        "Leerzeichen",
+        "Liste"
+      ],
+      [
+        "R-202",
+        "direkt",
+        "Zentrale",
+        "Übernahme"
+      ],
+      [
+        "R-283",
+        "leer",
+        "leer",
+        "manuell"
+      ]
+    ],
+    "frage": "Prüfe, was die Stichprobe zu Feldern, tatsächlichen Inhalten und der Herkunft gerade dieser Kopie beiträgt. Welche Aussage zur Gesamtmenge wäre zu weitgehend?"
+  },
+  "container": {
+    "akte": "oeffentliches-wirtschaftsrecht-oepp-schulcampus-havelstadt",
+    "ausgang": "10_angebote_interimscontainer.csv",
+    "stelle": "ContainerPark Brandenburg",
+    "titel": "Schulcampus Havelstadt",
+    "eingang": {
+      "zeit": "2026-07-02 09:26",
+      "absender": "Vertrieb ContainerPark Brandenburg",
+      "titel": "Zusatzcontainer Sanitär – Rückfrage zum 17. Juni",
+      "text": [
+        "Guten Tag, die 88.200 Euro monatlich beziehen sich auf sämtliche 42 Klassencontainer aus unserer Liste. Die Sanitärgruppe muss separat bestellt werden. Wir können vier Module zu je 2.550 Euro je Monat stellen. Für Hin- und Rücktransport zusammen rechnen Sie bitte einmalig 24.000 Euro für alle vier ein.",
+        "Die Leitungen bis zur Übergabestelle stellt die Stadt. Eine Baugrunduntersuchung war in unserer Kalkulation nicht vorgesehen. Wir haben die Unterlagen zum Brandschutz angefragt. Vor Dienstag kann ich Ihnen keine belastbare Zusage zum Versand machen.",
+        "Alle Zahlen sind wie im Juni netto gerechnet. Meine Tabelle geht von 18 Monaten aus. Bei einer kürzeren Standzeit müssen wir neu anbieten. Freundliche Grüße, Nele Kelm"
+      ]
+    },
+    "domain": "cpbprojekt",
+    "empfaenger": "Projektgruppe Schulcampus",
+    "blatt": "Schulhof Nord",
+    "liste": [
+      [
+        "Leistung",
+        "Menge",
+        "Monate",
+        "Preis netto EUR",
+        "Einheit"
+      ],
+      [
+        "Unterricht",
+        "1",
+        "18",
+        "88200,00",
+        "Paket pro Monat"
+      ],
+      [
+        "Sanitär",
+        "4",
+        "18",
+        "2550,00",
+        "Modul pro Monat"
+      ],
+      [
+        "Auf- und Abbau",
+        "1",
+        "einmalig",
+        "465000,00",
+        "Unterricht"
+      ],
+      [
+        "Zusatzfracht",
+        "1",
+        "einmalig",
+        "24000,00",
+        "alle vier"
+      ]
+    ],
+    "frage": "Stelle die Angebote auf vergleichbare Laufzeiten und Leistungsumfänge um. Welche Kosten oder Zusagen sind für den Vermerk weiterhin offen?"
+  },
+  "abluft": {
+    "akte": "vertragsausfueller-bsag-kiosk-huckelriede",
+    "ausgang": "09_angebote_abluft_fettabscheider_vergleich.csv",
+    "stelle": "Schallschutzhaube",
+    "titel": "Kiosk Huckelriede",
+    "eingang": {
+      "zeit": "2026-07-02 16:19",
+      "absender": "Ina Hollen · Lüftungsbau Ottersberg",
+      "titel": "Haube über Dach – der Anruf vom 23. Juni",
+      "text": [
+        "Guten Tag, Herr Maß hatte nach der Position Schallschutz gefragt. Wir können die Haube für 1.150 Euro zusätzlich zum Angebot vom 19. Juni liefern. Die Befestigung an der Dachdurchführung ist darin enthalten. Der Elektriker muss den Anschluss separat anbieten. Unsere Lieferung beinhaltet weder Statik noch eine Freigabe des Dacheingriffs.",
+        "Die Alternative der anderen Firma kenne ich nicht. Insbesondere habe ich keinen Preis für einen Fettabscheider genannt. Für spätere Wartungen vereinbaren wir Einzeltermine nach Bedarf.",
+        "Ich kann Ihnen den Donnerstagvormittag für einen gemeinsamen Ortstermin freihalten, sofern uns die Vermietung einen Zugang über das Treppenhaus einrichtet. Viele Grüße, Ina Hollen"
+      ]
+    },
+    "domain": "ottersbergluft",
+    "empfaenger": "K. Scherflein",
+    "blatt": "Angebot Dachführung",
+    "liste": [
+      [
+        "Datum",
+        "Gewerk",
+        "Preis netto EUR",
+        "Umfang"
+      ],
+      [
+        "19.06.",
+        "Abluft",
+        "9480,00",
+        "DN 250"
+      ],
+      [
+        "23.06.",
+        "Haube",
+        "1150,00",
+        "Zuschlag"
+      ],
+      [
+        "02.07.",
+        "Elektro",
+        "offen",
+        "Fremdgewerk"
+      ],
+      [
+        "02.07.",
+        "Statik",
+        "offen",
+        "bauseits"
+      ]
+    ],
+    "frage": "Überarbeite Kostenfelder und Verantwortlichkeiten im Mietvertragsentwurf. Welche Zusage wäre mit einer bloßen Preisangabe noch nicht belegt?"
+  },
+  "taucher": {
+    "akte": "seerecht-schiffshypothek-werft-wrack-bermuda",
+    "ausgang": "10_liegeplatz_und_bergungskosten_aufstellung.csv",
+    "stelle": "NTC-A-2026-118",
+    "titel": "MS Nordlicht Vale",
+    "eingang": {
+      "zeit": "2026-04-13 13:15",
+      "absender": "Büro Nordsee Taucherei Claaßen",
+      "titel": "Liegeplatz 7 – Zuordnung unseres Einsatzes",
+      "text": [
+        "Guten Tag, unser Buchhalter hat den Einsatz vom 7. April aus der Sammelmappe herausgezogen. Die Nummer NTC-A-2026-118 auf Ihrem Kostenblatt ist die Angebotsnummer. Die Abrechnung dazu läuft unter NTC-R-2026-140 mit demselben Gesamtbetrag. Bitte lassen Sie die beiden Nummern in Ihrer Überweisung zusammen stehen.",
+        "Das Einsatzprotokoll nennt einen Sichtgang am Rumpf und die Aufnahme im Pumpenraum. Die gesondert diskutierte Leichterung ist darin nicht enthalten. Wir haben für die Leichterung bislang nur die Voranfrage auf dem Tisch.",
+        "Die Rechnung geht laut Auftragszettel zuerst an die Agentur. Bei welchem Unternehmen Sie den Betrag intern verbuchen, kann ich dem Blatt nicht entnehmen. Freundliche Grüße, Elke Ort"
+      ]
+    },
+    "domain": "taucherkontor",
+    "empfaenger": "Schiffsagentur",
+    "blatt": "Kostenblatt Liegeplatz 7",
+    "liste": [
+      [
+        "Position",
+        "Betrag EUR",
+        "Status",
+        "Nummer"
+      ],
+      [
+        "Einsatz",
+        "9840,00",
+        "Angebot",
+        "A-2026-118"
+      ],
+      [
+        "Sichtgang",
+        "6240,00",
+        "Rechnung",
+        "R-2026-140"
+      ],
+      [
+        "Aufnahme",
+        "3600,00",
+        "Rechnung",
+        "R-2026-140"
+      ],
+      [
+        "Leichterung",
+        "27500,00",
+        "Anfrage",
+        "08.04."
+      ]
+    ],
+    "frage": "Ordne Angebote und Rechnungszeilen den Kosten desselben Einsatzes zu. Prüfe, welche Verpflichtung aus einer postalischen Rechnungsadresse folgt."
+  },
+  "fahrzeugbuch": {
+    "akte": "ordnungswidrigkeitenrecht-bussgeldmix-gewerbe-datenschutz-tier",
+    "ausgang": "08_chatexport_mitarbeitergruppe_juni_2026.txt",
+    "stelle": "Marktgasse 14",
+    "titel": "Tierhof Sonnrain",
+    "eingang": {
+      "zeit": "2026-08-25 08:04",
+      "absender": "Nele Kern · Tierhof Sonnrain",
+      "titel": "Zettel zum Schlüssel für WR-SR 771",
+      "text": [
+        "Hallo Jule, das Buch lag im Schrank unter den Impfunterlagen. Auf der Zeile für den 28. Juni steht in der Spalte Abholung „LR“. Beim Anhänger ist lediglich ein Pfeil aus der Zeile darüber eingezeichnet. Ich habe den Pfeil in der Tabelle als solchen wiedergegeben. Der Eintrag ist mit Bleistift gemacht und an einer Stelle verwischt.",
+        "Nachts wirft die Spätschicht den Schlüssel in den Schlitz. Die Uhrzeit unten stammt von meinem Rundgang am Montag. Das ist der erste Zeitpunkt, zu dem ich den Schlüssel wieder in der Hand hatte.",
+        "Zum Foto aus der Anhörung kann ich nichts sagen. Ich saß an dem Abend nicht mit im Wagen. Grüße, Nele"
+      ]
+    },
+    "domain": "sonnrainpost",
+    "empfaenger": "Jule Mertens",
+    "blatt": "Schlüsselausgabe",
+    "liste": [
+      [
+        "Tag",
+        "Zeit",
+        "Fahrzeug",
+        "Anhänger",
+        "Kürzel"
+      ],
+      [
+        "28.06.",
+        "16:30",
+        "WR-SR 771",
+        "ja",
+        "NK"
+      ],
+      [
+        "28.06.",
+        "21:51",
+        "WR-SR 771",
+        "Pfeil",
+        "LR"
+      ],
+      [
+        "29.06.",
+        "06:45",
+        "Schlüssel im Fach",
+        "leer",
+        "NK"
+      ]
+    ],
+    "frage": "Was beweist die Schlüsselausgabe für Fahrer, Fahrtzeit und Gespann? Trenne diese Frage von den parallelen Auskunftsersuchen zur Tierhaltung."
+  },
+  "haftungswert": {
+    "akte": "common-law-kompass-crossborder-contract",
+    "ausgang": "06_clause_positions.csv",
+    "stelle": "Annual_contract_value",
+    "titel": "RheinMain Sensors",
+    "eingang": {
+      "zeit": "2024-04-19 18:02",
+      "absender": "Controlling RheinMain · Mahlberg",
+      "titel": "London – die Zahlen aus dem roten Ordner",
+      "text": [
+        "Guten Abend Herr Brandt, hier noch einmal elektronisch die Übersicht, die Frau Reimers vor dem Abflug mitnimmt. Die 4,2 Millionen stammen aus der Vertriebsplanung einschließlich eines möglichen Zusatzloses. Der Jahreswert für 2025 im freigegebenen Abruf liegt bei 3,7 Millionen. Das Zusatzlos über 500.000 Euro ist mir bisher nicht als Bestellung zugegangen.",
+        "Falls auf Seite 12 noch die Vertriebszahl steht, geben Sie uns bitte einen kurzen Hinweis. Ich habe beide Prozentsätze als Rechenvarianten neben die Zahlen geschrieben, damit wir am Montag am Telefon dieselbe Zeile vor uns haben. Für die Verhandlungsgrenze bleibt Frau Dr. Förster zuständig.",
+        "Bitte nehmen Sie mich bei der Antwort nur in den internen Verteiler. Vielen Dank, Mahlberg"
+      ]
+    },
+    "domain": "rheinmainintern",
+    "empfaenger": "Thomas Brandt",
+    "blatt": "Jahreswerte 2025",
+    "liste": [
+      [
+        "Basis",
+        "Wert EUR",
+        "Quote",
+        "Rechenwert EUR"
+      ],
+      [
+        "Abruf",
+        "3700000",
+        "100 %",
+        "3700000"
+      ],
+      [
+        "Abruf",
+        "3700000",
+        "125 %",
+        "4625000"
+      ],
+      [
+        "Plan",
+        "4200000",
+        "100 %",
+        "4200000"
+      ],
+      [
+        "Plan",
+        "4200000",
+        "125 %",
+        "5250000"
+      ]
+    ],
+    "frage": "Prüfe Zahlen, Verhandlungsgrenze und Unterschriftsbefugnis getrennt. Entwirf eine englische Rückfrage zur Definition des Jahreswerts ohne Offenlegung interner Vorgaben."
+  },
+  "nordweide": {
+    "akte": "tierschutzrecht-veterinaeramt-pferdehof-auenwiese",
+    "ausgang": "05_traenken_und_stallkontrollen_roh.csv",
+    "stelle": "neuer Schwimmer bestellt",
+    "titel": "Pferdehof Auenwiese",
+    "eingang": {
+      "zeit": "2026-06-29 08:18",
+      "absender": "Alina Rehbein · Auenwiese",
+      "titel": "Nordweide am Wochenende",
+      "text": [
+        "Guten Morgen, hier ist meine Liste von Samstag und Sonntag. Ich habe am Zaun die beiden Bottiche markiert, damit wir vor und nach dem Nachfüllen nicht wieder denselben Stand eintragen. Im Stallbuch steht bisher bei beiden Kontrollen nur „voll“. In meiner Liste ist damit der Zustand beim Weggehen gemeint.",
+        "Am Sonntag ist der Pegel im linken Bottich unter die Markierung gerutscht. Nach dem Nachfüllen habe ich den Zulauf noch eine Viertelstunde beobachtet. Im rechten war noch reichlich Wasser. Über die Stunden zwischen meinen beiden Runden kann ich nichts sagen.",
+        "Der Lieferschein für das Ersatzteil liegt beim Büro. Bitte tragt mir noch ein, wer den Schwimmer beim Einbau geprüft hat. Grüße, Alina"
+      ]
+    },
+    "domain": "auenweidestall",
+    "empfaenger": "Hofleitung",
+    "blatt": "Nordweide",
+    "liste": [
+      [
+        "Datum",
+        "Zeit",
+        "links vorher",
+        "rechts vorher",
+        "Ergänzung links Liter"
+      ],
+      [
+        "27.06.",
+        "06:07",
+        "halbvoll",
+        "voll",
+        "35"
+      ],
+      [
+        "27.06.",
+        "18:12",
+        "voll",
+        "halbvoll",
+        "0"
+      ],
+      [
+        "28.06.",
+        "05:55",
+        "unter Marke",
+        "halbvoll",
+        "55"
+      ],
+      [
+        "28.06.",
+        "06:10",
+        "voll",
+        "halbvoll",
+        "0"
+      ]
+    ],
+    "frage": "Ordne Kontrolle, Nachfüllen und behauptete Reparatur getrennt. Welche Zeiträume kann das Prüfblatt tatsächlich abdecken?"
+  },
+  "doppelbuchung": {
+    "akte": "verbraucherschutzverband-abo-falle-sammelklage",
+    "ausgang": "16_hotline_rueckrufliste_meldungen_2026-07.csv",
+    "stelle": "ABO-855",
+    "titel": "Verbrauchertelefon FitPlan",
+    "eingang": {
+      "zeit": "2026-07-20 12:33",
+      "absender": "Petra Lindwurm",
+      "titel": "Zu ABO-855 – zweimal 89,90",
+      "text": [
+        "Guten Tag, am Telefon hatte ich die 179,80 vom Konto genannt. In der Monatsansicht werden mir zwei Beträge unter derselben Überschrift angezeigt. In den Einzelheiten steht aber einmal FitPlan und einmal eine Händlerkennung ohne Namen. Ich habe das jetzt von Hand abgeschrieben. Die Kartennummer steht absichtlich nicht in der Liste.",
+        "Am Freitag ist eine Gutschrift der Bank gekommen. Die Beraterin sagte, das könnte noch einmal zurückgenommen werden. In der App steht „vorläufig“. Von FitPlan habe ich bisher nur eine Bestätigung bekommen, dass meine Nachricht angekommen ist.",
+        "Ist es für Ihren Rückruf besser, wenn ich die Einzelansicht ausdrucke? Ich möchte Ihnen nicht die ganzen anderen Zahlungen offenlegen. Freundliche Grüße, Petra Lindwurm"
+      ]
+    },
+    "domain": "brieffach",
+    "empfaenger": "Verbrauchertelefon",
+    "blatt": "Kartenumsätze",
+    "liste": [
+      [
+        "Werttag",
+        "Text",
+        "Betrag EUR",
+        "Status"
+      ],
+      [
+        "09.06.",
+        "FitPlan",
+        "89,90",
+        "Belastung"
+      ],
+      [
+        "09.07.",
+        "FP 7819",
+        "89,90",
+        "Belastung"
+      ],
+      [
+        "17.07.",
+        "Reklamation FP 7819",
+        "89,90",
+        "vorläufige Gutschrift"
+      ]
+    ],
+    "frage": "Ordne Person, Vertrag und Zahlung je Buchung getrennt zu. Kennzeichne den Unterschied zwischen Gesamtbelastung, Zwischenstand und endgültigem Schaden."
+  },
+  "ampelfenster": {
+    "akte": "strassenrecht-ortsdurchfahrt-bruecke-auenfeld",
+    "ausgang": "17_stundennachweise_ampelbetrieb_esswein.csv",
+    "stelle": "Störung Signalgeber",
+    "titel": "Brücke Auenfeld",
+    "eingang": {
+      "zeit": "2026-07-03 15:26",
+      "absender": "Kowalczyk · Baustellendienst Eßwein",
+      "titel": "Sonntagsdienst an der Brücke – meine Notizen zur Ampel",
+      "text": [
+        "Guten Tag, auf meinem Stundenzettel sind für Sonntag drei Stunden eingetragen. Das war die Anwesenheit von sechs bis neun, also auch die Zeit, in der wir die Fahrbahn zunächst freihalten mussten. Einen zweiten Mann hatte ich am Sonntagmorgen nicht neben mir. Herr Bender kam am Montag für die Fotos dazu.",
+        "Hier ist die Abschrift von der Rückseite meines Klemmbretts. Die Uhrzeit am ersten Eintrag habe ich von der Armbanduhr abgelesen, die letzte aus dem Display des Geräts. Ob beide genau gleich gingen, habe ich nicht geprüft.",
+        "Der Bus stand beim Anruf auf der Ostseite, ich konnte die Nummer von dort nicht lesen. Bitte vergleichen Sie die Fahrt mit der Leitstelle. Gruß, Kowalczyk"
+      ]
+    },
+    "domain": "essweinteam",
+    "empfaenger": "Bauleitung Auenfeld",
+    "blatt": "Betrieb 28. Juni",
+    "liste": [
+      [
+        "Zeit",
+        "Ereignis",
+        "Fahrbahn",
+        "Herkunft"
+      ],
+      [
+        "07:12",
+        "Störung bemerkt",
+        "Halt",
+        "Armbanduhr"
+      ],
+      [
+        "07:16",
+        "Anruf Leitstelle",
+        "Halt",
+        "Mobiltelefon"
+      ],
+      [
+        "07:22",
+        "Bus im Wartebereich",
+        "Halt",
+        "Notiz"
+      ],
+      [
+        "07:26",
+        "Regelbetrieb",
+        "Freigabe",
+        "Display"
+      ]
+    ],
+    "frage": "Berechne die Zeitfenster und trenne Arbeitsstunden, Verkehrsfreigabe und beobachtete Wartezeit. Welche Aussagen zu einer konkreten Fahrt sind belegbar?"
+  },
+  "fruehdienst": {
+    "akte": "agg-bewerbung-sprachanforderung-berlin",
+    "ausgang": "14_telefonnotiz_demir.txt",
+    "stelle": "vier Frühdienste",
+    "titel": "Bewerbung Demir",
+    "eingang": {
+      "zeit": "2026-09-24 09:42",
+      "absender": "Nora Fahl · Personal",
+      "titel": "Ihre Rückfrage zu KS-26-17 und den frühen Tagen",
+      "text": [
+        "Sehr geehrte Frau Demir, wir hatten am Montag über die Verteilung der Frühdienste gesprochen. Mit Zustimmung der Einsatzleitung schicke ich Ihnen die Auszüge aus der Planung ohne Namen der übrigen Beschäftigten. Die Spalte „offen“ betrifft immer die ganze Schichtgruppe. Wie viele Tage davon eine neu eingestellte Person übernehmen müsste, steht dort nicht.",
+        "Am 9. September wurde die Ansicht für Kalenderwoche 40 noch einmal gespeichert. Ob Herr Birk bei Ihrem Gespräch schon die handschriftliche Fassung auf dem Tisch hatte, kann ich nicht bestätigen. Er ist bis Freitag im Außendienst.",
+        "Ihre Nachricht zur Formulierung in der Ausschreibung habe ich an Herrn Roth weitergeleitet. Sie bekommen dazu gesondert Rückmeldung. Mit freundlichen Grüßen, Nora Fahl"
+      ]
+    },
+    "domain": "personalpost",
+    "empfaenger": "Aylin Demir",
+    "blatt": "Planungsverlauf KS-26-17",
+    "liste": [
+      [
+        "Speicherstand",
+        "Woche",
+        "Frühdienste offen",
+        "Hinweis"
+      ],
+      [
+        "02.09. 11:10",
+        "40",
+        "2",
+        "Vorplanung"
+      ],
+      [
+        "07.09. 15:10",
+        "40",
+        "2",
+        "Tausch angefragt"
+      ],
+      [
+        "09.09. 10:17",
+        "40",
+        "4",
+        "Vertretung"
+      ],
+      [
+        "15.09. 09:14",
+        "40",
+        "3",
+        "intern übernommen"
+      ]
+    ],
+    "frage": "Vergleiche Zeitpunkt von Gespräch, Absage und Dienstplänen. Welche Schlüsse tragen die Teamzahlen für die konkrete Stellenanforderung und welche Fragen bleiben offen?"
+  },
+  "siegel": {
+    "akte": "kommunalrecht-rathaus-morgenfurt-buergerentscheid-haushalt",
+    "ausgang": "16_chat_vertrauenspersonen_gruppe.txt",
+    "stelle": "009184",
+    "titel": "Kita-Bürgerbegehren Morgenfurt",
+    "eingang": {
+      "zeit": "2026-07-06 09:06",
+      "absender": "Tobias Renk",
+      "titel": "Die zweite 27 auf Murats Kopie",
+      "text": [
+        "Guten Morgen Gesine, ich habe den Übergabezettel mit Murats Foto verglichen. Die rechte Ecke ist unter dem Foldback-Clip verschwunden. Auf meiner Abschrift erkenne ich die 009184, auf seinem Bild endet die Nummer nach der Acht. Als laufende Nummer ist tatsächlich zweimal 27 lesbar.",
+        "Meine Liste unten gibt nur die drei Zeilen aus dem letzten Abschnitt wieder. Die restlichen Unterschriften aus dem Nordring habe ich im Auto in einer eigenen Hülle gehabt. Die stehen auf dieser Kopie nicht mit drauf. Ob sie im Bürgerbüro am selben Tag gesondert erfasst wurden, kann ich nicht nachsehen.",
+        "Bitte nimm zu dem Termin nach Möglichkeit das Original mit. Die blassen Rückseiten werden auf meinem Foto noch schlechter. Tobias"
+      ]
+    },
+    "domain": "orga-nordring",
+    "empfaenger": "Gesine Kreßmann",
+    "blatt": "Übergabezettel Auszug",
+    "liste": [
+      [
+        "Position auf Blatt",
+        "Ordner laut Kopie",
+        "Siegel laut Notiz",
+        "Ansicht"
+      ],
+      [
+        "35",
+        "35",
+        "009182",
+        "voll"
+      ],
+      [
+        "36",
+        "36",
+        "009183",
+        "voll"
+      ],
+      [
+        "37",
+        "27",
+        "009184",
+        "Ecke verdeckt"
+      ]
+    ],
+    "frage": "Prüfe den Übertragungsfehler an der konkreten Stelle. Halte Eingang, Zahl der Ordner, Zahl der Unterschriften und Gültigkeit getrennt."
+  },
+  "tourenliste": {
+    "akte": "apothekenrecht-retaxation-kuehlkette-bremen",
+    "ausgang": "13_zuordnung_transportprotokoll.csv",
+    "stelle": "98117",
+    "titel": "Kühlbox in Bremen",
+    "eingang": {
+      "zeit": "2026-07-06 15:27",
+      "absender": "Tourenservice Nordpharm",
+      "titel": "Tour HB-K2 – Ausdruck zum ersten Halt",
+      "text": [
+        "Sehr geehrte Frau Dr. Kröger, auf dem Ausdruck des Fahrers werden sämtliche Geräte der Tour untereinander angezeigt. Wenn wir die Zeile mit der Warnung öffnen, erscheint dort die Kennung FZ-1182. Die Kennung NL-44018 ist unter dem Packstück mit dem Siegel 98117 abgelegt. Im Anhang stehen beide Zeilen aus derselben Minute.",
+        "Der Zeitstempel 07.31 Uhr bezeichnet die Übergabe am Empfang. Ab diesem Zeitpunkt liegen uns aus Ihrem Betrieb keine Messdaten vor. Beim Rücklauf haben wir nur die leere Box gescannt. Eine Aussage zur Lagerung bei Ihnen können wir daher nicht treffen.",
+        "Die technische Rückfrage zur letzten Prüfung der beiden Geräte liegt bei der Geräteverwaltung. Den Prüfbericht haben wir noch nicht angehängt. Freundliche Grüße, Tourenservice"
+      ]
+    },
+    "domain": "tourenservice",
+    "empfaenger": "Dr. Helena Kröger",
+    "blatt": "Tour HB-K2",
+    "liste": [
+      [
+        "20.02.",
+        "Quelle",
+        "Temperatur C",
+        "Bezugsort"
+      ],
+      [
+        "07:18",
+        "FZ-1182",
+        "9,1",
+        "Türzone"
+      ],
+      [
+        "07:18",
+        "NL-44018",
+        "7,8",
+        "Box K-99218"
+      ],
+      [
+        "07:31",
+        "NL-44018",
+        "7,1",
+        "Empfang"
+      ],
+      [
+        "17:26",
+        "L-118",
+        "ohne Messung",
+        "Leergut"
+      ]
+    ],
+    "frage": "Gleiche Messort und Gerätekennung mit dem Ausschnitt aus dem Apothekenchat ab. Für welchen Abschnitt muss ein anderer Nachweis herangezogen werden?"
+  },
+  "ladepunkt": {
+    "akte": "kaufrecht-wallbox-firmware-lastmanagement-essen",
+    "ausgang": "15_ladevorgaenge_heliocharge_w7_juni_juli.csv",
+    "stelle": "Eco-Dynamic",
+    "titel": "Wallbox HelioCharge W7",
+    "eingang": {
+      "zeit": "2026-07-22 12:16",
+      "absender": "Mira Perle · Messdienst",
+      "titel": "Auszug vom 10. Juli – die Versionsnummer steht in zwei Masken",
+      "text": [
+        "Guten Tag, beim letzten Termin wurde nach der 3.9.7 im Export gefragt. Ich habe an der Anlage in Essen zwei Anzeigen abgelesen. Im Menü des Reglers stand „Gerätepaket 3.9.7“. Auf dem Handy der Eigentümerin war im Profil eine 4.8 zu sehen. Einen Versionsnachweis des Herstellers für die Ladeelektronik habe ich bisher nicht erhalten.",
+        "Bei der Messung um 09.14 Uhr hing nur Wagen A am System. Im späteren Lauf waren beide Stecker belegt. Die Leistung der zweiten Zeile im Anhang ist die gemeinsame Leistung beider Anschlüsse. Die Einzelwerte wurden in der Übersicht gerundet.",
+        "Können wir den Termin mit nur einem Wagen wiederholen? Beim letzten Mal musste der zweite Fahrer um zehn weg. Viele Grüße, Mira Perle"
+      ]
+    },
+    "domain": "messdienstwest",
+    "empfaenger": "Kundenbetreuung Ladepunkt Essen",
+    "blatt": "Handprotokoll 10. Juli",
+    "liste": [
+      [
+        "Zeit",
+        "Profil",
+        "A kW",
+        "B kW",
+        "Gesamt kW"
+      ],
+      [
+        "09:14",
+        "lokal",
+        "10,8",
+        "frei",
+        "10,8"
+      ],
+      [
+        "09:31",
+        "Eco-Dynamic",
+        "3,6",
+        "3,6",
+        "7,2"
+      ],
+      [
+        "09:35",
+        "Eco-Dynamic",
+        "3,5",
+        "3,7",
+        "7,2"
+      ]
+    ],
+    "frage": "Unterscheide Softwarestände und Versuchsbedingungen. Was muss der nächste Nachweis enthalten, bevor eine Ursache für die Abweichung behauptet wird?"
+  }
+}

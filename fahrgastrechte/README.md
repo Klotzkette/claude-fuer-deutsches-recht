@@ -1,5 +1,9 @@
 # Fahrgastrechte
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Fahrgastfall vom Reiseverlauf zur bezifferten Beschwerde führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/fahrgastrechte.md#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/umstieg/README.md)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/fahrgastrechte.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/fahrgastrechte.md).
 
-Startsatz für Fahrgastrechte:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Fahrgastrechte**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Berechne Entschädigung für eine Bahnreise mit Anschlussverlust.
 
 ## Downloads
 
@@ -118,7 +122,7 @@ English: Complete list of all 14 skills in this plugin. Both links in each row d
 | [`einfuehrung-vo-2021-782`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/einfuehrung-vo-2021-782/SKILL.md) | Für Einführung VO (EU) 2021/782 — Fahrgastrechte Eisenbahn: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/einfuehrung-vo-2021-782/SKILL.md) |
 | [`entschaedigung-berechnen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/entschaedigung-berechnen/SKILL.md) | Für Entschädigung berechnen: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/entschaedigung-berechnen/SKILL.md) |
 | [`forderung-an-db-erste-stufe`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/forderung-an-db-erste-stufe/SKILL.md) | Für Forderungsschreiben — Erste Stufe: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/forderung-an-db-erste-stufe/SKILL.md) |
-| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/juristischer-argumentationskern/SKILL.md) | Fahrgastfall vom Reiseverlauf zur bezifferten Beschwerde führen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einsch... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/juristischer-argumentationskern/SKILL.md) |
+| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/juristischer-argumentationskern/SKILL.md) | Fahrgastfall vom Reiseverlauf zur bezifferten Beschwerde führen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/juristischer-argumentationskern/SKILL.md) |
 | [`kaltstart-triage`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/kaltstart-triage/SKILL.md) | Für Kaltstart Triage: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: Fahrgastrechte. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/kaltstart-triage/SKILL.md) |
 | [`klage-amtsgericht-fahrgast`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/klage-amtsgericht-fahrgast/SKILL.md) | Für Klage zum Amtsgericht (Fahrgastrechte): erstellt Entwurf mit Antrag, Beweis und Anlagen; Ergebnis: Schriftsatz mit Begründungs- und Anlagenlogik. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/klage-amtsgericht-fahrgast/SKILL.md) |
 | [`schlichtung-reise-verkehr-anrufen`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/schlichtung-reise-verkehr-anrufen/SKILL.md) | Für Schlichtungsstelle Reise & Verkehr e.V. anrufen: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fahrgastrechte/skills/schlichtung-reise-verkehr-anrufen/SKILL.md) |

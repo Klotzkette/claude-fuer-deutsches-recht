@@ -1,5 +1,7 @@
 # arbeitszeugnispruefer
 
+**Hauptskill** · [Arbeitszeugnis prüfen und korrigierten Text liefern (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=arbeitszeugnispruefer/skills/einstieg-routing/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../arbeitszeugnispruefer/README.md#zugeordnete-testakten)
+
 **8 Skills** · Stand `v445.36.11`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../arbeitszeugnispruefer/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

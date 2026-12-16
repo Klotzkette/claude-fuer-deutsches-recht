@@ -1,5 +1,7 @@
 # strassennutzung-genehmigungen
 
+**Hauptskill** · [Straßennutzung bis zur abgestimmten Genehmigung oder Abhilfe führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=strassennutzung-genehmigungen/skills/strassenstatus-widmung-und-zustaendigkeit/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../strassennutzung-genehmigungen/README.md#zugeordnete-testakten)
+
 **10 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../strassennutzung-genehmigungen/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

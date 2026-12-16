@@ -1,5 +1,7 @@
 # berufsrecht-ki-vertragspruefung
 
+**Hauptskill** · [KI-Vertrag für die Kanzlei bis zur verhandelbaren Fassung prüfen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=berufsrecht-ki-vertragspruefung/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../berufsrecht-ki-vertragspruefung/README.md#zugeordnete-testakten)
+
 **11 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../berufsrecht-ki-vertragspruefung/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

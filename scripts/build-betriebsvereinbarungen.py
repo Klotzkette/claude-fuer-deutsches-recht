@@ -14,6 +14,7 @@ from akteneingang.belegdaten import body
 from betriebsvereinbarungen_aktensatz import native as native_document, reading
 from akteneingang.quellen import safe_member
 from package_readme import render_readme
+from readme_editions_500 import before_platform500
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_FILENAME
 from testakte_grundakte import check_intake_member
 
@@ -91,7 +92,11 @@ def create_package():
             if path.is_file():
                 files[path.relative_to(plugin).as_posix()] = path.read_bytes()
     files["plugin.json"] = (plugin / "plugin.json").read_bytes()
-    files["README.md"] = render_readme(ROOT, plugin, [*files, "README.md"], None, release_tag=RELEASE)
+    # Für das fest veröffentlichte Paket zählt nur die belegte Fassung der Anleitung.
+    files["README.md"] = render_readme(
+        ROOT, plugin, [*files, "README.md"], None, release_tag=RELEASE,
+        read_source=lambda path: before_platform500(ROOT, path.relative_to(ROOT).as_posix(), path.read_bytes()),
+    )
     return archive(dict(sorted(files.items())))
 
 

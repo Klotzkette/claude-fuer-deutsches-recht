@@ -1,5 +1,9 @@
 # Informationsfreiheit und Presseauskunft
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Informationsbegehren bis zum wirksamen Antrag führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/informationsfreiheit-presseauskunft.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -29,17 +33,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/informationsfreiheit-presseauskunft.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/informationsfreiheit-presseauskunft.md).
 
-Startsatz für Informationsfreiheit und Presseauskunft:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Informationsfreiheit und Presseauskunft**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Prüfe die vollständige Schwärzung eines Bundesbehördendokuments trotz abtrennbarer Daten.
 
 ## Downloads
 
@@ -134,12 +138,12 @@ English: Complete list of all 7 skills in this plugin. Both links in each row do
 
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
-| [`anspruchsregime-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/anspruchsregime-bearbeiten/SKILL.md) | Für Informationsfreiheit, Umweltinformation und Presseauskunft: Anspruchsregime: IFG, UIG, VIG, Presseauskunft, Archivrecht oder Landesrecht nach Information und Stelle auswählen. Vollständige Fachanweisungen und lokale Vorlagen werden g... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/anspruchsregime-bearbeiten/SKILL.md) |
-| [`arbeitsprodukt-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/arbeitsprodukt-bearbeiten/SKILL.md) | Für Informationsfreiheit, Umweltinformation und Presseauskunft: Arbeitsprodukt: Zugangsantrag, Präzisierung, Drittstellungnahme, Schwärzungsmatrix, Ablehnungsbescheid, Widerspruch oder Eilantrag ausformulieren. Vollständige Fachanweisung... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/arbeitsprodukt-bearbeiten/SKILL.md) |
-| [`ausnahmen-und-dritte-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/ausnahmen-und-dritte-bearbeiten/SKILL.md) | Für Informationsfreiheit, Umweltinformation und Presseauskunft: Ausnahmen und Dritte: öffentlichen Belang, Entscheidungsprozess, personenbezogene Daten, Geheimnis, Urheberrecht, Drittanhörung und Teilzugang getrennt prüfen. Vollständige... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/ausnahmen-und-dritte-bearbeiten/SKILL.md) |
+| [`anspruchsregime-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/anspruchsregime-bearbeiten/SKILL.md) | Für Informationsfreiheit, Umweltinformation und Presseauskunft: Anspruchsregime: IFG, UIG, VIG, Presseauskunft, Archivrecht oder Landesrecht nach Information und Stelle auswählen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/anspruchsregime-bearbeiten/SKILL.md) |
+| [`arbeitsprodukt-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/arbeitsprodukt-bearbeiten/SKILL.md) | Für Informationsfreiheit, Umweltinformation und Presseauskunft: Arbeitsprodukt: Zugangsantrag, Präzisierung, Drittstellungnahme, Schwärzungsmatrix, Ablehnungsbescheid, Widerspruch oder Eilantrag ausformulieren. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/arbeitsprodukt-bearbeiten/SKILL.md) |
+| [`ausnahmen-und-dritte-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/ausnahmen-und-dritte-bearbeiten/SKILL.md) | Für Informationsfreiheit, Umweltinformation und Presseauskunft: Ausnahmen und Dritte: öffentlichen Belang, Entscheidungsprozess, personenbezogene Daten, Geheimnis, Urheberrecht, Drittanhörung und Teilzugang getrennt prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/ausnahmen-und-dritte-bearbeiten/SKILL.md) |
 | [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/juristischer-argumentationskern/SKILL.md) | Informationsbegehren bis zum wirksamen Antrag führen. Verarbeitet vorhandene Unterlagen, prüft entscheidende Fachfragen und führt den Auftrag zum vollständig formulierten Ergebnis. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/juristischer-argumentationskern/SKILL.md) |
 | [`kaltstart-triage`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/kaltstart-triage/SKILL.md) | Für Informationsfreiheit und Presseauskunft - Allgemeiner Einstieg: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/kaltstart-triage/SKILL.md) |
-| [`verfahren-und-kosten-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/verfahren-und-kosten-bearbeiten/SKILL.md) | Für Informationsfreiheit, Umweltinformation und Presseauskunft: Verfahren und Kosten: Antrag, Eingangsdatum, Monatsfrist, Präzisierung, Gebührenankündigung, Bescheid, Widerspruch und Eilbedarf steuern. Vollständige Fachanweisungen und lo... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/verfahren-und-kosten-bearbeiten/SKILL.md) |
-| [`zugangsziel-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/zugangsziel-bearbeiten/SKILL.md) | Für Informationsfreiheit, Umweltinformation und Presseauskunft: Zugangsziel: begehrte Information, Zeitraum, Format, Behörde, Aktenbestand und Verwendungszweck so konkret wie nötig bestimmen. Vollständige Fachanweisungen und lokale Vorla... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/zugangsziel-bearbeiten/SKILL.md) |
+| [`verfahren-und-kosten-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/verfahren-und-kosten-bearbeiten/SKILL.md) | Für Informationsfreiheit, Umweltinformation und Presseauskunft: Verfahren und Kosten: Antrag, Eingangsdatum, Monatsfrist, Präzisierung, Gebührenankündigung, Bescheid, Widerspruch und Eilbedarf steuern. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/verfahren-und-kosten-bearbeiten/SKILL.md) |
+| [`zugangsziel-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/zugangsziel-bearbeiten/SKILL.md) | Für Informationsfreiheit, Umweltinformation und Presseauskunft: Zugangsziel: begehrte Information, Zeitraum, Format, Behörde, Aktenbestand und Verwendungszweck so konkret wie nötig bestimmen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=informationsfreiheit-presseauskunft/skills/zugangsziel-bearbeiten/SKILL.md) |
 
 <!-- END SKILLS-OVERVIEW (auto-generated) -->

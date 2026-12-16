@@ -1,5 +1,7 @@
 # markenamt-assistent
 
+**Hauptskill** · [Markenverfahren vom Zeichen bis zum begründeten Antrag führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=markenamt-assistent/skills/marke-sichern-trotz-offener-rechte/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../markenamt-assistent/README.md#zugeordnete-testakten)
+
 **11 Skills** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../markenamt-assistent/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

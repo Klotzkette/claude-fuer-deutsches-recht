@@ -1,5 +1,7 @@
 # bea-versand
 
+**Hauptskill** · [Hauptdokument und Anlagen versandfertig aufbereiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=bea-versand/skills/bea-anlagen-versand/SKILL.md) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/heizkosten/README.md)
+
 **1 Skill** · Stand `v445.36.9`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../bea-versand/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)

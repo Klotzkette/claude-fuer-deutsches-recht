@@ -1,5 +1,9 @@
 # Fachanwalt Sozialrecht
 
+<!-- BEGIN skill-einstieg -->
+**Hauptskill** · [Sozialrechtliches Mandat vom Bescheid zur wirksamen Rechtsverfolgung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/fachanwalt-sozialrecht.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
+<!-- END skill-einstieg -->
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 
@@ -30,17 +34,17 @@ Direktnavigation: [30-Sekunden-Start](#in-30-sekunden-starten) · [Startseite](.
 
 ## In 30 Sekunden starten
 
-| Ausgangslage | Schnellster Weg |
-| --- | --- |
-| Plugin installiert | Passenden Fachskill in der [alphabetisch sortierten Skill-Liste](../skills-index/fachanwalt-sozialrecht.md) wählen und den untenstehenden Startsatz mit dem Arbeitsordner absenden. |
-| Noch keine Installation | Den Schnellstart unten als Markdown herunterladen und mit den Unterlagen in einer freigegebenen Arbeitsoberfläche bereitstellen. |
-| Umfangreicher oder mehrstufiger Vorgang | Die Werkstatt laden; sie führt tiefer durch Fachrouten, Gegenposition und Endprodukt. |
+Nennen Sie Ihr Ziel und geben Sie die passenden Unterlagen in einer dafür freigegebenen Umgebung hinzu. Bei installiertem Plugin führt der Hauptskill durch den gesamten Vorgang. Für eine einzelne Aufgabe wählen Sie den [passenden Skill](../skills-index/fachanwalt-sozialrecht.md).
 
-Startsatz für Fachanwalt Sozialrecht:
+Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart eignet sich für einen ersten Entwurf, die Werkstatt für mehrere zusammenhängende Fragen.
 
-> Sichte den ausgewählten Ordner intern, ohne seine Inhalte ungefragt aufzulisten. Lies die für den Auftrag tragenden Unterlagen; ergänze die Lektüre gezielt bei offenen Belegfragen. Beginne mit folgendem Arbeitsschritt: einen fachbezogenen Erststand mit Ergebnisrichtung, Kernbeleg und nächstem Dokument. Wenn bereits ein konkretes Dokument verlangt ist, beginne unmittelbar damit. Frage gezielt nach entscheidenden offenen Punkten und arbeite an den unabhängigen Teilen weiter. Verarbeite die Antwort im bestehenden Entwurf; weitere Rückfragen nur bei neuen entscheidenden Lücken.
+**Arbeitsauftrag für Fachanwalt Sozialrecht**
 
-Bei einem Folgewunsch den bisherigen Aktenstand fortführen. Bereits festgestellte Tatsachen, Berechnungen und Quellen nicht erneut abfragen oder ohne Anlass neu aufbauen.
+> Lies zuerst die Unterlagen zu meinem Auftrag. Was ist belegt, was ist dringend und welche Information könnte das Ergebnis ändern? Frage nur danach. Arbeite die gesicherten Teile gleich aus und nenne die Belegstellen. Ergänze spätere Antworten im selben Entwurf.
+
+**Beispiel für ein konkretes Ziel**
+
+> Reha und Facharzt widersprechen sich zur täglichen Leistungsdauer. Gleichen Sie Befunddaten und mögliche Eintrittszeitpunkte mit meinem Versicherungsverlauf ab.
 
 ## Downloads
 
@@ -202,10 +206,10 @@ English: Complete list of all 10 skills in this plugin. Both links in each row d
 
 | Skill | Beschreibung | Markdown-Download |
 | --- | --- | --- |
-| [`arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) | Für Sozialrecht: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären. Vollständige Fachanweisungen u... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) |
+| [`arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) | Für Sozialrecht: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten/SKILL.md) |
 | [`bescheid-widerspruch-und-gericht-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/bescheid-widerspruch-und-gericht-bearbeiten/SKILL.md) | Fachanwalt Sozialrecht: Bescheid Widerspruch und Gericht: Bescheid, Bekanntgabe, Anhörung, Rechtsbehelf und Eilrechtsschutz bis zum Schriftsatz bearbeiten. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/bescheid-widerspruch-und-gericht-bearbeiten/SKILL.md) |
-| [`em-rente-befundwiderspruch-und-leistungsfall`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/em-rente-befundwiderspruch-und-leistungsfall/SKILL.md) | Klärt widersprüchliche medizinische Leistungsbilder bei Erwerbsminderungsrenten durch Befundchronologie, Funktionsvergleich und alternative Eintrittszeitpunkte. Für Reha- und Gutachtenkonflikte mit Beitragslücken, nicht für einen allgeme... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/em-rente-befundwiderspruch-und-leistungsfall/SKILL.md) |
-| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/juristischer-argumentationskern/SKILL.md) | Sozialrechtliches Mandat vom Bescheid zur wirksamen Rechtsverfolgung führen. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert vollständigen Widerspruch, Klage- oder Eilantrag mit Zeitraum, begehrter Leistu... | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/juristischer-argumentationskern/SKILL.md) |
+| [`em-rente-befundwiderspruch-und-leistungsfall`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/em-rente-befundwiderspruch-und-leistungsfall/SKILL.md) | Klärt widersprüchliche medizinische Leistungsbilder bei Erwerbsminderungsrenten durch Befundchronologie, Funktionsvergleich und alternative Eintrittszeitpunkte. Für Reha- und Gutachtenkonflikte mit Beitragslücken, nicht für einen allgemeinen Rentenrechner oder Pflegegradprüfung. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/em-rente-befundwiderspruch-und-leistungsfall/SKILL.md) |
+| [`juristischer-argumentationskern`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/juristischer-argumentationskern/SKILL.md) | Sozialrechtliches Mandat vom Bescheid zur wirksamen Rechtsverfolgung führen. Wertet vorhandene Unterlagen aus, entscheidet die fachlichen Weichen und liefert vollständigen Widerspruch, Klage- oder Eilantrag mit Zeitraum, begehrter Leistung, Belegen und erklärter Rechtsfolge. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/juristischer-argumentationskern/SKILL.md) |
 | [`kaltstart-triage`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/kaltstart-triage/SKILL.md) | Für Kaltstart Triage: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: Fachanwalt Sozialrecht. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/kaltstart-triage/SKILL.md) |
 | [`krankheit-pflege-und-rehabilitation-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/krankheit-pflege-und-rehabilitation-bearbeiten/SKILL.md) | Fachanwalt Sozialrecht: Krankheit Pflege und Rehabilitation: Versorgung, Pflege, Rehabilitation und Teilhabe mit medizinischen Unterlagen und Leistungsrecht abgleichen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/krankheit-pflege-und-rehabilitation-bearbeiten/SKILL.md) |
 | [`leistung-und-anspruch-bearbeiten`](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/leistung-und-anspruch-bearbeiten/SKILL.md) | Fachanwalt Sozialrecht: Leistung und Anspruch: Persönliche Voraussetzungen, Leistungstatbestand, Bedarf, Einkommen und Vermögen belegt prüfen. | [MD herunterladen / Download MD](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/leistung-und-anspruch-bearbeiten/SKILL.md) |
