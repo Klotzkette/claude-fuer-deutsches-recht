@@ -373,7 +373,9 @@ FACHRUNDE_NOVEMBER = "quality/fachkorrekturen-2026-11-24"
 FACHKORREKTUR_PFADE = dict.fromkeys(("gesellschaft-und-gruendung", "migrationsrecht"), FACHRUNDE_NOVEMBER)
 FACHKORREKTUR_PFADE["schufa"] = "quality/fachkorrekturen-2026-12-02"
 FACHKORREKTUR_PFADE["kostenhilfe"] = "quality/fachkorrekturen-2026-12-13"
+FACHKORREKTUR_PFADE["steuerrecht"] = "quality/fachkorrekturen-2026-12-16"
 FACHKORREKTUR_REGISTER = {
+    "steuerrecht": {"steuerrecht-anwalt-und-berater"},
     "kostenhilfe": {"arbeitsrecht", "buerokratieversteher-entbuerokratisierer", "fachanwalt-sozialrecht",
                    "selbstvertreter-amtsgericht", "selbstvertreter-sozialgericht"},
     "schufa": {"fachanwalt-bank-kapitalmarktrecht"},
@@ -387,6 +389,7 @@ FACHKORREKTUR_REGISTER = {
 }
 # Die Einzelregister binden Pfad und beide Hashes an genau diese Prüfung.
 FACHKORREKTUR_HASHES = {
+    "steuerrecht": "80d9f568a8236b16cd332c1c3cf3ae0b6fb13576914cfa222603ad135eba79c4",
     "kostenhilfe": "828a1acadc10db143e884876da2aed70c5d06a42c43a4afca23546b27197c389",
     "schufa": "1f0810eebe0f78a19e2d15f038c93e43eb3f2def09c69791b7eb885edca03dd1",
     "sozialrecht-erstattung": "b87b3e34cfd940cd967a88f2edd3df9569f85f8d09f89c68b6a52e657f6fb7f8",
