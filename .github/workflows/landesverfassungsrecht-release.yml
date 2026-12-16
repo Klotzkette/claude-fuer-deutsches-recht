@@ -1,0 +1,79 @@
+name: Landesverfassungsrecht · Länderhandbücher und Übungsakten
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/landesverfassungsrecht-release.yml'
+      - 'scripts/build-landesverfassungsrecht-release.py'
+      - 'scripts/build-laenderhandbuecher.py'
+      - 'landesverfassungsrecht/**'
+      - 'scripts/data/landesverfassungsrecht/**'
+      - 'docs/releases/landesverfassungsrecht-*.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: landesverfassungsrecht-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  paket:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Länderhandbücher prüfen und Pakete erstellen
+        run: |
+          python3 -m pip install 'pypdf==6.21.4' 'reportlab>=4,<5'
+          python3 scripts/build-laenderhandbuecher.py --check
+          python3 scripts/build-landesverfassungsrecht-release.py "$RUNNER_TEMP/ausgabe"
+          (cd "$RUNNER_TEMP/ausgabe" && sha256sum --check SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: laenderausgabe
+          path: ${{ runner.temp }}/ausgabe/
+          if-no-files-found: error
+          retention-days: 7
+
+  veroeffentlichen:
+    needs: paket
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: |
+            landesverfassungsrecht/.claude-plugin
+            scripts
+            docs/releases
+      - uses: actions/download-artifact@v4
+        with:
+          name: laenderausgabe
+          path: ${{ runner.temp }}/ausgabe
+      - name: Entwurf verifizieren und veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=$(jq -er .version landesverfassungsrecht/.claude-plugin/plugin.json)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          tag="landesverfassungsrecht-v$version"
+          notes="docs/releases/$tag.md"
+          test -s "$notes"
+          dist="$RUNNER_TEMP/ausgabe"
+          (cd "$dist" && sha256sum --check SHA256SUMS.txt)
+          if gh release view "$tag" --json isDraft,targetCommitish > "$RUNNER_TEMP/status.json"; then
+            test "$(jq -r .targetCommitish "$RUNNER_TEMP/status.json")" = "$GITHUB_SHA"
+            python3 scripts/verify-betreuungsrecht-release.py "$tag" "$dist"
+            if jq -e '.isDraft == false' "$RUNNER_TEMP/status.json" >/dev/null; then exit 0; fi
+          else
+            if git ls-remote --exit-code origin "refs/tags/$tag"; then exit 1; else test "$?" = 2; fi
+            gh release create "$tag" "$dist"/* --draft --latest=false --target "$GITHUB_SHA" \
+              --title "Landesverfassungsrecht $version · 16 Länder, Handbücher und Testakten" --notes-file "$notes"
+            python3 scripts/verify-betreuungsrecht-release.py "$tag" "$dist"
+          fi
+          gh release edit "$tag" --draft=false --latest=false
+          python3 scripts/verify-betreuungsrecht-release.py "$tag" "$dist"
