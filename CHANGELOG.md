@@ -1,3 +1,7 @@
+## Kostenhilfe: Einstiege ohne eigene Websuche
+
+Schnellstart und Kompaktprüfung arbeiten zuerst mit den mitgelieferten Werten und suchen nicht von sich aus im Netz; das spart Zeit und Kontingent in kostenlosen Chats. Eine Liveprüfung an amtlicher Quelle folgt auf Wunsch und wird bei anderem Bewilligungszeitraum und vor dem Einreichen bei Gericht angeboten. Der Schnellstart nennt dafür die Freibeträge 2026 im Bund und das Schonvermögen.
+
 ## Fachliche Aktualisierungen und Landesverfassungsrecht 1.0.1
 
 Die Fachtexte berücksichtigen die maßgeblichen Stichtage für Grundsicherung, Bekanntgabe, Vergabeschwellen und gerichtliche Rechtsmittel. Die Fallunterlagen enthalten überprüfbare Kalender- und Belegverweise. Landesverfassungsrecht verweist auf direkt zugängliche amtliche Lesefassungen und ordnet die Nachlieferungen der jeweiligen Eingangs-E-Mail zu. Das Qualitätslabor prüft auch XML-Ergebnisse und erwartet bei ELSTER konkrete Ausgabedateien.
