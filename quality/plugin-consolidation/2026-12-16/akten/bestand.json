@@ -1,5 +1,5 @@
 {
-  "archiv_sha256": "c035971309a1fb6ea897ae1b5e1c9c7daaaa8e8c796d82b5c617a659aacdb03f",
+  "archiv_sha256": "efbe8d4693828bc63158033559b79b65850088eaf862aec58c32958d740c625a",
   "dateien": {
     "gerichtsplugins/richter-familiengericht/testakte/08-beschlussentwurf.md": {
       "nachher": "87cb4f011ee61c78e2ff82f6408011cf9f77df8322295a422de8a288e1563123",
@@ -119,6 +119,86 @@
       "archivposition": [
         1272859,
         1576204
+      ]
+    },
+    "projekte/rechtsabteilung-forderungsmanagement-immobilienunternehmen/downloads/testakte-mietrueckstand-meier-wilhelmstrasse.zip": {
+      "nachher": "a53b246ac8a33e3efc3334bfaed5f1229017099f560f2923b0c1e05ce675587c",
+      "vorher": "d3f9e01294aaa172303ca65f90a3d6d62680fdc02ab8285e8583f8eae55628f8",
+      "archivposition": [
+        2849063,
+        309413
+      ]
+    },
+    "testakten/bu-deckungsklage-pflegekraft-vogelweide-aachen/xlsx/02-rueckkaufswert-vergleich-hdi.xlsx": {
+      "nachher": "058f0fd50a01c54d1c355dd9770ed24cd62025d6fbc0d480cdb3fbe713562817",
+      "vorher": "660d2d56906eda25050f52f40388e2810e6411d759f70f7159d917d056551c62",
+      "archivposition": [
+        3158476,
+        6954
+      ]
+    },
+    "testakten/cmr-transportschaden-pharma-kuehlkette-spedition-schwarmstedt/xlsx/cmr_haftungsberechnung_szr.xlsx": {
+      "nachher": "28759bfbe4243842606094f72c276d04405b3f5b356e44082edc29f485c66393",
+      "vorher": "ceeadbb14704c78ed2022c8f8ec8c64c601558ab6ebc885653df5e34fd0e3c7c",
+      "archivposition": [
+        3165430,
+        8320
+      ]
+    },
+    "testakten/gesellschafterstreit-squeeze-out-kuechenkoenig-paderborn/xlsx/ertragswert_bewertung_idw_s1.xlsx": {
+      "nachher": "579b97bf2121ee3f5420972f28a9bea3f997fd21cf017860fa02bf6b77703886",
+      "vorher": "b065e6928ff6c1938b92ba034511ed92b9c56242b6f459c704207c8cc85b5573",
+      "archivposition": [
+        3173750,
+        7656
+      ]
+    },
+    "testakten/kuendigungsschutzklage-weber-techlogix/annahmeverzug_berechnung.xlsx": {
+      "nachher": "df86b68bc8e07c35ae34baf83b5f07f92dfb86d59cd9afd58de691755790f275",
+      "vorher": "3e643b83a6ec962ff039d3be0e3d2fb442dde39d9c77035d2b7b654dc1601f95",
+      "archivposition": [
+        3181406,
+        6934
+      ]
+    },
+    "testakten/markenstreit-3d-marke-rosenbluete-gartendeko-leichtenstein/xlsx/schadensberechnung_lizenzanalogie.xlsx": {
+      "nachher": "ff04c9dccfb97845afd34abd6e028bab2036f6066bafa6d34ba637b87b7d33c4",
+      "vorher": "8528fb0fe4f8d08eae43bcd3c2930c188f754147387713983df6799b5d731f88",
+      "archivposition": [
+        3188340,
+        6600
+      ]
+    },
+    "testakten/share-deal-familienunternehmen-pellbach-werkzeugbau-passau-nachfolge/xlsx/kaufpreis-bruecke-equity-bridge.xlsx": {
+      "nachher": "53e741c9e798c17f85cfd7013d1ecf33092109bbb11c70b1509ac71c4b889beb",
+      "vorher": "4bded18feca64c0d9194faddc16c38d41698b8c93b3e9f49aab66f20813c24f2",
+      "archivposition": [
+        3194940,
+        6979
+      ]
+    },
+    "testakten/zwangsverwaltung-zvg-versteigerung-eppendorf-altbau/18_verkehrswert_ermittlung.xlsx": {
+      "nachher": "5b06e7c1ab5991f2ee73a51d268dcbd4ad9e558de4e0507c4c660803612c8eeb",
+      "vorher": "056a9ad1838dcbd4b2b49d826bc9a873699f4d53eb41478d0b5630522e5acb4c",
+      "archivposition": [
+        3201919,
+        9213
+      ]
+    },
+    "testakten/schriftform-maklervertrag-muenchen-eheleute-haspelbeck/Aufstellung_Provisionsstreitwert.xlsx": {
+      "nachher": "2db85132340a68bb07b0a459804cd85269c80512225c4e5e1afd300b0feb966e",
+      "vorher": "a8c5af30706ea0a80c82c3eb0cda94692fcbead6901d3e46a1243471658f7bd9",
+      "archivposition": [
+        3211132,
+        10461
+      ]
+    },
+    "testakten/rechtsberatungsstelle-koeln-quartier-kalk-q3-2026-monatsmix-pellbach/xlsx/statistik-quartal-2026.xlsx": {
+      "nachher": "44e04a96c0a2054645d3870aac859a12b348402c0a21999b45d15c50a9404469",
+      "vorher": "ae797aaf35b19fc38394b0187f78fb5541a3a8f703601d607ae38ae1301f6d90",
+      "archivposition": [
+        3221593,
+        7072
       ]
     }
   }

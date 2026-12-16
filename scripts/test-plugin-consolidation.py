@@ -1,14 +1,66 @@
 #!/usr/bin/env python3
 """Nachweis: Aktenverlust, Verfälschung und kaputte Zusammenführung fallen auf."""
 import copy
+import io
 import json
 from pathlib import Path
 import runpy
 import subprocess
 import tempfile
 import unittest
+import zipfile
+
+from openpyxl import load_workbook
 
 V = runpy.run_path(str(Path(__file__).with_name("validate-plugin-consolidation.py")))
+
+
+class WorkbookRevisionTests(unittest.TestCase):
+    def test_corrected_case_workbooks_expose_formula_results(self):
+        examples = (
+            ("zwangsverwaltung-zvg-versteigerung-eppendorf-altbau/18_verkehrswert_ermittlung.xlsx",
+             "Vergleichswert", {"H23": 621764.900514404, "E28": 479500, "E29": 342500}),
+            ("share-deal-familienunternehmen-pellbach-werkzeugbau-passau-nachfolge/xlsx/kaufpreis-bruecke-equity-bridge.xlsx",
+             "Equity-Bridge", {"C5": 106.05, "C12": 90.85}),
+            ("markenstreit-3d-marke-rosenbluete-gartendeko-leichtenstein/xlsx/schadensberechnung_lizenzanalogie.xlsx",
+             "Lizenzanalogie", {"C24": 33012, "C26": 35983.08, "D32": 33012}),
+            ("kuendigungsschutzklage-weber-techlogix/annahmeverzug_berechnung.xlsx",
+             "Annahmeverzug & Abfindung", {"B28": 5, "B29": 24250 / (4850 * 8.5)}),
+            ("cmr-transportschaden-pharma-kuehlkette-spedition-schwarmstedt/xlsx/cmr_haftungsberechnung_szr.xlsx",
+             "CMR-Haftungsberechnung", {"C25": 348 * 8.33 * 1.2427}),
+            ("gesellschafterstreit-squeeze-out-kuechenkoenig-paderborn/xlsx/ertragswert_bewertung_idw_s1.xlsx",
+             "Ertragswert IDW S1", {"I23": 9208.629335133828}),
+            ("schriftform-maklervertrag-muenchen-eheleute-haspelbeck/Aufstellung_Provisionsstreitwert.xlsx",
+             "Streitwert-Aufstellung", {"G10": 8737.34, "G13": 73.42, "G14": 8810.76, "F39": 2957.4}),
+            ("rechtsberatungsstelle-koeln-quartier-kalk-q3-2026-monatsmix-pellbach/xlsx/statistik-quartal-2026.xlsx",
+             "Monatstrend Q3", {"E5": 151}),
+        )
+        for path, sheet, expected in examples:
+            with self.subTest(path=path):
+                source = V["ROOT"] / "testakten" / path
+                formulas = load_workbook(source, read_only=True, data_only=False)
+                computed = load_workbook(source, read_only=True, data_only=True)
+                self.addCleanup(formulas.close)
+                self.addCleanup(computed.close)
+                self.assertFalse(any(cell.data_type == "e" for tab in computed for row in tab for cell in row))
+                for cell, value in expected.items():
+                    self.assertEqual(formulas[sheet][cell].data_type, "f")
+                    self.assertAlmostEqual(computed[sheet][cell].value, value, places=6)
+
+    def test_export_labels_are_text_not_formulas(self):
+        root = V["ROOT"]
+        path = root / "testakten/bu-deckungsklage-pflegekraft-vogelweide-aachen/xlsx/02-rueckkaufswert-vergleich-hdi.xlsx"
+        workbook = load_workbook(path, read_only=True)
+        self.addCleanup(workbook.close)
+        self.assertEqual(workbook["Rückkaufswert-Vergleich"]["B21"].value, "Rückkaufswert (netto)")
+        package = root / "projekte/rechtsabteilung-forderungsmanagement-immobilienunternehmen/downloads/testakte-mietrueckstand-meier-wilhelmstrasse.zip"
+        with zipfile.ZipFile(package) as archive:
+            self.assertIsNone(archive.testzip())
+            workbook = load_workbook(io.BytesIO(archive.read("sap__sap-statusauszug.xlsx")), read_only=True)
+        self.addCleanup(workbook.close)
+        for name in ("A2", "A5", "A74", "A76"):
+            self.assertEqual(workbook["Auszug"][name].data_type, "s")
+            self.assertEqual(workbook["Auszug"][name].value, "=" * 73)
 
 
 class PreservationTests(unittest.TestCase):
