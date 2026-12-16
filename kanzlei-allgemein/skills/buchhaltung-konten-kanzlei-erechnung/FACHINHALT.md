@@ -22,7 +22,7 @@ description: "Für Kanzlei-Buchhaltung, Konten und Zahlungsabgleich: ordnet Norm
 ## Zentrale Normen
 - § 43a Abs. 5 BRAO — Pflicht zur Trennung von Fremdgeld und eigenem Vermögen
 - §§ 238-241 HGB — Buchfuehrungspflicht: Grundsaetze ordnungsmäßiger Buchfuehrung
-- § 147 AO — Aufbewahrungspflichten für Buchungsbelege (10 Jahre)
+- Unterlagen getrennt einordnen. Handelsbücher und Jahresabschlüsse grundsätzlich zehn Jahre, Buchungsbelege regelmäßig acht Jahre, Handels- und Geschäftsbriefe regelmäßig sechs Jahre aufbewahren (§ 257 Abs. 4 HGB, § 147 Abs. 3 AO). Fristbeginn, Übergangsregeln, Sonderregime und noch offene steuerliche Festsetzungsfristen prüfen. [Verkündung, Art. 1 bis 5 BEG IV](https://www.recht.bund.de/bgbl/1/2024/323/VO.html).
 - § 286 BGB — Verzug: Voraussetzungen und Verzugszinsen bei offenen Posten
 
 ## Leitplanken

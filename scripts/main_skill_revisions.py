@@ -374,7 +374,20 @@ FACHKORREKTUR_PFADE = dict.fromkeys(("gesellschaft-und-gruendung", "migrationsre
 FACHKORREKTUR_PFADE["schufa"] = "quality/fachkorrekturen-2026-12-02"
 FACHKORREKTUR_PFADE["kostenhilfe"] = "quality/fachkorrekturen-2026-12-13"
 FACHKORREKTUR_PFADE["steuerrecht"] = "quality/fachkorrekturen-2026-12-16"
+FACHRUNDE_DEZEMBER = "quality/fachkorrekturen-2026-12-16"
+FACHKORREKTUR_PFADE["sozialrecht-grundsicherung"] = FACHRUNDE_DEZEMBER
+FACHKORREKTUR_PFADE["wirtschaftsrecht-rechtsstand"] = FACHRUNDE_DEZEMBER
+FACHKORREKTUR_PFADE["vergaberecht"] = FACHRUNDE_DEZEMBER
+FACHKORREKTUR_PFADE["bekanntgabe-einladung"] = FACHRUNDE_DEZEMBER
+FACHKORREKTUR_PFADE["zivilprozess-schwellen"] = FACHRUNDE_DEZEMBER
+FACHKORREKTUR_PFADE["oeffentliche-fristen"] = FACHRUNDE_DEZEMBER
 FACHKORREKTUR_REGISTER = {
+    "oeffentliche-fristen": {"fachanwalt-agrarrecht", "fachanwalt-verwaltungsrecht", "strafbefehl-verteidiger", "verkehrsowi-verteidiger"},
+    "sozialrecht-grundsicherung": {"fachanwalt-sozialrecht", "selbstvertreter-sozialgericht"},
+    "wirtschaftsrecht-rechtsstand": {"fachanwalt-insolvenz-sanierungsrecht", "kanzlei-allgemein", "steuerrecht-anwalt-und-berater", "zwangsvollstreckung"},
+    "vergaberecht": {"fachanwalt-vergaberecht"},
+    "bekanntgabe-einladung": {"steuerrecht-anwalt-und-berater", "fachanwalt-verwaltungsrecht", "buerokratieversteher-entbuerokratisierer", "kanzlei-allgemein", "vereinsrecht-vereinsmanager"},
+    "zivilprozess-schwellen": {"prozessrecht"},
     "steuerrecht": {"steuerrecht-anwalt-und-berater"},
     "kostenhilfe": {"arbeitsrecht", "buerokratieversteher-entbuerokratisierer", "fachanwalt-sozialrecht",
                    "selbstvertreter-amtsgericht", "selbstvertreter-sozialgericht"},
@@ -389,12 +402,18 @@ FACHKORREKTUR_REGISTER = {
 }
 # Die Einzelregister binden Pfad und beide Hashes an genau diese Prüfung.
 FACHKORREKTUR_HASHES = {
+    "oeffentliche-fristen": "772cd9fe508ba8efb34ba959c975131fd8098b449decfd56d62b7e9623adc934",
+    "sozialrecht-grundsicherung": "d09548fea605ce3bd59d04042a5339ce22922a6b45e454680ad5a711467dde0f",
+    "wirtschaftsrecht-rechtsstand": "4f56eca4e0b360786ae3195eeda6d616e4bd55c2d0e1a8b881e340a86f51658b",
+    "vergaberecht": "a290873f9f5c8e17c49cc8865cc8bad647f2bdffcd629e9a8cdcd9c92db47148",
+    "bekanntgabe-einladung": "5a03f103a0bd928b5c15211497c735c7db6c7399dd8c27e502fd367962663e5e",
+    "zivilprozess-schwellen": "7b196802211702827a93ac7f403346e72927c9dd1f6111c089ee6fa1a7f2c167",
     "steuerrecht": "80d9f568a8236b16cd332c1c3cf3ae0b6fb13576914cfa222603ad135eba79c4",
     "kostenhilfe": "828a1acadc10db143e884876da2aed70c5d06a42c43a4afca23546b27197c389",
     "schufa": "1f0810eebe0f78a19e2d15f038c93e43eb3f2def09c69791b7eb885edca03dd1",
     "sozialrecht-erstattung": "b87b3e34cfd940cd967a88f2edd3df9569f85f8d09f89c68b6a52e657f6fb7f8",
     "aufbewahrung-und-gruender": "01478a5d5aecac24b999de7ab80a14baac5371910d1c26c8320c54510e4ba973",
-    "gesellschaft-und-gruendung": "4598cced624c0b539a3bedc5a38c1fa7222666f2b35e7cb30eb894b33d6b6146",
+    "gesellschaft-und-gruendung": "246c7a6cfd17fb8470277198ee57668010931110de667d681e146e3b60a9a3d9",
     "migrationsrecht": "61cecdf004720d51106a5b10483a4fc6690cd7cbb9283237438ea75bbc59f21f",
 }
 
@@ -467,6 +486,15 @@ def fachkorrektur_register(root, topic, *, required=False):
             continue
         if len(parts) == 2 and parts[1] == owner + "-werkstatt.md":
             continue
+        if topic == "sozialrecht-grundsicherung" and name == (
+                "selbstvertreter-sozialgericht/skills/kaltstart-triage/references/fachmodule.md"):
+            continue
+        if topic == "wirtschaftsrecht-rechtsstand" and relative.parent.as_posix() == (
+                "steuerrecht-anwalt-und-berater/skills/bwa-analyse-und-mandantenbericht/references"
+        ) and relative.name in {"bwa-01.md", "bwa-04.md"}:
+            continue
+        if topic == "bekanntgabe-einladung" and name == "testakten/megaprompts/vereinsrecht-vereinsmanager.md":
+            continue
         if base == FACHRUNDE_NOVEMBER and (
             len(parts) == 3 and parts[:2] == ("testakten", "megaprompts") and parts[2] == owner + ".md"
             or len(parts) == 5 and parts[1] == "skills" and parts[3] == "references" and relative.suffix == ".md"
@@ -493,24 +521,32 @@ def fachkorrektur_vorfassung(root, topic, relative, row, current, plugin):
     return old
 
 
-def before_fachkorrektur(root, path, current, *, plugin=None):
+def fachkorrektur_vorfassungen(root, path, current, *, plugin=None):
+    """Prüft Fachkorrekturen von der jüngsten zur ältesten und liefert jeden belegten Stand."""
     relative = path.relative_to(root)
     owner = fachkorrektur_owner(relative)
     for topic, plugins in FACHKORREKTUR_REGISTER.items():
         if owner in plugins:
             row = fachkorrektur_register(root, topic).get(relative.as_posix())
             if row is not None:
-                return fachkorrektur_vorfassung(root, topic, relative, row, current, plugin)
+                current = fachkorrektur_vorfassung(root, topic, relative, row, current, plugin)
+                yield current
+
+
+def before_fachkorrektur(root, path, current, *, plugin=None):
+    for previous in fachkorrektur_vorfassungen(root, path, current, plugin=plugin):
+        current = previous
     return current
 
 
 def validate_fachkorrekturen(root):
+    paths = set()
     for topic in FACHKORREKTUR_REGISTER:
-        if not (root / FACHKORREKTUR_PFADE.get(topic, FACHKORREKTUREN)).exists():
-            continue  # Historischer Stand oder Testbestand ohne diese Korrekturrunde.
-        for name, row in fachkorrektur_register(root, topic, required=True).items():
-            path = inside(root, name)
-            fachkorrektur_vorfassung(root, topic, Path(name), row, previous_file(root, path), None)
+        if (root / FACHKORREKTUR_PFADE.get(topic, FACHKORREKTUREN)).exists():
+            paths.update(fachkorrektur_register(root, topic, required=True))
+    for name in sorted(paths):
+        path = inside(root, name)
+        before_fachkorrektur(root, path, previous_file(root, path))
 
 
 def before_fachaufnahme(root, path, current, *, plugin=None):
@@ -676,9 +712,9 @@ def historical_bytes(root, path, expected, *, plugin=None):
     patent_previous = before_patentanmelder(root, path, current, plugin=plugin)
     if patent_previous != current and digest(patent_previous) == expected:
         return patent_previous
-    earlier = before_fachkorrektur(root, path, current, plugin=plugin)
-    if earlier != current and digest(earlier) == expected:
-        return earlier
+    for earlier in fachkorrektur_vorfassungen(root, path, current, plugin=plugin):
+        if digest(earlier) == expected:
+            return earlier
     earlier = before_package_download_link(root, path, current, expected, plugin=plugin)
     if earlier != current:
         return earlier

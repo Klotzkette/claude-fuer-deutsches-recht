@@ -35,7 +35,7 @@ Dieser Arbeitsgang macht **Fristen- und Risikoampel** im Bereich **fachanwalt-ve
 
 ## Verwaltungsrechtliche Fristen (Ampelraster)
 
-- **Rot — 1 Monat ab Bekanntgabe:** Widerspruch (§ 70 Abs. 1 VwGO) bzw. Anfechtungs-/Verpflichtungsklage (§ 74 Abs. 1, 2 VwGO) — sofern der VA mit ordnungsgemäßer Rechtsbehelfsbelehrung versehen ist.
+- **Rot – Monatsfrist.** Widerspruch binnen eines Monats ab Bekanntgabe, Klage binnen eines Monats ab Zustellung des Widerspruchsbescheids oder bei entbehrlichem Vorverfahren ab Bekanntgabe des Verwaltungsakts. Rechtsbehelfsbelehrung und Sonderfristen vor Fristfreigabe prüfen.
 - **Rot — 1 Jahr:** Bei fehlender oder fehlerhafter Rechtsbehelfsbelehrung (§ 58 Abs. 2 VwGO).
 - **Rot — sofortige Antragstellung:** § 80 Abs. 5 VwGO (Wiederherstellung/Anordnung aufschiebende Wirkung) wenn Sofortvollzug nach § 80 Abs. 2 Nr. 4 VwGO angeordnet; bei Drittanfechtung § 80a VwGO.
 - **Rot — vor Vollendung der Maßnahme:** § 123 VwGO einstweilige Anordnung (Sicherungs-/Regelungsanordnung).

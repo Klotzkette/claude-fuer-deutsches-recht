@@ -86,7 +86,7 @@ Starte mit einem Arbeitsprodukt, nicht mit einer Inventarliste: Kurzvermerk, Fri
 ### Frage 6 — Frist?
 
 - **Widerspruch** ein Monat § 70 VwGO; Bekanntgabe-Fiktion § 41 Abs. 2 VwVfG vier Tage seit 01.01.2025 (PostModG)
-- **Klage** ein Monat § 74 VwGO ab Bekanntgabe Widerspruchsbescheid
+- **Klage nach Vorverfahren.** Ein Monat ab Zustellung des Widerspruchsbescheids (§ 74 Abs. 1 Satz 1, Abs. 2 VwGO).
 - **Untätigkeitsklage** § 75 VwGO nach drei Monaten ohne Bescheid
 - **Verfassungsbeschwerde** ein Monat § 93 BVerfGG
 - **Bei fehlender Rechtsbehelfsbelehrung** ein Jahr § 58 Abs. 2 VwGO

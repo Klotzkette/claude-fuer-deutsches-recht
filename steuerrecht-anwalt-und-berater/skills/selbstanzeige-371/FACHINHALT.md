@@ -19,7 +19,7 @@ description: "Für Selbstanzeige nach Paragraf 371 AO: ordnet Norm, Beweislast u
 ## Kaltstart-Rückfragen
 
 1. Welche Steuerart(en) sind betroffen?
-2. Welche Veranlagungszeiträume? Mindestens zehn Kalenderjahre rückwärts prüfen (Festsetzungsverjährung § 169 Abs. 2 S. 2 AO).
+2. Welche Veranlagungszeiträume? Den Berichtigungsumfang je Steuerart nach § 371 Abs. 1 AO prüfen. Die Mindestspanne von zehn Kalenderjahren und die steuerliche Festsetzungsverjährung nach §§ 169 ff. AO sind eigenständige Prüfungen.
 3. Gibt es Hinweise auf eine bereits eingeleitete Steuerfahndung oder Außenprüfung?
 4. Ist eine Sperrwirkung nach § 371 Abs. 2 AO bereits eingetreten?
 5. Liegen vollständige Unterlagen vor? Schätzung nur als letztes Mittel (mit Sicherheitszuschlag).
@@ -28,8 +28,8 @@ description: "Für Selbstanzeige nach Paragraf 371 AO: ordnet Norm, Beweislast u
 
 - **Selbstanzeige bei Steuerhinterziehung:** § 371 AO.
 - **Selbstanzeige bei leichtfertiger Steuerverkürzung:** § 378 Abs. 3 AO.
-- **Absehen von Verfolgung in besonderen Fällen:** § 398a AO. Gestaffelte Zuschlagshöhe (seit 2015): bei Hinterziehungsbetrag > 25 000 EUR ein Zuschlag von **10 %**, > 100 000 EUR **15 %**, > 1 000 000 EUR **20 %** des hinterzogenen Betrags je Tat (zusätzlich zu Steuer und Zinsen).
-- **Verjährung Steuerhinterziehung:** § 376 AO — fünfzehn Jahre seit der Beendigung; bei besonders schwerem Fall § 370 Abs. 3 AO ebenfalls fünfzehn Jahre.
+- **Absehen von Verfolgung in besonderen Fällen.** Für § 398a AO die Sperrgründe nach § 371 Abs. 2 Satz 1 Nr. 3 und 4, die fristgerechte Zahlung und die gesetzliche 10-, 15- oder 20-Prozent-Stufe je Tat prüfen.
+- **Strafrechtliche Verfolgungsverjährung.** Beim Grundtatbestand des § 370 Abs. 1 AO beträgt die Frist regelmäßig fünf Jahre (§ 78 Abs. 3 Nr. 4, Abs. 4 StGB). Sie beträgt 15 Jahre für die in § 370 Abs. 3 Satz 2 Nr. 1 bis 6 AO bezeichneten Fälle ([§ 376 Abs. 1 AO](https://ao.bundesfinanzministerium.de/ao/2025/Abgabenordnung/Achter-Teil/Erster-Abschnitt/Paragraf-376/inhalt.html)). Tatbeendigung (§ 78a StGB), Unterbrechung, Ruhen und Übergangsrecht gesondert prüfen.
 
 ## Abgrenzung § 153 AO — KEIN eigenständiger Strafbefreiungsgrund
 
@@ -55,7 +55,7 @@ BMF-Schreiben vom 23.05.2016 (AEAO zu § 153 AO) und Aktualisierungen — Abgren
 ### 1. Vollständigkeit
 
 - **Alle unrichtigen oder unvollständigen Angaben** in vollem Umfang berichtigen.
-- **Alle Steuerarten** der unverjährten Steuerstraftaten — mindestens **die letzten zehn Kalenderjahre** (§ 371 Abs. 1 Satz 2 AO).
+- Je Steuerart alle unverjährten Steuerstraftaten vollständig erfassen, mindestens die dieser Steuerart zuzuordnenden Taten der letzten zehn Kalenderjahre. Sonderregeln für Umsatzsteuervoranmeldungen und Lohnsteueranmeldungen nach Absatz 2a gesondert prüfen. [§ 371 Abs. 1 und 2a AO](https://ao.bundesfinanzministerium.de/ao/2025/Abgabenordnung/Achter-Teil/Erster-Abschnitt/Paragraf-371/inhalt.html).
 - **Alle Veranlagungszeiträume** innerhalb dieses Zeitraums.
 - Eine Teil-Selbstanzeige ist unwirksam (Vollständigkeitsgebot).
 
@@ -68,7 +68,7 @@ Die Selbstanzeige ist **gesperrt**, wenn:
 - ein Amtsträger der Finanzbehörde zur steuerlichen Prüfung erschienen ist (Nr. 1 lit. c),
 - ein Amtsträger zur Ermittlung einer Steuerstraftat erschienen ist (Nr. 1 lit. d),
 - die Tat ganz oder zum Teil bereits entdeckt war und der Steuerpflichtige dies wusste oder damit rechnen musste (Nr. 2),
-- der Hinterziehungsbetrag je Tat EUR 25 000 übersteigt — hier aber nur Sperrung der Strafbefreiung, nicht Sperrung der Möglichkeit; § 398a AO sieht das Absehen von Verfolgung gegen Zuschlag vor (Nr. 3 Nr. 4 iVm § 398a AO).
+- Die verkürzte Steuer oder der ungerechtfertigte Steuervorteil übersteigt 25.000 Euro je Tat (§ 371 Abs. 2 Satz 1 Nr. 3 AO) oder es liegt ein Fall des § 370 Abs. 3 Satz 2 Nr. 2 bis 6 AO vor (§ 371 Abs. 2 Satz 1 Nr. 4 AO). § 398a AO gesondert prüfen, soweit die Straffreiheit allein an Nummer 3 oder Nummer 4 scheitert.
 
 ### 3. Rechtzeitige Nachzahlung (§ 371 Abs. 3 AO)
 
@@ -78,9 +78,9 @@ Die Selbstanzeige ist **gesperrt**, wenn:
 
 ```
 1. Vollständigkeitsanalyse
- - Alle Steuerarten und Zeiträume identifizieren.
- - Mindestens 10 Kalenderjahre rückwärts; bei Geldbeträgen
- prüfen ob § 376 AO greift (15 Jahre).
+ - Betroffene Steuerarten und Zeiträume identifizieren, Berichtigungsumfang je Steuerart bestimmen.
+ - Die Mindestspanne nach § 371 Abs. 1 AO und darüber hinausgehende unverjährte Taten erfassen.
+ - Prüfen, ob ein in § 376 Abs. 1 AO genanntes Regelbeispiel vorliegt.
 2. Sperrwirkungen § 371 Abs. 2 AO
  - Liegt eine Sperrwirkung vor? Wenn ja, in welchem Umfang?
 3. Berichtigungsumfang ermitteln

@@ -71,7 +71,7 @@ def mail(r, second):
     m["Subject"] = ("Rückruf · " if second else "") + r["titel"]
     m["Message-ID"] = f"<post-{int(second)}@{r['id']}.example>"
     if second:
-        m["In-Reply-To"] = f"<anfrage@juristenhaus.example>"
+        m["In-Reply-To"] = f"<post-0@{r['id']}.example>"
         body = f"Guten Morgen,\n\nzu Ihrer telefonischen Bitte von gestern habe ich noch einmal nachgesehen. {r['nachtrag']}\n\nViele Grüße\n{r['absender']}"
     else:
         body = f"Guten Tag,\n\n{r['auftrag']}\n\nDen Vermerk und den Tabellenauszug habe ich separat im Mandatsordner abgelegt. Sie erreichen mich heute ab 14 Uhr.\n\nBeste Grüße\n{r['name']}\n{r['rolle']}"

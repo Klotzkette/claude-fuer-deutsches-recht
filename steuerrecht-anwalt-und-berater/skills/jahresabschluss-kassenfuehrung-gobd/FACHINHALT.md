@@ -89,7 +89,7 @@ Bei Mandanten mit Bargeschaeft (Gastronomie, Einzelhandel) ist die Kassenfuehrun
 
 - Verfahrensdokumentation des Kassensystems (Pflicht).
 - Bedienungsanleitung TSE.
-- Beleg-Archivierung GoBD-konform 10 Jahre.
+- Unterlagen getrennt einordnen. Handelsbücher und Jahresabschlüsse grundsätzlich zehn Jahre, Buchungsbelege regelmäßig acht Jahre, Handels- und Geschäftsbriefe regelmäßig sechs Jahre aufbewahren (§ 257 Abs. 4 HGB, § 147 Abs. 3 AO). Fristbeginn, Übergangsregeln, Sonderregime und noch offene steuerliche Festsetzungsfristen prüfen. [Verkündung, Art. 1 bis 5 BEG IV](https://www.recht.bund.de/bgbl/1/2024/323/VO.html).
 
 ## Strategie und Praxis-Tipps
 

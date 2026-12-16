@@ -27,7 +27,7 @@ Bereitet Kanzleirechnungen Vorschussrechnungen RVG-Abrechnungen und Stundenhonor
 - § 10 RVG — Pflichtangaben auf der Honorarrechnung; Faelligkeit bei ordnungsgemaesser Berechnung
 - § 3a RVG — Honorarvereinbarung: Schriftform und Mindestbetrag
 - Anlage 2 RVG — Gebührentabelle: Grundlage der RVG-Abrechnung
-- § 14b UStG — Aufbewahrungspflicht für Ausgangsrechnungen (10 Jahre)
+- § 14b Abs. 1 UStG. Ein- und ausgehende Rechnungen grundsätzlich acht Jahre aufbewahren. Strukturierte Teile einer E-Rechnung unverändert im ursprünglichen Format erhalten. Fristbeginn, Übergangsregeln und Sonderfälle prüfen. [BMF-FAQ, Frage 13](https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html).
 
 ## Datenquellen
 

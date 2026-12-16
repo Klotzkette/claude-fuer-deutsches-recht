@@ -8,39 +8,41 @@ description: "Für Nachprüfungsantrag VK: erstellt Entwurf mit Antrag, Beweis u
 ## Kaltstart-Rückfragen
 
 1. Welcher Auftraggeber hat die Vergabe ausgeschrieben und um welches Vergabeverfahren handelt es sich (offen, nicht offen, Verhandlung, wettbewerblicher Dialog)?
-2. Wird der EU-Schwellenwert nach § 106 GWB erreicht (Liefer-/Dienstleistung Bund EUR 143000; Kommunen/sonst EUR 221000; Bau EUR 5538000 ab 2024)?
+2. Erreicht oder überschreitet der geschätzte Nettoauftragswert die einschlägige Schwelle nach § 106 GWB? Auftraggebertyp, Auftragsart und Verfahrensbeginn belegen. Für 2026/2027 nennt die [Schwellenwertübersicht der Europäischen Kommission für 2026/2027](https://single-market-economy.ec.europa.eu/single-market/public-procurement/legal-rules-and-implementation/thresholds_en) 140.000 Euro für reguläre Liefer- und Dienstleistungsaufträge des Bundeskanzleramts und der Bundesministerien sowie 216.000 Euro für die übrigen klassischen Auftraggeber (§ 106 Abs. 2 Nr. 1 GWB). Bei Bauaufträgen beträgt die Schwelle 5.404.000 Euro, bei Liefer- und Dienstleistungen im Sektorenbereich regelmäßig 432.000 Euro. Soziale und andere besondere Dienstleistungen sowie Verteidigungsaufträge gesondert einordnen.
 3. Wann hat der Mandant von dem Vergabeverstoß Kenntnis erlangt, und wurde innerhalb von 10 Kalendertagen gerügt (§ 160 Abs. 3 Satz 1 Nr. 1 GWB)?
-4. Wurde die Information nach § 134 GWB über die beabsichtigte Zuschlagserteilung empfangen? Wann? Die 10-Tage-Stillhaltefrist läuft ab Absendung des AG, nicht ab Empfang.
+4. Wurde die Information nach § 134 GWB über die beabsichtigte Zuschlagserteilung empfangen? Wann? Die Wartefrist nach § 134 Abs. 2 GWB beträgt bei elektronischer oder Fax-Übermittlung zehn, sonst 15 Kalendertage. Sie beginnt am Tag nach der Absendung. Ausnahmen nach Abs. 3 anhand der einschlägigen Fassung prüfen.
 5. Welcher konkrete Verstoß wird beanstandet (Eignung, Wertung, Auswahlentscheidung, Vergabeunterlagen, ungewöhnlich niedriges Angebot)?
-6. Hat der Auftraggeber auf die Rüge reagiert oder nicht? Datum der Reaktion — 15-Tage-Frist § 160 Abs. 3 Nr. 4 GWB läuft ab Rügenablehnungsschreiben.
+6. Hat der Auftraggeber auf die Rüge reagiert oder nicht? Datum der Reaktion — 15-Kalendertage-Frist nach § 160 Abs. 3 Satz 1 Nr. 4 GWB ab Eingang der Mitteilung, der Rüge nicht abhelfen zu wollen.
 7. Ist der Mandant noch im Verfahren oder bereits ausgeschlossen? Drohender Schaden substantiierbar?
 8. Soll Akteneinsicht nach § 165 GWB beantragt werden, um den Vorwurf zu substanziieren?
 - **Was will der Mandant wirklich erreichen?** (Nicht: was steht im Standardweg, sondern: welches Ergebnis ist fuer den Mandanten persoenlich/wirtschaftlich das beste? Manchmal ist der schnellere Vergleich besser als der formal "richtige" Weg.)
 
 ## Rechtsgrundlagen
 
+Bestimme zuerst nach § 187 Abs. 2 GWB die zeitlich anwendbare Fassung. Vor dem 1. Juli 2026 begonnene Vergaben samt anschließender Nachprüfung und am Stichtag anhängige Nachprüfungen folgen dem bei Einleitung geltenden Recht. Für die vom Neurecht erfassten Fälle gilt das [Vergabebeschleunigungsgesetz, BGBl. 2026 I Nr. 137, Art. 1 Nrn. 24 und 30–38](https://www.recht.bund.de/bgbl/1/2026/137/regelungstext.pdf?__blob=publicationFile).
+
 ### Normtexte (Kernauszug)
 
 - **§ 97 Abs. 1 GWB** — Öffentliche Auftraggeber beschaffen Waren, Bau- und Dienstleistungen nach Maßgabe der folgenden Vorschriften im Wettbewerb und im Wege transparenter Vergabeverfahren.
-- **§ 106 GWB** — Schwellenwerte; VO-Ermächtigung; aktuelle Werte durch VO (EU) 2023/1441.
+- **§ 106 GWB** — Relevanter Nettoauftragswert erreicht oder überschreitet die dynamisch in Bezug genommene Schwelle. Auftraggeber, Auftragsart und Stichtag prüfen. [Schwellenwertübersicht der Europäischen Kommission für 2026/2027](https://single-market-economy.ec.europa.eu/single-market/public-procurement/legal-rules-and-implementation/thresholds_en).
 - **§ 99 GWB** — Auftraggeber-Begriff; juristische Personen des öffentlichen Rechts; Einrichtungen öffentlichen Rechts; Verbände; Sektorenauftraggeber gesondert in § 100 GWB.
 - **§ 160 Abs. 2 GWB** — Antragsbefugnis: Antragsteller muss Interesse am Auftrag, Verletzung vergaberechtlicher Vorschriften und dadurch entstandenen oder drohenden Schaden geltend machen.
-- **§ 160 Abs. 3 GWB** — Rügeobliegenheit: Erkannte Fehler in Bekanntmachung oder Vergabeunterlagen bis Ablauf der Frist zur Bewerbung oder Angebotsabgabe rügen (Nr. 2, 3); sonstige erkannte Fehler 10 Kalendertage nach Kenntnis (Nr. 1); nach Rügen-Ablehnung 15 Kalendertage (Nr. 4). Unzulässigkeit des Antrags bei Verletzung.
+- **§ 160 Abs. 3 GWB** — Nach erkanntem Verstoß innerhalb von zehn Kalendertagen rügen. Bei erkennbaren Verstößen in der Bekanntmachung oder in den Vergabeunterlagen die Bewerbungs- oder Angebotsfrist beachten. Für die 15-Kalendertage-Frist zählt der Eingang der Nichtabhilfemitteilung. Bei der Beantragung der Feststellung einer Unwirksamkeit nach § 135 Abs. 1 Nr. 2 GWB gilt die Ausnahme des § 160 Abs. 3 Satz 2 GWB. Im Neurecht zusätzlich Nr. 5 (offensichtlicher Rechtsmissbrauch) im Blick behalten.
 - **§ 163 GWB** — Prüfung von Amts wegen; VK prüft auch Sachverhalte außerhalb des Antrags, die zum Vergabeverstoß beitragen.
 - **§ 165 GWB** — Akteneinsicht: Beteiligten ist Akteneinsicht zu gewähren, soweit keine Betriebs- und Geschäftsgeheimnisse entgegenstehen; VK entscheidet nach Anhörung.
-- **§ 167 GWB** — Entscheidungsfrist: VK entscheidet grundsätzlich innerhalb von 5 Wochen ab Eingang vollständiger Vergabeakte; Verlängerung möglich.
-- **§ 169 GWB** — Zuschlagsverbot: Zuschlag ab Eingang des Antrags bei AG bis VK-Entscheidung verboten; VK kann auf begründeten Antrag bei überragendem öffentlichen Interesse Zuschlag gestatten.
-- **§ 171 GWB** — Sofortige Beschwerde beim OLG-Vergabesenat; Frist 2 Wochen ab Zustellung VK-Beschluss; aufschiebende Wirkung bis OLG-Entscheidung.
-- **§ 181 GWB** — Schadensersatz bei schuldhafter Verletzung vergaberechtlicher Vorschriften; Ersatz des Vertrauensschadens (Angebotskosten); Erfüllungsinteresse nur bei nachgewiesener Auftragschance.
+- **§ 167 Abs. 1 GWB** — Die VK entscheidet innerhalb von fünf Wochen ab Antragseingang. Im Neurecht soll eine wegen besonderer tatsächlicher oder rechtlicher Schwierigkeiten ausnahmsweise begründete Verlängerung höchstens zwei Wochen dauern.
+- **§ 169 Abs. 1 GWB** — Das Zuschlagsverbot setzt die Mitteilung der Vergabekammer an den Auftraggeber über den Nachprüfungsantrag voraus. Bei Obsiegen des Auftraggebers endet es im Neurecht schon mit Bekanntgabe der Kammerentscheidung. § 169 Abs. 2 GWB regelt die gesondert zu prüfende Vorabgestattung der VK.
+- **§§ 171–173 GWB** — Sofortige Beschwerde beim zuständigen OLG, zugleich begründet innerhalb der Zweiwochen-Notfrist. Beginn bei Zustellung oder gemäß § 171 Abs. 2 und § 172 Abs. 1 GWB im Fall der Untätigkeit. Bei Ablehnung des Nachprüfungsantrags hat die Beschwerde im Neurecht keine aufschiebende Wirkung. Bei vom § 173 Abs. 2 GWB erfasster Untersagung bleibt der Zuschlag bis zur Aufhebung nach § 176 oder § 178 GWB untersagt.
+- **§ 181 GWB** — Bei Verstoß gegen eine unternehmensschützende Vorschrift und beeinträchtigter echter Zuschlagschance Ersatz der Kosten der Angebotsvorbereitung oder Teilnahme prüfen. Weitergehende Ersatzansprüche gesondert begründen.
 - **§ 182 GWB** — Kosten des VK-Verfahrens; Gebühr 2500–50000 EUR; Unterliegender trägt Kosten.
 
 ### Leitentscheidungen (Stand 05/2026, verifiziert openjur / OLG-Datenbanken)
 
 | Gericht | Aktenzeichen | Datum | Kernaussage | Quelle |
 |---|---|---|---|---|
-| EuGH | C-292/15 (Hoersch Auto) | 27.10.2016 | Vergabe oeffentlicher Liefer-/Dienstleistungen unterhalb der Schwellenwerte: Transparenz- und Diskriminierungsverbot bei „grenzueberschreitendem Interesse" | curia.europa.eu (Akte C-292/15) |
+| EuGH | C-318/15 (Tecnoedi Costruzioni) | 06.10.2016 | Bei eindeutigem grenzüberschreitendem Interesse gelten auch unterhalb der Schwelle die Grundregeln des AEUV. Bestimme das Interesse anhand der tatsächlichen Auftragsumstände, etwa Volumen, Leistungsort und Technik. | [Amtlicher Volltext, Rn. 19–21](https://publications.europa.eu/resource/cellar/1d12b27e-8ba8-11e6-b955-01aa75ed71a1.0004.03/DOC_2) |
 | EuGH | C-267/18 (Delta) | 03.10.2019 | Bei erheblicher oder fortdauernder mangelhafter Erfüllung eines früheren Auftrags die Zuverlässigkeit eigenständig und verhältnismäßig prüfen und Gelegenheit zur Darlegung von Abhilfemaßnahmen geben (Rn. 25–38) | [amtlicher Volltext](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62018CJ0267) |
-| EuGH | C-66/22 (Infraestruturas) | 21.12.2023 | Ausschluss wegen Wettbewerbsverstossen § 124 GWB / Art. 57 RL 2014/24: ein einzelner Verstoss reicht; Beurteilung obliegt AG | curia.europa.eu |
+| EuGH | C-66/22 (Infraestruturas de Portugal und Futrifer) | 21.12.2023 | Der öffentliche Auftraggeber bewertet, ob hinreichend plausible Anhaltspunkte für wettbewerbsverzerrende Absprachen vorliegen. Eine Vorentscheidung der Wettbewerbsbehörde ist keine Voraussetzung. Die Entscheidung ist nachvollziehbar zu begründen. | [Amtlicher Volltext, Rn. 67–84, 85–91 und Tenor](https://publications.europa.eu/resource/cellar/bde2cb02-9fe8-11ee-b164-01aa75ed71a1.0009.05/DOC_1) |
 | OLG Duesseldorf, Vergabesenat | Verg laufende Senatsentscheidungen — vor Ausgabe verifizieren | 2023–2025 | Ruegeprueclusion § 160 Abs. 3 GWB; konkrete Anforderungen an Rueginhalt | olg-duesseldorf.nrw.de |
 | OLG Karlsruhe | 15 Verg (laufende Senatsrspr.) | 2023–2025 | Antragsbefugnis und drohender Schaden bei ausgeschlossenem Bieter | landesrecht-bw.de / openjur.de |
 
@@ -50,7 +52,7 @@ Konkrete Aktenzeichen aktueller OLG-Vergabesenat-Entscheidungen vor Ausgabe per 
 
 | Nr. | Prüfschritt | Rechtsgrundlage | Folge bei Verneinung |
 |---|---|---|---|
-| 1 | EU-Schwellenwert überschritten? | § 106 GWB; VO (EU) 2023/1441 | GWB nicht anwendbar; Rechtsschutz nur haushaltsrechtlich |
+| 1 | Einschlägiger EU-Schwellenwert erreicht oder überschritten? | § 106 GWB, Schwelle am Verfahrensstichtag | Bei Unterschreitung die außerhalb der GWB-Nachprüfung einschlägigen Rechtswege und etwaiges Landesrecht prüfen |
 | 2 | Öffentlicher Auftraggeber § 99 GWB oder § 100 GWB? | §§ 99, 100 GWB | SektVO bei Sektorenauftraggebern; anderer Rechtsweg |
 | 3 | Antragsteller hat Interesse am Auftrag? | § 160 Abs. 2 GWB | Kein Angebot abgegeben → i.d.R. kein Interesse |
 | 4 | Vergabeverstoß konkret benennt und geltend gemacht? | § 160 Abs. 2 GWB | Unsubstanziierter Antrag unzulässig |
@@ -60,10 +62,10 @@ Konkrete Aktenzeichen aktueller OLG-Vergabesenat-Entscheidungen vor Ausgabe per 
 | 8 | Zuschlag noch nicht erteilt (§ 134 GWB-Frist läuft noch)? | §§ 134, 169 GWB | Zuschlag erteilt → nur § 135 GWB oder § 181 GWB |
 | 9 | Materieller Vergabeverstoß substanziiert? | §§ 97, 122 ff., 127 GWB | Begründetheit fehlt |
 | 10 | Akteneinsicht erforderlich? | § 165 GWB | Sofort beantragen; VK muss AG zur Vorlage zwingen |
-| 11 | VK territorial zuständig? | § 159 Abs. 3 GWB | Zuständigkeit nach Sitz des AG |
-| 12 | Beiladung Zuschlagskandidat beantragt? | § 162 Abs. 2 GWB | Beigeladener kann Interessen vortragen |
+| 11 | VK zuständig? | § 159 GWB | Zurechnung zu Bund oder Land und örtliche Zuständigkeit gesondert belegen |
+| 12 | Beiladung Zuschlagskandidat geprüft? | § 162 GWB | Beigeladener kann Interessen vortragen |
 | 13 | Hinzuziehung Anwalt für notwendig beantragt? | § 182 Abs. 4 GWB | Kostenerstattung nur bei Notwendigkeit |
-| 14 | OLG-Beschwerde vorbereitet (Parallelprüfung)? | § 171 GWB | Frist 2 Wochen; keine Wiedereinsetzung |
+| 14 | OLG-Beschwerde vorbereitet (Parallelprüfung)? | § 171 GWB | Zweiwochen-Notfrist und etwaige Wiedereinsetzungsvoraussetzungen getrennt prüfen |
 | 15 | Schadensersatz § 181 GWB parallel vorbereiten? | § 181 GWB | Unabhängig vom VK-Verfahren |
 
 ## Strategische Optionen (vor dem Template entscheiden)
@@ -73,7 +75,7 @@ Bevor das Template eins-zu-eins gefuellt wird, ist zu pruefen welche Variante zu
 | Konstellation | Empfohlener Weg |
 |---|---|
 | Standard — Nachpruefungsantrag Vergabekammer stellen | NPA; Template unten |
-| Variante A — Sofortiger Zuschlag befuerchtet | Stillhalteantrag § 169 GWB gleichzeitig |
+| Variante A — Sofortiger Zuschlag befuerchtet | VK-Antrag rechtzeitig einreichen und die Mitteilung an den Auftraggeber nach § 169 Abs. 1 GWB umgehend klären |
 | Variante B — Ruege nicht moeglich (Frist verstrichen) | Praeklusion pruefen; OLG-Beschwerdeweg |
 | Variante C — Unterhalb-Schwellenwert-Verfahren | Primaerrechtsschutz; Vergabekammer nicht zustaendig |
 
@@ -181,21 +183,22 @@ vom [Datum], Az. [...]
 
 [Antragsteller / Antragsgegner]
 
-I. Antrag
+1. Antrag
 
 Der Beschluss der Vergabekammer wird aufgehoben und die
 Sache zur erneuten Entscheidung an die Vergabekammer
 zurückverwiesen, hilfsweise [Sachentscheidung].
 
-II. Begründung
+2. Begründung
 
 Die Vergabekammer hat verkannt, dass [...]
 [Rechtsfehler konkret benennen]
 
-III. Aufschiebende Wirkung
+3. Zuschlagsstatus
 
-Die sofortige Beschwerde hat gemäß § 173 Abs. 1 GWB
-aufschiebende Wirkung bis zur Entscheidung des OLG.
+[Verfahrensbeginn, anwendbare GWB-Fassung, Ausgang und Bekanntgabe
+der VK-Entscheidung sowie verbleibende Schutzmöglichkeiten konkret
+dokumentieren. Bei Ablehnung im Neurecht entfällt der Suspensiveffekt.]
 
 [Rechtsanwälte]
 ```
@@ -224,10 +227,10 @@ aufschiebende Wirkung bis zur Entscheidung des OLG.
 | Rüge erkennbarer Fehler in Vergabeunterlagen | bis Angebotsabgabe | Ablauf Angebotsfrist |
 | Rüge sonstiger erkannter Fehler | 10 Kalendertage | Kenntnis des Fehlers |
 | Nachprüfungsantrag nach Rügen-Ablehnung | 15 Kalendertage | Eingang Ablehnungsschreiben |
-| Stillhaltefrist § 134 GWB | 10 Tage (e-Vergabe) / 15 Tage (Fax/Brief) | Absendung durch AG |
-| Nichtigkeitsantrag De-facto-Vergabe | 30 Tage / 6 Monate | Kenntnis / Vertragsschluss |
-| VK-Entscheidungsfrist | 5 Wochen | Eingang vollständige Akte |
-| Sofortige Beschwerde OLG | 2 Wochen | Zustellung VK-Beschluss |
+| Stillhaltefrist § 134 GWB | 10 Kalendertage bei Elektronik oder Fax, sonst 15 | Tag nach der Absendung durch den AG |
+| Nichtigkeitsantrag De-facto-Vergabe | 30 Kalendertage nach gesetzlich genügender Information oder Bekanntmachung, spätestens sechs Monate ab Vertragsschluss | § 135 Abs. 2 GWB |
+| VK-Entscheidungsfrist | 5 Wochen | Eingang des Antrags |
+| Sofortige Beschwerde OLG | 2 Wochen | Zustellung, bei § 171 Abs. 2 GWB Ablauf der maßgeblichen Entscheidungsfrist |
 | Schadensersatz § 181 GWB | 3 Jahre | § 199 Abs. 1 BGB |
 
 ## Typische Gegenargumente und Reaktion
@@ -272,7 +275,7 @@ aufschiebende Wirkung bis zur Entscheidung des OLG.
 - KonzVgV — Konzessionsvergabeverordnung
 - VO (EU) 2014/24 (Vergabe oeffentlicher Auftraege)
 - VO (EU) 2022/1031 (International Procurement Instrument — IPI) — seit 29.08.2022 anwendbar; eu-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R1031
-- VO (EU) 2023/1441 — Aktualisierung Schwellenwerte
+- [Schwellenwertübersicht der Europäischen Kommission für 2026/2027](https://single-market-economy.ec.europa.eu/single-market/public-procurement/legal-rules-and-implementation/thresholds_en). Für andere Zeiträume einschlägige historische Quelle prüfen.
 - EuGH-Datenbank: curia.europa.eu (Volltext mit Aktenzeichen)
 - OLG-Vergabesenate: oeffentliche Entscheidungsdatenbanken der Landesjustiz (olg-duesseldorf.nrw.de, openjur.de, landesrecht-bw.de etc.)
 - BKartA — Vergabekammer des Bundes: bundeskartellamt.de/Vergabe
@@ -284,7 +287,7 @@ aufschiebende Wirkung bis zur Entscheidung des OLG.
 1. Ruege § 160 Abs. 3 GWB fristgerecht erhoben und Ablehnungsbescheid erhalten?
 2. 15-Tage-Antragsfrist noch offen (§ 160 Abs. 3 Nr. 4 GWB)?
 3. Antragsbefugnis: Bieter hat am Verfahren teilgenommen oder haette teilnehmen koennen?
-4. Wird Vorabentscheidung § 169 GWB beantragt (Zuschlagssperre)?
+4. Hat die Kammer den Auftraggeber bereits nach § 169 Abs. 1 GWB informiert? Gibt es einen gesonderten Antrag auf Vorabgestattung des Zuschlags?
 5. Zustaendige Vergabekammer (Bund: BKartA; Laender: Landesvergabekammer)?
 
 ### Output-Template Nachpruefungsantrag

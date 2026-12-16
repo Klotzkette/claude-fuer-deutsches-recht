@@ -16,17 +16,17 @@ description: "Für Simulationstraining OWi-Mandate: ordnet Norm, Beweislast und 
 ## Uebungsszenario 1: Geschwindigkeitsverstos
 
 **Sachverhalt (simuliert):**
-Max Mustermann, wohnhaft in Musterstadt, erhielt am 15.03.2024 einen Bussgeldbescheid über 120 EUR und 1 Punkt. Er soll am 01.02.2024 auf der B27 in Musterstadt mit 64 km/h bei erlaubten 50 km/h gefahren sein. Messgeraet: ESO ES 3.0. Zustellung: 15.03.2024 per Einwurf-Einschreiben.
+Max Mustermann, wohnhaft in Musterstadt, erhielt am 15.03.2024 einen Bussgeldbescheid über 120 EUR und 1 Punkt. Er soll am 01.02.2024 auf der B27 in Musterstadt mit 64 km/h bei erlaubten 50 km/h gefahren sein. Messgeraet: ESO ES 3.0. Die Postzustellungsurkunde belegt für die Übung eine wirksame Ersatzzustellung durch Einlegung am 15.03.2024. Im Übungsort sind Karfreitag und Ostermontag gesetzliche Feiertage.
 
 **Aufgaben:**
-1. Einspruchsfrist berechnen: Zustellung 15.03.2024 + 14 Tage = 29.03.2024
-2. Toleranzabzug prüfen: Gemessen 64 km/h; Abzug 3 km/h → vorwerfbar 61 km/h; Ueberschreitung 11 km/h → 120 EUR und 1 Punkt korrekt nach BKatV?
+1. Einspruchsfrist aus der Zustellungsurkunde berechnen. Feiertage und Wochenenden am Ort der Einlegung berücksichtigen.
+2. Toleranzabzug prüfen. Wenn vom Messwert 64 km/h drei km/h abzuziehen sind, bleiben vorwerfbare 61 km/h. Ermitteln Sie die zum Tatzeitpunkt geltende Tabellenspalte und die Vorwerfbarkeit. Klären Sie außerdem, ob der Messort innerorts oder außerorts liegt und um welche Fahrzeugart es sich handelt.
 3. Messakte-Inhalt anfordern: Eichschein, Protokoll, Schulung, Rohmessdaten
 4. Einspruchsschreiben formulieren
 
 **Erwartungshorizont:**
-- Fristende 29.03.2024 (§ 67 Abs. 1 OWiG + § 33 OWiG, § 180 ZPO)
-- Vorwerfbare Geschwindigkeit 61 km/h = 11 km/h Ueberschreitung → BKatV Nr. 11.3.3 = 80 EUR, 1 Punkt — Bescheid koennte zu hoch sein!
+- Rechnerischer Ablauf am Karfreitag, 29.03.2024. Der nächste Werktag ist Dienstag, 02.04.2024 (§ 67 Abs. 1, § 46 Abs. 1 OWiG und § 43 Abs. 2 StPO).
+- Bei vorwerfbaren 61 km/h ergibt sich eine Überschreitung um 11 km/h. Die Akte muss die für den Tabellenwert maßgebliche Ortslage, Fahrzeugkategorie und einschlägige Fassung der BKatV belegen. 120 Euro und ein Punkt aus dem Bescheid sind gesondert zu prüfen.
 - Messakte-Anforderung: Standardformulierung
 - Einspruch: unbeschraenkt, Akteneinsicht gleichzeitig
 

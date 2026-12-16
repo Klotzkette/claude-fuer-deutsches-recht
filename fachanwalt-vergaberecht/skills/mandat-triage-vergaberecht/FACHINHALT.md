@@ -54,7 +54,7 @@ Starte mit einem Arbeitsprodukt, nicht mit einer Inventarliste: Kurzvermerk, Fri
 
 ### Frage 3 — Schwelle?
 
-- Oberhalb EU-Schwelle (Schwellenwerte aktuell prüfen — Liefer-/Dienstleistungs-Bund EUR 143000 Kommunen EUR 221000 Bau EUR 5538000)
+- Erreicht oder überschreitet der geschätzte Nettoauftragswert die einschlägige Schwelle nach § 106 GWB? Auftraggebertyp, Auftragsart und Verfahrensbeginn belegen. Für 2026/2027 nennt die [Schwellenwertübersicht der Europäischen Kommission für 2026/2027](https://single-market-economy.ec.europa.eu/single-market/public-procurement/legal-rules-and-implementation/thresholds_en) 140.000 Euro für reguläre Liefer- und Dienstleistungsaufträge des Bundeskanzleramts und der Bundesministerien sowie 216.000 Euro für die übrigen klassischen Auftraggeber (§ 106 Abs. 2 Nr. 1 GWB). Bei Bauaufträgen beträgt die Schwelle 5.404.000 Euro, bei Liefer- und Dienstleistungen im Sektorenbereich regelmäßig 432.000 Euro. Soziale und andere besondere Dienstleistungen sowie Verteidigungsaufträge gesondert einordnen.
 - Unterhalb EU-Schwelle (Landes-/Kommunalvergabeverfahren UVgO)
 
 ### Frage 4 — Verfahrensstand?

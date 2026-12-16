@@ -12,12 +12,12 @@ Dieser Skill erklaert **Berufung Beschwerde** so, dass auch Menschen ohne jurist
 ## Norm- und Praxisanker
 
 - Berufung: § 143 SGG – gegen Urteile des SG zum LSG; Frist 1 Monat ab Zustellung (§ 151 SGG).
-- Berufungssumme: § 144 SGG – grundsaetzlich Berufung zulaessig, aber bei Geldleistung unter 750 EUR oder bei Erstattungsstreit unter 10.000 EUR Zulassung erforderlich. Bei wiederkehrenden Leistungen ueber mehr als 1 Jahr ohne Wertgrenze.
+- Beschwerdewert nach § 144 Abs. 1 SGG. Betrifft die Klage Geld-, Dienst- oder Sachleistungen oder einen darauf gerichteten Verwaltungsakt, braucht die Berufung bis einschließlich 750 Euro die Zulassung. Bei Erstattungsstreitigkeiten zwischen juristischen Personen des öffentlichen Rechts oder Behörden gilt bis einschließlich 10.000 Euro. Betrifft die Berufung wiederkehrende oder laufende Leistungen für mehr als ein Jahr, entfällt dieses Zulassungserfordernis. [§ 144 SGG](https://www.gesetze-im-internet.de/sgg/__144.html)
 - Zulassung Berufung: § 144 Abs. 2 SGG – grundsaetzliche Bedeutung, Divergenz, Verfahrensmangel.
-- Nichtzulassungsbeschwerde zum LSG: § 145 SGG – Frist 1 Monat.
+- Nichtzulassungsbeschwerde nach § 145 SGG beim Landessozialgericht innerhalb eines Monats nach Zustellung des vollständigen Urteils einlegen. Das angefochtene Urteil bezeichnen und die Tatsachen für einen Zulassungsgrund nach § 144 Abs. 2 SGG nachvollziehbar darstellen. [§ 145 SGG](https://www.gesetze-im-internet.de/sgg/__145.html)
 - Beschwerde gegen Beschluesse: § 172 SGG – Frist regelmaessig 1 Monat; nicht statthaft gegen prozessleitende Verfuegungen § 172 Abs. 2 SGG.
 - Postulationsfaehigkeit LSG: § 73 SGG – auch vor LSG kein Anwaltszwang fuer Versicherte, aber Sozialverband oder Anwalt mit PKH empfehlenswert.
-- Praxis-Tipp: Berufung in der Frist einlegen ("Hiermit lege ich Berufung gegen das Urteil vom XX.XX.XXXX, Az. XXX, ein"). Begruendung kann nachgereicht werden. Bei Wertgrenzen-Problem (unter 750 EUR) Nichtzulassungs­beschwerde gleichzeitig nutzen.
+- Prüfen Sie zuerst Urteil, Zustellung, Beschwerdewert, Leistungszeitraum und eine ausdrückliche Zulassung. Wählen Sie anhand dieses Ergebnisses Berufung oder Nichtzulassungsbeschwerde und sichern Sie die jeweilige Frist.
 
 ## Erst sortieren
 

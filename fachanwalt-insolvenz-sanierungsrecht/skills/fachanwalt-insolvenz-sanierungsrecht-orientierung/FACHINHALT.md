@@ -43,7 +43,7 @@ description: "Für Fachanwalt für Insolvenz- und Sanierungsrecht — Orientieru
 ## Fristen (Auswahl)
 
 - **Antragspflicht** § 15a Abs. 1 S. 1 InsO — bei Zahlungsunfähigkeit ohne schuldhaftes Zögern, spätestens drei Wochen; bei Überschuldung sechs Wochen.
-- **Insolvenzanfechtung** §§ 129 ff. InsO — Anfechtungsfristen drei bis zehn Jahre rückwärts ab Antragstellung.
+- **Insolvenzanfechtung nach §§ 129 ff. InsO.** Das Zeitfenster je Tatbestand vom maßgeblichen Eröffnungsantrag aus bestimmen (§§ 139, 140 InsO). Bei kongruenter Deckung sind nach § 130 Abs. 1 InsO die letzten drei Monate vor dem Antrag und Rechtshandlungen nach dem Antrag unter jeweils eigenen Voraussetzungen zu prüfen. Bei § 133 InsO unterscheiden sich der Grundtatbestand mit zehn Jahren und Sicherungen oder Befriedigungen mit vier Jahren. Die Verjährung des Rückgewähranspruchs gesondert nach § 146 InsO prüfen.
 - **Forderungsanmeldung** §§ 28, 174 InsO — bis zum Schlusstermin; verspätete Anmeldung möglich, ggf. Kostenfolge.
 - **Berufung gegen Eröffnungsbeschluss** § 34 InsO — sofortige Beschwerde § 6 InsO, ggf. zwei Wochen.
 

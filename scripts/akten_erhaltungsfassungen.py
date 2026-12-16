@@ -12,7 +12,11 @@ from readme_editions_500 import before_platform500
 
 FALLNACHTRAG = Path("quality/plugin-consolidation/2026-12-15")
 FALLNACHTRAG_SHA256 = "8770e5a1e5a35f73bb6d7e51e8c1f59fdeaee4f91b9d2defc12a4fdcc106b59f"
+AKTENKORREKTUR = Path("quality/plugin-consolidation/2026-12-16/akten")
+AKTENKORREKTUR_SHA256 = "e90eddcbf91474f293e66b4c5a415281c7831448e41845e1b647fa662bac5dc9"
 NACHWEIS = Path("quality/plugin-consolidation/2026-11-27")
+EML_KALENDER = Path("quality/plugin-consolidation/2026-12-16/eml-kalender.json")
+EML_KALENDER_SHA256 = "64f548fb51b5889898f7f9519923035b16274e8446afec88a60d657d49b49778"
 REGISTER_SHA256 = "c7dcc400b00a14849883f65b26515f5b3dafd40568d65049fb0671145ef9b910"
 NEURALIS = Path("scripts/data/neuralis-readme-vorfassungen.json")
 NEURALIS_SHA256 = "3f6bb5f3e4832012af6d3a26c71c6f44b492614adddaf321b3b9cc67f61ff6dd"
@@ -62,6 +66,16 @@ def fallnachtrag(root):
     if not ort.exists():
         return {}
     return geprueft(ort / "bestand.json", FALLNACHTRAG_SHA256)
+
+
+def aktenkorrektur(root):
+    ort = root / AKTENKORREKTUR
+    return geprueft(ort / "bestand.json", AKTENKORREKTUR_SHA256) if ort.is_dir() else {}
+
+
+def eml_kalender(root):
+    path = root / EML_KALENDER
+    return geprueft(path, EML_KALENDER_SHA256) if path.is_file() else {}
 
 
 def urkunde(ort, nachweis, name, beleg):
@@ -123,6 +137,25 @@ def modefuchs_belegt(root, name):
 
 
 def vorher(root, name, data):
+    nachweis = aktenkorrektur(root)
+    eintrag = nachweis.get("dateien", {}).get(name)
+    if eintrag:
+        if sha256(data).hexdigest() != eintrag["nachher"]:
+            raise ValueError(f"{name}: korrigierte Aktenfassung weicht ab")
+        data = urkunde(root / AKTENKORREKTUR, nachweis, name, eintrag)
+        if sha256(data).hexdigest() != eintrag["vorher"]:
+            raise ValueError(f"{name}: Original der Aktenkorrektur weicht ab")
+        data = before_platform500(root, name, data)
+    if name.endswith(".eml"):
+        kalender = eml_kalender(root).get(name)
+        if kalender:
+            checksum = sha256(data).hexdigest()
+            if checksum != kalender["vorher"]:
+                if checksum != kalender["nachher"]:
+                    raise ValueError(f"{name}: E-Mail weicht vom Kalendernachweis ab")
+                data = rueckweg(name, data, kalender["rueckweg"])
+                if sha256(data).hexdigest() != kalender["vorher"]:
+                    raise ValueError(f"{name}: Mailvorfassung nicht bytegleich erhalten")
     # Die Akten aus #754 und #764 auf ihre jeweiligen Elternstände zurückführen.
     # Für die BVerfG-README greifen anschließend die älteren Nachweise.
     nachtrag = fallnachtrag(root)

@@ -93,7 +93,7 @@ Das verwaltungsgerichtliche Eilrechtsschutzrecht ist zweigeteilt: § 80 Abs. 5 V
 | Frist | Grundlage | Lauf | Hinweis |
 |---|---|---|---|
 | Antragstellung § 80 Abs. 5 VwGO | — | Keine starre Frist; unverzüglich nach Kenntnis; spätestens vor drohender Vollziehung | Zu langes Zuwarten lässt Eilbedürftigkeit entfallen |
-| Hauptsachefrist parallel | § 70 VwGO (Widerspruch) / § 74 VwGO (Klage) | 1 Monat ab Bekanntgabe | Muss parallel gewahrt werden |
+| Hauptsachefrist parallel | § 70 VwGO (Widerspruch) / § 74 VwGO (Klage) | Widerspruch ab Bekanntgabe. Klage ab Zustellung des Widerspruchsbescheids oder, falls entbehrlich, ab Bekanntgabe des Verwaltungsakts. Jeweils grundsätzlich ein Monat. | Hauptsachefrist eigenständig sichern. § 80 Abs. 5 Satz 2 VwGO erlaubt einen Antrag schon vor Erhebung der Anfechtungsklage. |
 | Beschwerde gegen Eilentscheidung | § 146 Abs. 1 VwGO | 2 Wochen ab Bekanntgabe Beschluss | Begründung innerhalb 1 Monat |
 | Entscheidungsfrist VG | — | Keine Pflichtfrist; in der Praxis 2–6 Wochen | Bei echter Eilbedürftigkeit Fax + Telefon |
 | Bereitschaftsdienst Gericht | — | Bei unmittelbarer Vollzugsgefahr auch außerhalb Geschäftszeiten | Notfall-Eingabe vorbereiten |

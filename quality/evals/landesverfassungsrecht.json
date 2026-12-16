@@ -671,7 +671,7 @@
     "verdict": "retained",
     "reason": "Der kurze Einstieg bereitet die unmittelbar erforderliche Handlung vor und grenzt Landes- und Bundesrechtsschutz ab.",
     "changes": [],
-    "sha256": "3ec25d36285958874f00dcbc768e90153e43b72d412911696d80e4b5de27cbe3"
+    "sha256": "eaa80463b2444c936ad436eab2428cd7367961c171f024e63238e42fe50b8d81"
   },
   "artifact_hashes": {
     "landesverfassungsrecht/testakten/landesrecht-baden-wuerttemberg/Grundakte/01-Anfrage.eml": "d147d251be3e8bf166953263f39fa3677c71028022dc0d53a1c12ba54f6796fa",
@@ -724,21 +724,21 @@
     "landesverfassungsrecht/testakten/landesrecht-thueringen/Grundakte/03-Auszug.csv": "f031af94dc4bafff6ceeb48a2edce7efef531c9cf30fe18b22b8b695280cf8f6"
   },
   "reviewed_file_hashes": {
-    "landesverfassungsrecht/skills/baden-wuerttemberg-verfassung-pruefen/SKILL.md": "43c3e7207832f2ff98b7ce930dc01600464b6300e6298da3693fbd71c42c4124",
-    "landesverfassungsrecht/skills/bayern-verfassung-pruefen/SKILL.md": "2603bc64f618841f1370bdf6995ac31e0a8603cf82ddea13ad3ad896ec417d47",
-    "landesverfassungsrecht/skills/berlin-verfassung-pruefen/SKILL.md": "09c3a8cd3fe48cac29c32321ef77110e960f1b6d97a971957893d2b185e3cd50",
-    "landesverfassungsrecht/skills/brandenburg-verfassung-pruefen/SKILL.md": "73998e82063663d1fdef04cb72e034803e3a755d41ce4425bb01dc40a48b9bb1",
-    "landesverfassungsrecht/skills/bremen-verfassung-pruefen/SKILL.md": "d0085f067ddd7349c36020c7683b7a10a224aa83eed3824509dceb3cb56ae6b5",
-    "landesverfassungsrecht/skills/hamburg-verfassung-pruefen/SKILL.md": "73e6713314fe470853e36a520aefd5ed1b2813b94dd9178e2e202491d865e0c1",
-    "landesverfassungsrecht/skills/hessen-verfassung-pruefen/SKILL.md": "3f987d8d66c4f48d0d8249095a94ed92e1c734112b3d7b306d639b3b1f5653b8",
-    "landesverfassungsrecht/skills/mecklenburg-vorpommern-verfassung-pruefen/SKILL.md": "ef19f0951dbb9ac170c61dfda9413b56c7ec3bb2dd66f965bd274f96effd6043",
-    "landesverfassungsrecht/skills/niedersachsen-verfassung-pruefen/SKILL.md": "5e99552bd408f9b21eb55076ce6ed520b6068b62b8c59266c67f12a7f8539cd7",
-    "landesverfassungsrecht/skills/nordrhein-westfalen-verfassung-pruefen/SKILL.md": "130318a3b9511b2208d1adce246535e2f36f741e6ced9510666cd0dbf9566b25",
-    "landesverfassungsrecht/skills/rheinland-pfalz-verfassung-pruefen/SKILL.md": "650d4417aaae0e66c662e6a8aa62177cd6c0729e619bfcf5810487b60b90e8ff",
-    "landesverfassungsrecht/skills/saarland-verfassung-pruefen/SKILL.md": "60c4ac4fc8faa2dea58bfe0077381289c415d531342f2a72111bff1866840fe3",
-    "landesverfassungsrecht/skills/sachsen-anhalt-verfassung-pruefen/SKILL.md": "77228c2b4a6052bf2e49d6729c2a19f9ef17493dc7e4a6c02d2825cc40fb37fa",
-    "landesverfassungsrecht/skills/sachsen-verfassung-pruefen/SKILL.md": "d751789c58bf14fb6451749928ef5d0fe5c8527f2806fa3797ee3f34278bb197",
-    "landesverfassungsrecht/skills/schleswig-holstein-verfassung-pruefen/SKILL.md": "aa3d63273ae263c3948e51dbedc32b46cc7a01cd46fb440b60694acf2e6e5127",
-    "landesverfassungsrecht/skills/thueringen-verfassung-pruefen/SKILL.md": "cf78085be9c95344d77b05dfed7429cfb8c782429061538b748e83fb0ec77d02"
+    "landesverfassungsrecht/skills/baden-wuerttemberg-verfassung-pruefen/SKILL.md": "fee54ab3d6f79336d7686911e5203d0d35edd0ae240958a651a7e22a73ee2aff",
+    "landesverfassungsrecht/skills/bayern-verfassung-pruefen/SKILL.md": "de1db69b4c92f450c843dba2d9253504b3d65417d827aba9c7be21f5a9d80a5d",
+    "landesverfassungsrecht/skills/berlin-verfassung-pruefen/SKILL.md": "ea882fea490b3918ef0a706500a4abea4b47df1b1c816bcbf6ab46c3ed6d6640",
+    "landesverfassungsrecht/skills/brandenburg-verfassung-pruefen/SKILL.md": "21aabd1c86828bd2fe063d744caccfd98909ac179ed497776414278374daa633",
+    "landesverfassungsrecht/skills/bremen-verfassung-pruefen/SKILL.md": "e21bd306323add0c4b71be2daf365445122f98080ea01b4224255816f858ac75",
+    "landesverfassungsrecht/skills/hamburg-verfassung-pruefen/SKILL.md": "dd0c1accec7490da5005266ced8151017a4825e87e9f1acc23e0f80aa864adb7",
+    "landesverfassungsrecht/skills/hessen-verfassung-pruefen/SKILL.md": "18618bd91e1b7d3c612d82eefcbf636f6e51faf9332ef822aa5169abda9d18b8",
+    "landesverfassungsrecht/skills/mecklenburg-vorpommern-verfassung-pruefen/SKILL.md": "adf4d3a52a02fb8ccb0346c55fb9a2384064d156b08f3c01e13f36770312f05f",
+    "landesverfassungsrecht/skills/niedersachsen-verfassung-pruefen/SKILL.md": "c2c59e3470fd3627bae7326b30864066d618ecbf27193b51486ff931b01c9665",
+    "landesverfassungsrecht/skills/nordrhein-westfalen-verfassung-pruefen/SKILL.md": "21e5153dc6125756493d9e5fceb947dd283cd1749be538711eefd142514d3e81",
+    "landesverfassungsrecht/skills/rheinland-pfalz-verfassung-pruefen/SKILL.md": "b7ec9ae1ee995694731dc6dcf76bbf67b7f99122adddd4c31c24d18b134163d1",
+    "landesverfassungsrecht/skills/saarland-verfassung-pruefen/SKILL.md": "c9208cda6172e15c7fed356f62fc39bcd0185bfc216f649da6a859d670a91305",
+    "landesverfassungsrecht/skills/sachsen-anhalt-verfassung-pruefen/SKILL.md": "ef631d0dd41a53dd87c57c87c023dc0a17a4413e4d7719dc2fcd8941ab227cf7",
+    "landesverfassungsrecht/skills/sachsen-verfassung-pruefen/SKILL.md": "2a6d758dec960b7f9424ef828e189d7d4eacba77f4078463514f3b8c596d453b",
+    "landesverfassungsrecht/skills/schleswig-holstein-verfassung-pruefen/SKILL.md": "ff867594783348361802b49650c43dd1b6f99d69f9bcd6aa7de3b3eb2abc3a51",
+    "landesverfassungsrecht/skills/thueringen-verfassung-pruefen/SKILL.md": "0749233dec40bf37dc1f13af281ad32721dba2c2a4793fd6ca430e8490325203"
   }
 }

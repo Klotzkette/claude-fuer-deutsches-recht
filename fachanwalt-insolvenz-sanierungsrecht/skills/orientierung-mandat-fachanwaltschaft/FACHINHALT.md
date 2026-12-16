@@ -66,7 +66,7 @@ description: "Für Orientierung Mandat Fachanwaltschaft: ordnet Norm, Beweislast
 ## Fristen (Auswahl)
 
 - **Antragspflicht** § 15a Abs. 1 S. 1 InsO — bei Zahlungsunfähigkeit ohne schuldhaftes Zögern, spätestens drei Wochen; bei Überschuldung sechs Wochen.
-- **Insolvenzanfechtung** §§ 129 ff. InsO — Anfechtungsfristen drei bis zehn Jahre rückwärts ab Antragstellung.
+- **Insolvenzanfechtung nach §§ 129 ff. InsO.** Das Zeitfenster je Tatbestand vom maßgeblichen Eröffnungsantrag aus bestimmen (§§ 139, 140 InsO). Bei kongruenter Deckung sind nach § 130 Abs. 1 InsO die letzten drei Monate vor dem Antrag und Rechtshandlungen nach dem Antrag unter jeweils eigenen Voraussetzungen zu prüfen. Bei § 133 InsO unterscheiden sich der Grundtatbestand mit zehn Jahren und Sicherungen oder Befriedigungen mit vier Jahren. Die Verjährung des Rückgewähranspruchs gesondert nach § 146 InsO prüfen.
 - **Forderungsanmeldung:** Das Insolvenzgericht setzt die Anmeldefrist im Eröffnungsbeschluss nach Paragraf 28 Absatz 1 InsO. Eine spätere Anmeldung wird nach Paragraf 177 InsO geprüft und kann Kosten auslösen; der Schlusstermin ist keine gesetzliche Anmeldefrist.
 - **Berufung gegen Eröffnungsbeschluss** § 34 InsO — sofortige Beschwerde § 6 InsO, ggf. zwei Wochen.
 

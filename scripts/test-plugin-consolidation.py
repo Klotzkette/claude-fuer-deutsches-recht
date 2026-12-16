@@ -64,6 +64,30 @@ class PreservationTests(unittest.TestCase):
                 geaendert = self.write(name, (root / name).read_bytes() + b"X")
                 self.assertFalse(V["same_stored_blob"](geaendert, expected, root, name, None))
 
+    def test_kalenderkorrekturen_bewahren_maildatum_und_altstand(self):
+        from email import policy
+        from email.parser import BytesParser
+
+        root = V["ROOT"]
+        beleg = V["eml_kalender"](root)
+        self.assertEqual(len(beleg), 45)
+        inventar = json.loads((root / V["INVENTORY"]).read_bytes())
+        blobs = {x["path"]: x["git_blob"] for x in inventar["protected_files"]}
+        for name, row in beleg.items():
+            with self.subTest(name=name):
+                aktuell = (root / name).read_bytes()
+                alt = V["vor_aktenausgabe"](root, name, aktuell)
+                self.assertEqual(V["content_blob"](alt), blobs[name])
+                heute = BytesParser(policy=policy.default).parsebytes(aktuell)
+                vorher = BytesParser(policy=policy.default).parsebytes(alt)
+                self.assertEqual(heute.items(), vorher.items())
+                self.assertEqual(heute["Date"].datetime, vorher["Date"].datetime)
+                self.assertEqual(aktuell.split(b"\n\n", 1)[1], alt.split(b"\n\n", 1)[1])
+                self.assertEqual(len(row["rueckweg"]), 1)
+                self.assertTrue(V["same_stored_blob"](root / name, blobs[name], root, name, None))
+                geaendert = self.write(name, aktuell + b"x")
+                self.assertFalse(V["same_stored_blob"](geaendert, blobs[name], root, name, None))
+
     def test_beschaedigtes_nachtragsarchiv_faellt_auf(self):
         root = V["ROOT"]
         pfad = "quality/plugin-consolidation/2026-12-15/"

@@ -29,7 +29,7 @@ description: "Für EU-Agrarförderung: ordnet Norm, Beweislast und Gegenargument
 - Bewilligungsstelle trägt Beweislast für Sanktionsgrund (Verstoß tatsächlich vorhanden und schuldhaft).
 - Antragsfrist Mehrfachantrag: 15. Mai des Antragsjahres (mit Ausschluss-/Verspätungsregelung).
 - Widerspruchsfrist § 70 VwGO ein Monat ab Bekanntgabe Bescheid.
-- Klagefrist § 74 VwGO ein Monat ab Bekanntgabe Widerspruchsbescheid.
+- Klagefrist nach § 74 VwGO. Ein Monat ab Zustellung des Widerspruchsbescheids. Ist nach § 68 VwGO kein Widerspruchsbescheid erforderlich, gilt ein Monat ab Bekanntgabe des Verwaltungsakts.
 
 ## Prüfschema
 

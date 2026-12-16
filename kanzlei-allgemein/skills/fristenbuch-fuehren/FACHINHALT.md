@@ -23,7 +23,7 @@ description: "Für Zentrales Fristenbuch der Kanzlei: prüft Frist, Form, Zustä
 - § 222 ZPO i.V.m. §§ 187-188 BGB — Fristberechnung nach dem Zivilprozessrecht
 - § 517 ZPO — Berufungsfrist ein Monat ab Zustellung des Urteils (Notfrist)
 - § 548 ZPO — Revisionsfrist ein Monat ab Zustellung (Notfrist)
-- Art. 7 PostModG — Vier-Tages-Zustellungsfiktion für Postsendungen ab 01.01.2025
+ - PostModG, BGBl. 2024 I Nr. 236, insbesondere Art. 2, 3, 5, 6 und 20 für die seit dem 1. Januar 2025 geänderten Vorschriften.
 
 ## Pflicht
 
@@ -105,15 +105,7 @@ Jede Kanzlei muss ein Fristenbuch führen — die Versäumung einer Notfrist ist
 
 ## Vier-Tages-Fiktionen (PostModG, seit 1.1.2025)
 
-Durch das Postrechtsmodernisierungsgesetz (BGBl. 2024 I Nr. 236) wurden alle Bekanntgabe-Fiktionen einheitlich von drei auf vier Tage verlängert:
-
-- **§ 270 ZPO n.F.** Schriftsatzzustellung
-- **§ 122 Abs. 2 Nr. 1 AO n.F.** Steuerbescheid (auch § 122 Abs. 2a / § 122a Abs. 4 AO bei elektronischer Übermittlung)
-- **§ 41 Abs. 2 VwVfG n.F.** Verwaltungsakt
-- **§ 37 Abs. 2 SGB X n.F.** Sozialleistungsbescheid
-- **§ 4 Abs. 2 VwZG n.F.** Zustellung gegen Empfangsbekenntnis (Verwaltungszustellung)
-
-Beim Eintragen automatisch berücksichtigen — bei nachweislich früherem Zugang Zugang maßgeblich. Für Verwaltungsakte / Schriftstücke mit Aufgabe zur Post **vor dem 1.1.2025** gilt weiterhin die alte Drei-Tages-Fiktion.
+Prüfen Sie die auf den Eingangsweg bezogene Norm. Für einfache finanzbehördliche, allgemeine verwaltungsrechtliche und sozialrechtliche Inlandsbriefpost gelten seit dem 1. Januar 2025 unter den jeweiligen Voraussetzungen § 122 Abs. 2 Nr. 1 AO, § 41 Abs. 2 Satz 1 VwVfG beziehungsweise § 37 Abs. 2 Satz 1 SGB X. Bei Nichtzugang oder späterem Zugang greift die jeweilige Fiktion nicht. Ein früherer Zugang verdrängt diese Fiktionen grundsätzlich nicht. Für die postalische Mitteilung nach § 270 Satz 2 ZPO und für Zustellungen nach dem VwZG gelten eigenständige Voraussetzungen. Prüfen Sie insbesondere die Abgrenzung zwischen § 4 VwZG (Post durch Einschreiben) und § 5 VwZG (Zustellung gegen Empfangsbekenntnis beziehungsweise durch die Behörde). Sichern Sie Aufgabe- und Zugangsdaten gesondert und führen Sie eine frühere interne Vorfrist bei Unsicherheit. [PostModG, BGBl. 2024 I Nr. 236](https://www.recht.bund.de/bgbl/1/2024/236/VO.html)
 
 ## Vorfristen
 

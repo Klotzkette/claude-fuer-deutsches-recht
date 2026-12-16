@@ -63,7 +63,7 @@ Wenn nein — Realakt informelle Maßnahme — andere Klagearten Feststellungs- 
 ## Schritt 5 — Frist
 
 - **Widerspruch** ein Monat ab Bekanntgabe § 70 VwGO
-- **Klage** ein Monat ab Bekanntgabe Widerspruchsbescheid § 74 VwGO
+- **Klage nach Vorverfahren.** Ein Monat ab Zustellung des Widerspruchsbescheids (§ 74 Abs. 1 Satz 1, Abs. 2 VwGO).
 - **Klage ohne Vorverfahren** ein Monat ab Bekanntgabe VA § 74 VwGO
 - **Bei fehlender Rechtsbehelfsbelehrung** ein Jahr § 58 Abs. 2 VwGO
 - **Wiedereinsetzung** § 60 VwGO innerhalb zwei Wochen ab Wegfall

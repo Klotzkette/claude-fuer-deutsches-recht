@@ -522,6 +522,28 @@ def workbook_text(workbook):
             yield "\t".join(str(v) if v is not None else "" for v in row)
 
 
+def xml_text(raw):
+    """Liest XML und GAEB-XML mit unveränderten Elementen und Namespaces."""
+    if raw.startswith((b"\xff\xfe", b"\xfe\xff")):
+        encoding = "utf-16"
+    else:
+        declaration = re.match(rb'<\?xml\s+[^?]*?\bencoding\s*=\s*(["\'])([a-zA-Z0-9._-]+)\1',
+                               raw.removeprefix(b"\xef\xbb\xbf")[:256])
+        encoding = declaration[2].decode("ascii") if declaration else "utf-8-sig"
+        if raw.startswith(b"\xef\xbb\xbf") and encoding.lower() == "utf-8":
+            encoding = "utf-8-sig"
+    try:
+        text = raw.decode(encoding)
+    except (UnicodeError, LookupError) as exc:
+        raise LabError("XML-Zeichensatz kann nicht gelesen werden") from exc
+    if len(text) > MAX_CONTEXT:
+        raise LabError("Dokumenttext überschreitet Prüfkontext; keine stille Kürzung")
+    if "<!DOCTYPE" in text:
+        raise LabError("XML-Dokumenttypdeklarationen sind für die Ergebnisprüfung ausgeschlossen")
+    ElementTree.fromstring(text)
+    return text
+
+
 def read_artifact(path: Path, *, raw: bytes | None = None, decode_mime_mail=False) -> str:
     raw = bounded_bytes(path) if raw is None else raw
     if not raw:
@@ -555,6 +577,8 @@ def read_artifact(path: Path, *, raw: bytes | None = None, decode_mime_mail=Fals
         if len(reader.pages) > 200:
             raise LabError("PDF überschreitet Seitenbudget; engeren Prüfauftrag verwenden")
         text = bounded_text(page.extract_text() or "" for page in reader.pages)
+    elif suffix in {".xml", ".x83", ".x84"}:
+        text = xml_text(raw)
     elif suffix == ".svg":
         svg = "{http://www.w3.org/2000/svg}"
         figure = ElementTree.fromstring(raw)

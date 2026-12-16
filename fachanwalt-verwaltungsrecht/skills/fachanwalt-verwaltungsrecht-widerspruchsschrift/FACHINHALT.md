@@ -88,7 +88,9 @@ Gegen einen belastenden Verwaltungsakt ist als Vorverfahren — sofern nicht dur
 
 | Frist | Grundlage | Lauf | Hinweis |
 |---|---|---|---|
-| Widerspruchsfrist | § 70 Abs. 1 VwGO | 1 Monat ab Bekanntgabe | Bekanntgabe ≠ Zustellung; ggf. Dreitagesfiktion § 41 Abs. 2 VwVfG |
+| Widerspruchsfrist | § 70 Abs. 1 VwGO | Ein Monat ab Bekanntgabe | Bekanntgabeweg, Zeitpunkt und anwendbare Fassung klären. Bei einfachem Inlandsbrief gilt § 41 Abs. 2 Satz 1 VwVfG seit 1. Januar 2025 grundsätzlich der vierte Tag nach Aufgabe zur Post. |
+
+Prüfen Sie Bekanntgabeform und anwendbares Bundes- oder Landesrecht. § 41 Abs. 2 Satz 1 VwVfG sieht bei Versand durch die Post im Inland seit dem 1. Januar 2025 grundsätzlich den vierten Tag nach Aufgabe zur Post vor. Bei elektronischer Übermittlung gilt nach Satz 2 grundsätzlich der vierte Tag nach Absendung. Satz 3 regelt die Fälle des Nichtzugangs und des späteren Zugangs sowie im Zweifel den Nachweis durch die Behörde. Prüfen Sie § 41 Abs. 2a für die Bekanntgabe durch Abruf und das Verwaltungszustellungsrecht bei förmlicher Zustellung. [PostModG, BGBl. 2024 I Nr. 236](https://www.recht.bund.de/bgbl/1/2024/236/VO.html)
 | Verlängerte Widerspruchsfrist | § 58 Abs. 2 VwGO | 1 Jahr bei fehlerhafter oder fehlender Belehrung | Gilt auch bei fehlendem Hinweis auf Adresse der Behörde |
 | Klage nach Widerspruch | § 74 VwGO | 1 Monat ab Zustellung Widerspruchsbescheid | Bei Untätigkeit: 3 Monate nach Einlegung Widerspruch → Untätigkeitsklage § 75 VwGO |
 | Untätigkeitsklage | § 75 VwGO | 3 Monate nach Einlegung Widerspruch | Bei Fristversäumnis kein Rechtsverlust, aber beachten |

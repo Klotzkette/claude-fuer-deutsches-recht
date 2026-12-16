@@ -25,7 +25,7 @@ description: "Für Quality Gate — OWi-Mandat: ordnet Norm, Beweislast und Gege
 □ Mandant hat Anhörungsbogen NICHT ausgefuellt?
 □ Einspruchsschreiben: Name, Az., Zustellungsdatum, Datum, Unterschrift?
 □ Akteneinsicht inklusive Messakte beantragt?
-□ Einspruch per Fax mit EB versendet, Eingang bestaetigt?
+□ Einspruch bei der erlassenden Behörde form- und fristgerecht eingegangen? Für anwaltliche Einlegung seit 01.01.2026 § 110c Satz 3 OWiG und § 32d StPO prüfen. Elektronische Eingangsbestätigung sichern. Bei Ersatzeinreichung die vorübergehende technische Störung glaubhaft machen.
 AMPEL: GRUEN alle Punkte erfuellt / ROT Frist abgelaufen
 ```
 

@@ -326,7 +326,7 @@ Eine aussergerichtliche Einigung kommt nur in Betracht wenn die Gegenseite inner
 | 6 Monate | Ausschlussfrist für § 135-Antrag nach Vertragsschluss | § 135 Abs. 2 GWB |
 | 3 Jahre | Verjährung Schadensersatzanspruch nach § 179 GWB (Regelverjährung § 195 BGB) | § 179 GWB iVm § 195 BGB |
 | 15 Tage Zuschlagswartefrist | Auftraggeberpflicht: vor Zuschlag 15-Tage-Frist einhalten | § 134 GWB |
-| Sofort | Nachprüfungsantrag hemmt Zuschlagsverbot aufschiebend | § 169 GWB |
+| Sofort | Zuschlagsverbot erst mit Information des Auftraggebers durch die Vergabekammer prüfen | § 169 GWB |
 
 ---
 
@@ -352,7 +352,7 @@ Eine aussergerichtliche Einigung kommt nur in Betracht wenn die Gegenseite inner
 | Gebühren Vergabekammer Bund | Mindestgebühr 2.500 Euro, maximal 50.000 Euro | § 182 Abs. 2 GWB |
 | Anwaltsgebühren (Antragsteller) | Nach RVG: 1.3 Verfahrensgebühr aus Streitwert, ggf. Einigungsgebühr | § 182 Abs. 4 GWB (Kostenerstattung bei Obsiegen) |
 | Sofortige Beschwerde OLG | Gerichtsgebühren nach GKG; anwaltliche Vertretungspflicht | § 172 GWB |
-| Eilverfahren (§ 169 GWB) | Keine eigenständigen Gebühren; Zuschlagsverbot automatisch | § 169 GWB |
+| Eilverfahren (§ 169 GWB) | Keine eigenständigen Gebühren; Zuschlagsverbot durch die Information des Auftraggebers seitens der VK | § 169 GWB |
 
 ---
 
@@ -362,7 +362,7 @@ Eine aussergerichtliche Einigung kommt nur in Betracht wenn die Gegenseite inner
 |---|---|
 | Verstoß erkannt vor Angebotsabgabe | Sofort rügen und Fristverlängerung beantragen; parallele Angebotsabgabe mit Vorbehalt erwägen |
 | Informationsschreiben § 134 GWB eingegangen | 15-Tage-Wartefrist nutzen: Rüge sofort; bei Nichtabhilfe Nachprüfungsantrag vor Fristablauf stellen |
-| Kurze Frist bis Zuschlagsdrohung | Rüge und Nachprüfungsantrag simultan vorbereiten; Zuschlagsverbot § 169 GWB löst sofort aus |
+| Kurze Frist bis Zuschlagsdrohung | Rüge und Nachprüfungsantrag simultan vorbereiten; Zuschlagsverbot nach erfolgter Kammerinformation und übrige Fristen gesondert prüfen |
 | Mehrere Verstöße | Jeden Verstoß eigenständig rügen mit separater Norm; keine Sammelrüge |
 | Vertrauliche Verfahrensinformation (aus Bieteranfragen) | Öffentlich zugängliche Vergabeinformationen als Beweismittel nutzen; keine internen Informanden |
 | Bieterkonsortium | Rüge kann auch durch Mitglied der Bietergemeinschaft gestellt werden; Vollmacht beifügen |
@@ -385,10 +385,10 @@ Eine aussergerichtliche Einigung kommt nur in Betracht wenn die Gegenseite inner
 
 - GWB §§ 97 ff., 122–127, 134, 135, 160 (Ruegerobliegenheit Abs. 3), 165, 167, 169
 - VgV, SektVO, KonzVgV
-- VO (EU) 2014/24, VO (EU) 2022/1031 (IPI), VO (EU) 2023/1441 (Schwellenwerte)
+- Richtlinie 2014/24/EU, Verordnung (EU) 2022/1031 (IPI) und [Schwellenwertübersicht der Europäischen Kommission für 2026/2027](https://single-market-economy.ec.europa.eu/single-market/public-procurement/legal-rules-and-implementation/thresholds_en).
 - EuGH 28.10.2020, C-521/18 (Pegaso) — De-facto-Vergaben (curia.europa.eu)
 - EuGH 03.10.2019, C-267/18 (Delta), Rn. 25–38: frühere Vertragsmängel im Einzelfall würdigen und Abhilfemaßnahmen prüfen. Falsche oder zurückgehaltene Angaben gesondert nach § 124 Abs. 1 Nr. 8 GWB einordnen. [amtlicher Volltext](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62018CJ0267)
-- EuGH 21.12.2023, C-66/22 (Infraestruturas) — Wettbewerbsverstoss (curia.europa.eu)
+| EuGH | C-66/22 (Infraestruturas de Portugal und Futrifer) | 21.12.2023 | Der öffentliche Auftraggeber bewertet, ob hinreichend plausible Anhaltspunkte für wettbewerbsverzerrende Absprachen vorliegen. Eine Vorentscheidung der Wettbewerbsbehörde ist keine Voraussetzung. Die Entscheidung ist nachvollziehbar zu begründen. | [Amtlicher Volltext, Rn. 67–84, 85–91 und Tenor](https://publications.europa.eu/resource/cellar/bde2cb02-9fe8-11ee-b164-01aa75ed71a1.0009.05/DOC_1) |
 - OLG Vergabesenate (öffentliche Datenbanken: olg-duesseldorf.nrw.de, openjur.de, landesrecht-bw.de)
 - VK Bund: bundeskartellamt.de/Vergabe
 

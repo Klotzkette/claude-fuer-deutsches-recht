@@ -14,63 +14,33 @@ description: "Für Olg Sofortige Beschwerde: ordnet Norm, Beweislast und Gegenar
 - Zuständige Stelle bestimmen und Adressaten richtig wählen: Mandant, Gegner, zuständige Behörde oder Gericht, Sachverständige, ggf. EU-/internationale Stelle (siehe Skill-Detail).
 - Dokumente und Beweismittel sammeln und auf Lücken prüfen: Verwaltungsakte, Vertragsurkunden, Schriftsätze, Bescheide, Protokolle, Sachverständigengutachten und externe Beweismittel des Fachgebiets — fehlende Belege durch Akteneinsicht oder Rückfrage beim Mandanten beschaffen, Live-Check für tagesaktuelle Normänderungen und Verwaltungspraxis.
 
-**Fokus:** Sofortige Beschwerde gegen VK-Entscheidung beim OLG-Vergabesenat erstellen: Bieter oder Auftraggeber will VK-Beschluss angreifen oder verteidigen. Normen: §§ 171-184 GWB (Beschwerde), § 172 GWB (Frist zwei Wochen ab Zustellung), § 173 GWB (aufschiebende Wirkung), § 176 GWB (Verlaengerung), § 178 GWB (Entscheidung). Prüfraster: Beschwerdebefugnis, Frist, Form, Begruendungstiefe, Antraege, aufschiebende Wirkung beantragen, Eilantrag § 173 Abs. 1 S. 3 GWB. Output Beschwerdeschriftsatz-Geruest, Fristenkalender, Antraege-Set. Abgrenzung: VK-Verfahren siehe fachanwalt-vergaberecht-nachpruefungsverfahren-vk; Schadensersatz siehe fachanwalt-vergaberecht-schadensersatz-181-gwb.
+**Fokus:** Sofortige Beschwerde vor dem Vergabesenat. Gründe den konkreten Antrag anhand von §§ 171, 172 und 178 GWB. Kläre die Schutzlage nach §§ 169, 173 und 187 Abs. 2 GWB, bevor du den Entwurf freigibst.
 
 ### Sofortige Beschwerde OLG-Vergabesenat
 
 ## Einstieg
-1. Wer hat verloren? (Bieter, Auftraggeber, Beigeladener)
-2. Zustelldatum des VK-Beschlusses?
-3. Wurde Zuschlag bereits erteilt? Wenn ja: nur noch Feststellungs- und Schadensersatzpfad.
-4. Suspendiereffekt § 169 GWB noch wirksam? Aufschiebende Wirkung § 173 GWB?
-5. Streitwert über EUR 30000 (PKH-Schwelle)? Anwaltszwang § 175 Abs. 2 GWB liegt vor.
 
-## Fristen und Form
-| Frist | Norm | Bemerkung |
+1. Ermittle Verfahrensbeginn, eine am 1. Juli 2026 anhängige Nachprüfung, den Entscheidungsausgang, Bekanntgabe, Zustellung und den letzten belegten Zuschlagsstatus getrennt.
+2. Prüfe § 187 Abs. 2 GWB. Vor dem 1. Juli 2026 begonnene Vergaben samt anschließender Nachprüfung und am Stichtag anhängige Nachprüfungen folgen dem bei Einleitung geltenden Recht.
+3. Erfasse die vom Mandanten angegriffenen Entscheidungsteile. Ordne jeder Rüge eine verletzte Norm, die Tatsachenfundstelle, die beeinträchtigte Chance und den Antrag zu.
+
+## Frist, Form und Anträge
+
+| Prüfung | Norm | Umsetzung |
 |---|---|---|
-| Beschwerde | § 172 Abs. 1 GWB | 2 Wochen ab Zustellung VK-Beschluss |
-| Begruendung | § 172 Abs. 2 GWB | mit Beschwerdeschrift einzureichen |
-| Verlaengerung | nicht möglich | Frist ist Ausschlussfrist |
-| Aufschiebende Wirkung | § 173 Abs. 1 S. 3 GWB | gesondert beantragen |
-| Erweiterung Suspensiveffekt | § 173 Abs. 2 GWB | bei OLG bis Endentscheidung |
+| Sofortige Beschwerde | §§ 171, 172 Abs. 1 GWB | Binnen zwei Wochen bei dem zuständigen OLG einlegen. Fristbeginn ist die Zustellung der Entscheidung oder bei der Untätigkeitsbeschwerde der Ablauf der maßgeblichen Entscheidungsfrist. Fristende und Nachweis getrennt belegen. |
+| Begründung und Unterrichtung | § 172 Abs. 2 und 4 GWB | Zugleich begründen. Anfechtungsumfang, abweichenden Antrag, Tatsachen und Beweismittel nennen. Die übrigen Beteiligten des Kammerverfahrens durch Übermittlung einer Ausfertigung der Beschwerdeschrift unterrichten. |
+| Vertretung und Einreichung | § 172 Abs. 3 und § 175 Abs. 1 GWB | Anwaltliche Unterschrift und gesetzliche Ausnahme für juristische Personen des öffentlichen Rechts prüfen. Zulässigen Übermittlungsweg und Eingangsnachweis vor Versand sichern. |
+| Hauptantrag | § 178 GWB | Bei Begründetheit Aufhebung der Kammerentscheidung und eigene Sachentscheidung oder Verpflichtung der Vergabekammer zur erneuten Entscheidung unter Bindung an die Rechtsauffassung des OLG prüfen. |
 
-Form: Beim OLG-Vergabesenat, beim Gericht der Vergabekammer; Beschwerdeschrift mit Begruendung als ein Schriftsatz; Anwaltszwang.
+## Zuschlagsstatus und Eilbedarf
 
-## Antragsmodelle
-### Bieter, der vor VK verloren hat
-- Aufhebung VK-Beschluss
-- Feststellung Rechtsverletzung
-- Verpflichtung Auftraggeber zu konkretem Verhalten (z. B. neue Wertung)
-- Aufschiebende Wirkung der Beschwerde
-- Hilfsweise: Erweiterung Suspensiveffekt § 173 Abs. 2 GWB
+1. Die Kammerinformation an den Auftraggeber löst die Sperre nach § 169 Abs. 1 GWB aus. Im Neurecht endet sie bei Obsiegen des Auftraggebers mit Bekanntgabe der Kammerentscheidung. Die Zustellung steuert daneben die eigenständige Beschwerdefrist.
+2. Im Neurecht hat die Beschwerde nach Ablehnung des Nachprüfungsantrags gemäß § 173 Abs. 1 GWB keine aufschiebende Wirkung. Kläre sofort, ob der Auftraggeber eine schriftliche Stillhaltezusage erteilt. Anderen Eilrechtsschutz erst nach Prüfung einer tragfähigen Grundlage und aktueller Rechtsprechung in Aussicht stellen.
+3. Hat die VK den Zuschlag untersagt, bleibt er im Fall des § 173 Abs. 2 GWB bis zur Aufhebung nach §§ 176 oder 178 GWB untersagt. Für eine Vorabgestattung nach § 176 GWB prüfe die Antragsberechtigung des Auftraggebers oder des vorgesehenen Zuschlagsempfängers und die materiellen Voraussetzungen.
+4. Im Altfall § 173 Abs. 1 GWB in der anwendbaren früheren Fassung lesen. Beendigung der aufschiebenden Wirkung zwei Wochen nach Ablauf der Beschwerdefrist und Voraussetzungen der Verlängerung im Ablehnungsfall gesondert prüfen. Bei erteiltem Zuschlag Wirksamkeit, mögliche Feststellungsanträge und Schadensersatz gesondert untersuchen.
 
-### Auftraggeber, der vor VK verloren hat
-- Aufhebung VK-Beschluss
-- Verwerfung Nachpruefungsantrag als unzulaessig oder unbegruendet
-- Antrag auf Aufhebung Suspensiveffekt § 169 Abs. 2 GWB
-
-### Beigeladener Bestbieter
-- Eigenstaendige Beschwerdebefugnis bejahen
-- Hauptantrag: Aufhebung der ihn belastenden VK-Entscheidung
-- Hilfsantrag: Beibehaltung Zuschlagschance
-
-## Begruendungstiefe
-- Beschwerdegrund: Rechtsfehler der VK; Tatsachen werden vom OLG nur eingeschraenkt geprueft.
-- Subsumtion zu § 97 Abs. 6 GWB (Bieterrecht).
-- Auseinandersetzung mit Begruendung der VK in voller Tiefe.
-- Bei Wertungsfragen: konkrete Wertungsfehler und Kausalitaet zur Zuschlagschance.
-
-## Aufschiebende Wirkung § 173 GWB
-- Antrag auf Verlaengerung des Suspensiveffekts der VK zwingend stellen, sonst kann Zuschlag erteilt werden.
-- Abwaegung Interessen Bieter vs. Auftraggeber/Allgemeinheit.
-- Erfolgsaussichten der Hauptsache als Hauptkriterium.
-
-## Typische Fehler
-- Beschwerdefrist versaeumt (Wiedereinsetzung praktisch ausgeschlossen).
-- Aufschiebende Wirkung nicht beantragt -> Zuschlag waehrend Beschwerde.
-- Neue Tatsachen ohne § 174 GWB-Prüfung eingefuehrt.
-- Anwaltszwang verletzt.
-- Streitwertangabe fehlt.
+Das [Vergabebeschleunigungsgesetz, BGBl. 2026 I Nr. 137, Art. 1 Nrn. 24 und 30–38](https://www.recht.bund.de/bgbl/1/2026/137/regelungstext.pdf?__blob=publicationFile) regelt die Änderungen. Erstelle den Beschwerdeschriftsatz, den Fristenvermerk und die kurzfristig umsetzbaren Schutzschritte aus demselben Aktenstand.
 
 ## Vergabe-Workbench-Boost v61.2
 

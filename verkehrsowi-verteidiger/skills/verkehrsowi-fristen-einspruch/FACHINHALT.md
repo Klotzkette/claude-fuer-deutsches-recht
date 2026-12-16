@@ -20,8 +20,8 @@ Einspruchsfrist im OWi-Verfahren berechnen und wahren: Drohende Rechtsbestandskr
 ## Triage zu Beginn
 
 1. **Wann wurde der Bussgeldbescheid zugestellt?** — Ausgangspunkt der 2-Wochen-Frist § 67 Abs. 1 OWiG.
-2. **Zustellungsform?** — Persoenliche Übergabe, Einwurf-Einschreiben (§§ 33 OWiG, 180 ZPO), PZU.
-3. **Mandant kennt Zugangsdatum?** — Falls unsicher: Zustellungsfiktion prüfen; für Mandanten spaetestes bekanntes Datum nehmen.
+2. **Zustellungsform?** — Förmliche Zustellung nach § 51 OWiG und dem einschlägigen Verwaltungszustellungsrecht prüfen. Bei Postzustellungsurkunde und Ersatzzustellung sind § 180 und § 182 ZPO über die Zustellungsregelung einschlägig.
+3. **Mandant kennt Zugangsdatum?** — Zustellungsurkunde, Umschlag und weitere Nachweise abgleichen. Bei Unsicherheit sofort vorsorglich Einspruch einlegen und den frühesten vertretbaren Fristablauf sichern.
 4. **Frist bereits abgelaufen?** — Wiedereinsetzungsantrag nach § 52 OWiG prüfen.
 5. **Beschraenkt oder unbeschraenkt einlegen?** — § 67 Abs. 2 OWiG: Beschraenkung auf Rechtsfolgen möglich.
 
@@ -29,10 +29,11 @@ Einspruchsfrist im OWi-Verfahren berechnen und wahren: Drohende Rechtsbestandskr
 
 - **§ 67 Abs. 1 OWiG** — Einspruch: 2 Wochen ab Zustellung des Bussgeldbescheids
 - **§ 67 Abs. 2 OWiG** — Beschraenkter Einspruch auf Rechtsfolgen (Geldbusse, Fahrverbot)
-- **§ 33 OWiG** — Zustellungsvorschriften: entsprechende Anwendung ZPO
+- **§ 110c Satz 3 OWiG i. V. m. § 32d StPO** — Verteidiger und Rechtsanwälte müssen den Einspruch seit dem 1. Januar 2026 als elektronisches Dokument übermitteln. Bei vorübergehender technischer Unmöglichkeit die Anforderungen an die Ersatzeinreichung und die unverzügliche Glaubhaftmachung prüfen. Persönlich handelnde Betroffene können nach § 67 Abs. 1 Satz 1 OWiG schriftlich oder zur Niederschrift bei der erlassenden Behörde Einspruch einlegen. [Gesetz zur weiteren Digitalisierung der Justiz, BGBl. 2024 I Nr. 234, Art. 8 Nr. 4 und Art. 50 Abs. 3](https://www.recht.bund.de/bgbl/1/2024/234/regelungstext.pdf?__blob=publicationFile).
+- **§ 51 OWiG** — Zustellungsverfahren für die Verwaltungsbehörde. Für Bundesbehörden VwZG, für Landesbehörden einschlägiges Landesrecht prüfen. § 33 OWiG betrifft die Verjährungsunterbrechung.
 - **§ 52 OWiG** — Wiedereinsetzung in den vorigen Stand nach § 44 StPO entsprechend
 - **§ 74 OWiG** — Verwerfung des Einspruchs bei unentschuldigtem Ausbleiben
-- **§ 28 OWiG** — Bekanntmachung des Bussgeldbescheids; Fristbeginn
+- **§ 50 OWiG** — Bekanntmachung behördlicher Maßnahmen. Für die Einspruchsfrist ist die Zustellung des Bußgeldbescheids nach § 67 Abs. 1 OWiG maßgeblich.
 
 ## Fristen-Berechnungsschema
 
@@ -43,7 +44,7 @@ Zustellungsdatum: [DATUM]
 
 Besonderheiten:
 - Fristende Samstag/Sonntag/Feiertag → naechster Werktag (§ 43 StPO)
-- Zustellungsfiktion § 180 ZPO: Einwurf-Einschreiben = 3 Tage nach Aufgabe
+- Bei Ersatzzustellung nach § 180 ZPO zählt die dokumentierte Einlegung in den Briefkasten. Ein gewöhnliches Einwurf-Einschreiben ist damit nicht gleichzusetzen. Bei ordnungsgemäßem Einschreiben nach § 4 VwZG gelten dessen Zustellungsregeln, darunter die Vier-Tage-Regel für den dafür vorgesehenen Fall.
 - Mandant im Urlaub/Krankenhaus → Wiedereinsetzungsgruende pruefen
 ```
 
@@ -64,7 +65,7 @@ Frist noch offen?
 ## Output-Template Einspruchsschreiben
 
 ```
-An die [Bussgeldstelle] / Amtsgericht [ORT]
+An die [Verwaltungsbehörde, die den Bußgeldbescheid erlassen hat]
 Az.: [AKTENZEICHEN]
 
 Einspruch nach § 67 OWiG

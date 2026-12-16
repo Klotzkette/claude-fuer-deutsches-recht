@@ -795,6 +795,37 @@ class QualityLabTests(unittest.TestCase):
         with self.assertRaises(lab.LabError):
             lab.compare([run], self.root)
 
+    def test_xml_output_loaded_as_text_and_malformed_xml_rejected_before_judging(self):
+        case = self.profile["cases"][0]
+        case["deliverables"] = ["belege.xml"]
+        for criterion in case["criteria"]:
+            criterion["deliverables"] = ["belege.xml"]
+        self.write_profile()
+        run = self.prepare("xml")
+        lab.save(run / "metrics.json", self.metrics)
+        xml = '<b:Belege xmlns:b="urn:belege"><b:Zahlung>400 Euro Zahlung</b:Zahlung></b:Belege>'
+        path = run / "output/belege.xml"
+        path.write_text(xml, encoding="utf-8")
+        inspection, _, artifacts = lab.inspect_run(run, self.root)
+        self.assertEqual(inspection["status"], "ready_for_judging")
+        self.assertEqual(artifacts["belege.xml"]["text"], xml)
+        result = lab.evaluate(run, self.config, root=self.root, caller=self.passing)
+        self.assertEqual(result["status"], "passed")
+        path.write_text(xml[:-12], encoding="utf-8")
+        blocked = Mock(side_effect=AssertionError("Fehlerhaftes XML darf nicht bewertet werden"))
+        result = lab.evaluate(run, self.config, root=self.root, caller=blocked)
+        self.assertEqual(result["status"], "unreviewed")
+        self.assertFalse((run / "scores_dual.json").exists())
+        blocked.assert_not_called()
+
+    def test_xml_encoding_gaeb_and_document_type(self):
+        xml = '<?xml version="1.0" encoding="UTF-16"?><Beleg>Büro</Beleg>'
+        path = self.base / "vorlage.x84"
+        path.write_bytes(xml.encode("utf-16"))
+        self.assertEqual(lab.read_artifact(path), xml)
+        with self.assertRaisesRegex(lab.LabError, "Dokumenttypdeklarationen"):
+            lab.read_artifact(path, raw=b'<!DOCTYPE Beleg [<!ELEMENT Beleg ANY>]><Beleg/>')
+
     def test_fake_pdf_not_accepted(self):
         path = self.base / "datei.pdf"
         path.write_text("Nur eine umbenannte Textdatei")

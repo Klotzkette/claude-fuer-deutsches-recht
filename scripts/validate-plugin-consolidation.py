@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 import subprocess
 
-from akten_erhaltungsfassungen import fallnachtrag, modefuchs_belegt, register as aktenregister, vorher as vor_aktenausgabe
+from akten_erhaltungsfassungen import aktenkorrektur, eml_kalender, fallnachtrag, modefuchs_belegt, register as aktenregister, vorher as vor_aktenausgabe
 from akteneingang.verweise import central_row
 from consolidation_editions import archived, previous, register as edition_register, sha
 from familienkurs_akten import kursreadme_slug, vor_kursverweis
@@ -82,6 +82,8 @@ def same_stored_blob(path: Path, expected: str, root: Path, name: str, baseline:
     readme_edition = Path(name).name == "README.md" and name in platform_readmes(root)
     if (readme_edition or name in proof.get("edition", {}) or name in proof.get("preceding", {})
             or aktenfassung or name in fallnachtrag(root).get("dateien", {})
+            or name in aktenkorrektur(root).get("dateien", {})
+            or (name.endswith(".eml") and name in eml_kalender(root))
             or modefuchs_belegt(root, name) or kursreadme_slug(name)):
         try:
             original = vor_kursverweis(name, before_platform500(root, name, path.read_bytes()))

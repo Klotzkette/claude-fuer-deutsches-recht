@@ -40,6 +40,12 @@ Realistische Akte für die **Insolvenzplan- und StaRUG-Planwerkstatt** (`insolve
 
 ---
 
+## Arbeiten mit dem Planvollzugskalender
+
+Der [Kalender](18_planvollzug_kalender.csv) ist der interne Planungsstand und enthält Prognosen. Gleichen Sie die dort vorgesehenen Zahlungen mit den [Klauselideen](12_gestaltender_teil_klauselideen.docx) und der [gestaltenden Planfassung](gestaltender_teil_insolvenzplan.docx) ab. Klären Sie für jede Gruppe Fälligkeit, Berechnungsbasis, Rate und Nachweis. Trennen Sie vorläufige Termine von belegten Verfahrensdaten. Für die Beschwerde nach § 253 InsO prüfen Sie den Fristbeginn nach § 6 Abs. 2 Satz 2 InsO anhand von Verkündung oder Zustellung. Die Ausfertigung allein erlaubt keine Fristbestimmung. Entscheiden Sie anschließend, welche geplante Zahlung in welcher Fassung eines Arbeitskalenders geführt werden kann.
+
+Die aktuelle Lesefassung und die Einzeldateien in diesem Verzeichnis verwenden die bearbeitbaren Word-Unterlagen. Downloadpakete aus versionierten Releases bilden den dort bezeichneten Stand ab.
+
 ## Sachverhalt
 
 Die Metallbau Hansa GmbH (HRB 142 387, AG Hamburg), Billbrookdeich 127, 22113 Hamburg, fertigt Stahlbaugruppen, Trägerkonstruktionen und Moduleinheiten für kommunale Fernwärmeprojekte, Bahnstationen und industrielle Anlagenbauer. Alleingesellschafterin ist die Hansa Beteiligungs UG (haftungsbeschränkt); Geschäftsführer sind Anna Reimers (kaufmännisch) und Lukas Petersen (technisch). Der CFO Björn Hollender wurde Anfang 2025 eingestellt.

@@ -36,7 +36,7 @@ Die Summen- und Saldenliste (SuSa) ist die periodengerecht aufbereitete Auflistu
 
 **§ 146 AO** — Zeitgerechtigkeit der Buchungen; Vollstaendigkeit.
 
-**§ 257 HGB / § 147 AO** — Aufbewahrungsfristen 10 Jahre.
+Unterlagen getrennt einordnen. Handelsbücher und Jahresabschlüsse grundsätzlich zehn Jahre, Buchungsbelege regelmäßig acht Jahre, Handels- und Geschäftsbriefe regelmäßig sechs Jahre aufbewahren (§ 257 Abs. 4 HGB, § 147 Abs. 3 AO). Fristbeginn, Übergangsregeln, Sonderregime und noch offene steuerliche Festsetzungsfristen prüfen. [Verkündung, Art. 1 bis 5 BEG IV](https://www.recht.bund.de/bgbl/1/2024/323/VO.html).
 
 **§ 33 StBerG** — StB-Aufgabenkreis (Buchfuehrungshilfe).
 
@@ -106,7 +106,7 @@ Konto Bezeichnung Soll-Summe Haben-Summe Saldo Soll Saldo Haben
 
 - SuSa als PDF mit Mandantenkopf.
 - Excel-Export für Sachbearbeiter (optional).
-- Archivierung GoBD-konform 10 Jahre.
+- Buchungsbelege und Auswertungen GoBD-konform archivieren. Die Frist richtet sich nach der Unterlagenart und den oben genannten Regeln.
 - Versand an Mandant über DATEV Unternehmen Online oder verschluesseltes Portal.
 
 ## Strategie und Praxis-Tipps

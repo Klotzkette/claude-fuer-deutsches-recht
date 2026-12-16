@@ -1,0 +1,125 @@
+{
+  "archiv_sha256": "c035971309a1fb6ea897ae1b5e1c9c7daaaa8e8c796d82b5c617a659aacdb03f",
+  "dateien": {
+    "gerichtsplugins/richter-familiengericht/testakte/08-beschlussentwurf.md": {
+      "nachher": "ab7da49a4b1ae13f6140e95442bed58b486ab868b386a31801da2d85be91608e",
+      "vorher": "9d555a0a17043543f35dcacbb00fa66df1084d4e20bb766b985fb1cec22791b8",
+      "archivposition": [
+        0,
+        5544
+      ]
+    },
+    "gerichtsplugins/richter-familiengericht/testakte/gesamt-pdf/testakte_gesamt.pdf": {
+      "nachher": "21733c63a72a9df56e9cee56eed127e06273b114cf3f744e4cf6a56c63dec4cb",
+      "vorher": "c031dcc16e65e40d3bef11ea0a7ec798ff7bacc02385c9f0b52ed2599c41b3a5",
+      "archivposition": [
+        5544,
+        24465
+      ]
+    },
+    "gerichtsplugins/richter-familiengericht/testakte/loesungspfad.md": {
+      "nachher": "2f7d299de72795269b61b1076d7ab7530b8b5ab15132609faed3bb14695265e8",
+      "vorher": "9f298b36afeff93ea9aeb6219850e5a7673a37db478ea5bb1bf26799e971395a",
+      "archivposition": [
+        30009,
+        3951
+      ]
+    },
+    "gerichtsplugins/richter-familiengericht/testakte/streitstoff-liste.md": {
+      "nachher": "275ce76de319e49b5fb4c1923d2aa5c5c060e72e9747cf2b497a953071d8d5f7",
+      "vorher": "ee969cc02b1b4c65346fbb2d890a66679a24badb0ca2124af4e381b571927b78",
+      "archivposition": [
+        33960,
+        3162
+      ]
+    },
+    "testakten/bgb-at-altfraenkische-werkstatt/08_fristenkalender.csv": {
+      "nachher": "fb3a3f01a063bbed46f9b34866edf894b0875544d9e8631cf7821a063ef5bdf9",
+      "vorher": "b9ff412a06d98a4944c7e8979c9ddd60f7731d1713c3ed61421832d75a69756b",
+      "archivposition": [
+        37122,
+        3456
+      ]
+    },
+    "testakten/bgb-at-altfraenkische-werkstatt/12_anfechtungserklaerung_entwurf.docx": {
+      "nachher": "9ac3f1df8c451b4e5d59a5172d564d079d757c80c1ec1aaf33965e253d27b8b9",
+      "vorher": "ca02d3e432fe57eb96ed71023e0cfbd24c476dddf76b1a812255403367f274f7",
+      "archivposition": [
+        40578,
+        40207
+      ]
+    },
+    "testakten/bgb-at-altfraenkische-werkstatt/16_mahnschreiben_lieferant.docx": {
+      "nachher": "489caa9aaafa5c655c3c017cd13134946067f372b9474812a099dd2b022caa46",
+      "vorher": "8dcba08ae12d78ecd8a346215c026f25ddfdddff88aac43fa4ec879eb80c240b",
+      "archivposition": [
+        80785,
+        41117
+      ]
+    },
+    "testakten/bgb-at-altfraenkische-werkstatt/README.md": {
+      "nachher": "d369ee0fb86dfa419c38366df68e67dff899bc69647dd3bcc82df0fb646d2c77",
+      "vorher": "2a92a025f095cb2bcaedf30a2e4fd46e2392dd2e3560631ba3878fb8a2bb55d3",
+      "archivposition": [
+        121902,
+        5334
+      ]
+    },
+    "testakten/bgb-at-altfraenkische-werkstatt/gesamt-pdf/bgb-at-altfraenkische-werkstatt_gesamt.pdf": {
+      "nachher": "c4de946019148bc5e3ecff5547ec3ab3fda10f13ad6c8b529e1794bbf6c17cc4",
+      "vorher": "3dab2e513c38fac19ad5539e7714ba42ed436a800e6e95a0054e7d3e6e3df114",
+      "archivposition": [
+        127236,
+        997408
+      ]
+    },
+    "testakten/insolvenzplan-starug-planwerkstatt-metallbau-hansa/11_darstellender_teil_rohnotizen.docx": {
+      "nachher": "a8df69f071ab90632ee8324376f6c7ad7c8331fd3120bd3821ee2202c1c66f84",
+      "vorher": "49c9dddb414a7660a5a57801782a6e145bf2c3e3d0ae53de5b46102e5350661e",
+      "archivposition": [
+        1124644,
+        43752
+      ]
+    },
+    "testakten/insolvenzplan-starug-planwerkstatt-metallbau-hansa/18_planvollzug_kalender.csv": {
+      "nachher": "26ddbec90b22a2ec92839b11a986088bfaa9fefc988b80f287618c9e44be91cf",
+      "vorher": "f58e4bab53746b84c9769eea6f77dd031e0c715ddaa20b4ff0dfbeee6583b459",
+      "archivposition": [
+        1168396,
+        6463
+      ]
+    },
+    "testakten/insolvenzplan-starug-planwerkstatt-metallbau-hansa/20_zieloutput_checkliste.docx": {
+      "nachher": "4004bb8445c0b614cf54baf9f6d060cd9000b8c264caa0fe590f6c45e959d689",
+      "vorher": "f00168c1614744f837fa2d3ded26cb61a412bebc9926e1394868f8c1eea44921",
+      "archivposition": [
+        1174859,
+        42032
+      ]
+    },
+    "testakten/insolvenzplan-starug-planwerkstatt-metallbau-hansa/README.md": {
+      "nachher": "844e944ec565f7b8ff95f3f23f3a8a60f1d53fa039f9e41fc6c86c828a42751a",
+      "vorher": "16155bdd179a29b77f5834e4573bf84a1bfd93bdee8000b32d44cf451fff7317",
+      "archivposition": [
+        1216891,
+        14618
+      ]
+    },
+    "testakten/insolvenzplan-starug-planwerkstatt-metallbau-hansa/darstellender_teil_insolvenzplan.docx": {
+      "nachher": "74284c288ab7aad0ef1266c706fc66277b20efa0470d84a413fd10f39610cedb",
+      "vorher": "97e0aa55141ff2e88d22668108a2e81848932c661c5e15139ada7678b01cc136",
+      "archivposition": [
+        1231509,
+        41350
+      ]
+    },
+    "testakten/insolvenzplan-starug-planwerkstatt-metallbau-hansa/gesamt-pdf/insolvenzplan-starug-planwerkstatt-metallbau-hansa_gesamt.pdf": {
+      "nachher": "bfb4eb449c84429ea1333c4e93cffe7a16feb431634f424da6d896cb0913c777",
+      "vorher": "269722f220eeda072e1c35b7f9e1a4caf03b1b9363be6d67ca41601ce745db59",
+      "archivposition": [
+        1272859,
+        1576204
+      ]
+    }
+  }
+}

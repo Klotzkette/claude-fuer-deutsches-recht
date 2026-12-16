@@ -17,7 +17,7 @@ description: "Für Wiedereinsetzung nach versäumter Einspruchsfrist — Paragra
 
 1. **Warum wurde die Frist versaeumt?** — Kein Verschulden erforderlich (§ 44 Satz 1 StPO): kein schuldhaftes Versaeumnis des Mandanten oder seines Verteidigers.
 2. **Wann wurde die Fristversaeumnis bekannt?** — Antragsfrist: 1 Woche ab Kenntnis des Hindernisses (§ 45 Abs. 1 StPO); nicht ab Zustellungsdatum.
-3. **Zustellungsfiktion widerlegen?** — Bei Einwurf-Einschreiben (§ 180 ZPO) gilt Zustellung als bewirkt; Mandant kann spaetere Kenntnisnahme nachweisen.
+3. **Zustellungsurkunde und Kenntnis trennen.** Eine wirksame Ersatzzustellung nach § 180 ZPO gilt mit der Einlegung als bewirkt. Bei formwidriger Zustellung die Voraussetzungen der Heilung prüfen. Spätere Kenntnis kann für die Wiedereinsetzung und den Beginn ihrer Frist bedeutsam sein.
 4. **Verschulden des Verteidigers?** — Anwaltliches Verschulden wird dem Mandanten zugerechnet (§ 44 Satz 2 i.V.m. § 85 ZPO analoge Anwendung); aber: bei Verschulden des Gerichts (fehlerhafte Belehrung) kein Verschulden.
 5. **Gleichzeitiger Einspruch:** Wiedereinsetzungsantrag immer mit gleichzeitigem Einspruch verbinden (§ 45 Abs. 2 Satz 2 StPO).
 
@@ -27,7 +27,7 @@ description: "Für Wiedereinsetzung nach versäumter Einspruchsfrist — Paragra
 - **§ 45 StPO** — Form und Frist des Wiedereinsetzungsantrags: schriftlich oder protokollarisch, 1-Wochen-Frist
 - **§ 45 Abs. 2 Satz 2 StPO** — gleichzeitig mit Antrag muss die versaeumte Handlung (Einspruch) nachgeholt werden
 - **§ 46 StPO** — Entscheidung über den Antrag; Beschluss
-- **§ 180 ZPO** — Zustellungsfiktion bei Einwurf-Einschreiben
+- **§ 37 StPO i. V. m. § 180 ZPO** — Ersatzzustellung mit Einlegung in den Briefkasten, wenn die Voraussetzungen vorliegen.
 - **§ 409 Abs. 1 Nr. 7 StPO** — fehlerhafte Belehrung = Frist laeuft nicht an; kein Wiedereinsetzungsbedarf
 
 ## Entscheidungsbaum Wiedereinsetzung
@@ -39,7 +39,7 @@ Einspruchsfrist versaeumt?
 ├─ Kein Verschulden (§ 44 StPO)?
 │ ├─ Krankheit/Unfall des Mandanten → Attest + eidestattliche Versicherung
 │ ├─ Urlaub/Abwesenheit → Bescheinigung + eidesstattliche Versicherung
-│ ├─ Zustellungsfiktion § 180 ZPO widerlegen (spaetere Kenntnisnahme) → Briefkasten-Nachweis
+│ ├─ Wirksame Zustellung anhand Urkunde, Umschlag und etwaiger Gegenbelege prüfen
 │ ├─ Kanzleifehler ohne Verschulden → intern klaeren; Mandant haftet nicht für Kanzleifehler
 │ └─ Gericht hat Frist falsch berechnet → BGH-Rechtsprechung zitieren
 └─ Verschulden vorhanden → Wiedereinsetzung abgelehnt; Strafbefehl rechtskraeftig
