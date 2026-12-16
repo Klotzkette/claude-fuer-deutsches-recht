@@ -40,6 +40,35 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def vor_scheidungsdrama(path: str, data: bytes) -> bytes:
+    """Exakte Generatorstände aus 8af94edac auf die unmittelbare Vorfassung zurückführen."""
+    if (path == "scripts/build-testakte-gesamt-pdf.py"
+            and sha(data) == "8c4aa814ca1754a281b2f6c8c2586edc29066ec52e79962adfb48da3b816155e"):
+        # Nur der zusätzliche Fallzweig in Zeile 1147. Der ältere Nachweis
+        # für Autohaus und Neuralis wird anschließend unverändert geprüft.
+        lines = data.splitlines(keepends=True)
+        previous = b"".join(lines[:1146] + lines[1147:])
+        expected = PARTNERAKTEN_ADDITIONS[path][0]
+    elif (path == "scripts/testakte_office_pdf.py"
+          and sha(data) == "2faf0bb06fd71be4a855b7129d58fed8738138a4a62798ca96911512aa5fda74"):
+        # Import in Zeile 23 und der Excel-Sonderweg in Zeilen 162 bis 171.
+        lines = data.splitlines(keepends=True)
+        selection = (
+            b"    candidates = [\n"
+            b"        p\n"
+            b"        for p in paths\n"
+            b'        if p.suffix.lower().lstrip(".") in OFFICE_EXTS and valid_office_container(p)\n'
+            b"    ]\n"
+        )
+        previous = b"".join(lines[:22] + lines[23:161] + [selection] + lines[171:])
+        expected = "6db5ba03c30f388ae80d17eda040dd85ca9c08acdc6b0b8d17c3b1c7dfac9473"
+    else:
+        return data
+    if sha(previous) != expected:
+        raise ValueError(f"Generator vor dem Familienkurs nicht bytegleich rekonstruierbar: {path}")
+    return previous
+
+
 def pdf_facts(data):
     reader = PdfReader(io.BytesIO(data))
     text = "\n".join(page.extract_text() or "" for page in reader.pages)
@@ -56,6 +85,8 @@ def checked_file(root, record, *, generator=False):
     if not file.is_file():
         raise ValueError(f"Reguläre Quelle fehlt: {path}")
     data = file.read_bytes()
+    if generator and sha(data) != record["sha256"]:
+        data = vor_scheidungsdrama(path.as_posix(), data)
     digest = sha(data)
     if digest != record["sha256"]:
         addition = PARTNERAKTEN_ADDITIONS.get(path.as_posix()) if generator else None

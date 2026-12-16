@@ -23,7 +23,7 @@ from PIL import Image
 from pypdf import PdfReader
 import pdfplumber
 
-from bav_konzern_verify import verify_inventory, INVENTORY, PARTNERAKTEN_ADDITIONS, sha
+from bav_konzern_verify import verify_inventory, INVENTORY, PARTNERAKTEN_ADDITIONS, sha, vor_scheidungsdrama, checked_file
 from testakte_file_filter import include_in_working_dump
 from testakte_grundakte import check_intake_member
 from testakte_einzelpdf_common import document_arcname_pairs
@@ -259,11 +259,25 @@ def mutation_regression(root):
                 return
             raise AssertionError("Manipulation wurde nicht erkannt")
         for generator in inventory["generators"]:
-            addition = PARTNERAKTEN_ADDITIONS.get(generator["path"])
+            name = generator["path"]
+            addition = PARTNERAKTEN_ADDITIONS.get(name)
+            path = copy / name
+            current = path.read_bytes()
+            original = vor_scheidungsdrama(name, current)
+            if current != original:
+                assert sha(checked_file(copy, generator, generator=True)) == generator["sha256"]
+                assert vor_scheidungsdrama("anderer/pfad.py", current) == current
+                for marker in (b"scheidungsdrama", b"SCHEIDUNGSDRAMA"):
+                    if marker in current:
+                        path.write_bytes(current.replace(marker, b"fremde_akte", 1))
+                        rejected()
+                path.write_bytes(current + b"\n# ungebundene Aenderung\n")
+                rejected()
+                path.write_bytes(original)
+                assert sha(checked_file(copy, generator, generator=True)) == generator["sha256"]
             if not addition:
+                path.write_bytes(current)
                 continue
-            path = copy / generator["path"]
-            original = path.read_bytes()
             if sha(original) == addition[0]:
                 _, first, last = addition
                 lines = original.splitlines(keepends=True)
@@ -279,7 +293,7 @@ def mutation_regression(root):
                 assert sha(path.read_bytes()) == generator["sha256"]
             path.write_bytes(original + b"\n# ungebundene Aenderung\n")
             rejected()
-            path.write_bytes(original)
+            path.write_bytes(current)
 
         source = copy / inventory["cases"][0]["sources"][0]["path"]
         original = source.read_bytes()
