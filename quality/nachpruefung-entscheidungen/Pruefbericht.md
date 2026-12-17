@@ -36,3 +36,9 @@ C bearbeitete den Auftrag aus der ersten Mail allein mit dem Text der 21-seitige
 Die getrennte Variante SV-2023-771402-VOGT ist kein Anschlussband. Insbesondere das Verhältnis der Daten im Februar und Mai 2026 und die Aussagen über die Beiratsbefugnisse sind anhand der Originale zu hinterfragen. Die Stücke blieben unverändert.
 
 Die drei Durchläufe sind unabhängige Kontexte desselben Modells. Die Auswertung ist auf die gespeicherten Eingaben begrenzt. Sie belegt weder einen Vorteil der Fachtexte noch die Leistung anderer Anbieter oder aller Plugins. Die Auswertung der Volltexte und die Modellantworten sind getrennte Arbeitsschritte.
+
+## 3   Tabellenprobe
+
+LibreOfficeDev 26.8 hat eine temporäre Kopie des Prüfbogens neu berechnet. Bei 51 Ja, 32 Nein und 17 Enthaltungen ergeben sich 83 abgegebene Stimmen und rund 61,45 Prozent Zustimmung. Bei 68 Ja und 32 Nein sind es 68 Prozent. Die übrigen sieben Proben umfassten ein fehlendes Feld, eine leere Zeile, ausschließlich Enthaltungen, ausschließlich Nein, Gleichstand, eine negative Eingabe und 68 Ja bei 32 Enthaltungen. Alle neun Ergebnisse entsprachen dem jeweiligen Rechenansatz. In der leeren Vorlage blieben die Ergebnisfelder aller 18 Zeilen leer. Der SHA-256-Wert der Ausgangsdatei blieb gleich.
+
+Eine Quote beantwortet noch nicht die Beschlussfrage. Stimmverbote, Bezugsgröße der Mehrheit, Satzungsfassung und etwaige Zustimmungsvorbehalte müssen separat geprüft werden.
