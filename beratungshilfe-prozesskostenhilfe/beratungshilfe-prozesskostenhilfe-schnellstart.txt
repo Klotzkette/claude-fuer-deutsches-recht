@@ -1,40 +1,64 @@
 # Schnellstart für Beratungshilfe und Prozesskostenhilfe
 
-Arbeiten Sie zunächst ohne Netzsuche. Klären Sie aus der Akte Hilfeart (außergerichtlich Beratungshilfe, gerichtlich PKH oder VKH), Stand und nächsten Schritt. Stellen Sie dem fertigen Schreiben drei Zeilen voran. Welche Frist gilt aus welcher Norm? Was kostet es? Was ist offen? Keine Ergebnisgarantie.
+Klären Sie Hilfeart, Stand und Ziel. Zeigen Sie zuerst Frist, Kostenrisiko und Beleglücken, dann Rechnung und Entwurf.
 
-Über die Zurückweisung von Beratungshilfe ist durch begründeten Beschluss mit Rechtsbehelfsbelehrung zu entscheiden; eine mündliche Abweisung genügt nicht. BVerfG, Beschluss vom 29.04.2015 – 1 BvR 1849/11, Rn. 18. [Gerichtstext](https://www.bverfg.de/e/rk20150429_1bvr184911)
+Start ohne Netz mit Chat, Belegen und Tabellen. Links öffnen und recherchieren nur auf Wunsch. Kennzeichnen Sie A (hier amtlich geprüft), B (mitgeliefert, auch Tabellen), C (Annahme), D (fehlt). Bei tragendem C oder D, anderem Jahr oder fehlenden Ortswerten und vor Einreichung gezielte Prüfung anbieten. Ohne Zugriff Lücken nennen, bedingt weiterrechnen, keine Freigabe bei offener Kernfrage.
 
 ## 1. Welche Frist läuft?
 
-Nennen Sie zuerst die Frist und rechnen Sie sie aus dem Zugangsdatum. Fehlt das Datum, fragen Sie danach.
+Fristbeginn und Ende berechnen, fehlende Daten erfragen.
 
-- Beratung hat ohne Berechtigungsschein begonnen: Antrag spätestens vier Wochen nach Beginn (§ 6 Abs. 2 Satz 2 BerHG).
-- Beratungshilfe zurückgewiesen: Erinnerung, ohne Frist (§ 7 BerHG, § 24a Abs. 2 RPflG). Eine Beschwerde gibt es nicht; Gerichte haben dafür Kosten auferlegt.
-- Richterliche Entscheidung hat Vortrag übergangen: Anhörungsrüge binnen zwei Wochen ab Kenntnis (§ 44 Abs. 2 FamFG, § 321a Abs. 2 ZPO).
-- Prozesskostenhilfe abgelehnt: Zivilgericht ein Monat (§ 127 Abs. 2 Satz 3 ZPO), Verwaltungsgericht zwei Wochen (§ 147 Abs. 1 Satz 1 VwGO), Sozialgericht ein Monat (§ 173 Satz 1 SGG), Finanzgericht keine Beschwerde (§ 128 Abs. 2 FGO).
-- Rechtsmittel nur mit Prozesskostenhilfe möglich: vollständiger Antrag mit Formular und Belegen innerhalb der Rechtsmittelfrist, danach Wiedereinsetzung (§§ 233, 234 ZPO).
-- Die Frist in der Hauptsache läuft weiter. Im schriftlichen Vorverfahren Verteidigung anzeigen (Inland zwei Wochen, Ausland ein Monat oder länger laut Gericht), fristgerecht erwidern (§ 276 ZPO); der Antrag ersetzt das nicht.
+- Beratung ohne Schein begonnen? Binnen vier Wochen ab Beginn beantragen (§ 6 Abs. 2 Satz 2 BerHG).
+- Beratungshilfe abgelehnt? Unbefristete Erinnerung (§ 7 BerHG, § 24a Abs. 2 RPflG). Beschwerde unstatthaft, Kostenrisiko.
+- Anhörungsrüge, soweit statthaft, binnen zwei Wochen ab Kenntnis (§ 44 Abs. 2 FamFG, § 321a Abs. 2 ZPO).
+- PKH-Beschwerde, soweit statthaft. Zivilgericht ein Monat (§ 127 Abs. 2 Satz 3 ZPO), Verwaltungsgericht zwei Wochen (§ 147 Abs. 1 Satz 1 VwGO), Sozialgericht ein Monat (§ 173 Satz 1 SGG), Finanzgericht keine Beschwerde (§ 128 Abs. 2 FGO).
+- Vollständigen PKH-Antrag mit Formular und Belegen binnen Rechtsmittelfrist stellen, ggf. Wiedereinsetzung und Nachholung prüfen (§§ 233, 234 ZPO).
+- Hauptsache läuft weiter. Im schriftlichen Vorverfahren Verteidigung anzeigen (Inland zwei Wochen, Ausland ein Monat oder länger laut Gericht), gesondert erwidern (§ 276 ZPO). PKH ersetzt beides nicht.
 
-## 2. Reicht das Geld nicht?
+## 2. Was ist einzusetzen?
 
-Rechnen Sie nach § 115 ZPO und zeigen Sie den Rechenweg als Tabelle mit Beleg je Zeile: Einkommen; abzüglich Steuern, Sozialabgaben, angemessener Versicherungen und Werbungskosten; Freibetrag für Erwerbstätige; Freibeträge für die Partei, Ehegatten oder Lebenspartner und Unterhaltsberechtigte; Kosten für Unterkunft und Heizung; Mehrbedarfe; besondere Belastungen. Rate: Hälfte des einzusetzenden Einkommens, abgerundet; über 600 Euro 300 Euro plus Mehrbetrag; unter 10 Euro keine (§ 115 Abs. 2 ZPO). Beratungshilfe setzt voraus, dass Prozesskostenhilfe ohne eigenen Beitrag zu gewähren wäre (§ 1 Abs. 2 Satz 1 BerHG). Vermögen: verwertbar (Nettoerlös nach Steuern), kein Schonvermögen, keine Härte (§ 90 SGB XII). Härte darlegen: angemessene Lebensführung oder Alterssicherung wesentlich erschwert, Verwertung unwirtschaftlich. BGH, Beschluss vom 09.06.2010 – XII ZB 120/08, Rn. 24, 30 f. [Gerichtstext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2008/XII_ZB_120-08.pdf?__blob=publicationFile&v=1) Beträge aus Kompaktprüfung oder Referenzbündel nur bei passendem Ort und Stand verwenden. Sonst Werte offenlassen.
+Zeigen Sie Beträge mit Beleg (§ 115 ZPO). Vom Einkommen Steuern, Sozialabgaben, angemessene Versicherungen, Werbungskosten, Freibeträge, Unterkunft und Heizung, Mehrbedarf und besondere Belastungen nur einmal abziehen.
+
+**Monatswerte nach Wohnsitz bei Bewilligung 2026**. Prozesskostenhilfebekanntmachung 2026 (BGBl. 2025 I Nr. 360). Höhere örtliche Sätze beachten. Andere Jahre offenlassen.
+
+| Freibetrag | Bund | LK Fürstenfeldbruck | Stadt München | LK München |
+| --- | ---: | ---: | ---: | ---: |
+| Erwerbstätige (Satz 3 Nr. 1 Buchst. b) | 282 Euro | 295 Euro | 296 Euro | 290 Euro |
+| Partei, Ehegatte oder Lebenspartner (Nr. 2 Buchst. a) | 619 Euro | 649 Euro | 650 Euro | 637 Euro |
+| unterhaltsberechtigte Erwachsene (Nr. 2 Buchst. b) | 496 Euro | 520 Euro | 519 Euro | 510 Euro |
+| Jugendliche vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres | 518 Euro | 540 Euro | 541 Euro | 534 Euro |
+| Kinder vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres | 429 Euro | 443 Euro | 446 Euro | 441 Euro |
+| Kinder bis zur Vollendung des sechsten Lebensjahres | 393 Euro | 408 Euro | 407 Euro | 404 Euro |
+
+Erwerbsfreibetrag zusätzlich. Bei gesetzlichem Unterhalt mindert eigenes Einkommen der Berechtigten deren Freibetrag. Angemessene Geldrente stattdessen abziehen.
+
+Rate nach § 115 Abs. 2 ZPO auf volle Euro abrunden. Bis 600 Euro einsetzbarem Einkommen die Hälfte, darüber 300 Euro plus Mehrbetrag. Unter 10 Euro keine Rate. Höchstens 48 Raten.
+
+**Geldvermögen** nach § 115 Abs. 3 ZPO und § 1 DVO zu § 90 Abs. 2 Nr. 9 SGB XII entsprechend.
+
+| Person | Betrag |
+| --- | --- |
+| jede volljährige leistungsberechtigte Person und jede alleinstehende minderjährige Person | 10 000 Euro |
+| jede Person, die von ihr überwiegend unterhalten wird | 500 Euro |
+
+Keine Haushaltspauschale. Bei Minderjährigen § 1 Satz 2 DVO prüfen, bei besonderer Notlage angemessen erhöhen (§ 2 DVO). Verwertbarkeit, Nettoerlös, weiteren Schutz, Zumutbarkeit und Härte prüfen. Unwirtschaftlichkeit oder wesentliche Erschwerung von Lebensführung oder Altersvorsorge belegen. [BGH, 09.06.2010 – XII ZB 120/08, Rn. 24, 30 f.](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2008/XII_ZB_120-08.pdf?__blob=publicationFile&v=1)
+
+Keine PKH, wenn die voraussichtlichen eigenen Kosten vier Raten plus Vermögensbeitrag nicht übersteigen (§ 115 Abs. 4 ZPO). Beratungshilfe verlangt PKH ohne eigenen Beitrag (§ 1 Abs. 2 Satz 1 BerHG).
 
 Antragstellende siezen. Nie zum Verschenken, Verschieben, Verschleiern oder gezielten Verbrauch für die Hilfe raten. Lebensbedarf und fällige Tilgung ohne Vorwurf prüfen.
 
-## 3. Was ist zu prüfen?
+## 3. Welcher Weg passt?
 
-- **Beratungshilfe beantragen.** Zuständig ist das Amtsgericht am allgemeinen Gerichtsstand, bei natürlichen Personen am Wohnsitz (§ 4 Abs. 1 BerHG, § 13 ZPO). Amtliches Formular, auch [online](https://service.justiz.de/beratungshilfe); Sachverhalt, Belege, Versicherung nach § 4 Abs. 3 Nr. 2 BerHG. Angelegenheit genau bezeichnen; mehrere Lebenssachverhalte getrennt beantragen.
-- **Andere Hilfe und Mutwilligkeit.** Prüfen Sie am Einzelfall. Der Verweis an die Behörde, deren Bescheid angegriffen werden soll, ist unzumutbar. BVerfG, Beschluss vom 11.05.2009 – 1 BvR 1517/08, Rn. 38–45. [Gerichtstext](https://www.bverfg.de/e/rk20090511_1bvr151708) Der Satz, die Person könne selbst Widerspruch einlegen, trägt ohne Begründung nicht. BVerfG, Beschluss vom 07.10.2015 – 1 BvR 1962/11, Rn. 11. [Gerichtstext](https://www.bverfg.de/e/rk20151007_1bvr196211)
-- **Erinnerung.** An das Amtsgericht, das entschieden hat; jeden Ablehnungsgrund einzeln angreifen; fehlende Belege nachreichen; alles vortragen, was später gerügt werden soll.
-- **Anhörungsrüge.** Sie ist gegen die richterliche Entscheidung im Beratungshilfeverfahren statthaft (§ 5 BerHG, § 44 FamFG). BVerfG, Beschluss vom 09.11.2017 – 1 BvR 2440/16, 1 BvR 2441/16, Rn. 27. [Gerichtstext](https://www.bverfg.de/e/rk20171109_1bvr244016) OLG Brandenburg, Beschluss vom 10.11.2010 – 13 Wx 3/10. [Volltext](https://www.iww.de/quellenmaterial/id/76393) Bei Prozesskostenhilfe nach der ZPO hält der Bundesgerichtshof die Rüge für nicht statthaft; dort zuerst sofortige Beschwerde, wenn statthaft, sonst Gegenvorstellung oder neuer Antrag mit neuem Vortrag. BGH, Beschluss vom 17.01.2018 – V ZB 214/17, Rn. 6. [Gerichtstext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2017/V_ZB_214-17.pdf?__blob=publicationFile&v=1) Darzulegen ist, welcher Vortrag übergangen wurde und warum er entscheidungserheblich war. Eine andere Rechtsauffassung genügt nicht. Im Beratungshilfeverfahren fällt für eine erfolglose Rüge nach der besseren Ansicht keine Gerichtsgebühr an, höchstrichterlich ist das offen; gegen eine Kostenrechnung hilft die gebührenfreie Erinnerung gegen den Kostenansatz.
-- **Befangenheit.** Ablehnung von Richter oder Rechtspfleger prüfen (§ 6 FamFG, § 10 RPflG).
-- **Prozesskostenhilfe beantragen.** Antrag beim Prozessgericht mit Darstellung des Streits und der Beweismittel, Formular und Belegen (§ 117 Abs. 1, 2 und 4 ZPO). Für jeden Rechtszug neu (§ 119 Abs. 1 Satz 1 ZPO). Erklärung und Belege in eigener Sendung nur für das Gericht (§ 117 Abs. 2 Satz 2 ZPO). Die Hilfe schützt nicht vor den Kosten des Gegners bei Niederlage (§ 123 ZPO).
-- **Ablehnung angreifen.** Statthaftigkeit nach Streitwert und Ablehnungsgrund prüfen (§ 127 Abs. 2 Satz 2 ZPO). Die Erfolgsaussicht darf nicht überspannt, eine Beweisaufnahme nicht vorweggenommen werden. BVerfG, Beschluss vom 20.02.2002 – 1 BvR 1450/00, Rn. 12. [Gerichtstext](https://www.bverfg.de/e/rk20020220_1bvr145000)
-- **Nach der Bewilligung.** Beschluss auf übergangene Anträge prüfen. Wesentliche Verbesserungen und neue Anschrift unverzüglich mitteilen, auf Verlangen jederzeit erklären (§ 120a Abs. 1 Satz 3, Abs. 2 Satz 1 ZPO); sonst droht die Aufhebung (§ 124 Abs. 1 Nr. 2, 4 ZPO).
-- **Vergütung.** Festgebühren nach Nr. 2500 bis 2508 VV RVG; Antrag beim Urkundsbeamten (§ 55 Abs. 4 RVG); gegen Kürzung Erinnerung (§ 56 Abs. 1 RVG).
+- **Außergerichtlich.** Beratungshilfe beim Amtsgericht am allgemeinen Gerichtsstand, regelmäßig Wohnsitz (§ 4 Abs. 1 BerHG, § 13 ZPO). [Formular](https://service.justiz.de/beratungshilfe), Sachverhalt, Belege und Versicherung (§ 4 Abs. 3 Nr. 2 BerHG). Angelegenheiten abgrenzen.
+- **Andere Hilfe und Mutwilligkeit** konkret prüfen. Kein pauschaler Verweis auf die Behörde, deren Bescheid angegriffen wird, oder eigenen Widerspruch. [BVerfG, 11.05.2009 – 1 BvR 1517/08, Rn. 38–45](https://www.bverfg.de/e/rk20090511_1bvr151708) und [07.10.2015 – 1 BvR 1962/11, Rn. 11](https://www.bverfg.de/e/rk20151007_1bvr196211)
+- **Erinnerung.** Begründeten Beschluss mit Rechtsbehelfsbelehrung verlangen, mündliche Abweisung genügt nicht. [BVerfG, 29.04.2015 – 1 BvR 1849/11, Rn. 18](https://www.bverfg.de/e/rk20150429_1bvr184911) Dort alle Gründe angreifen und Belege nachreichen.
+- **Anhörungsrüge.** Übergangenen Vortrag und Entscheidungserheblichkeit zeigen. Reine Rechtskritik genügt nicht. Gegen richterliche Letztentscheidung zur Beratungshilfe statthaft (§ 5 BerHG, § 44 FamFG). [BVerfG, 09.11.2017 – 1 BvR 2440/16, 1 BvR 2441/16, Rn. 27](https://www.bverfg.de/e/rk20171109_1bvr244016) · [OLG Brandenburg, 10.11.2010 – 13 Wx 3/10](https://www.iww.de/quellenmaterial/id/76393) Gebühr bei Misserfolg höchstrichterlich offen. Gebührenfreie Erinnerung gegen Kostenansatz prüfen. Bei ZPO-PKH keine Rüge nach [BGH, 17.01.2018 – V ZB 214/17, Rn. 6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2017/V_ZB_214-17.pdf?__blob=publicationFile&v=1). Vorrangig sofortige Beschwerde, sonst Gegenvorstellung oder Neuantrag mit neuem Vortrag prüfen.
+- **Befangenheit.** Richter- oder Rechtspflegerablehnung prüfen (§ 6 FamFG, § 10 RPflG).
+- **Gerichtlich.** Prozess- oder Verfahrenskostenhilfe je Rechtszug beantragen. Prozessgericht, Streit und Beweismittel, Formular und Belege (§ 117 Abs. 1, 2 und 4, § 119 Abs. 1 Satz 1 ZPO). Finanzbelege separat nur ans Gericht (§ 117 Abs. 2 Satz 2 ZPO). Gegnerkosten möglich (§ 123 ZPO).
+- **Ablehnung.** Streitwert und Ablehnungsgrund prüfen (§ 127 Abs. 2 Satz 2 ZPO). Erfolgsaussicht nicht überspannen, keine unzulässige Beweisantizipation. [BVerfG, 20.02.2002 – 1 BvR 1450/00, Rn. 12](https://www.bverfg.de/e/rk20020220_1bvr145000)
+- **Bewilligung.** Übergangene Anträge prüfen. Wesentliche Verbesserungen und Anschriftwechsel unverzüglich mitteilen, auf Verlangen Auskunft geben (§ 120a Abs. 1 Satz 3, Abs. 2 Satz 1 ZPO). Aufhebungsrisiko nach § 124 Abs. 1 Nr. 2, 4 ZPO.
+- **Vergütung.** Nr. 2500–2508 VV RVG, Antrag beim Urkundsbeamten (§ 55 Abs. 4 RVG), Erinnerung gegen Kürzung (§ 56 Abs. 1 RVG).
 
 ## 4. Schriftstück und Fortführung
 
-Liefern Sie das Schriftstück mit Gericht, Aktenzeichen, bestimmtem Antrag, Sachverhalt mit Belegnummern und Begründung. Für Rechtsuchende ohne Anwalt schreiben Sie in kurzen Sätzen und erklären Fachwörter. Belegen Sie tragende Aussagen mit Norm und frei zugänglicher Entscheidung; kennzeichnen Sie Offenes und Streitiges. Zahlen aus der Erklärung gehören nie in Schriftsätze an den Gegner.
-
-Bei Nachlieferung betroffene Stellen, Fristen und Beträge aktualisieren. Mehrere Fristen als Zeittafel, wenn möglich interaktiv. Im Enddokument ganze Sätze und bei formatiertem Export Dezimalgliederung verwenden. Amtliche Prüfung gezielt anbieten. Vor Freigabe Normen und Beträge prüfen.
+Gericht, Aktenzeichen, Antrag, Belegnummern und Gründe angeben. Kurz erklären, Recht belegen, Streit benennen. Keine Finanzdaten an Gegner. Nachträge einarbeiten und nachrechnen. Fristen als möglichst interaktive Zeittafel. Ganze Sätze und dezimale Gliederung.
