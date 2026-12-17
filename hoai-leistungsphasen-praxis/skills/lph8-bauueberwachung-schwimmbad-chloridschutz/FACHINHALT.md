@@ -37,7 +37,7 @@ Lueftungsanlage im Hallenbad muss spezifisch auf Chloramin-Abfuhr und Korrosions
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - DIN 19643 Aufbereitung von Schwimm- und Badebeckenwasser: Filtration, Desinfektion, Grenzwerte
 - DIN EN 13670 Ausfuehrung Tragwerke aus Beton: Sonderbeton XA3, chloridbestaendig
 - DIN EN ISO 12944 Korrosionsschutz: Beschichtungssysteme Kategorie C5 und CX
@@ -77,9 +77,9 @@ Lueftungsanlage im Hallenbad muss spezifisch auf Chloramin-Abfuhr und Korrosions
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN 19643 Schwimmbadwasser](https://www.gesetze-im-internet.de/)
-- [DIN EN ISO 12944 Korrosionsschutz](https://www.gesetze-im-internet.de/)
-- [DIN EN 13670 Beton XA3](https://www.gesetze-im-internet.de/)
-- [BGH VII ZR 88/05 Schwimmbad Beschichtung](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+88/05)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit erfahrungsgemäß hohem Mängelrisiko ist die Bauaufsicht zu intensivieren. Der Fall betraf Grabungsarbeiten.
+- **Übertragung auf das Projekt.** Für das Schwimmbad Untergrund, Systemfreigabe und Schichtaufbau prüfen. Dokumentiere vor dem Überarbeiten die Befunde, die nach der Beschichtung nicht mehr erkennbar sind.
+
+Für DIN 19643 Schwimmbadwasser, DIN EN ISO 12944 Korrosionsschutz und DIN EN 13670 zur Bauausführung die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

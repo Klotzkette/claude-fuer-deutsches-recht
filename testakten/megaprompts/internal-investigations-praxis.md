@@ -253,7 +253,8 @@ Strukturiert die Vorbereitung, Durchführung und Nachbereitung von Mitarbeiterin
 | Norm | Inhalt | Quelle |
 |---|---|---|
 | § 136 StPO | Belehrung Beschuldigter | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/stpo/__136.html) |
-| § 55 StPO | Auskunftsverweigerungsrecht | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/stpo/__55.html) |
+| § 384 Nr. 2 ZPO | Fragebezogene Zeugnisverweigerung im Zivilprozess | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/zpo/__384.html) |
+| § 55 StPO | Auskunftsverweigerungsrecht des Zeugen im Strafverfahren | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/stpo/__55.html) |
 | § 161a StPO | Zeugenpflicht gegenüber StA | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/stpo/__161a.html) |
 | § 82 BetrVG | Recht auf Betriebsratsbeistand | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/betrvg/__82.html) |
 | § 201 StGB | Verletzung der Vertraulichkeit | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/stgb/__201.html) |

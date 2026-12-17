@@ -4,6 +4,8 @@
 **Hauptskill** · [Großes M&A-Mandat über Workstreams zum fertigen Deal-Dokument führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=grosskanzlei-corporate-ma/skills/deal-os-orchestrator/SKILL.md) · [Einzelaufgabe wählen](../skills-index/grosskanzlei-corporate-ma.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
 <!-- END skill-einstieg -->
 
+**[Neuralis · Grundakte zum DRV-Bescheid](../docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md)** · Stellen Sie den Kauf eines Teilanteils und eine Kapitalerhöhung gegenüber. Verfolgen Sie Stimmrechte, Geldfluss und Vollzug bis zur nächsten Finanzierung.
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

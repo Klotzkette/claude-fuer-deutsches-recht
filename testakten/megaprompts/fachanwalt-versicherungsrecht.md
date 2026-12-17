@@ -1016,9 +1016,9 @@ Liefere eine Klageschrift oder Klageprüfung, die den AVB-Wortlaut sichtbar an d
 - [Paragraf 174 VVG](https://www.gesetze-im-internet.de/vvg_2008/__174.html)
 - [Paragraf 175 VVG](https://www.gesetze-im-internet.de/vvg_2008/__175.html)
 - [Paragraf 9 ZPO](https://www.gesetze-im-internet.de/zpo/__9.html)
-- [BGH, Urteil vom 14. Juli 2021, IV ZR 153/20](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Gericht=bgh&anz=1&nr=120751&pos=0)
-- [BGH, Urteil vom 26. Juni 2019, IV ZR 19/18](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2019-6-26&Gericht=bgh&Sort=3&anz=22&nr=97412&pos=13)
-- [BGH, Urteil vom 18. Dezember 2019, IV ZR 65/19](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2019-12-18&Gericht=bgh&anz=33&nr=103178&pos=20)
+- [BGH, Urteil vom 14. Juli 2021, IV ZR 153/20](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2020/IV_ZR_153-20.pdf?__blob=publicationFile&v=1)
+- [BGH, Urteil vom 26. Juni 2019, IV ZR 19/18](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2018/IV_ZR__19-18.pdf?__blob=publicationFile&v=1)
+- [BGH, Urteil vom 18. Dezember 2019, IV ZR 65/19](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2019/IV_ZR__65-19.pdf?__blob=publicationFile&v=1)
 
 ---
 

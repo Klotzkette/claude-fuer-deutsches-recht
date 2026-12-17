@@ -5,6 +5,7 @@ import path from 'node:path';
 import { gunzipSync } from 'node:zlib';
 
 const pin = JSON.parse(fs.readFileSync(new URL('./data/werkstatt-vorfassungen-20261127.json', import.meta.url)));
+const followupPin = JSON.parse(fs.readFileSync(new URL('./data/nachpruefung-entscheidungen.json', import.meta.url)));
 const citationPin = JSON.parse(fs.readFileSync(new URL('./data/entscheidungsnachweise-20261217.json', import.meta.url)));
 const familyPin = JSON.parse(fs.readFileSync(new URL('./data/familienrecht-kurs-vorfassungen.json', import.meta.url)));
 const digest = data => createHash('sha256').update(data).digest('hex');
@@ -24,6 +25,7 @@ export function workshopReviews(root) {
   return {
     previous: loadReviews(root, pin),
     family: loadReviews(root, familyPin),
+    followup: loadReviews(root, followupPin),
     citations: loadReviews(root, citationPin),
   };
 }
@@ -47,7 +49,7 @@ function restore(row, plugin, content) {
 export function reviewedWorkshop(records, relative, plugin, content, expected) {
   // Jede einschlägige Stufe verifizieren, auch bei einer Prüfung der aktuellen Fassung.
   let matched = digest(content) === expected;
-  for (const stage of [records.citations, records.family, records.previous]) {
+  for (const stage of [records.followup, records.citations, records.family, records.previous]) {
     const row = stage?.[relative];
     if (!row) continue;
     const previous = restore(row, plugin, content);

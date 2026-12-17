@@ -46,7 +46,7 @@ Arbeitsakte zum Plugin `gewerblicher-rechtsschutz`.
 |-----|------------|------|-----------|---------|
 | 1 | Patent EP 3 218 922 B1 | § 139 PatG; Art. 25 UPCA | ACT_0188/2026 | UPC Düsseldorf |
 | 2 | Unionsmarke 018-882-188 TITANFLEX | § 14 MarkenG; Art. 9 UMV | LG Stuttgart | Marken-EV vorbereitet |
-| 3 | GeschG — Drostmann/Konstruktionsdaten | §§ 4, 6, 10, 23 GeschG | LG Stuttgart | Sicherungsantrag |
+| 3 | GeschGehG — Drostmann/Konstruktionsdaten | §§ 4, 6, 10, 23 GeschGehG | LG Stuttgart | Sicherungsantrag |
 | 4 | Design DE 88-2026 | § 42 DesignG | DPMA / LG Düsseldorf | Nach Erteilung |
 | 5 | Grenzbeschlagnahme China-Importe | VO (EU) 608/2013 | HZA Frankfurt | ZA-2026-FRA-0381 |
 
@@ -64,7 +64,7 @@ Zusätzlicher FRAND-Konflikt mit US-Schwesterfirma Vellbruck MedTech Inc. wegen 
 | Nichtigkeitsklage BPatG | 05 | §§ 81 ff. PatG; Neuheit § 3; erf. Tätigkeit § 4; Problem-Lösungs-Ansatz EPA |
 | Markenrechtsverletzung | 06 | Art. 9 UMV; § 14 MarkenG; Verwechslungsgefahr; Abmahnung |
 | UWG-Ansprüche | 06 | §§ 3–6 UWG; irreführende Praxis; Anschwärzung; ergänzender Leistungsschutz |
-| Geschäftsgeheimnisgesetz (GeschG) | 07 | §§ 2, 4, 6, 10, 23 GeschG; IT-Forensik; Strafanzeige |
+| Gesetz zum Schutz von Geschäftsgeheimnissen (GeschGehG) | 07 | §§ 2, 4, 6, 10, 23 GeschGehG; IT-Forensik; Strafanzeige |
 | Designrecht | 08 | § 2 DesignG; Neuheit, Eigenart; GGM (VO EG 6/2002); ergänzender Schutz § 4 UWG |
 | Grenzbeschlagnahme Drittlandsimporte | 09, 15 | VO (EU) 608/2013; Art. 17–23; Antrag auf Tätigwerden; Musteranalyse |
 | FRAND / Standardlizenz | 10 | EuGH C-170/13 Huawei ./. ZTE; BGH KZR 36/17; § 280 BGB |
@@ -101,7 +101,7 @@ Zusätzlicher FRAND-Konflikt mit US-Schwesterfirma Vellbruck MedTech Inc. wegen 
 | 04 | [`04_upc_klage_act_0188_2026_duesseldorf.docx`](04_upc_klage_act_0188_2026_duesseldorf.docx) | UPC-Klageschrift, Anträge, Streitwert 4,5 Mio. EUR, Verfahrensablauf |
 | 05 | [`05_bpatg_nichtigkeitsklage_4ni18_26.docx`](05_bpatg_nichtigkeitsklage_4ni18_26.docx) | BPatG-Nichtigkeitsklage Bochstädt, Widerlegung NK1/NK2, Hilfsanträge |
 | 06 | [`06_markenrecht_titanflex_uwg.docx`](06_markenrecht_titanflex_uwg.docx) | Marke TITANFLEX vs. TitanFlex Pro, Verwechslungsgefahr, UWG-Ansprüche, Abmahnung |
-| 07 | [`07_geschg_drostmann_konstruktionsdaten.docx`](07_geschg_drostmann_konstruktionsdaten.docx) | GeschG-Verletzung, IT-Forensik, Drostmann-Sachverhalt, § 23 GeschG |
+| 07 | [`07_geschg_drostmann_konstruktionsdaten.docx`](07_geschg_drostmann_konstruktionsdaten.docx) | GeschGehG-Verletzung, IT-Forensik, Drostmann-Sachverhalt, § 23 GeschGehG |
 | 08 | [`08_design_de882026.docx`](08_design_de882026.docx) | Eingetragenes Design DE 88-2026, Schutzvoraussetzungen, Verletzung, ergänzender Schutz |
 | 09 | [`09_zollvorbehalt_vo_608_2013.docx`](09_zollvorbehalt_vo_608_2013.docx) | VO 608/2013, Antrag HZA Frankfurt, China-Importe, MDR-Compliance |
 | 10 | [`10_frand_lizenzstreit_usa.docx`](10_frand_lizenzstreit_usa.docx) | FRAND-Erklärung US-Schwesterfirma, Auswirkung UPC, EuGH C-170/13 |
@@ -146,7 +146,7 @@ Zusätzlicher FRAND-Konflikt mit US-Schwesterfirma Vellbruck MedTech Inc. wegen 
 | [`emails/2026-02-22_upc_duesseldorf_eingangsbestaetigung.eml`](emails/2026-02-22_upc_duesseldorf_eingangsbestaetigung.eml) | UPC-Registratur Düsseldorf: Eingangsbestätigung ACT_0188/2026 |
 | [`emails/2026-03-10_zoll_frankfurt_grenzbeschlagnahme_anzeige.eml`](emails/2026-03-10_zoll_frankfurt_grenzbeschlagnahme_anzeige.eml) | HZA Frankfurt: amtswegige Zuückhaltung 14 Titanschäfte aus China (Zhejiang MedTech) |
 | [`emails/2026-04-02_titanortho_an_kanzlei_settlement_proposal.eml`](emails/2026-04-02_titanortho_an_kanzlei_settlement_proposal.eml) | TitanOrtho (RA Kowalczyk, Wroclaw): Vergleichsangebot (2 % Lizenz, 180.000 EUR Schadensersatz) |
-| [`emails/2026-04-18_drostmann_zeugenvorladung.eml`](emails/2026-04-18_drostmann_zeugenvorladung.eml) | RA Dr. Karstens an RA Stierle (Bev. Drostmann): Zeugenvorladung GeschG-Verfahren, § 23 GeschG |
+| [`emails/2026-04-18_drostmann_zeugenvorladung.eml`](emails/2026-04-18_drostmann_zeugenvorladung.eml) | RA Dr. Karstens an RA Stierle (Bev. Drostmann): Zeugenvorladung GeschGehG-Verfahren, § 23 GeschGehG |
 | [`emails/2026-04-27_zoll_frankfurt_zweite_zurueckhaltung.eml`](emails/2026-04-27_zoll_frankfurt_zweite_zurueckhaltung.eml) | HZA Frankfurt: Bewilligung des Antrags auf Tätigwerden und Zurückhaltung weiterer 40 Titanschäfte, Frist zehn Arbeitstage |
 
 ---
@@ -185,15 +185,15 @@ Zusätzlicher FRAND-Konflikt mit US-Schwesterfirma Vellbruck MedTech Inc. wegen 
 - [§ 19 MarkenG](https://dejure.org/gesetze/MarkenG/19.html) — Auskunft Marke
 - [§ 4 Nr. 3 UWG](https://dejure.org/gesetze/UWG/4.html) — Nachahmung
 - [§ 5 UWG](https://dejure.org/gesetze/UWG/5.html) — Irreführende Werbung
-- [§ 2 GeschG](https://dejure.org/gesetze/GeschG/2.html) — Definitionen Geschäftsgeheimnis
-- [§ 4 GeschG](https://dejure.org/gesetze/GeschG/4.html) — Verletzungshandlungen
-- [§ 6 GeschG](https://dejure.org/gesetze/GeschG/6.html) — Unterlassung GeschG
-- [§ 23 GeschG](https://dejure.org/gesetze/GeschG/23.html) — Straftatbestand
+- [§ 2 GeschGehG](https://www.buzer.de/2_GeschGehG.htm) — Definitionen Geschäftsgeheimnis
+- [§ 4 GeschGehG](https://www.buzer.de/4_GeschGehG.htm) — Verletzungshandlungen
+- [§ 6 GeschGehG](https://www.buzer.de/6_GeschGehG.htm) — Unterlassung GeschGehG
+- [§ 23 GeschGehG](https://www.buzer.de/23_GeschGehG.htm) — Straftatbestand
 - [§ 42 DesignG](https://dejure.org/gesetze/DesignG/42.html) — Designverletzung
 - [Art. 33 UPCA](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A42013A0620%2801%29) — Zuständigkeit UPC
 - [Art. 62 UPCA](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A42013A0620%2801%29) — Einstweilige Verfügung UPC
 - [VO (EU) 608/2013](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32013R0608) — Grenzbeschlagnahme
 - [Art. 9 UMV 2017/1001](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32017R1001) — Unionsmarkenrecht
 - [EuGH C-170/13](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A62013CJ0170) — Huawei ./. ZTE (FRAND)
-- [BGH X ZR 60/17](https://openjur.de/u/2163494.html) — Pemetrexed II (Äquivalenz)
+- [BGH, Urteil vom 14.06.2016 – X ZR 29/15, Pemetrexed](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KORE308522016/KORE308522016.html), Rn. 52, 54, 60–61 – offenbart die Beschreibung mehrere konkrete Mittel für dieselbe Wirkung und nennt der Anspruch nur eines, scheidet Äquivalenz regelmäßig aus. Beim Implantat prüfen, ob die andere Ausführung konkret beschrieben ist oder sich erst aus einer allgemeinen Lehre ableiten lässt.
 - [VO (EU) 2017/745](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32017R0745) — Medizinprodukteverordnung

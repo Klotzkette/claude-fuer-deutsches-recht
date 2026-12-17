@@ -59,7 +59,7 @@ Bei Krimpfort setzt die Bauleitung einen Termin für funktionsbereite Türen, di
 
 Die folgenden Anker sind fallbezogen anzuwenden; den jeweils dokumentierten Quellenstatus in der [Entscheidungskarte](../../references/hauptworkflow-entscheidungen.md) beachten. Frühere Prüfung bedeutet keine neue Volltextverifikation.
 
-- [BGH, Urteil vom 08.08.2019, VII ZR 34/18, Rn. 17, 29–30 und 35](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2019-8-8&Gericht=bgh&anz=10&nr=101195&pos=9): Vergütung der über zehn Prozent hinausgehenden Mehrmenge ohne abweichende Preisvereinbarung. **Grenze:** Keine direkte Aussage für Zusatzleistung, Kranstillstand oder § 650c BGB.
+- [BGH, Urteil vom 08.08.2019, VII ZR 34/18, Rn. 17, 29–30 und 35](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2018/VII_ZR__34-18.pdf?__blob=publicationFile&v=1): Vergütung der über zehn Prozent hinausgehenden Mehrmenge ohne abweichende Preisvereinbarung. **Grenze:** Keine direkte Aussage für Zusatzleistung, Kranstillstand oder § 650c BGB.
 
 - [BGH, Urteil vom 08.08.2019 – VII ZR 34/18](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2018/VII_ZR__34-18.pdf?__blob=publicationFile&v=1): Rn.17–20 und 27–29: Preisabrede vorrangig; tatsächlich erforderliche Kosten bei reiner Mehrmenge. **Grenze:** Keine pauschale Übertragung auf §2 Absatz5/6 VOB/B.
 

@@ -46,9 +46,9 @@ Die folgende Tabelle nennt je Gericht einen repräsentativen Einstieg. Sie ist e
 | OLG Braunschweig | `7 U 293/21`, Beschl. v. 28.02.2024 | Hypothetische Billigung; nach C-666/23 und VIa ZR 26/24 zu qualifizieren. |
 | OLG Bremen | `2 U 75/25`, Urt. v. 08.01.2026 | EA288/Höhenabschaltung/Thermofenster, anwaltlich veröffentlicht. |
 | OLG Celle | `16 U 69/24`, Urt. v. 04.12.2025 | EA288/Thermofenster/Höhenabschaltung, anwaltlich veröffentlicht. |
-| OLG Dresden | `3 U 604/25`, Urt. v. 09.09.2025 | EA288/Fahrkurvenerkennung, anwaltlich veröffentlicht. |
-| OLG Düsseldorf | `I-6 U 146/22`, Urt. v. 28.11.2024 | EA288/Fahrkurvenerkennung, anwaltlich veröffentlicht. |
-| OLG Frankfurt am Main | `8 U 131/21`, Urt. v. 12.11.2025 | EA288/Thermofenster/Fahrkurve, anwaltlich veröffentlicht. |
+| OLG Dresden | `3 U 604/25`, Urt. v. 09.09.2025 | Fahrkurvenerkennung und nach dem Update fortbestehende Umgebungsdruckkorrektur. [Abschrift](https://www.gansel-rechtsanwaelte.de/g/oC1Yvyfe), PDF-S. 9–11, 19. |
+| OLG Düsseldorf | `I-6 U 146/22`, Urt. v. 28.11.2024 | EA288/Fahrkurvenerkennung. Listendatum vor Zitat bestätigen. |
+| OLG Frankfurt am Main | `8 U 131/21`, Urt. v. 10.11.2025 | Thermofenster trägt den Zuspruch. Fahrkurve offen. [Abschrift](https://www.gansel-rechtsanwaelte.de/g/VCPkymTQ), PDF-S. 10, 13. |
 | OLG Hamburg | `5 U 69/21`, Urt. v. 18.04.2024 | Mercedes/Thermofenster, frei veröffentlichte Differenzschaden-Entscheidung. |
 | OLG Hamm | `I-8 U 87/25`, Urt. v. 29.06.2026 | EA288/Umgebungsluftdruck, anwaltlich veröffentlicht. |
 | OLG Karlsruhe | `8 U 250/22`, Urt. v. 12.05.2025 | EA288/Umgebungsdruckkorrektur, anwaltlich veröffentlicht. |

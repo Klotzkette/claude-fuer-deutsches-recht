@@ -42,7 +42,7 @@ Prüfe amtliche Normfassungen und einschlägige Rechtsprechung vor Verwendung; k
 
 - [Paragraf 843 BGB](https://www.gesetze-im-internet.de/bgb/__843.html): Mehrbedarf, Rente und Kapitalabfindung.
 - [Paragraf 287 ZPO](https://www.gesetze-im-internet.de/zpo/__287.html), [Paragraf 116 SGB X](https://www.gesetze-im-internet.de/sgb_10/__116.html) und [Paragraf 630h BGB](https://www.gesetze-im-internet.de/bgb/__630h.html).
-- [BGH, Urteil vom 03.02.2009, Az. VI ZR 183/08](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=47069), amtlicher Leitsatz: Tabellenorientierung beim Haushaltsführungsschaden, soweit keine abweichenden konkreten Gesichtspunkte vorliegen. Kein aktueller Stundensatz und keine spezielle Arzthaftungsentscheidung.
+- [BGH, Urteil vom 03.02.2009, Az. VI ZR 183/08](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VI_ZS/2008/VI_ZR_183-08.pdf?__blob=publicationFile&v=1), amtlicher Leitsatz: Tabellenorientierung beim Haushaltsführungsschaden, soweit keine abweichenden konkreten Gesichtspunkte vorliegen. Kein aktueller Stundensatz und keine spezielle Arzthaftungsentscheidung.
 
 Amtlichen BGH-Leitsatz am 22.09.2026 erneut im Suchauszug geprüft; Volltextabruf weiterhin gesperrt. Keine Randnummer oder umfassende Aktualitätsprüfung behaupten.
 

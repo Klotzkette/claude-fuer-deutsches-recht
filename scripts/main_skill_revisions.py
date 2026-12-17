@@ -510,6 +510,10 @@ def fachkorrektur_vorfassung(root, topic, relative, row, current, plugin):
     owner = fachkorrektur_owner(relative)
     if plugin is not None and plugin != owner:
         raise ValueError("Falsches Plugin der belegten Fachkorrektur")
+    # Auch beim direkten Aufruf die nachgelagerte Quellenrevision
+    # pfad- und inhaltsgebunden bis zum Stand des Fachregisters zurückführen.
+    from werkstatt_edition import before_followup
+    current = before_followup(root, str(relative), current, plugin=owner)
     if "ersetzung" not in row:
         return archived_fachtext(root, base, relative, row, current, None)
     previous, revised = (text.encode("utf-8") for text in row["ersetzung"])
@@ -696,6 +700,12 @@ def historical_bytes(root, path, expected, *, plugin=None):
     current = previous_edition(root, path.relative_to(root).as_posix(), live, plugin=plugin)
     if digest(live) == expected:
         return live
+    # Ein Prüfprofil kann sich auf die unmittelbar vor der Nachprüfung
+    # veröffentlichte Fassung beziehen, auch wenn davor weitere Editionen liegen.
+    from werkstatt_edition import before_followup
+    prior = before_followup(root, path.relative_to(root).as_posix(), live, plugin=plugin)
+    if digest(prior) == expected:
+        return prior
     relative = path.relative_to(root)
     if (len(relative.parts) == 4 and relative.parts[0] == "gerichtsplugins"
             and relative.parts[2:] == ("testakte", "README.md")

@@ -12,7 +12,7 @@ const current = readFileSync(join(root, name));
 const { plugin, after_sha256: expected } = records.citations[name];
 
 test('Linkkorrektur und frühere Werkstatt bleiben unabhängig nachweisbar', () => {
-  for (const hash of [expected, records.citations[name].before_sha256, records.previous[name].before_sha256]) {
+  for (const hash of [records.followup[name].after_sha256, expected, records.citations[name].before_sha256, records.previous[name].before_sha256]) {
     assert.equal(reviewedWorkshop(records, name, plugin, current, hash), true);
   }
   assert.equal(reviewedWorkshop(records, name, plugin, Buffer.concat([current, Buffer.from(' ')]), expected), false);
@@ -20,7 +20,7 @@ test('Linkkorrektur und frühere Werkstatt bleiben unabhängig nachweisbar', () 
 });
 
 test('Selbst ein passender aktueller Hash heilt keinen beschädigten Vorbeleg', () => {
-  for (const stage of ['citations', 'previous']) {
+  for (const stage of ['followup', 'citations', 'previous']) {
     const broken = { ...records, [stage]: { [name]: { ...records[stage][name], reverse: [] } } };
     assert.equal(reviewedWorkshop(broken, name, plugin, current, expected), false);
   }

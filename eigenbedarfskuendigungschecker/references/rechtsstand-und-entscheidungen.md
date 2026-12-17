@@ -38,7 +38,7 @@ Ergänzend bei konkretem Anlass Paragrafen 126, 126a, 126b, 130, 174, 242, 280, 
 
 ### 1.2.5. Nutzungswunsch und Verwertung
 
-[BGH, Urteil vom 24.09.2025, VIII ZR 289/23](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&nr=143084&Gericht=bgh), amtlicher Leitsatz geprüft: Geplanter Umbau und Verkauf der bisherigen eigenen Wohnung schließen den Bedarf an der vermieteten Wohnung nicht pauschal aus, wenn diese während des Umbaus und anschließend dauerhaft selbst genutzt werden soll. Kein Freibrief für Vorratskündigung oder Verkauf der gekündigten Wohnung als angeblichen Eigenbedarf.
+[BGH, Urteil vom 24.09.2025, VIII ZR 289/23](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2023/VIII_ZR_289-23.pdf?__blob=publicationFile&v=1), amtlicher Leitsatz geprüft: Geplanter Umbau und Verkauf der bisherigen eigenen Wohnung schließen den Bedarf an der vermieteten Wohnung nicht pauschal aus, wenn diese während des Umbaus und anschließend dauerhaft selbst genutzt werden soll. Kein Freibrief für Vorratskündigung oder Verkauf der gekündigten Wohnung als angeblichen Eigenbedarf.
 
 ### 1.2.6. Spätere Nichtnutzung
 

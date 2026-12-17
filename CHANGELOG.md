@@ -1,3 +1,7 @@
+## Neuralis und gerichtliche Fundstellen
+
+Die [Neuralis-Arbeitsakte](docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md) trennt Ausgangsbescheid, Änderungsurkunde, Vorschläge und Archiv. Die [Quellenprüfung](quality/nachpruefung-entscheidungen/Pruefbericht.md) dokumentiert tragende Passagen, Grenzen und offene Abrufe. Die [Kostenhilfe 1.1.3](docs/releases/beratungshilfe-prozesskostenhilfe-v1.1.3.md) beschreibt den Umgang mit fehlenden Volltexten.
+
 ## Kostenhilfe 1.1.2 und gerichtliche Fundstellen
 
 Die [Kostenhilfe](docs/releases/beratungshilfe-prozesskostenhilfe-v1.1.2.md) prüft Instandhaltung, das Zusammenwirken mehrerer Abzüge und die versandfertigen Unterlagen. Der [Prüfbericht zu den Hinweisen von psysm](quality/entscheidungsnachweise-2026-12-17/Pruefbericht.md) ordnet die Linkbefunde aus #770 ein und enthält die Direktnachweise zu den BGH-Entscheidungen.

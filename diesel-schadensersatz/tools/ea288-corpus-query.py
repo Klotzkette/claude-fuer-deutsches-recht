@@ -55,7 +55,9 @@ SEARCH_FIELDS = (
 )
 LIVE_CHECK_NOTICE = (
     "Nutzermaterial: Gericht, Datum, Aktenzeichen, Tenor und tragende Passage vor "
-    "Schriftsatzverwendung am Volltext oder in einer amtlichen Quelle live prüfen."
+    "Schriftsatzverwendung am Volltext oder in einer amtlichen Quelle live prüfen. "
+    "Technische Suchmerkmale können offen geblieben sein. Beträge können Rückabwicklungen "
+    "vor Nutzungsabzug betreffen. Bei Klageabweisung kann der Wert 0 stehen."
 )
 EXPECTED_ROOT_FIELDS = {"titel", "stand", "hinweis", "anzahl", "entscheidungen"}
 EXPECTED_FIELDS = {
@@ -355,8 +357,8 @@ def render_markdown(
         return "\n".join(lines) + "\n"
     lines.extend(
         [
-            "| Typ | Gericht | Datum | Az. | Modell | Einrichtung | Betrag EUR | Volltext |",
-            "| --- | --- | --- | --- | --- | --- | ---: | --- |",
+            "| Typ | Gericht | Datum | Az. | Modell | Suchmerkmale | Betrag EUR | Volltext | Prüfhinweis |",
+            "| --- | --- | --- | --- | --- | --- | ---: | --- | --- |",
         ]
     )
     for record in records:
@@ -375,6 +377,7 @@ def render_markdown(
                     _escape_markdown(record.get("abschalteinrichtung")),
                     _format_amount(record.get("differenzschaden_eur")),
                     full_text,
+                    _escape_markdown((record.get("quelle") or "").partition(" · ")[2] or "–"),
                 )
             )
             + " |"

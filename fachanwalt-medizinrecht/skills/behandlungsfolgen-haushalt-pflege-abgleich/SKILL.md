@@ -44,7 +44,7 @@ Beachte [Zitierweise](../../references/zitierweise.md), soweit verfügbar. Mediz
 - [Paragraf 843 BGB](https://www.gesetze-im-internet.de/bgb/__843.html): Mehrbedarf, Rente und Kapitalabfindung.
 - [Paragraf 287 ZPO](https://www.gesetze-im-internet.de/zpo/__287.html) und [Paragraf 116 SGB X](https://www.gesetze-im-internet.de/sgb_10/__116.html): Schadensschätzung und zweck- sowie zeitraumbezogener Anspruchsübergang.
 - [Paragraf 630h BGB](https://www.gesetze-im-internet.de/bgb/__630h.html): differenzierte Beweisregeln.
-- [BGH, Urteil vom 03.02.2009, Az. VI ZR 183/08](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=47069), amtlicher Leitsatz: Tabellenorientierung bei Haushaltsführungsschaden bei fehlenden abweichenden konkreten Gesichtspunkten. Kein aktueller Preisanker und keine spezielle Arzthaftungsentscheidung. Am 14.09.2026 im amtlichen Suchauszug geprüft; Volltextabruf gesperrt. Tabelleninhalt oder Randnummern nicht erfinden.
+- [BGH, Urteil vom 03.02.2009, Az. VI ZR 183/08](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VI_ZS/2008/VI_ZR_183-08.pdf?__blob=publicationFile&v=1), amtlicher Leitsatz: Tabellenorientierung bei Haushaltsführungsschaden bei fehlenden abweichenden konkreten Gesichtspunkten. Kein aktueller Preisanker und keine spezielle Arzthaftungsentscheidung. Tabelleninhalt oder Randnummern nicht erfinden.
 
 ## 5. Ausgabeformat
 

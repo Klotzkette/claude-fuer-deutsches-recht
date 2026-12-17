@@ -310,7 +310,7 @@ Die folgenden Anker sind fallbezogen anzuwenden; den jeweils dokumentierten Quel
 
 - EuGH, Urteil vom 12.02.2004 - C-230/02: Amtliche Entscheidungsdaten, Zusammenfassung und dortige Randnummernverweise 28-29,37-40 geprüft. **Grenze:** Deutscher Volltextabruf wechselhaft; keine vollständige deutsche Urteilslektüre behauptet; die heutige Prüfung nach § 160 GWB bleibt erforderlich.
 
-- BGH, Beschluss vom 31.01.2017, X ZB 10/16, Notaerztliche Dienstleistungen, amtliche Leitsaetze a bis c.: Die Preisantwort muss die Kalkulation belegbar erklaeren und vertrauliche Teile gesondert behandeln. Ein auffaelliger Abstand kann eine Pruefung ausloesen, ist aber kein fertiger Ausschlussnachweis. **Grenze:** Amtliche Leitsaetze ueber den Suchindex gelesen; direkter BGH-PDF-Abruf mit HTTP 403 gescheitert. Keine Volltext- oder Randnummernverifikation. Aktuelle Rechtsfolgen separat an § 60 VgV abgeglichen.
+- BGH, Beschluss vom 31.01.2017, X ZB 10/16, Notaerztliche Dienstleistungen, amtliche Leitsaetze a bis c.: Die Preisantwort muss die Kalkulation belegbar erklaeren und vertrauliche Teile gesondert behandeln. Ein auffaelliger Abstand kann eine Pruefung ausloesen, ist aber kein fertiger Ausschlussnachweis. **Grenze:** Bei Geheimhaltungsinteressen wägt die Vergabekammer den Schutz der Unterlagen gegen die Offenlegung ab. Aktuelle Rechtsfolgen separat an § 60 VgV abgeglichen.
 
 ---
 

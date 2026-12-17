@@ -14,7 +14,7 @@ Nach Paragraf 2215 unverzüglich ein unterschriebenes Nachlassverzeichnis samt b
 
 ## 1.3. Registerbeweis
 
-BGH, Beschluss vom 19.10.2023, V ZB 8/23, [amtlicher Nachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=135910): Bei GBO Paragraf 35 sind konkrete Zweifel und abstrakte Spekulation zu unterscheiden. Laufende nachlassgerichtliche Aufklärung der Testierfähigkeit kann ein Zeugnis erforderlich machen. Ein Vollstreckervermerk im Grundbuch begründet keinen umfassenden positiven Beweis der Amtsbefugnis. Amtliche Leitsätze am 05.09.2026 geprüft; vor fallbezogener Detailzitierung Volltext abrufen.
+BGH, Beschluss vom 19.10.2023, V ZB 8/23, [amtlicher Nachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2023/V_ZB___8-23.pdf?__blob=publicationFile&v=1): Bei GBO Paragraf 35 sind konkrete Zweifel und abstrakte Spekulation zu unterscheiden. Laufende nachlassgerichtliche Aufklärung der Testierfähigkeit kann ein Zeugnis erforderlich machen. Ein Vollstreckervermerk im Grundbuch begründet keinen umfassenden positiven Beweis der Amtsbefugnis. Amtliche Leitsätze am 05.09.2026 geprüft; vor fallbezogener Detailzitierung Volltext abrufen.
 
 ## 1.4. Arbeitsprodukt
 

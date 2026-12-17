@@ -223,7 +223,7 @@ Prozessvortrag darf vorhandene Erwägungen und damalige Tatsachengrundlagen erl�
 
 Die folgenden Anker sind fallbezogen anzuwenden; den jeweils dokumentierten Quellenstatus in der Entscheidungskarte beachten. Frühere Prüfung bedeutet keine neue Volltextverifikation.
 
-- BGH, Beschluss vom 31.01.2017, X ZB 10/16, Notaerztliche Dienstleistungen, amtlicher Leitsatz a.: Der Preisabstand im kuenstlichen Fall begruendet zusammen mit der Schaetzung einen konkreten Aufklaerungsbedarf, nicht einen automatischen Ausschluss. **Grenze:** Nur amtliche Leitsaetze im Suchindex gelesen; direkter BGH-Volltextabruf scheiterte mit HTTP 403. Keine feste gesetzliche Prozentschwelle oder vollstaendige Uebertragung auf heutige Sonderregime behauptet.
+- BGH, Beschluss vom 31.01.2017, X ZB 10/16, Notaerztliche Dienstleistungen, amtlicher Leitsatz a.: Der Preisabstand im kuenstlichen Fall begruendet zusammen mit der Schaetzung einen konkreten Aufklaerungsbedarf, nicht einen automatischen Ausschluss. **Grenze:** Keine feste gesetzliche Prozentschwelle oder vollstaendige Uebertragung auf heutige Sonderregime behauptet.
 
 - EuGH, Urteil vom 17.11.2022, C-54/21, Antea Polska; Gerichtspressemitteilung Nr. 186/22.: Die Behoerde begruendet Geheimhaltungsbedarf je Aktenteil und erhaelt den streiterheblichen wesentlichen Informationsgehalt fuer den Rechtsschutz. **Grenze:** Nur amtliche Pressezusammenfassung, nicht bindend und kein gepruefter Urteilsvolltext. Die Kammerentscheidung ueber konkrete Akteneinsicht wird nicht vorweggenommen.
 

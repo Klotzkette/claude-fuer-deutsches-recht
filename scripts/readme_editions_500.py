@@ -29,6 +29,9 @@ def before_platform500(root: Path, name: str, content: bytes) -> bytes:
     """Nur die exakt dokumentierten Endbytes am registrierten Pfad zurückführen."""
     if Path(name).name not in {"README.md", "README.txt"}:
         return content
+    # Die Fachrevision liegt zeitlich nach der Ausgabe 500.
+    from werkstatt_edition import before_followup
+    content = before_followup(root, name, content)
     row = rows(root).get(name)
     if row is None or sha256(content).hexdigest() != row["after_sha256"]:
         return content

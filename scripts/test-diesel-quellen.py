@@ -47,6 +47,9 @@ class DieselQuellen(unittest.TestCase):
                 self.assertEqual(row[1], record["gericht"])
                 self.assertEqual(row[2], date.fromisoformat(record["datum"]).strftime("%d.%m.%Y"))
                 self.assertEqual(row[3], f"`{record['az']}`")
+                self.assertEqual(row[4], record["modell"] or "—")
+                self.assertEqual(row[6], record["abschalteinrichtung"] or "—")
+                self.assertEqual(row[7], QUERY["_format_amount"](record["differenzschaden_eur"]))
                 self.assertEqual(row[8], f"[PDF]({record['volltext_url']})")
                 audio = record["podcast_url"]
                 self.assertEqual(row[9], f"[Audio]({audio})" if audio else "–")
@@ -61,6 +64,57 @@ class DieselQuellen(unittest.TestCase):
         record, = QUERY["filter_records"](self.cases, filters, "datum-desc")
         self.assertEqual(record["gericht"], "Amtsgericht Simmern/Hunsrück")
         self.assertNotIn("1e9kIOc8", record["podcast_url"] or "")
+
+    def test_erklaerte_abweichungen_zur_kanzleiliste(self):
+        for az, field, value, original in (
+            ("8 U 131/21", "datum", "2025-11-10", "12.11.2025"),
+            ("8 U 201/21", "datum", "2024-04-09", "11.04.2024"),
+            ("011 O 412/20", "modell", "VW Golf VII 1.6 TDI Sportsvan", "1.5 TDI"),
+        ):
+            with self.subTest(az=az):
+                record, = (r for r in self.cases if r["az"] == az)
+                self.assertEqual(record[field], value)
+                self.assertIn(original, record["quelle"])
+                self.assertIn("PDF-S.", record["quelle"])
+
+    def test_parallelkorpora_unterscheiden_tragende_und_offene_ausstattung(self):
+        for stem in ("obergerichte", "2021-2026"):
+            path = PLUGIN / "references" / f"diesel-rechtsprechung-{stem}.json"
+            records = json.loads(path.read_text(encoding="utf-8"))["entscheidungen"]
+            for az, phrase in (("8 U 131/21", "Fahrkurvenerkennung bleibt offen"),
+                               ("3 U 604/25", "Umgebungsdruckkorrektur")):
+                with self.subTest(korpus=stem, az=az):
+                    record, = (r for r in records if r["az"] == az)
+                    case, = (r for r in self.cases if r["az"] == az)
+                    self.assertEqual(record["datum"], case["datum"])
+                    self.assertEqual(record["quelle_url"], case["volltext_url"])
+                    self.assertIn(phrase, record["kernaussage"])
+
+    def test_besondere_verwendungsgrenzen_auch_im_einzeltreffer(self):
+        for az, phrase in (
+            ("11 C 368/21", "Klageabweisung"),
+            ("712 C 174/21", "Klageabweisung"),
+            ("30 C 22/22", "EA189"),
+            ("28 O 118/20", "10.698,54"),
+            ("1 O 939/20", "5.473,86"),
+            ("1 O 89/20", "4.921,98"),
+            ("10 O 40/22", "Listendatum"),
+            ("3 U 366/25", "1.797,50"),
+        ):
+            with self.subTest(az=az):
+                record, = (r for r in self.cases if r["az"] == az)
+                result = QUERY["render_markdown"]([record], total=1, truncated=False)
+                self.assertIn(phrase, result)
+                self.assertIn(phrase, record["quelle"])
+
+    def test_weitere_technische_suchmerkmale(self):
+        for az, equipment in (("3 U 604/25", "Umgebungsdruck"),
+                              ("3 U 366/25", "Umgebungsdruck"),
+                              ("1 C 111/24", "SCR"),
+                              ("3 O 177/20", "AdBlue")):
+            with self.subTest(az=az):
+                filters = QUERY["Filters"](az=az, einrichtung=equipment)
+                self.assertEqual(len(QUERY["filter_records"](self.cases, filters, "korpus")), 1)
 
     def test_kein_podcast_erforderlich(self):
         self.case["podcast_url"] = None

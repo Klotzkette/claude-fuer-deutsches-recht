@@ -106,7 +106,7 @@ Generell-abstrakte Verpflichtungen für eine gesamte Dienstekategorie fallen nic
 
 ### 7.2 Effektive Erwachsenenbarriere
 
-**BGH, Urt. v. 18.10.2007 – Az. I ZR 102/05, „ueber18.de“, GRUR 2008, 534, Rn. 28–35.** [Amtliches Original](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=43444&Blank=1.pdf), [gelesene Volltextwiedergabe bei Wolters Kluwer/anwalt24](https://www.anwalt24.de/urteile/bgh/2007-10-18/i-zr-102_05).
+**BGH, Urt. v. 18.10.2007 – Az. I ZR 102/05, „ueber18.de“, GRUR 2008, 534, Rn. 28–35.** [Amtliches Original](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2005/I_ZR_102-05.pdf?__blob=publicationFile&v=1), [gelesene Volltextwiedergabe bei Wolters Kluwer/anwalt24](https://www.anwalt24.de/urteile/bgh/2007-10-18/i-zr-102_05).
 
 Eine Erwachsenenbarriere muss einfache, naheliegende Umgehungen verhindern. Ausweisnummer, Postleitzahl und geringe Zahlung reichten im geprüften System nicht. Der BGH verlangt keine ausnahmslose Unüberwindbarkeit durch besondere Kenntnisse. Der Anker betrifft § 4 Abs. 2 JMStV und begründet keinen pauschalen Ausweiszwang für Spiele ab zwölf oder sechzehn. Die früheren TMG-Ausführungen nicht unverändert auf die heutige DSA-Rollenordnung übertragen. Beim Abruf war das amtliche PDF nicht direkt erreichbar; Randnummern und Sachverhalt wurden im angegebenen frei verfügbaren Urteilstext gelesen, nicht aus einer Literaturzusammenfassung übernommen.
 

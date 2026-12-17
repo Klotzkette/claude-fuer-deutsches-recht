@@ -63,6 +63,8 @@ class WerkstattRevisionTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             fixture = Path(directory)
             put(fixture, README_REGISTER, (root / README_REGISTER).read_bytes())
+            update = Path(workshop.FOLLOWUP_PIN["path"])
+            put(fixture, update, (root / update).read_bytes())
             archive = Path(workshop.FAMILY_PIN["path"])
             put(fixture, archive, (root / archive).read_bytes())
             for name, row in rows.items():

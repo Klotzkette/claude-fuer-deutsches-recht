@@ -4,6 +4,8 @@
 **Hauptskill** · [Corporate- und M&A-Mandat bis zum konkreten Deal-Dokument führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=corporate-kanzlei/skills/kommandocenter/SKILL.md) · [Einzelaufgabe wählen](../skills-index/corporate-kanzlei.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
 <!-- END skill-einstieg -->
 
+**[Neuralis · Grundakte zum DRV-Bescheid](../docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md)** · Wie werden aus den Anliegen von Gründer, Fonds und Mitgesellschafterin verhandlungsfähige Verträge? Trennen Sie die Rollen und vergleichen Sie die Entwürfe am selben Einkaufsvorgang.
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

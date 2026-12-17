@@ -26,7 +26,7 @@ Formwechsel Kapital- in Personengesellschaft: Steuerbilanz und Beteiligungskette
 
 ## 3.1. Erklärung und Anmeldung
 
-Prüfe Kennziffer, Jahr und Beleg. Gleiche Anmeldung und Erklärung nach §§ 109, 149, 153, 168 AO ab. Bei UStVA Soll/Ist, Zeitraum, Befreiung, Vorsteuer und Privatanteil prüfen. Biete Tabelle, geprüften Jahres-XML-Import oder befugte ELSTER-Abgabe mit Annahmeprotokoll. Zertifikat lokal wählen, PIN selbst eingeben. Bei später Rechnung [EuGH-Überprüfung C-167/26 RX](https://eur-lex.europa.eu/legal-content/DE/CASE/?uri=CELEX%3A62026CC0167) vor Abgabe prüfen.
+Prüfe Kennziffer, Jahr und Beleg. Gleiche Anmeldung und Erklärung nach §§ 109, 149, 153, 168 AO ab. Bei UStVA Soll/Ist, Zeitraum, Befreiung, Vorsteuer und Privatanteil prüfen. Biete Tabelle, geprüften Jahres-XML-Import oder befugte ELSTER-Abgabe mit Annahmeprotokoll. Zertifikat lokal wählen, PIN selbst eingeben. Bei erstmaligem Rechnungsempfang im Folgezeitraum genügt der Eingang vor Erklärungsabgabe allein für einen früheren Abzug nicht (§ 15 Abs. 1 Satz 1 Nr. 1 UStG, [EuGH, Urteil vom 26.11.2026 – C-167/26 RX, Rn. 66, Tenor 2 und 3](https://publications.europa.eu/resource/cellar/e7e0b886-e99c-11f1-b745-01aa75ed71a1.0004.04/DOC_1)).
 
 ## 3.2. Einspruch und Klage
 

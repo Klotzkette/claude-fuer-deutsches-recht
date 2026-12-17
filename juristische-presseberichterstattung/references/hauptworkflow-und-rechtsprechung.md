@@ -24,7 +24,7 @@ BVerfG, Beschluss vom 03.11.2025, 1 BvR 573/25: Entscheidungskopf und Randnummer
 
 Amtlicher Leitsatzauszug zu BGH, 16. November 2021, VI ZR 1241/20: Mindestbestand an Beweistatsachen, keine Vorverurteilung, grundsätzlich Stellungnahme einholen und berücksichtigen.
 
-[Quelle öffnen](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2021&Gericht=bgh&Seite=13&anz=3571&nr=125294&pos=408). Dokumentierter Prüfstand: 2026-09-14. Hier wird der bereits dokumentierte Nachweis verwendet; eine neue Volltextprüfung sämtlicher Anker wird nicht behauptet.
+[Quelle öffnen](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VI_ZS/2020/VI_ZR_1241-20.pdf?__blob=publicationFile&v=1). Dokumentierter Prüfstand: 2026-09-14. Hier wird der bereits dokumentierte Nachweis verwendet; eine neue Volltextprüfung sämtlicher Anker wird nicht behauptet.
 
 ### 2.3. Belegter Entscheidungsanker
 

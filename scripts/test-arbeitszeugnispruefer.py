@@ -274,7 +274,11 @@ class ArbeitszeugnisprueferTests(unittest.TestCase):
         self.assertIn("ausdrücklich nichtinteraktiver Bearbeitung", generated_start)
         self.assertNotIn("Erfasse zuerst Dateinamen und Metadaten", generated_start)
         self.assertNotIn("Lies Dateinamen, Metadaten", generated_start)
-        generic_start = README_GENERATOR.quickstart_section("beispiel-plugin", PLUGIN)
+        # Ohne hinterlegtes Arbeitsprodukt läuft der Einstieg über task_start.
+        fallback = README_GENERATOR.quickstart_section("beispiel-plugin", PLUGIN)
+        self.assertIn("Ergänze spätere Antworten im selben Entwurf", fallback)
+        self.assertNotIn("Frage nur einmal gebündelt", fallback)
+        generic_start = README_GENERATOR.quickstart_section("gesellschafterstreit", ROOT / "gesellschafterstreit")
         self.assertIn("ohne seine Inhalte ungefragt aufzulisten", generic_start)
         self.assertNotIn("Frage nur einmal gebündelt", generic_start)
         self.assertIn("Verarbeite die Antwort im bestehenden Entwurf", generic_start)

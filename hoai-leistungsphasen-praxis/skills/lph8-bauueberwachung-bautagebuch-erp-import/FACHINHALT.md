@@ -15,7 +15,7 @@ description: "Für Bautagebuch und ERP-Import in der Bauüberwachung LPH 8: ordn
 
 ## Spezialwissen
 
-Das Bautagebuch ist das wichtigste Dokument der Bauueberwachung: Es beweist Witterungsbedingungen, Personalstaerke, Maschineneinsatz und Baumangel zum jeweiligen Datum. Gerichte stuetzen sich bei Bauprozessen regelmassig auf Bautagebuecher als primaere Beweismittel. Die Bauueberwachung in LPH 8 fuehrt das Bautagebuch taeglich digital und importiert die Daten automatisiert in ERP-Systeme für Projektcontrolling und Abrechnung.
+Das Bautagebuch hält Beobachtungen zu Witterung, Personal, Maschinen und Ausführung fest. Welche Schlüsse tragen die Einträge, wenn man sie mit Fotos, Liefernachweisen und dem Terminplan vergleicht? Für diesen Arbeitsablauf sind tägliche Einträge und ein Export ins ERP vorgesehen.
 
 ## Bauwerk und Auftrag
 
@@ -34,11 +34,11 @@ Das Bautagebuch ist das wichtigste Dokument der Bauueberwachung: Es beweist Witt
 
 ## Normen und Rechtsrahmen
 
-- § 650p BGB, § 650q BGB: Architektenvertrag, Pflicht zur Bauueberwachungsdokumentation
-- HOAI 2021 § 34 Anlage 10 LPH 8: Bautagebuch als Grundleistung, Inhalt und Frequenz Taeglich
+- §§ 650p, 650q BGB. Vereinbarte Überwachungsziele und konkrete Dokumentationsabreden aus dem Auftrag ermitteln.
+- Anlage 10 Nr. 10.1 HOAI, LPH 8 Buchst. e nennt als Grundleistung die Dokumentation des Bauablaufs. Ein Bautagebuch ist ein Beispiel. Takt und Medium anhand der Vereinbarung und des Dokumentationsbedarfs prüfen.
 - VOB/B § 6 Behinderungen und Unterbrechungen: Behinderungsanzeige Schriftform, Fristen, Kausalitaet
-- BGH-Urteil VII ZR 157/13: Bautagebuch als Beweis für Bau-Soll und Ist-Vergleich, Anforderungen Vollstaendigkeit
-- eIDAS-Verordnung EU 910/2014: Elektronische Signatur, Qualifizierte Signatur für Rechtssicherheit digitales Bautagebuch
+- Bei jedem Import Originaleintrag, nachträgliche Änderungen und Zuordnung zum Vertrag prüfen. Vergleiche den festgehaltenen Bauablauf mit dem vertraglichen Soll und markiere ungeklärte Abweichungen.
+- Vor der Wahl einer elektronischen Signatur gesetzliche und vertragliche Formvorgaben prüfen. Original, Verfasser und spätere Änderungen nachvollziehbar sichern.
 - AHO Heft 9 Leistungen Projektmanagement: Bautagebuch als Informations- und Dokumentationspflicht PM
 
 ## Prüferaster und Kontrollpunkte
@@ -68,22 +68,24 @@ Das Bautagebuch ist das wichtigste Dokument der Bauueberwachung: Es beweist Witt
 
 ## Typische Fallstricke
 
-- Bautagebuch mehrere Tage nachgeholt: Rechtlich problematisch bei Behinderungsfall, Gericht wertet Nachtraeglichkeit als Indiz für Unzuverlaessigkeit
+- Nachträge mit tatsächlichem Erstellungsdatum und zugrunde liegenden Belegen kenntlich machen. Rückdatierungen ausschließen.
 - Wetterdaten nicht belegt: Nur subjektive Beschreibung, kein DWD-Beleg, Auftraggeber zweifelt Behinderungsanzeige an
 - SAP PS Import-Fehler nicht bemerkt: Fortschritt falsch gebucht, Meilenstein fehlerhaft gesetzt, Zahlungsfreigabe blockiert
-- Fehlende eIDAS-Signatur: Digitales Bautagebuch ohne qualifizierte Signatur nicht rechtssicher, papierhaft gleichwertig besser
+- Bei einem unsignierten Export die Herkunft am Originalsystem prüfen und mögliche Formmängel von der inhaltlichen Beweiskraft unterscheiden.
 
 ## Hinweise zur Qualitaetssicherung
 
-- Alle Abnahmeprotokolle müssen vom Bauueberwacher und dem ausfuehrenden Unternehmen unterschrieben sein
-- Fristen nach VOB/B § 13 Abs. 4: Maengelansprueche Bauwerk 4 Jahre, Gesamtwerk nach BGB § 634a 5 Jahre
-- Bauwerksbuch nach HOAI Anlage 10 LPH 9 wird durch Bautagebuecher LPH 8 vorbereitet
+- Erklärungen zur Abnahme von bloßen Ausführungsnachweisen trennen. Formabrede, Beteiligte und Vertretungsmacht prüfen.
+- Verjährung für Bau- und Überwachungsleistungen getrennt ermitteln. Die jeweilige Abnahme und gegebenenfalls wirksam vereinbarte Fristen nach § 13 Abs. 4 VOB/B neben § 634a BGB prüfen.
+- Für die Übergabe an die Objektbetreuung den Dokumentationsumfang, das Archivformat und zulässige Zugriffsrechte klären.
 
 ## Quellen
 
-- [HOAI 2021 § 34 Anlage 10](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [VOB/B § 6 Behinderungen](https://www.gesetze-im-internet.de/vob/)
-- [§ 650q BGB Ingenieurvertrag](https://www.gesetze-im-internet.de/bgb/__650q.html)
+- [§ 650q BGB (anwendbare Vorschriften)](https://www.gesetze-im-internet.de/bgb/__650q.html)
 - [eIDAS EU 910/2014](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32014R0910)
-- [BGB § 634 Maengelansprueche](https://www.gesetze-im-internet.de/bgb/__634.html)
+- [§ 634 BGB, Rechte bei Mängeln](https://www.gesetze-im-internet.de/bgb/__634.html)
+- [BGH, Urteil vom 28.07.2011 – VII ZR 65/10, Rn. 13–18, 22](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KORE301372011/KORE301372011.html). Das vertraglich einbezogene damalige Leistungsbild verlangte ein Bautagebuch. Unterblieb das Führen, kam Minderung in Betracht. Die fehlende Aushändigung allein belegte den Mangel noch nicht. Den heutigen Auftrag gesondert auslegen.
+
+Für VOB/B § 6 Behinderungen die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

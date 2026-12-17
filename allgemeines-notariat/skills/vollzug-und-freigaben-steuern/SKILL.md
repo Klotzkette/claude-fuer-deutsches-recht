@@ -7,7 +7,7 @@ description: "Hält nach dem Termin Rangstellen, Bedingungen, Treuhandauflagen u
 
 Lies die tatsächlich beurkundete Fassung mit ihren vollzugsrelevanten Anlagen. Markiere den nächsten vorgesehenen Schritt und den noch fehlenden Nachweis, der gerade diesen Schritt hindert.
 
-BGH, Beschluss vom 07.10.2026 – V ZB 41/26, Rn. 5–8, unterscheidet den belegten, zeitbezogenen Befund im Betreuungsverfahren von einer bloßen Behauptung der Unwirksamkeit. Prüfe eine schon beurkundete Auflassung nach dem Maßstab des § 53 BeurkG. Bei Widerspruch außerdem Vorbescheid und Rechtsschutz nach BGH, Beschluss vom 05.06.2025 – V ZB 37/24, Rn. 19–24, berücksichtigen.
+BGH, Beschluss vom 07.10.2026 – V ZB 41/26, Rn. 5–8, unterscheidet den belegten, zeitbezogenen Befund im Betreuungsverfahren von einer bloßen Behauptung der Unwirksamkeit. Prüfe eine schon beurkundete Auflassung nach dem Maßstab des § 53 BeurkG. Bei Widerspruch eines Urkundsbeteiligten den Vollzug regelmäßig durch Vorbescheid ankündigen. Halte Zustellung und Ablauf der zweiwöchigen Wartezeit fest. Weist der Beteiligte dem Notar innerhalb dieser Frist nach, dass er vorläufigen Rechtsschutz beantragt hat, ist die gerichtliche Entscheidung abzuwarten. Eine Notarbeschwerde allein hält den Vollzug nicht auf (BGH, Beschluss vom 05.06.2025 – V ZB 37/24, Rn. 19–24).
 
 ## 1. Was liegt vor?
 

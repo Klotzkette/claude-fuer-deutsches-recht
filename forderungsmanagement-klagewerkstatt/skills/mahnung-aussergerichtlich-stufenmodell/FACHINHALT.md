@@ -11,22 +11,21 @@ Strukturiertes Vorgehen vor dem gerichtlichen Mahnverfahren. Die aussergerichtli
 
 | Konstellation | Mahnung noetig? | Norm |
 |---|---|---|
-| Kalendermäßige Faelligkeit ("Zahlung bis 15.04.") | NEIN | Paragraf 286 Abs. 2 Nr. 1 BGB |
+| Vertraglich festgelegter Zahlungstag (z. B. 15. April) | NEIN | Paragraf 286 Abs. 2 Nr. 1 BGB |
 | Kalendermaessig berechenbar ("30 Tage nach Lieferung") | NEIN | Paragraf 286 Abs. 2 Nr. 2 BGB |
-| Ernsthafte Erfuellungsverweigerung | NEIN | Paragraf 286 Abs. 2 Nr. 3 BGB |
+| Ernsthafte und endgültige Erfüllungsverweigerung | NEIN | Paragraf 286 Abs. 2 Nr. 3 BGB |
 | Besondere Gruende für sofortigen Verzug | NEIN | Paragraf 286 Abs. 2 Nr. 4 BGB |
 | B2B-Rechnung, 30 Tage nach Faelligkeit/Zugang | NEIN | Paragraf 286 Abs. 3 BGB |
 | Verbraucher-Rechnung mit Hinweis auf 30-Tage-Frist | NEIN | Paragraf 286 Abs. 3 BGB |
-| Schadensersatz aus unerlaubter Handlung | NEIN | Paragraf 849 BGB Sofortzinsen |
 
-In allen anderen Faellen: **Mahnung erforderlich**.
+§ 849 BGB regelt Zinsen auf bestimmte Ersatzbeträge bei Entziehung oder Beschädigung einer Sache. Ob der Schuldner in Verzug ist, prüfe gesondert nach § 286 BGB.
 
 ## Stufenmodell
 
 ### Stufe 1: Zahlungserinnerung (optional, kostenfrei)
 
-- Charakter: hoeflicher Hinweis, **noch keine Mahnung** im Rechtssinne.
-- Kein Verzugseintritt, keine Verzugszinsen aus dieser Erinnerung.
+- Entscheidend ist der Inhalt. Auch eine höfliche Zahlungserinnerung kann bereits eine Mahnung sein, wenn sie nach Fälligkeit eindeutig zur Zahlung auffordert.
+- Prüfe beim folgenden Muster Zugang und Bedeutung der eingeräumten Zahlungsfrist, bevor du den Verzugsbeginn festlegst.
 - Eignet sich für Stammkundschaft, Servicequalitaet.
 
 **Muster:**
@@ -34,9 +33,9 @@ In allen anderen Faellen: **Mahnung erforderlich**.
 
 ### Stufe 2: Erste Mahnung (verzugsbegruendend nach Paragraf 286 Abs. 1 BGB)
 
-- Erforderliche Inhalte: bestimmte und eindeutige Leistungsaufforderung mit Fristsetzung.
-- Wirkung: Verzugseintritt **mit Zugang** der Mahnung.
-- Mahnung muss nach Faelligkeit (Paragraf 271 BGB) erfolgen, vorzeitige Mahnung wirkungslos (Ausnahme bei kalendermaessig bestimmten Faelligkeit).
+- Bezeichne die fällige Forderung und fordere eindeutig zur Zahlung auf. Eine zusätzliche Frist ist für die Mahnung grundsätzlich entbehrlich.
+- Belege den Zugang nach Eintritt der Fälligkeit. Prüfe bei einer ausdrücklich eingeräumten Zahlungsfrist, bis wann der Schuldner noch leisten darf.
+- Kläre, ob der Schuldner die Verzögerung zu vertreten hat (§ 286 Abs. 4 BGB).
 
 **Muster:**
 > Sehr geehrte/r ..., trotz unserer Rechnung Nr. ... vom ... über EUR ... haben wir bis heute keine Zahlung erhalten. Wir mahnen die Zahlung hiermit an und fordern Sie auf, den faelligen Betrag bis zum **[Datum +10 Tage]** auf unser Konto ... zu zahlen. Nach Ablauf dieser Frist berechnen wir Verzugszinsen in Höhe von [5/9] Prozentpunkten über dem Basiszinssatz.
@@ -44,11 +43,11 @@ In allen anderen Faellen: **Mahnung erforderlich**.
 ### Stufe 3: Zweite/letzte Mahnung mit Klageandrohung
 
 - Charakter: Eskalationsstufe; rechtlich nicht erforderlich, aber strategisch sinnvoll.
-- Inhalte: konkrete Klageandrohung, Hinweis auf Kostentragungspflicht (Paragraf 286 Abs. 4 BGB i.V.m. Paragraf 280 Abs. 1 BGB).
+- Kündige nur tatsächlich beabsichtigte Schritte an. Belege vor einer Kostenforderung Verzug, Erforderlichkeit und Höhe des Schadens (§§ 280 Abs. 1 und 2, 286 BGB).
 - Frist: kurz (3-7 Tage).
 
 **Muster:**
-> Wir mahnen Sie letztmalig zur Zahlung von EUR ... bis zum **[Datum +5 Tage]**. Bei fruchtlosem Fristablauf werden wir ohne weitere Ankuendigung gerichtliche Schritte einleiten. Die Kosten der Rechtsverfolgung tragen Sie nach Paragraf 286 Abs. 4 BGB i.V.m. Paragraf 280 Abs. 1 BGB.
+> Wir mahnen Sie letztmalig zur Zahlung von EUR ... bis zum **[Datum +5 Tage]**. Bei fruchtlosem Fristablauf werden wir ohne weitere Ankuendigung gerichtliche Schritte einleiten. Wir behalten uns vor, die durch Ihren Verzug entstehenden erforderlichen Rechtsverfolgungskosten geltend zu machen.
 
 ## Zustellung und Beweissicherung
 
@@ -62,25 +61,24 @@ In allen anderen Faellen: **Mahnung erforderlich**.
 | Gerichtsvollzieher Paragraf 132 BGB | hoechster | ca. 30 EUR |
 | E-Mail mit Empfangsbestaetigung | mittel | minimal |
 
-Bei B2B: Paragraf 132 BGB Zugang an Geschäftsraeumen, Briefkasten ueblich.
+Dokumentiere für den Zugang im Geschäftsbriefkasten Ort und Zeitpunkt des Einwurfs sowie die üblichen Leerungszeiten (§ 130 Abs. 1 BGB entsprechend). § 132 Abs. 1 BGB betrifft die Zustellung durch Vermittlung eines Gerichtsvollziehers. Beim Einwurf-Einschreiben belegen Einlieferung und Sendungsstatus allein den Zugang nicht im Wege des Anscheinsbeweises.
 
 ## Mahnkosten und Pauschalen
 
 | Posten | Wirksamkeit | Norm |
 |---|---|---|
-| Erste Mahnung (verzugsbegruendend) | KEINE Kosten ersatzfaehig | h.M. |
-| Folgemahnungen (konkrete Aufwendungen) | ja | Paragraf 280 Abs. 1, 2, Paragraf 286 BGB |
-| Pauschale 2,50 EUR pro Mahnung | praktisch akzeptiert | LG Berlin 32 O 188/95 |
-| Pauschale 40 EUR (B2B) | ja, einmal pro Forderung | Paragraf 288 Abs. 5 BGB |
-| Inkassokosten | nur in Höhe 1,3 RVG-Geschäftsgebuehr | Paragraf 4 RDGEG |
+| Erste Mahnung, die den Verzug erst begründet | Kein Ersatz als Verzugsschaden | §§ 280 Abs. 1 und 2, 286 BGB |
+| Folgemahnungen | Erforderliche, durch den Verzug verursachte Aufwendungen im Einzelnen belegen | §§ 280 Abs. 1 und 2, 286 BGB |
+| Pauschale von 40 Euro | Bei Verzug mit einer Entgeltforderung, wenn der Schuldner kein Verbraucher ist. Anrechnung auf geschuldeten Ersatz von Rechtsverfolgungskosten beachten. | § 288 Abs. 5 BGB |
+| Inkassokosten | Ersatzfähigkeit dem Grunde nach und Obergrenze anhand der entsprechenden Anwaltsvergütung prüfen. Doppelbeauftragung gesondert bewerten. | §§ 13e, 13f RDG |
 
-## B2B-Besonderheit Paragraf 286 Abs. 3 BGB
+## Dreißigtageregel nach § 286 Abs. 3 BGB
 
-Bei Entgeltforderungen tritt Verzug **spaetestens 30 Tage nach Faelligkeit und Zugang der Rechnung** ein **auch ohne Mahnung**. Bei Verbraucher: zusaetzlich Hinweis in der Rechnung erforderlich.
+Bei Entgeltforderungen prüfe Fälligkeit und Zugang der Rechnung oder gleichwertigen Zahlungsaufstellung. Die 30 Tage laufen erst, wenn beides vorliegt. Gegenüber Verbrauchern ist ein besonderer Hinweis auf die Verzugsfolge erforderlich. Bei unsicherem Zugang und einem Schuldner, der kein Verbraucher ist, prüfe § 286 Abs. 3 Satz 2 BGB.
 
-## Verjährungsstop NICHT durch Mahnung
+## Verjährung bei Mahnung und Verhandlungen
 
-Die aussergerichtliche Mahnung **hemmt die Verjährung nicht** (Paragraf 203 BGB nur bei Verhandlungen). Verjährung wird erst gehemmt durch Klage, Mahnbescheid, Streitverkuendung etc. (Paragraf 204 BGB).
+Die einseitige Mahnung allein hemmt die Verjährung nicht. Prüfe, ob sich die Gegenseite auf eine Erörterung des Anspruchs oder der zugrunde liegenden Umstände eingelassen hat (§ 203 BGB). Beginn und Ende des Austauschs belegen. Maßnahmen der Rechtsverfolgung nach § 204 BGB gesondert prüfen.
 
 ## Typische Fehler
 
@@ -88,7 +86,7 @@ Die aussergerichtliche Mahnung **hemmt die Verjährung nicht** (Paragraf 203 BGB
 - Verbraucher-Rechnung ohne 30-Tage-Hinweis → Paragraf 286 Abs. 3 BGB greift nicht.
 - Mahnung vor Faelligkeit zugegangen → unwirksam.
 - Klageandrohung zu fruehe Stufe → Bluff erkennbar.
-- "Mahnung Nr. 2/3/4" – im Gerichtsverfahren nur die **letzte** als verzugsbegruendend relevant.
+- Nur das letzte Schreiben vorlegen. Bereits eine frühere, nachweislich zugegangene Mahnung kann den Verzug begründet haben.
 
 ## Output dieses Skills
 

@@ -4,6 +4,8 @@
 **Hauptskill** · [Sozialrechtliches Mandat vom Bescheid zur wirksamen Rechtsverfolgung führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-sozialrecht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/fachanwalt-sozialrecht.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
 <!-- END skill-einstieg -->
 
+**[Neuralis · Grundakte zum DRV-Bescheid](../docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md)** · Lesen Sie den DRV-Bescheid mit der Eingangspost. Erfassen Sie die Fristen für beide Beteiligten und entwerfen Sie nach Freigabe der Nachlieferung die passende Begründung.
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

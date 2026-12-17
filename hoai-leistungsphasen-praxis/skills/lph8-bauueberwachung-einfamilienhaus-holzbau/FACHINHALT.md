@@ -37,7 +37,7 @@ Fehler in der Luftdichtheitsebene sind nach Beplankung kaum noch korrigierbar un
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 Anlage 10 § 34 LPH 8 Grundleistungen Bauueberwachung
-- § 650p BGB Architektenvertrag Pflichten Bauueberwachung, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag Pflichten Bauueberwachung, § 650q BGB (anwendbare Vorschriften)
 - DIN EN 1995-1-1 Eurocode 5: Bemessung und Konstruktion von Holzbauten
 - DIN 4108-7 Waermeschutz: Luftdichtheit von Gebaeuden, Anforderungen und Ausfuehrung
 - DIN 68800-2 Holzschutz: Vorbeugende bauliche Maßnahmen, Schutzklassen GK 0 bis GK 3
@@ -77,9 +77,9 @@ Fehler in der Luftdichtheitsebene sind nach Beplankung kaum noch korrigierbar un
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [GEG 2023](https://www.gesetze-im-internet.de/geg/index.html)
-- [DIN 4108-7 Luftdichtheit](https://www.gesetze-im-internet.de/)
-- [VOB/C DIN 18334 Holzbauarbeiten](https://www.gesetze-im-internet.de/)
-- [BGH, Urteil vom 9. November 2000, VII ZR 362/99](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+362/99): Bei wichtigen oder kritischen Baumaßnahmen mit erfahrungsgemäß hohem Mängelrisiko ist erhöhte Aufmerksamkeit und intensivere Bauaufsicht erforderlich; die konkrete Kontrolldichte bleibt aus Leistung, Gefahrenlage und Ausführung abzuleiten.
+- [Gebäudeenergiegesetz](https://www.gesetze-im-internet.de/geg/index.html)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Baumaßnahmen mit erfahrungsgemäß hohem Mängelrisiko ist erhöhte Aufmerksamkeit und intensivere Bauaufsicht erforderlich; die konkrete Kontrolldichte bleibt aus Leistung, Gefahrenlage und Ausführung abzuleiten.
+
+Für DIN 4108-7 Luftdichtheit und VOB/C DIN 18334 Holzbauarbeiten die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

@@ -30,7 +30,7 @@ Bild-, Audio- und Video-Deepfakes fallen unter Artikel 50 Absatz 4 Unterabsatz 1
 
 [Paragraf 43b BRAO](https://www.gesetze-im-internet.de/brao/__43b.html) und die aktuelle BORA, insbesondere Paragrafen 6 und 7, sind bei werblichen Texten und Qualifikationen zu prüfen. Dazu kommt das Irreführungsverbot, insbesondere [Paragraf 5 UWG](https://www.gesetze-im-internet.de/uwg_2004/__5.html). Kein Erfolg wird garantiert. Fachanwaltstitel, akademische Grade, Zulassungen und Auszeichnungen werden nur nach Beleg und mit richtigem Bezugsjahr übernommen. Eine Tätigkeitsschwerpunktangabe nicht eigenmächtig zum Titel aufwerten.
 
-Rechtsprechungs-Sucheinstieg: BGH, Urteil vom 24. Juli 2014, I ZR 53/13, zur Bezeichnung als Spezialist und zur Darlegung der eigenen Qualifikation. Die amtliche Leitsatzfundstelle ist auffindbar unter [BGH-Dokument 70030](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=70030). Für eine fallbezogene rechtliche Bewertung Volltext und Folgeentscheidungen abrufen; keine unbekannten Randnummern ergänzen. Der Anker belegt keine allgemeine Zulässigkeit frei erfundener Spezialisierungen.
+Rechtsprechungs-Sucheinstieg: BGH, Urteil vom 24. Juli 2014, I ZR 53/13, zur Bezeichnung als Spezialist und zur Darlegung der eigenen Qualifikation. Die amtliche Leitsatzfundstelle ist auffindbar unter [BGH-Dokument 70030](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2013/I_ZR__53-13.pdf?__blob=publicationFile&v=1). Für eine fallbezogene rechtliche Bewertung Volltext und Folgeentscheidungen abrufen; keine unbekannten Randnummern ergänzen. Der Anker belegt keine allgemeine Zulässigkeit frei erfundener Spezialisierungen.
 
 ## 1.5 Impressum, Texte und Medien
 

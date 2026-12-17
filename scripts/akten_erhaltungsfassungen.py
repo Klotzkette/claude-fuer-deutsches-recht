@@ -101,6 +101,10 @@ def vor_neuralis(root, name, data):
     """Rekonstruiert für die Bestandsprüfungen genau die drei belegten README-Vorfassungen."""
     if name not in NEURALIS_VERWEISE or not (root / NEURALIS).is_file():
         return data
+    # Auch ein Direktaufruf für das Fall-README muss den späteren
+    # Bescheid-Einstieg vor dem früheren Archivnachweis zurückführen.
+    from werkstatt_edition import before_followup
+    data = before_followup(root, name, data)
     if name == "sozialversicherungspflicht-pruefer/README.md":
         # Auch der Direktaufruf prüft erst die pfad- und hashgebundene
         # Skill-Navigation, danach die unveränderte Neuralis-Ausgabe.

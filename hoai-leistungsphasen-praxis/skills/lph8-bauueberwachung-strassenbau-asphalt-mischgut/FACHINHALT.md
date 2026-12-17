@@ -16,7 +16,7 @@ description: "Für Bauüberwachung Strassenbau Asphalt Mischgut (LPH 8): ordnet 
 ## Spezialwissen
 
 Strassenbauarbeiten erfordern eine kontinuierliche Bauueberwachung des Asphaltmischguts, der Verdichtung und der Ebenheit.
-Die Bauueberwachung nach HOAI LPH 8 prüft Mischgutproben, Kernbohrungen und Ebenheitsmessung nach ZTV Asphalt-StB.
+Bei Beauftragung der örtlichen Bauüberwachung den Prüfumfang klären. Mögliche Prüfpunkte sind Mischgutproben, Kernbohrungen und Ebenheitsmessung nach ZTV Asphalt-StB.
 Eigenverantwortliche Überprüfung (EUe) durch Bauueberwacher erganzt Eignungspruefung und Kontrollpruefung des Auftragnehmers.
 
 ## Bauwerk und Auftrag
@@ -36,8 +36,8 @@ Eigenverantwortliche Überprüfung (EUe) durch Bauueberwacher erganzt Eignungspr
 
 ## Normen und Rechtsrahmen
 
-- HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 47 HOAI, Anlage 13 Nr. 13.1, LPH 8. Die Bauoberleitung beaufsichtigt die örtliche Bauüberwachung. Letztere ist als Besondere Leistung aufgeführt. Prüfe die konkrete Beauftragung und die Abgrenzung zur Fachplanung.
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - ZTV Asphalt-StB Zusaetzliche Technische Vertragsbedingungen: Asphaltbauweise, Prüfverfahren
 - TL Asphalt-StB Technische Lieferbedingungen: Asphaltmischguttypen, Eignungspruefung
 - ZTVE-StB Anforderungen Erdarbeiten: Verdichtungsgrad, Tragfaehigkeitspruefung
@@ -77,7 +77,7 @@ Eigenverantwortliche Überprüfung (EUe) durch Bauueberwacher erganzt Eignungspr
 
 ## Quellen
 
-- [HOAI 2021 Paragraf 47 Verkehrsanlagen](https://www.gesetze-im-internet.de/hoai_2021/__47.html)
+- [HOAI § 47 und Anlage 13, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n13)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
 - ZTV Asphalt-StB, DIN EN 12697 und ZTV E-StB nur in der für Vertrag und Ausführungszeit maßgeblichen Fassung verwenden; die Regelwerke sind nicht über gesetze-im-internet.de abrufbar.
-- [BGH, Urteil vom 09.11.2000 - VII ZR 362/99](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1): Bei wichtigen oder kritischen Arbeiten mit hohem Mängelrisiko ist die Bauaufsicht intensiver wahrzunehmen; daraus Prüfzeitpunkte und Dokumentationsdichte für den Asphalteinbau ableiten, nicht technische Grenzwerte.
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit hohem Mängelrisiko ist die Bauaufsicht intensiver wahrzunehmen; daraus Prüfzeitpunkte und Dokumentationsdichte für den Asphalteinbau ableiten, nicht technische Grenzwerte.

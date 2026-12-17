@@ -4,6 +4,8 @@
 **Hauptskill** · [Rentenbescheid rechnerisch und rechtlich prüfen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=rentenpruefer/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/rentenpruefer.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
 <!-- END skill-einstieg -->
 
+**[Neuralis · Grundakte zum DRV-Bescheid](../docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md)** · Welche Zeiträume und Versicherungszweige müssen Sie für Dr. Vogt klären? Ordnen Sie die Eingänge und bestimmen Sie, welche Fragen die Rentenversicherung bereits entschieden hat.
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

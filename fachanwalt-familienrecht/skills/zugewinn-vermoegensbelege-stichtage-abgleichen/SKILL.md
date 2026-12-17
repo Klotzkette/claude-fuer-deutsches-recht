@@ -32,7 +32,7 @@ Bei einem Börsentransfer prüfe Währung, Menge, Gebühr und überwiesenes Ziel
 Optional ergänzt die [Zitierweise](../../references/zitierweise.md) die Quellenarbeit. Entscheidungen mit Gericht, Datum, Aktenzeichen und überprüfter Fundstelle zitieren; Belegbefund und Schlussfolgerung trennen. Die jeweils geltende Normfassung und tragende Rechtsprechung vor konkreter Verwendung prüfen. Für die Beweislastentscheidung die im amtlichen Volltext ausgewiesenen Voraussetzungen verwenden.
 
 - BGB [Paragraf 1374](https://www.gesetze-im-internet.de/bgb/__1374.html), [Paragraf 1375](https://www.gesetze-im-internet.de/bgb/__1375.html), [Paragraf 1379](https://www.gesetze-im-internet.de/bgb/__1379.html) und [Paragraf 1384](https://www.gesetze-im-internet.de/bgb/__1384.html); ergänzend Paragrafen 1373, 1376 bis 1378.
-- BGH, Beschluss vom 13.11.2024, Az. XII ZB 558/23, [amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=Aktuell&Gericht=bgh&Sort=12288&anz=1124&nr=140317&pos=6), Randnummern 17 bis 23: erfüllende Trennungsauskunft als Anknüpfung der Beweislastumkehr, auch bei abweichendem tatsächlichem Trennungstag. Rechtskräftigen Auskunftstitel und außergerichtliche Erfüllung unterscheiden.
+- BGH, Beschluss vom 13.11.2024, Az. XII ZB 558/23, [amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2023/XII_ZB_558-23.pdf?__blob=publicationFile&v=1), Randnummern 17 bis 23: erfüllende Trennungsauskunft als Anknüpfung der Beweislastumkehr, auch bei abweichendem tatsächlichem Trennungstag. Rechtskräftigen Auskunftstitel und außergerichtliche Erfüllung unterscheiden.
 
 ## 1.4. Ausgabeformat
 

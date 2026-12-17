@@ -37,7 +37,7 @@ SAP PM Enterprise Asset Management (EAM) wird bei Industriebetreibern zur Anlage
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - ATEX-Richtlinie 2014/34/EU: Betriebsmittel in explosionsgefaehrdeten Bereichen
 - PED 2014/68/EU Druckgeraete-Richtlinie: Druckbehaelter, Rohrleitungen, Sicherheitseinrichtungen
 - DVGW W 400 Trinkwasserinstallation: Druckpruefung, Spuelung, Desinfektion
@@ -77,9 +77,9 @@ SAP PM Enterprise Asset Management (EAM) wird bei Industriebetreibern zur Anlage
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
 - [ATEX-Richtlinie 2014/34/EU](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32014L0034)
 - [PED 2014/68/EU Druckgeraete](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32014L0068)
-- [DVGW W 400 Trinkwasser](https://www.gesetze-im-internet.de/)
-- [DIN EN 60079-14 ATEX Elektro](https://www.gesetze-im-internet.de/)
+
+Für DVGW W 400 Trinkwasser und DIN EN 60079-14 ATEX Elektro die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

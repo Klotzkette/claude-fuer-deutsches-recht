@@ -37,8 +37,8 @@ Besonderen Schwerpunkt bilden Flucht- und Rettungswege für Menschen mit eingesc
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
-- LBO Sonderbaurichtlinie Pflegeheime (z.B. HPflegeheimVO Bayern, HeimBauVO NRW): Brandschutzanforderungen
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
+- Maßgeblich sind die einschlägige Landesbauordnung, die vor Ort geltenden Sonderbauvorschriften und die Auflagen der konkreten Genehmigung.
 - DIN 18040-2 Barrierefreies Bauen: Wohnungen und Pflegeeinrichtungen, Bewegungsflaechen
 - DIN 14675 Brandmeldeanlagen: Planung, Einbau, Betrieb und Instandhaltung
 - DIN 4109-1 Schallschutz im Hochbau: Anforderungen Pflegeheime Schallschutzklasse II
@@ -77,9 +77,9 @@ Besonderen Schwerpunkt bilden Flucht- und Rettungswege für Menschen mit eingesc
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN 18040-2 Barrierefreies Bauen](https://www.gesetze-im-internet.de/)
-- [DIN 14675 Brandmeldeanlagen](https://www.gesetze-im-internet.de/)
-- [DIN 4109 Schallschutz](https://www.gesetze-im-internet.de/)
-- [BGH VII ZR 129/09 Brandschutz Sonderbau](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+129/09)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit erfahrungsgemäß hohem Mängelrisiko ist die Bauaufsicht zu intensivieren. Der Fall betraf Grabungsarbeiten.
+- **Übertragung auf das Projekt.** Im Pflegeheim Brandabschnitte anhand des genehmigten Brandschutzkonzepts verorten. Ordne jeder später verdeckten Abschottung den Einbaunachweis und die zuständige Kontrolle zu.
+
+Für DIN 18040-2 Barrierefreies Bauen, DIN 14675 Brandmeldeanlagen und DIN 4109 Schallschutz die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

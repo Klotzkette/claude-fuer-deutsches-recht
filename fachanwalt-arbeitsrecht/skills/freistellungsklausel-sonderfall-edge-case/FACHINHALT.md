@@ -35,7 +35,7 @@ Wenn ein Sachverhalt mit Freistellungsklausel vorliegt, zuerst klären:
 
 ## Freistellung nach Kündigung
 
-[BAG, Urt. v. 25.03.2026 – Az. 5 AZR 108/25](https://www.bundesarbeitsgericht.de/entscheidung/5-azr-108-25/), Rn. 31, 34–36. Eine vorformulierte Befugnis zur einseitigen Freistellung allein wegen einer Kündigung benachteiligt Beschäftigte unangemessen. Die Vergütungsfortzahlung genügt als Ausgleich nicht. Der Senat hat die Abwägung im Einzelfall dem Landesarbeitsgericht überlassen.
+[BAG, Urt. v. 25.03.2026 – Az. 5 AZR 108/25](https://www.bundesarbeitsgericht.de/entscheidung/5-azr-108-25/), Rn. 31–36. Eine vorformulierte Befugnis zur einseitigen Freistellung allein wegen einer Kündigung benachteiligt Beschäftigte unangemessen. Die Vergütungsfortzahlung genügt als Ausgleich nicht. Der Senat hat die Abwägung im Einzelfall dem Landesarbeitsgericht überlassen.
 
 ### Prüfung einer einseitigen Anordnung
 
@@ -58,7 +58,7 @@ Während einer bezahlten Freistellung kann Urlaub gewährt werden, wenn:
 
 ### Mindesturlaub im Prozessvergleich
 
-Nach [BAG, Urt. v. 03.06.2025 – Az. 9 AZR 104/24](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KARE600070805/KARE600070805.html) ist ein Verzicht auf den gesetzlichen Mindesturlaub im bestehenden Arbeitsverhältnis auch im gerichtlichen Vergleich unwirksam. Urlaub möglichst tatsächlich gewähren. Abgeltung nach § 7 Abs. 4 BUrlG prüfen, soweit der Urlaub wegen der Beendigung nicht mehr gewährt werden kann.
+Nach [BAG, Urt. v. 03.06.2025 – Az. 9 AZR 104/24](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KARE600070805/KARE600070805.html), Rn. 14, 23–26, ist ein Verzicht auf den gesetzlichen Mindesturlaub im bestehenden Arbeitsverhältnis auch im gerichtlichen Vergleich unwirksam. Urlaub möglichst tatsächlich gewähren. Abgeltung nach § 7 Abs. 4 BUrlG prüfen, soweit der Urlaub wegen der Beendigung nicht mehr gewährt werden kann.
 
 ## Edge Cases
 
@@ -67,10 +67,10 @@ Während einer Freistellung kann der Arbeitnehmer keine Konkurrenztätigkeit auf
 
 ### Edge Case 2: Freistellung und Krankmeldung während der Freistellung
 - EFZG: Entgeltfortzahlungsanspruch bei Krankheit besteht auch während Freistellung (6 Wochen)
-- Der Urlaubsabzug für die Freistellungszeit kann bei Krankheit nicht durchgeführt werden (Paragraf 9 BUrlG: Krankentage sind keine Urlaubstage)
+- Klären, für welche Tage Urlaub gewährt wurde. Während des Urlaubs werden die durch ärztliches Zeugnis nachgewiesenen Tage der Arbeitsunfähigkeit nach § 9 BUrlG auf den Jahresurlaub nicht angerechnet.
 
 ### Edge Case 3: Einseitige Freistellung ohne Klausel
-Ohne wirksame Klausel oder triftigen Grund kann der Arbeitgeber nicht einseitig freistellen. Konsequenz: Weiterbeschäftigungsanspruch des Arbeitnehmers; Klage auf Beschäftigung möglich.
+Fehlt eine wirksame Freistellungsklausel, prüfen Sie, ob eine Beschäftigung möglich und für den Arbeitgeber zumutbar ist. Wägen Sie dazu die konkreten schutzwürdigen Interessen beider Seiten ab. Bleibt der Beschäftigungsanspruch bestehen, kommt eine Klage auf Beschäftigung in Betracht.
 
 ### Edge Case 4: Freistellung im Aufhebungsvertrag
 Bei Aufhebungsverträgen: explizite Freistellungsklausel vereinbaren; Urlaubsabrechnung und Vergütungsfortzahlung transparent regeln; BAG 9 AZR 104/24 beachten (Urlaubsverzicht).

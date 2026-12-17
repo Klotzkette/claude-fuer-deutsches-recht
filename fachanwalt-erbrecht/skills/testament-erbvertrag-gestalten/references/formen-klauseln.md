@@ -28,6 +28,6 @@ Pflichtteilsstrafklausel nur mit bewusst gewähltem Auslöser: Geltendmachung, Z
 
 ## 1.4. Besondere Empfänger und amtliche Anker
 
-BGH, Urteil vom 02.07.2025, Az. IV ZR 93/24, [amtlicher Entscheidungsnachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=142349): Das Arztvermächtnis scheiterte nicht an der konkret geprüften Berufsordnung in Verbindung mit BGB Paragrafen 134 und 2171. Das ist keine pauschale Freigabe von Zuwendungen an Pflegeeinrichtungen, Betreuung oder sonstige Vertrauenspersonen. Anwendbares Landesrecht, Abhängigkeit, Einflussnahme und Paragraf 138 separat prüfen.
+BGH, Urteil vom 02.07.2025, Az. IV ZR 93/24, [amtlicher Entscheidungsnachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2024/IV_ZR__93-24.pdf?__blob=publicationFile&v=1): Das Arztvermächtnis scheiterte nicht an der konkret geprüften Berufsordnung in Verbindung mit BGB Paragrafen 134 und 2171. Das ist keine pauschale Freigabe von Zuwendungen an Pflegeeinrichtungen, Betreuung oder sonstige Vertrauenspersonen. Anwendbares Landesrecht, Abhängigkeit, Einflussnahme und Paragraf 138 separat prüfen.
 
 Normen: [BGB Paragraf 2247](https://www.gesetze-im-internet.de/bgb/__2247.html), [Paragraf 2267](https://www.gesetze-im-internet.de/bgb/__2267.html), [Paragraf 2276](https://www.gesetze-im-internet.de/bgb/__2276.html). Entscheidungsmetadaten und Leitsatz am 05.09.2026 amtlich recherchiert; direkter BGH-Abruf eingeschränkt. Vor fallbezogenem Pinpoint Volltext beschaffen, keine Randnummer erfinden.

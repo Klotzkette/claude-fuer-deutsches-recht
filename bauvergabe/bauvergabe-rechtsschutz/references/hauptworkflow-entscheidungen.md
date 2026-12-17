@@ -18,11 +18,11 @@ Diese Karte steuert konkrete Entscheidungen im Hauptworkflow. Quellenstand je An
 
 **Quellenstatus:** Vorheriger Prüfstand 2026-10-06; keine erneute Volltextprüfung am 18.11.2026. Im früheren Review dokumentierter Quellenstand; am 18.11.2026 für diese Workflowzuordnung gelesen, nicht erneut im Volltext verifiziert.
 
-## 3. [BGH, Beschluss vom 31.01.2017, X ZB 10/16, Notaerztliche Dienstleistungen, amtliche Leitsaetze a bis c.](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2017-1&Gericht=bgh&anz=272&nr=77591&pos=9)
+## 3. [BGH, Beschluss vom 31.01.2017, X ZB 10/16, Notaerztliche Dienstleistungen, amtliche Leitsaetze a bis c.](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/X_ZS/2016/X_ZB__10-16.pdf?__blob=publicationFile&v=1)
 
 **Arbeitsentscheidung:** Die Preisantwort muss die Kalkulation belegbar erklaeren und vertrauliche Teile gesondert behandeln. Ein auffaelliger Abstand kann eine Pruefung ausloesen, ist aber kein fertiger Ausschlussnachweis.
 
-**Übertragungsgrenze:** Amtliche Leitsaetze ueber den Suchindex gelesen; direkter BGH-PDF-Abruf mit HTTP 403 gescheitert. Keine Volltext- oder Randnummernverifikation. Aktuelle Rechtsfolgen separat an Paragraf 60 VgV abgeglichen.
+**Übertragungsgrenze:** Bei Geheimhaltungsinteressen wägt die Vergabekammer den Schutz der Unterlagen gegen die Offenlegung ab. Aktuelle Rechtsfolgen separat an Paragraf 60 VgV abgeglichen.
 
 **Quellenstatus:** Vorheriger Prüfstand 2026-10-08; keine erneute Volltextprüfung am 18.11.2026. Im früheren Review dokumentierter Quellenstand; am 18.11.2026 für diese Workflowzuordnung gelesen, nicht erneut im Volltext verifiziert.
 

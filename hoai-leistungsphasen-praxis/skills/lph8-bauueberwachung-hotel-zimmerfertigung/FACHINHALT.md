@@ -37,7 +37,7 @@ Der Gast erwartet hohen Schallschutz (Rw min. 47 dB Zimmertrennung) und reibungs
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - DIN 4109-1 Schallschutz: Anforderungen Hotelgebaeude Schallschutzklasse IV
 - DIN EN 12845 Stationaere Loeschanlagen Sprinkler: Planung, Einbau, Instandhaltung
 - DIN 18040-1 Barrierefreies Bauen: öffentlich zugaengliche Gebaeude
@@ -77,9 +77,8 @@ Der Gast erwartet hohen Schallschutz (Rw min. 47 dB Zimmertrennung) und reibungs
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN 4109 Schallschutz Hotel](https://www.gesetze-im-internet.de/)
-- [DIN EN 12845 Sprinkleranlagen](https://www.gesetze-im-internet.de/)
-- [DIN 18040-1 Barrierefreiheit](https://www.gesetze-im-internet.de/)
-- [GEG 2023](https://www.gesetze-im-internet.de/geg/index.html)
+- [Gebäudeenergiegesetz](https://www.gesetze-im-internet.de/geg/index.html)
+
+Für DIN 4109 Schallschutz Hotel, DIN EN 12845 Sprinkleranlagen und DIN 18040-1 Barrierefreiheit die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

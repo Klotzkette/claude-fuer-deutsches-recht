@@ -37,7 +37,7 @@ Hochregal-Gabelstapler erfordern eine Ebenheit von max. 2 mm/2 m, die beim Beton
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - DIN EN 13670 Ausfuehrung von Tragwerken aus Beton: Ueberwachungsklasse UK2
 - DIN 18202 Toleranzen im Hochbau: Tabelle 3 Ebenheit Bodenflaechen
 - DIN 1045-2 Beton: Festigkeitsklassen, Dauerhaftigkeitsanforderungen XM2 für Logistikboeden
@@ -77,7 +77,7 @@ Hochregal-Gabelstapler erfordern eine Ebenheit von max. 2 mm/2 m, die beim Beton
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
 - DIN 18202, DIN EN 13670 und DIN 1045-2 nur in der vertraglich und zeitlich maßgeblichen Fassung aus einer autorisierten Normenquelle prüfen; diese technischen Regelwerke sind nicht über gesetze-im-internet.de abrufbar.
 - Eine Abweichung von Toleranzwerten nicht ohne Vertragsauslegung, vereinbarte Beschaffenheit, Funktionstauglichkeit, Messmethode und Messzeitpunkt als Mangel bewerten.

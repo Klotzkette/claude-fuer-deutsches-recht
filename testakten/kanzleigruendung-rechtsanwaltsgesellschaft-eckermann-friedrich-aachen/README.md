@@ -324,8 +324,8 @@ Arbeitsakte zum Plugin `kanzlei-builder-hub`.
 - [BGH, Urt. v. 29.01.2001 – Az. II ZR 331/00](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2000/II_ZR_331-00.pdf?__blob=publicationFile&v=1), Leitsatz a – Rechtsfähigkeit der Außen-GbR, heute § 705 Abs. 2 BGB. Für die Anwalts-GmbH Gesellschaftsvertrag und GmbHG heranziehen.
 - [BGH, Urt. v. 05.04.2006 – Az. VIII ZR 178/05](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2005/VIII_ZR_178-05.pdf?__blob=publicationFile&v=1), Leitsatz a – starre Renovierungsfristen im Wohnraummietvertrag. Übertragbarkeit auf die Kanzleimiete gesondert prüfen.
 - EuGH, C-120/04 (THOMSON LIFE/Medion) — Verwechslungsgefahr bei Zusammensetzungen: [openjur.de](https://openjur.de)
-- BAG, Urt. v. 22.05.1997, 8 AZR 101/96 — Betriebsübergang Kanzlei: [openjur.de](https://openjur.de)
-- BAG, Urt. v. 16.05.2007, 8 AZR 693/06 — Betriebsteilübergang: [openjur.de](https://openjur.de)
+- [BAG, Urteil vom 20.03.2014 – 8 AZR 1/13](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KARE600043985/KARE600043985.html), Rn. 17–22 – für jede Vorgängerkanzlei prüfen, welche organisierte wirtschaftliche Einheit ihre Identität behält. Der Fall betraf Kindertagesstätten. Bei den Kanzleien insbesondere Personal, Mandatsbestand und Arbeitsorganisation vergleichen.
+- [BAG, Urteil vom 11.05.2023 – 6 AZR 267/22](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KARE600066223/KARE600066223.html), Rn. 25 – bei einem Betriebsteilübergang für jede der zwölf Personen die bisherige Zuordnung zum übergehenden Teil feststellen. Eine Sozialauswahl kann diese Zuordnung nicht ersetzen.
 - [§ 2 Abs. 2 Satz 1 GewStG](https://www.gesetze-im-internet.de/gewstg/__2.html) – Gewerbesteuer bei Tätigkeit der Kanzlei in der Rechtsform einer GmbH.
 
 ---

@@ -38,7 +38,7 @@ description: "Für Bauablauf-Störung — Behinderungsanzeige und Mehrkostenford
 Stehende BGH-Linien zur Bauablaufstoerung (Aktenzeichen vor Ausgabe ueber dejure.org / bundesgerichtshof.de verifizieren):
 
 - Bei Schadensersatz nach Paragraf 6 Absatz 6 Satz 1 VOB/B Pflichtverletzung, Vertretenmüssen, Behinderungsanzeige oder Offenkundigkeit, konkreten Bauablauf und Kausalität prüfen.
-- BGH, Versäumnisurteil vom 26. Oktober 2017 – VII ZR 16/17, Rn. 18–34. § 642 BGB setzt Annahmeverzug wegen unterbliebener Mitwirkung voraus. Leistungsangebot, Leistungsfähigkeit und bei einbezogener VOB/B die Anzeige oder Offenkundigkeit der Behinderung prüfen. Lohn- und Materialpreissteigerungen bei der späteren Ausführung fallen aus diesem Anspruch heraus. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2017-10&Gericht=bgh&anz=237&nr=80084&pos=12)
+- BGH, Versäumnisurteil vom 26. Oktober 2017 – VII ZR 16/17, Rn. 18–34. § 642 BGB setzt Annahmeverzug wegen unterbliebener Mitwirkung voraus. Leistungsangebot, Leistungsfähigkeit und bei einbezogener VOB/B die Anzeige oder Offenkundigkeit der Behinderung prüfen. Lohn- und Materialpreissteigerungen bei der späteren Ausführung fallen aus diesem Anspruch heraus. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2017/VII_ZR__16-17.pdf?__blob=publicationFile&v=1)
 - BGH, Urteil vom 19. September 2024 – VII ZR 10/24, Rn. 17–26. Für § 2 Abs. 5 VOB/B ist eine rechtsgeschäftliche Anordnung erforderlich. Eine bloße Reaktion auf eine Behinderung, etwa die Mitteilung eines darauf abgestimmten Bauablaufplans, genügt für sich genommen nicht. Die Frage der Anspruchshöhe folgt erst nach Klärung des Anspruchsgrunds. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2024/VII_ZR__10-24.pdf?__blob=publicationFile&v=1)
 - Konkretisierung der Substantiierungsanforderungen bei Bauzeitverlaengerungs- und Mehrkostenansprueechen — laufende Senatsrechtsprechung; vor Ausgabe per dejure.org pruefen
 
@@ -320,7 +320,7 @@ Anlagen: Kalkulation, Bautagebücher, SOLL/IST-Vergleich
 
 - VOB/B §§ 1, 2, 6, 16
 - BGB §§ 642, 643, 650b, 650c
-- BGH, Versäumnisurteil vom 26. Oktober 2017 – VII ZR 16/17, Rn. 18–34, zur Entschädigung nach § 642 BGB. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2017-10&Gericht=bgh&anz=237&nr=80084&pos=12)
+- BGH, Versäumnisurteil vom 26. Oktober 2017 – VII ZR 16/17, Rn. 18–34, zur Entschädigung nach § 642 BGB. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2017/VII_ZR__16-17.pdf?__blob=publicationFile&v=1)
 - Weitere BGH-VII.-Senat-Linien zur Bauablaufstoerung und VOB/B-Mehrverguetung vor Ausgabe ueber dejure.org / bundesgerichtshof.de mit Aktenzeichen verifizieren
 - Ingenstau/Korbion, VOB-Kommentar, 22. Aufl.
 - Kapellmann/Schiffers, Vergütung und Bauablauf, 7. Aufl.

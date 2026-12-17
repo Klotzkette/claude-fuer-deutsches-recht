@@ -37,7 +37,7 @@ Messgroessen wie PUE (Power Usage Effectiveness) und DCIE werden durch korrekt i
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - ASHRAE TC 9.9 Thermal Guidelines Data Centers: Zulassige Betriebstemperaturen Klasse A1-A4
 - DIN EN 15004-1 Gasloesch-Anlagen: Halogenkohlenwasserstoffe, Auslegung, Prüfung
 - DIN EN 50173 Informationstechnik: Anwendungsunabhaengige Kabelanlagen
@@ -77,9 +77,8 @@ Messgroessen wie PUE (Power Usage Effectiveness) und DCIE werden durch korrekt i
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN EN 15004 Gasloesch-Anlagen](https://www.gesetze-im-internet.de/)
-- [DIN EN 50173 Kabelanlagen](https://www.gesetze-im-internet.de/)
 - [ATEX-Richtlinie 2014/34/EU](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32014L0034)
-- [DIN EN ISO 13849 Sicherheit Steuerungen](https://www.gesetze-im-internet.de/)
+
+Für DIN EN 15004 Gaslösch-Anlagen, DIN EN 50173 Kabelanlagen und DIN EN ISO 13849 Sicherheit Steuerungen die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

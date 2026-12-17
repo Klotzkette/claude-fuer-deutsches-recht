@@ -2,11 +2,11 @@
 
 Diese Karte steuert konkrete Entscheidungen im Hauptworkflow. Quellenstand je Anker beachten; ein früherer Abruf wird nicht als heutige Volltextprüfung dargestellt. Nur den im Fall einschlägigen Anker in das Endprodukt übernehmen.
 
-## 1. [BGH, Beschluss vom 31.01.2017, X ZB 10/16, Notaerztliche Dienstleistungen, amtlicher Leitsatz a.](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2017-1&Gericht=bgh&anz=272&nr=77591&pos=9)
+## 1. [BGH, Beschluss vom 31.01.2017, X ZB 10/16, Notaerztliche Dienstleistungen, amtlicher Leitsatz a.](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/X_ZS/2016/X_ZB__10-16.pdf?__blob=publicationFile&v=1)
 
 **Arbeitsentscheidung:** Der Preisabstand im kuenstlichen Fall begruendet zusammen mit der Schaetzung einen konkreten Aufklaerungsbedarf, nicht einen automatischen Ausschluss.
 
-**Übertragungsgrenze:** Nur amtliche Leitsaetze im Suchindex gelesen; direkter BGH-Volltextabruf scheiterte mit HTTP 403. Keine feste gesetzliche Prozentschwelle oder vollstaendige Uebertragung auf heutige Sonderregime behauptet.
+**Übertragungsgrenze:** Keine feste gesetzliche Prozentschwelle oder vollstaendige Uebertragung auf heutige Sonderregime behauptet.
 
 **Quellenstatus:** Vorheriger Prüfstand 2026-10-08; keine erneute Volltextprüfung am 18.11.2026. Im früheren Review dokumentierter Quellenstand; am 18.11.2026 für diese Workflowzuordnung gelesen, nicht erneut im Volltext verifiziert.
 

@@ -4,6 +4,8 @@
 **Hauptskill** · [Sozialversicherungsstatus bis zur begründeten Entscheidungsvorlage prüfen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=sozialversicherungspflicht-pruefer/skills/sozialversicherungspflicht-pruefen/SKILL.md) · [Einzelaufgabe wählen](../skills-index/sozialversicherungspflicht-pruefer.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
 <!-- END skill-einstieg -->
 
+**[Neuralis · Grundakte zum DRV-Bescheid](../docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md)** · Beginnen Sie mit dem DRV-Bescheid, dem ursprünglichen Anstellungsvertrag und der Satzung. Prüfen Sie die späteren Verhandlungsvorschläge erst im zweiten Durchgang.
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

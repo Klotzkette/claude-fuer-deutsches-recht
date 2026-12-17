@@ -4,6 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
+from werkstatt_edition import followup_rows, restore_reviewed
 from readme_editions_500 import REGISTER, before_platform500, rows
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,6 +15,9 @@ class ReadmeEditionTests(unittest.TestCase):
         for name, row in rows(ROOT).items():
             with self.subTest(name=name):
                 current = (ROOT / name).read_bytes()
+                later = followup_rows(ROOT).get(name)
+                if later:
+                    current = restore_reviewed(name, current, later, later["plugin"])
                 self.assertEqual(hashlib.sha256(current).hexdigest(), row["after_sha256"])
                 prior = before_platform500(ROOT, name, current)
                 self.assertNotEqual(prior, current)

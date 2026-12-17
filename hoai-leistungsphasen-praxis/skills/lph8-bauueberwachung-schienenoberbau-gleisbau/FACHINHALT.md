@@ -16,7 +16,7 @@ description: "Für Bauüberwachung Schienenoberbau Gleisbau (LPH 8): ordnet Norm
 ## Spezialwissen
 
 Gleisbauarbeiten im Schienenoberbau erfordern prazise Ueberwachung von Gleisgeometrie, Schienenschweissnaehten und Schottereinbau.
-Die Bauueberwachung nach HOAI LPH 8 prüft Spurweite, Ueberhohung, Verwindung und Schweissnahtguete.
+Bei Beauftragung der örtlichen Bauüberwachung den Prüfumfang klären. Mögliche Prüfpunkte sind Spurweite, Ueberhohung, Verwindung und Schweissnahtguete.
 Gleismessfahrzeuge der DB AG messen die Gleisgeometrie nach RIL 820 und geben Grenzwert-Auswertungen aus.
 
 ## Bauwerk und Auftrag
@@ -28,7 +28,7 @@ Gleismessfahrzeuge der DB AG messen die Gleisgeometrie nach RIL 820 und geben Gr
 ## Erste Schritte auf der Baustelle
 
 1. Oberbau-Materialannahme: Schienenzertifikat EN 13674-1, Schwellenguete EN 13230, Weichenzertifikat
-2. Schweissnahtpruefung Schienenstoss: Ultraschall-Prüfung nach DIN EN 14730-1, Gueteklasse
+2. Schweissnahtpruefung Schienenstoss: Verfahren, Prüfplan, erforderliche Nachweise und Bewertungskriterien feststellen
 3. Spurweitenprueefung: Massbandkontrolle je 25 m, Sollwert 1435 mm, Toleranz +/-3 mm nach RIL 820
 4. Schottereinbau: Schichtstarkemessung, Koernung 31.5/63 mm nach EN 13450, keine Verunreinigungen
 5. Gleisgeometrie: Gleismessfahrt nach Fertigstellung, Lagestabilitaet, Verwindung, Ueberhohung
@@ -36,10 +36,10 @@ Gleismessfahrzeuge der DB AG messen die Gleisgeometrie nach RIL 820 und geben Gr
 
 ## Normen und Rechtsrahmen
 
-- HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 47 HOAI, Anlage 13 Nr. 13.1, LPH 8. Die Bauoberleitung beaufsichtigt die örtliche Bauüberwachung. Letztere ist als Besondere Leistung aufgeführt. Prüfe die konkrete Beauftragung und die Abgrenzung zur Fachplanung.
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - DB RIL 820 Oberbauarbeiten: Ausfuehrungs- und Prüfvorschriften Schienenoberbau
-- DIN EN 14730-1 Schweissen von Schienen: Abbrennstumpfschweissen, Thermitschweissen
+- Beim aluminothermischen Schweißen von Schienen den einschlägigen Teil der DIN EN 14730 prüfen. Das Abbrennstumpfschweißen ist gesondert einzuordnen.
 - DIN EN 13450 Gleisschotter: Gueteanforderungen, Korngroesse, Angaben der Abriebfestigkeit
 - DIN EN 13674-1 Schienen: Vignolschienen ab 46 kg/m, Werksbescheinigung
 
@@ -77,9 +77,9 @@ Gleismessfahrzeuge der DB AG messen die Gleisgeometrie nach RIL 820 und geben Gr
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 47 und Anlage 13, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n13)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN EN 14730 Schweissen von Schienen](https://www.gesetze-im-internet.de/)
-- [DIN EN 13450 Gleisschotter](https://www.gesetze-im-internet.de/)
-- [DIN EN 13674 Schienen](https://www.gesetze-im-internet.de/)
-- [BGH VII ZR 180/12 Gleisbau Schweissnaht](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+180/12)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit erfahrungsgemäß hohem Mängelrisiko ist die Bauaufsicht zu intensivieren. Der Fall betraf Grabungsarbeiten.
+- **Übertragung auf das Projekt.** Für den Schienenstoß das eingesetzte Schweißverfahren, die darauf bezogene Prüfung und die Zuständigkeit für die Streckenfreigabe dokumentieren.
+
+Für DIN EN 14730 Schweißen von Schienen, DIN EN 13450 Gleisschotter und DIN EN 13674 Schienen die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.
