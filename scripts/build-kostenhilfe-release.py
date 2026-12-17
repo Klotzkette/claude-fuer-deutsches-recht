@@ -19,16 +19,23 @@ def version():
     return json.loads((PLUGIN / ".claude-plugin/plugin.json").read_bytes())["version"]
 
 
-def check_reference():
-    compact = PLUGIN / f"{NAME}-kompakt.md"
+def check_reference(plugin=PLUGIN):
+    """Beide Chat-Einstiege müssen dieselben Tabellen wie die Einzelreferenz enthalten."""
+    reference = (plugin / "references/rechenwerte.md").read_text(encoding="utf-8")
+    tables = [reference[reference.index(header):].split("\n\n", 1)[0]
+              for header in ("| Freibetrag | Bund |", "| Person | Betrag |")]
+    notice = re.search(r"Prozesskostenhilfebekanntmachung (\d{4}) vom [\d.]+, (BGBl\. \d{4} I Nr\. \d+)", reference)
+    if not notice:
+        raise ValueError("Fundstelle der Prozesskostenhilfebekanntmachung fehlt")
+    citation = f"Prozesskostenhilfebekanntmachung {notice[1]} ({notice[2]})"
     for kind in ("schnellstart", "kompakt", "werkstatt"):
-        source = PLUGIN / f"{NAME}-{kind}.md"
+        source = plugin / f"{NAME}-{kind}.md"
         if source.read_bytes() != source.with_suffix(".txt").read_bytes():
             raise ValueError(f"Markdown und TXT weichen ab: {kind}")
-    reference = (PLUGIN / "references/rechenwerte.md").read_text(encoding="utf-8")
-    table = reference[reference.index("| Freibetrag | Bund |"):].split("\n\n", 1)[0]
-    if table not in compact.read_text(encoding="utf-8"):
-        raise ValueError("Kompaktprüfung und kanonische Freibetragstabelle weichen ab")
+        if kind in ("schnellstart", "kompakt"):
+            text = source.read_text(encoding="utf-8")
+            if citation not in text or any(text.split("\n\n").count(table) != 1 for table in tables):
+                raise ValueError(f"{kind}: Rechenwerte oder Fundstelle weichen von der Referenz ab")
 
 
 def reference_bundle(plugin, release):

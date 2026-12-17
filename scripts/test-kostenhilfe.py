@@ -161,6 +161,65 @@ class KostenhilfeTests(unittest.TestCase):
         for manifest in ("plugin.json", ".claude-plugin/plugin.json", ".codex-plugin/plugin.json"):
             self.assertEqual(json.loads((plugin / manifest).read_text())["version"], BUILD["version"]())
 
+    def test_short_prompts_offline_until_requested(self):
+        plugin = BUILD["PLUGIN"]
+        for kind in ("schnellstart", "kompakt"):
+            text = (plugin / f"{plugin.name}-{kind}.md").read_text()
+            opening = text.split("## 1.")[0].split("## 1 ")[0]
+            with self.subTest(kind=kind):
+                self.assertIn("ohne Netz", opening)
+                self.assertIn("Links", opening)
+                self.assertIn("nur auf Wunsch", opening)
+                self.assertIn("vor Einreichung", text)
+                self.assertIn("C oder D", text)
+                self.assertNotIn("Teste die tatsächlich verfügbaren Funktionen", text)
+                self.assertIn("überwiegend unterhalten", text)
+                self.assertIn("Geldrente", text)
+
+    def test_local_allowances_in_both_entry_points(self):
+        plugin = BUILD["PLUGIN"]
+        for kind in ("schnellstart", "kompakt"):
+            text = (plugin / f"{plugin.name}-{kind}.md").read_text()
+            with self.subTest(kind=kind):
+                rows = text.split("| Freibetrag | Bund |")[-1].split("\n\n")[0].splitlines()
+                self.assertEqual(len(rows), 8)
+                self.assertIn("LK Fürstenfeldbruck | Stadt München | LK München", rows[0])
+                values = [[int(cell.split()[0]) for cell in row.split("|")[2:-1]]
+                          for row in rows[2:]]
+                # PKHB 2026, BGBl. 2025 I Nr. 360, sechs Gruppen, vier Wohnorte.
+                self.assertEqual(values, [
+                    [282, 295, 296, 290], [619, 649, 650, 637], [496, 520, 519, 510],
+                    [518, 540, 541, 534], [429, 443, 446, 441], [393, 408, 407, 404],
+                ])
+                # Erwerbstätig, alleinerziehend, ein Kind (6), ohne eigenes Einkommen.
+                # 1.520 Euro nach allen sonstigen Abzügen, ohne Geldrente.
+                rates = [REGELN["monatsrate"](Decimal(1520 - work - party - child))
+                         for work, party, child in zip(values[0], values[1], values[4])]
+                self.assertEqual(rates, [95, 66, 64, 76])
+                self.assertIn("10 000 Euro", text)
+                self.assertIn("500 Euro", text)
+
+    def test_release_stops_for_stale_values_even_with_matching_txt(self):
+        plugin = BUILD["PLUGIN"]
+        with TemporaryDirectory() as tmp:
+            copy = Path(tmp) / plugin.name
+            shutil.copytree(plugin / "references", copy / "references")
+            for entry in plugin.glob(f"{plugin.name}-*.*"):
+                shutil.copyfile(entry, copy / entry.name)
+            for kind in ("schnellstart", "kompakt"):
+                md = copy / f"{plugin.name}-{kind}.md"
+                original = md.read_text()
+                for value in ("282 Euro", "446 Euro", "10 000 Euro", "500 Euro", "BGBl. 2025 I Nr. 360"):
+                    with self.subTest(kind=kind, value=value):
+                        self.assertIn(value, original)
+                        for file in (md, md.with_suffix(".txt")):
+                            file.write_text(original.replace(value, "veraltet"))
+                        with self.assertRaises(ValueError):
+                            BUILD["check_reference"](copy)
+                for file in (md, md.with_suffix(".txt")):
+                    file.write_text(original)
+            BUILD["check_reference"](copy)
+
     def test_case_inventory_and_deadline(self):
         cases = json.loads(FIXTURES.read_text())
         self.assertEqual(list(cases), [f"K{n:02}" for n in range(1, 9)])

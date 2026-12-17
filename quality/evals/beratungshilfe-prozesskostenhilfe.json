@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plugin": "beratungshilfe-prozesskostenhilfe",
-  "reviewed_on": "2026-12-16",
+  "reviewed_on": "2026-12-17",
   "selection": {
     "target_skill": "beratungshilfe-und-pkh-bearbeiten",
     "positive": [
@@ -826,9 +826,10 @@
       "Anhörungsrüge nach Verfahren getrennt und Härte beim Vermögenseinsatz mit Leitentscheidung benannt.",
       "Nachprüfung am 12. Dezember 2026: Kostenhinweise zu Beschwerde und Anhörungsrüge in der Beratungshilfe an die höchstrichterlich offene Rechtslage angepasst.",
       "Hinweis auf die Prüfung eines Ablehnungsgesuchs gegen Richter oder Rechtspfleger ergänzt.",
-      "Direkte Beratung zu notwendigen Ausgaben von gezielter Vermögensverminderung getrennt und Frist des schriftlichen Vorverfahrens eingegrenzt."
+      "Direkte Beratung zu notwendigen Ausgaben von gezielter Vermögensverminderung getrennt und Frist des schriftlichen Vorverfahrens eingegrenzt.",
+      "Schnellstart am 17. Dezember 2026 anhand der PKHB 2026 und der Verordnung zu § 90 Abs. 2 Nr. 9 SGB XII geprüft. Ortsbezogene Tabellen, Quellenstatus und gezieltes Prüfangebot vor Einreichung mit der Kompaktprüfung abgestimmt."
     ],
-    "sha256": "8e37e7d979d8e5de1057d01e0c4b9c8fc71524b801873920c7bde908a35d1cc8"
+    "sha256": "8ce8729f9a27e301577c35b30697b6fea7370c618991d0ce36c389fe151d3842"
   },
   "artifact_hashes": {
     "beratungshilfe-prozesskostenhilfe/testakten/erinnerung-oldenburg/gesamt-pdf/testakte-kostenhilfe-erinnerung-oldenburg_gesamt.pdf": "9ab95abab3d21d4e1d61cffd105398bf3cb9b44522754b09f3675dd7ff12af2d",

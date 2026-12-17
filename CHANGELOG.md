@@ -1,3 +1,7 @@
+## Beratungshilfe und Prozesskostenhilfe 1.1.1
+
+[Schnellstart und Kompaktprüfung](docs/releases/beratungshilfe-prozesskostenhilfe-v1.1.1.md) enthalten die Tabellen für die erste Rechnung ohne Netzabruf. Der Paketbau vergleicht Freibeträge, Schonbeträge und Fundstelle mit der Fachreferenz. Die Anregung zur sparsamen Chatnutzung stammt von [psysm in #771](https://github.com/Klotzkette/claude-fuer-deutsches-recht/pull/771).
+
 ## Beratungshilfe und Prozesskostenhilfe 1.1.0
 
 Das [Fachrelease](docs/releases/beratungshilfe-prozesskostenhilfe-v1.1.0.md) liefert die sieben Referenzen der Vollprüfung als gemeinsames Chat-Dokument. Werkstatt und Skills prüfen gerichtliche Hinweise mit Gegenrechnung, die zugelassene Rechtsbeschwerde, Kryptowerte und die Folgen einer Verwertung für die Altersvorsorge. Die Ausfüllhilfe trennt fehlende Begründung und unrichtige Angaben. Die [fachlichen Gegenproben](quality/source-audits/kostenhilfe/nachpruefung-1.1.0.md) dokumentieren die Anregungen von psysm und die Grenzen der Schätzungen.
