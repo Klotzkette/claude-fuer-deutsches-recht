@@ -22,8 +22,8 @@ Die PKV deckt Behandlungen auch im Ausland ab, aber mit Einschränkungen. Kläre
 - **§ 192 VVG i.V.m. MB/KK 2009 § 1 Abs. 3** – Weltweiter Versicherungsschutz bei vielen Tarifen
 - **MB/KK 2009 § 10** – Umfang und Grenzen im Ausland
 - **Tarif-AVB** (Allgemeine Versicherungsbedingungen): konkrete Auslandsklauseln
-- **§ 193 VVG** – Versicherungspflicht schließt Auslandsbehandlung ein
-- BGH IV ZR 119/09 (medizinisch notwendige Behandlung im Ausland), BGH IV ZR 166/05
+- Versicherungspflicht nach § 193 VVG und Umfang der Auslandsdeckung getrennt prüfen.
+- Vor der medizinischen Notwendigkeit örtlichen, zeitlichen und sachlichen Geltungsbereich aus dem vereinbarten Tarif feststellen.
 
 ## Leistungsumfang im Ausland
 
@@ -45,12 +45,12 @@ Die PKV deckt Behandlungen auch im Ausland ab, aber mit Einschränkungen. Kläre
 ### Schritt 2 – Medizinische Notwendigkeit im Ausland
 - Gleicher Maßstab wie im Inland: medizinisch notwendige Heilbehandlung
 - Nicht elektiv: keine geplanten Schönheitsoperationen im Ausland
-- Notfall: immer versichert (auch bei USA-Aufenthalt mit hohen Kosten)
+- Auch im Notfall Geltungsbereich, Dauer und Ausschlüsse des konkreten Tarifs abgleichen.
 
 ### Schritt 3 – Rücktransport
 - Oft NICHT im Standardtarif enthalten; separater Rücktransport-Baustein oder Reiseschutzversicherung nötig
 - PKV-Rücktransport wenn medizinisch notwendig: Behandlung in Deutschland zwingend besser?
-- Praxis: Reisekrankenversicherung (z.B. ADAC, Allianz) übernimmt Rücktransport
+- Einschaltung der Assistance und gegebenenfalls vorherige Leistungszusage dokumentieren.
 
 ### Schritt 4 – USA und Hochkostenländer
 - Ärztliches Honorar USA: GOÄ-Niveau gilt nicht; PKV erstattet „ortsübliche Vergütung"
@@ -81,7 +81,7 @@ Die PKV deckt Behandlungen auch im Ausland ab, aber mit Einschränkungen. Kläre
 
 - [§ 192 VVG – Leistungspflicht PKV](https://www.gesetze-im-internet.de/vvg_2008/__192.html)
 - [MB/KK 2009 Auslandsklausel](https://www.pkv.de/service/broschueren/)
-- [BGH IV ZR 119/09](https://www.bundesgerichtshof.de/DE/Entscheidungen/entscheidungen_node.html)
+- Den vollständigen Auslandstarif einschließlich Nachträgen mit Versionsdatum beiziehen.
 - [GKV Ausland – EHIC](https://ec.europa.eu/social/main.jsp?catId=559)
 - [dejure.org § 192 VVG](https://dejure.org/gesetze/VVG/192.html)
 - [ADAC Auslandskrankenschutz](https://www.adac.de/reise-ziel/auslandsschutz/)

@@ -975,10 +975,11 @@
       "Trennung von Rechnung, Zahlungseinstellung, Insolvenzgrund und Anfechtungsmerkmalen.",
       "15.11.2026: abgegrenzte fachliche Ergänzung und Gegenprüfung; Nachweis unter quality/insolvenzanfechtung/tatbestandswerkstaetten-2026-11-15 bzw. quality/insolvenz-liquiditaet-2026-11-15. Frühere Lektürevermerke bleiben historisch; kein neuer Live-Modelltest.",
       "BGH IX ZR 150/25 als späteren Nachtrag zur Ausgleichsabgabe kennzeichnen.",
-      "Durchgehender Ablauf für Originalbelege, zahlenmäßig kontrollierte Liquiditätsvarianten und die getrennte Fortführungsprognose, Vermögensbewertung, Antrag und Anfechtung."
+      "Durchgehender Ablauf für Originalbelege, zahlenmäßig kontrollierte Liquiditätsvarianten und die getrennte Fortführungsprognose, Vermögensbewertung, Antrag und Anfechtung.",
+      "Entscheidungsnachweise am 17.12.2026 auf Ziel, Aktenzeichen und Zuordnung im Text geprüft. Keine neue Gesamtprüfung des Rechtsgebiets."
     ],
     "reviewed_on": "2026-11-16",
-    "sha256": "5fa6888c58583e8f5f660eddde0995d36692fac670007d933340eecd3e233440"
+    "sha256": "1cb66dcd3fa9f6bf15c91e810329785bde7bf2bcb595566e99e7d57d59cac65d"
   },
   "prompt_editorial_review": {
     "date": "2026-11-13",

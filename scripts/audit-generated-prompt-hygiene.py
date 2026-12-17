@@ -36,7 +36,7 @@ REVIEWED_SOURCE_PARAGRAPHS: dict[str, dict[str, str]] = {
             "Amtliche Fundstellen lesen; blockierte Volltexte und offenen Quellenstatus intern dokumentieren.",
     },
     "beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.md": {
-        "5334829c1d0201d95ee72ff112a10d88620c992348a751e8a9efe2a0ad9a819a":
+        "c3a3bef114379f9d6020fff34958f418e767f46dcf6643bb13e4aa13f8e09f42":
             "Konkrete Fundstelle zu 10 UF 1456/15 zur Altersvorsorge Selbständiger mit Randnummern.",
         "aa427de7c9225c4b5f3cb750c053b710b1e08fbf2ecd158d06b3633671503a3e":
             "Konkrete Fundstelle zu 11 WF 1590/10 zur Anzahl der Angelegenheiten mit Randnummern.",

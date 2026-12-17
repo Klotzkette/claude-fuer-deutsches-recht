@@ -57,7 +57,7 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 
 4. **Cyber-Lösegeld / Sanktionsrecht** — Skill `fachanwalt-versicherungsrecht-cyber-loesegeld-sanktionsrecht`: Ransomware-Angriff Nov. 2022 auf Demenz-WG; Lösegeld 18.000 EUR BTC; Empfänger-Wallet nachträglich auf OFAC-SDN-Liste (Listung März 2023 — ex post). Die Police und die Angaben zur späteren Listung liegen bei.
 
-5. **LV-Rückkauf** — Skill `fachanwalt-versicherungsrecht-lebensversicherung-rueckkauf`: HDI-Kapital-LV (2003, Rückkaufswert ca. 78.200 EUR), strittiger Stornoabzug 3.000 EUR. BGH IV ZR 199/22 Prüfung.
+5. **LV-Rückkauf** — Skill `fachanwalt-versicherungsrecht-lebensversicherung-rueckkauf`: HDI-Kapital-LV (2003, Rückkaufswert ca. 78.200 EUR), strittiger Stornoabzug 3.000 EUR. Altvertragsrecht, Abzugsgrund und Berechnung prüfen.
 
 6. **Ombudsmann** — Skill `fachanwalt-versicherungsrecht-ombudsmann-gdv-schlichtung`: Schlichtungsantrag 20.02.2026; eingestellt 18.03.2026 wegen Rechtshängigkeit.
 
@@ -139,10 +139,10 @@ Alle Nachweise über die erlaubten Quellen:
 - **BGH IV ZR 99/95** — Dauerhaftigkeit BU (3-Jahres-Prognose) — [dejure.org](https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&Datum=26.02.1997&Aktenzeichen=IV+ZR+99%2F95)
 - **BGH IV ZR 203/92** — Lebensstellung bei Verweisung — [dejure.org](https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&Datum=22.09.1993&Aktenzeichen=IV+ZR+203%2F92)
 - **BGH IV ZR 244/03** — Konkretisierungspflicht Versicherer — [openjur.de](https://openjur.de)
-- **BGH IV ZR 275/08** — Maßgeblichkeit des konkreten Berufs — [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
-- **BGH IV ZR 199/22** — Rückkaufswert Kapital-LV — [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
-- **BGH IV ZR 145/19** — Sanktionsklauseln eng auszulegen — [dejure.org](https://dejure.org)
-- **BGH II ZR 234/07** — Business Judgment Rule GmbH — [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
+- [§ 172 Abs. 2 VVG](https://www.gesetze-im-internet.de/vvg_2008/__172.html) – den zuletzt in gesunden Tagen konkret ausgeübten Beruf anhand der Tätigkeiten und Zeitanteile rekonstruieren.
+- [§ 169 VVG](https://www.gesetze-im-internet.de/vvg_2008/__169.html) – beim Altvertrag erst Übergangsrecht und Vertragsbedingungen klären, Rückkaufswert und Stornoabzug getrennt prüfen.
+- [§ 28 VVG](https://www.gesetze-im-internet.de/vvg_2008/__28.html) – Obliegenheitsverletzung, Verschulden, Kausalität und erforderliche Belehrung anhand der Vertragsfassung prüfen.
+- [§ 43 GmbHG](https://www.gesetze-im-internet.de/gmbhg/__43.html) – eine Geschäftsführerverantwortung erfordert einen gesonderten Sachverhalt. Für die Berufsunfähigkeit sind die zuletzt tatsächlich ausgeübten Tätigkeiten maßgeblich.
 - **OLG Köln 20 U 125/19** — Altenpflegerin, körperl. Berufsbild — [openjur.de](https://openjur.de)
 
 ---

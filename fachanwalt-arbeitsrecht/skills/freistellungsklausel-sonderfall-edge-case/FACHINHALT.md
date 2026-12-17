@@ -33,34 +33,21 @@ Wenn ein Sachverhalt mit Freistellungsklausel vorliegt, zuerst klären:
 4. **Urlaubsanspruch:** Welcher Urlaub ist noch offen? Wird er verrechnet?
 5. **BAG 5 AZR 108/25:** Wann war die Klausel vereinbart? (Vor oder nach dem Urteil?)
 
-## BAG 5 AZR 108/25 (25.03.2026) — Paradigmenwechsel
+## Freistellung nach Kündigung
 
-### Kernsatz des BAG
-Das BAG hat entschieden, dass eine formularvertragliche pauschale Freistellungsklausel, die den Arbeitgeber berechtigt, den Arbeitnehmer jederzeit und ohne Angabe von Gründen freizustellen, nach Paragraf 307 Abs. 1 Satz 1 BGB unwirksam ist.
+[BAG, Urt. v. 25.03.2026 – Az. 5 AZR 108/25](https://www.bundesarbeitsgericht.de/entscheidung/5-azr-108-25/), Rn. 31, 34–36. Eine vorformulierte Befugnis zur einseitigen Freistellung allein wegen einer Kündigung benachteiligt Beschäftigte unangemessen. Die Vergütungsfortzahlung genügt als Ausgleich nicht. Der Senat hat die Abwägung im Einzelfall dem Landesarbeitsgericht überlassen.
 
-**Begründung:** Eine solche Klausel benachteiligt den Arbeitnehmer unangemessen, weil sie ohne sachliche Rechtfertigung in seine berufliche Entwicklung und seinen Beschäftigungsanspruch eingreift.
+### Prüfung einer einseitigen Anordnung
 
-**Quellenregel:** BAG 5 AZR 108/25, Pressemitteilung vom 25.03.2026 auf [bundesarbeitsgericht.de](https://www.bundesarbeitsgericht.de); [dejure.org](https://dejure.org)-Vernetzung. Urteilstext live prüfen.
+1. Wortlaut sichern und prüfen, ob bereits die Kündigung zur Freistellung berechtigen soll. Eine solche Pauschalklausel trägt die Anordnung nicht.
+2. Unabhängig von der Klausel konkrete Gefahren, mildere Maßnahmen und das Beschäftigungsinteresse bis zum Vertragsende abwägen. Belastbare Tatsachen, Dauer und Ergebnis festhalten.
+3. Vergütung, Sachbezüge, Überstunden und Urlaub gesondert klären. Aus der Freistellung allein folgt keine Erfüllung offener Urlaubsansprüche.
 
-### Konsequenzen für bestehende Verträge
-- Bestehende pauschale Freistellungsklauseln sind nach Paragraf 307 Abs. 1 Satz 1 BGB unwirksam
-- Unwirksamkeit der Klausel bedeutet: Arbeitgeber kann nicht mehr auf die Klausel gestützt freistellen
-- Stattdessen: Freistellung nur bei konkretem Anlasstatbestand und nach Interessenabwägung
+### Entwurf für eine einvernehmliche Lösung im konkreten Fall
 
-### Konsequenzen für neue Vertragsgestaltung
-Neue Freistellungsklauseln müssen:
-1. Einen konkreten Anlasstatbestand benennen (z.B. nach Ausspruch einer Kündigung)
-2. Die Vergütungsfortzahlung während der Freistellung regeln
-3. Die Verrechnung mit offenen Urlaubsansprüchen transparent machen
-4. Eine klare zeitliche Begrenzung enthalten
+> „Die Parteien vereinbaren für die Zeit vom [Datum] bis einschließlich [Datum] eine unwiderrufliche Freistellung von der Arbeitspflicht unter Fortzahlung der vertragsgemäßen Vergütung einschließlich der vereinbarten Sachbezüge. Diese Vereinbarung bewirkt keine Anrechnung von Urlaub oder Zeitguthaben. Die Parteien regeln deren Abwicklung gesondert.“
 
-## Wirksame Freistellungsklausel — Muster (post-BAG 5 AZR 108/25)
-
-### Variante 1: Nach Kündigung
-> „Nach Ausspruch einer ordentlichen oder außerordentlichen Kündigung durch eine der Parteien ist der Arbeitgeber berechtigt, den Arbeitnehmer unter Fortzahlung der vertragsgemäßen Vergütung von der Arbeitsleistung freizustellen. Die Freistellung erfolgt unter Anrechnung noch offener Urlaubs- und etwaiger Überstundenansprüche. Die Freistellung gilt nicht als Erledigung des Vergütungsanspruchs des Arbeitnehmers."
-
-### Variante 2: Bei berechtigtem Interesse (enger)
-> „Der Arbeitgeber ist berechtigt, den Arbeitnehmer bei Vorliegen eines berechtigten betrieblichen Interesses (insbesondere nach Ausspruch einer Kündigung oder bei Verdacht einer schwerwiegenden Pflichtverletzung) vorübergehend unter Fortzahlung der Vergütung von der Arbeit freizustellen. Offene Urlaubsansprüche werden auf den Freistellungszeitraum angerechnet."
+Diesen Entwurf nur verwenden, wenn beide Seiten die Lösung tatsächlich vereinbaren wollen. Eine vorformulierte einseitige Befugnis lässt sich damit nicht begründen.
 
 ## Urlaubsverfall während Freistellung
 
@@ -69,10 +56,9 @@ Während einer bezahlten Freistellung kann Urlaub gewährt werden, wenn:
 - Die Freistellung konkret auf den Urlaubsanspruch angerechnet wird (ausdrückliche Erklärung erforderlich)
 - Der Arbeitnehmer tatsächlich frei disponieren kann (kein gleichzeitiger Bereitschaftsdienst etc.)
 
-### BAG 9 AZR 104/24 (03.06.2025) — kein Urlaubsverzicht durch Prozessvergleich
-Das BAG hat entschieden, dass auf gesetzlichen Mindesturlaub im laufenden Arbeitsverhältnis nicht durch Prozessvergleich verzichtet werden kann. Das betrifft auch Abgeltungsklauseln in Aufhebungsverträgen, die Urlaubsabgeltung pauschal mitregeln.
+### Mindesturlaub im Prozessvergleich
 
-**Konsequenz:** Jede Abgeltungsklausel muss sicherstellen, dass der gesetzliche Mindesturlaub (Paragraf 3 BUrlG: 24 Werktage) tatsächlich abgegolten wird — und zwar zum Zeitpunkt der Beendigung.
+Nach [BAG, Urt. v. 03.06.2025 – Az. 9 AZR 104/24](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KARE600070805/KARE600070805.html) ist ein Verzicht auf den gesetzlichen Mindesturlaub im bestehenden Arbeitsverhältnis auch im gerichtlichen Vergleich unwirksam. Urlaub möglichst tatsächlich gewähren. Abgeltung nach § 7 Abs. 4 BUrlG prüfen, soweit der Urlaub wegen der Beendigung nicht mehr gewährt werden kann.
 
 ## Edge Cases
 
@@ -94,10 +80,10 @@ Bei Aufhebungsverträgen: explizite Freistellungsklausel vereinbaren; Urlaubsabr
 | Prüfpunkt | Ergebnis | Konsequenz |
 |---|---|---|
 | Liegt eine formularvertragliche Klausel vor? | Ja/Nein | Ja → AGB-Kontrolle Paragraf 307 BGB |
-| Enthält die Klausel einen Anlasstatbestand? | Ja/Nein | Nein → nach BAG 5 AZR 108/25 unwirksam |
+| Genügt nach dem Formular bereits die Kündigung? | Ja/Nein | Bei Ja keine Anordnung allein auf diese Klausel stützen |
 | Ist Vergütungsfortzahlung geregelt? | Ja/Nein | Nein → Risiko für AG |
 | Ist Urlaubsverrechnung transparent? | Ja/Nein | Nein → Urlaubsanspruch bleibt offen |
-| BAG 9 AZR 104/24 beachtet? | Ja/Nein | Nein → Mindesturlaub nicht abgegolten |
+| Soll gesetzlicher Mindesturlaub während des Arbeitsverhältnisses entfallen? | Ja/Nein | Bei Ja Verzicht streichen, Erfüllung und Resturlaub prüfen |
 
 ## Anschluss-Skills
 - `ar-aufhebungsvertrag-praxis` für Aufhebungsvertrags-Kontext

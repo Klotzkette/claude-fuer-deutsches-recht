@@ -25,7 +25,7 @@ Asylsuchende haben eigene Leistungsansprüche nach dem AsylbLG, keine GKV-Mitgli
 - **§ 264 SGB V** – Übernahme der Krankenbehandlung durch GKV-Kassen für AsylbLG-Berechtigte (auf kommunale Anfrage)
 - **AsylbLG** (Asylbewerberleistungsgesetz) – §§ 1–14
 - BSG B 8 AY 1/21 R (AsylbLG-Leistungsumfang Gesundheitsversorgung)
-- BVerfG 1 BvL 10/10 (Grundrecht auf Existenzminimum; umfasst Grundgesundheitsversorgung)
+- Das menschenwürdige Existenzminimum umfasst die Gesundheit. Der verfassungsrechtliche Maßstab ersetzt die konkrete Leistungsprüfung nicht.
 
 ## Leistungsabgrenzung AsylbLG
 
@@ -85,6 +85,6 @@ Asylsuchende haben eigene Leistungsansprüche nach dem AsylbLG, keine GKV-Mitgli
 - [§ 4 AsylbLG – Akutversorgung](https://www.gesetze-im-internet.de/asylblg/__4.html)
 - [§ 6 AsylbLG – Sonstige Leistungen](https://www.gesetze-im-internet.de/asylblg/__6.html)
 - [§ 264 SGB V – GKV-Übernahme](https://www.gesetze-im-internet.de/sgb_5/__264.html)
-- [BVerfG 1 BvL 10/10](https://www.bverfg.de/entscheidungen.html)
+- [BVerfG, Urt. v. 18.07.2012 – Az. 1 BvL 10/10, 1 BvL 2/11](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KVRE399741201/KVRE399741201.html), Rn. 64 – Schutz des physischen Existenzminimums einschließlich Gesundheit. Den konkreten Behandlungsbedarf gesondert nach §§ 4, 6 AsylbLG prüfen.
 - [BSG AsylbLG-Rechtsprechung](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
 - [dejure.org AsylbLG](https://dejure.org/gesetze/AsylbLG)

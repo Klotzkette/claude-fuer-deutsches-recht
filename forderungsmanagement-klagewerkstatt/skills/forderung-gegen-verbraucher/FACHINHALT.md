@@ -102,8 +102,8 @@ Sonderregeln seit 2018:
 ## Verbraucherdarlehen Paragrafen 491 ff. BGB
 
 - Effektivzinsangabe Pflicht.
-- Widerruf 14 Tage nach Vertragsschluss (Paragraf 495 BGB).
-- Bei fehlerhafter Belehrung: Widerruf zeitlich unbegrenzt (BGH XI ZR 564/15).
+- Vertragsart, Abschlussdatum, anwendbare Fassung und Ausnahmen nach § 495 BGB klären. Die regelmäßige Frist von 14 Tagen und ihren Beginn nach §§ 355, 356b BGB getrennt prüfen.
+- Pflichtangaben, Nachholung, gesetzliches Erlöschen, Übergangsrecht und mögliche Verwirkung einzeln prüfen. Eine fehlerhafte Belehrung allein belegt kein unbefristetes Widerrufsrecht.
 
 ## Klage Strategie
 
@@ -145,4 +145,4 @@ Es wird beantragt:
 - BGB Paragraf 286 Abs. 3 Verbraucher [gesetze-im-internet.de/bgb/__286.html](https://www.gesetze-im-internet.de/bgb/__286.html)
 - ZPO Paragraf 29c Verbrauchersache [gesetze-im-internet.de/zpo/__29c.html](https://www.gesetze-im-internet.de/zpo/__29c.html)
 - ZPO Paragraf 38 Gerichtsstandsverbot Verbraucher [gesetze-im-internet.de/zpo/__38.html](https://www.gesetze-im-internet.de/zpo/__38.html)
-- BGH XI ZR 564/15 zur fehlerhaften Widerrufsbelehrung [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
+- [BGH, Urt. v. 12.07.2016 – Az. XI ZR 564/15](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XI_ZS/2015/XI_ZR_564-15.pdf?__blob=publicationFile&v=1), Rn. 33–38 – Verwirkung beim laufenden Altvertrag. Für heutige Darlehen [§ 356b BGB](https://www.gesetze-im-internet.de/bgb/__356b.html) gesondert prüfen.

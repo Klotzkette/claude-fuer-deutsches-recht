@@ -28,23 +28,23 @@ Die [bayerische Mieterschutzverordnung](https://www.gesetze-bayern.de/Content/Do
 
 ## 1.4. BGH zur tatsächlichen Wohnfläche
 
-BGH, Urteil vom 18.11.2015, VIII ZR 266/14. [Amtlicher Entscheidungsnachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2015&Gericht=bgh&file=dokument.pdf&linked=urt&nr=73174).
+BGH, Urteil vom 18.11.2015, VIII ZR 266/14. [Amtlicher Entscheidungsnachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2014/VIII_ZR_266-14.pdf?__blob=publicationFile&v=1).
 
 Anwendungsfall: Bei einer Erhöhung nach Paragraf 558 BGB ist die tatsächliche Wohnfläche maßgeblich. Auch eine nachträglich erkannte größere Fläche beseitigt die Kappungsgrenze nicht. Nicht daraus ableiten, dass jede abweichende Vertragsfläche automatisch eine Mietminderung begründet.
 
-Quellenstatus: Entscheidungsdatum, Aktenzeichen und amtlicher Leitsatz anhand des amtlichen Suchnachweises geprüft. Der direkte Volltextabruf war technisch gesperrt; keine Randnummern verifiziert.
+Quellenstatus: Entscheidungsdatum, Aktenzeichen und Leitsatz im BGH-PDF geprüft. Für ein Zitat die konkrete Passage im Volltext nachlesen.
 
 ## 1.5. BGH zur Mieterküche
 
-BGH, Urteil vom 24.10.2018, VIII ZR 52/18. [Amtlicher Entscheidungsnachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2018-10&Gericht=bgh&Seite=2&anz=276&nr=89384&pos=73).
+BGH, Urteil vom 24.10.2018, VIII ZR 52/18. [Amtlicher Entscheidungsnachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2018/VIII_ZR__52-18.pdf?__blob=publicationFile&v=1).
 
 Anwendungsfall: Eine vom Mieter selbst und ohne Kostenerstattung eingebrachte Küche wird nicht zur mietwerterhöhenden Vermieterausstattung. Eigentum, Finanzierung, Übernahmevereinbarung und tatsächliche Bereitstellung unterscheiden. Nicht jede auf einem Foto sichtbare Küche rechtfertigt einen Zuschlag.
 
-Quellenstatus: Amtlicher Leitsatz geprüft; direkter Volltextzugriff gesperrt, keine Randnummer behauptet.
+Quellenstatus: Amtlicher Leitsatz im BGH-PDF geprüft. Die Finanzierung der konkreten Ausstattung belegen.
 
 ## 1.6. BGH zum Tabellenmietspiegel
 
-BGH, Urteil vom 18.11.2020, VIII ZR 123/20. [Amtlicher Entscheidungsnachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2020&Gericht=bgh&Seite=12&anz=3286&nr=112910&pos=370).
+BGH, Urteil vom 18.11.2020, VIII ZR 123/20. [Amtlicher Entscheidungsnachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2020/VIII_ZR_123-20.pdf?__blob=publicationFile&v=1).
 
 Anwendungsfall: Einwände gegen die Qualifizierung beseitigen nicht zwingend den Erkenntniswert als einfacher Mietspiegel. Orientierungshilfe und qualifizierte Tabellendaten auseinanderhalten. Die Entscheidung macht weder jeden Mittelwert verbindlich noch die Berliner Methode bundesweit anwendbar.
 
@@ -52,8 +52,8 @@ Quellenstatus: Amtlicher Leitsatz geprüft; die Berliner amtlichen Erläuterunge
 
 ## 1.7. BGH zur Vormiete
 
-BGH, Urteil vom 19.07.2023, VIII ZR 229/22. [Amtlicher Entscheidungsnachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=Aktuell&Gericht=bgh&Sort=12288&anz=1089&nr=134649&pos=25).
+BGH, Urteil vom 19.07.2023, VIII ZR 229/22. [Amtlicher Entscheidungsnachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2022/VIII_ZR_229-22.pdf?__blob=publicationFile&v=1).
 
 Anwendungsfall: Die geschuldete Vormiete ist nicht notwendig die zuletzt überwiesene oder vereinbarte Summe. War sie selbst überhöht, ist ihre rechtlich zulässige Höhe maßgeblich; gegebenenfalls führt dies zur Vor-Vormiete. Daraus folgt kein unbegrenztes Recht, irgendeinen früheren Spitzenbetrag fortzuschreiben. Auskunft und zeitliche Ausnahmen zusätzlich nach aktuellem Gesetz prüfen.
 
-Quellenstatus: Amtlicher Leitsatz geprüft, Volltextabruf gesperrt. Senat und Datum ausschreiben: nicht mit IX ZR 229/22 aus dem Insolvenzrecht verwechseln.
+Quellenstatus: Amtlicher Leitsatz im BGH-PDF geprüft. Senat und Datum ausschreiben, um die Entscheidung vom insolvenzrechtlichen Verfahren IX ZR 229/22 abzugrenzen.

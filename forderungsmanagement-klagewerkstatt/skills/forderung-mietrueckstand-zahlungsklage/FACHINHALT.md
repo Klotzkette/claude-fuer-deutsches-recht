@@ -39,7 +39,7 @@ Verzugszinsen B2C: 5 Prozentpunkte über Basiszinssatz (Paragraf 288 Abs. 1 BGB)
 
 **Achtung: Schonfristzahlung gilt nur einmal in 2 Jahren** (Paragraf 569 Abs. 3 Nr. 2 S. 2 BGB).
 
-**Schonfrist gilt NICHT für ordentliche Kuendigung** wegen Pflichtverletzung (BGH VIII ZR 261/06).
+Bei Wohnraum beseitigt die Schonfristzahlung nach § 569 Abs. 3 Nr. 2 BGB die auf denselben Rückstand gestützte ordentliche Kündigung nicht automatisch. Deren Voraussetzungen nach § 573 Abs. 2 Nr. 1 BGB einschließlich des Verschuldens eigenständig prüfen.
 
 ## Strategie Kombi-Klage
 
@@ -132,4 +132,4 @@ Wenn Mieter Sozialleistungen bezieht (Buergergeld, Wohngeld, Sozialhilfe):
 - ZPO Paragraf 29a oertlich [gesetze-im-internet.de/zpo/__29a.html](https://www.gesetze-im-internet.de/zpo/__29a.html)
 - GVG Paragraf 23 Nummer 2a [gesetze-im-internet.de/gvg/__23.html](https://www.gesetze-im-internet.de/gvg/__23.html)
 - GKG Paragraf 41 Streitwert [gesetze-im-internet.de/gkg_2004/__41.html](https://www.gesetze-im-internet.de/gkg_2004/__41.html)
-- BGH VIII ZR 261/06 Schonfrist ord. Kuendigung [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
+- [BGH, Urt. v. 23.10.2024 – Az. VIII ZR 106/23](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KORE708972024/KORE708972024.html), Leitsatz 1 und Rn. 10 – Reichweite der Schonfristzahlung.

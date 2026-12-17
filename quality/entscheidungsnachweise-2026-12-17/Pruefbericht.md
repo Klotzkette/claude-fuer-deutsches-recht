@@ -1,0 +1,27 @@
+# Entscheidungstexte und Kostenhilfe · Prüfung am 17. Dezember 2026
+
+Ausgangspunkt ist [main vor der Prüfung](https://github.com/Klotzkette/claude-fuer-deutsches-recht/commit/e1c1027a21c9fc32c0d5b336b193d94e89667565). Die Kategorien aus [psysms Linkprüfung in #770](https://github.com/Klotzkette/claude-fuer-deutsches-recht/issues/770) dienen als Suchaufträge. Die Anzahl bezeichnet die gemeldeten Links. Eine Fundstelle kann in mehreren Dateien stehen.
+
+| Meldung | Prüfung und Behandlung |
+| --- | --- |
+| 106 Weiterleitungen | Die alten Ziele lieferten 54 Startseiten, 17 Presseübersichten und 35 Zugriffsfehler. Für alle 158 gemeldeten Fundorte wurden Gericht, Aktenzeichen und Datum an 101 unterschiedlichen BGH-PDFs abgeglichen. Der [Einzelnachweis](bgh-pruefung.csv) enthält Ausgangsadresse, Abrufbefund, PDF, SHA-256 und Fundorte im Ausgangsstand. |
+| 132 Medienziele | 126 waren Begleitaudios zu gesondert zugänglichen Entscheidungen. Sechs Abrufe lieferten selbst PDF. Die PDF-Verweise im Dieselkorpus blieben erhalten. Ein defekter zusätzlicher Audioverweis zum AG Simmern aus der Gruppe der toten Links entfällt. |
+| 54 unspezifische Ziele und 20 als tot gemeldete Links | Prüfung im jeweiligen Textzusammenhang. Wo möglich steht ein direkter Entscheidungs- oder Normnachweis. Unbelegte Aussagen entfallen oder bleiben als Rechercheauftrag offen. Beispielhaft muss bei der Schonfristzahlung die ordentliche Kündigung gesondert geprüft werden. Der frühere Hinweis auf VIII ZR 261/06 betraf Heizkosten. Siehe [Fundstellen zum Forderungsmanagement](../../forderungsmanagement-klagewerkstatt/references/hauptworkflow-entscheidungen.md). |
+| 10 angebliche Fehlzuordnungen | Der Kontext trennt benachbarte Zitate, Tabellen und Normen. Allein die Nähe eines Aktenzeichens rechtfertigt keinen Linktausch. |
+| 209 zusätzliche, übersprungene oder nicht automatisch prüfbare Ziele | Außerhalb der 322 Meldungen. Keine vollständige Gegenprüfung dieser Zusatzliste oder aller Randnummern des Repositorys. |
+
+Der [historische Prüfnachweis Wirtschaftsanwalt](../source-audits/2026-11-14-nachpruefung/wirtschaftsanwalt.md) bleibt im damaligen Zustand. Für die damaligen Adressen sind hier die Direktziele [II ZR 112/21 vom 28.06.2022](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2021/II_ZR_112-21.pdf?__blob=publicationFile&v=1) und [II ZR 88/16 vom 19.12.2017](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2016/II_ZR__88-16.pdf?__blob=publicationFile&v=1) dokumentiert. Die aktiven Texte verwenden die Entscheidungslinks.
+
+Bei [#765](https://github.com/Klotzkette/claude-fuer-deutsches-recht/issues/765) stimmt der [bereits korrigierte Beleg](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/826b0632c13a9fbb9d6ff2f57d21edb13b993eba/steuerrecht-anwalt-und-berater/skills/rechtsstand-mai-2026-faktenbank/FACHINHALT.md#L19) mit [BFH IX R 3/22 vom 14.02.2023](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202310057/) überein. Das frühere Ziel betraf VI R 13/21.
+
+## Kostenhilfe
+
+Der [Nachtrag zu #763](https://github.com/Klotzkette/claude-fuer-deutsches-recht/pull/763#issuecomment-7787193353) und [psysms öffentlicher Arbeitsstand](https://github.com/psysm/claude-fuer-deutsches-recht/commit/d854ed59470624f48b75930d314309f76c170bf6) gaben Anlass zur eigenen Prüfung. Die [Releasehinweise](../../docs/releases/beratungshilfe-prozesskostenhilfe-v1.1.2.md) beschreiben den Einsatz.
+
+- [OLG Hamm, 22 U 125/04](https://nrwe.justiz.nrw.de/olgs/hamm/j2007/22_U_125_04urteil20070115.html), Rn. 84, 86–87, 93 und 95. Die Immobilienkalkulation trägt keinen pauschalen Abzug bei der Kostenhilfe. Die Indexierung bleibt in Rn. 93 offen. Für die individuelle Würdigung gelten [§ 115 ZPO](https://www.gesetze-im-internet.de/zpo/__115.html) und [§ 90 SGB XII](https://www.gesetze-im-internet.de/sgb_12/__90.html). Die Annahmen der Vergleichsrechnung und ihre Grenzen stehen in der [Vermögensreferenz](../../beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md#erhaltungsszenario).
+- Die [Quellenkarte](../../beratungshilfe-prozesskostenhilfe/references/quellen.md) trennt die elf ergänzenden Entscheidungsnachweise nach Verfahren und Reichweite. Zweitveröffentlichungen bleiben als solche kenntlich. Orientierungswerte eines Einzelfalls begründen keinen allgemeinen Freibetrag.
+- [§ 4 BerHG](https://www.gesetze-im-internet.de/berathig/__4.html), [§ 118 ZPO](https://www.gesetze-im-internet.de/zpo/__118.html) und [§ 130a ZPO](https://www.gesetze-im-internet.de/zpo/__130a.html) betreffen unterschiedliche Prüfschritte. Die Dateikontrolle vor Versand ist eine Arbeitshilfe. Erst der tatsächliche Eingang entscheidet über die rechtzeitige Übermittlung.
+
+## Reproduzierbare Kontrollen
+
+Mit `python3 scripts/test-diesel-quellen.py` und `python3 scripts/test-kostenhilfe.py` sind Verweise, Fallvarianten und die gebündelten Arbeitsfassungen prüfbar. Die unveränderten historischen Prüfstände lassen sich aus den 115 betroffenen Dateien und den in dieser Ausgabe gespeicherten Rückänderungen bytegenau rekonstruieren. Dafür werden Dateipfad, Plugin und beide Hashwerte abgeglichen. `python3 scripts/test-main-skill-revisions.py` und `node --test scripts/test-entscheidungsnachweise.mjs` prüfen auch Manipulationsfälle. Das sind technische und fachbezogene Regressionstests. Ein ausführlicher Modellvergleich und eine verlässliche Aussage zur zukünftigen Erreichbarkeit externer Server sind damit nicht verbunden.

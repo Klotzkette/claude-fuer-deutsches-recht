@@ -46,8 +46,8 @@ Die wirksame Anfechtung der Ausschlagung gilt als Annahme der Erbschaft (§ 1957
 
 Rechtsprechungsanker:
 
-- Bundesgerichtshof, Beschluss vom 22.03.2023 — IV ZB 12/22: Der Irrtum darüber, welche Person infolge einer „lenkenden“ Ausschlagung an die Stelle des Ausschlagenden tritt, betrifft nur eine mittelbare Rechtsfolge und ist grundsätzlich ein unbeachtlicher Motivirrtum. Quelle: [BGH IV ZB 12/22](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2023-3&Gericht=bgh&Seite=4&Sort=6&anz=260&nr=83480&pos=135).
-- Bundesgerichtshof, Beschluss vom 04.09.2024 — IV ZB 37/23: Die Genehmigungsausnahme des § 1643 Abs. 3 Satz 1 BGB darf bei einer lenkenden Ausschlagung eines werthaltigen Nachlasses nicht teleologisch reduziert werden; in der entschiedenen Konstellation blieb die vom Elternteil zugleich im Namen des als Ersatzerben berufenen Kindes erklärte Ausschlagung deshalb genehmigungsfrei. Quelle: [BGH IV ZB 37/23](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Blank=1&Datum=2024-9&Gericht=bgh&Seite=8&anz=267&nr=87884&pos=253).
+- Bundesgerichtshof, Beschluss vom 22.03.2023 — IV ZB 12/22: Der Irrtum darüber, welche Person infolge einer „lenkenden“ Ausschlagung an die Stelle des Ausschlagenden tritt, betrifft nur eine mittelbare Rechtsfolge und ist grundsätzlich ein unbeachtlicher Motivirrtum. Quelle: [BGH IV ZB 12/22](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2022/IV_ZB__12-22.pdf?__blob=publicationFile&v=1).
+- Bundesgerichtshof, Beschluss vom 04.09.2024 — IV ZB 37/23: Die Genehmigungsausnahme des § 1643 Abs. 3 Satz 1 BGB darf bei einer lenkenden Ausschlagung eines werthaltigen Nachlasses nicht teleologisch reduziert werden; in der entschiedenen Konstellation blieb die vom Elternteil zugleich im Namen des als Ersatzerben berufenen Kindes erklärte Ausschlagung deshalb genehmigungsfrei. Quelle: [BGH IV ZB 37/23](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2023/IV_ZB__37-23.pdf?__blob=publicationFile&v=1).
 
 ## Taktische Hinweise
 

@@ -36,4 +36,4 @@ Rheinpark hat nach 22, Zahlungsbestätigung vom 02.02.2027 und 25 insgesamt 155.
 
 - [Insolvenzordnung §§ 17, 129–146](https://www.gesetze-im-internet.de/inso/BJNR286600994.html)
 - [Gerichtsverfassungsgesetz § 23](https://www.gesetze-im-internet.de/gvg/__23.html)
-- BGH, Urt. v. 06.05.2021, Az. IX ZR 72/20, Rn. 30–48, zur Gesamtwürdigung bei Vorsatzanfechtung. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=119863&Blank=1.pdf)
+- BGH, Urt. v. 06.05.2021, Az. IX ZR 72/20, Rn. 30–48, zur Gesamtwürdigung bei Vorsatzanfechtung. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2020/IX_ZR__72-20.pdf?__blob=publicationFile&v=1)

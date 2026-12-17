@@ -24,7 +24,7 @@ Wer die PKV kündigen oder in die GKV wechseln will, stößt auf enge Voraussetz
 - **§ 193 Abs. 3 VVG** – Versicherungspflicht: PKV kann nur gekündigt werden wenn anderweitiger KV-Schutz besteht
 - **§ 5 Abs. 1 Nr. 1 SGB V** – Rückkehr in GKV: nur bei Unterschreiten der JAEG
 - **§ 193 Abs. 6 VVG** – Beitragsverzug und Notlagentarif
-- BGH IV ZR 62/16 (Kündigung PKV, Formvorschriften)
+- Kündigungsrecht des Versicherungsnehmers und gesetzliche Grenzen der Kündigung durch den Versicherer gesondert prüfen.
 
 ## Kündigungs-Matrix PKV
 
@@ -92,6 +92,6 @@ Wer die PKV kündigen oder in die GKV wechseln will, stößt auf enge Voraussetz
 - [§ 205 VVG – Kündigung PKV](https://www.gesetze-im-internet.de/vvg_2008/__205.html)
 - [§ 206 VVG – Außerordentliche Kündigung](https://www.gesetze-im-internet.de/vvg_2008/__206.html)
 - [§ 193 Abs. 3 VVG – Versicherungspflicht](https://www.gesetze-im-internet.de/vvg_2008/__193.html)
-- [BGH IV ZR 62/16](https://www.bundesgerichtshof.de/DE/Entscheidungen/entscheidungen_node.html)
+- Kündigungsschreiben, Zugang und gegebenenfalls den Nachweis der Anschlussversicherung mit den Fristen aus § 205 VVG abgleichen.
 - [PKV-Ombudsmann](https://www.pkv-ombudsmann.de)
 - [dejure.org § 205 VVG](https://dejure.org/gesetze/VVG/205.html)

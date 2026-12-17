@@ -48,8 +48,8 @@ Anlage 2 bildet die quartalsweise Kostenabrechnung zweistufig ab: Zunächst werd
 
 Rechtsprechungsanker:
 
-- Bundesgerichtshof, Beschluss vom 11.01.2017 — XII ZB 565/15: Im paritätischen Wechselmodell haften beide Eltern anteilig für den Barunterhalt; der Bedarf richtet sich nach dem zusammengerechneten Einkommen und umfasst die wechselmodellbedingten Mehrkosten, während Naturalleistungen auf der Erfüllungsebene zu berücksichtigen sind. Quelle: [BGH XII ZB 565/15](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Blank=1&Datum=2017-1-11&Gericht=bgh&Sort=6&anz=30&nr=41131&pos=24).
-- Bundesgerichtshof, Beschluss vom 01.02.2017 — XII ZB 601/15: Ein Wechselmodell kann gerichtlich als Umgangsregelung angeordnet werden, setzt aber eine umfassende Kindeswohlprüfung, die persönliche Anhörung des Kindes und eine tragfähige Kommunikations- und Kooperationsbasis voraus. Quelle: [BGH XII ZB 601/15](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2017&Gericht=bgh&Seite=7&Sort=14&anz=2752&nr=41286&pos=221).
+- Bundesgerichtshof, Beschluss vom 11.01.2017 — XII ZB 565/15: Im paritätischen Wechselmodell haften beide Eltern anteilig für den Barunterhalt; der Bedarf richtet sich nach dem zusammengerechneten Einkommen und umfasst die wechselmodellbedingten Mehrkosten, während Naturalleistungen auf der Erfüllungsebene zu berücksichtigen sind. Quelle: [BGH XII ZB 565/15](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2015/XII_ZB_565-15.pdf?__blob=publicationFile&v=1).
+- Bundesgerichtshof, Beschluss vom 01.02.2017 — XII ZB 601/15: Ein Wechselmodell kann gerichtlich als Umgangsregelung angeordnet werden, setzt aber eine umfassende Kindeswohlprüfung, die persönliche Anhörung des Kindes und eine tragfähige Kommunikations- und Kooperationsbasis voraus. Quelle: [BGH XII ZB 601/15](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2015/XII_ZB_601-15.pdf?__blob=publicationFile&v=1).
 
 ### Form, Billigung und Vollstreckbarkeit
 

@@ -57,8 +57,8 @@ Nicht geeignet ist die Vorlage für den gerichtlichen Auskunftsantrag (Stufenant
 
 Rechtsprechungsanker:
 
-- Bundesgerichtshof, Beschluss vom 25.09.2024 — XII ZB 508/23: Offene Forderungen einer freiberuflichen Praxis können für deren Stichtagswert erheblich sein; ihre vollständige Liste ist dann Teil der Auskunft und nicht nur ein beliebiger Bewertungsbeleg. Quelle: [BGH XII ZB 508/23](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2024-9&Gericht=bgh&Seite=1&anz=267&nr=88363&pos=51).
-- Bundesgerichtshof, Beschluss vom 13.11.2024 — XII ZB 558/23: Auch eine Auskunft zu einem anderen als dem tatsächlichen Trennungsdatum kann die Beweislastfolge auslösen, wenn gerade dieser Stichtag verlangt oder die Auskunft als Erfüllung angenommen wurde. Quelle: [BGH XII ZB 558/23](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Blank=1&Datum=2024-11-13&Gericht=bgh&Sort=2054&anz=18&nr=88835&pos=17).
+- Bundesgerichtshof, Beschluss vom 25.09.2024 — XII ZB 508/23: Offene Forderungen einer freiberuflichen Praxis können für deren Stichtagswert erheblich sein; ihre vollständige Liste ist dann Teil der Auskunft und nicht nur ein beliebiger Bewertungsbeleg. Quelle: [BGH XII ZB 508/23](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2023/XII_ZB_508-23.pdf?__blob=publicationFile&v=1).
+- Bundesgerichtshof, Beschluss vom 13.11.2024 — XII ZB 558/23: Auch eine Auskunft zu einem anderen als dem tatsächlichen Trennungsdatum kann die Beweislastfolge auslösen, wenn gerade dieser Stichtag verlangt oder die Auskunft als Erfüllung angenommen wurde. Quelle: [BGH XII ZB 558/23](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2023/XII_ZB_558-23.pdf?__blob=publicationFile&v=1).
 
 ## Taktische Hinweise
 

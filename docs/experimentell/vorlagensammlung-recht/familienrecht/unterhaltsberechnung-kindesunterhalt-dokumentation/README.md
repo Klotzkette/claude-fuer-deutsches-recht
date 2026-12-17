@@ -23,8 +23,8 @@ Amtliche Quellen: [§ 1603 BGB](https://www.gesetze-im-internet.de/bgb/__1603.ht
 
 Verifizierte Rechtsprechungsanker:
 
-- Bundesgerichtshof, Beschluss vom 11.01.2017 — XII ZB 565/15: Im paritätischen Wechselmodell haften grundsätzlich beide Eltern bar; der Bedarf folgt aus den beiderseitigen Einkommen und umfasst konkret festzustellende Mehrkosten, während Naturalunterhalt erst auf der Erfüllungsebene berücksichtigt wird. Quelle: [BGH XII ZB 565/15](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Blank=1&Datum=2017-1-11&Gericht=bgh&Sort=6&anz=30&nr=41131&pos=24).
-- Bundesgerichtshof, Beschluss vom 04.10.2017 — XII ZB 55/17: Allein berufsbedingt entstehende Fremdbetreuungskosten des betreuenden Elternteils sind nicht ohne Weiteres Mehrbedarf des Kindes; die konkrete Veranlassung der Kosten entscheidet über ihre unterhaltsrechtliche Zuordnung. Quelle: [BGH XII ZB 55/17](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2017&Gericht=bgh&Seite=7&Sort=14&anz=2752&nr=43360&pos=239).
+- Bundesgerichtshof, Beschluss vom 11.01.2017 — XII ZB 565/15: Im paritätischen Wechselmodell haften grundsätzlich beide Eltern bar; der Bedarf folgt aus den beiderseitigen Einkommen und umfasst konkret festzustellende Mehrkosten, während Naturalunterhalt erst auf der Erfüllungsebene berücksichtigt wird. Quelle: [BGH XII ZB 565/15](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2015/XII_ZB_565-15.pdf?__blob=publicationFile&v=1).
+- Bundesgerichtshof, Beschluss vom 04.10.2017 — XII ZB 55/17: Allein berufsbedingt entstehende Fremdbetreuungskosten des betreuenden Elternteils sind nicht ohne Weiteres Mehrbedarf des Kindes; die konkrete Veranlassung der Kosten entscheidet über ihre unterhaltsrechtliche Zuordnung. Quelle: [BGH XII ZB 55/17](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2017/XII_ZB__55-17.pdf?__blob=publicationFile&v=1).
 
 ## Hinweise zur Verwendung
 

@@ -24,8 +24,8 @@ In der PKV schuldet der Versicherer Leistungen für **medizinisch notwendige Hei
 - **MB/KK 2009 § 1** – Gegenstand der Versicherung: medizinisch notwendige Heilbehandlungen
 - **MB/KK 2009 § 4** – Umfang der Leistungspflicht; Ausschlüsse
 - **GOÄ, GOZ** – Ärztliche und zahnärztliche Honorarordnungen
-- BGH IV ZR 194/07 (medizinische Notwendigkeit), BGH IV ZR 231/15 (Kostenbegrenzung)
-- BVerfG 1 BvR 2019/17 (Basistarif-Leistungsumfang)
+- Medizinische Notwendigkeit und tariflichen Leistungsumfang getrennt feststellen.
+- Für den Basistarif § 152 VAG gesondert prüfen.
 
 ## Begriff der medizinischen Notwendigkeit
 
@@ -45,13 +45,11 @@ In der PKV schuldet der Versicherer Leistungen für **medizinisch notwendige Hei
 
 ### Schritt 2 – Medizinische Notwendigkeit prüfen
 - PKV-Gutachter: überprüft ex ante, ob Behandlung zum Zeitpunkt der Durchführung notwendig war
-- BGH-Maßstab: „ex ante Betrachtung eines verständigen, informierten Arztes"
+- Behandlungszeitpunkt, damalige Befunde und medizinisch begründete Therapieerwartung dokumentieren.
 - Nachträgliche Erfolglosigkeit der Behandlung schließt Notwendigkeit nicht aus
 
 ### Schritt 3 – Außenseitermethoden
-- Methode nicht in schulmedizinischen Leitlinien: PKV darf ablehnen wenn wissenschaftliche Wirksamkeit fehlt
-- Ausnahme: PKV-Tarif deckt explizit alternative Methoden ab
-- BGH IV ZR 194/07: Alternativmethode erstattungsfähig wenn ernsthaft auf Heilung gerichtet und keine schulmedizinische Alternative
+- Tarifwortlaut zu alternativen Methoden, damalige medizinische Erkenntnisse, verfügbare Alternativen und Erfolgsaussichten belegen. Weder das Fehlen einer Leitlinienempfehlung noch die Heilungsabsicht entscheidet allein über die Erstattung.
 
 ### Schritt 4 – Stationäre Notwendigkeit
 - PKV prüft: War stationäre Behandlung notwendig oder ambulant ausreichend?
@@ -83,7 +81,7 @@ In der PKV schuldet der Versicherer Leistungen für **medizinisch notwendige Hei
 - [Paragraf 13 GVG: ordentlicher Rechtsweg](https://www.gesetze-im-internet.de/gvg/__13.html)
 - [§ 192 VVG – PKV-Leistungspflicht](https://www.gesetze-im-internet.de/vvg_2008/__192.html)
 - [MB/KK 2009](https://www.pkv.de/service/broschueren/mustervertragsbedingungen/)
-- [BGH IV ZR 194/07](https://www.bundesgerichtshof.de/DE/Entscheidungen/entscheidungen_node.html)
+- [§ 152 VAG – Basistarif](https://www.gesetze-im-internet.de/vag_2016/__152.html)
 - [GOÄ – Ärztliche Gebührenordnung](https://www.bundesaerztekammer.de/fileadmin/user_upload/downloads/GOAe_20130901.pdf)
 - [dejure.org § 192 VVG](https://dejure.org/gesetze/VVG/192.html)
 - [PKV-Verband Leistungspflicht](https://www.pkv.de)

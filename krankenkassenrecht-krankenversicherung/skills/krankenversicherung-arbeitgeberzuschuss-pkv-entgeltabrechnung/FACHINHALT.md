@@ -24,7 +24,7 @@ Arbeitnehmer, die privat krankenversichert sind, haben Anspruch auf einen AG-Zus
 - **§ 3 Nr. 62 EStG** – Steuerfreiheit des AG-Zuschusses
 - **§ 1 Abs. 1 Nr. 4 SvEV** (Sozialversicherungsentgeltverordnung) – SV-Freiheit AG-Zuschuss
 - **§ 28e SGB IV** – Beitragstragung bei sozialversicherungsfreien AN
-- BSG B 12 KR 22/18 R (AG-Zuschuss PKV, Berechnung)
+- Versicherungsstatus und Zuschussfähigkeit des Vertrags vor der Berechnung des begrenzten Zuschusses prüfen.
 
 ## AG-Zuschuss-Berechnung
 
@@ -83,6 +83,6 @@ Arbeitnehmer, die privat krankenversichert sind, haben Anspruch auf einen AG-Zus
 - [§ 257 SGB V – AG-Zuschuss PKV](https://www.gesetze-im-internet.de/sgb_5/__257.html)
 - [§ 3 Nr. 62 EStG – Steuerfreiheit](https://www.gesetze-im-internet.de/estg/__3.html)
 - [SvEV – Sozialversicherungsentgeltverordnung](https://www.gesetze-im-internet.de/svev/)
-- [BSG B 12 KR 22/18 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- Bescheinigung des Versicherers mit berücksichtigungsfähiger Prämie und monatlicher Abrechnung abgleichen.
 - [dejure.org § 257 SGB V](https://dejure.org/gesetze/SGB_V/257.html)
 - [GKV-Spitzenverband Beitragsrecht](https://www.gkv-spitzenverband.de)

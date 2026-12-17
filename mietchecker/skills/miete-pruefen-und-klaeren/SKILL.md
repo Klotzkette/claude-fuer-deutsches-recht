@@ -53,11 +53,11 @@ Ein Vermieter fragt, ob 620 Euro zu niedrig seien. Ermittle die Vergleichsmiete 
 
 Die folgenden Anker sind fallbezogen anzuwenden; den jeweils dokumentierten Quellenstatus in der [Entscheidungskarte](../../references/hauptworkflow-entscheidungen.md) beachten. Frühere Prüfung bedeutet keine neue Volltextverifikation.
 
-- [BGH, Urteil vom 18.11.2015, VIII ZR 266/14](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2015&Gericht=bgh&file=dokument.pdf&linked=urt&nr=73174): Tatsächliche Fläche und weiter bestehende Kappungsgrenze. **Grenze:** Keine automatische Mietminderung.
+- [BGH, Urteil vom 18.11.2015, VIII ZR 266/14](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2014/VIII_ZR_266-14.pdf?__blob=publicationFile&v=1): Tatsächliche Fläche und weiter bestehende Kappungsgrenze. **Grenze:** Keine automatische Mietminderung.
 
-- [BGH, Urteil vom 24.10.2018, VIII ZR 52/18](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2018-10&Gericht=bgh&Seite=2&anz=276&nr=89384&pos=73): Mieterseits finanzierte Küche von Vermieterausstattung trennen. **Grenze:** Eigentum und Erstattung belegen.
+- [BGH, Urteil vom 24.10.2018, VIII ZR 52/18](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2018/VIII_ZR__52-18.pdf?__blob=publicationFile&v=1): Mieterseits finanzierte Küche von Vermieterausstattung trennen. **Grenze:** Eigentum und Erstattung belegen.
 
-- [BGH, Urteil vom 18.11.2020, VIII ZR 123/20](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2020&Gericht=bgh&Seite=12&anz=3286&nr=112910&pos=370): Tabellen und Orientierungshilfe unterscheiden. **Grenze:** Keine allgemeine Übertragung Berliner Methodik.
+- [BGH, Urteil vom 18.11.2020, VIII ZR 123/20](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2020/VIII_ZR_123-20.pdf?__blob=publicationFile&v=1): Tabellen und Orientierungshilfe unterscheiden. **Grenze:** Keine allgemeine Übertragung Berliner Methodik.
 
 <!-- BEGIN werkstatt-visualisierung -->
 ## 7. Verständlich arbeiten und sichtbar prüfen

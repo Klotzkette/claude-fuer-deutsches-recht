@@ -26,7 +26,7 @@ Ergänzend bei konkretem Anlass Paragrafen 126, 126a, 126b, 130, 174, 242, 280, 
 
 [BGH, Beschluss vom 23.06.2026, VIII ZR 237/25](https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=jb-KORE600892026&psml=bsjrsprod.psml&max=true), amtlicher Volltext gelesen: Kann der eigene Bedarf in einer freien Wohnung ohne wesentliche Abstriche gedeckt werden, kann das bereits den Eigenbedarf als rechtsmissbräuchlich erscheinen lassen. Davon getrennt ist die Anbietpflicht gegenüber dem gekündigten Mieter. Die Nichtzulassungsbeschwerden wurden im konkreten Fall zurückgewiesen. Keine automatische Pflicht, jede andere Wohnung ungeachtet ihrer Eignung selbst zu beziehen. Der Text enthält beim Rückverweis auf VIII ZR 289/23 eine Jahresabweichung; dessen korrektes Entscheidungsdatum ist 24.09.2025.
 
-[BGH, Urteil vom 14.12.2016, VIII ZR 232/15](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2016&Gericht=bgh&file=dokument.pdf&linked=urt&nr=77086), amtlicher Leitsatz geprüft: Verletzung der Anbietpflicht macht eine sonst wirksame Kündigung nicht allein unwirksam; Schadensersatz bleibt gesondert zu prüfen. Verfügbarkeit während der Kündigungsfrist und Vergleichbarkeit im selben Haus oder derselben Wohnanlage feststellen. Keine Übertragung dieser Rechtsfolge auf den vorstehenden Missbrauchseinwand.
+[BGH, Urteil vom 14.12.2016, VIII ZR 232/15](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2015/VIII_ZR_232-15.pdf?__blob=publicationFile&v=1), amtlicher Leitsatz geprüft: Verletzung der Anbietpflicht macht eine sonst wirksame Kündigung nicht allein unwirksam; Schadensersatz bleibt gesondert zu prüfen. Verfügbarkeit während der Kündigungsfrist und Vergleichbarkeit im selben Haus oder derselben Wohnanlage feststellen. Keine Übertragung dieser Rechtsfolge auf den vorstehenden Missbrauchseinwand.
 
 ### 1.2.3. Umwandlung und Familiengesellschaft
 
@@ -34,7 +34,7 @@ Ergänzend bei konkretem Anlass Paragrafen 126, 126a, 126b, 130, 174, 242, 280, 
 
 ### 1.2.4. Kreis der Bedarfspersonen
 
-[BGH, Urteil vom 10.07.2024, VIII ZR 276/23](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2024-7&Gericht=bgh&file=dokument.pdf&linked=urt&nr=138733), amtlicher Leitsatz geprüft: Der Familienbegriff knüpft an das persönliche Zeugnisverweigerungsrecht nach Paragraf 383 ZPO beziehungsweise Paragraf 52 StPO an. Ein Cousin wird nicht allein durch enge persönliche Verbundenheit Familienangehöriger in diesem Sinn. Haushaltsangehörigkeit bleibt als eigener Tatbestand zu prüfen, nicht zu erfinden.
+[BGH, Urteil vom 10.07.2024, VIII ZR 276/23](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2023/VIII_ZR_276-23.pdf?__blob=publicationFile&v=1), amtlicher Leitsatz geprüft: Der Familienbegriff knüpft an das persönliche Zeugnisverweigerungsrecht nach Paragraf 383 ZPO beziehungsweise Paragraf 52 StPO an. Ein Cousin wird nicht allein durch enge persönliche Verbundenheit Familienangehöriger in diesem Sinn. Haushaltsangehörigkeit bleibt als eigener Tatbestand zu prüfen, nicht zu erfinden.
 
 ### 1.2.5. Nutzungswunsch und Verwertung
 
@@ -42,7 +42,7 @@ Ergänzend bei konkretem Anlass Paragrafen 126, 126a, 126b, 130, 174, 242, 280, 
 
 ### 1.2.6. Spätere Nichtnutzung
 
-[BGH, Urteil vom 29.03.2017, VIII ZR 44/16](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Gericht=bgh&file=dokument.pdf&linked=urt&nr=78265), amtlicher Leitsatz geprüft: Nicht verwirklichter Bedarf verlangt sorgfältige Würdigung von Vortrag und Beweisen. Späterer Leerstand allein beweist keine Täuschung. Kündigungsgrund, Änderungszeitpunkt und Erklärung des Vermieters abgleichen; sekundäre Darlegungslast nicht mit pauschaler Beweislastumkehr verwechseln. Der Fall betrifft auch Betriebsbedarf, der nicht mit privatem Eigenbedarf gleichgesetzt werden darf.
+[BGH, Urteil vom 29.03.2017, VIII ZR 44/16](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2016/VIII_ZR__44-16.pdf?__blob=publicationFile&v=1), amtlicher Leitsatz geprüft: Nicht verwirklichter Bedarf verlangt sorgfältige Würdigung von Vortrag und Beweisen. Späterer Leerstand allein beweist keine Täuschung. Kündigungsgrund, Änderungszeitpunkt und Erklärung des Vermieters abgleichen; sekundäre Darlegungslast nicht mit pauschaler Beweislastumkehr verwechseln. Der Fall betrifft auch Betriebsbedarf, der nicht mit privatem Eigenbedarf gleichgesetzt werden darf.
 
 ## 1.3. Örtlicher Schutz
 

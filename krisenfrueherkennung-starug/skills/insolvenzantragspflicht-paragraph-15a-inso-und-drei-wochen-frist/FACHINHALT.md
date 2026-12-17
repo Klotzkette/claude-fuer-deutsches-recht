@@ -108,5 +108,5 @@ Drohende Zahlungsunfähigkeit nach Paragraf 18 InsO kann eine Restrukturierungsr
 - [Paragraf 15b InsO](https://www.gesetze-im-internet.de/inso/__15b.html)
 - [Paragraf 17 InsO](https://www.gesetze-im-internet.de/inso/__17.html)
 - [Paragraf 19 InsO](https://www.gesetze-im-internet.de/inso/__19.html)
-- [BGH, Urteil vom 24. Mai 2005, IX ZR 123/04](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Blank=1&Datum=2005-5&Gericht=bgh&Seite=2&Sort=1026&anz=93&nr=8691&pos=63)
-- [BGH, Urteil vom 23. Januar 2025, IX ZR 229/22, ECLI:DE:BGH:2025:230125UIXZR229.22.0](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=Aktuell&Gericht=bgh&Sort=12288&anz=1152&nr=140413&pos=16)
+- [BGH, Urteil vom 24. Mai 2005, IX ZR 123/04](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2004/IX_ZR_123-04.pdf?__blob=publicationFile&v=1)
+- [BGH, Urteil vom 23. Januar 2025, IX ZR 229/22, ECLI:DE:BGH:2025:230125UIXZR229.22.0](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2022/IX_ZR_229-22.pdf?__blob=publicationFile&v=1)

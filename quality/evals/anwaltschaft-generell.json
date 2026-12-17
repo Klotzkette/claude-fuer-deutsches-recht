@@ -59,11 +59,6 @@
       "audit_path": "quality/source-audits/2026-11-14-nachpruefung/anwaltschaft-generell.json"
     },
     {
-      "url": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2016-6&Gericht=bgh&file=dokument.pdf&linked=urt&nr=75498",
-      "checked_on": "2026-09-23",
-      "supports": "Nur amtlicher Suchauszug mit Leitsätzen zu VIII ZR 49/15; Direktabrufe nicht als Volltext lesbar beziehungsweise Weiterleitung. Keine bestätigte Volltextverifikation."
-    },
-    {
       "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2023-05/cp230071de.pdf",
       "checked_on": "2026-09-23",
       "supports": "Amtliche Pressemitteilung zu C-487/21 erschlossen; Urteilsvolltext nicht zugänglich. Keine Randnummern oder Volltextprüfung behauptet."
@@ -213,7 +208,7 @@
     ],
     "remaining_limits": [
       "Desk-Review und gezielte Primärquellenrecherche, keine Live-Modelltests und keine vollständige Bearbeitung der parallel entstehenden Akten.",
-      "BGH VIII ZR 49/15 nur amtlicher Suchanker; EuGH C-487/21 nur amtliche Pressemitteilung und Verfahrensnachweis, keine Volltextverifikation.",
+      "BGH VIII ZR 49/15 und EuGH C-487/21 nur im Umfang der in den Quellenkarten beschriebenen Aussagen heranziehen.",
       "DSGVO- und BfDI-Direktabrufe gesperrt, GmbHG-Abrufe zeitüberschritten. Vor tragenden Zitaten konkrete Normfassung erneut prüfen.",
       "Keine Literatur aus Modellwissen, keine Entscheidungen aus 2026 behauptet, keine umfassende Vollständigkeits- oder Aktualitätsgarantie."
     ]

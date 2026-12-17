@@ -2,9 +2,11 @@
 
 Stand der Sammlung: 30.09.2026. Motor durchgehend EA288 (VW, Audi, Seat, Skoda und Nutzfahrzeuge).
 
-Diese Referenz übernimmt eine vom Nutzer bereitgestellte, anonymisierte Sammlung öffentlich zugänglicher Rechtsprechung (Quelle: veröffentlichte Entscheidungsliste einer Klägerkanzlei; Volltexte als anonymisierte PDF verlinkt). Status: **Nutzermaterial** — vor Übernahme eines Zitats in ein Endprodukt sind Gericht, Datum, Aktenzeichen und Tenor am verlinkten Volltext oder in einer amtlichen Quelle zu verifizieren. Keine Zeile dieser Tabelle darf ohne diese Kontrolle in einen Schriftsatz.
+Die Tabelle erschließt **Nutzermaterial** aus der anonymisierten Entscheidungsliste einer Klägerkanzlei. Jeder Eintrag dient zunächst der Suche. Vor einem Zitat Gericht, Entscheidungsform, Datum, Aktenzeichen, Tenor und tragende Passage am vollständigen Entscheidungsdokument prüfen. Bei Abweichungen zur Liste den Urteilskopf und den Verkündungsvermerk heranziehen. Das Datum des Begleitschreibens oder des Posteingangs kann abweichen.
 
-Die 131 Instanzdatensätze stammen ausschließlich aus der öffentlich zugänglichen, anonymisierten Entscheidungsliste; interne Bibliotheksdokumente wurden nicht übernommen. Partei-, Adress-, Vorlage-, Alias- und Freitextfelder bleiben bei Instanzentscheidungen technisch leer. `scripts/validate_ea288_corpus.py` erzwingt diese Grenze zusammen mit Feldschema, Zählwerten, URLs und Plugin-Spiegel.
+**PDF** führt zur Gerichtsentscheidung auf der Website der Kanzlei. **Audio** führt zu einer ergänzenden Besprechung der Kanzlei und ist als Entscheidungsnachweis ungeeignet. Ein Strich in der Podcastspalte bedeutet, dass kein Audiolink hinterlegt ist. In der JSON-Datei ist dann nur `podcast_url` leer (`null`).
+
+Die 131 Instanzdatensätze stammen ausschließlich aus der öffentlich zugänglichen, anonymisierten Entscheidungsliste; interne Bibliotheksdokumente wurden nicht übernommen. Partei-, Adress-, Vorlage-, Alias- und Freitextfelder bleiben bei Instanzentscheidungen technisch leer. Das [Abfragewerkzeug](../tools/ea288-corpus-query.py) kontrolliert beim Laden die vorgesehenen Datenfelder, Zählwerte und URL-Formate. Ob der Link noch zum passenden Urteil führt, ist am Dokument selbst zu prüfen.
 
 Die maschinenlesbare Fassung liegt daneben: [`ea288-rechtsprechung-instanzen.json`](./ea288-rechtsprechung-instanzen.json) (146 Einträge: 7 EuGH- und 6 BGH-Leitentscheidungen, 131 Instanzentscheidungen, 2 Schlussanträge des Generalanwalts; Felder u. a. typ, gericht, az, alias_az, datum, modell, norm, abschalteinrichtung, differenzschaden_eur, kernaussage, volltext_url, quelle).
 
@@ -12,7 +14,7 @@ Die maschinenlesbare Fassung liegt daneben: [`ea288-rechtsprechung-instanzen.jso
 
 1. **Greifbare Anhaltspunkte statt Serienvermutung:** Die 131 veröffentlichten zusprechenden Entscheidungen von Amtsgerichten bis Oberlandesgerichten liefern fahrzeug- und konfigurationsbezogene Suchanker sowie Vergleichsmaterial. Sie beweisen weder die Betroffenheit jedes EA288 noch eine einheitliche oder rechtskräftige Gerichtslinie; Gegenentscheidungen und der aktuelle Folgestatus stehen ergänzend in [`diesel-rechtsprechung-obergerichte.md`](./diesel-rechtsprechung-obergerichte.md).
 2. **Einrichtungstypen jenseits des klassischen Thermofensters:** Fahrkurvenerkennung, umgebungsdruckabhängige AGR-Steuerung, Höhenabschaltung, AdBlue-Dosierung, Heizfunktion im NEFZ, Multiparameteroptimierung, Zykluserkennung — jeweils mit Fundstelle.
-3. **Betragsspektrum Differenzschaden:** Von rund 700 EUR bis über 12.000 EUR nach der BGH-Quotenrechtsprechung (ab Mitte 2023); Entscheidungen vor VIa ZR 335/21 (2020 bis 2022) betreffen überwiegend große Rückabwicklung mit entsprechend höheren Beträgen und sind für die heutige Quote nur eingeschränkt vergleichbar.
+3. **Beträge nach Anspruchsziel trennen.** Das technische Feld `differenzschaden_eur` enthält auch Rückabwicklungsbeträge. Vor dem Vergleich den zugesprochenen Hauptbetrag und mögliche Gegenleistungen im Tenor prüfen. Differenzschäden reichen laut Sammlung von rund 700 EUR bis über 12.000 EUR nach der BGH-Quotenrechtsprechung (ab Mitte 2023); Entscheidungen vor VIa ZR 335/21 (2020 bis 2022) betreffen überwiegend große Rückabwicklung mit entsprechend höheren Beträgen und sind für die heutige Quote nur eingeschränkt vergleichbar.
 4. **Gerichtsstands- und Senatskarte:** Die Tabelle zeigt, welche Gerichte und Senate die EA288-Haftung bereits bejaht haben — nützlich für Klageweg (Skill 13) und Replik (Skill 17).
 
 ## Leitentscheidungen und Schlussanträge
@@ -42,14 +44,14 @@ Diese 15 Anker gehören zur Sammlung, auch wenn sie keine Instanzentscheidungen 
 
 ## Die 131 Entscheidungen
 
-| # | Gericht | Datum | Az. | Modell | Norm | Abschalteinrichtung | Differenzschaden (€) | Volltext | Podcast |
+| # | Gericht | Datum | Az. | Modell | Norm | Abschalteinrichtung | Betrag laut Sammlung (€) | Volltext | Podcast |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Oberlandesgericht Hamm | 29.06.2026 | `I-8 U 87/25` | Q5 40 2.0 TDI Quattro | Euro 6 | Umgebungsluftdruckerkennung | 1.810,02 | [PDF](https://www.gansel-rechtsanwaelte.de/g/kv5AVtT9) | [Audio](https://www.gansel-rechtsanwaelte.de/g/xWnz8h9q) |
 | 2 | Oberlandesgericht Stuttgart | 18.06.2026 | `24 U 103/24` | A6 2.0 TDI Quattro Avant | Euro 6 | Fahrkurvenerkennung, umgebungsdruckabhängige Steuerung der Abgasrückführung | 3.251,36 | [PDF](https://www.gansel-rechtsanwaelte.de/g/prIosIU0) | [Audio](https://www.gansel-rechtsanwaelte.de/g/JmpNB8F9) |
 | 3 | Thüringer Oberlandesgericht | 13.05.2026 | `4 U 890/21` | Caddy 2.0 TDI | Euro 6 | ReduzierungAbgasrückführungHöhenlage, Fahrkurvenerkennung | 1.287,50 | [PDF](https://www.gansel-rechtsanwaelte.de/g/488d1KQY) | [Audio](https://www.gansel-rechtsanwaelte.de/g/tsy8gRzm) |
 | 4 | Landgericht Karlsruhe | 12.05.2026 | `7 S 1/26` | VW Touran | Euro 6 | Thermofenster, Fahrkurvenerkennung | 816,08 | [PDF](https://www.gansel-rechtsanwaelte.de/g/2T82M84V) | [Audio](https://www.gansel-rechtsanwaelte.de/g/Z1EuYzMf) |
 | 5 | Brandenburgisches Oberlandesgericht | 29.04.2026 | `7 U 147/22` | Golf VII GTD 2.0 TDI Variant | Euro 5 | Thermofenster | 1.725,69 | [PDF](https://www.gansel-rechtsanwaelte.de/g/g30VXyFS) | [Audio](https://www.gansel-rechtsanwaelte.de/g/QqlKDusu) |
-| 6 | Amtsgericht Simmern/Hunsrück | 29.04.2026 | `37 C 324/25` | Audi A4 40 2.0 TDI Avant | Euro 6 | Thermofenster, Fahrkurvenerkennung, umgebungsdruckabhängige Minderung der Abgasrückführung | 3.450,00 | [PDF](https://www.gansel-rechtsanwaelte.de/g/Y4NlN3XQ) | [Audio](https://www.gansel-rechtsanwaelte.de/g/1e9kIOc8) |
+| 6 | Amtsgericht Simmern/Hunsrück | 29.04.2026 | `37 C 324/25` | Audi A4 40 2.0 TDI Avant | Euro 6 | Thermofenster, Fahrkurvenerkennung, umgebungsdruckabhängige Minderung der Abgasrückführung | 3.450,00 | [PDF](https://www.gansel-rechtsanwaelte.de/g/Y4NlN3XQ) | – |
 | 7 | Oberlandesgericht Stuttgart | 23.03.2026 | `16a U 44/23` | VW Passat | Euro 6 | Reduktion der Abgasrückführungsrate in Abhängigkeit vom Umgebungsdruck | 1.415,00 | [PDF](https://www.gansel-rechtsanwaelte.de/g/XGTczkrb) | [Audio](https://www.gansel-rechtsanwaelte.de/g/Au0a3nqG) |
 | 8 | Landgericht Bremen | 17.03.2026 | `3 S 25/25` | Audi A4 2.0 TDI Avant | Euro 6 | umgebungsdruckabhängige Absenkung der AGR-Rate | 2.879,00 | [PDF](https://www.gansel-rechtsanwaelte.de/g/BpxAqkPE) | [Audio](https://www.gansel-rechtsanwaelte.de/g/f1O71OJC) |
 | 9 | Oberlandesgericht Stuttgart | 12.03.2026 | `24 U 45/23` | Sharan II 2.0 TDI | Euro 6 | Fahrkurvenerkennung, umgebungsdruckabhängige Steuerung der Abgasrückführung | 2.630,00 | [PDF](https://www.gansel-rechtsanwaelte.de/g/zX2crNjV) | [Audio](https://www.gansel-rechtsanwaelte.de/g/oow9qlJ6) |
@@ -168,12 +170,12 @@ Diese 15 Anker gehören zur Sammlung, auch wenn sie keine Instanzentscheidungen 
 | 122 | Landgericht Mühlhausen | 09.04.2021 | `6 O 190/20` | Audi A4 2.0 TDI Avant Quattro Allroad | Euro 6 | Fahrkurvenerkennung | 21.435,90 | [PDF](https://www.gansel-rechtsanwaelte.de/g/pVDFrMti) | [Audio](https://www.gansel-rechtsanwaelte.de/g/l6ZTmrdP) |
 | 123 | Landgericht Mühlhausen | 09.04.2021 | `6 O 698/20` | Golf VII 1.6 TDI | Euro 6 | Fahrkurvenerkennung | 17.245,03 | [PDF](https://www.gansel-rechtsanwaelte.de/g/lwj3DY5P) | [Audio](https://www.gansel-rechtsanwaelte.de/g/MSfdeDdL) |
 | 124 | Landgericht Gießen | 25.03.2021 | `5 O 450/20` | VW T6 Kombi 2.0 TDI | Euro 6 | Fahrkurvenerkennung | 24.201,28 | [PDF](https://www.gansel-rechtsanwaelte.de/g/jplEWwB9) | [Audio](https://www.gansel-rechtsanwaelte.de/g/eEZCP1U3) |
-| 125 | Landgericht Berlin | 12.03.2021 | `30 177/20` | VW T6 Kombi 2.0 TDI 4-Motion | Euro 6 | Thermofenster | 42.600,00 | [PDF](https://www.gansel-rechtsanwaelte.de/g/brPCAjid) | [Audio](https://www.gansel-rechtsanwaelte.de/g/IeCaWMAh) |
-| 126 | Landgericht Offenburg | 01.03.2021 | `20 182/20` | Golf VI 2.0 TDI Cabrio | Euro 6 | Fahrkurvenerkennung | 19.379,22 | [PDF](https://www.gansel-rechtsanwaelte.de/g/npOtP6eY) | [Audio](https://www.gansel-rechtsanwaelte.de/g/a2qM8WoL) |
-| 127 | Landgericht Aachen | 19.02.2021 | `7 0274/20` | T6 Multivan 2.0 TDI 4-Motion | Euro 6 | Thermofenster | 44.724,02 | [PDF](https://www.gansel-rechtsanwaelte.de/g/ofJvm5Ls) | [Audio](https://www.gansel-rechtsanwaelte.de/g/woBcn1Sa) |
+| 125 | Landgericht Berlin | 12.03.2021 | `3 O 177/20` | VW T6 Kombi 2.0 TDI 4-Motion | Euro 6 | Thermofenster | 42.600,00 | [PDF](https://www.gansel-rechtsanwaelte.de/g/brPCAjid) | [Audio](https://www.gansel-rechtsanwaelte.de/g/IeCaWMAh) |
+| 126 | Landgericht Offenburg | 01.03.2021 | `2 O 182/20` | Golf VI 2.0 TDI Cabrio | Euro 6 | Fahrkurvenerkennung | 19.379,22 | [PDF](https://www.gansel-rechtsanwaelte.de/g/npOtP6eY) | [Audio](https://www.gansel-rechtsanwaelte.de/g/a2qM8WoL) |
+| 127 | Landgericht Aachen | 19.02.2021 | `7 O 274/20` | T6 Multivan 2.0 TDI 4-Motion | Euro 6 | Thermofenster | 44.724,02 | [PDF](https://www.gansel-rechtsanwaelte.de/g/ofJvm5Ls) | [Audio](https://www.gansel-rechtsanwaelte.de/g/woBcn1Sa) |
 | 128 | Landgericht Karlsruhe | 05.02.2021 | `9 O 93/20` | Skoda Yeti 2.0 TDI 4x4 | Euro 6 | Fahrkurvenerkennung | 15.842,64 | [PDF](https://www.gansel-rechtsanwaelte.de/g/J0LHeOYd) | [Audio](https://www.gansel-rechtsanwaelte.de/g/k08yz45y) |
 | 129 | Landgericht Darmstadt | 24.11.2020 | `9 O 305/18` | VW Golf Comfortline Blue Motion 1,6 L TDI, 77kw | Euro 5 | Fahrkurvenerkennung | 21.195,19 | [PDF](https://www.gansel-rechtsanwaelte.de/g/AXt3rRmZ) | [Audio](https://www.gansel-rechtsanwaelte.de/g/GicUFM3I) |
-| 130 | Landgericht Oldenburg | 06.10.2020 | `10 939/20` | Audi A3 2,0 TDI | Euro 5 | Fahrkurvenerkennung | 20.480,00 | [PDF](https://www.gansel-rechtsanwaelte.de/g/hIXIXKHP) | [Audio](https://www.gansel-rechtsanwaelte.de/g/UE0MUpnj) |
+| 130 | Landgericht Oldenburg | 06.10.2020 | `1 O 939/20` | Audi A3 2,0 TDI | Euro 5 | Fahrkurvenerkennung | 20.480,00 | [PDF](https://www.gansel-rechtsanwaelte.de/g/hIXIXKHP) | [Audio](https://www.gansel-rechtsanwaelte.de/g/UE0MUpnj) |
 | 131 | Landgericht Darmstadt | 21.09.2020 | `1 O 89/20` | Leon ST 1.6 TDI | Euro 5 | Fahrkurvenerkennung | 9.400,00 | [PDF](https://www.gansel-rechtsanwaelte.de/g/1LqwzrnR) | [Audio](https://www.gansel-rechtsanwaelte.de/g/szTI6J7v) |
 
 ## Verwendung in den Skills

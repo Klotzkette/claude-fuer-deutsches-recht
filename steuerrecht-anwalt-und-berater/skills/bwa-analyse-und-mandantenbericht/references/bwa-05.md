@@ -304,8 +304,8 @@ Dokumentiere Auftrag, Abschlussperiode, Erkenntnisdatum, genaue Fundstellen, Off
 ##### 1.4 Primärquellen
 
 - [Paragraf 102 StaRUG](https://www.gesetze-im-internet.de/starug/__102.html)
-- [BGH, Urteil vom 26. Januar 2017, IX ZR 285/14](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2017-1&Gericht=bgh&Seite=1&anz=231&pos=35)
-- [BGH, Urteil vom 29. Juni 2023, IX ZR 56/22](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2023-6-29&Gericht=bgh&anz=16&nr=134407&pos=12)
+- [BGH, Urteil vom 26. Januar 2017, IX ZR 285/14](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2014/IX_ZR_285-14.pdf?__blob=publicationFile&v=1)
+- [BGH, Urteil vom 29. Juni 2023, IX ZR 56/22](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2022/IX_ZR__56-22.pdf?__blob=publicationFile&v=1)
 
 ### Ergänzende Vertiefung aus insolvenzreife checkliste
 
@@ -358,7 +358,7 @@ Dokumentiere Datenquelle, Fundstelle, Bearbeiter, Erkenntnisdatum, abweichende A
 - [Paragraf 102 StaRUG](https://www.gesetze-im-internet.de/starug/__102.html)
 - [Paragraf 17 InsO](https://www.gesetze-im-internet.de/inso/__17.html)
 - [Paragraf 19 InsO](https://www.gesetze-im-internet.de/inso/__19.html)
-- [BGH, Urteil vom 26. Januar 2017, IX ZR 285/14](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2017-1&Gericht=bgh&Seite=1&anz=231&pos=35)
+- [BGH, Urteil vom 26. Januar 2017, IX ZR 285/14](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2014/IX_ZR_285-14.pdf?__blob=publicationFile&v=1)
 ## Vorlaeufiges Ergebnis in der unterjaehrigen BWA
 
 Auswahlsignal: Wenn es um Vorlaeufiges Ergebnis in der unterjaehrigen BWA in Steuerrecht – Steuerberater und Anwälte geht: prüft Frist, Form, Zuständigkeit, Rechtsweg und Sofortmaßnahmen; liefert eine Fristen- und Risikoampel mit Sofortschritten.

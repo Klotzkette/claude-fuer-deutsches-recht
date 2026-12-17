@@ -24,4 +24,4 @@ Für § 133 InsO indizieren die Warnung und die Freigabe trotz fehlender Finanzi
 
 ## 5 Rechtsquellen
 
-Amtliche [Insolvenzordnung](https://www.gesetze-im-internet.de/inso/), insbesondere §§ 17, 39, 129, 133, 135, 138 bis 140, 142 bis 144 und 146. BGH, Beschluss vom 30. April 2015 – IX ZR 196/13, Rn. 3 und 5 bis 9, zur fehlenden Krisenvoraussetzung bei § 135 InsO. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=71174&Blank=1.pdf).
+Amtliche [Insolvenzordnung](https://www.gesetze-im-internet.de/inso/), insbesondere §§ 17, 39, 129, 133, 135, 138 bis 140, 142 bis 144 und 146. BGH, Beschluss vom 30. April 2015 – IX ZR 196/13, Rn. 3 und 5 bis 9, zur fehlenden Krisenvoraussetzung bei § 135 InsO. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2013/IX_ZR_196-13.pdf?__blob=publicationFile&v=1).

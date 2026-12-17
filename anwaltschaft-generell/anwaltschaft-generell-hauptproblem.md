@@ -36,7 +36,7 @@ Prüfstand 23.09.2026: [BAG, Urteil vom 30.01.2025, Az. 2 AZR 68/24](https://www
 
 [EuGH, Urteil vom 12.01.2023, Az. C-154/21](https://juris.curia.europa.eu/juris/document/document.jsf?cid=496700&docid=269146&doclang=en&mode=lst&occ=first&pageIndex=0&part=1), Randnummern 36 bis 50, amtlicher englischer Volltext gelesen. Konkrete Empfänger grundsätzlich auf Verlangen; Grenzen bei unmöglicher Identifizierung und nachgewiesen offensichtlich unbegründeten oder exzessiven Anträgen. Kein allgemeiner Geschäftsaktenanspruch.
 
-BGH, Urteil vom 13.07.2016, Az. VIII ZR 49/15, zur Nachfrist nur als amtlicher Suchtreffer; EuGH, Urteil vom 04.05.2023, Az. C-487/21, zur Datenkopie nur über amtliche Pressemitteilung erschlossen. Volltextabrufe und DSGVO-Direktabruf waren nicht lesbar. Diese Quellen vor tragendem Einsatz erneut prüfen; keine Randnummern oder Volltextverifikation behaupten. Andere einschlägige Fragen normgestützt weiterbearbeiten.
+Zur Nachfrist prüfe [BGH, Urteil vom 13.07.2016, VIII ZR 49/15, Rn. 25–28](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2015/VIII_ZR__49-15.pdf?__blob=publicationFile&v=1). Unterscheide ein ernsthaftes, zeitlich bestimmbares Verlangen von einem unverbindlichen Wunsch. Zur Datenkopie prüfe EuGH, Urteil vom 04.05.2023, C-487/21, und die einschlägigen DSGVO-Vorschriften. Belege nur im Volltext geprüfte Passagen. Andere einschlägige Fragen normgestützt weiterbearbeiten.
 
 ## 1.6. Dokument und Fortsetzung
 

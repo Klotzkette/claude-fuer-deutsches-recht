@@ -553,7 +553,7 @@ Hauptskill: `umweltrecht/skills/kommandocenter/SKILL.md`. 4 Entscheidungsanker; 
 Korrektur: § 4 UmwRG nicht mehr als Klagefrist und BBodSchG nicht mehr mit erfundener Jahresfrist geführt.
 
 - [EuGH, Urteil vom 28. Mai 2020, C-535/18, Randnummern 76 und 119](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:62018CJ0535): Aus vorhandener dokumentierter Primärquellenprüfung übernommen; in dieser Überarbeitung nicht erneut vollständig geprüft.
-- [BGH, Urteil vom 27.06.2024, I ZR 98/23](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2024-6&Gericht=bgh&anz=311&nr=138206&pos=13): Aus vorhandener dokumentierter Primärquellenprüfung übernommen; in dieser Überarbeitung nicht erneut vollständig geprüft.
+- [BGH, Urteil vom 27.06.2024, I ZR 98/23](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2023/I_ZR__98-23.pdf?__blob=publicationFile&v=1): Aus vorhandener dokumentierter Primärquellenprüfung übernommen; in dieser Überarbeitung nicht erneut vollständig geprüft.
 - [BVerfG, Beschluss vom 18.01.2022, 1 BvR 1565/21 u. a.](https://www.bverfg.de/e/rk20220118_1bvr156521): Aus vorhandener dokumentierter Primärquellenprüfung übernommen; in dieser Überarbeitung nicht erneut vollständig geprüft.
 - [EuGH, Urt. v. 12.11.2026 – Az. C-512/23, Polen/Parlament und Rat, ECLI:EU:C:2026:967, Rn. 38–50, 69–77](https://publications.europa.eu/resource/celex/62023CJ0512.ENG.html): Aus vorhandener dokumentierter Primärquellenprüfung übernommen; in dieser Überarbeitung nicht erneut vollständig geprüft.
 

@@ -57,7 +57,7 @@ In allen anderen Faellen: **Mahnung erforderlich**.
 | Einfacher Brief | gering, Zugang muss bewiesen werden | minimal |
 | Einschreiben (Standard) | mittel, kein Inhaltsnachweis | 2,75 EUR |
 | Einschreiben mit Rueckschein | hoch, Zugang dokumentiert | 5,30 EUR |
-| Einwurf-Einschreiben | hoch (BGH IX ZR 137/16) | 2,90 EUR |
+| Einwurf-Einschreiben | Auslieferungsbeleg sichern, Zugang und Inhalt jeweils belegen | aktuellen Tarif prüfen |
 | Bote mit Empfangsbestaetigung | sehr hoch | personalkosten |
 | Gerichtsvollzieher Paragraf 132 BGB | hoechster | ca. 30 EUR |
 | E-Mail mit Empfangsbestaetigung | mittel | minimal |
@@ -109,4 +109,4 @@ Die aussergerichtliche Mahnung **hemmt die Verjährung nicht** (Paragraf 203 BGB
 - BGB Paragraf 286 [gesetze-im-internet.de/bgb/__286.html](https://www.gesetze-im-internet.de/bgb/__286.html)
 - BGB Paragraf 280 [gesetze-im-internet.de/bgb/__280.html](https://www.gesetze-im-internet.de/bgb/__280.html)
 - BGB Paragraf 132 Zugang [gesetze-im-internet.de/bgb/__132.html](https://www.gesetze-im-internet.de/bgb/__132.html)
-- BGH IX ZR 137/16 Einwurf-Einschreiben Zugangsnachweis [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
+- [BAG, Urt. v. 30.01.2025 – Az. 2 AZR 68/24](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KARE600070044/KARE600070044.html), Rn. 18–21 – Einlieferungsbeleg und Sendungsstatus allein begründeten im Kündigungsfall keinen Anscheinsbeweis. Für Mahnungen als Beweishinweis heranziehen.

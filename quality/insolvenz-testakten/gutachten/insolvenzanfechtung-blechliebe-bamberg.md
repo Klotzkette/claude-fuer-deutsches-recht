@@ -37,5 +37,5 @@ Zuerst den konkreten Juni-Mehrbetrag und den Wert der Sicherungsabtretung kläre
 ## 6 Rechtsquellen
 
 - [Insolvenzordnung §§ 17, 129–146](https://www.gesetze-im-internet.de/inso/BJNR286600994.html)
-- BGH, Urt. v. 18.04.2024, Az. IX ZR 129/22, Rn. 20–31, zur Darlegung und Würdigung der Liquiditätslücke. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=137786&Blank=1.pdf)
-- BGH, Urt. v. 05.12.2024, Az. IX ZR 122/23, Rn. 23–35, zur Rückausnahme vom Bargeschäft. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=139930&Blank=1.pdf)
+- BGH, Urt. v. 18.04.2024, Az. IX ZR 129/22, Rn. 20–31, zur Darlegung und Würdigung der Liquiditätslücke. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2022/IX_ZR_129-22.pdf?__blob=publicationFile&v=1)
+- BGH, Urt. v. 05.12.2024, Az. IX ZR 122/23, Rn. 23–35, zur Rückausnahme vom Bargeschäft. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2023/IX_ZR_122-23.pdf?__blob=publicationFile&v=1)

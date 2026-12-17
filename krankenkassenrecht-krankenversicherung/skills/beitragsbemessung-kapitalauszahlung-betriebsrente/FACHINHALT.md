@@ -20,11 +20,10 @@ Betriebsrenten und Kapitalzahlungen aus der betrieblichen Altersversorgung (bAV)
 ## Rechtlicher Rahmen
 
 - **§ 229 SGB V** – Versorgungsbezüge als beitragspflichtige Einnahmen
-- **§ 226 Abs. 2 SGB V** – Freibetrag für Versorgungsbezüge (2025: 187,25 €/Monat)
+- **§ 226 Abs. 2 SGB V** – Freigrenze und Freibetrag für Betriebsrenten bei Versicherungspflicht unterscheiden.
 - **§ 248 SGB V** – Beitragssatz Rentner: allgemeiner Satz (14,6 %) + Zusatzbeitrag
-- BSG B 12 KR 13/10 R (Direktversicherung als Versorgungsbezug), BSG B 12 KR 17/20 R (Kapitalauszahlung)
-- BVerfG 1 BvR 100/15 – Verfassungsbeschwerde Doppelverbeitragung (abgewiesen; aber Reform eingeleitet)
-- **Betriebsrentenstärkungsgesetz 2019** – Freibetrag ab 2020
+- Bei Hinterbliebenen die betriebliche Zuordnung der Kapitalleistung gesondert prüfen.
+- Für privat fortgeführte Versicherungen den Wechsel des Versicherungsnehmers und die Finanzierung nach dem Ende des Arbeitsverhältnisses belegen.
 
 ## Versorgungsbezüge-Typen
 
@@ -45,9 +44,8 @@ Betriebsrenten und Kapitalzahlungen aus der betrieblichen Altersversorgung (bAV)
 - Direktzahlung durch ehemaligen Arbeitgeber oder aus Versicherungsvertrag?
 
 ### Schritt 2 – Freibetrag berücksichtigen (§ 226 Abs. 2 SGB V)
-- Freibetrag 2025: 187,25 €/Monat
-- Beitragspflicht erst ab Überschreitung des Freibetrags
-- Mehrere Versorgungsbezüge: Freibetrag nur einmal abziehen (Gesamtbetrag)
+- Bei Versicherungspflicht die Einnahmen nach § 226 Abs. 1 Satz 1 Nr. 3 und 4 SGB V zusammenzählen. Beiträge darauf fallen nur bei Überschreiten eines Zwanzigstels der monatlichen Bezugsgröße an.
+- Dann nur von den Einnahmen nach § 229 Abs. 1 Satz 1 Nr. 5 SGB V einmal denselben Freibetrag abziehen, höchstens bis zur Höhe dieser Einnahmen. Bei freiwilliger Versicherung § 240 SGB V separat prüfen.
 
 ### Schritt 3 – Kapitalzahlung (§ 229 Abs. 1 Satz 3 SGB V)
 - Einmalige Kapitalzahlung: auf 10 Jahre (120 Monate) verteilen
@@ -55,9 +53,8 @@ Betriebsrenten und Kapitalzahlungen aus der betrieblichen Altersversorgung (bAV)
 - Dieser Betrag ist als monatlicher Versorgungsbezug beitragspflichtig
 
 ### Schritt 4 – Doppelverbeitragungsproblem
-- Entgeltumwandlung: Beiträge aus Nettogehalt gezahlt (nach GKV-Beitrag) → im Rentenalter wieder verbeitragt
-- Reform 2020: Freibetrag mildert Problem; vollständige Lösung steht noch aus
-- Verfassungsbeschwerde: BVerfG hat Doppelverbeitragung 2006 als verfassungskonform eingestuft; aber Reformdruck
+- Betriebliche und private Anteile getrennt beziffern. Ausnahmen nach § 229 Abs. 1 Satz 1 Nr. 5 SGB V vor der Berechnung anwenden.
+- Versicherungsnehmerwechsel und Beitragsherkunft anhand von Nachträgen und Zahlungsbelegen prüfen. [BVerfG, Beschl. v. 27.06.2018 – Az. 1 BvR 249/15, 1 BvR 100/15](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KVRE427731801/KVRE427731801.html), Rn. 19–22, betrifft die private Fortführung einer Pensionskassenversicherung.
 
 ### Schritt 5 – Widerspruch gegen Beitragsbescheid
 - Kasse fordert Beiträge rückwirkend aus übersehenen Versorgungsbezügen
@@ -83,7 +80,7 @@ Betriebsrenten und Kapitalzahlungen aus der betrieblichen Altersversorgung (bAV)
 
 - [§ 229 SGB V – Versorgungsbezüge](https://www.gesetze-im-internet.de/sgb_5/__229.html)
 - [§ 226 SGB V – Freibetrag](https://www.gesetze-im-internet.de/sgb_5/__226.html)
-- [BSG B 12 KR 13/10 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- [BSG, Urt. v. 12.05.2020 – Az. B 12 KR 22/18 R](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KSRE144280214/KSRE144280214.html), Rn. 12–13 – betriebliche Direktversicherung im Hinterbliebenenfall.
 - [BVerfG Doppelverbeitragung](https://www.bverfg.de/entscheidungen.html)
 - [GKV-Spitzenverband Versorgungsbezüge](https://www.gkv-spitzenverband.de)
 - [dejure.org § 229 SGB V](https://dejure.org/gesetze/SGB_V/229.html)

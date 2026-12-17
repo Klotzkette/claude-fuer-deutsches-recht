@@ -20,20 +20,20 @@ Beitragsschulden bei der Krankenversicherung können erheblich sein. In der Inso
 ## Rechtlicher Rahmen
 
 - **§ 38 InsO** – Insolvenzforderungen (vor Insolvenzeröffnung)
-- **§ 55 InsO** – Masseverbindlichkeiten (nach Insolvenzeröffnung)
+- **§ 55 InsO** – Rechtsgrund der Massezuordnung feststellen.
 - **§ 286 InsO** – Restschuldbefreiung
 - **§ 302 InsO** – Ausnahmen von der Restschuldbefreiung (vorsätzliche unerlaubte Handlungen; gilt für Sozialversicherungsbeiträge? → BSG prüfen)
 - **§ 25 SGB IV** – Verjährung Beitragsansprüche (4 Jahre, vorsätzlich: 30 Jahre)
 - **§ 24 SGB IV** – Säumniszuschlag
-- BSG B 12 KR 26/09 R (Insolvenz und GKV-Beiträge)
+- Entstehungsgrund und Zeitraum jeder Forderung feststellen. Insolvenzforderungen (§ 38 InsO) von Masseverbindlichkeiten (§ 55 InsO) und persönlichen Neuverbindlichkeiten trennen.
 
 ## Insolvenzrechtliche Einordnung GKV-Beiträge
 
 | Zeitraum | Insolvenzrechtliche Einordnung |
 |----------|-------------------------------|
 | Beiträge vor Insolvenzeröffnung | Insolvenzforderungen (§ 38 InsO); quotal befriedigt |
-| Beiträge nach Eröffnung (Selbstständiger) | Masseverbindlichkeiten (§ 55 InsO); vorrangig |
-| Angestelltenanteil (AG-Pflicht) | Masseforderung wenn nach Eröffnung |
+| Beiträge nach Eröffnung (Selbstständiger) | Persönliche Beitragspflicht prüfen. Der Zeitpunkt allein begründet keine Masseverbindlichkeit. |
+| Gesamtsozialversicherungsbeitrag für Beschäftigte | Arbeitgeberpflicht, Zeitraum und Bezug zur Masse prüfen |
 
 ## Prüfprogramm
 
@@ -45,13 +45,11 @@ Beitragsschulden bei der Krankenversicherung können erheblich sein. In der Inso
 ### Schritt 2 – Krankenversicherung im Insolvenzverfahren
 - Pflichtmitglied bleibt pflichtmitglied; kein Ruhen der Mitgliedschaft
 - Freiwillig Versicherter: Beitragsrückstand → Leistungsruhen (§ 16 Abs. 3a SGB V) weiterhin möglich
-- Insolvenzverwalter zahlt laufende Beiträge aus Masse (wenn vorhanden)
+- Nur bei festgestellter Massezuordnung die Zahlung durch den Verwalter aus der Masse prüfen.
 
 ### Schritt 3 – Restschuldbefreiung
-- § 286 InsO: nach 3 Jahren wird Versicherter von Restschulden befreit
-- GKV-Beitragsschulden: grundsätzlich von Restschuldbefreiung umfasst
-- Ausnahme § 302 InsO: nur bei vorsätzlicher unerlaubter Handlung; strittig ob GKV-Beiträge hierunter fallen
-- BSG: keine generelle Ausnahme für Sozialversicherungsbeiträge von Restschuldbefreiung
+- Gerichtliche Erteilung und Reichweite nach § 301 InsO feststellen. Das bloße Verstreichen einer Frist genügt nicht.
+- Ein Beitragsrückstand allein erfüllt § 302 Nr. 1 InsO nicht. Für eine vorsätzliche unerlaubte Handlung Tatbestand, Vorsatz und Anmeldung des besonderen Rechtsgrunds prüfen.
 
 ### Schritt 4 – Verhalten der GKV im Insolvenzverfahren
 - GKV kann eigene Versicherungsschutzpflicht während Insolvenz nicht einstellen
@@ -60,16 +58,14 @@ Beitragsschulden bei der Krankenversicherung können erheblich sein. In der Inso
 - Kasse sollte Schuldenbescheid nicht erlassen während laufendem Insolvenzverfahren
 
 ### Schritt 5 – Nach Restschuldbefreiung
-- Schulden erlöschen mit Restschuldbefreiung
-- Neue GKV-Mitgliedschaft auf sauberem Stand
-- PKV: Schulden erlöschen ebenfalls; aber Neuvertrag erfordert Risikoprüfung
+- Durchsetzbarkeit der von der Restschuldbefreiung erfassten Insolvenzforderungen und fortbestehende Zahlungspflichten getrennt ausweisen. Versicherungsverhältnisse eigenständig prüfen.
 
 ## Typische Fallen
 
 - **Säumniszuschläge in Insolvenz**: Laufen weiter solange nicht Insolvenzforderung; sorgfältig abgrenzen.
-- **Freiwillig Versicherter und Selbstständige**: Beiträge als Masseverbindlichkeit wenn Selbstständigkeit fortgesetzt; erhebliche Priorität für Insolvenzverwalter.
+- **Fortsetzung der Tätigkeit** – Freigabe und Zeitpunkt dokumentieren. Eine Selbstständigkeit allein begründet keine Massezuordnung.
 - **GKV kündigt Mitgliedschaft**: Nicht möglich; Pflichtmitgliedschaft kann nicht wegen Insolvenz beendet werden.
-- **Strafrecht und Beitragsschulden**: Vorsätzliche Beitragshinterziehung (§ 266a StGB); auch GKV-Beiträge umfasst.
+- **Arbeitgeberpflichten** – Vorenthalten von Arbeitnehmerbeiträgen getrennt von eigenen Krankenversicherungsbeiträgen prüfen.
 
 ## Output-Formate
 
@@ -84,6 +80,6 @@ Beitragsschulden bei der Krankenversicherung können erheblich sein. In der Inso
 - [§ 38 InsO – Insolvenzforderungen](https://www.gesetze-im-internet.de/inso/__38.html)
 - [§ 286 InsO – Restschuldbefreiung](https://www.gesetze-im-internet.de/inso/__286.html)
 - [§ 25 SGB IV – Verjährung](https://www.gesetze-im-internet.de/sgb_4/__25.html)
-- [BSG B 12 KR 26/09 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- [§ 55 InsO – sonstige Masseverbindlichkeiten](https://www.gesetze-im-internet.de/inso/__55.html) und [§ 301 InsO – Wirkung der Restschuldbefreiung](https://www.gesetze-im-internet.de/inso/__301.html)
 - [dejure.org § 286 InsO](https://dejure.org/gesetze/InsO/286.html)
 - [§ 302 InsO – Ausnahmen](https://www.gesetze-im-internet.de/inso/__302.html)

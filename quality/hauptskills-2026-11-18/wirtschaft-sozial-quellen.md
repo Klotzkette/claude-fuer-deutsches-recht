@@ -6,7 +6,7 @@ Stand 18.11.2026. 70 Hauptskills individuell überarbeitet; bestehende Fachzweig
 
 1. [BGH, Urteil vom 25.03.2025 - II ZR 208/22, Rn. 18, 26, 30 bis 36](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2022/II_ZR_208-22.pdf?__blob=publicationFile&v=1). Übernommener dokumentierter Nachweis; am 18.11.2026 keine erneute Volltextprüfung. Herkunft: `quality/evals/aktienrecht-hauptversammlung-ag-se.json`.
 
-1. [BGH, Urteil vom 08.02.2010 – II ZR 94/08](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2010-2&Gericht=bgh&file=dokument.pdf&linked=urt&nr=51361). Am 18.11.2026 amtlichen Leitsatz im Suchindex gelesen; direkter PDF-Abruf 403. Keine heutige vollständige Gründeprüfung. Herkunft: `Recherche dieser Überarbeitung`.
+1. [BGH, Urteil vom 08.02.2010 – II ZR 94/08](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2008/II_ZR__94-08.pdf?__blob=publicationFile&v=1). Am 18.11.2026 amtlichen Leitsatz im Suchindex gelesen; direkter PDF-Abruf 403. Keine heutige vollständige Gründeprüfung. Herkunft: `Recherche dieser Überarbeitung`.
 
 1. [BGH, Urteil vom 30.06.2015 – II ZR 142/14](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=72472&pos=0&anz=1&Blank=1.pdf). Am 18.11.2026 amtlichen Leitsatz im Suchindex gelesen; direkter PDF-Abruf nicht verfügbar. Keine heutige vollständige Gründeprüfung. Herkunft: `Recherche dieser Überarbeitung`.
 

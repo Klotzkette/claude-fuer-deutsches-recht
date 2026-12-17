@@ -41,4 +41,4 @@ Beweisangebote sind Kontoauszüge und Buchungen, Yara und Kessel für Freigabe u
 ## 5 Rechtsquellen
 
 - [Insolvenzordnung §§ 17, 39, 51, 129–146, 166](https://www.gesetze-im-internet.de/inso/BJNR286600994.html)
-- BGH, Urt. v. 06.05.2021, Az. IX ZR 72/20, Rn. 30–48, zu den subjektiven Merkmalen des § 133 InsO. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=119863&Blank=1.pdf)
+- BGH, Urt. v. 06.05.2021, Az. IX ZR 72/20, Rn. 30–48, zu den subjektiven Merkmalen des § 133 InsO. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2020/IX_ZR__72-20.pdf?__blob=publicationFile&v=1)

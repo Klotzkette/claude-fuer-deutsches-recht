@@ -109,6 +109,6 @@ Basiszinssatz aus EUR 1.250,00 seit dem 15.04.2026.
 - BGB Paragraf 286 Verzugseintritt [gesetze-im-internet.de/bgb/__286.html](https://www.gesetze-im-internet.de/bgb/__286.html)
 - BGB Paragraf 288 Verzugszinsen [gesetze-im-internet.de/bgb/__288.html](https://www.gesetze-im-internet.de/bgb/__288.html)
 - BGB Paragraf 291 Prozesszinsen [gesetze-im-internet.de/bgb/__291.html](https://www.gesetze-im-internet.de/bgb/__291.html)
-- BGH III ZR 174/17 zur Anrechnung der Pauschale [bundesgerichtshof.de](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2018-1-18&Gericht=bgh&Sort=6&anz=17&pos=5)
+- BGH, Vorlagebeschluss vom 18.01.2018, III ZR 174/17, Rn. 10–11 zum nationalen Wortlaut der Anrechnungsvorschrift [amtliches PDF](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2017/III_ZR_174-17.pdf?__blob=publicationFile&v=1)
 - BAG 8 AZR 26/18 zur arbeitsrechtlichen Ausnahme [bundesarbeitsgericht.de](https://www.bundesarbeitsgericht.de/entscheidung/8-azr-26-18/)
 - Bundesbank Basiszinssatz [bundesbank.de](https://www.bundesbank.de/de/bundesbank/organisation/agb-und-regelungen/basiszinssatz-607820)

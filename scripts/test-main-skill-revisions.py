@@ -22,6 +22,22 @@ def put(root, path, data):
 
 
 class WerkstattRevisionTests(unittest.TestCase):
+    def test_decision_link_revisions_are_bound_to_actual_bytes(self):
+        root = Path(__file__).resolve().parents[1]
+        rows = workshop.citation_rows(root)
+        self.assertTrue(rows)
+        for name, row in rows.items():
+            with self.subTest(path=name):
+                current = (root / name).read_bytes()
+                prior = workshop.before_citations(root, name, current, plugin=row["plugin"])
+                self.assertNotEqual(prior, current)
+                self.assertEqual(rev.digest(prior), row["before_sha256"])
+                for changed in (prior, current + b" "):
+                    with self.assertRaises(ValueError):
+                        workshop.before_citations(root, name, changed)
+                with self.assertRaises(ValueError):
+                    workshop.before_citations(root, name, current, plugin="falsche-zuordnung")
+
     def test_registered_prompts_require_current_content_and_owner(self):
         root = Path(__file__).resolve().parents[1]
         rows = workshop.proof(root)["files"]
@@ -489,7 +505,9 @@ class RevisionTests(unittest.TestCase):
             (repository / "scripts/data/rechtsprechung-pruefer-release.json").read_bytes())
         record = rev.pruefer_release_manifest(self.root)
         for name in record["files"]:
-            put(self.root, name, (repository / name).read_bytes())
+            # Diese isolierte Prüfung beginnt beim damaligen Stand des Prüferpakets.
+            data = workshop.before_citations(repository, name, (repository / name).read_bytes())
+            put(self.root, name, data)
         self.assertEqual(rev.validate_all(self.root), 1)
         name = "bautraegervertrag-pruefer/skills/mabv-ratenplan-pruefen/FACHINHALT.md"
         path = self.root / name

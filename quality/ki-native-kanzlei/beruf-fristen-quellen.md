@@ -42,7 +42,7 @@ Die amtlich indexierte Fassung mit Rn. 1–6 wurde gelesen; Direktabrufe waren z
 
 ### 2.6. BGH: Akteneinsicht und Fristverlängerungsantrag
 
-BGH, Beschluss vom 09.02.2022 – Az. XII ZB 474/21. [Amtliche Fundstelle](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2022&Gericht=bgh&Seite=80&anz=2725&pos=2418).
+BGH, Beschluss vom 09.02.2022 – Az. XII ZB 474/21. [Amtliche Fundstelle](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2021/XII_ZB_474-21.pdf?__blob=publicationFile&v=1).
 
 Geprüft wurde der amtliche Leitsatz. Ein noch unerledigtes Akteneinsichtsgesuch ersetzt den notwendigen Antrag auf Verlängerung der Begründungsfrist nicht. Der Fristenskill verwendet diesen begrenzten Anker ohne erfundene Randnummer. Die Entscheidung rechtfertigt keine allgemeine Aussage, sämtliche Fristen seien verlängerbar.
 

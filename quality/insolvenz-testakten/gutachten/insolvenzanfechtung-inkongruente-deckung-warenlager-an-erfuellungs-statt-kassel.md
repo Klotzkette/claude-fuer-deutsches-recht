@@ -36,4 +36,4 @@ Das fiktive Urteil 24 wurde laut 25 rechtskräftig. Dämmtec zahlte am 10.08.202
 
 - [Insolvenzordnung §§ 17, 129–146](https://www.gesetze-im-internet.de/inso/BJNR286600994.html)
 - BGH, Urt. v. 19.12.2017, Az. II ZR 88/16, zur Dreiwochenbilanz einschließlich fällig werdender Verbindlichkeiten. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=80774&Blank=1.pdf)
-- BGH, Urt. v. 18.04.2024, Az. IX ZR 129/22, Rn. 20–31, zur Darlegung der Unterdeckung. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=137786&Blank=1.pdf)
+- BGH, Urt. v. 18.04.2024, Az. IX ZR 129/22, Rn. 20–31, zur Darlegung der Unterdeckung. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2022/IX_ZR_129-22.pdf?__blob=publicationFile&v=1)

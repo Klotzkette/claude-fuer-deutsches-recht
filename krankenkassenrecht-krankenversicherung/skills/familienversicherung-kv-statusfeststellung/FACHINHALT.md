@@ -21,18 +21,14 @@ Die Familienversicherung erlaubt beitragsfreie Mitversicherung von Angehörigen.
 
 - **§ 10 SGB V** – Familienversicherung: Voraussetzungen, Einkommensgrenzen
 - **§ 10 Abs. 1 Nr. 5 SGB V** – Einkommensgrenze: 1/7 der monatlichen Bezugsgröße
-- **§ 10 Abs. 1 Nr. 5 Satz 2** – Erhöhte Grenze für geringfügig Beschäftigte: bis Geringfügigkeitsgrenze (520 €/Monat)
-- **§ 8 SGB IV** – Geringfügige Beschäftigung (Minijob): bis 520 €/Monat
+- **§ 10 Abs. 1 SGB V** – besondere Grenze bei geringfügiger Beschäftigung
+- **§ 8 SGB IV** – Art der Beschäftigung und zeitlich passende Geringfügigkeitsgrenze
 - **§ 16 SGB IV** – Gesamteinkommen: alle Einkunftsarten
-- BSG B 12 KR 4/15 R (Familienversicherung und Einkommensgrenze)
+- Regelmäßiges Gesamteinkommen, besondere Grenze bei geringfügiger Beschäftigung und Ausschluss für Kinder nach § 10 Abs. 3 SGB V getrennt prüfen.
 
-## Einkommensgrenzen 2025
+## Einkommensgrenzen
 
-| Grundregel | Grenze |
-|------------|--------|
-| Einkommensgrenze allgemein | 505 €/Monat (1/7 der Bezugsgröße) |
-| Minijob-Ausnahme | Bis 520 €/Monat (Geringfügigkeitsgrenze) |
-| Gesamteinkommen | Alle Einkünfte i.S.d. EStG (§ 16 SGB IV) |
+Für jeden betroffenen Zeitraum monatliche Bezugsgröße und Geringfügigkeitsgrenze aus der maßgeblichen Fassung belegen. Die passenden Grenzen mit dem regelmäßigen Gesamteinkommen vergleichen und die Berechnung je Familienmitglied ausweisen.
 
 ## Prüfprogramm
 
@@ -47,9 +43,7 @@ Die Familienversicherung erlaubt beitragsfreie Mitversicherung von Angehörigen.
 - Kindergeld, Rente (des Familienmitglieds): grundsätzlich nicht als Arbeitseinkommen, aber prüfen
 
 ### Schritt 3 – Minijob und Familienversicherung
-- Familienmitglied jobbt als Minijobber (≤ 520 €/Monat): Familienversicherung bleibt
-- Ausnahme: Minijob-Einkommen allein überschreitet Einkommensgrenze → Familienversicherung endet
-- 2 Minijobs: Summe zählt; kann Einkommensgrenze überschreiten
+- Die besondere Einkommensgrenze nur bei Vorliegen einer geringfügigen Beschäftigung nach § 8 Abs. 1 Nr. 1 oder § 8a SGB IV anwenden. Mehrere Beschäftigungen und weitere Einkünfte berücksichtigen.
 
 ### Schritt 4 – Überprüfung durch Kasse
 - Kasse prüft regelmäßig (jährlich): Einkommensnachweise, Steuererklärung
@@ -57,13 +51,11 @@ Die Familienversicherung erlaubt beitragsfreie Mitversicherung von Angehörigen.
 - Verjährung: 4 Jahre (§ 25 SGB IV)
 
 ### Schritt 5 – Übergang zu eigener Mitgliedschaft
-- Einkommensgrenze überschritten: freiwillige GKV (§ 9 SGB V) innerhalb 3 Monate
-- Pflichtmitgliedschaft bei Überschreitung der JAEG-Grenzen und Arbeitnehmerstatus
-- Keine Lücke entstehen lassen
+- Eigene Versicherungspflicht oder Versicherungsfreiheit prüfen. Anschlussversicherung nach § 188 Abs. 4 SGB V und Beitritt nach § 9 SGB V unterscheiden.
 
 ## Typische Fallen
 
-- **Zwei Minijobs eines Partners**: Jeder Minijob unter 520 €, aber zusammen 650 € → Einkommensgrenze überschritten.
+- **Zwei Minijobs** – Beschäftigungen zusammen beurteilen und die für den Monat maßgebliche Grenze dokumentieren.
 - **Kapitalerträge vergessen**: Abgeltungssteuer befreit nicht von GKV-Beitragspflicht bei freiwillig Versicherten; Einkommensgrenze Familienversicherung umfasst Kapitalerträge.
 - **Sonderzahlungen**: Einmalzahlungen (Urlaubsgeld, Weihnachtsgeld) können Monatsgrenze überschreiten; Jahresgrenze maßgeblich (Monatsdurchschnitt).
 - **Auslandseinkünfte**: Auch Einkünfte aus dem Ausland zählen zum Gesamteinkommen.
@@ -81,7 +73,7 @@ Die Familienversicherung erlaubt beitragsfreie Mitversicherung von Angehörigen.
 - [§ 10 SGB V – Familienversicherung](https://www.gesetze-im-internet.de/sgb_5/__10.html)
 - [§ 8 SGB IV – Geringfügige Beschäftigung](https://www.gesetze-im-internet.de/sgb_4/__8.html)
 - [§ 16 SGB IV – Gesamteinkommen](https://www.gesetze-im-internet.de/sgb_4/__16.html)
-- [BSG B 12 KR 4/15 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- Regelmäßige Einkünfte aus den Lohnabrechnungen, Steuerbescheiden und Prognoseunterlagen herleiten. Den jeweils geltenden Grenzwert belegen.
 - [GKV-Spitzenverband Familienversicherung](https://www.gkv-spitzenverband.de)
 - [dejure.org § 10 SGB V](https://dejure.org/gesetze/SGB_V/10.html)
 

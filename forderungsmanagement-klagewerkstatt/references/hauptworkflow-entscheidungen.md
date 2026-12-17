@@ -34,8 +34,8 @@ Die folgenden Angaben sind als ursprünglicher Recherchebestand erhalten, nicht 
 
 5.1. BGH, Beschluss vom 28.02.2012 - VIII ZR 124/11: Tatsachenvortrag ist schlüssig, wenn die behaupteten Tatsachen zusammen mit einem Rechtssatz den geltend gemachten Anspruch oder die Einwendung tragen; unnötige Einzeldetails darf das Gericht nicht verlangen.
 5.2. BGH, Urteil vom 04.05.2011 - VIII ZR 171/10: Beim unbezahlten Tanken an einer Selbstbedienungstankstelle tritt Verzug mit dem Verlassen des Geländes ohne Mahnung ein; diese Sonderlage ersetzt keine allgemeine Verzugsprüfung.
-5.3. BGH VIII ZR 261/06 Schonfrist ord. Kündigung bundesgerichtshof.de
-5.4. BGH VII ZR 162/00 VOB/B AGB bundesgerichtshof.de
+5.3. Schonfristzahlung – [BGH, Urt. v. 23.10.2024 – Az. VIII ZR 106/23](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KORE708972024/KORE708972024.html), Rn. 10. Die hilfsweise ordentliche Kündigung gesondert beurteilen.
+5.4. VOB/B gegenüber Verbrauchern – [BGH, Urt. v. 24.07.2008 – Az. VII ZR 55/07](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2007/VII_ZR__55-07.pdf?__blob=publicationFile&v=1), Leitsatz zur Inhaltskontrolle auch bei vollständiger Einbeziehung.
 
 5.5. Ordne jede Entscheidung als tragenden Rechtssatz, Abgrenzungsfall, bloße Analogie oder nicht übertragbar ein. Eine Entscheidung aus anderem Verfahrens- oder Tatsachenkontext wird nicht nur wegen eines ähnlichen Stichworts zitiert.
 5.6. Gib den Quellenstatus an: amtlicher Normtext, amtliche Entscheidung, frei zugängliche Gerichtsveröffentlichung, Aktenfund oder noch offene Recherche. Unsichere Aktenzeichen werden weggelassen.

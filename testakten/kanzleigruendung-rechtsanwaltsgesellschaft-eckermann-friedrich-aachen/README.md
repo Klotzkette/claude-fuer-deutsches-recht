@@ -120,7 +120,7 @@ Arbeitsakte zum Plugin `kanzlei-builder-hub`.
 ### Mietrecht
 
 - **Gewerbemietvertrag** (§ 578 BGB): [Aktenstück 10](10_kanzleimietvertrag_pontstrasse_88.docx)
-- **Schönheitsreparaturen** (BGH, VIII ZR 178/05): [Aktenstück 10](10_kanzleimietvertrag_pontstrasse_88.docx)
+- **Schönheitsreparaturen** (Übertragbarkeit der Wohnraummietrechtsprechung prüfen): [Aktenstück 10](10_kanzleimietvertrag_pontstrasse_88.docx)
 - **Indexmiete** (§ 557b BGB): [Aktenstück 10](10_kanzleimietvertrag_pontstrasse_88.docx)
 
 ---
@@ -320,13 +320,13 @@ Arbeitsakte zum Plugin `kanzlei-builder-hub`.
 
 ## Rechtsprechungshinweise
 
-- BGH, Urt. v. 17.05.2001, I ZR 251/99 (ambiente.de) — Domain als Kennzeichen, Cybersquatting: [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
-- BGH, Urt. v. 29.01.2001, II ZR 331/00 — Treuepflichten in Anwalts-GmbH: [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
-- BGH, Urt. v. 05.04.2006, VIII ZR 178/05 — Schönheitsreparaturen, starre Klauseln unwirksam: [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
+- [BGH, Urt. v. 17.05.2001 – Az. I ZR 251/99, ambiente.de](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/1999/I_ZR_251-99.pdf?__blob=publicationFile&v=1), Leitsätze a und b – Grenzen der Prüfungspflichten der DENIC. Ansprüche gegen den Domaininhaber gesondert untersuchen.
+- [BGH, Urt. v. 29.01.2001 – Az. II ZR 331/00](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2000/II_ZR_331-00.pdf?__blob=publicationFile&v=1), Leitsatz a – Rechtsfähigkeit der Außen-GbR, heute § 705 Abs. 2 BGB. Für die Anwalts-GmbH Gesellschaftsvertrag und GmbHG heranziehen.
+- [BGH, Urt. v. 05.04.2006 – Az. VIII ZR 178/05](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2005/VIII_ZR_178-05.pdf?__blob=publicationFile&v=1), Leitsatz a – starre Renovierungsfristen im Wohnraummietvertrag. Übertragbarkeit auf die Kanzleimiete gesondert prüfen.
 - EuGH, C-120/04 (THOMSON LIFE/Medion) — Verwechslungsgefahr bei Zusammensetzungen: [openjur.de](https://openjur.de)
 - BAG, Urt. v. 22.05.1997, 8 AZR 101/96 — Betriebsübergang Kanzlei: [openjur.de](https://openjur.de)
 - BAG, Urt. v. 16.05.2007, 8 AZR 693/06 — Betriebsteilübergang: [openjur.de](https://openjur.de)
-- BFH, Urt. v. 10.07.1996, I R 138/93 — GmbH und Freiberuflichkeit (Gewerbesteuerpflicht): [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
+- [§ 2 Abs. 2 Satz 1 GewStG](https://www.gesetze-im-internet.de/gewstg/__2.html) – Gewerbesteuer bei Tätigkeit der Kanzlei in der Rechtsform einer GmbH.
 
 ---
 

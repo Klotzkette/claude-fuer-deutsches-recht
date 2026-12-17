@@ -37,7 +37,7 @@ Tragende Aussagen amtlich verifizieren. Folgende bestehende Suchanker betreffen 
 - BGH, Beschluss vom 17. Dezember 2013, II ZB 6/13: Einreichung durch einen Basler Notar und Gleichwertigkeit ausländischer Beurkundung.
 - BGH, Beschluss vom 26. Juni 2018, II ZB 12/16: zeitliche Anwendung geänderter Anforderungen an eine noch nicht aufgenommene Gesellschafterliste.
 
-Amtliche Sucheinstiege: [II ZB 17/10](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&nr=58010), [II ZB 6/13](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&nr=66653), [II ZB 12/16](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&nr=86392). Eine bloße Trefferanzeige ersetzt keine vollständige Prüfung der Gründe. `references/zitierweise.md` ist optional.
+Amtliche Volltexte zu [II ZB 17/10](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2010/II_ZB__17-10.pdf?__blob=publicationFile&v=1), [II ZB 6/13](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2013/II_ZB___6-13.pdf?__blob=publicationFile&v=1), [II ZB 12/16](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2016/II_ZB__12-16.pdf?__blob=publicationFile&v=1). Vor der Übertragung die tragenden Gründe und die für die Anmeldung geltende Gesetzesfassung abgleichen. `references/zitierweise.md` ist optional.
 
 ## 1.5 Ausgabe
 

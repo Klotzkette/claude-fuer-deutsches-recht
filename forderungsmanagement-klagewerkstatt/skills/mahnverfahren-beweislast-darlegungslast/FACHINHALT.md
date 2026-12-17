@@ -19,7 +19,7 @@ Wer im Prozess **was** vortragen muss und wer im Streitfall **beweisen** muss. E
 
 ## Verteilung der Beweislast
 
-**Grundsatz** (BGH IX ZR 12/86): Jede Partei traegt die Beweislast für die Tatsachen, aus denen sich die für sie guenstige Rechtsfolge ergibt.
+**Ausgangspunkt** – Die Partei, die sich auf eine ihr günstige Norm beruft, muss grundsätzlich deren tatsächliche Voraussetzungen beweisen. Gesetzliche Vermutungen und besondere Beweislastregeln vorab prüfen.
 
 ### Beim Kläger (anspruchsbegruendende Tatsachen)
 
@@ -139,4 +139,4 @@ Bei Aufnahme eines Falles erstellen:
 - ZPO Paragraf 286 Beweiswuerdigung [gesetze-im-internet.de/zpo/__286.html](https://www.gesetze-im-internet.de/zpo/__286.html)
 - BGB Paragraf 477 Beweislast Verbrauchsguterkauf [gesetze-im-internet.de/bgb/__477.html](https://www.gesetze-im-internet.de/bgb/__477.html)
 - BGB Paragraf 630h Beweislast Arzt [gesetze-im-internet.de/bgb/__630h.html](https://www.gesetze-im-internet.de/bgb/__630h.html)
-- BGH IX ZR 12/86 Beweislastregel [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
+- Anspruchsbegründende Tatsachen, Einwendungen und gesetzliche Vermutungen in der Beweismatrix getrennt dokumentieren.

@@ -72,7 +72,7 @@ Die amtlichen Metadaten wurden geprüft; der vollständige gerichtliche Text war
 
 Randnummer 53 betrifft den Schutzzweck einer Finanzierungsberatung. Sie begründet keinen allgemeinen Ausschluss betrieblicher Folgeschäden aus einer andersartigen Pflichtverletzung, insbesondere einer eigenständigen unrichtigen Rolleninformation. Der passende historische Vergleichsmarkt und ein konkreter Vergleichszins wurden nicht unabhängig sachverständig ermittelt.
 
-Zusätzlicher amtlicher Abgleich des Zinsmaßstabs: BGH, Urteil vom 29. November 2011, XI ZR 220/10, Randnummer 10, [BGH-Nachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2011-11-29&Gericht=bgh&anz=28&nr=58711&pos=22). Dieser ergänzende Fund wurde nicht als eigenständig vollständig ausgewertete Entscheidung in den Schriftsatz aufgenommen.
+Zusätzlicher amtlicher Abgleich des Zinsmaßstabs: BGH, Urteil vom 29. November 2011, XI ZR 220/10, Randnummer 10, [BGH-Nachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XI_ZS/2010/XI_ZR_220-10.pdf?__blob=publicationFile&v=1). Dieser ergänzende Fund wurde nicht als eigenständig vollständig ausgewertete Entscheidung in den Schriftsatz aufgenommen.
 
 ## 5. Rechtliche Leitplanken der Fassung
 

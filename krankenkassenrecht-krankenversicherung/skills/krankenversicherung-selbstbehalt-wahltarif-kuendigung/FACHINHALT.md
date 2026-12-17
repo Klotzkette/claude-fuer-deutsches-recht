@@ -23,7 +23,7 @@ Selbstbehalt-Wahltarife bieten niedrigere Beiträge gegen einen Eigenanteil bei 
 - **§ 53 Abs. 8 SGB V** – Bindungsfrist: 3 Jahre (Ausnahme: Kassenwechsel aus besonderem Grund)
 - **§ 175 Abs. 4 SGB V** – Kündigung bei Beitragserhöhung (Sonderkündigungsrecht)
 - **§ 53 Abs. 9 SGB V** – Rückforderungsrecht der Kasse bei vorzeitigem Austritt
-- BSG B 1 KR 14/17 R (Wahltarife, Rückforderung und Bindungsfrist)
+- Die konkrete Tarifart, Satzung, Mindestbindung und Härtefallregelung zum Kündigungszeitpunkt feststellen.
 
 ## Selbstbehalt-Tarif-Systematik
 
@@ -89,7 +89,7 @@ Selbstbehalt-Wahltarife bieten niedrigere Beiträge gegen einen Eigenanteil bei 
 
 - [§ 53 SGB V – Wahltarife](https://www.gesetze-im-internet.de/sgb_5/__53.html)
 - [§ 175 SGB V – Kassenwahlrecht](https://www.gesetze-im-internet.de/sgb_5/__175.html)
-- [BSG B 1 KR 14/17 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- Satzung und Teilnahmeerklärung des konkreten Wahltarifs mit Datum und Kündigungsregel sichern.
 - [dejure.org § 53 SGB V](https://dejure.org/gesetze/SGB_V/53.html)
 - [GKV-Spitzenverband Wahltarife](https://www.gkv-spitzenverband.de)
 

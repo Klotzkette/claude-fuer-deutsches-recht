@@ -47,4 +47,4 @@ Dokumentiere Datenquelle, Fundstelle, Bearbeiter, Erkenntnisdatum, abweichende A
 - [Paragraf 102 StaRUG](https://www.gesetze-im-internet.de/starug/__102.html)
 - [Paragraf 17 InsO](https://www.gesetze-im-internet.de/inso/__17.html)
 - [Paragraf 19 InsO](https://www.gesetze-im-internet.de/inso/__19.html)
-- [BGH, Urteil vom 26. Januar 2017, IX ZR 285/14](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2017-1&Gericht=bgh&Seite=1&anz=231&pos=35)
+- [BGH, Urteil vom 26. Januar 2017, IX ZR 285/14](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2014/IX_ZR_285-14.pdf?__blob=publicationFile&v=1)

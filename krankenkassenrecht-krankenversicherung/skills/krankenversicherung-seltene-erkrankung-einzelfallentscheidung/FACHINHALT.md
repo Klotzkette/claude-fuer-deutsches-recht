@@ -20,21 +20,21 @@ Bei seltenen Erkrankungen fehlen oft zugelassene Therapien oder G-BA-Beschlüsse
 ## Rechtlicher Rahmen
 
 - **§ 2 Abs. 1a SGB V** – Grundrechtsorientierte Auslegung: bei lebensbedrohlicher/regelmäßig tödlicher Erkrankung
-- **BVerfG 1 BvR 347/98** – „Nikolaus-Beschluss": Grundrecht auf Leben schlägt Wirtschaftlichkeit
+- Der Nikolaus-Beschluss betrifft einen engen Ausnahmefall. Seltenheit allein genügt nicht.
 - **§ 31 Abs. 1 Satz 4 SGB V** – Nicht-verschreibungspflichtige AM auf Einzelantrag
 - **§ 35c SGB V** – Besondere Therapierichtungen (Off-Label mit Sonderregelung)
 - **§ 116b SGB V** – Ambulante spezialfachärztliche Versorgung (ASV): für seltene Erkrankungen
 - VO (EG) 141/2000 – Orphan-Drug-Verordnung (EU-Zulassung)
-- BSG B 1 KR 37/04 R (Off-Label-Dreitest), BSG B 1 KR 10/12 R (§ 2 Abs. 1a SGB V)
+- Zulassungsstatus und Einordnung nach der Arzneimittel-Richtlinie feststellen.
 
 ## § 2 Abs. 1a SGB V – Normvoraussetzungen
 
 | Voraussetzung | Inhalt |
 |--------------|--------|
-| Erkrankung | Lebensbedrohlich oder regelmäßig tödlich |
-| Keine zugelassene Therapie | Oder Therapiealternative nicht wirksam/unzumutbar |
-| Behandlungsaussicht | Nicht ganz fernliegende Aussicht auf Heilung oder Linderung |
-| Anspruchsgrundlage | Trotz fehlendem G-BA-Beschluss |
+| Erkrankung | Lebensbedrohlich, regelmäßig tödlich oder wertungsmäßig vergleichbar |
+| Versorgungslücke | Keine allgemein anerkannte, dem medizinischen Standard entsprechende Leistung verfügbar |
+| Behandlungsaussicht | Nicht ganz entfernt liegende Aussicht auf Heilung oder eine spürbar positive Einwirkung auf den Krankheitsverlauf |
+| Anspruchsgrundlage | § 2 Abs. 1a SGB V und einschlägige Leistungsnorm gemeinsam prüfen |
 
 ## Prüfprogramm
 
@@ -49,7 +49,7 @@ Bei seltenen Erkrankungen fehlen oft zugelassene Therapien oder G-BA-Beschlüsse
 - Wenn keine Alternative: § 2 Abs. 1a SGB V greift potenziell
 
 ### Schritt 3 – Off-Label nach BVerfG-Maßstäben
-- BSG B 1 KR 37/04 R: 3-Voraussetzungen-Test (Erkrankung, Alternativlosigkeit, Aussicht)
+- Für den regulären Off-Label-Einsatz Schwere, Alternativen und wissenschaftliche Datenlage prüfen. Die abgesenkte Erfolgsschwelle des § 2 Abs. 1a SGB V nur im dortigen Ausnahmefall heranziehen.
 - Wissenschaftliche Belege: Phase II/III-Studien, Fallberichte, Fachgesellschafts-Empfehlungen
 - Kein Beschluss des G-BA erforderlich wenn BVerfG-Voraussetzungen erfüllt
 
@@ -82,8 +82,8 @@ Bei seltenen Erkrankungen fehlen oft zugelassene Therapien oder G-BA-Beschlüsse
 ## Quellen
 
 - [§ 2 Abs. 1a SGB V](https://www.gesetze-im-internet.de/sgb_5/__2.html)
-- [BVerfG 1 BvR 347/98 – Nikolaus-Beschluss](https://www.bverfg.de/e/rs19990109_1bvr034798.html)
+- [BVerfG, Beschl. v. 06.12.2005 – Az. 1 BvR 347/98](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2005/12/rs20051206_1bvr034798.html?nn=68060), BVerfGE 115, 25, Rn. 65–66 – grundrechtsorientierte Auslegung bei existenzieller Erkrankung.
 - [§ 116b SGB V – ASV](https://www.gesetze-im-internet.de/sgb_5/__116b.html)
-- [BSG B 1 KR 37/04 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- [§ 35c SGB V – zulassungsüberschreitende Anwendung](https://www.gesetze-im-internet.de/sgb_5/__35c.html). Vor der Verordnung den aktuellen G-BA-Beschluss zum konkreten Wirkstoff und Anwendungsgebiet abgleichen.
 - [ORPHANET Seltene Erkrankungen](https://www.orpha.net)
 - [dejure.org § 2 SGB V](https://dejure.org/gesetze/SGB_V/2.html)

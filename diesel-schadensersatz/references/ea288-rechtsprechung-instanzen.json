@@ -1,7 +1,7 @@
 {
   "titel": "EA288-Dieselrechtsprechung – anonymisierte Sammlung",
   "stand": "2026-09-30",
-  "hinweis": "Ausschließlich anonymisierte/öffentliche Rechtsprechung. Instanzentscheidungen ohne Partei-/Adressfeld (Website-Quelle); BGH/EuGH amtlich veröffentlicht.",
+  "hinweis": "Ausschließlich anonymisierte/öffentliche Rechtsprechung. Instanzentscheidungen ohne Partei-/Adressfeld (Website-Quelle). Die Volltextadresse führt zur Gerichtsentscheidung. Ein optionaler Podcast ist eine Besprechung der Kanzlei ohne Belegfunktion. BGH/EuGH amtlich veröffentlicht.",
   "anzahl": {
     "gesamt": 146,
     "leitentscheidungen_eugh": 7,
@@ -429,7 +429,7 @@
       "abschalteinrichtung": "Thermofenster, Fahrkurvenerkennung, umgebungsdruckabhängige Minderung der Abgasrückführung",
       "differenzschaden_eur": 3450.0,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/Y4NlN3XQ",
-      "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/1e9kIOc8",
+      "podcast_url": null,
       "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
     },
     {
@@ -2796,7 +2796,7 @@
       "typ": "instanzentscheidung",
       "spruchkoerper": "LG",
       "gericht": "Landgericht Berlin",
-      "az": "30 177/20",
+      "az": "3 O 177/20",
       "datum": "2021-03-12",
       "parteien": null,
       "vorlegendes_gericht": null,
@@ -2816,7 +2816,7 @@
       "typ": "instanzentscheidung",
       "spruchkoerper": "LG",
       "gericht": "Landgericht Offenburg",
-      "az": "20 182/20",
+      "az": "2 O 182/20",
       "datum": "2021-03-01",
       "parteien": null,
       "vorlegendes_gericht": null,
@@ -2836,7 +2836,7 @@
       "typ": "instanzentscheidung",
       "spruchkoerper": "LG",
       "gericht": "Landgericht Aachen",
-      "az": "7 0274/20",
+      "az": "7 O 274/20",
       "datum": "2021-02-19",
       "parteien": null,
       "vorlegendes_gericht": null,
@@ -2896,7 +2896,7 @@
       "typ": "instanzentscheidung",
       "spruchkoerper": "LG",
       "gericht": "Landgericht Oldenburg",
-      "az": "10 939/20",
+      "az": "1 O 939/20",
       "datum": "2020-10-06",
       "parteien": null,
       "vorlegendes_gericht": null,

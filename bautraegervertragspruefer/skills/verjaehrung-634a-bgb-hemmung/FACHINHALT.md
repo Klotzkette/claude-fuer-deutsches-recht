@@ -75,4 +75,4 @@ Liefere erstens einen taggenauen Fristenkalender je Anspruch, zweitens eine Bele
 - [Paragraf 204 BGB](https://www.gesetze-im-internet.de/bgb/__204.html)
 - [Paragraf 212 BGB](https://www.gesetze-im-internet.de/bgb/__212.html)
 - [Paragraf 634a BGB](https://www.gesetze-im-internet.de/bgb/__634a.html)
-- [BGH, Urteil vom 9. November 2023, VII ZR 241/22](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2023-11&Gericht=bgh&Seite=8&Sort=3&anz=317&nr=135795&pos=249)
+- [BGH, Urteil vom 9. November 2023, VII ZR 241/22](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2022/VII_ZR_241-22.pdf?__blob=publicationFile&v=1)

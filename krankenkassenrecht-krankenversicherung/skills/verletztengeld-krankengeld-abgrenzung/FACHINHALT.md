@@ -24,7 +24,7 @@ Bei Arbeitsunfällen zahlt die Berufsgenossenschaft Verletztengeld statt der GKV
 - **§ 47 SGB VII** – Ende des Verletztengelds
 - **§ 44 SGB V** – Krankengeld: GKV-Anspruch
 - **§ 49 Abs. 1 Nr. 3 SGB V** – Ruhen des Krankengelds bei Bezug von Verletztengeld
-- BSG B 2 U 5/20 R (Verletztengeld-Berechnung), BSG B 1 KR 8/04 R (Vorleistung GKV)
+- Anspruch dem Grunde nach und Berechnung des Verletztengelds anhand der konkreten Entgelt- und Einkommensnachweise trennen.
 
 ## Vergleich: Verletztengeld vs. Krankengeld
 
@@ -83,7 +83,7 @@ Bei Arbeitsunfällen zahlt die Berufsgenossenschaft Verletztengeld statt der GKV
 - [§ 49 SGB V – Ruhen Krankengeld](https://www.gesetze-im-internet.de/sgb_5/__49.html)
 - [§ 105 SGB X – Vorleistung](https://www.gesetze-im-internet.de/sgb_10/__105.html)
 - [DGUV Verletztengeld](https://www.dguv.de)
-- [BSG B 2 U 5/20 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- [§ 47 SGB VII – Höhe des Verletztengeldes](https://www.gesetze-im-internet.de/sgb_7/__47.html)
 - [dejure.org § 45 SGB VII](https://dejure.org/gesetze/SGB_VII/45.html)
 
 ## Hinweis: Übergangsbereich und praktische Koordination

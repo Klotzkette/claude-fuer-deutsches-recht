@@ -434,20 +434,20 @@
     ],
     "decisions": [
       {
-        "citation": "BGH, Urteil vom 12. März 2026 – III ZR 182/25, Leitsatz 1, Rn. 25–29.",
-        "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KORE705352026.html#randnummer-25",
+        "citation": "BGH, Urteil vom 12. März 2026 – III ZR 182/25, Leitsatz 1, Rn. 25–36.",
+        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE705352026&psml=bsjrsprod.psml&max=true&doc.part=L#rd_25",
         "application": "Beim Entwurf einer Klausel zum gemeindlichen Vorkaufsrecht muss erkennbar sein, ob allein das Bestehen des Vorkaufsrechts oder auch das Fehlen eines Ausübungsausschlusses die Rechtsfolge auslöst.",
         "limit": "Die Entscheidung betrifft eine mehrdeutige Klausel im Grundstückskauf. Auf andere Geschäfte lässt sich die Frage nach der eindeutigen Auslösebedingung übertragen, nicht das konkrete Vorkaufsrecht."
       },
       {
-        "citation": "BGH, Urteil vom 7. Februar 2013 – III ZR 121/12, BGHZ 196, 166, Leitsätze a bis c.",
-        "url": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=63475",
+        "citation": "BGH, Urteil vom 7. Februar 2013 – III ZR 121/12, BGHZ 196, 166, Rn. 18–21.",
+        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE302892013&psml=bsjrsprod.psml&max=true&doc.part=L#rd_18",
         "application": "Bei einem von § 17 Abs. 2a BeurkG erfassten Vertrag trägt ein bloßer Terminwunsch die Verkürzung der Regelfrist nicht. Das Datum und der Inhalt der Entwurfsübermittlung sowie der Schutzbedarf werden am Einzelfall geprüft.",
         "limit": "Entscheidung zum damaligen Verbraucherschutzrecht. Beim privaten Wohnungsverkauf sind Unternehmer- und Verbrauchereigenschaft vorab gesondert festzustellen."
       },
       {
-        "citation": "BGH, Beschluss vom 20. September 2011 – II ZB 17/10, Leitsatz.",
-        "url": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=58010",
+        "citation": "BGH, Beschluss vom 20. September 2011 – II ZB 17/10, Leitsatz a, Rn. 10–14.",
+        "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2010/II_ZB__17-10.pdf?__blob=publicationFile&v=1",
         "application": "Eine Gesellschafterliste, die eine aufschiebend bedingte Abtretung vor Bedingungseintritt lediglich ankündigt, trägt den Vollzug nicht.",
         "limit": "Zeitpunkt des Eintritts, erforderliche Zustimmung und Zahlungsnachweis ergeben sich im konkreten Fall aus Abrede und Belegen."
       }
@@ -473,18 +473,20 @@
     "reason": "Der ausgearbeitete Ablauf trennt die Sachprüfung vor Beurkundung vom späteren Vollzug und ordnet Belege, Freigabeentscheidungen und Amtsvermerk den sieben konkreten Geschäften zu.",
     "changes": [
       "Fälligkeitsvoraussetzungen aus der Grundakte und neue Einzelbelege im selben Kaufvertragsentwurf bearbeiten.",
-      "Bei Auslandsbeteiligung die Nachweiskette vor Beurkundung, nach dem Registereinwand und bei späterer Bevollmächtigung getrennt bewerten."
+      "Bei Auslandsbeteiligung die Nachweiskette vor Beurkundung, nach dem Registereinwand und bei späterer Bevollmächtigung getrennt bewerten.",
+      "Entscheidungsnachweise am 17.12.2026 auf Ziel, Aktenzeichen und Zuordnung im Text geprüft. Keine neue Gesamtprüfung des Rechtsgebiets."
     ],
-    "sha256": "9cde57ff547e112589795551cd1c8ac9f682c5a9421146267228c9ba9ab85125"
+    "sha256": "228458211df2b1c11807955c65510251bc9b637d7d84211230b59d61ab262964"
   },
   "mini_review": {
     "verdict": "revised",
     "reason": "Der kurze eigenständige Auftrag führt zum beauftragten Empfängerentwurf und trennt offene Beweisfragen im Amtsvermerk. Sein erster Entscheidungsanker erklärt die praktische Reichweite der Gestaltungspflicht.",
     "changes": [
       "Fachentscheidungen zu Lastenfreistellung, Ausschlagung, Barrierefreiheit, Register und Nachfolge ausdrücklich eingeordnet.",
-      "Rückfragen betreffen den entscheidungserheblichen Beleg und führen anschließend zum fortgesetzten Entwurf."
+      "Rückfragen betreffen den entscheidungserheblichen Beleg und führen anschließend zum fortgesetzten Entwurf.",
+      "Entscheidungsnachweise am 17.12.2026 auf Ziel, Aktenzeichen und Zuordnung im Text geprüft. Keine neue Gesamtprüfung des Rechtsgebiets."
     ],
-    "sha256": "9497f97f423ec0ffd1ecefbfe7464a55829d32391171710f12a99a47c3d4cd78"
+    "sha256": "3134111ea11f55f1af234c8904c54f5c1a6615a1df87fde10f9144acb8f0aff2"
   },
   "artifact_hashes": {
     "allgemeines-notariat/testakten/wohnung-stuttgart/gesamt-pdf/testakte-notariat-wohnung-stuttgart_gesamt.pdf": "bca0bc847ad07887d824206a9cef62152bba60af3b11d76b170944bb15dfec2c",

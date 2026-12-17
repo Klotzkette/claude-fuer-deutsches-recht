@@ -4,7 +4,7 @@ Recherche und Bearbeitung: 28.09.2026. Die Projektchronologie 2027 bis 2033, Tag
 
 ## 1 Dokumentation des Bauablaufs
 
-BGH, Urteil vom 28.07.2011 – VII ZR 65/10, BauR 2011, 1677, Rn. 13–18 und 22. [Amtliche Fundstelle](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=57449&Blank=1.pdf); [frei zugängliche Wiedergabe des Entscheidungstextes](https://rewis.io/urteile/urteil/lfx-28-07-2011-vii-zr-6510/).
+BGH, Urteil vom 28.07.2011 – VII ZR 65/10, BauR 2011, 1677, Rn. 13–18 und 22. [Amtliche Fundstelle](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2010/VII_ZR__65-10.pdf?__blob=publicationFile&v=1); [frei zugängliche Wiedergabe des Entscheidungstextes](https://rewis.io/urteile/urteil/lfx-28-07-2011-vii-zr-6510/).
 
 Der Entscheidung liegt ein Vertrag mit Bezugnahme auf das damalige HOAI-Leistungsbild zugrunde. Sie trägt den vertraglich geschuldeten Dokumentationserfolg und die Bedeutung zuverlässiger Einzelheiten des Baugeschehens. Sie begründet weder für jedes Bauvorhaben unabhängig vom Vertrag dieselbe Dokumentationsform noch eine allgemeine Pflicht zu einem Blatt pro Kalendertag. Die kalendertägliche Fassung hier ist die ausdrückliche Benutzeranforderung. Rn. 22 unterscheidet das Führen von einer grundsätzlich nicht ohne Weiteres geschuldeten Aushändigung. Die amtliche Suchfundstelle wurde live verifiziert; ihr direkter Abruf lieferte eine Sperr-/Portalseite. Für die Randnummern wurde deshalb die frei zugängliche Wiedergabe des gerichtlichen Textes abgeglichen, nicht eine Zusammenfassung als Volltext ausgegeben.
 

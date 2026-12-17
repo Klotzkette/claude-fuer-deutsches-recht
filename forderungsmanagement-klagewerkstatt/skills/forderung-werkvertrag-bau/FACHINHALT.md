@@ -88,7 +88,7 @@ Klagegrund-Schlüssel:
 
 ## VOB/B-Besonderheiten
 
-VOB/B nur als AGB wirksam; gilt nur, wenn dem Vertragspartner zumutbar gemacht (BGH VII ZR 162/00). Bei Verbraucherbauvertrag in der Regel unwirksam.
+Zuerst die wirksame Einbeziehung der VOB/B klären (§§ 305, 310 BGB). Gegenüber Verbrauchern unterliegen die einzelnen Klauseln auch bei vollständiger Einbeziehung der Inhaltskontrolle. Die Rechtsfolgen je Klausel prüfen.
 
 Wesentliche VOB/B-Klauseln:
 - Paragraf 8 VOB/B Kuendigung Auftraggeber (jederzeit ohne Grund möglich)
@@ -108,7 +108,7 @@ Wesentliche VOB/B-Klauseln:
 
 - Klage vor Abnahme = unzulaessig wegen fehlender Faelligkeit.
 - Schlussrechnung nicht prüfbar → keine Faelligkeit.
-- VOB/B als AGB beim Verbraucher verwendet → unwirksam.
+- Bei Verwendung gegenüber Verbrauchern die Privilegierung nach § 310 Abs. 1 Satz 3 BGB nicht anwenden.
 - Vorgerichtliche Anwaltskosten ohne Verzugseintritt geltend gemacht.
 - Sicherungshypothek Paragraf 650e BGB nicht beantragt (verschenkt Sicherheit).
 
@@ -117,6 +117,6 @@ Wesentliche VOB/B-Klauseln:
 - BGB Paragraf 640 Abnahme [gesetze-im-internet.de/bgb/__640.html](https://www.gesetze-im-internet.de/bgb/__640.html)
 - BGB Paragraf 641 Faelligkeit [gesetze-im-internet.de/bgb/__641.html](https://www.gesetze-im-internet.de/bgb/__641.html)
 - BGB Paragraf 650a-u Bauvertrag [gesetze-im-internet.de/bgb/__650a.html](https://www.gesetze-im-internet.de/bgb/__650a.html)
-- BGH VII ZR 162/00 VOB/B AGB [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
+- [BGH, Urt. v. 24.07.2008 – Az. VII ZR 55/07](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2007/VII_ZR__55-07.pdf?__blob=publicationFile&v=1), Leitsatz zu §§ 307 ff. BGB – Inhaltskontrolle der VOB/B gegenüber Verbrauchern.
 - EuGH C-377/17 HOAI [curia.europa.eu](https://curia.europa.eu)
 - HOAI 2021 [gesetze-im-internet.de/hoai_2021/](https://www.gesetze-im-internet.de/hoai_2021/)

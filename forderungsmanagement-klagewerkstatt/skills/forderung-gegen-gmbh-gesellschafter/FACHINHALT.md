@@ -37,10 +37,9 @@ Wirtschaftlicher Hintergrund: Die GmbH darf bei drohendem Unterschreiten des Sta
 
 ### 3. Existenzvernichtender Eingriff (Haftung wegen Paragraf 826 BGB)
 
-BGH, Urteil vom 16.07.2007 - II ZR 3/04 (Trihotel) und BGH, Urteil vom 17.09.2001 - II ZR 178/99 (Bremer Vulkan):
-- Gesellschafter haftet deliktisch nach Paragraf 826 BGB, wenn er der GmbH planmäßig betriebsnotwendiges Vermögen entzieht und damit die Existenz der GmbH gefährdet.
-- Schadensersatz an die GmbH (nicht direkt an Gläubiger).
-- In der Insolvenz: Anspruch des Insolvenzverwalters; ohne Insolvenz Pfaendung des Anspruchs der GmbH.
+Die Entscheidungen Bremer Vulkan und TRIHOTEL zeitlich einordnen. Nach TRIHOTEL kommt eine Innenhaftung nach § 826 BGB bei einem missbräuchlichen, kompensationslosen Eingriff in das Gesellschaftsvermögen in Betracht, der die Insolvenz herbeiführt oder vertieft. Eingriff, Schaden, Kausalität und Schädigungsvorsatz gesondert belegen.
+
+Anspruchsinhaberin ist die GmbH. Nach Eröffnung des Insolvenzverfahrens die Verwaltungs- und Verfügungsbefugnis nach § 80 InsO prüfen. Ein Gesellschaftsgläubiger braucht für den Zugriff auf diesen Anspruch außerhalb der Insolvenz regelmäßig einen Titel gegen die GmbH und die wirksame Pfändung und Überweisung. Einen eigenen Anspruch gegen den Gesellschafter gesondert begründen.
 
 ### 4. Materielle Unterkapitalisierung
 
@@ -80,7 +79,7 @@ In der Insolvenz nachrangig. Vorher zurueckgezahltes Gesellschafterdarlehen kann
 | 2 | Vertragliche Haftung Gesellschafter (Buergschaft, Beitritt)? | Gläubiger |
 | 3 | Einlage vollstaendig erbracht? | GmbH/Insolvenzverwalter |
 | 4 | Verbotene Auszahlung Paragraf 30, 31 GmbHG erfolgt? | Insolvenzverwalter |
-| 5 | Existenzvernichtender Eingriff (Paragraf 826 BGB)? | Gläubiger/InsVerw |
+| 5 | Existenzvernichtender Eingriff (§ 826 BGB)? | Anspruch der GmbH, Geltendmachung und Beweislast gesondert prüfen |
 | 6 | Strohmann/Treuhand? | Gläubiger |
 | 7 | Insolvenz GmbH eroeffnet → Anspruchsverlagerung an Insolvenzverwalter | nachpruefen |
 
@@ -139,5 +138,5 @@ Es wird beantragt:
 - BGB Paragraf 826 [gesetze-im-internet.de/bgb/__826.html](https://www.gesetze-im-internet.de/bgb/__826.html)
 - InsO Paragraf 15a Insolvenzverschleppung [gesetze-im-internet.de/inso/__15a.html](https://www.gesetze-im-internet.de/inso/__15a.html)
 - InsO Paragrafen 129-147 Anfechtung [gesetze-im-internet.de/inso/__129.html](https://www.gesetze-im-internet.de/inso/__129.html)
-- BGH, Urteil vom 16.07.2007 - II ZR 3/04 (Trihotel) [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
-- BGH, Urteil vom 17.09.2001 - II ZR 178/99 (Bremer Vulkan) [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
+- [BGH, Urt. v. 16.07.2007 – Az. II ZR 3/04, TRIHOTEL](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2004/II_ZR___3-04.pdf?__blob=publicationFile&v=1), berichtigte Leitsätze a und b – Innenhaftung.
+- [BGH, Urt. v. 17.09.2001 – Az. II ZR 178/99, Bremer Vulkan](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/1999/II_ZR_178-99.pdf?__blob=publicationFile&v=1), Leitsatz a – historische Entwicklung.

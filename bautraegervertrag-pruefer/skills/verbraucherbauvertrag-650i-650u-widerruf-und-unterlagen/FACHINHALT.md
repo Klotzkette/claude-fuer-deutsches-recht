@@ -23,7 +23,7 @@ Dieser Skill verhindert falsche Widerrufs- und Verbraucherbauvertragsberatung. D
 
 ## Einzelgewerkvergabe
 
-Beauftragt ein Verbraucher beim Neubau jedes Gewerk einzeln, fällt der einzelne Auftrag über ein Gewerk außerhalb des § 650i Abs. 1 Fall 1 BGB. Für ihn den jeweiligen Bau- oder Werkvertrag prüfen. Bei einem Unternehmer, der die Errichtung des Gebäudes als eigenen Erfolg schuldet, kommen die Vorschriften des Verbraucherbauvertrags in Betracht. [BGH, Urteil vom 16.03.2023 – VII ZR 94/22, Leitsatz a](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2023&Gericht=bgh&file=dokument.pdf&linked=urt&nr=133274)
+Beauftragt ein Verbraucher beim Neubau jedes Gewerk einzeln, fällt der einzelne Auftrag über ein Gewerk außerhalb des § 650i Abs. 1 Fall 1 BGB. Für ihn den jeweiligen Bau- oder Werkvertrag prüfen. Bei einem Unternehmer, der die Errichtung des Gebäudes als eigenen Erfolg schuldet, kommen die Vorschriften des Verbraucherbauvertrags in Betracht. [BGH, Urteil vom 16.03.2023 – VII ZR 94/22, Leitsatz a](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2022/VII_ZR__94-22.pdf?__blob=publicationFile&v=1)
 
 ## Output
 

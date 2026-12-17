@@ -78,7 +78,7 @@ Arbeitsakte zum Plugin `patentrecherche`.
 | 09 | [`09-volltextanalyse-ep-3-218-922-b1-vellbruck.docx`](09-volltextanalyse-ep-3-218-922-b1-vellbruck.docx) | Volltext EP 3 218 922 B1 — Beschreibung, Zeichnungen, Ansprüche |
 | 10 | [`10-anspruchsanalyse-unabhaengige-13-21-vellbruck.docx`](10-anspruchsanalyse-unabhaengige-13-21-vellbruck.docx) | Unabhängige Ansprüche 1, 3, 21 — Merkmalsanalyse |
 | 11 | [`11-merkmalsvergleich-windsysteme-vs-vellbruck.docx`](11-merkmalsvergleich-windsysteme-vs-vellbruck.docx) | Merkmalsvergleich IceFree v3 ↔ EP 3 218 922 B1 |
-| 12 | [`12-aequivalenzdoktrin-pruefung.docx`](12-aequivalenzdoktrin-pruefung.docx) | Äquivalenz nach BGH X ZR 156/12, § 14 PatG |
+| 12 | [`12-aequivalenzdoktrin-pruefung.docx`](12-aequivalenzdoktrin-pruefung.docx) | Äquivalenz nach § 14 PatG, Anspruchsmerkmale und abgewandelte Ausführung |
 | 13 | [`13-stand-der-technik-vorveroeffentlichungen.docx`](13-stand-der-technik-vorveroeffentlichungen.docx) | Vorveröffentlichungen vor Anmeldetag 2018 |
 | 14 | [`14-neuheitsschaedlichkeit-pruefung.docx`](14-neuheitsschaedlichkeit-pruefung.docx) | Neuheitsprüfung § 3 PatG, Art. 54 EPÜ |
 | 15 | [`15-erfinderische-taetigkeit-aufgabenloesungsansatz.docx`](15-erfinderische-taetigkeit-aufgabenloesungsansatz.docx) | PSA nach EPO-Richtlinien, Art. 56 EPÜ |
@@ -168,7 +168,7 @@ AZ: **SE-2026-FTO-0717**
 
 - PatG §§ 1–14 (Patentierbarkeit, Schutzbereich), § 24 (Zwangslizenz), § 139 (Unterlassungsanspruch), § 140a (Vernichtungsanspruch)
 - EPÜ Art. 52–57 (Patentierbarkeit), Art. 69 (Schutzbereich), Protokoll zu Art. 69
-- BGH X ZR 156/12 (Äquivalenzrechtsprechung) — [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
+- [BGH, Urt. v. 12.03.2002 – Az. X ZR 168/00, Schneidmesser I](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/X_ZS/2000/X_ZR_168-00.pdf?__blob=publicationFile&v=1), S. 9–10 – Gleichwirkung, Auffindbarkeit und Orientierung am Sinngehalt des Anspruchs prüfen.
 - BPatG-Verfahren — [dpma.de](https://www.dpma.de)
 - Espacenet-Datenbankrecherche — [epo.org](https://www.epo.org)
 - DEPATISnet — [depatisnet.dpma.de](https://depatisnet.dpma.de)

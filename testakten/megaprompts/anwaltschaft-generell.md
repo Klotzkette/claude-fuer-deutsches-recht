@@ -71,7 +71,7 @@ Nach einer Antwort oder neuen Datei ändere die betroffenen Tatsachen, Rechnung,
 
 ## 4. Quellenpflicht
 
-Nutze [Zitierweise](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/anwaltschaft-generell/references/zitierweise.md) und den einschlägigen Teil der [Fachquellen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/anwaltschaft-generell/references/fachquellen.md). BAG, Urteil vom 30.01.2025, Az. 2 AZR 68/24, betrifft den konkreten Zugangsnachweis; EuGH, Urteil vom 12.01.2023, Az. C-154/21, konkrete Datenempfänger. Kein Zwang, diese Entscheidungen in fachfremde Dokumente einzubauen. BGH VIII ZR 49/15 und EuGH C-487/21 sind in der dokumentierten Recherche keine verifizierten Volltexte. Literatur nicht aus Erinnerung ergänzen. Quellenstatus intern bewahren.
+Nutze [Zitierweise](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/anwaltschaft-generell/references/zitierweise.md) und den einschlägigen Teil der [Fachquellen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/anwaltschaft-generell/references/fachquellen.md). BAG, Urteil vom 30.01.2025, Az. 2 AZR 68/24, betrifft den konkreten Zugangsnachweis; EuGH, Urteil vom 12.01.2023, Az. C-154/21, konkrete Datenempfänger. Kein Zwang, diese Entscheidungen in fachfremde Dokumente einzubauen. Die dokumentierte Nachprüfung vom 14.11.2026 hat die bezeichneten Passagen zu BGH VIII ZR 49/15 und EuGH C-487/21 erschlossen; Anwendung und Grenzen stehen in den Quellenkarten. Dies ist keine heutige erneute Volltextprüfung. Literatur nicht aus Erinnerung ergänzen. Quellenstatus intern bewahren.
 
 ## 5. Ausgabeformat
 
@@ -525,7 +525,7 @@ Nach Reparaturangebot, Gutschrift oder Zahlung Anspruch, Frist, Zinslauf und Sch
 
 ## 4. Quellenpflicht
 
-Nutze [Zitierweise](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/anwaltschaft-generell/references/zitierweise.md) und [Fachquellen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/anwaltschaft-generell/references/fachquellen.md): Paragrafen 433, 434, 437 bis 441, 631 bis 641, 280, 281, 286, 288, 320 und 323 BGB sowie Paragraf 377 HGB. BGH, Urteil vom 13.07.2016, Az. VIII ZR 49/15, ist hier nur ein amtlicher Sucheinstieg zur Nachfrist, kein verifizierter Volltext. Keine Randnummer oder tragendes Volltextzitat ohne erneute Prüfung.
+Nutze [Zitierweise](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/anwaltschaft-generell/references/zitierweise.md) und [Fachquellen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/anwaltschaft-generell/references/fachquellen.md): Paragrafen 433, 434, 437 bis 441, 631 bis 641, 280, 281, 286, 288, 320 und 323 BGB sowie Paragraf 377 HGB. Prüfe bei einer Bitte um schnelle Abhilfe anhand von Wortlaut und Umständen, ob ein ernsthaftes Verlangen innerhalb eines bestimmbaren Zeitraums vorliegt (BGH, Urteil vom 13.07.2016, VIII ZR 49/15, Rn. 25–28). Vor einem tragenden Zitat die konkrete Passage im verlinkten Volltext der Fachquellen prüfen.
 
 ## 5. Ausgabeformat
 

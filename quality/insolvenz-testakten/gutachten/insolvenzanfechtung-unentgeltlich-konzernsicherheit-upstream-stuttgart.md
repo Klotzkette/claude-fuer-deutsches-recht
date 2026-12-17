@@ -32,4 +32,4 @@ Die Beweiskette beginnt bei der vollständigen Bank- und Grundbuchakte, der tats
 
 ## 6 Rechtsquellen
 
-Amtliche [Insolvenzordnung](https://www.gesetze-im-internet.de/inso/), §§ 17, 129, 133, 134, 139, 140, 143 und 146, und [§ 1193 BGB](https://www.gesetze-im-internet.de/bgb/__1193.html). BGH, Urteil vom 19. September 2024 – IX ZR 217/22, ECLI:DE:BGH:2024:190924UIXZR217.22.0, Rn. 16 bis 25, zu Drittleistung, Altfinanzierung und Teilanfechtung. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=139079&Blank=1.pdf).
+Amtliche [Insolvenzordnung](https://www.gesetze-im-internet.de/inso/), §§ 17, 129, 133, 134, 139, 140, 143 und 146, und [§ 1193 BGB](https://www.gesetze-im-internet.de/bgb/__1193.html). BGH, Urteil vom 19. September 2024 – IX ZR 217/22, ECLI:DE:BGH:2024:190924UIXZR217.22.0, Rn. 16 bis 25, zu Drittleistung, Altfinanzierung und Teilanfechtung. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2022/IX_ZR_217-22.pdf?__blob=publicationFile&v=1).

@@ -25,7 +25,7 @@ Ablehnungsbescheide der Krankenkasse stützen sich meist auf ein Gutachten des M
 - **§ 25 SGB X** – Akteneinsicht: Versicherter hat Recht auf Einsicht in MDK-Gutachten
 - **§ 2 Abs. 2 SGB V** – Qualitätsvorbehalt: Leistungen müssen dem Stand der Wissenschaft entsprechen
 - **SGG §§ 118–122** – Beweis durch Sachverständige im Sozialgerichtsverfahren
-- BSG B 1 KR 29/13 R (MD-Gutachten und Beweislast), BSG B 1 KR 22/17 R (Akteneinsicht MD)
+- Begründung des Kassenbescheids mit dem Gutachten abgleichen. Art und Umfang der Akteneinsicht gesondert prüfen.
 
 ## MD-Gutachten-Qualitätsprüfung
 
@@ -97,6 +97,6 @@ Ablehnungsbescheide der Krankenkasse stützen sich meist auf ein Gutachten des M
 - [§ 275 SGB V – MD-Begutachtung](https://www.gesetze-im-internet.de/sgb_5/__275.html)
 - [§ 25 SGB X – Akteneinsicht](https://www.gesetze-im-internet.de/sgb_10/__25.html)
 - [§ 118 SGG – Sachverständige](https://www.gesetze-im-internet.de/sgg/__118.html)
-- [BSG B 1 KR 29/13 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- Gutachtenfassung, zugrunde gelegte Arztberichte und ergänzende Stellungnahmen des Medizinischen Dienstes abgleichen.
 - [AWMF Leitliniendatenbank](https://www.awmf.org/leitlinien.html)
 - [dejure.org § 275 SGB V](https://dejure.org/gesetze/SGB_V/275.html)

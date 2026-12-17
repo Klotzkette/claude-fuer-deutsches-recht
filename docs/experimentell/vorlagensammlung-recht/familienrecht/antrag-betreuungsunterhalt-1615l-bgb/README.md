@@ -23,8 +23,8 @@ Amtliche Quellen: [§ 1615l BGB](https://www.gesetze-im-internet.de/bgb/__1615l.
 
 Verifizierte Rechtsprechungsanker:
 
-- Bundesgerichtshof, Beschluss vom 15.05.2019 — XII ZB 357/18: Der Bedarf nach § 1615l BGB knüpft an die Lebensstellung des betreuenden Elternteils an; bei zuvor Erwerbstätigen ist der betreuungsbedingt entfallene Verdienst maßgeblich, nicht eine schematische Halbteilung der Elterneinkommen. Quelle: [BGH XII ZB 357/18](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2019-5&Gericht=bgh&Seite=3&Sort=2051&anz=208&nr=55804&pos=102).
-- Bundesgerichtshof, Urteil vom 16.07.2008 — XII ZR 109/05: Eine Verlängerung des Betreuungsunterhalts nach § 1615l Abs. 2 BGB verlangt eine individuelle Prüfung kindbezogener Gründe; zusätzlich können elternbezogene Gründe eingreifen, insbesondere ein durch das frühere Zusammenleben mit dem gemeinsamen Kind begründeter Vertrauenstatbestand. Quelle: [BGH XII ZR 109/05](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2008-7-16&Gericht=bgh&Sort=14&anz=13&pos=0).
+- Bundesgerichtshof, Beschluss vom 15.05.2019 — XII ZB 357/18: Der Bedarf nach § 1615l BGB knüpft an die Lebensstellung des betreuenden Elternteils an; bei zuvor Erwerbstätigen ist der betreuungsbedingt entfallene Verdienst maßgeblich, nicht eine schematische Halbteilung der Elterneinkommen. Quelle: [BGH XII ZB 357/18](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2018/XII_ZB_357-18.pdf?__blob=publicationFile&v=1).
+- Bundesgerichtshof, Urteil vom 16.07.2008 — XII ZR 109/05: Eine Verlängerung des Betreuungsunterhalts nach § 1615l Abs. 2 BGB verlangt eine individuelle Prüfung kindbezogener Gründe; zusätzlich können elternbezogene Gründe eingreifen, insbesondere ein durch das frühere Zusammenleben mit dem gemeinsamen Kind begründeter Vertrauenstatbestand. Quelle: [BGH XII ZR 109/05](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2005/XII_ZR_109-05.pdf?__blob=publicationFile&v=1).
 
 ## Hinweise zur Verwendung
 

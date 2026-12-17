@@ -85,14 +85,14 @@
       "verification_status": "gezielte_amtliche_primärquellenprüfung"
     },
     {
-      "url": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2022-9&Gericht=bgh&file=dokument.pdf&linked=urt&nr=132222",
-      "checked_on": "2026-11-15",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2021/V_ZR_213-21.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-17",
       "supports": "BGH, Urteil vom 11.11.2022, V ZR 213/21, Rn. 18–35: Auf Mängelbeseitigung gerichtete Erwerberrechte fallen nicht schon unter Paragraf 9a Absatz 2 WEG; gemeinschaftliche Durchsetzung durch Mehrheitsbeschluss bleibt möglich. Anspruchsart und Beschlussumfang prüfen.",
       "verification_status": "gezielte_amtliche_primärquellenprüfung"
     },
     {
-      "url": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2023-11&Gericht=bgh&Seite=8&Sort=3&anz=317&nr=135795&pos=249",
-      "checked_on": "2026-11-15",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2022/VII_ZR_241-22.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-17",
       "supports": "BGH, Urteil vom 09.11.2023, VII ZR 241/22, Rn. 32–41: Im dortigen Klauselkontext die für Anspruchsbegründung unterstellte Abnahme nicht ohne Weiteres zum nachteiligen Verjährungsbeginn umdeuten. Tatsächliche spätere Abnahme bleibt gesondert zu prüfen; keine universelle dreißigjährige Mängelhaftung.",
       "verification_status": "gezielte_amtliche_primärquellenprüfung"
     },
@@ -134,9 +134,10 @@
     "changes": [
       "Streitige Einheit und Vertragsfassung zuerst zuordnen.",
       "Bei fehlendem Leistungsversprechen die entscheidende Klausel erfragen und nach Eingang weiterprüfen.",
-      "Zahlungs- und Mängelbefunde nach Vertragsmodell und Sicherungsweg prüfen."
+      "Zahlungs- und Mängelbefunde nach Vertragsmodell und Sicherungsweg prüfen.",
+      "Entscheidungsnachweise am 17.12.2026 auf Ziel, Aktenzeichen und Zuordnung im Text geprüft. Keine neue Gesamtprüfung des Rechtsgebiets."
     ],
-    "sha256": "f0f4911612cc2fde1dc65cd68df55bf004f6cb996a554e345ea744907ce3ba44",
+    "sha256": "07af051817ecbd6d6747aceab93ab9420535b5754c5c8917e37cb24238b30dbe",
     "latest_editorial_scope": "Gezielte Nachprüfung der geänderten Aussagen und Eingangswege. Modellstichproben mit eigenständigen Anfragen sind im datierten Prüfprotokoll beschrieben."
   },
   "workshop_review": {
@@ -146,9 +147,10 @@
     "changes": [
       "Streitige Einheit und Vertragsfassung zuerst zuordnen.",
       "Bei fehlendem Leistungsversprechen die entscheidende Klausel erfragen und nach Eingang weiterprüfen.",
-      "Zahlungs- und Mängelbefunde nach Vertragsmodell und Sicherungsweg prüfen."
+      "Zahlungs- und Mängelbefunde nach Vertragsmodell und Sicherungsweg prüfen.",
+      "Entscheidungsnachweise am 17.12.2026 auf Ziel, Aktenzeichen und Zuordnung im Text geprüft. Keine neue Gesamtprüfung des Rechtsgebiets."
     ],
-    "sha256": "e20094c6ae194a47f5506dc1ee6161a7effd6d27f76c9ab61c010b6f4bca4034",
+    "sha256": "629dbd70eb82028b1a8413828b35b616173c0550fdc310aa5d90dcbce223acf5",
     "latest_editorial_scope": "Gezielte Nachprüfung der geänderten Aussagen und Eingangswege. Modellstichproben mit eigenständigen Anfragen sind im datierten Prüfprotokoll beschrieben."
   },
   "selection": {
@@ -801,7 +803,7 @@
       },
       {
         "citation": "BGH, Urteil vom 11.11.2022, V ZR 213/21, Rn. 18–35",
-        "url": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2022-9&Gericht=bgh&file=dokument.pdf&linked=urt&nr=132222",
+        "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2021/V_ZR_213-21.pdf?__blob=publicationFile&v=1",
         "application": "BGH, Urteil vom 11.11.2022, V ZR 213/21, Rn. 18–35: Auf Mängelbeseitigung gerichtete Erwerberrechte fallen nicht schon unter Paragraf 9a Absatz 2 WEG; gemeinschaftliche Durchsetzung durch Mehrheitsbeschluss bleibt möglich. Anspruchsart und Beschlussumfang prüfen.",
         "limit": "Konkrete Anspruchsart und Beschlussreichweite prüfen; insbesondere kaufrechtliche Nachbesserung und die erläuterte werkvertragliche Linie auseinanderhalten.",
         "checked_on": "2026-11-15",
@@ -809,7 +811,7 @@
       },
       {
         "citation": "BGH, Urteil vom 09.11.2023, VII ZR 241/22, Rn. 32–41",
-        "url": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2023-11&Gericht=bgh&Seite=8&Sort=3&anz=317&nr=135795&pos=249",
+        "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2022/VII_ZR_241-22.pdf?__blob=publicationFile&v=1",
         "application": "BGH, Urteil vom 09.11.2023, VII ZR 241/22, Rn. 32–41: Im dortigen Klauselkontext die für Anspruchsbegründung unterstellte Abnahme nicht ohne Weiteres zum nachteiligen Verjährungsbeginn umdeuten. Tatsächliche spätere Abnahme bleibt gesondert zu prüfen; keine universelle dreißigjährige Mängelhaftung.",
         "limit": "Unwirksame Erstverwalterklausel und konkrete Vertrags-/Prozesslage; spätere tatsächliche Abnahme eigenständig prüfen.",
         "checked_on": "2026-11-15",
