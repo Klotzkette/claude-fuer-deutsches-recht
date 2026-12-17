@@ -191,9 +191,26 @@ def create_docx(converter, source, target):
             archive.writestr(info, original.read(name))
 
 
+SOURCE_LINK = re.compile(r"\[([^]\n]+)\]\((https?://[^)\s]+)\)")
+
+
+def check_pdf_links(target, source):
+    """Prüft die anklickbaren Ziele auch im eingecheckten Vergleichsgutachten."""
+    from pypdf import PdfReader
+
+    expected = {url for _, url in SOURCE_LINK.findall(source.read_text(encoding="utf-8"))}
+    uris = set()
+    for page in PdfReader(target).pages:
+        for reference in page.get("/Annots", []):
+            action = reference.get_object().get("/A", {})
+            if action.get("/URI"):
+                uris.add(str(action["/URI"]))
+    if uris != expected:
+        raise ValueError(f"Quellenlinks im PDF weichen von der Vorlage ab: {source.name}")
+
+
 def create_pdf(renderer, release, source, target):
     from reportlab.lib.pagesizes import A4
-    from pypdf import PdfReader
     from reportlab.platypus import Paragraph, SimpleDocTemplate
 
     release.register_fonts()
@@ -204,7 +221,6 @@ def create_pdf(renderer, release, source, target):
     for style in (renderer.s_h1, renderer.s_h2, renderer.s_h3):
         style.fontName, style.keepWithNext = release.FONT_BOLD, True
     original = source.read_text(encoding="utf-8")
-    link_pattern = re.compile(r"\[([^]\n]+)\]\((https?://[^)\s]+)\)")
     links = {}
 
     def link_token(match):
@@ -212,7 +228,7 @@ def create_pdf(renderer, release, source, target):
         links[token] = match.groups()
         return token
 
-    markdown = link_pattern.sub(link_token, original)
+    markdown = SOURCE_LINK.sub(link_token, original)
     flowables = renderer.md_to_flowables(markdown)
     for index, flowable in enumerate(flowables):
         if isinstance(flowable, Paragraph) and "QUELLENLINK" in flowable.text:
@@ -231,17 +247,10 @@ def create_pdf(renderer, release, source, target):
         canvas.drawRightString(A4[0] - 60, 29, str(doc.page))
 
     document.build(flowables, onFirstPage=footer, onLaterPages=footer)
-    uris = set()
-    for page in PdfReader(target).pages:
-        for reference in page.get("/Annots", []):
-            action = reference.get_object().get("/A", {})
-            if action.get("/URI"):
-                uris.add(str(action["/URI"]))
-    if uris != {url for _, url in links.values()}:
-        raise ValueError(f"Quellenlinks im PDF weichen von der Vorlage ab: {source.name}")
+    check_pdf_links(target, source)
     with TemporaryDirectory(prefix="gutachten-textkontrolle-") as temp:
         expected = Path(temp) / source.name
-        expected.write_text(link_pattern.sub(r"\1", original), encoding="utf-8")
+        expected.write_text(SOURCE_LINK.sub(r"\1", original), encoding="utf-8")
         release.inspect_pdf(expected, target)
 
 
@@ -305,6 +314,7 @@ def inspect_material(material):
                 if name == CLAIM_TEMPLATE and body.count("[") < 10:
                     raise ValueError(f"Ausfüllfelder fehlen: {target}")
             if target.suffix == ".pdf":
+                check_pdf_links(target, source)
                 errors = pdf_content_errors(target.read_bytes())
                 if errors:
                     raise ValueError(f"{target}: {errors}")

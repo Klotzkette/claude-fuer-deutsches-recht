@@ -8,6 +8,7 @@ from pathlib import Path
 from zipfile import ZIP_STORED, ZipFile, ZipInfo
 
 from readme_editions_500 import before_platform500
+from werkstatt_edition import before_citations
 from package_readme import render_readme
 from consolidation_editions import before_praxismaterial
 from insolvenzpraxis_paket import BESTAND, PLUGIN
@@ -43,7 +44,9 @@ def package(plugin, root=ROOT, *, portable=False):
                                      read_source=lambda path: before_praxismaterial(
                                          root, path.relative_to(root).as_posix(), path.read_bytes()))
             else:
-                data = source.read_bytes()
+                # Der veröffentlichte Tag muss trotz neuer Entscheidungslinks bytegleich bleiben.
+                data = before_citations(root, source.relative_to(root).as_posix(),
+                                        source.read_bytes(), plugin=plugin)
                 if source.name == "FACHINHALT.md":
                     # Die beiden ZIPs bilden den fest veröffentlichten Tag ab.
                     data = before_fachkorrektur(root, source, data, plugin=plugin)
