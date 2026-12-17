@@ -37,7 +37,7 @@ Der akkreditierte Energieeffizienz-Experte (EE-Experte) begleitet Ausfuehrung un
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen Bauueberwachung
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - GEG 2023 Energieeffizienzgebaeude EH 40: Nachweispflichten, KfW-Förderung BEG WG
 - DIN EN 13670 Ausfuehrung von Tragwerken aus Beton, Ueberwachungsklassen
 - DIN EN 81-20 Sicherheitsregeln für Herstellung und Einbau von Aufzuegen
@@ -77,9 +77,10 @@ Der akkreditierte Energieeffizienz-Experte (EE-Experte) begleitet Ausfuehrung un
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
-- [GEG 2023](https://www.gesetze-im-internet.de/geg/index.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
+- [Gebäudeenergiegesetz](https://www.gesetze-im-internet.de/geg/index.html)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN EN 13670 Beton](https://www.gesetze-im-internet.de/)
-- [VOB/B § 12 Abnahme](https://www.gesetze-im-internet.de/vob-b/__12.html)
-- [BGH VII ZR 308/09 KfW-Energienachweis](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+308/09)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit erfahrungsgemäß hohem Mängelrisiko ist die Bauaufsicht zu intensivieren. Der Fall betraf Grabungsarbeiten.
+- **Übertragung auf das Projekt.** Beim Effizienzhaus die Nachweise für den Fördergeber dem Auftrag zuordnen. Zeitpunkte für die Kontrolle später verdeckter Dämmanschlüsse gesondert begründen.
+
+Für DIN EN 13670 Beton und VOB/B § 12 Abnahme die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

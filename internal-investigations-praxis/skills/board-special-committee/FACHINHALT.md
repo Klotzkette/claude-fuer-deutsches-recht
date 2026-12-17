@@ -69,7 +69,7 @@ Dieser Skill stellt sicher, dass das Special Committee ordnungsgemäß eingerich
 | § 84 AktG | Abberufung Vorstand | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/aktg/__84.html) |
 | § 77 AktG | Geschäftsführung Vorstand | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/aktg/__77.html) |
 | § 93 AktG | Sorgfaltspflicht | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/aktg/__93.html) |
-| BGH, Urteil vom 20.09.2011 - II ZR 234/09 | Entlastung durch Rechtsrat nur bei vollständiger Information eines unabhängigen, fachlich qualifizierten Beraters und sorgfältiger Plausibilitätskontrolle; kein allgemeiner Untersuchungspflicht-Anker | [bundesgerichtshof.de](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Gericht=bgh&az=II+ZR+234%2F09&nr=57953) |
+| BGH, Urteil vom 20.09.2011 - II ZR 234/09 | Entlastung durch Rechtsrat nur bei vollständiger Information eines unabhängigen, fachlich qualifizierten Beraters und sorgfältiger Plausibilitätskontrolle; kein allgemeiner Untersuchungspflicht-Anker | [bundesgerichtshof.de](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2009/II_ZR_234-09.pdf?__blob=publicationFile&v=1) |
 
 ## Ausgabeformate
 

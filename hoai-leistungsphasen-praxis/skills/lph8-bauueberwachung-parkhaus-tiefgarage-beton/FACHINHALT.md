@@ -37,7 +37,7 @@ Tiefgaragen erfordern zudem CO-Abzugsanlage nach VDI 2053 und Brandschutzabschni
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - DIN 1045-2 Beton: Expositionsklassen XD1 bis XD3 Chlorid-Korrosion
 - DIN 18532 Abdichtung von befahrbaren Verkehrsflaechen aus Beton: Parkdecks
 - DAfStb-Richtlinie Wasserundurchlaessige Bauwerke aus Beton WU: Anwendungsregeln
@@ -77,9 +77,9 @@ Tiefgaragen erfordern zudem CO-Abzugsanlage nach VDI 2053 und Brandschutzabschni
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN 1045-2 Beton Expositionsklassen](https://www.gesetze-im-internet.de/)
-- [DIN 18532 Abdichtung Verkehrsflaechen](https://www.gesetze-im-internet.de/)
-- [VDI 2053 Garagenlueftung](https://www.gesetze-im-internet.de/)
-- [BGH VII ZR 148/06 Tiefgarage Chloridschaden](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+148/06)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit erfahrungsgemäß hohem Mängelrisiko ist die Bauaufsicht zu intensivieren. Der Fall betraf Grabungsarbeiten.
+- **Übertragung auf das Projekt.** Bei der Tiefgarage Risse, Fugen und Gefälle vor der Beschichtung aufnehmen. Kläre, wer den Untergrund freigibt und welche Befunde eine engere Kontrolle auslösen.
+
+Für DIN 1045-2 Beton Expositionsklassen, DIN 18532 Abdichtung Verkehrsflächen und VDI 2053 Garagenlüftung die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

@@ -11,6 +11,7 @@ PIN = json.loads((Path(__file__).parent / "data/werkstatt-vorfassungen-20261127.
 PROOF = Path(PIN["path"])
 PROOF_SHA256 = PIN["sha256"]
 FAMILY_PIN = json.loads((Path(__file__).parent / "data/familienrecht-kurs-vorfassungen.json").read_bytes())
+FOLLOWUP_PIN = json.loads((Path(__file__).parent / "data/nachpruefung-entscheidungen.json").read_bytes())
 CITATION_PIN = json.loads((Path(__file__).parent / "data/entscheidungsnachweise-20261217.json").read_bytes())
 FAMILY_PLUGIN = "fachanwalt-familienrecht"
 FAMILY_MEGAPROMPT = f"testakten/megaprompts/{FAMILY_PLUGIN}.md"
@@ -96,12 +97,25 @@ def family_source(name):
     return name.startswith(FAMILY_PLUGIN + "/") or name == FAMILY_MEGAPROMPT
 
 
+def followup_rows(root):
+    return proof(root, FOLLOWUP_PIN).get("files", {})
+
+
+def before_followup(root, name, content, *, plugin=None):
+    """Nur die konkrete Ausgabe zurückführen. Ältere Prüfketten liefern bereits Zwischenstände."""
+    row = followup_rows(root).get(name)
+    if row is not None and digest(content) == row["after_sha256"]:
+        return restore_reviewed(name, content, row, plugin)
+    return content
+
+
 def citation_rows(root):
     return proof(root, CITATION_PIN).get("files", {})
 
 
 def before_citations(root, name, content, *, plugin=None):
     """Den exakten Stand vor dem Austausch der Entscheidungsnachweise prüfen."""
+    content = before_followup(root, name, content, plugin=plugin)
     row = citation_rows(root).get(name)
     return content if row is None else restore_reviewed(name, content, row, plugin)
 
@@ -164,12 +178,15 @@ def validate_family(root):
     for name, row in family.items():
         if not family_source(name) or row["plugin"] != FAMILY_PLUGIN:
             raise ValueError(f"{name}: kein zulässiger Nachweis für den Familienrechtskurs")
-        current = before_platform500(root, name, (root / name).read_bytes())
+        reviewed = before_citations(root, name, (root / name).read_bytes(), plugin=FAMILY_PLUGIN)
+        current = before_platform500(root, name, reviewed)
         restore_reviewed(name, current, row, FAMILY_PLUGIN)
     return len(family)
 
 
 def validate_all(root):
+    for name, row in followup_rows(root).items():
+        restore_reviewed(name, (root / name).read_bytes(), row, row["plugin"])
     validate_family(root)
     for name, row in citation_rows(root).items():
         before_citations(root, name, (root / name).read_bytes(), plugin=row["plugin"])

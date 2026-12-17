@@ -29,7 +29,7 @@ Ergänzend BGH, Urteil vom 19. September 2005, II ZR 173/04, Managermodell. [Amt
 
 ### 3.2 Vollständiger Abfindungsverlust
 
-BGH, Urteil vom 29. April 2014, II ZR 216/13. [Amtlicher Entscheidungsnachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Gericht=bgh&nr=68169).
+BGH, Urteil vom 29. April 2014, II ZR 216/13. [Amtlicher Entscheidungsnachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2013/II_ZR_216-13.pdf?__blob=publicationFile&v=1).
 
 Ein satzungsmäßiger vollständiger Abfindungsausschluss bei grober Pflichtverletzung ist sittenwidrig und nicht generell als Vertragsstrafe zu rechtfertigen. Im Entwurf Pflichtverletzung, Ausschlussgrund, Bewertung und Schadensersatz gesondert behandeln. Die Entscheidung benennt keinen universell zulässigen Abschlag. Amtlich indexierter Leitsatz geprüft; Detailübertragung nur mit Volltext.
 
@@ -41,7 +41,7 @@ Objektiv unabweisbare Erforderlichkeit und Zumutbarkeit begrenzen eine treuepfli
 
 ### 3.4 Geschäftsführer und Wettbewerb
 
-BGH, Urteil vom 23. April 2024, II ZR 99/22. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Gericht=bgh&nr=138046).
+BGH, Urteil vom 23. April 2024, II ZR 99/22. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2022/II_ZR__99-22.pdf?__blob=publicationFile&v=1).
 
 Nachvertragliches Wettbewerbsverbot und Verfall einer zugesagten Karenzentschädigung betreffen ein Geschäftsführer-Modell. Sachliche, örtliche und zeitliche Grenzen sowie die konkrete Vertragsart bleiben entscheidend. Keine pauschale Übertragung auf Arbeitnehmer und keine umfassende AGB-Freigabe. Amtlicher Entscheidungsnachweis und einschlägige Gründe des Volltexts prüfen, bevor eine entsprechende Klausel empfohlen wird.
 
@@ -53,7 +53,7 @@ Eine bereits bei Beschlussfassung feststehende Zahlungssperre aus der Kapitalerh
 
 ### 3.6 Schiedsfähigkeit von Beschlussmängeln
 
-BGH, Urteil vom 6. April 2009, II ZR 255/08, Schiedsfähigkeit II. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2009-4-6&Gericht=bgh&nr=47949).
+BGH, Urteil vom 6. April 2009, II ZR 255/08, Schiedsfähigkeit II. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2008/II_ZR_255-08.pdf?__blob=publicationFile&v=1).
 
 Beschlussmängel können bei gleichwertigem Rechtsschutz schiedsfähig sein. Einbindung der Gesellschaft und sämtlicher Gesellschafter, Information, gleichwertige Mitwirkung an der Schiedsrichterbestellung und Konzentration paralleler Verfahren sind Gestaltungsaufgaben. Nicht jede Klausel „alle Streitigkeiten“ erfüllt diese Voraussetzungen. Amtlich indexierter Leitsatz geprüft; keine ungelesene Schiedsordnung als vollständig wirksam bescheinigen.
 

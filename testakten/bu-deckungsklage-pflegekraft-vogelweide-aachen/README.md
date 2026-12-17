@@ -138,12 +138,12 @@ Alle Nachweise über die erlaubten Quellen:
 
 - **BGH IV ZR 99/95** — Dauerhaftigkeit BU (3-Jahres-Prognose) — [dejure.org](https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&Datum=26.02.1997&Aktenzeichen=IV+ZR+99%2F95)
 - **BGH IV ZR 203/92** — Lebensstellung bei Verweisung — [dejure.org](https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&Datum=22.09.1993&Aktenzeichen=IV+ZR+203%2F92)
-- **BGH IV ZR 244/03** — Konkretisierungspflicht Versicherer — [openjur.de](https://openjur.de)
+- [BGH, Urteil vom 07.02.2007 – IV ZR 244/03](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2003/IV_ZR_244-03.pdf?__blob=publicationFile&v=1), Rn. 13–16 – bei einem Angebot befristeter Leistungen prüfen, welche Rechte die Versicherte aufgeben würde und ob der Versicherer sie darüber aufgeklärt hat.
 - [§ 172 Abs. 2 VVG](https://www.gesetze-im-internet.de/vvg_2008/__172.html) – den zuletzt in gesunden Tagen konkret ausgeübten Beruf anhand der Tätigkeiten und Zeitanteile rekonstruieren.
 - [§ 169 VVG](https://www.gesetze-im-internet.de/vvg_2008/__169.html) – beim Altvertrag erst Übergangsrecht und Vertragsbedingungen klären, Rückkaufswert und Stornoabzug getrennt prüfen.
 - [§ 28 VVG](https://www.gesetze-im-internet.de/vvg_2008/__28.html) – Obliegenheitsverletzung, Verschulden, Kausalität und erforderliche Belehrung anhand der Vertragsfassung prüfen.
 - [§ 43 GmbHG](https://www.gesetze-im-internet.de/gmbhg/__43.html) – eine Geschäftsführerverantwortung erfordert einen gesonderten Sachverhalt. Für die Berufsunfähigkeit sind die zuletzt tatsächlich ausgeübten Tätigkeiten maßgeblich.
-- **OLG Köln 20 U 125/19** — Altenpflegerin, körperl. Berufsbild — [openjur.de](https://openjur.de)
+- [BGH, Urteil vom 14.12.2016 – IV ZR 527/15](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KORE312542017/KORE312542017.html), Rn. 23 – für das Berufsbild der Pflegekraft den letzten Arbeitsalltag in gesunden Tagen ermitteln. Später krankheitsbedingt reduzierte Aufgaben gesondert erfassen.
 
 ---
 

@@ -4,6 +4,8 @@
 **Hauptskill** · [Handels- und Gesellschaftsmandat zum vollziehbaren Ergebnis führen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-handels-gesellschaftsrecht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/fachanwalt-handels-gesellschaftsrecht.md#skills-in-diesem-plugin) · [Testakten](#zugeordnete-testakten)
 <!-- END skill-einstieg -->
 
+**[Neuralis · Grundakte zum DRV-Bescheid](../docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md)** · Legen Sie Satzung, Beiratsordnung und Geschäftsführeranstellungsvertrag nebeneinander. Entwickeln Sie aus dem Mandatsauftrag einen Beschluss und eine Fassung für die notarielle Besprechung.
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

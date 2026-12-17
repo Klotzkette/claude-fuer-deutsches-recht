@@ -37,7 +37,7 @@ KfW-Foerderbedingungen erfordern Nachweis der energetischen Qualitaet durch akkr
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 Anlage 10 zu § 34 LPH 8 Grundleistungen Bauueberwachung
-- § 650p BGB Architekten- und Ingenieurvertrag, § 650q BGB Kuendigung
+- § 650p BGB Architekten- und Ingenieurvertrag, § 650q BGB (anwendbare Vorschriften)
 - DIN EN 1996-1-1 Eurocode 6: Bemessung und Konstruktion von Mauerwerksbauten
 - DIN EN 13670 Ausfuehrung von Tragwerken aus Beton, Ueberwachungsklassen UK1 bis UK3
 - DIN 18533 Abdichtung von erdberuehrten Bauteilen bei Gebaeuden nach Wassereinwirkungsklassen
@@ -77,9 +77,10 @@ KfW-Foerderbedingungen erfordern Nachweis der energetischen Qualitaet durch akkr
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [GEG 2023](https://www.gesetze-im-internet.de/geg/index.html)
-- [DIN EN 13670 Beton Ausfuehrung](https://www.gesetze-im-internet.de/)
-- [DIN 18533 Abdichtung erdberuehrte Bauteile](https://www.gesetze-im-internet.de/)
-- [BGH VII ZR 346/01 Bauueberwachungshaftung](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+346/01)
+- [Gebäudeenergiegesetz](https://www.gesetze-im-internet.de/geg/index.html)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit erfahrungsgemäß hohem Mängelrisiko ist die Bauaufsicht zu intensivieren. Der Fall betraf Grabungsarbeiten.
+- **Übertragung auf das Projekt.** Im Massivbau die mit der Tragwerksplanung vereinbarten Kontrollpunkte für Bewehrung und Einbauteile vor der Betonage prüfen. Abweichungen und ihre Freigabe belegen.
+
+Für DIN EN 13670 Beton Ausführung und DIN 18533 Abdichtung erdberührte Bauteile die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

@@ -10,7 +10,7 @@ Pflichtteilsstrafklausel nach Wortlaut und tatsächlichem Auslöser auslegen; Au
 
 Vertragsmäßige und einseitige Verfügungen nach BGB Paragrafen 2278 und 2299 unterscheiden. Aufhebungsvertrag, Rücktritt, Änderungsvorbehalt und Anfechtung haben eigene Form- und Fristregeln. Vorversterben eines Bedachten führt nicht automatisch zum Wegfall jeder Bindung.
 
-BGH, Beschluss vom 26.03.2025, Az. IV ZB 15/24, [amtlicher Nachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=141500), Leitsatz: Paragraf 2270 ist auch nicht entsprechend auf Verfügungen im Erbvertrag anzuwenden. Ersatzberufung daher aus Vertrag, Familienbild und belegten Umständen bestimmen; keine automatische Gleichsetzung mit Wechselbezüglichkeit.
+BGH, Beschluss vom 26.03.2025, Az. IV ZB 15/24, [amtlicher Nachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2024/IV_ZB__15-24.pdf?__blob=publicationFile&v=1), Leitsatz: Paragraf 2270 ist auch nicht entsprechend auf Verfügungen im Erbvertrag anzuwenden. Ersatzberufung daher aus Vertrag, Familienbild und belegten Umständen bestimmen; keine automatische Gleichsetzung mit Wechselbezüglichkeit.
 
 ## 1.3. Lebzeitige Schenkungen
 

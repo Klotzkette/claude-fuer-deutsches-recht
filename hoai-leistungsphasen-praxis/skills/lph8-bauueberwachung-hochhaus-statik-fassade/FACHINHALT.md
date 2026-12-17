@@ -77,9 +77,9 @@ Wesentliche Prüfelemente sind Betonguete C30/37 bis C45/55, Pressenprotokolle S
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN EN 13670 Beton UK3](https://www.gesetze-im-internet.de/)
-- [DIN EN 13830 Vorhangfassaden](https://www.gesetze-im-internet.de/)
-- [BGH VII ZR 7/94 Bauueberwachung Hochbau](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+7/94)
-- [DIN EN 1991-1-4 Windlasten](https://www.gesetze-im-internet.de/)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit erfahrungsgemäß hohem Mängelrisiko ist die Bauaufsicht zu intensivieren. Der Fall betraf Grabungsarbeiten.
+- **Übertragung auf das Projekt.** Für das Hochhaus sind die Zuständigkeiten für Standsicherheit und Fassadenbefestigung festzuhalten. Prüfe, wann Verankerungen verdeckt werden und wer zuvor ihre Ausführung kontrolliert.
+
+Für DIN EN 13670 zur Bauausführung, DIN EN 13830 Vorhangfassaden und DIN EN 1991-1-4 Windlasten die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

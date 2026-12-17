@@ -37,7 +37,7 @@ Strahlenschutz-Raeume (Roentgen, MRT) erfordern Blei-Abschirmung nach StrlSchV m
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - DIN 1946-4 Lueftungstechnische Anlagen in Gebaeuden: Raumlufttechnik in Krankenhaeusern
 - DIN EN ISO 14644-1 Reinraeume: Klassifizierung der Luftreinheit nach Partikelkonzentration
 - DIN 13260 Medizinische Gasversorgung: Planung, Ausfuehrung und Prüfung
@@ -77,9 +77,8 @@ Strahlenschutz-Raeume (Roentgen, MRT) erfordern Blei-Abschirmung nach StrlSchV m
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN 1946-4 Lueftung Krankenhaus](https://www.gesetze-im-internet.de/)
-- [DIN 13260 Medizinische Gase](https://www.gesetze-im-internet.de/)
 - [Strahlenschutzverordnung StrlSchV](https://www.gesetze-im-internet.de/strlschv_2018/index.html)
-- [DIN EN ISO 14644-1 Reinraeume](https://www.gesetze-im-internet.de/)
+
+Für DIN 1946-4 Lüftung Krankenhaus, DIN 13260 Medizinische Gase und DIN EN ISO 14644-1 Reinräume die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

@@ -56,7 +56,7 @@ Nutze nur den zur konkreten Streitfrage passenden Anker. Übernimm Rechtssatz, t
 
    **Quellenstatus:** Am 18.11.2026 amtlichen Leitsatz im Suchindex gelesen; direkter PDF-Abruf 403. Keine heutige vollständige Gründeprüfung.
 
-3. [BGH, Urteil vom 30.06.2015 – II ZR 142/14](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=72472&pos=0&anz=1&Blank=1.pdf). **Anwendung:** Bei Absage feststellen, welches Organ einberufen hat und ob erschienene Aktionäre nach dem angekündigten Beginn bereits im Versammlungsraum zusammengetreten sind. **Grenze:** Grundsätzliche Absagekompetenz endet in der beschriebenen Präsenzsituation; keine pauschale Übertragung auf den technischen Ablauf einer virtuellen Versammlung.
+3. [BGH, Urteil vom 30.06.2015 – II ZR 142/14](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2014/II_ZR_142-14.pdf?__blob=publicationFile&v=1). **Anwendung:** Bei Absage feststellen, welches Organ einberufen hat und ob erschienene Aktionäre nach dem angekündigten Beginn bereits im Versammlungsraum zusammengetreten sind. **Grenze:** Grundsätzliche Absagekompetenz endet in der beschriebenen Präsenzsituation; keine pauschale Übertragung auf den technischen Ablauf einer virtuellen Versammlung.
 
    **Quellenstatus:** Am 18.11.2026 amtlichen Leitsatz im Suchindex gelesen; direkter PDF-Abruf nicht verfügbar. Keine heutige vollständige Gründeprüfung.
 

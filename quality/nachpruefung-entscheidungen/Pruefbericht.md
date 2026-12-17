@@ -1,0 +1,38 @@
+# Entscheidungstexte und Praxistest Neuralis
+
+**Prüftag 17. Dezember 2026** · [Ausgangsbestand](https://github.com/Klotzkette/claude-fuer-deutsches-recht/commit/8320f4dd54d196bcc61478a5426ee1b57172090b) · [Hinweise von psysm in #770](https://github.com/Klotzkette/claude-fuer-deutsches-recht/issues/770) · [Abgrenzung der ersten Prüfung](../entscheidungsnachweise-2026-12-17/Pruefbericht.md)
+
+## 1   Welche Quelle trägt welche Aussage?
+
+Die [209 Nachprüfungen](linkziele.json) verbinden 361 gemeldete Fundorte mit 199 unterschiedlichen Ausgangsadressen. Das Feld `ausgang` bezeichnet den ursprünglichen Suchhinweis einschließlich der damaligen Zeilennummern. Die äußeren Felder nennen das tatsächliche Prüfobjekt. Eine Norm oder die Entscheidung in einer Nachbarzeile kann die Abweichung erklären. Beim Ausgangsziel lagen 112 Antworten mit HTTP 200, fünf mit 202, acht mit 403, 28 mit 429 und 46 mit 503 vor. Die gespeicherten Prüfsummen identifizieren die abgerufenen Antworten, auch bei Fehlerseiten. Ein Statuscode belegt keine Rechtsaussage.
+
+| Gegenstand | Am Volltext geprüft | Teilweise | Offen |
+| --- | ---: | ---: | ---: |
+| [209 zusätzliche Fundstellen](linkziele.json) | 186 | 4 | 19 |
+| [BGH, 106 Prüfpositionen zu 101 früheren PDF-Zielen](bgh.json) | 106 | 0 | 0 |
+| [Dieselverfahren, 131 veröffentlichte Abschriften](diesel.json) | 124 | 7 | 0 |
+| [Weitere Nachweise einschließlich VIII ZR 19/14](weitere.json) | 41 | 0 | 0 |
+| **487 Prüfpositionen** | **457** | **11** | **19** |
+
+Das sind 424 verschiedene Kombinationen aus Gericht, Entscheidungsdatum und Aktenzeichen unter den Volltextbefunden. Mehrere Rechtsfragen, Parallelverweise und verschiedene Quellen derselben Entscheidung bleiben im Register getrennt. Zur Prüfung gehörten Identität, relevante Passagen, Aussage und Anwendungsgrenzen. Die Auswertung durch KI ist auf den jeweiligen Belegzweck beschränkt. Keine anwaltliche Zweitbegutachtung, Feststellung der Rechtskraft oder Vollständigkeitszusage für jedes andere Zitat im gesamten Marketplace.
+
+**Leseschlüssel.** `volltext` bedeutet, dass einschlägige Passagen am zugänglichen Entscheidungstext geprüft wurden. Darunter sind amtliche Veröffentlichungen, Zweitveröffentlichungen und anonymisierte Parteiabschriften. `teilweise` kennzeichnet einen konkret benannten Vorbehalt. `offen` lässt den Originalnachweis unbelegt. Datum, Aktenzeichen und Randnummern solcher Einträge sind Suchangaben. Diese Einträge bei der Fallbearbeitung bis zur Einsicht auslassen. Ersatzentscheidungen dürfen nur für ihre eigene Aussage zitiert werden.
+
+- Nur teilweise geklärt sind Nr. 8 (Landesnorm statt Urteilslink), 159 (kurzer Zulassungsbeschluss), 165 und 188 (nur mittelbare oder frühere Nachweise). Beim Dieselkorpus bleiben sechs Entscheidungsdaten offen. Nr. 96 enthält eine Schwärzung. Sieben Dateien benötigten Texterkennung. Bei Nr. 20 bleibt eine Differenz zwischen Rechnung und Tenor sichtbar.
+- Ohne ausreichenden Volltext blieben Nr. 12, 29, 49, 121–125, 139, 155, 160, 166, 170, 174, 184, 199 und 201–203. Teilweise lieferten die Landesportale nur die Benutzeroberfläche, andere Ziele eine Pressemitteilung oder eine Zugriffssperre. Die ergänzende Suche in Open Legal Data ergab bei sechs dieser Fundstellen unter 481 tagesgleichen Einträgen keinen Treffer. Das beweist nicht, dass die Entscheidungen fehlen.
+- Bei fünf HOAI-Beispielen (121–125) fehlt bereits die belastbare Zuordnung des Aktenzeichens. Die Prüfungen der Bauüberwachung trennen deshalb den Maßstab aus VII ZR 362/99 von den vorgeschlagenen Kontrollen der einzelnen Baustelle. Bei der Brücke ist außerdem die Abgrenzung zwischen Bauoberleitung und örtlicher Bauüberwachung maßgeblich.
+- Der [EuGH, Urteil vom 26.11.2026 – C-167/26 RX, Rn. 66 und Tenor 2–3](https://publications.europa.eu/resource/cellar/e7e0b886-e99c-11f1-b745-01aa75ed71a1.0004.04/DOC_1) hat T-689/24 aufgehoben. Die verspätete Erstrechnung und die Berichtigung sind getrennte Fälle. Der Beschluss V B 11/25 eröffnet die Revision und entscheidet sie nicht.
+- Weitere Anwendungsgrenzen betreffen die Verantwortungsübernahme trotz fehlender einfacher Signatur (V ZR 261/23, Rn. 18), die Reichweite des Urteils TRIHOTEL, die Schonfrist im Wohnraummietrecht, die historische Fassung des § 2347 BGB und die Durchsetzung titulierter Forderungen. Bei der Verdachtskündigung zählen zumutbare Aufklärung und Gelegenheit zur Stellungnahme. Siehe [BAG, 21.11.2013 – 2 AZR 797/11](https://www.bundesarbeitsgericht.de/entscheidung/2-azr-797-11/) und [BAG, 25.10.2012 – 2 AZR 700/11](https://www.bundesarbeitsgericht.de/entscheidung/2-azr-700-11/).
+- Historische Prüfprotokolle, Musterarchive und bereits ausgelieferte Dateien dokumentieren ihren damaligen Stand. Die Nachprüfung gilt für die hier einzeln erfassten Belegfragen. Das [Register der Vorfassungen](vorfassungen.json.gz) speichert die nötigen Rückänderungen mit SHA-256, damit sich die früheren Texte ohne Git-Historie bytegenau prüfen lassen.
+
+## 2   Modelltests und Originalakte
+
+[Aufträge, vorab festgelegtes Raster, Originalantworten und Beurteilung](modelltests.json) · [Einstieg in die fiktive Akte](../../docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md)
+
+Zwei getrennte Codex-Kontexte mit demselben Modell erhielten je sieben Fälle ohne Lösung oder Gesprächsverlauf. A erhielt nur die Aufgaben, B zusätzlich vier Fachtexte des Ausgangsstands. Beide trafen die sieben abgefragten Kernaussagen. Bei der Frist ist die Einreichung bei der DRV der sichere Weg. Wer nur diese Stelle erwähnt, beschreibt die weiteren fristwahrenden Eingänge nach § 84 Abs. 2 SGG nicht vollständig. Die Rechenprobe zur Wohnungsrücklage liefert 75 Euro und eine Differenz von 20 Euro. Daraus allein folgt keine tatsächliche zusätzliche Belastung.
+
+C bearbeitete den Auftrag aus der ersten Mail allein mit dem Text der 21-seitigen Grundakte. Der Lauf trennte die Mandate und den Statusbescheid von einer Beitragsforderung. Die Tage vor der Registereintragung blieben offen. Für die Frist und die aufschiebende Wirkung sind neben Zustellbeleg und Verfügungssatz auch die gesetzlichen Grundlagen zu ergänzen. Amtliche Abrufe waren teilweise gesperrt. Zum Abgleich dienten auch die konsolidierten Texte bei Buzer zu [§ 64 SGG](https://www.buzer.de/64_SGG.htm), [§ 84 SGG](https://www.buzer.de/84_SGG.htm), [§ 7a SGB IV](https://www.buzer.de/7a_SGB_IV.htm), [§ 47 GmbHG](https://www.buzer.de/47_GmbHG.htm) und [§ 54 GmbHG](https://www.buzer.de/54_GmbHG.htm).
+
+Die getrennte Variante SV-2023-771402-VOGT ist kein Anschlussband. Insbesondere das Verhältnis der Daten im Februar und Mai 2026 und die Aussagen über die Beiratsbefugnisse sind anhand der Originale zu hinterfragen. Die Stücke blieben unverändert.
+
+Die drei Durchläufe sind unabhängige Kontexte desselben Modells. Die Auswertung ist auf die gespeicherten Eingaben begrenzt. Sie belegt weder einen Vorteil der Fachtexte noch die Leistung anderer Anbieter oder aller Plugins. Die Auswertung der Volltexte und die Modellantworten sind getrennte Arbeitsschritte.

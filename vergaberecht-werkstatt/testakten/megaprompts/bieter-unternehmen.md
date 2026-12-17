@@ -344,7 +344,7 @@ Kurzbild, Startbildschirm, Phasenkarte, Fristenampel, Dokumentenmatrix, Belegmat
 
 Die folgenden Anker sind fallbezogen anzuwenden; den jeweils dokumentierten Quellenstatus in der Entscheidungskarte beachten. Frühere Prüfung bedeutet keine neue Volltextverifikation.
 
-- BGH, Beschluss vom 31.01.2017, X ZB 10/16, Notaerztliche Dienstleistungen, amtliche Leitsaetze a bis c.: Die Preisantwort muss die Kalkulation belegbar erklaeren und vertrauliche Teile gesondert behandeln. Ein auffaelliger Abstand kann eine Pruefung ausloesen, ist aber kein fertiger Ausschlussnachweis. **Grenze:** Amtliche Leitsaetze ueber den Suchindex gelesen; direkter BGH-PDF-Abruf mit HTTP 403 gescheitert. Keine Volltext- oder Randnummernverifikation. Aktuelle Rechtsfolgen separat an § 60 VgV abgeglichen.
+- BGH, Beschluss vom 31.01.2017, X ZB 10/16, Notaerztliche Dienstleistungen, amtliche Leitsaetze a bis c.: Die Preisantwort muss die Kalkulation belegbar erklaeren und vertrauliche Teile gesondert behandeln. Ein auffaelliger Abstand kann eine Pruefung ausloesen, ist aber kein fertiger Ausschlussnachweis. **Grenze:** Bei Geheimhaltungsinteressen wägt die Vergabekammer den Schutz der Unterlagen gegen die Offenlegung ab. Aktuelle Rechtsfolgen separat an § 60 VgV abgeglichen.
 
 - EuGH, Urteil vom 29.03.2012 - C-599/10: Amtlicher Text, Rn.40-44 zur Angebotsklarstellung. **Grenze:** Frühere Richtlinie und nichtoffenes Dienstleistungsverfahren; heutige VOB/A eigenständig.
 

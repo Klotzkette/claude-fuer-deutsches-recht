@@ -90,9 +90,9 @@
       "supports": "Vorsteuerzeitpunkt und Aufteilung anhand Leistung, Rechnung und Verwendung prüfen."
     },
     {
-      "url": "https://eur-lex.europa.eu/legal-content/DE/CASE/?uri=CELEX%3A62026CC0167",
-      "checked_on": "2026-11-10",
-      "supports": "Überprüfungsbeschluss und Schlussanträge der Rechtssache C-167/26 RX. Am Prüftag keine Entscheidung in der Sache."
+      "url": "https://publications.europa.eu/resource/cellar/e7e0b886-e99c-11f1-b745-01aa75ed71a1.0004.04/DOC_1",
+      "checked_on": "2026-12-17",
+      "supports": "EuGH C-167/26 RX, Rn. 66, Tenor 2 und 3. Aufhebung von T-689/24 und zeitliche Zuordnung beim nachträglichen Rechnungseingang."
     },
     {
       "url": "https://www.bundesfinanzhof.de/de/anhaengige-verfahren/recherche-aktuelle-verfahren/detail/STAH260500007/",
@@ -593,11 +593,11 @@
         "checked_on": "2026-11-04"
       },
       {
-        "citation": "EuG, Urteil vom 11.02.2026 – T-689/24, Rn. 34–42 und 47, in Überprüfung durch den EuGH",
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A62024TJ0689",
+        "citation": "EuGH, Urteil vom 26.11.2026 – C-167/26 RX, ECLI:EU:C:2026:1027, Rn. 66, Tenor 2 und 3",
+        "url": "https://publications.europa.eu/resource/cellar/e7e0b886-e99c-11f1-b745-01aa75ed71a1.0004.04/DOC_1",
         "application": "Erfasse Leistung, Rechnungseingang und Erklärungsabgabe getrennt und prüfe bei zeitversetztem Rechnungserhalt die Zuordnung.",
-        "limit": "Stand 10.11.2026 läuft C-167/26 RX. Schlussanträge sind ein Entscheidungsvorschlag. Die Berichtigung einer ursprünglich nicht berichtigungsfähigen Rechnung ist eine andere Fallgruppe.",
-        "checked_on": "2026-11-10"
+        "limit": "Das Unionsrecht erlaubt den Ausschluss im Entstehungszeitraum. Nationales Recht prüfen. Kein dauerhafter Ausschluss oder Fall der Berichtigung.",
+        "checked_on": "2026-12-17"
       },
       {
         "citation": "BFH, Beschluss vom 26.02.2026 – V B 11/25, Rn. 2",

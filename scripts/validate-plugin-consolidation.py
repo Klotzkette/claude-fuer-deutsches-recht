@@ -14,7 +14,7 @@ from consolidation_editions import archived, previous, register as edition_regis
 from familienkurs_akten import kursreadme_slug, vor_kursverweis
 from readme_editions_500 import before_platform500, rows as platform_readmes
 from skill_limits import MAX_ACTIVE_SKILLS_PER_PLUGIN
-from werkstatt_edition import before_citations, citation_rows
+from werkstatt_edition import before_citations, citation_rows, followup_rows
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = "scripts/plugin-consolidations.json"
@@ -81,8 +81,9 @@ def same_stored_blob(path: Path, expected: str, root: Path, name: str, baseline:
     content = None
     aktenfassung = aktenregister(root).get("dateien", {}).get(name)
     readme_edition = Path(name).name == "README.md" and name in platform_readmes(root)
-    case_update = name.startswith("testakten/") and name.endswith("/README.md") and name in citation_rows(root)
-    if (readme_edition or name in citation_rows(root) or name in proof.get("edition", {}) or name in proof.get("preceding", {})
+    reviewed = name in citation_rows(root) or name in followup_rows(root)
+    case_update = name.startswith("testakten/") and name.endswith("/README.md") and reviewed
+    if (readme_edition or reviewed or name in proof.get("edition", {}) or name in proof.get("preceding", {})
             or aktenfassung or name in fallnachtrag(root).get("dateien", {})
             or name in aktenkorrektur(root).get("dateien", {})
             or (name.endswith(".eml") and name in eml_kalender(root))
@@ -220,7 +221,7 @@ def check(root: Path, registry: dict, inventory: dict) -> list[str]:
         path = inside(root, archived_name)
         try:
             actual = (content_blob(before_citations(root, archived_name, path.read_bytes()))
-                      if archived_name in citation_rows(root) else git_blob(path))
+                      if archived_name in citation_rows(root) or archived_name in followup_rows(root) else git_blob(path))
         except (ValueError, OSError):
             actual = None
         if actual != expected:

@@ -37,7 +37,7 @@ Jede Einheit wird separat abgenommen, da Kaeufermangelansprueche sich auf die je
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen Bauueberwachung
-- § 650p BGB Architektenvertrag Pflichten, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag Pflichten, § 650q BGB (anwendbare Vorschriften)
 - DIN 4109-1 Schallschutz im Hochbau: Anforderungen, Nachweise, Schallschutzklassen I bis IV
 - DIN EN 13501-2 Klassifizierung Feuerwiderstand: REI 90 Haustrennwand
 - DIN EN 1996-1-1 Eurocode 6: Bemessung Trennwaende Mauerwerk
@@ -77,9 +77,10 @@ Jede Einheit wird separat abgenommen, da Kaeufermangelansprueche sich auf die je
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN 4109 Schallschutz](https://www.gesetze-im-internet.de/)
-- [VOB/B § 12 Abnahme](https://www.gesetze-im-internet.de/vob-b/__12.html)
-- [GEG 2023](https://www.gesetze-im-internet.de/geg/index.html)
-- [BGH VII ZR 15/16 Schallschutz Reihenhaus](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+15/16)
+- [Gebäudeenergiegesetz](https://www.gesetze-im-internet.de/geg/index.html)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit erfahrungsgemäß hohem Mängelrisiko ist die Bauaufsicht zu intensivieren. Der Fall betraf Grabungsarbeiten.
+- **Übertragung auf das Projekt.** Bei Haustrennwänden prüfen, wo Schallbrücken entstehen können und wer die Trennfuge vor dem Verdecken kontrolliert. Das geschuldete Schutzniveau ergibt sich aus der Vertragsauslegung.
+
+Für DIN 4109 Schallschutz und VOB/B § 12 Abnahme die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

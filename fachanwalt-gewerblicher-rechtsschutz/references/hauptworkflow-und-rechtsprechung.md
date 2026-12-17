@@ -18,7 +18,7 @@ Prüfe vor Verwendung, ob Tatsachen, Verfahrensstand und maßgebliche Gesetzesfa
 
 BGH, Urteil vom 02.11.2000, Az. I ZR 246/98: amtliche Leitsätze im Suchauszug zur unmittelbaren Gemeinkostenzurechnung und eigenen Vertriebsleistung gelesen. Direkter Volltextabruf mit Zugriffssperre; keine Volltext- oder Randnummernverifikation behauptet.
 
-[Quelle öffnen](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2000-11&Gericht=bgh&Sort=1&anz=239&client=%5B%27%5B%5C%27%5B%5C%5C%5C%27%5B%22%5B%5C%5C%5C%27%2C+%5C%5C%5C%27%5B%22%5B%5C%5C%5C%27%5D%5C%27%2C+%5C%27%5B%5C%5C%5C%27%5B%22%5B%5C%5C%5C%27%2C+%5C%5C%5C%27%5B%22%5B%5C%5C%5C%27%5D%5C%27%5D%27%2C+%27%5B%5C%27%5B%5C%5C%5C%27%5B%22%5B%5C%5C%5C%27%2C+%5C%5C%5C%27%5B%22%5B%5C%5C%5C%27%5D%5C%27%2C+%5C%27%5B%5C%5C%5C%27%5B%22%5B%5C%5C%5C%27%2C+%5C%5C%5C%27%5B%22%5B%5C%5C%5C%27%5D%5C%27%5D%27%5D&nr=22971&pos=13). Dokumentierter Prüfstand: 2026-09-14. Hier wird der bereits dokumentierte Nachweis verwendet; eine neue Volltextprüfung sämtlicher Anker wird nicht behauptet.
+[Quelle öffnen](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/1998/I_ZR_246-98.pdf?__blob=publicationFile&v=1). Dokumentierter Prüfstand: 2026-09-14. Hier wird der bereits dokumentierte Nachweis verwendet; eine neue Volltextprüfung sämtlicher Anker wird nicht behauptet.
 
 ### 2.2. Belegter Entscheidungsanker
 

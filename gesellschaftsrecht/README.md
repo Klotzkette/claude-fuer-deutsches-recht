@@ -4,6 +4,8 @@
 **Hauptskill** · [Gesellschaftsrechtlichen Fall bis zum Beschluss oder Anspruch lösen (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=gesellschaftsrecht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](../skills-index/gesellschaftsrecht.md#skills-in-diesem-plugin) · [Testakte mit Grundakte und Nachlieferung](../docs/fallwerkstatt/protokoll/README.md)
 <!-- END skill-einstieg -->
 
+**[Neuralis · Grundakte zum DRV-Bescheid](../docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md)** · Vergleichen Sie die Stimmen beim Budget und der Berichtsweisung. Prüfen Sie die Änderung anhand des Registerstands und der Verhandlungsvorschläge.
+
 <!-- BEGIN direkt-loslegen (autogen) -->
 ## Was ist das hier?
 

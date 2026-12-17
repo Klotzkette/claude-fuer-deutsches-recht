@@ -2,6 +2,8 @@
 
 Dieser Erlanger Fall folgt Dr. Henrik Vogt vom Statusantrag 2023 über die Satzungsänderung im September 2025 bis zum gerichtlichen Vergleich. Für die Beratung vor einem zweiten Notartermin und die Arbeit an einer offenen Klage gibt es die [Gestaltungsakte Neuralis mit Vertragsentwürfen und Registerunterlagen](../neuralis-medtech-erlangen-gestaltungsakte/README.md). Dort stellen Vogt und die GmbH den Statusantrag im Dezember 2025 und arbeiten mit einer eigenen Verfahrenschronologie.
 
+**[Einstieg und separates Arbeitspaket](../../docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md)** · Dieses Verfahren trägt das Zeichen SV-2023-771402-VOGT. Die dort ebenfalls angebotene Besprechungsakte C 25/8146-NM hat einen anderen zeitlichen Ablauf. Halten Sie beide Verfahren getrennt.
+
 <!-- BEGIN gesamt-pdf-section (autogen) -->
 ## Akte komplett herunterladen
 

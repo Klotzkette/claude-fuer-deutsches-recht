@@ -16,10 +16,10 @@ Eine gesetzlich feste Vier- oder Sechswochenfrist besteht nicht. Angemessenen Er
 
 ## 1.3. Amtliche Rechtsprechungsanker
 
-BGH, Beschluss vom 19.06.2024, Az. IV ZB 13/23, [amtlicher Leitsatz](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=138228): Hohe Anforderungen an notarielle Verweigerung; nach erforderlichen Nachforschungen und zumutbarer Mitwirkung verbleibende Unklarheiten reichen nicht aus.
+BGH, Beschluss vom 19.06.2024, Az. IV ZB 13/23, [amtlicher Leitsatz](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2023/IV_ZB__13-23.pdf?__blob=publicationFile&v=1): Hohe Anforderungen an notarielle Verweigerung; nach erforderlichen Nachforschungen und zumutbarer Mitwirkung verbleibende Unklarheiten reichen nicht aus.
 
-BGH, Beschluss vom 07.03.2024, Az. I ZB 40/23, [amtlicher Leitsatz](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=137118): Ermittlungsumfang nach konkreter Lage und objektivem Gläubigerinteresse. Eigenständige Notarrecherche, aber keine anlasslose Suche in alle denkbaren Richtungen.
+BGH, Beschluss vom 07.03.2024, Az. I ZB 40/23, [amtlicher Leitsatz](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2023/I_ZB__40-23.pdf?__blob=publicationFile&v=1): Ermittlungsumfang nach konkreter Lage und objektivem Gläubigerinteresse. Eigenständige Notarrecherche, aber keine anlasslose Suche in alle denkbaren Richtungen.
 
-BGH, Beschluss vom 15.01.2025, Az. IV ZR 166/24, [amtlicher Nachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=140327): Entscheidung zum einstweiligen Vollstreckungsschutz, kein abschließendes Sachurteil zu allen Beschaffungs- oder Unmöglichkeitsfragen. Für die Erbenrolle primär den Normtext verwenden.
+BGH, Beschluss vom 15.01.2025, Az. IV ZR 166/24, [amtlicher Nachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2024/IV_ZR_166-24.pdf?__blob=publicationFile&v=1): Entscheidung zum einstweiligen Vollstreckungsschutz, kein abschließendes Sachurteil zu allen Beschaffungs- oder Unmöglichkeitsfragen. Für die Erbenrolle primär den Normtext verwenden.
 
 Recherche 05.09.2026: Leitsätze beziehungsweise Entscheidungsmetadaten amtlich auffindbar, direkter BGH-Abruf eingeschränkt. Vor falltragender Auswertung des Beschlusses IV ZR 166/24 Volltext prüfen.

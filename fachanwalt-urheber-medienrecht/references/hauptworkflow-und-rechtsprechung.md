@@ -18,7 +18,7 @@ Prüfe vor Verwendung, ob Tatsachen, Verfahrensstand und maßgebliche Gesetzesfa
 
 BGH, Urteil vom 18.06.2020, Az. I ZR 93/19: amtlich indexierter Leitsatz und Auszüge geprüft; Nachlizenzierungen enthalten regelmäßig Streitbeilegungsmehrwert. Direkter Volltextabruf war nicht erfolgreich; keine Volltext-Randnummern verwendet.
 
-[Quelle öffnen](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2020&Gericht=bgh&Seite=63&anz=3286&nr=108768&pos=1900). Dokumentierter Prüfstand: 2026-09-14. Hier wird der bereits dokumentierte Nachweis verwendet; eine neue Volltextprüfung sämtlicher Anker wird nicht behauptet.
+[Quelle öffnen](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2019/I_ZR__93-19.pdf?__blob=publicationFile&v=1). Dokumentierter Prüfstand: 2026-09-14. Hier wird der bereits dokumentierte Nachweis verwendet; eine neue Volltextprüfung sämtlicher Anker wird nicht behauptet.
 
 ### 2.2. Belegter Entscheidungsanker
 

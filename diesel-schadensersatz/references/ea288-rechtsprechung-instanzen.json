@@ -1,7 +1,7 @@
 {
   "titel": "EA288-Dieselrechtsprechung – anonymisierte Sammlung",
   "stand": "2026-09-30",
-  "hinweis": "Ausschließlich anonymisierte/öffentliche Rechtsprechung. Instanzentscheidungen ohne Partei-/Adressfeld (Website-Quelle). Die Volltextadresse führt zur Gerichtsentscheidung. Ein optionaler Podcast ist eine Besprechung der Kanzlei ohne Belegfunktion. BGH/EuGH amtlich veröffentlicht.",
+  "hinweis": "Ausschließlich anonymisierte/öffentliche Rechtsprechung. Instanzentscheidungen ohne Partei-/Adressfeld (Website-Quelle). Die Volltextadresse führt zur Gerichtsentscheidung. Ein optionaler Podcast ist eine Besprechung der Kanzlei ohne Belegfunktion. BGH/EuGH amtlich veröffentlicht. Motor und Einrichtungen sind Suchmerkmale. Das historische Feld differenzschaden_eur enthält auch Beträge der Rückabwicklung oder bei Klageabweisung 0. Hinweise zum Tenor und Abweichungen zur Liste im Feld quelle beachten.",
   "anzahl": {
     "gesamt": 146,
     "leitentscheidungen_eugh": 7,
@@ -330,7 +330,7 @@
       "differenzschaden_eur": 1810.02,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/kv5AVtT9",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/xWnz8h9q",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 3, 7–11. Berufung zu Nr. 22. Kein zweiter Schadensfall."
     },
     {
       "typ": "instanzentscheidung",
@@ -366,11 +366,11 @@
       "motor": "EA288",
       "ez": "04.05.2016",
       "norm": "Euro 6",
-      "abschalteinrichtung": "ReduzierungAbgasrückführungHöhenlage, Fahrkurvenerkennung",
+      "abschalteinrichtung": "Höhenabhängige Reduzierung der Abgasrückführung, Fahrkurvenerkennung",
       "differenzschaden_eur": 1287.5,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/488d1KQY",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/tsy8gRzm",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 4–6, 9. Die Höhensteuerung trägt die Quote von 5 %."
     },
     {
       "typ": "instanzentscheidung",
@@ -577,7 +577,7 @@
       "spruchkoerper": "OLG/KG",
       "gericht": "Oberlandesgericht Frankfurt am Main",
       "az": "8 U 131/21",
-      "datum": "2025-11-12",
+      "datum": "2025-11-10",
       "parteien": null,
       "vorlegendes_gericht": null,
       "alias_az": null,
@@ -590,7 +590,7 @@
       "differenzschaden_eur": 1293.83,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/VCPkymTQ",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/9BDUI2KU",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · Verkündung laut PDF-S. 13. Die Liste nennt 12.11.2025. Die Fahrkurvenerkennung bleibt offen (S. 10). Die Rechenbasis auf S. 8 weicht vom Kaufpreis ab."
     },
     {
       "typ": "instanzentscheidung",
@@ -686,11 +686,11 @@
       "motor": "EA288",
       "ez": "17.07.2018",
       "norm": "Euro 6",
-      "abschalteinrichtung": "Fahrkurvenerkennung",
+      "abschalteinrichtung": "Fahrkurvenerkennung, Umgebungsdruckkorrektur",
       "differenzschaden_eur": 1882.0,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/oC1Yvyfe",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/8fdgg9of",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 9–11, 19. Die Liste erfasst nur die Fahrkurve. Die Druckkorrektur bleibt nach dem Update bestehen."
     },
     {
       "typ": "instanzentscheidung",
@@ -706,11 +706,11 @@
       "motor": "EA288",
       "ez": "16.09.2015",
       "norm": "Euro 6",
-      "abschalteinrichtung": "Fahrkurvenerkennung",
+      "abschalteinrichtung": "Fahrkurvenerkennung, Umgebungsdruckkorrektur",
       "differenzschaden_eur": 1737.5,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/mB1is2Mc",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/jkJUDwew",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 8–11, 15, 18. Die Liste erfasst nur die Fahrkurve. Die Hälfte von 3.595 Euro ergibt 1.797,50 Euro. Der Tenor lautet auf 1.737,50 Euro."
     },
     {
       "typ": "instanzentscheidung",
@@ -750,7 +750,7 @@
       "differenzschaden_eur": 1837.5,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/NYu3X4B1",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/drnI3RRB",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 14, 17–18. In der Berufung teilweise abgeändert, siehe Nr. 1."
     },
     {
       "typ": "instanzentscheidung",
@@ -870,7 +870,7 @@
       "differenzschaden_eur": 8720.85,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/S16s66Wy",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/6eNkc3hG",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 4–7. Gegenüber dem Tenor sind auf S. 5 0,01 Euro mehr genannt."
     },
     {
       "typ": "instanzentscheidung",
@@ -1130,7 +1130,7 @@
       "differenzschaden_eur": 1398.0,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/OHN8YCEi",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/jX0r7YgL",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · Listendatum im PDF nicht zweifelsfrei bestätigt. Verkündungsnachweis vor Zitat beschaffen."
     },
     {
       "typ": "instanzentscheidung",
@@ -1146,11 +1146,11 @@
       "motor": "EA288",
       "ez": "30.09.2014",
       "norm": "Euro 6",
-      "abschalteinrichtung": "Fahrkurvenerkennung",
+      "abschalteinrichtung": "Fahrkurvenerkennung, innermotorische AGR-Korrekturen",
       "differenzschaden_eur": 3269.16,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/uQ2k3nKY",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/ZaPsYoYK",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 7–9, 12. Die Liste erfasst nur die Fahrkurve. Auch die innermotorischen AGR-Korrekturen prüfen."
     },
     {
       "typ": "instanzentscheidung",
@@ -1190,7 +1190,7 @@
       "differenzschaden_eur": 1150.0,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/1pUeQsHK",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/dOtUnuVo",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · Listendatum im PDF nicht zweifelsfrei bestätigt. Verkündungsnachweis vor Zitat beschaffen."
     },
     {
       "typ": "instanzentscheidung",
@@ -1290,7 +1290,7 @@
       "differenzschaden_eur": 2029.5,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/ozv1CMhB",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/PNGslipT",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · Listendatum im PDF nicht zweifelsfrei bestätigt. Verkündungsnachweis vor Zitat beschaffen."
     },
     {
       "typ": "instanzentscheidung",
@@ -1330,7 +1330,7 @@
       "differenzschaden_eur": 1063.91,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/uzLNDwEw",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/BqPNiZFm",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · Listendatum im PDF nicht zweifelsfrei bestätigt. Verkündungsnachweis vor Zitat beschaffen."
     },
     {
       "typ": "instanzentscheidung",
@@ -1406,11 +1406,11 @@
       "motor": "EA288",
       "ez": "20.10.2017",
       "norm": "Euro 6",
-      "abschalteinrichtung": "Thermofenster",
+      "abschalteinrichtung": "Thermofenster laut Liste, AGR nach SCR-Betriebstemperatur",
       "differenzschaden_eur": 1649.5,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/frO1Hxfo",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/h0bAEI9P",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 4, 18, 25. Das Listenmerkmal Thermofenster bezieht sich hier auf die SCR-Betriebstemperatur."
     },
     {
       "typ": "instanzentscheidung",
@@ -1450,7 +1450,7 @@
       "differenzschaden_eur": 3598.5,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/Jre36kVc",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/D9dkTN6v",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · Listendatum im PDF nicht zweifelsfrei bestätigt. Verkündungsnachweis vor Zitat beschaffen."
     },
     {
       "typ": "instanzentscheidung",
@@ -2037,7 +2037,7 @@
       "spruchkoerper": "OLG/KG",
       "gericht": "Oberlandesgericht Karlsruhe",
       "az": "8 U 201/21",
-      "datum": "2024-04-11",
+      "datum": "2024-04-09",
       "parteien": null,
       "vorlegendes_gericht": null,
       "alias_az": null,
@@ -2050,7 +2050,7 @@
       "differenzschaden_eur": 2450.0,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/hlMWYjgq",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/brhoE5wN",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · Verkündung laut PDF-S. 13. Die Liste nennt 11.04.2024."
     },
     {
       "typ": "instanzentscheidung",
@@ -2230,7 +2230,7 @@
       "differenzschaden_eur": 2830.0,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/9x2GR5eq",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/TOZXiUAL",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 4–5. Die technische Bezeichnung ist geschwärzt. Fahrkurvenerkennung nur nach Liste."
     },
     {
       "typ": "instanzentscheidung",
@@ -2290,7 +2290,7 @@
       "differenzschaden_eur": 789.58,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/YOpOw6uh",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/X0KakjOm",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 2–3, 6–7. Widerspruch zwischen EA288 und EA189. Minderwert nach § 826 BGB."
     },
     {
       "typ": "instanzentscheidung",
@@ -2310,7 +2310,7 @@
       "differenzschaden_eur": 11989.54,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/HoiDT1Tr",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/1cVNZt9j",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · Listendatum unbestätigt. PDF-S. 1 ist ein Begleitschreiben vom 27.10.2022. Rückabwicklung nach Weiterverkauf."
     },
     {
       "typ": "instanzentscheidung",
@@ -2330,7 +2330,7 @@
       "differenzschaden_eur": 0.0,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/rQp45zqB",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/ED7jPdxi",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 3–6. Klageabweisung wegen Abwehrkosten. Kein Zuspruch an Käufer oder Händler."
     },
     {
       "typ": "instanzentscheidung",
@@ -2350,7 +2350,7 @@
       "differenzschaden_eur": 0.0,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/ChJxtXfz",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/ssB5CWPo",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 2–5. Klageabweisung wegen Abwehrkosten. Kein Zuspruch an Käuferin oder Händlerin."
     },
     {
       "typ": "instanzentscheidung",
@@ -2426,11 +2426,11 @@
       "motor": "EA288",
       "ez": "21.10.2015",
       "norm": "Euro 6",
-      "abschalteinrichtung": "Thermofenster",
+      "abschalteinrichtung": "Thermofenster laut Liste, AdBlue bei Filterregeneration",
       "differenzschaden_eur": 29201.5,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/qp7UZOL2",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/osRvqeGS",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 13–16. Die Liste nennt nur Thermofenster. Die Gründe betreffen auch die AdBlue-Zufuhr bei Filterregeneration."
     },
     {
       "typ": "instanzentscheidung",
@@ -2522,7 +2522,7 @@
       "vorlegendes_gericht": null,
       "alias_az": null,
       "kernaussage": null,
-      "modell": "VW Golf VII 1.5 TDI Sportsvan",
+      "modell": "VW Golf VII 1.6 TDI Sportsvan",
       "motor": "EA288",
       "ez": "05.05.2015",
       "norm": "Euro 6",
@@ -2530,7 +2530,7 @@
       "differenzschaden_eur": 11869.04,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/jHMa6XL5",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/kLaGqUNA",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 4, 6. 1.6 TDI laut Urteil, 1.5 TDI laut Liste."
     },
     {
       "typ": "instanzentscheidung",
@@ -2590,7 +2590,7 @@
       "differenzschaden_eur": 50959.22,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/4Ei4KM3m",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/pzACnJM7",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 4. Kaufpreis gegen Rückgabe und 10.698,54 Euro Nutzungsersatz."
     },
     {
       "typ": "instanzentscheidung",
@@ -2806,11 +2806,11 @@
       "motor": "EA288",
       "ez": "14.02.2017",
       "norm": "Euro 6",
-      "abschalteinrichtung": "Thermofenster",
+      "abschalteinrichtung": "Thermofenster laut Liste, füllstandsabhängige AdBlue-Dosierung",
       "differenzschaden_eur": 42600.0,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/brPCAjid",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/IeCaWMAh",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 12–13. Die Liste nennt nur Thermofenster. Das Gericht stellt auf die füllstandsabhängige Dosierung ab."
     },
     {
       "typ": "instanzentscheidung",
@@ -2846,11 +2846,11 @@
       "motor": "EA288",
       "ez": "17.12.2015",
       "norm": "Euro 6",
-      "abschalteinrichtung": "Thermofenster",
+      "abschalteinrichtung": "Thermofenster laut Liste, Fahrkurvenerkennung",
       "differenzschaden_eur": 44724.02,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/ofJvm5Ls",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/woBcn1Sa",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 9–10. Die Liste nennt nur Thermofenster. Die Gründe behandeln die Fahrkurvenerkennung."
     },
     {
       "typ": "instanzentscheidung",
@@ -2910,7 +2910,7 @@
       "differenzschaden_eur": 20480.0,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/hIXIXKHP",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/UE0MUpnj",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 2–4, 13. Kaufpreis gegen Rückgabe und 5.473,86 Euro Nutzungsersatz."
     },
     {
       "typ": "instanzentscheidung",
@@ -2930,7 +2930,7 @@
       "differenzschaden_eur": 9400.0,
       "volltext_url": "https://www.gansel-rechtsanwaelte.de/g/1LqwzrnR",
       "podcast_url": "https://www.gansel-rechtsanwaelte.de/g/szTI6J7v",
-      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht)"
+      "quelle": "gansel-rechtsanwaelte.de (anonymisiert veröffentlicht) · PDF-S. 6, 10. Kaufpreis gegen Rückgabe und 4.921,98 Euro Nutzungsersatz."
     }
   ]
 }

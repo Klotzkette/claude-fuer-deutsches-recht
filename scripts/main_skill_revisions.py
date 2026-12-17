@@ -696,6 +696,12 @@ def historical_bytes(root, path, expected, *, plugin=None):
     current = previous_edition(root, path.relative_to(root).as_posix(), live, plugin=plugin)
     if digest(live) == expected:
         return live
+    # Ein Prüfprofil kann sich auf die unmittelbar vor der Nachprüfung
+    # veröffentlichte Fassung beziehen, auch wenn davor weitere Editionen liegen.
+    from werkstatt_edition import before_followup
+    prior = before_followup(root, path.relative_to(root).as_posix(), live, plugin=plugin)
+    if digest(prior) == expected:
+        return prior
     relative = path.relative_to(root)
     if (len(relative.parts) == 4 and relative.parts[0] == "gerichtsplugins"
             and relative.parts[2:] == ("testakte", "README.md")

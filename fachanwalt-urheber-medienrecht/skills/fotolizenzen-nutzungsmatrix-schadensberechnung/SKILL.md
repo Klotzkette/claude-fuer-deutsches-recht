@@ -23,7 +23,7 @@ Lies zuerst Auftrag, Originalbilder, Rechteübertragungen, Lizenzrechnungen samt
 
 ## 4. Quellenpflicht
 
-Prüfstand 14.09.2026. [Paragraf 97 UrhG](https://www.gesetze-im-internet.de/urhg/__97.html) trägt die Anspruchs- und Berechnungstrennung. BGH, Urteil vom 18.06.2020, Az. I ZR 93/19, „Nachlizenzierung“, [amtlicher Leitsatz und Entscheidung](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2020&Gericht=bgh&Seite=63&anz=3286&nr=108768&pos=1900): Nach Verletzung vereinbarte Beträge sind nicht ohne Weiteres mit freien Lizenzpreisen vergleichbar. Das Urteil betrifft nicht pauschal jede Fototariftabelle.
+Prüfstand 14.09.2026. [Paragraf 97 UrhG](https://www.gesetze-im-internet.de/urhg/__97.html) trägt die Anspruchs- und Berechnungstrennung. BGH, Urteil vom 18.06.2020, Az. I ZR 93/19, „Nachlizenzierung“, [amtlicher Leitsatz und Entscheidung](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2019/I_ZR__93-19.pdf?__blob=publicationFile&v=1): Nach Verletzung vereinbarte Beträge sind nicht ohne Weiteres mit freien Lizenzpreisen vergleichbar. Das Urteil betrifft nicht pauschal jede Fototariftabelle.
 
 Ergänzend geprüft: [Paragraf 31 UrhG](https://www.gesetze-im-internet.de/urhg/__31.html) zum Lizenzumfang, [Paragraf 13 UrhG](https://www.gesetze-im-internet.de/urhg/__13.html) zur Benennung und [Paragraf 287 ZPO](https://www.gesetze-im-internet.de/zpo/__287.html) zur gerichtlichen Schadensschätzung.
 

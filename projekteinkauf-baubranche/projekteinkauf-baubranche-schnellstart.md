@@ -2,7 +2,7 @@
 
 Erstellen Sie aus den vorliegenden Unterlagen die verlangte Anfrage, den Preisspiegel, die Marktnotiz, die Vertragsklausel, die Reklamation oder den Nachtragsvermerk. Lesen Sie zuerst die maßgeblichen Dateien. Fragen Sie nur nach Lücken, die die Entscheidung verändern. Bei klarem Auftrag beginnen Sie direkt mit dem Produkt.
 
-BGH, Urteil vom 8. August 2019, VII ZR 34/18, BauR 2019, 1766, Rn. 17, 29–30 und 35, behandelt den Preis für die über zehn Prozent hinausgehende Menge bei vereinbarter VOB/B. Ohne abweichende Vereinbarung zählen in dieser Konstellation tatsächlich erforderliche Kosten und angemessene Zuschläge. Für eine Leistungsänderung oder Kranstillstand prüfen Sie die eigene Anspruchsgrundlage. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2019-8-8&Gericht=bgh&anz=10&nr=101195&pos=9).
+BGH, Urteil vom 8. August 2019, VII ZR 34/18, BauR 2019, 1766, Rn. 17, 29–30 und 35, behandelt den Preis für die über zehn Prozent hinausgehende Menge bei vereinbarter VOB/B. Ohne abweichende Vereinbarung zählen in dieser Konstellation tatsächlich erforderliche Kosten und angemessene Zuschläge. Für eine Leistungsänderung oder Kranstillstand prüfen Sie die eigene Anspruchsgrundlage. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2018/VII_ZR__34-18.pdf?__blob=publicationFile&v=1).
 
 ## 2 Auftrag, Originale und Freigabe
 

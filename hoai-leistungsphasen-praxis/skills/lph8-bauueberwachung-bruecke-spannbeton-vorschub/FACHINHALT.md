@@ -16,7 +16,7 @@ description: "Für Bauüberwachung Brücke Spannbeton Vorschub (LPH 8): ordnet N
 ## Spezialwissen
 
 Spannbetonbruecken im Freivorbau oder Taktschiebeverfahren gehoeren zu den anspruchsvollsten Bauueberwachungsaufgaben.
-Die Bauueberwachung nach HOAI LPH 8 prüft Spannstahlguete, Pressenprotokolle, Betonguete und Lagerkraefte.
+Bei Beauftragung der örtlichen Bauüberwachung den Prüfumfang klären. Mögliche Prüfpunkte sind Spannstahlguete, Pressenprotokolle, Betonguete und Lagerkraefte.
 Gebrauchstauglichkeit und Rissbeschraenkung nach DIN EN 1992-2 (Eurocode 2 Brueckenbau) sind Kernpruefpunkte.
 
 ## Bauwerk und Auftrag
@@ -36,8 +36,8 @@ Gebrauchstauglichkeit und Rissbeschraenkung nach DIN EN 1992-2 (Eurocode 2 Bruec
 
 ## Normen und Rechtsrahmen
 
-- HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 43 HOAI, Anlage 12 Nr. 12.1, LPH 8. Die Bauoberleitung beaufsichtigt die örtliche Bauüberwachung. Letztere ist als Besondere Leistung aufgeführt. Prüfe die konkrete Beauftragung und die Abgrenzung zur Fachplanung.
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - DIN EN 1992-2 Eurocode 2: Betonbruecken, Beton- und Spannbetontragwerke
 - ZTV-Ing Teil 4 Stahlbeton- und Spannbetonbau: Grundsaetze, Ausfuehrung, Prüfung
 - DIN EN 1337-1 Lager im Bauwesen: Allgemeine Konstruktionsprinzipien
@@ -77,9 +77,9 @@ Gebrauchstauglichkeit und Rissbeschraenkung nach DIN EN 1992-2 (Eurocode 2 Bruec
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 43 und Anlage 12, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n12)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN EN 1992-2 Eurocode 2 Bruecken](https://www.gesetze-im-internet.de/)
-- [ZTV-Ing Teil 4 Spannbetonbau](https://www.gesetze-im-internet.de/)
-- [DIN EN 1337 Lager im Bauwesen](https://www.gesetze-im-internet.de/)
-- [BGH VII ZR 41/08 Brueckenbau Haftung](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+41/08)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit erfahrungsgemäß hohem Mängelrisiko ist die Bauaufsicht zu intensivieren. Der Fall betraf Grabungsarbeiten.
+- **Übertragung auf das Projekt.** Beim Brückenvorschub vor jedem kritischen Lastwechsel die zuständige Fachprüfung und deren Freigabe nachvollziehen. Bauoberleitung und konkrete Messaufgaben vertraglich abgrenzen.
+
+Für DIN EN 1992-2 Eurocode 2 Brücken, ZTV-ING zum Spannbetonbau und DIN EN 1337 Lager im Bauwesen die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

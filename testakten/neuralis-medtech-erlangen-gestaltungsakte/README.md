@@ -4,6 +4,8 @@ Dr. Henrik Vogt leitet die Entwicklung der Neuralis MedTech GmbH, hält 32 Proze
 
 Für das Erstgespräch beginnen Sie mit Caroline Benkerts E-Mail an Vogt. Wer Vertragsklauseln bearbeiten möchte, findet den geltenden Anstellungsvertrag und den Verhandlungsentwurf direkt unter „Verträge in Word“. Für eine Bearbeitung aus Sicht der DRV oder der Prozessvertretung öffnen Sie die Aktenstände nacheinander. Der Registerordner aus dem Juli 2026 stand den Beteiligten beim Widerspruch noch nicht zur Verfügung. [Eingangsmail](Grundakte/A01_Datenraum_Labor.eml) · [Verträge in Word](#verträge-in-word) · [Statusprüfung](#auftrag-für-die-statusprüfung) · [Klage und Erwiderung](#auftrag-für-das-sozialgerichtliche-verfahren)
 
+**[Direkt mit dem DRV-Bescheid beginnen](../../docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md)** · Die Grundakte vom 12. Februar 2026 bündelt den Auftrag, den ursprünglichen Anstellungsvertrag, die damalige Satzung, die Beiratsordnung und die Eingangspost. Die Verhandlungsvorschläge stehen in einem eigenen Ordner.
+
 <!-- BEGIN gesamt-pdf-section (autogen) -->
 ## Akte komplett herunterladen
 

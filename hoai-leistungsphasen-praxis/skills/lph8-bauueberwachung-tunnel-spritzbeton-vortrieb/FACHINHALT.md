@@ -16,7 +16,7 @@ description: "Für Bauüberwachung Tunnel Spritzbeton Vortrieb (LPH 8): ordnet N
 ## Spezialwissen
 
 Tunnelbauwerke im Spritzbetonvortrieb (NATM) erfordern geologische Einstufung, Konvergenzmonitoring und Spritzbeton-Guetepruefung.
-Die Bauueberwachung nach HOAI LPH 8 prüft Vortriebsklassen, Spritzbeton-Schichtdicken und Ankernagel-Vorspannkraefte.
+Bei Beauftragung der örtlichen Bauüberwachung den Prüfumfang klären. Mögliche Prüfpunkte sind Vortriebsklassen, Spritzbeton-Schichtdicken und Ankernagel-Vorspannkraefte.
 Sicherheitsrelevante Messwerte (Konvergenz, Setzung) werden tagesaktuell mit Totalstationsystem erfasst und ausgewertet.
 
 ## Bauwerk und Auftrag
@@ -36,8 +36,8 @@ Sicherheitsrelevante Messwerte (Konvergenz, Setzung) werden tagesaktuell mit Tot
 
 ## Normen und Rechtsrahmen
 
-- HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 43 HOAI, Anlage 12 Nr. 12.1, LPH 8. Die Bauoberleitung beaufsichtigt die örtliche Bauüberwachung. Letztere ist als Besondere Leistung aufgeführt. Prüfe die konkrete Beauftragung und die Abgrenzung zur Fachplanung.
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - DIN EN 14487-1 Spritzbeton: Begriffe, Festlegungen und Konformitaet
 - ZTV-ING Teil 5 Tunnelbau: Vortriebsklassen, Spritzbeton-Anforderungen, Messmethoden
 - DIN 18312 VOB/C Untertagebauarbeiten: Abrechnung Vortriebsklassen, Mehrmengen
@@ -77,7 +77,7 @@ Sicherheitsrelevante Messwerte (Konvergenz, Setzung) werden tagesaktuell mit Tot
 
 ## Quellen
 
-- [HOAI 2021 Paragraf 43 Ingenieurbauwerke](https://www.gesetze-im-internet.de/hoai_2021/__43.html)
+- [HOAI § 43 und Anlage 12, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n12)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
 - DIN EN 14487, ZTV-ING Teil 5 und VOB/C DIN 18312 nur in der für Vertrag und Ausführungszeit maßgeblichen Fassung verwenden; die Regelwerke sind nicht über gesetze-im-internet.de abrufbar.
-- [BGH, Urteil vom 09.11.2000 - VII ZR 362/99](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1): Bei wichtigen oder kritischen Arbeiten mit hohem Mängelrisiko ist die Bauaufsicht intensiver wahrzunehmen; daraus Kontrollpunkte und Dokumentationsdichte für Vortrieb und Spritzbeton ableiten, nicht technische Sollwerte.
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit hohem Mängelrisiko ist die Bauaufsicht intensiver wahrzunehmen; daraus Kontrollpunkte und Dokumentationsdichte für Vortrieb und Spritzbeton ableiten, nicht technische Sollwerte.

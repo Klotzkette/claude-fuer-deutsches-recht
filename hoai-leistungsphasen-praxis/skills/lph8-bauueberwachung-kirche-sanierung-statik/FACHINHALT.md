@@ -37,7 +37,7 @@ Kirchenbauaemter der Landeskirchen haben eigene Baulast-Regelungen und Prüfanfo
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - DIN EN 1995-1-1 Eurocode 5: Bemessung und Konstruktion von Holzbauten
 - DIN EN 62305-3 Blitzschutz: Schutz von Bauwerken und Personen
 - DIN EN 998-1 Moertel: Moertel für Mauerwerk, Instandsetzungsmoertel
@@ -77,9 +77,9 @@ Kirchenbauaemter der Landeskirchen haben eigene Baulast-Regelungen und Prüfanfo
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN EN 62305 Blitzschutz](https://www.gesetze-im-internet.de/)
-- [DIN EN 998 Moertel](https://www.gesetze-im-internet.de/)
-- [DIN EN 1995 Holzbau](https://www.gesetze-im-internet.de/)
-- [BGH VII ZR 97/01 Kirchensanierung Haftung](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+97/01)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit erfahrungsgemäß hohem Mängelrisiko ist die Bauaufsicht zu intensivieren. Der Fall betraf Grabungsarbeiten.
+- **Übertragung auf das Projekt.** Vor Eingriffen in das Kirchentragwerk Bauzustand und Sicherungsplanung gegenüberstellen. Bei neu auftretenden Rissen Befund, fachliche Bewertung und Entscheidung zur Fortführung dokumentieren.
+
+Für DIN EN 62305 Blitzschutz, DIN EN 998 Mörtel und DIN EN 1995 Holzbau die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

@@ -42,24 +42,24 @@ Bei vorformulierten Vertragsbedingungen gegenueber Verbraucher gilt erhoehte Kon
 | Vertragstyp | Norm | Widerrufsfrist |
 |---|---|---|
 | Fernabsatz (Online-/Telefonkauf) | Paragrafen 312c, 312g BGB | 14 Tage Paragraf 355 BGB |
-| Ausserhalb Geschäftsraeumen (Haustuer) | Paragraf 312b BGB | 14 Tage |
-| Verbraucherdarlehen | Paragraf 495 BGB | 14 Tage |
-| Lebensversicherung | Paragraf 8 VVG | 30 Tage |
-| Versicherung Auslandsdarlehen | Paragraf 495 BGB i.V.m. RL | 30 Tage |
+| Außerhalb von Geschäftsräumen | §§ 312b, 312g, 355 BGB | Regelmäßig 14 Tage |
+| Verbraucherdarlehen | §§ 495, 355, 356b BGB | Regelmäßig 14 Tage, bei Nachholung nach § 356b Abs. 2 Satz 1 oder 2 BGB ein Monat |
+| Lebensversicherung | §§ 8, 152 Abs. 1 VVG | 30 Tage |
+| Versicherung im Zusammenhang mit einem Auslandsdarlehen | Anwendbares Recht sowie Versicherungs- und Darlehensvertrag getrennt feststellen | Für jeden Vertrag die einschlägige Frist ermitteln |
 
-**Belehrungspflicht** (Paragraf 312d, Paragraf 356 BGB i.V.m. Anlage 1 EGBGB): Muster-Widerrufsbelehrung. Bei fehlerhafter Belehrung: **Widerrufsfrist beginnt nicht** (BGH VIII ZR 19/14).
+**Belehrung und Frist.** Prüfe zuerst, ob ein Widerrufsrecht besteht und ob eine Ausnahme nach § 312g Abs. 2 BGB eingreift. Bei Fernabsatz und außerhalb von Geschäftsräumen geschlossenen Verträgen sind das fristauslösende Ereignis und die vorgeschriebene Unterrichtung zu belegen. Kläre bei fehlender oder fehlerhafter Unterrichtung, ob und wann der Unternehmer sie nachgeholt hat. Prüfe getrennt, ob das Recht inzwischen erloschen ist (§ 356 Abs. 2–6 BGB). Für Verbraucherdarlehen gilt § 356b BGB.
 
-**Folge Widerruf:** Rueckabwicklung als Rueckgewaehrschuldverhaeltnis (Paragraf 357 BGB), Frist 14 Tage je Partei.
+**Rückgewähr.** Prüfe nach einem Widerruf die anwendbare Rückgewährfrist getrennt von der Widerrufsfrist. § 357 Abs. 1 BGB sieht in seinem Anwendungsbereich 14 Tage vor, § 357b Abs. 1 BGB für Finanzdienstleistungen 30 Tage.
 
 ## Verzug bei Verbraucher Paragraf 286 Abs. 3 BGB
 
 | Konstellation | Verzugseintritt |
 |---|---|
 | Mahnung nach Faelligkeit | mit Zugang Mahnung (Paragraf 286 Abs. 1 BGB) |
-| Kalendermäßige Faelligkeit | mit Faelligkeit (Paragraf 286 Abs. 2 Nr. 1 BGB) |
-| 30 Tage nach Rechnungszugang | **nur mit Hinweis** in Rechnung (Paragraf 286 Abs. 3 BGB) |
+| Vertraglich bestimmter Kalendertag | Bei ausbleibender Leistung nach Ablauf des Tages (§ 286 Abs. 2 Nr. 1 BGB) |
+| Entgeltforderung, 30 Tage nach Fälligkeit und Rechnungszugang | Nur mit besonderem Hinweis in der Rechnung oder gleichwertigen Zahlungsaufstellung (§ 286 Abs. 3 BGB) |
 
-**Achtung:** Ohne Hinweis-Klausel "Bei Nichtzahlung binnen 30 Tagen treten Sie in Verzug" gilt 30-Tage-Regel nicht.
+Prüfe für alle Fälle, ob der Schuldner die Verzögerung zu vertreten hat (§ 286 Abs. 4 BGB).
 
 ## Zinsen Paragraf 288 BGB
 
@@ -133,8 +133,8 @@ Es wird beantragt:
 
 - Vereinbarter Gerichtsstand bei Verbraucher → Paragraf 38 Abs. 2 ZPO unwirksam.
 - Pauschale 40 EUR gegen Verbraucher beantragt – nicht zulässig.
-- AGB-Pauschalen über 2,50 EUR für Mahnungen – Paragraf 309 Nr. 5 BGB.
-- Widerrufsbelehrung fehlt / fehlerhaft → Widerruf noch möglich nach Klageerhebung.
+- Mahnkosten pauschal ansetzen, ohne die konkrete Klausel und die Höhe des typischen Schadens nach § 309 Nr. 5 BGB zu prüfen.
+- Bei Belehrungsfehlern die spätere Nachholung, gesetzliche Höchstfristen und den Vertragszeitpunkt übersehen.
 - 30-Tage-Verzug ohne Hinweis in Rechnung angenommen.
 
 ## Quellen
@@ -145,4 +145,4 @@ Es wird beantragt:
 - BGB Paragraf 286 Abs. 3 Verbraucher [gesetze-im-internet.de/bgb/__286.html](https://www.gesetze-im-internet.de/bgb/__286.html)
 - ZPO Paragraf 29c Verbrauchersache [gesetze-im-internet.de/zpo/__29c.html](https://www.gesetze-im-internet.de/zpo/__29c.html)
 - ZPO Paragraf 38 Gerichtsstandsverbot Verbraucher [gesetze-im-internet.de/zpo/__38.html](https://www.gesetze-im-internet.de/zpo/__38.html)
-- [BGH, Urt. v. 12.07.2016 – Az. XI ZR 564/15](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XI_ZS/2015/XI_ZR_564-15.pdf?__blob=publicationFile&v=1), Rn. 33–38 – Verwirkung beim laufenden Altvertrag. Für heutige Darlehen [§ 356b BGB](https://www.gesetze-im-internet.de/bgb/__356b.html) gesondert prüfen.
+- [BGH, Urt. v. 12.07.2016 – Az. XI ZR 564/15](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XI_ZS/2015/XI_ZR_564-15.pdf?__blob=publicationFile&v=1), Rn. 33–41 – beim laufenden Altvertrag genügten Zeitablauf und vertragstreue Zahlungen allein für eine Verwirkung nicht. Für heutige Darlehen [§ 356b BGB](https://www.gesetze-im-internet.de/bgb/__356b.html) gesondert prüfen.

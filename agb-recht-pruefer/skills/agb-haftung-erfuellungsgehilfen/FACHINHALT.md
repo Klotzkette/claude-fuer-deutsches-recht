@@ -30,8 +30,8 @@ description: "Für AGB Haftung Erfüllungsgehilfen: ordnet Norm, Beweislast und 
 
 ## BGH-Linie
 
-- [BGH, Versäumnisurteil vom 19.09.2007, VIII ZR 141/06, Rn. 11–15](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2007-9-19&Gericht=bgh&nr=41931): Prüfe die umfassende Freizeichnung im Unternehmergeschäft am Maßstab des § 307 BGB und nutze § 309 Nr. 7 BGB als Wertung. Für einzelne Haftungsobergrenzen bleibt eine eigene Prüfung erforderlich.
-- [BGH, Urteil vom 19.07.2019, V ZR 75/18, Rn. 28–31](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2019-7-19&Gericht=bgh&nr=101705): Eine pauschale Verjährungsverkürzung kann die Freizeichnungsverbote mittelbar verletzen. Prüfe die Wirkung des gesamten Klauselwerks auf die konkret erfassten Ansprüche.
+- [BGH, Versäumnisurteil vom 19.09.2007, VIII ZR 141/06, Rn. 11–15](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2006/VIII_ZR_141-06.pdf?__blob=publicationFile&v=1): Prüfe die umfassende Freizeichnung im Unternehmergeschäft am Maßstab des § 307 BGB und nutze § 309 Nr. 7 BGB als Wertung. Für einzelne Haftungsobergrenzen bleibt eine eigene Prüfung erforderlich.
+- [BGH, Urteil vom 19.07.2019, V ZR 75/18, Rn. 28–31](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2018/V_ZR__75-18.pdf?__blob=publicationFile&v=1): Eine pauschale Verjährungsverkürzung kann die Freizeichnungsverbote mittelbar verletzen. Prüfe die Wirkung des gesamten Klauselwerks auf die konkret erfassten Ansprüche.
 
 ## Prüfraster
 

@@ -37,7 +37,7 @@ Mieteinheiten-bezogene Abnahmepruefung sichert die Übergabe an jeden Mieter mit
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - VdS CEA 4001 Sprinkleranlagen: Planung und Einbau stationaerer Loeschanlagen
 - DIN 18232 Rauch- und Waermeabzugsanlagen: Natuerlicher Rauchabzug NRA, mechanischer MRWA
 - DIN 18040-1 Barrierefreies Bauen: öffentlich zugaengliche Gebaeude
@@ -77,9 +77,9 @@ Mieteinheiten-bezogene Abnahmepruefung sichert die Übergabe an jeden Mieter mit
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN 18232 Rauchabzug](https://www.gesetze-im-internet.de/)
-- [DIN 18040-1 Barrierefreiheit](https://www.gesetze-im-internet.de/)
-- [VdS CEA 4001 Sprinkler](https://www.gesetze-im-internet.de/)
-- [BGH VII ZR 158/04 Sprinkleranlage Mangel](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+158/04)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit erfahrungsgemäß hohem Mängelrisiko ist die Bauaufsicht zu intensivieren. Der Fall betraf Grabungsarbeiten.
+- **Übertragung auf das Projekt.** Im Einkaufszentrum prüfen, wer die Schnittstellen zwischen Sprinklerleitungen, Deckeneinbauten und Brandabschnitten vor Schließen der Decke kontrolliert.
+
+Für DIN 18232 Rauchabzug, DIN 18040-1 Barrierefreiheit und VdS CEA 4001 Sprinkler die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

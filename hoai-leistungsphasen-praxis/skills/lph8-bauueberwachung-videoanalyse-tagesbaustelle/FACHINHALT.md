@@ -15,7 +15,7 @@ description: "Für Videoanalyse Tagesbaustelle in der Bauüberwachung LPH 8: ord
 
 ## Spezialwissen
 
-Die systematische Videodokumentation der Tagesbaustelle ergaenzt die klassische Bautagesbuch-Dokumentation um kontinuierliche Visuelle Beweise: Zeitraffervideos belegen Arbeitsfortschritt, Maschineneinsatz und Wetterbedingungen lueckenlos. Bei Nachtragsstreit oder Behinderungsanzeigen sind Videoaufnahmen der wichtigste Beweis. Dieser Skill beschreibt den vollstaendigen Videoanalyse-für die LPH 8 Bauueberwachung.
+Was ist im Zeitraffer tatsächlich zu erkennen? Vergleiche für den streitigen Arbeitsschritt Bildausschnitt, Aufnahmeintervall und bekannte Ausfälle mit Bautagebuch, Lieferscheinen und Terminplan. Halte Lücken und abweichende Befunde separat fest.
 
 ## Bauwerk und Auftrag
 
@@ -34,12 +34,12 @@ Die systematische Videodokumentation der Tagesbaustelle ergaenzt die klassische 
 
 ## Normen und Rechtsrahmen
 
-- § 650p BGB, § 650q BGB: Architektenvertrag, Dokumentationspflicht Bauueberwachung
-- HOAI 2021 § 34 Anlage 10 LPH 8: Bauueberwachung als Grundleistung, Bautagesbuch und Besondere Leistungen Videodokumentation
-- DSGVO Art. 6 und BDSG § 26: Videoaufnahmen Baustelle Einwilligung Arbeitnehmer, Datenschutz-Folgeabschaetzung, Loeschfristen
-- VOB/B § 4 Abs. 3 und § 13: Bauueberwachungspflicht, Dokumentation bei Maengelstreit
-- ArbSchG § 15: Arbeitnehmer-Schutzpflicht, keine Ueberwachungskameras zur Verhaltenskontrolle nach BDSG § 26 Abs. 1
-- BGH-Urteil VII ZR 1/17: Lichtbild-Dokumentation als Beweis für Baufortschritt und Maengelursache im Werkvertragsrecht
+- §§ 650p, 650q BGB. Vereinbarte Überwachungsziele und konkrete Dokumentationsabreden aus dem Auftrag ermitteln.
+- Anlage 10 Nr. 10.1 HOAI, LPH 8 Buchst. e nennt als Grundleistung die Dokumentation des Bauablaufs. Ein Bautagebuch ist ein Beispiel. Takt und Medium anhand der Vereinbarung und des Dokumentationsbedarfs prüfen.
+- Vor der Aufnahme Zweck, Rechtsgrundlage nach Art. 6 DSGVO und bei Beschäftigten den Anwendungsbereich des § 26 BDSG prüfen. Personen möglichst ausblenden. Informationspflichten, Löschung und gegebenenfalls Datenschutz-Folgenabschätzung klären.
+- Bei wirksamer Einbeziehung der VOB/B die Bedenkenanzeige nach § 4 Abs. 3 und Mängelansprüche nach § 13 vom Umfang des Überwachungsauftrags trennen.
+- Bei Beschäftigtenaufnahmen Freiwilligkeit einer etwaigen Einwilligung, Verhältnismäßigkeit und Mitbestimmungsrechte prüfen. Keine beiläufige Verhaltenskontrolle.
+- Für jede Aufnahme Zeitpunkt, Standort, Urheber und Originaldatei sichern. Sichtbaren Bauzustand von möglichen Mängelursachen trennen. Ein Bild allein belegt weder Kausalität noch Verantwortung.
 
 ## Prüferaster und Kontrollpunkte
 
@@ -68,22 +68,23 @@ Die systematische Videodokumentation der Tagesbaustelle ergaenzt die klassische 
 
 ## Typische Fallstricke
 
-- DSGVO-Verletzung: Webcam ohne Einwilligung und Hinweisschild, Bussgeld DSGVO Art. 83 bis 10 Mio. EUR möglich
+- Ein Hinweisschild ersetzt keine Rechtsgrundlage. Bei unklarer Zulässigkeit keine Kamera freigeben. Bußgeldrisiken nach konkretem Verstoß prüfen.
 - Kameraausfall nicht bemerkt: Keine Aufnahmen waehrend kritischer Bauphase, Beweis für Behinderungsfall fehlt
 - Zeitstempel-Asynchronie: Kamera um 30 Minuten falsch, Videobeweise im Streitfall angezweifelt
 - Zu geringes Kamera-Aufloesungsquerschnitt: Wichtige Details wie Risse oder Bewehrungslage nicht erkennbar
 
 ## Hinweise zur Qualitaetssicherung
 
-- Alle Abnahmeprotokolle müssen vom Bauueberwacher und dem ausfuehrenden Unternehmen unterschrieben sein
-- Fristen nach VOB/B § 13 Abs. 4: Maengelansprueche Bauwerk 4 Jahre, Gesamtwerk nach BGB § 634a 5 Jahre
-- Bauwerksbuch nach HOAI Anlage 10 LPH 9 wird durch Bautagebuecher LPH 8 vorbereitet
+- Erklärungen zur Abnahme von bloßen Ausführungsnachweisen trennen. Formabrede, Beteiligte und Vertretungsmacht prüfen.
+- Verjährung für Bau- und Überwachungsleistungen getrennt ermitteln. Die jeweilige Abnahme und gegebenenfalls wirksam vereinbarte Fristen nach § 13 Abs. 4 VOB/B neben § 634a BGB prüfen.
+- Für die Übergabe an die Objektbetreuung den Dokumentationsumfang, das Archivformat und zulässige Zugriffsrechte klären.
 
 ## Quellen
 
-- [HOAI 2021 § 34 Anlage 10](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
 - [DSGVO Art. 6 Rechtmaessigkeit Verarbeitung](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32016R0679)
-- [§ 650q BGB Ingenieurvertrag](https://www.gesetze-im-internet.de/bgb/__650q.html)
+- [§ 650q BGB (anwendbare Vorschriften)](https://www.gesetze-im-internet.de/bgb/__650q.html)
 - [BGB § 634 Maengelansprueche](https://www.gesetze-im-internet.de/bgb/__634.html)
-- [VOB/B § 4 Ausfuehrung](https://www.gesetze-im-internet.de/vob/)
+
+Für VOB/B § 4 Ausführung die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

@@ -37,7 +37,7 @@ Schweissnahtpruefung (VT, UT, MT) und Korrosionsschutz-Trockenschichtdickenmessu
 ## Normen und Rechtsrahmen
 
 - HOAI 2021 § 34 Anlage 10 LPH 8 Grundleistungen
-- § 650p BGB Architektenvertrag, § 650q BGB Kuendigung
+- § 650p BGB Architektenvertrag, § 650q BGB (anwendbare Vorschriften)
 - DIN EN ISO 17637 Sichtpruefung Schweissnaehte (VT)
 - DIN EN ISO 5817 Schweissnaehte Stahl: Bewertungsgruppen B, C und D
 - DIN EN ISO 12944 Korrosionsschutz: Beschichtungssysteme, Umgebungsklassen C2 bis C5
@@ -77,9 +77,9 @@ Schweissnahtpruefung (VT, UT, MT) und Korrosionsschutz-Trockenschichtdickenmessu
 
 ## Quellen
 
-- [HOAI 2021 § 34](https://www.gesetze-im-internet.de/hoai_2021/__34.html)
+- [HOAI § 34 und Anlage 10, LPH 8](https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s2276/2023-03-28/1/deu/2025-09-23/regelungstext-1.html#anlagen-n1_anlage-n10)
 - [§ 650p BGB](https://www.gesetze-im-internet.de/bgb/__650p.html)
-- [DIN EN ISO 5817 Schweissnaehte](https://www.gesetze-im-internet.de/)
-- [DIN EN ISO 12944 Korrosionsschutz](https://www.gesetze-im-internet.de/)
-- [DIN 15018 Krane Stahltragwerke](https://www.gesetze-im-internet.de/)
-- [BGH VII ZR 376/97 Stahlbau Maengelhaftung](https://dejure.org/dienste/vernetzung/rechtsprechung?Text=VII+ZR+376/97)
+- [BGH, Urteil vom 09.11.2000 – VII ZR 362/99, Gründe II.1, S. 5–6](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/1999/VII_ZR_362-99.pdf?__blob=publicationFile&v=1). Bei wichtigen oder kritischen Arbeiten mit erfahrungsgemäß hohem Mängelrisiko ist die Bauaufsicht zu intensivieren. Der Fall betraf Grabungsarbeiten.
+- **Übertragung auf das Projekt.** Für die Stahlhalle Montagefolge, temporäre Aussteifung und Freigabe tragender Verbindungen mit der verantwortlichen Tragwerksplanung abstimmen.
+
+Für DIN EN ISO 5817 Schweißnähte, DIN EN ISO 12944 Korrosionsschutz und DIN 15018 Krane Stahltragwerke die einschlägige Fassung und Anwendbarkeit im Projekt prüfen.

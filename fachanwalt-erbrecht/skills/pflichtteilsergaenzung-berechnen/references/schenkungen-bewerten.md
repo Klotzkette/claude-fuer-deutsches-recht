@@ -8,7 +8,7 @@ Pro Vorgang Schenker, Empfänger, Gegenstand, Verpflichtungs- und Vollzugsdatum,
 
 [BGB Paragraf 2325](https://www.gesetze-im-internet.de/bgb/__2325.html) verlangt eine geleistete Schenkung. Vertragsdatum und Eigentumsumschreibung sind nicht immer identisch. Bei Ehegattenschenkungen beginnt die Frist nicht vor Auflösung der Ehe; deren Fortbestand am Todestag verhindert vorherige Abschmelzung.
 
-Ein vorbehaltener umfassender Nießbrauch kann den Beginn hindern. Wohnrechte sind nach räumlichem Umfang, Mitbenutzung, wirtschaftlichem Genuss und verbleibender Herrschaft zu beurteilen. Nießbrauch, Teilnießbrauch und Wohnrecht nicht schematisch gleichsetzen. Der BGH hat bei einem Wohnrecht den Fristbeginn nur ausnahmsweise als gehindert angesehen: Urteil vom 29.06.2016, IV ZR 474/15, [amtlicher Nachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=75236). Die ältere Linie IV ZR 132/93 vom 27.04.1994 wird dort eingeordnet; nicht als zusätzlich vollständig neu geprüften Volltext ausgeben.
+Ein vorbehaltener umfassender Nießbrauch kann den Beginn hindern. Wohnrechte sind nach räumlichem Umfang, Mitbenutzung, wirtschaftlichem Genuss und verbleibender Herrschaft zu beurteilen. Nießbrauch, Teilnießbrauch und Wohnrecht nicht schematisch gleichsetzen. Der BGH hat bei einem Wohnrecht den Fristbeginn nur ausnahmsweise als gehindert angesehen: Urteil vom 29.06.2016, IV ZR 474/15, [amtlicher Nachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2015/IV_ZR_474-15.pdf?__blob=publicationFile&v=1). Die ältere Linie IV ZR 132/93 vom 27.04.1994 wird dort eingeordnet; nicht als zusätzlich vollständig neu geprüften Volltext ausgeben.
 
 ## 1.3. Abschmelzung und Werte
 

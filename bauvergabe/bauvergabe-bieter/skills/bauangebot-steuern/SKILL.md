@@ -111,7 +111,7 @@ Das Endprodukt wird in vollständigen, ausformulierten Sätzen geliefert. Skelet
 
 Die folgenden Anker sind fallbezogen anzuwenden; den jeweils dokumentierten Quellenstatus in der [Entscheidungskarte](../../references/hauptworkflow-entscheidungen.md) beachten. Frühere Prüfung bedeutet keine neue Volltextverifikation.
 
-- [BGH, Urteil vom 18.06.2019 – X ZR 86/17](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2019&Gericht=bgh&Sort=14&anz=2959&nr=98839&pos=11): Amtlich indexierte Leitsätze zu Abwehrklauseln und beigefügten Bieterbedingungen geprüft. **Grenze:** Alter Endpunkt bei erneutem Abruf wechselhaft; keine nicht geprüften Randnummern; keine allgemeine Heilung geänderter Leistung.
+- [BGH, Urteil vom 18.06.2019 – X ZR 86/17](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/X_ZS/2017/X_ZR__86-17.pdf?__blob=publicationFile&v=1): Nach den Leitsätzen a und b prüfen, ob eine Abwehrklausel greift oder das bloße Streichen des Zusatzes ein vollständig konformes Angebot ergibt. **Grenze:** Keine allgemeine Heilung geänderter Leistung.
 
 - [EuGH, Urteil vom 29.03.2012 – C-599/10](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX%3A62010CJ0599%3AEN%3AHTML): Amtlicher Text, Rn.40–44 zur Angebotsklarstellung. **Grenze:** Frühere Richtlinie und nichtoffenes Dienstleistungsverfahren; heutige VOB/A eigenständig.
 

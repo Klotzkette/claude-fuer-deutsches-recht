@@ -14,6 +14,6 @@ Vor Erteilung Feststellungsbeschluss prüfen. Nach Erteilung ist Beschwerde gege
 
 Grundbuchberichtigung, zurückliegende Verfügungen und Gutglaubensschutz nach BGB Paragrafen 2365 bis 2367 beziehungsweise 892 gesondert prüfen. Einziehung macht nicht automatisch jede Verfügung rückwirkend unwirksam.
 
-BGH, Beschluss vom 19.10.2023, Az. V ZB 8/23, [amtlicher Nachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=135910): Der Fall betrifft den grundbuchrechtlichen Nachweis der Testamentsvollstreckerbefugnis. Bloße Vermutungen und tatsachengestützte Zweifel unterscheiden; bei anhängiger nachlassgerichtlicher Wirksamkeitsprüfung ist der dort behandelte zusätzliche Zeugnisnachweis zu beachten. Ein eingetragener Vollstreckervermerk belegt die positive Verfügungsbefugnis nicht.
+BGH, Beschluss vom 19.10.2023, Az. V ZB 8/23, [amtlicher Nachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2023/V_ZB___8-23.pdf?__blob=publicationFile&v=1): Der Fall betrifft den grundbuchrechtlichen Nachweis der Testamentsvollstreckerbefugnis. Bloße Vermutungen und tatsachengestützte Zweifel unterscheiden; bei anhängiger nachlassgerichtlicher Wirksamkeitsprüfung ist der dort behandelte zusätzliche Zeugnisnachweis zu beachten. Ein eingetragener Vollstreckervermerk belegt die positive Verfügungsbefugnis nicht.
 
 Leitsätze am 05.09.2026 amtlich recherchiert; direkter BGH-Volltextabruf eingeschränkt. Keine allgemeine Beweisregel für jede Einziehung aus diesem Registerfall ableiten.
