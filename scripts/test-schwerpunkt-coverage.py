@@ -30,7 +30,8 @@ CURATED_CITATIONS = {
     "ki-halluzinationsreduzierer": ("references/zitierweise.md", "a80babef3737a552cff8289f4eefef494b26933cd92afa16c772f5f20805f38f"),
     "un-kaufrecht-cisg": ("references/zitierweise.md", "d1a6010cd9385a7d5abbd225ee31230b60dc46ebda53b82167fd78b5c3ec3e7e"),
     "us-sanktionspruefer": ("references/zitierweise.md", "b0ac2f966572503a51dea3cb366edc676144d3169c70dfd1f9a439db53ce5441"),
-    "gesellschaftervereinbarung": ("references/rechtsquellen.md", "eee336e3ace832e04f8c958b74c7cf2291a513ad73b0e7057dade483b4b90c3c"),
+    # Fünf BGH-Direktlinks. Wortlaut und Fundstellen separat in test-nachpruefung-entscheidungen.py gesichert.
+    "gesellschaftervereinbarung": ("references/rechtsquellen.md", "766422af261c365d2eab352e721b81ecdbbec5b982e330727d1ec76188b58a86"),
     "agb-werkstatt": ("references/arbeitsweise.md", "3187afd88f3b31e8774e70d4e5f941ec6420aa31e2666ddc8613f2aae97e1250"),
     "geldwaeschebeauftragter": ("references/zitierweise.md", "214a2330a21287e1dc54063c1ff3e12ec3382ea2fa40d3c65af29d86755ec288"),
     "ki-native-kanzlei": ("references/zitierweise.md", "de79fc80cb2e10433de15d0acd8d76ec1f0a6a66d4df7cbf6fdcadd550ffee58"),

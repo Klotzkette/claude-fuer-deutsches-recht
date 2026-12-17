@@ -1,0 +1,2656 @@
+[
+  {
+    "id": 1,
+    "gemeldet": "XI ZR 61/23",
+    "fundort": "agb-werkstatt/references/rechtsprechung.md:11",
+    "register": "bgh",
+    "nummer": 0
+  },
+  {
+    "id": 2,
+    "gemeldet": "II ZR 94/08",
+    "fundort": "aktienrecht-hauptversammlung-ag-se/skills/juristischer-argumentationskern/SKILL.md:55",
+    "register": "bgh",
+    "nummer": 1
+  },
+  {
+    "id": 3,
+    "gemeldet": "VIII ZR 49/15",
+    "fundort": "anwaltschaft-generell/references/fachquellen.md:51",
+    "register": "bgh",
+    "nummer": 2
+  },
+  {
+    "id": 4,
+    "gemeldet": "10 Ta 207/26",
+    "fundort": "arbeitszeugnispruefer/arbeitszeugnispruefer-schnellstart.md:41",
+    "register": "linkziele",
+    "nummer": 13
+  },
+  {
+    "id": 5,
+    "gemeldet": "V ZR 213/21",
+    "fundort": "bautraegervertrag-pruefer/bautraegervertrag-pruefer-werkstatt.md:150",
+    "register": "bgh",
+    "nummer": 3
+  },
+  {
+    "id": 6,
+    "gemeldet": "VII ZR 94/22",
+    "fundort": "bautraegervertrag-pruefer/bautraegervertrag-pruefer-werkstatt.md:30",
+    "register": "bgh",
+    "nummer": 4
+  },
+  {
+    "id": 7,
+    "gemeldet": "VII ZR 94/22",
+    "fundort": "bautraegervertrag-pruefer/skills/verbraucherbauvertrag-650i-650u-widerruf-und-unterlagen/FACHINHALT.md:26",
+    "register": "bgh",
+    "nummer": 4
+  },
+  {
+    "id": 8,
+    "gemeldet": "13 U 236/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:100",
+    "register": "diesel",
+    "nummer": 54
+  },
+  {
+    "id": 9,
+    "gemeldet": "1 C 111/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:101",
+    "register": "diesel",
+    "nummer": 55
+  },
+  {
+    "id": 10,
+    "gemeldet": "5 U 149/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:102",
+    "register": "diesel",
+    "nummer": 56
+  },
+  {
+    "id": 11,
+    "gemeldet": "6 U 146/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:103",
+    "register": "diesel",
+    "nummer": 57
+  },
+  {
+    "id": 12,
+    "gemeldet": "4 O 448/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:104",
+    "register": "diesel",
+    "nummer": 58
+  },
+  {
+    "id": 13,
+    "gemeldet": "5a U 493/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:105",
+    "register": "diesel",
+    "nummer": 59
+  },
+  {
+    "id": 14,
+    "gemeldet": "14 U 61/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:106",
+    "register": "diesel",
+    "nummer": 60
+  },
+  {
+    "id": 15,
+    "gemeldet": "5a U 344/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:107",
+    "register": "diesel",
+    "nummer": 61
+  },
+  {
+    "id": 16,
+    "gemeldet": "6 O 306/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:108",
+    "register": "diesel",
+    "nummer": 62
+  },
+  {
+    "id": 17,
+    "gemeldet": "316 O 73/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:109",
+    "register": "diesel",
+    "nummer": 63
+  },
+  {
+    "id": 18,
+    "gemeldet": "16 U 945/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:110",
+    "register": "diesel",
+    "nummer": 64
+  },
+  {
+    "id": 19,
+    "gemeldet": "16 U 1784/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:111",
+    "register": "diesel",
+    "nummer": 65
+  },
+  {
+    "id": 20,
+    "gemeldet": "16 U 2348/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:112",
+    "register": "diesel",
+    "nummer": 66
+  },
+  {
+    "id": 21,
+    "gemeldet": "16 U 3027/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:113",
+    "register": "diesel",
+    "nummer": 67
+  },
+  {
+    "id": 22,
+    "gemeldet": "13 U 62/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:114",
+    "register": "diesel",
+    "nummer": 68
+  },
+  {
+    "id": 23,
+    "gemeldet": "17 U 4815/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:115",
+    "register": "diesel",
+    "nummer": 69
+  },
+  {
+    "id": 24,
+    "gemeldet": "16 U 64/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:116",
+    "register": "diesel",
+    "nummer": 70
+  },
+  {
+    "id": 25,
+    "gemeldet": "11 U 181/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:117",
+    "register": "diesel",
+    "nummer": 71
+  },
+  {
+    "id": 26,
+    "gemeldet": "1 U 42/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:118",
+    "register": "diesel",
+    "nummer": 72
+  },
+  {
+    "id": 27,
+    "gemeldet": "13 U 213/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:119",
+    "register": "diesel",
+    "nummer": 73
+  },
+  {
+    "id": 28,
+    "gemeldet": "13 U 213/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:119",
+    "register": "diesel",
+    "nummer": 73
+  },
+  {
+    "id": 29,
+    "gemeldet": "326 O 44/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:120",
+    "register": "diesel",
+    "nummer": 74
+  },
+  {
+    "id": 30,
+    "gemeldet": "29 U 1294/19",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:121",
+    "register": "diesel",
+    "nummer": 75
+  },
+  {
+    "id": 31,
+    "gemeldet": "29 U 6194/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:122",
+    "register": "diesel",
+    "nummer": 76
+  },
+  {
+    "id": 32,
+    "gemeldet": "29 U 6194/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:122",
+    "register": "diesel",
+    "nummer": 76
+  },
+  {
+    "id": 33,
+    "gemeldet": "18 U 194/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:123",
+    "register": "diesel",
+    "nummer": 77
+  },
+  {
+    "id": 34,
+    "gemeldet": "13 U 115/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:124",
+    "register": "diesel",
+    "nummer": 78
+  },
+  {
+    "id": 35,
+    "gemeldet": "13 U 152/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:125",
+    "register": "diesel",
+    "nummer": 79
+  },
+  {
+    "id": 36,
+    "gemeldet": "30 U 5/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:126",
+    "register": "diesel",
+    "nummer": 80
+  },
+  {
+    "id": 37,
+    "gemeldet": "6 C 1166/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:127",
+    "register": "diesel",
+    "nummer": 81
+  },
+  {
+    "id": 38,
+    "gemeldet": "04 O 2733/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:128",
+    "register": "diesel",
+    "nummer": 82
+  },
+  {
+    "id": 39,
+    "gemeldet": "14 O 986/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:129",
+    "register": "diesel",
+    "nummer": 83
+  },
+  {
+    "id": 40,
+    "gemeldet": "2 U 1/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:130",
+    "register": "diesel",
+    "nummer": 84
+  },
+  {
+    "id": 41,
+    "gemeldet": "9 O 1218/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:131",
+    "register": "diesel",
+    "nummer": 85
+  },
+  {
+    "id": 42,
+    "gemeldet": "5 U 106/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:132",
+    "register": "diesel",
+    "nummer": 86
+  },
+  {
+    "id": 43,
+    "gemeldet": "8 U 201/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:133",
+    "register": "diesel",
+    "nummer": 87
+  },
+  {
+    "id": 44,
+    "gemeldet": "11a U 2356/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:134",
+    "register": "diesel",
+    "nummer": 88
+  },
+  {
+    "id": 45,
+    "gemeldet": "30 C 130/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:135",
+    "register": "diesel",
+    "nummer": 89
+  },
+  {
+    "id": 46,
+    "gemeldet": "16a U 495/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:136",
+    "register": "diesel",
+    "nummer": 90
+  },
+  {
+    "id": 47,
+    "gemeldet": "13 U 40/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:137",
+    "register": "diesel",
+    "nummer": 91
+  },
+  {
+    "id": 48,
+    "gemeldet": "8 U 148/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:138",
+    "register": "diesel",
+    "nummer": 92
+  },
+  {
+    "id": 49,
+    "gemeldet": "8 U 92/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:139",
+    "register": "diesel",
+    "nummer": 93
+  },
+  {
+    "id": 50,
+    "gemeldet": "10 U 217/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:140",
+    "register": "diesel",
+    "nummer": 94
+  },
+  {
+    "id": 51,
+    "gemeldet": "7 U 3370/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:141",
+    "register": "diesel",
+    "nummer": 95
+  },
+  {
+    "id": 52,
+    "gemeldet": "12 O 70/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:142",
+    "register": "diesel",
+    "nummer": 96
+  },
+  {
+    "id": 53,
+    "gemeldet": "2 O 25/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:143",
+    "register": "diesel",
+    "nummer": 97
+  },
+  {
+    "id": 54,
+    "gemeldet": "561 C 137/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:144",
+    "register": "diesel",
+    "nummer": 98
+  },
+  {
+    "id": 55,
+    "gemeldet": "30 C 22/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:145",
+    "register": "diesel",
+    "nummer": 99
+  },
+  {
+    "id": 56,
+    "gemeldet": "10 O 40/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:146",
+    "register": "diesel",
+    "nummer": 100
+  },
+  {
+    "id": 57,
+    "gemeldet": "11 C 368/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:147",
+    "register": "diesel",
+    "nummer": 101
+  },
+  {
+    "id": 58,
+    "gemeldet": "712 C 174/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:148",
+    "register": "diesel",
+    "nummer": 102
+  },
+  {
+    "id": 59,
+    "gemeldet": "24 U 112/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:149",
+    "register": "diesel",
+    "nummer": 103
+  },
+  {
+    "id": 60,
+    "gemeldet": "17 O 15/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:150",
+    "register": "diesel",
+    "nummer": 104
+  },
+  {
+    "id": 61,
+    "gemeldet": "17 O 15/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:150",
+    "register": "diesel",
+    "nummer": 104
+  },
+  {
+    "id": 62,
+    "gemeldet": "4 O 2043/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:151",
+    "register": "diesel",
+    "nummer": 105
+  },
+  {
+    "id": 63,
+    "gemeldet": "14 O 104/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:152",
+    "register": "diesel",
+    "nummer": 106
+  },
+  {
+    "id": 64,
+    "gemeldet": "21 O 288/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:153",
+    "register": "diesel",
+    "nummer": 107
+  },
+  {
+    "id": 65,
+    "gemeldet": "8 O 467/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:154",
+    "register": "diesel",
+    "nummer": 108
+  },
+  {
+    "id": 66,
+    "gemeldet": "305 O 276/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:155",
+    "register": "diesel",
+    "nummer": 109
+  },
+  {
+    "id": 67,
+    "gemeldet": "305 O 266/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:156",
+    "register": "diesel",
+    "nummer": 110
+  },
+  {
+    "id": 68,
+    "gemeldet": "011 O 412/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:157",
+    "register": "diesel",
+    "nummer": 111
+  },
+  {
+    "id": 69,
+    "gemeldet": "6 O 281/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:158",
+    "register": "diesel",
+    "nummer": 112
+  },
+  {
+    "id": 70,
+    "gemeldet": "7 O 3398/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:159",
+    "register": "diesel",
+    "nummer": 113
+  },
+  {
+    "id": 71,
+    "gemeldet": "28 O 118/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:160",
+    "register": "diesel",
+    "nummer": 114
+  },
+  {
+    "id": 72,
+    "gemeldet": "28 O 118/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:160",
+    "register": "diesel",
+    "nummer": 114
+  },
+  {
+    "id": 73,
+    "gemeldet": "312 O 4/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:161",
+    "register": "diesel",
+    "nummer": 115
+  },
+  {
+    "id": 74,
+    "gemeldet": "312 O 4/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:161",
+    "register": "diesel",
+    "nummer": 115
+  },
+  {
+    "id": 75,
+    "gemeldet": "3 O 492/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:162",
+    "register": "diesel",
+    "nummer": 116
+  },
+  {
+    "id": 76,
+    "gemeldet": "011 O 530/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:163",
+    "register": "diesel",
+    "nummer": 117
+  },
+  {
+    "id": 77,
+    "gemeldet": "19 O 87/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:164",
+    "register": "diesel",
+    "nummer": 118
+  },
+  {
+    "id": 78,
+    "gemeldet": "10 O 353/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:165",
+    "register": "diesel",
+    "nummer": 119
+  },
+  {
+    "id": 79,
+    "gemeldet": "10 O 486/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:166",
+    "register": "diesel",
+    "nummer": 120
+  },
+  {
+    "id": 80,
+    "gemeldet": "3 O 421/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:167",
+    "register": "diesel",
+    "nummer": 121
+  },
+  {
+    "id": 81,
+    "gemeldet": "6 O 190/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:168",
+    "register": "diesel",
+    "nummer": 122
+  },
+  {
+    "id": 82,
+    "gemeldet": "6 O 698/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:169",
+    "register": "diesel",
+    "nummer": 123
+  },
+  {
+    "id": 83,
+    "gemeldet": "5 O 450/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:170",
+    "register": "diesel",
+    "nummer": 124
+  },
+  {
+    "id": 84,
+    "gemeldet": "9 O 93/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:174",
+    "register": "diesel",
+    "nummer": 128
+  },
+  {
+    "id": 85,
+    "gemeldet": "9 O 305/18",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:175",
+    "register": "diesel",
+    "nummer": 129
+  },
+  {
+    "id": 86,
+    "gemeldet": "1 O 89/20",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:177",
+    "register": "diesel",
+    "nummer": 131
+  },
+  {
+    "id": 87,
+    "gemeldet": "8 U 87/25",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:47",
+    "register": "diesel",
+    "nummer": 1
+  },
+  {
+    "id": 88,
+    "gemeldet": "24 U 103/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:48",
+    "register": "diesel",
+    "nummer": 2
+  },
+  {
+    "id": 89,
+    "gemeldet": "4 U 890/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:49",
+    "register": "diesel",
+    "nummer": 3
+  },
+  {
+    "id": 90,
+    "gemeldet": "7 S 1/26",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:50",
+    "register": "diesel",
+    "nummer": 4
+  },
+  {
+    "id": 91,
+    "gemeldet": "7 U 147/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:51",
+    "register": "diesel",
+    "nummer": 5
+  },
+  {
+    "id": 92,
+    "gemeldet": "16a U 44/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:53",
+    "register": "diesel",
+    "nummer": 7
+  },
+  {
+    "id": 93,
+    "gemeldet": "3 S 25/25",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:54",
+    "register": "diesel",
+    "nummer": 8
+  },
+  {
+    "id": 94,
+    "gemeldet": "24 U 45/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:55",
+    "register": "diesel",
+    "nummer": 9
+  },
+  {
+    "id": 95,
+    "gemeldet": "1 U 46/25",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:56",
+    "register": "diesel",
+    "nummer": 10
+  },
+  {
+    "id": 96,
+    "gemeldet": "2 U 75/25",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:57",
+    "register": "diesel",
+    "nummer": 11
+  },
+  {
+    "id": 97,
+    "gemeldet": "3 U 60/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:58",
+    "register": "diesel",
+    "nummer": 12
+  },
+  {
+    "id": 98,
+    "gemeldet": "16 U 69/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:59",
+    "register": "diesel",
+    "nummer": 13
+  },
+  {
+    "id": 99,
+    "gemeldet": "8 U 131/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:60",
+    "register": "diesel",
+    "nummer": 14
+  },
+  {
+    "id": 100,
+    "gemeldet": "5 O 678/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:61",
+    "register": "diesel",
+    "nummer": 15
+  },
+  {
+    "id": 101,
+    "gemeldet": "1 U 37/25",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:62",
+    "register": "diesel",
+    "nummer": 16
+  },
+  {
+    "id": 102,
+    "gemeldet": "11 U 91/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:63",
+    "register": "diesel",
+    "nummer": 17
+  },
+  {
+    "id": 103,
+    "gemeldet": "29 U 120/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:64",
+    "register": "diesel",
+    "nummer": 18
+  },
+  {
+    "id": 104,
+    "gemeldet": "3 U 604/25",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:65",
+    "register": "diesel",
+    "nummer": 19
+  },
+  {
+    "id": 105,
+    "gemeldet": "3 U 366/25",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:66",
+    "register": "diesel",
+    "nummer": 20
+  },
+  {
+    "id": 106,
+    "gemeldet": "2 O 38/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:67",
+    "register": "diesel",
+    "nummer": 21
+  },
+  {
+    "id": 107,
+    "gemeldet": "1 O 234/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:68",
+    "register": "diesel",
+    "nummer": 22
+  },
+  {
+    "id": 108,
+    "gemeldet": "43 U 3/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:69",
+    "register": "diesel",
+    "nummer": 23
+  },
+  {
+    "id": 109,
+    "gemeldet": "4 O 425/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:70",
+    "register": "diesel",
+    "nummer": 24
+  },
+  {
+    "id": 110,
+    "gemeldet": "9 O 8/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:71",
+    "register": "diesel",
+    "nummer": 25
+  },
+  {
+    "id": 111,
+    "gemeldet": "4 S 3/25",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:72",
+    "register": "diesel",
+    "nummer": 26
+  },
+  {
+    "id": 112,
+    "gemeldet": "16 U 52/25",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:73",
+    "register": "diesel",
+    "nummer": 27
+  },
+  {
+    "id": 113,
+    "gemeldet": "8 O 1985/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:74",
+    "register": "diesel",
+    "nummer": 28
+  },
+  {
+    "id": 114,
+    "gemeldet": "44 U 1/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:75",
+    "register": "diesel",
+    "nummer": 29
+  },
+  {
+    "id": 115,
+    "gemeldet": "8 U 65/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:76",
+    "register": "diesel",
+    "nummer": 30
+  },
+  {
+    "id": 116,
+    "gemeldet": "16 U 269/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:77",
+    "register": "diesel",
+    "nummer": 31
+  },
+  {
+    "id": 117,
+    "gemeldet": "16 U 269/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:77",
+    "register": "diesel",
+    "nummer": 31
+  },
+  {
+    "id": 118,
+    "gemeldet": "8 U 250/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:78",
+    "register": "diesel",
+    "nummer": 32
+  },
+  {
+    "id": 119,
+    "gemeldet": "8 U 260/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:79",
+    "register": "diesel",
+    "nummer": 33
+  },
+  {
+    "id": 120,
+    "gemeldet": "13 S 1769/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:80",
+    "register": "diesel",
+    "nummer": 34
+  },
+  {
+    "id": 121,
+    "gemeldet": "16 U 1447/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:81",
+    "register": "diesel",
+    "nummer": 35
+  },
+  {
+    "id": 122,
+    "gemeldet": "22 U 193/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:82",
+    "register": "diesel",
+    "nummer": 36
+  },
+  {
+    "id": 123,
+    "gemeldet": "1 U 10/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:83",
+    "register": "diesel",
+    "nummer": 37
+  },
+  {
+    "id": 124,
+    "gemeldet": "22 U 93/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:84",
+    "register": "diesel",
+    "nummer": 38
+  },
+  {
+    "id": 125,
+    "gemeldet": "22 U 43/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:85",
+    "register": "diesel",
+    "nummer": 39
+  },
+  {
+    "id": 126,
+    "gemeldet": "1 S 64/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:86",
+    "register": "diesel",
+    "nummer": 40
+  },
+  {
+    "id": 127,
+    "gemeldet": "6 S 166/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:87",
+    "register": "diesel",
+    "nummer": 41
+  },
+  {
+    "id": 128,
+    "gemeldet": "16 U 395/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:88",
+    "register": "diesel",
+    "nummer": 42
+  },
+  {
+    "id": 129,
+    "gemeldet": "8 U 467/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:89",
+    "register": "diesel",
+    "nummer": 43
+  },
+  {
+    "id": 130,
+    "gemeldet": "43 U 6/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:90",
+    "register": "diesel",
+    "nummer": 44
+  },
+  {
+    "id": 131,
+    "gemeldet": "8 U 18/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:91",
+    "register": "diesel",
+    "nummer": 45
+  },
+  {
+    "id": 132,
+    "gemeldet": "8 U 434/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:92",
+    "register": "diesel",
+    "nummer": 46
+  },
+  {
+    "id": 133,
+    "gemeldet": "29 U 1068/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:93",
+    "register": "diesel",
+    "nummer": 47
+  },
+  {
+    "id": 134,
+    "gemeldet": "13 U 503/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:94",
+    "register": "diesel",
+    "nummer": 48
+  },
+  {
+    "id": 135,
+    "gemeldet": "13 U 142/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:95",
+    "register": "diesel",
+    "nummer": 49
+  },
+  {
+    "id": 136,
+    "gemeldet": "316 O 79/24",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:96",
+    "register": "diesel",
+    "nummer": 50
+  },
+  {
+    "id": 137,
+    "gemeldet": "13 U 250/22",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:97",
+    "register": "diesel",
+    "nummer": 51
+  },
+  {
+    "id": 138,
+    "gemeldet": "4 O 236/23",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:98",
+    "register": "diesel",
+    "nummer": 52
+  },
+  {
+    "id": 139,
+    "gemeldet": "29 U 8707/21",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:99",
+    "register": "diesel",
+    "nummer": 53
+  },
+  {
+    "id": 140,
+    "gemeldet": "XI ZB 3/16",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/bank-und-kapitalmarktrecht/anspruchsschreiben-prospekthaftung/README.md:42",
+    "register": "bgh",
+    "nummer": 6
+  },
+  {
+    "id": 141,
+    "gemeldet": "VIII ZR 232/15",
+    "fundort": "eigenbedarfskuendigungschecker/references/rechtsstand-und-entscheidungen.md:29",
+    "register": "bgh",
+    "nummer": 7
+  },
+  {
+    "id": 142,
+    "gemeldet": "VIII ZR 276/23",
+    "fundort": "eigenbedarfskuendigungschecker/references/rechtsstand-und-entscheidungen.md:37",
+    "register": "bgh",
+    "nummer": 8
+  },
+  {
+    "id": 143,
+    "gemeldet": "VIII ZR 44/16",
+    "fundort": "eigenbedarfskuendigungschecker/references/rechtsstand-und-entscheidungen.md:45",
+    "register": "bgh",
+    "nummer": 9
+  },
+  {
+    "id": 144,
+    "gemeldet": "XII ZB 565/15",
+    "fundort": "fachanwalt-familienrecht/wechselmodell-werkstatt/Werkstattprompt.md:15",
+    "register": "bgh",
+    "nummer": 36
+  },
+  {
+    "id": 145,
+    "gemeldet": "XII ZB 565/15",
+    "fundort": "fachanwalt-familienrecht/wechselmodell-werkstatt/Werkstattprompt.md:15",
+    "register": "bgh",
+    "nummer": 36
+  },
+  {
+    "id": 146,
+    "gemeldet": "XII ZB 565/15",
+    "fundort": "fachanwalt-familienrecht/wechselmodell-werkstatt/Werkstattprompt.md:15",
+    "register": "bgh",
+    "nummer": 36
+  },
+  {
+    "id": 147,
+    "gemeldet": "IV ZR 32/24",
+    "fundort": "fachanwalt-versicherungsrecht/skills/deckungsanfrage-pruefen/FACHINHALT.md:113",
+    "register": "bgh",
+    "nummer": 10
+  },
+  {
+    "id": 148,
+    "gemeldet": "IV ZR 86/24",
+    "fundort": "fachanwalt-versicherungsrecht/skills/deckungsanfrage-pruefen/FACHINHALT.md:114",
+    "register": "bgh",
+    "nummer": 11
+  },
+  {
+    "id": 149,
+    "gemeldet": "II ZR 173/04",
+    "fundort": "gesellschaftervereinbarung/references/rechtsquellen.md:28",
+    "register": "bgh",
+    "nummer": 12
+  },
+  {
+    "id": 150,
+    "gemeldet": "II ZR 275/14",
+    "fundort": "gesellschaftervereinbarung/references/rechtsquellen.md:38",
+    "register": "bgh",
+    "nummer": 13
+  },
+  {
+    "id": 151,
+    "gemeldet": "V ZR 77/22",
+    "fundort": "grosskanzlei-corporate-ma/skills/due-diligence-bericht/FACHINHALT.md:28",
+    "register": "bgh",
+    "nummer": 14
+  },
+  {
+    "id": 152,
+    "gemeldet": "VIII ZR 266/14",
+    "fundort": "mietchecker/references/hauptworkflow-entscheidungen.md:5",
+    "register": "bgh",
+    "nummer": 15
+  },
+  {
+    "id": 153,
+    "gemeldet": "EnVR 41/20",
+    "fundort": "quality/source-audits/2026-09-30/zivil-wirtschaft.md:61",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "EnVR 41/20",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2022/2022099.html",
+      "stelle": "BGH-Pressemitteilung 099/2022, 30.06.2022, Überschrift und erster Absatz",
+      "befund": "Die Mitteilung meldet den Ruhestand von Dr. Raum. Der Prüfbericht verwendet sie zutreffend als Gegenbeleg für die behauptete EEG-Fundstelle.",
+      "grenze": "Die Zuordnung zum 05.07.2022 ist nicht verifiziert. BGH-PDF-Pfad 404, kein Aktenzeichentreffer bei NeuRIS oder Open Legal Data. Keine Aussage zum Anlagenbegriff ableiten.",
+      "status": "teilweise"
+    }
+  },
+  {
+    "id": 154,
+    "gemeldet": "LwZB 2/15",
+    "fundort": "quality/source-audits/2026-10-01-breit/oeffentlich.md:27",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "2016-04-29",
+      "az": "BLw 2/15",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/UebrigeSenate/LdwS/2015/BLw___2-15.pdf?__blob=publicationFile&v=1",
+      "stelle": "Beschluss, Leitsätze zu §§ 4, 8 LPachtVG und Rn. 20–22",
+      "befund": "Unterliegt der Verkauf dem siedlungsrechtlichen Vorkaufsrecht, führt die eng damit verbundene Verpachtung durch den Verkäufer an den Käufer zu einer ungesunden Verteilung der Bodennutzung. Dies rechtfertigt die Aufhebung des Landpachtvertrags.",
+      "grenze": "Das amtliche Aktenzeichen lautet BLw 2/15. LwZB 2/15 bezeichnet im Prüfbericht ausdrücklich den früheren Fehler. Keine allgemeine Aussage zur Hoferbfolge.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 155,
+    "gemeldet": "I ZR 129/25",
+    "fundort": "quality/source-audits/2026-11-16-workflows/README.md:21",
+    "register": "linkziele",
+    "nummer": 162
+  },
+  {
+    "id": 156,
+    "gemeldet": "I ZR 129/25",
+    "fundort": "quality/source-audits/2026-11-16-workflows/README.md:21",
+    "register": "linkziele",
+    "nummer": 162
+  },
+  {
+    "id": 157,
+    "gemeldet": "VIII ZR 66/20",
+    "fundort": "quality/source-audits/weg-hausverwaltung-2026-10-02/miet-datenschutz-quellen.md:83",
+    "register": "bgh",
+    "nummer": 42
+  },
+  {
+    "id": 158,
+    "gemeldet": "XII ZR 8/21",
+    "fundort": "rechtsabteilung-forderungsmanagement-immobilienunternehmen/references/rechtsprechungsradar-mietrecht-2021-2026.md:97",
+    "register": "bgh",
+    "nummer": 94
+  },
+  {
+    "id": 159,
+    "gemeldet": "VI ZR 937/20",
+    "fundort": "schadensregulierung/references/haftung-und-regulierung.md:34",
+    "register": "bgh",
+    "nummer": 16
+  },
+  {
+    "id": 160,
+    "gemeldet": "XI ZR 562/15",
+    "fundort": "agb-werkstatt/references/rechtsprechung.md:12",
+    "register": "weitere",
+    "nummer": 29
+  },
+  {
+    "id": 161,
+    "gemeldet": "IV ZB 15/24",
+    "fundort": "allgemeines-notariat/allgemeines-notariat-schnellstart.md:16",
+    "register": "weitere",
+    "nummer": 30
+  },
+  {
+    "id": 162,
+    "gemeldet": "IV ZB 37/23",
+    "fundort": "allgemeines-notariat/allgemeines-notariat-schnellstart.md:17",
+    "register": "weitere",
+    "nummer": 31
+  },
+  {
+    "id": 163,
+    "gemeldet": "V ZB 41/26",
+    "fundort": "allgemeines-notariat/allgemeines-notariat-schnellstart.md:23",
+    "register": "weitere",
+    "nummer": 32
+  },
+  {
+    "id": 164,
+    "gemeldet": "III ZR 182/25",
+    "fundort": "allgemeines-notariat/allgemeines-notariat-schnellstart.md:5",
+    "register": "weitere",
+    "nummer": 33
+  },
+  {
+    "id": 165,
+    "gemeldet": "III ZR 121/12",
+    "fundort": "allgemeines-notariat/allgemeines-notariat-werkstatt.md:33",
+    "register": "weitere",
+    "nummer": 34
+  },
+  {
+    "id": 166,
+    "gemeldet": "V ZB 37/24",
+    "fundort": "allgemeines-notariat/allgemeines-notariat-werkstatt.md:87",
+    "register": "weitere",
+    "nummer": 32
+  },
+  {
+    "id": 167,
+    "gemeldet": "V ZB 37/24",
+    "fundort": "allgemeines-notariat/allgemeines-notariat-werkstatt.md:87",
+    "register": "weitere",
+    "nummer": 35
+  },
+  {
+    "id": 168,
+    "gemeldet": "37 C 324/25",
+    "fundort": "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.md:52",
+    "register": "diesel",
+    "nummer": 6
+  },
+  {
+    "id": 169,
+    "gemeldet": "8 A 2361/22",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/verkehrsrecht/anhorung-verkehrsordnungswidrigkeit/anhorung-verkehrsordnungswidrigkeit.md:69",
+    "register": "weitere",
+    "nummer": 36
+  },
+  {
+    "id": 170,
+    "gemeldet": "1 BvR 347/98",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/arzneimittel-off-label-und-lifestyle-abgrenzung/FACHINHALT.md:87",
+    "register": "weitere",
+    "nummer": 12
+  },
+  {
+    "id": 171,
+    "gemeldet": "1 BvL 10/10",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/asylbewerberleistungsgesetz-und-gesundheitsversorgung/FACHINHALT.md:88",
+    "register": "weitere",
+    "nummer": 13
+  },
+  {
+    "id": 172,
+    "gemeldet": "1 BvR 673/17",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/krankenversicherung-psychotherapie-kostenerstattung/FACHINHALT.md:89",
+    "pruefung": {
+      "gericht": "BVerfG",
+      "az": "1 BvR 673/17",
+      "datum": "2019-03-26",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KVRE430551901/KVRE430551901.html",
+      "stelle": "Beschluss, Leitsätze 1–4 und Rn. 61, 77, 95, 111",
+      "befund": "Der vollständige Ausschluss der Stiefkindadoption in nichtehelichen Familien verletzte Art. 3 Abs. 1 GG. Die Entscheidung regelt weder den Zugang zu Psychotherapie noch die Kostenerstattung.",
+      "grenze": "Die spätere Wertfestsetzung vom 13.09.2019 zum selben Aktenzeichen ist ebenfalls kein Beleg. Für die Selbstbeschaffung die einschlägigen Voraussetzungen des SGB V prüfen.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 173,
+    "gemeldet": "1 BvR 209/07",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/krankenversicherung-selbststaendige-mindestbeitrag/FACHINHALT.md:97",
+    "pruefung": {
+      "gericht": "BVerfG",
+      "az": "1 BvR 209/07",
+      "datum": "2007-02-21",
+      "url": "https://www.bverwg.de/091006B8PKH11.06.0",
+      "stelle": "Verfahrensgang bei dejure 2007,80029. Amtlicher Vorbeschluss BVerwG, 09.10.2006, 8 PKH 11.06, Rn. 1–3",
+      "befund": "Das verwaltungsgerichtliche Ausgangsverfahren betraf PKH für eine Nichtzulassungsbeschwerde, Vollmacht und Wiederaufgreifen. Kein belastbarer Beleg für die Verfassungsmäßigkeit von Mindestbeiträgen freiwilliger GKV-Mitglieder.",
+      "grenze": "Datum des BVerfG aus dem Register. Bei BVerfG, NeuRIS und Open Legal Data kein zugehöriger Beschlussvolltext. Keine Gründe des BVerwG dem BVerfG zuschreiben.",
+      "status": "teilweise"
+    }
+  },
+  {
+    "id": 174,
+    "gemeldet": "1 BvR 2019/17",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/pkv-basistarif-standardtarif-notlagentarif/FACHINHALT.md:99",
+    "pruefung": {
+      "gericht": "BVerfG",
+      "az": "1 BvR 2019/17",
+      "datum": "",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung?fileNumber=1%20BvR%202019%2F17",
+      "stelle": "Aktenzeichensuche in NeuRIS, Open Legal Data und dejure ohne Treffer",
+      "befund": "Dem Basistarif und der Beitragsberechnung ließ sich unter diesem Aktenzeichen kein publizierter Entscheidungsinhalt zuordnen. Das benachbarte Jahr 2016 bezeichnet andere Verfahren.",
+      "grenze": "Kein Schluss auf Nichtexistenz. Tarifzugang und Tarifwechsel getrennt aus dem jeweils maßgeblichen Regelwerk prüfen. Keine Vermutung einer bestimmten verfassungsgerichtlichen Bewertung.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 175,
+    "gemeldet": "1 BvR 2556/15",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/transidentitaet-geschlechtsangleichende-behandlung/FACHINHALT.md:90",
+    "pruefung": {
+      "gericht": "BVerfG",
+      "az": "1 BvR 2556/15",
+      "datum": "",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung?fileNumber=1%20BvR%202556%2F15",
+      "stelle": "NeuRIS mit Aktenzeichen und Volltextsuche, Open Legal Data und dejure ohne Entscheidungsnachweis",
+      "befund": "Der Hinweis auf Selbstbestimmung ist unter dem genannten Aktenzeichen nicht belegt. Aus einem allgemeinen Persönlichkeitsrecht folgt allein keine Entscheidung über den Leistungskatalog der gesetzlichen Krankenversicherung.",
+      "grenze": "Methodenbewertung, konkrete Behandlung und Anspruchsvoraussetzungen gesondert untersuchen. Ohne Original die behauptete grundrechtliche Aussage nicht zitieren.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 176,
+    "gemeldet": "1 BvR 100/15",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/versorgungsbezuege-und-doppelverbeitragung/FACHINHALT.md:84",
+    "register": "weitere",
+    "nummer": 14
+  },
+  {
+    "id": 177,
+    "gemeldet": "1 BvL 3/18",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/versorgungsbezuege-und-doppelverbeitragung/FACHINHALT.md:99",
+    "pruefung": {
+      "gericht": "BVerfG",
+      "az": "1 BvL 3/18",
+      "datum": "2022-04-07",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KVRE448432201/KVRE448432201.html",
+      "stelle": "Beschluss 1 BvL 3/18 u. a., Tenor 1, Rn. 238, 248 und 255",
+      "befund": "Die Vorlage betraf die kinderzahlunabhängige Beitragsbelastung von Eltern in der sozialen Pflegeversicherung. Sie trägt keine Aussage zur fehlenden steuerlichen Förderung einer Direktversicherung. Die Angabe August 2023 ist falsch.",
+      "grenze": "Die geprüfte Ersatzentscheidung BVerfG vom 28.09.2010, 1 BvR 1660/08, Rn. 15–16 stellt bei privater Fortführung auf den Wechsel zum Arbeitnehmer als Versicherungsnehmer ab.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 178,
+    "gemeldet": "V R 7/26",
+    "fundort": "quality/ki-native-kanzlei/verguetung-vertraege-quellen.md:31",
+    "pruefung": {
+      "gericht": "BFH",
+      "datum": "",
+      "az": "V R 7/26",
+      "url": "https://www.bundesfinanzhof.de/de/anhaengige-verfahren/recherche-aktuelle-verfahren/detail/STAH260500007/",
+      "stelle": "Amtliches Verfahrensregister STAH260500007, Aufnahme 19.06.2026, Vorinstanz FG Köln 9 K 1892/22",
+      "befund": "V R 7/26 bezeichnet die Revision zum Zeitpunkt des Vorsteuerabzugs bei ursprünglich nicht berichtigungsfähiger Abrechnung und erst später eingegangener Berichtigung. Die Streitjahre sind 2007 und 2008.",
+      "grenze": "Der 19.06.2026 ist ein Aufnahmedatum. Der Registertext belegt die Fragestellung, keine Entscheidung über den Abzug. Den Zulassungsbeschluss V B 11/25 gesondert führen.",
+      "status": "teilweise"
+    }
+  },
+  {
+    "id": 179,
+    "gemeldet": "V R 7/26",
+    "fundort": "quality/source-audits/2026-11-10/README.md:17",
+    "pruefung": {
+      "gericht": "BFH",
+      "datum": "",
+      "az": "V R 7/26",
+      "url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202650044/",
+      "stelle": "BFH, Beschluss vom 26.02.2026 – V B 11/25, Tenor Nr. 2 und Rn. 2, ECLI:DE:BFH:2026:B.260226.VB11.25.0",
+      "befund": "Der Beschluss lässt die Revision gegen FG Köln vom 15.11.2024 – 9 K 1892/22 zu. Genau dieses Ausgangsurteil nennt der gesonderte Registereintrag V R 7/26. Die allgemeine BFH-Suchseite genügt zur Zuordnung nicht.",
+      "grenze": "Kein Sachurteil unter V R 7/26 gefunden. Aus der Zulassung folgt weder eine Rückwirkung der Rechnungsberichtigung noch der Verfahrensstand der getrennten europäischen Überprüfung C-167/26 RX.",
+      "status": "teilweise"
+    }
+  },
+  {
+    "id": 180,
+    "gemeldet": "V ZR 213/21",
+    "fundort": "bautraegervertrag-pruefer/bautraegervertrag-pruefer-schnellstart.md:41",
+    "register": "bgh",
+    "nummer": 3
+  },
+  {
+    "id": 181,
+    "gemeldet": "VII ZR 241/22",
+    "fundort": "bautraegervertrag-pruefer/bautraegervertrag-pruefer-schnellstart.md:41",
+    "register": "bgh",
+    "nummer": 18
+  },
+  {
+    "id": 182,
+    "gemeldet": "XI ZR 395/21",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/bank-und-kapitalmarktrecht/anspruchsschreiben-prospekthaftung/README.md:42",
+    "register": "bgh",
+    "nummer": 19
+  },
+  {
+    "id": 183,
+    "gemeldet": "II ZR 210/06",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/bank-und-kapitalmarktrecht/anspruchsschreiben-prospekthaftung/README.md:43",
+    "register": "bgh",
+    "nummer": 20
+  },
+  {
+    "id": 184,
+    "gemeldet": "VII ZR 34/20",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/bau-und-architektenrecht/bauvertrag-vob-b/README.md:57",
+    "register": "bgh",
+    "nummer": 21
+  },
+  {
+    "id": 185,
+    "gemeldet": "IV ZB 12/22",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/erbrecht/anfechtung-erbausschlagung/README.md:49",
+    "register": "bgh",
+    "nummer": 22
+  },
+  {
+    "id": 186,
+    "gemeldet": "IV ZB 37/23",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/erbrecht/anfechtung-erbausschlagung/README.md:50",
+    "register": "bgh",
+    "nummer": 23
+  },
+  {
+    "id": 187,
+    "gemeldet": "IV ZB 16/22",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/erbrecht/antrag-gemeinschaftlicher-erbschein-miterben/README.md:32",
+    "register": "bgh",
+    "nummer": 24
+  },
+  {
+    "id": 188,
+    "gemeldet": "XI ZR 440/15",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/erbrecht/erbfolge-pruefvermerk-gesetzlich-gewillkuert/README.md:32",
+    "register": "bgh",
+    "nummer": 25
+  },
+  {
+    "id": 189,
+    "gemeldet": "IV ZR 193/19",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/erbrecht/nachlassverzeichnis-notariell-vorbereitung/README.md:50",
+    "register": "bgh",
+    "nummer": 26
+  },
+  {
+    "id": 190,
+    "gemeldet": "IV ZR 189/20",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/erbrecht/nachlassverzeichnis-notariell-vorbereitung/README.md:51",
+    "register": "bgh",
+    "nummer": 27
+  },
+  {
+    "id": 191,
+    "gemeldet": "I ZB 40/23",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/erbrecht/nachlassverzeichnis-notariell-vorbereitung/README.md:52",
+    "register": "bgh",
+    "nummer": 28
+  },
+  {
+    "id": 192,
+    "gemeldet": "IV ZB 31/22",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/erbrecht/nachlassverzeichnis-notariell-vorbereitung/README.md:53",
+    "register": "bgh",
+    "nummer": 29
+  },
+  {
+    "id": 193,
+    "gemeldet": "IV ZR 313/17",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/erbrecht/stufenklage-pflichtteil/README.md:42",
+    "register": "bgh",
+    "nummer": 30
+  },
+  {
+    "id": 194,
+    "gemeldet": "XII ZB 357/18",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/familienrecht/antrag-betreuungsunterhalt-1615l-bgb/README.md:26",
+    "register": "bgh",
+    "nummer": 31
+  },
+  {
+    "id": 195,
+    "gemeldet": "XII ZR 109/05",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/familienrecht/antrag-betreuungsunterhalt-1615l-bgb/README.md:27",
+    "register": "bgh",
+    "nummer": 32
+  },
+  {
+    "id": 196,
+    "gemeldet": "XII ZB 419/15",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/familienrecht/antrag-gemeinsame-sorge-1626a-bgb/README.md:48",
+    "register": "bgh",
+    "nummer": 33
+  },
+  {
+    "id": 197,
+    "gemeldet": "XII ZB 601/15",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/familienrecht/antrag-gemeinsame-sorge-1626a-bgb/README.md:49",
+    "register": "bgh",
+    "nummer": 34
+  },
+  {
+    "id": 198,
+    "gemeldet": "XII ZB 55/17",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/familienrecht/antrag-mehrbedarf-sonderbedarf-kindesunterhalt/README.md:26",
+    "register": "bgh",
+    "nummer": 35
+  },
+  {
+    "id": 199,
+    "gemeldet": "XII ZB 565/15",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/familienrecht/antrag-mehrbedarf-sonderbedarf-kindesunterhalt/README.md:27",
+    "register": "bgh",
+    "nummer": 36
+  },
+  {
+    "id": 200,
+    "gemeldet": "XII ZB 508/23",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/familienrecht/antrag-zugewinnausgleich-folgesache/README.md:42",
+    "register": "bgh",
+    "nummer": 37
+  },
+  {
+    "id": 201,
+    "gemeldet": "XII ZB 558/23",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/familienrecht/antrag-zugewinnausgleich-folgesache/README.md:43",
+    "register": "bgh",
+    "nummer": 38
+  },
+  {
+    "id": 202,
+    "gemeldet": "VIII ZR 93/15",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/mietrecht-und-wohnungseigentumsrecht/betriebskostenabrechnung-widerspruch/README.md:51",
+    "register": "bgh",
+    "nummer": 39
+  },
+  {
+    "id": 203,
+    "gemeldet": "VIII ZR 118/19",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/mietrecht-und-wohnungseigentumsrecht/betriebskostenabrechnung-widerspruch/README.md:53",
+    "register": "bgh",
+    "nummer": 40
+  },
+  {
+    "id": 204,
+    "gemeldet": "VIII ZR 230/21",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/mietrecht-und-wohnungseigentumsrecht/betriebskostenabrechnung-widerspruch/README.md:53",
+    "register": "bgh",
+    "nummer": 41
+  },
+  {
+    "id": 205,
+    "gemeldet": "VIII ZR 66/20",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/mietrecht-und-wohnungseigentumsrecht/betriebskostenabrechnung-widerspruch/README.md:53",
+    "register": "bgh",
+    "nummer": 42
+  },
+  {
+    "id": 206,
+    "gemeldet": "I ZR 139/21",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/references/leitentscheidungen-anker.md:64",
+    "register": "bgh",
+    "nummer": 43
+  },
+  {
+    "id": 207,
+    "gemeldet": "I ZR 151/21",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/references/leitentscheidungen-anker.md:65",
+    "register": "bgh",
+    "nummer": 44
+  },
+  {
+    "id": 208,
+    "gemeldet": "VI ZR 166/19",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/urheber-und-medienrecht/gegendarstellungsanspruch/README.md:52",
+    "register": "bgh",
+    "nummer": 45
+  },
+  {
+    "id": 209,
+    "gemeldet": "IV ZR 65/19",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/versicherungsrecht/widerspruch-leistungsablehnung-bu/README.md:43",
+    "register": "bgh",
+    "nummer": 46
+  },
+  {
+    "id": 210,
+    "gemeldet": "IV ZR 101/20",
+    "fundort": "docs/experimentell/vorlagensammlung-recht/versicherungsrecht/widerspruch-leistungsablehnung-bu/README.md:43",
+    "register": "bgh",
+    "nummer": 47
+  },
+  {
+    "id": 211,
+    "gemeldet": "II ZR 88/16",
+    "fundort": "fachanwalt-insolvenz-sanierungsrecht/references/fachtexte-insolvenzpraxis/opos-titelabgleich-dreiwochen-liquiditaetsbruecke/FACHWEG.md:31",
+    "register": "bgh",
+    "nummer": 48
+  },
+  {
+    "id": 212,
+    "gemeldet": "III ZR 174/17",
+    "fundort": "forderungsmanagement-klagewerkstatt/skills/zinsberechnung-288-bgb/FACHINHALT.md:112",
+    "register": "bgh",
+    "nummer": 49
+  },
+  {
+    "id": 213,
+    "gemeldet": "II ZB 17/10",
+    "fundort": "gerichtsplugins/richter-amtsgericht-handelsregister/skills/01-anmeldung-pruefen-zustaendigkeit/SKILL.md:40",
+    "register": "bgh",
+    "nummer": 50
+  },
+  {
+    "id": 214,
+    "gemeldet": "II ZB 12/16",
+    "fundort": "gerichtsplugins/richter-amtsgericht-handelsregister/skills/01-anmeldung-pruefen-zustaendigkeit/SKILL.md:40",
+    "register": "bgh",
+    "nummer": 51
+  },
+  {
+    "id": 215,
+    "gemeldet": "II ZB 6/13",
+    "fundort": "gerichtsplugins/richter-amtsgericht-handelsregister/skills/01-anmeldung-pruefen-zustaendigkeit/SKILL.md:40",
+    "register": "bgh",
+    "nummer": 52
+  },
+  {
+    "id": 216,
+    "gemeldet": "VII ZR 362/99",
+    "fundort": "hoai-leistungsphasen-praxis/skills/lph8-bauueberwachung-strassenbau-asphalt-mischgut/FACHINHALT.md:83",
+    "register": "bgh",
+    "nummer": 53
+  },
+  {
+    "id": 217,
+    "gemeldet": "IX ZR 123/04",
+    "fundort": "krisenfrueherkennung-starug/skills/insolvenzantragspflicht-paragraph-15a-inso-und-drei-wochen-frist/FACHINHALT.md:111",
+    "register": "bgh",
+    "nummer": 54
+  },
+  {
+    "id": 218,
+    "gemeldet": "IX ZR 285/14",
+    "fundort": "krisenfrueherkennung-starug/skills/mandantenbrief-warnung-paragraph-starug/FACHINHALT.md:166",
+    "register": "bgh",
+    "nummer": 55
+  },
+  {
+    "id": 219,
+    "gemeldet": "IX ZR 56/22",
+    "fundort": "krisenfrueherkennung-starug/skills/mandantenbrief-warnung-paragraph-starug/FACHINHALT.md:167",
+    "register": "bgh",
+    "nummer": 56
+  },
+  {
+    "id": 220,
+    "gemeldet": "IX ZR 49/09",
+    "fundort": "mandantenanfragen-assistent/mandantenanfragen-assistent-schnellstart.md:23",
+    "register": "bgh",
+    "nummer": 57
+  },
+  {
+    "id": 221,
+    "gemeldet": "V ZR 89/22",
+    "fundort": "methodenlehre-buergerliches-recht/methodenlehre-buergerliches-recht-schnellstart.md:19",
+    "register": "bgh",
+    "nummer": 58
+  },
+  {
+    "id": 222,
+    "gemeldet": "VIII ZR 52/18",
+    "fundort": "mietchecker/references/hauptworkflow-entscheidungen.md:13",
+    "register": "bgh",
+    "nummer": 59
+  },
+  {
+    "id": 223,
+    "gemeldet": "VIII ZR 123/20",
+    "fundort": "mietchecker/references/hauptworkflow-entscheidungen.md:21",
+    "register": "bgh",
+    "nummer": 60
+  },
+  {
+    "id": 224,
+    "gemeldet": "VIII ZR 229/22",
+    "fundort": "mietchecker/references/hauptworkflow-entscheidungen.md:29",
+    "register": "bgh",
+    "nummer": 61
+  },
+  {
+    "id": 225,
+    "gemeldet": "VIII ZR 136/17",
+    "fundort": "mietrecht/skills/mieterhoehung-widersprechen/FACHINHALT.md:84",
+    "register": "bgh",
+    "nummer": 62
+  },
+  {
+    "id": 226,
+    "gemeldet": "VIII ZB 69/24",
+    "fundort": "mietrecht/skills/mieterhoehungsverlangen-erstellen/FACHINHALT.md:98",
+    "register": "bgh",
+    "nummer": 63
+  },
+  {
+    "id": 227,
+    "gemeldet": "VIII ZR 287/23",
+    "fundort": "mietrecht/skills/start-chronologie-fristen/FACHINHALT.md:232",
+    "register": "bgh",
+    "nummer": 64
+  },
+  {
+    "id": 228,
+    "gemeldet": "X ZR 89/07",
+    "fundort": "patentrecht/references/patentanmelder-anspruchswerkstatt.md:37",
+    "register": "bgh",
+    "nummer": 65
+  },
+  {
+    "id": 229,
+    "gemeldet": "I ZR 98/23",
+    "fundort": "quality/hauptskills-2026-11-18/oeffentlich-straf-quellen.md:556",
+    "register": "bgh",
+    "nummer": 66
+  },
+  {
+    "id": 230,
+    "gemeldet": "VII ZR 65/10",
+    "fundort": "quality/hildesheim-lebensakte/bau/quellen.md:7",
+    "register": "bgh",
+    "nummer": 67
+  },
+  {
+    "id": 231,
+    "gemeldet": "IX ZR 239/22",
+    "fundort": "quality/insolvenz-testakten/gutachten/fintech-darlehen-vertragsuebernahme-bremen.md:53",
+    "register": "bgh",
+    "nummer": 68
+  },
+  {
+    "id": 232,
+    "gemeldet": "IX ZR 122/23",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-bargeschaeft-vorkasse-rohstofflieferant-chemnitz.md:40",
+    "register": "bgh",
+    "nummer": 69
+  },
+  {
+    "id": 233,
+    "gemeldet": "IX ZR 72/20",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-bargeschaeft-vorkasse-rohstofflieferant-chemnitz.md:41",
+    "register": "bgh",
+    "nummer": 70
+  },
+  {
+    "id": 234,
+    "gemeldet": "IX ZR 129/22",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-bargeschaeft-vorkasse-rohstofflieferant-chemnitz.md:42",
+    "register": "bgh",
+    "nummer": 71
+  },
+  {
+    "id": 235,
+    "gemeldet": "IX ZR 7/12",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-gesellschafterdarlehen-cash-pool-regensburg.md:36",
+    "register": "bgh",
+    "nummer": 72
+  },
+  {
+    "id": 236,
+    "gemeldet": "IX ZR 178/16",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-inkongruente-deckung-zwangsvollstreckung-fuerth.md:44",
+    "register": "bgh",
+    "nummer": 73
+  },
+  {
+    "id": 237,
+    "gemeldet": "IX ZR 229/22",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-inkongruente-deckung-zwangsvollstreckung-fuerth.md:45",
+    "register": "bgh",
+    "nummer": 74
+  },
+  {
+    "id": 238,
+    "gemeldet": "IX ZR 107/22",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-kongruente-deckung-krankenkasse-nach-antrag-luebeck.md:44",
+    "register": "bgh",
+    "nummer": 75
+  },
+  {
+    "id": 239,
+    "gemeldet": "IX ZR 116/21",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-kongruente-deckung-krankenkasse-nach-antrag-luebeck.md:45",
+    "register": "bgh",
+    "nummer": 76
+  },
+  {
+    "id": 240,
+    "gemeldet": "IX ZR 55/15",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-kongruente-deckung-krankenkasse-nach-antrag-luebeck.md:46",
+    "register": "bgh",
+    "nummer": 77
+  },
+  {
+    "id": 241,
+    "gemeldet": "IX ZR 212/06",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-kontokorrent-rueckfuehrung-kreditlinie-mainz.md:39",
+    "register": "bgh",
+    "nummer": 78
+  },
+  {
+    "id": 242,
+    "gemeldet": "IX ZR 217/22",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-unentgeltlich-konzernsicherheit-upstream-stuttgart.md:35",
+    "register": "bgh",
+    "nummer": 79
+  },
+  {
+    "id": 243,
+    "gemeldet": "IX ZR 196/13",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-veedelwende-direktrueckzahlung-koeln.md:27",
+    "register": "bgh",
+    "nummer": 80
+  },
+  {
+    "id": 244,
+    "gemeldet": "IX ZR 32/12",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-veedelwende-zession-koeln.md:33",
+    "register": "bgh",
+    "nummer": 81
+  },
+  {
+    "id": 245,
+    "gemeldet": "IX ZR 173/23",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzanfechtung-veedelwende-zession-koeln.md:33",
+    "register": "bgh",
+    "nummer": 82
+  },
+  {
+    "id": 246,
+    "gemeldet": "IX ZR 167/18",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzplan-starug-planwerkstatt-metallbau-hansa.md:23",
+    "register": "bgh",
+    "nummer": 83
+  },
+  {
+    "id": 247,
+    "gemeldet": "IX ZR 270/03",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzrecht-forderungspruefung-mietkaution-berlin.md:25",
+    "register": "bgh",
+    "nummer": 84
+  },
+  {
+    "id": 248,
+    "gemeldet": "IX ZR 120/04",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzrecht-forderungspruefung-mietkaution-berlin.md:25",
+    "register": "bgh",
+    "nummer": 85
+  },
+  {
+    "id": 249,
+    "gemeldet": "IX ZR 223/01",
+    "fundort": "quality/insolvenz-testakten/gutachten/insolvenzverwaltung-nordlicht-handels-kiel.md:35",
+    "register": "bgh",
+    "nummer": 86
+  },
+  {
+    "id": 250,
+    "gemeldet": "XII ZB 474/21",
+    "fundort": "quality/ki-native-kanzlei/beruf-fristen-quellen.md:45",
+    "register": "bgh",
+    "nummer": 87
+  },
+  {
+    "id": 251,
+    "gemeldet": "XI ZR 220/10",
+    "fundort": "quality/legal/fintech-bremen-quellen.md:75",
+    "register": "bgh",
+    "nummer": 88
+  },
+  {
+    "id": 252,
+    "gemeldet": "II ZR 91/21",
+    "fundort": "quality/source-audits/2026-10-31-werkstatt/README.md:16",
+    "register": "bgh",
+    "nummer": 89
+  },
+  {
+    "id": 253,
+    "gemeldet": "V ZR 261/23",
+    "fundort": "rechtsabteilung-forderungsmanagement-immobilienunternehmen/references/erv-dokumentenproduktion.md:195",
+    "register": "bgh",
+    "nummer": 90
+  },
+  {
+    "id": 254,
+    "gemeldet": "VI ZB 22/23",
+    "fundort": "rechtsabteilung-forderungsmanagement-immobilienunternehmen/references/erv-dokumentenproduktion.md:196",
+    "register": "bgh",
+    "nummer": 91
+  },
+  {
+    "id": 255,
+    "gemeldet": "IX ZB 30/23",
+    "fundort": "rechtsabteilung-forderungsmanagement-immobilienunternehmen/references/erv-dokumentenproduktion.md:197",
+    "register": "bgh",
+    "nummer": 92
+  },
+  {
+    "id": 256,
+    "gemeldet": "VIII ZR 222/15",
+    "fundort": "rechtsabteilung-forderungsmanagement-immobilienunternehmen/references/hauptworkflow-entscheidungen.md:5",
+    "register": "bgh",
+    "nummer": 93
+  },
+  {
+    "id": 257,
+    "gemeldet": "XII ZR 8/21",
+    "fundort": "rechtsabteilung-forderungsmanagement-immobilienunternehmen/references/rechtsprechungsradar-mietrecht-2021-2026.md:71",
+    "register": "bgh",
+    "nummer": 94
+  },
+  {
+    "id": 258,
+    "gemeldet": "III ZR 81/24",
+    "fundort": "rechtsabteilung-forderungsmanagement-immobilienunternehmen/references/schriftsatz-und-argumentationsstandard.md:66",
+    "register": "bgh",
+    "nummer": 95
+  },
+  {
+    "id": 259,
+    "gemeldet": "IX ZR 129/22",
+    "fundort": "rechtsabteilung-forderungsmanagement-immobilienunternehmen/references/schriftsatz-und-argumentationsstandard.md:67",
+    "register": "bgh",
+    "nummer": 71
+  },
+  {
+    "id": 260,
+    "gemeldet": "IX ZR 209/23",
+    "fundort": "rechtsabteilung-forderungsmanagement-immobilienunternehmen/references/schriftsatz-und-argumentationsstandard.md:68",
+    "register": "bgh",
+    "nummer": 97
+  },
+  {
+    "id": 261,
+    "gemeldet": "VII ZR 191/23",
+    "fundort": "rechtsabteilung-forderungsmanagement-immobilienunternehmen/references/schriftsatz-und-argumentationsstandard.md:69",
+    "register": "bgh",
+    "nummer": 98
+  },
+  {
+    "id": 262,
+    "gemeldet": "II ZR 457/18",
+    "fundort": "testakten/insolvenz-asset-deal-chaincortex-ai-berlin/README.md:140",
+    "register": "bgh",
+    "nummer": 99
+  },
+  {
+    "id": 263,
+    "gemeldet": "1 StR 631/10",
+    "fundort": "testakten/steuerrecht-freiburg-oderkonto-schenkungsteuer/README.md:107",
+    "register": "bgh",
+    "nummer": 100
+  },
+  {
+    "id": 264,
+    "gemeldet": "1 StR 405/14",
+    "fundort": "testakten/steuerrecht-freiburg-oderkonto-schenkungsteuer/README.md:108",
+    "register": "bgh",
+    "nummer": 101
+  },
+  {
+    "id": 265,
+    "gemeldet": "1 StR 38/11",
+    "fundort": "testakten/steuerrecht-freiburg-oderkonto-schenkungsteuer/README.md:109",
+    "register": "bgh",
+    "nummer": 102
+  },
+  {
+    "id": 266,
+    "gemeldet": "II ZR 112/21",
+    "fundort": "wirtschaftsanwalt/references/fachquellen.md:53",
+    "register": "bgh",
+    "nummer": 103
+  },
+  {
+    "id": 267,
+    "gemeldet": "II ZR 88/16",
+    "fundort": "wirtschaftsanwalt/references/fachquellen.md:55",
+    "register": "bgh",
+    "nummer": 48
+  },
+  {
+    "id": 268,
+    "gemeldet": "II ZR 112/21",
+    "fundort": "zahlungsunfaehigkeits-und-ueberschuldungspruefer/zahlungsunfaehigkeits-und-ueberschuldungspruefer-werkstatt.md:60",
+    "register": "bgh",
+    "nummer": 103
+  },
+  {
+    "id": 269,
+    "gemeldet": "5 AZR 108/25",
+    "fundort": "fachanwalt-arbeitsrecht/skills/freistellungsklausel-sonderfall-edge-case/FACHINHALT.md:43",
+    "register": "weitere",
+    "nummer": 1
+  },
+  {
+    "id": 270,
+    "gemeldet": "5 AZR 108/25",
+    "fundort": "fachanwalt-arbeitsrecht/skills/freistellungsklausel-sonderfall-edge-case/FACHINHALT.md:43",
+    "register": "weitere",
+    "nummer": 1
+  },
+  {
+    "id": 271,
+    "gemeldet": "II ZR 3/04",
+    "fundort": "forderungsmanagement-klagewerkstatt/skills/forderung-gegen-gmbh-gesellschafter/FACHINHALT.md:142",
+    "register": "weitere",
+    "nummer": 5
+  },
+  {
+    "id": 272,
+    "gemeldet": "II ZR 178/99",
+    "fundort": "forderungsmanagement-klagewerkstatt/skills/forderung-gegen-gmbh-gesellschafter/FACHINHALT.md:143",
+    "register": "weitere",
+    "nummer": 6
+  },
+  {
+    "id": 273,
+    "gemeldet": "XI ZR 564/15",
+    "fundort": "forderungsmanagement-klagewerkstatt/skills/forderung-gegen-verbraucher/FACHINHALT.md:148",
+    "register": "weitere",
+    "nummer": 7
+  },
+  {
+    "id": 274,
+    "gemeldet": "VIII ZR 261/06",
+    "fundort": "forderungsmanagement-klagewerkstatt/skills/forderung-mietrueckstand-zahlungsklage/FACHINHALT.md:135",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "2007-10-31",
+      "az": "VIII ZR 261/06",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2006/VIII_ZR_261-06.pdf?__blob=publicationFile&v=1",
+      "stelle": "Urteil, Rn. 14–16",
+      "befund": "Bei objektiv unmöglicher Verbrauchsabrechnung billigte der Senat die Umlage von Heiz- und Warmwasserkosten nach Fläche unter Abzug von 15 Prozent im entschiedenen Fall.",
+      "grenze": "Der Altbeleg trägt keine Aussage zur Schonfrist. BGH 23.10.2024, VIII ZR 106/23, Leitsatz a, bestätigt die Beschränkung auf die fristlose Kündigung wegen Zahlungsverzugs.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 275,
+    "gemeldet": "VII ZR 162/00",
+    "fundort": "forderungsmanagement-klagewerkstatt/skills/forderung-werkvertrag-bau/FACHINHALT.md:120",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "VII ZR 162/00",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung?fileNumber=VII%20ZR%20162%2F00",
+      "stelle": "Kein nachgewiesener Altvolltext zur VOB/B",
+      "befund": "Die frühere Kurzangabe VOB/B und AGB bezeichnet weder eine Klausel noch den Personenkreis. Die herangezogene Ersatzentscheidung VII ZR 55/07 vom 24.07.2008 trägt nach Leitsatz a zu §§ 307 ff. BGB die Einzelkontrolle auch bei insgesamt vereinbarter VOB/B gegenüber Verbrauchern.",
+      "grenze": "Daraus keine allgemeine Gleichbehandlung von Verbraucher- und Unternehmerverträgen ableiten. Suche nach VII ZR 162/00 bei NeuRIS und Open Legal Data ohne Treffer. BGH-PDF-Pfad 404.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 276,
+    "gemeldet": "IX ZR 137/16",
+    "fundort": "forderungsmanagement-klagewerkstatt/skills/mahnung-aussergerichtlich-stufenmodell/FACHINHALT.md:112",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "IX ZR 137/16",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung?fileNumber=IX%20ZR%20137%2F16",
+      "stelle": "Kein nachgewiesener Altvolltext zum Einwurf-Einschreiben",
+      "befund": "Den behaupteten BGH-Nachweis für den Zugang konnte ich nicht bestätigen. BAG 30.01.2025, 2 AZR 68/24, Rn. 18, verneinte einen Anscheinsbeweis allein aus Einlieferungsbeleg und Sendungsverlauf.",
+      "grenze": "Der Ersatzbeleg betrifft eine Kündigung und lässt die Lage bei vollständig dokumentierter Zustellung offen. Auf Mahnungen nur als Beweishinweis übertragen. Suche nach IX ZR 137/16 bei NeuRIS und Open Legal Data ohne Treffer. Der BGH-Pfad lieferte eine Fehlerseite trotz HTTP 200.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 277,
+    "gemeldet": "IX ZR 12/86",
+    "fundort": "forderungsmanagement-klagewerkstatt/skills/mahnverfahren-beweislast-darlegungslast/FACHINHALT.md:142",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "IX ZR 12/86",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung?fileNumber=IX%20ZR%2012%2F86",
+      "stelle": "Kein nachgewiesener Altvolltext zur Beweislast",
+      "befund": "Der unbestimmte Verweis benennt keine beweisbedürftige Tatsache oder Vermutung. § 286 Abs. 1 ZPO regelt die freie Beweiswürdigung und ersetzt keine konkrete Regel zur Beweislast.",
+      "grenze": "Anspruchsbegründung, Einwendungen und gesetzliche Vermutungen getrennt zuordnen. Bei einem Aktenzeichen aus 1986 ist die digitale Überlieferung besonders unsicher. Suche nach IX ZR 12/86 bei NeuRIS und Open Legal Data ohne Treffer. BGH-PDF-Pfad 404. Normtext bei Buzer geprüft. Amtlicher Abruf HTTP 503.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 278,
+    "gemeldet": "IX ZR 113/13",
+    "fundort": "forderungsmanagement-klagewerkstatt/skills/verjaehrung-pruefen/FACHINHALT.md:100",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "IX ZR 113/13",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung?fileNumber=IX%20ZR%20113%2F13",
+      "stelle": "Kein nachgewiesener Altvolltext zu Verhandlungen",
+      "befund": "Für die Verjährungshemmung trägt der separat geprüfte BGH-Nachweis vom 26.10.2006, VII ZR 194/05, Rn. 10–11, einen weiten Verhandlungsbegriff. Ein Meinungsaustausch über den Schadensfall kann genügen.",
+      "grenze": "Eine sofortige eindeutige Ablehnung jedes Ersatzes ist gesondert zu prüfen. Aus einem einseitigen Schreiben allein ergibt sich kein Austausch. Suche nach IX ZR 113/13 bei NeuRIS und Open Legal Data ohne Treffer. BGH-PDF-Pfad 404.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 279,
+    "gemeldet": "3 StR 390/17",
+    "fundort": "internal-investigations-praxis/skills/mitarbeiterinterview-arbeitsrecht/FACHINHALT.md:61",
+    "register": "weitere",
+    "nummer": 10
+  },
+  {
+    "id": 280,
+    "gemeldet": "III ZR 17/18",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/abrechnung-goae-goz-und-erstattung/FACHINHALT.md:89",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "2018-12-20",
+      "az": "III ZR 17/18",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2018/III_ZR__17-18.pdf?__blob=publicationFile&v=1",
+      "stelle": "Beschluss, Leitsätze a und b, Rn. 11–12",
+      "befund": "Die erstmalige Klageerweiterung durch Anschlussberufung hemmt die Verjährung. Bei Wegfall durch rechtskräftige Zurückweisung der Hauptberufung lief die Hemmung sechs Monate nach.",
+      "grenze": "Zur GOÄ fehlt jeder Bezug. BGH 08.11.2007, III ZR 54/07, Leitsatz zu § 5 GOÄ, trägt die Abrechnung durchschnittlich schwieriger Leistungen zum jeweiligen Höchstsatz der Regelspanne. Überschreitungen gesondert prüfen.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 281,
+    "gemeldet": "B 1 KR 37/04 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/arzneimittel-off-label-und-lifestyle-abgrenzung/FACHINHALT.md:86",
+    "pruefung": {
+      "gericht": "BSG",
+      "az": "B 1 KR 37/04 R",
+      "datum": "",
+      "url": "https://www.sozialgerichtsbarkeit.de/api/public/entscheidungen/84914",
+      "stelle": "Fehlender Fund zu B 1 KR 37/04 R bei NeuRIS, Sozialgerichtsbarkeit, Open Legal Data und dejure. Gegenprobe BSG vom 19.03.2002, B 1 KR 37/00 R, Gründe II zur dreiteiligen Prüfung",
+      "befund": "Die genannte Dreierprüfung steht im Urteil mit dem Jahrgang 00. Es verlangt eine schwerwiegende Krankheit, fehlende andere Therapie und eine nach der Datenlage begründete Erfolgsaussicht für die Anwendung außerhalb der Zulassung.",
+      "grenze": "Der Link führt zum verifizierten Urteil B 1 KR 37/00 R. Keine Gleichsetzung mit der ungeklärten Altangabe 37/04 R oder eine Entscheidung über Lifestyle-Präparate.",
+      "status": "teilweise"
+    }
+  },
+  {
+    "id": 282,
+    "gemeldet": "B 12 KR 13/10 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/beitragsbemessung-kapitalauszahlung-betriebsrente/FACHINHALT.md:86",
+    "register": "weitere",
+    "nummer": 17
+  },
+  {
+    "id": 283,
+    "gemeldet": "B 12 KR 4/15 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/familienversicherung-kv-statusfeststellung/FACHINHALT.md:84",
+    "pruefung": {
+      "gericht": "BSG",
+      "az": "B 12 KR 4/15 R",
+      "datum": "2016-11-30",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KSRE137090214/KSRE137090214.html",
+      "stelle": "Tenor und Rn. 1, 13–14",
+      "befund": "Das Verfahren betraf Beiträge aus einer Schweizer Pensionskasse und mögliche Erstattung. Beide Revisionen waren unzureichend begründet und wurden als unzulässig verworfen.",
+      "grenze": "Keine Sachentscheidung zur Beitragspflicht und keine Auslegung der Einkommensgrenze für die Familienversicherung. Für diese Fragestellung ungeeignet.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 284,
+    "gemeldet": "IV ZR 84/11",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/heilpraktiker-alternative-medizin-und-tarifbedingungen/FACHINHALT.md:83",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "IV ZR 84/11",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung?fileNumber=IV%20ZR%2084%2F11",
+      "stelle": "Kein nachgewiesener Altvolltext zu Heilpraktikertarifen",
+      "befund": "Ein Anspruch auf Erstattung alternativer Heilmethoden kann diesem Aktenzeichen nicht sicher entnommen werden. § 305c Abs. 2 BGB verteilt das Risiko verbleibender Auslegungszweifel zulasten des AGB-Verwenders.",
+      "grenze": "Zunächst den konkreten Tarif und den vereinbarten Erstattungsumfang feststellen. Die Auslegungsregel begründet für sich keine bestimmte Leistungshöhe. Suche nach IV ZR 84/11 bei NeuRIS und Open Legal Data ohne Treffer. BGH-PDF-Pfad 404. Normtext bei Buzer geprüft. Amtlicher Abruf HTTP 503.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 285,
+    "gemeldet": "B 1 KR 2/22 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/hospiz-palliativversorgung-und-sapv/FACHINHALT.md:88",
+    "pruefung": {
+      "gericht": "BSG",
+      "az": "B 1 KR 2/22 R",
+      "datum": "2022-03-07",
+      "url": "https://www.sozialgerichtsbarkeit.de/api/public/entscheidungen/170482",
+      "stelle": "dejure 2022,25517, Verfahrensgang. LSG Niedersachsen-Bremen, 17.12.2021, L 16/4 KR 18/20, Tenor, erster Absatz des Tatbestands und Gründe zur Leistungsklage",
+      "befund": "Die Vorinstanz befasste sich mit Vergütung stationärer Krankenhausbehandlung eines Schlaganfallpatienten. Das Verfahren ist kein belastbarer Beleg für einen Anspruch auf spezialisierte ambulante Palliativversorgung.",
+      "grenze": "Datum der Revision laut dejure. Verlinkt ist die geprüfte Vorinstanz. Bundesvolltext über BSG, Sozialgerichtsbarkeit, NeuRIS und Open Legal Data nicht belegt. Ausgang der Revision offen.",
+      "status": "teilweise"
+    }
+  },
+  {
+    "id": 286,
+    "gemeldet": "B 1 KR 19/18 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/kinderkrankengeld-und-pflegezeit/FACHINHALT.md:87",
+    "pruefung": {
+      "gericht": "BSG",
+      "az": "B 1 KR 19/18 R",
+      "datum": "2019-05-28",
+      "url": "https://www.sozialgerichtsbarkeit.de/api/public/entscheidungen/106699",
+      "stelle": "Hessisches LSG, 25.01.2018, L 8 KR 114/17, Tatbestand und Beginn der Entscheidungsgründe. Aktenzeichen und Datum dritter Instanz im Datensatz, parallel dejure 2019,14140",
+      "befund": "Gegenstand war die Erstattung des Aufenthalts eines Pflegekindes bei der Mutter-Kind-Kur seiner Pflegemutter. Das ist eine andere Leistung als Kinderkrankengeld für einen wegen Kinderbetreuung ausfallenden Elternteil.",
+      "grenze": "Verlinkt ist die Vorinstanz. NeuRIS und Open Legal Data ohne passenden BSG-Volltext. Der Verfahrensgang lässt weder eine eigene Aussage des BSG zu § 45 SGB V noch das Ergebnis der Revision erkennen.",
+      "status": "teilweise"
+    }
+  },
+  {
+    "id": 287,
+    "gemeldet": "B 1 KR 7/17 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/kinderwunschbehandlung-ehe/FACHINHALT.md:96",
+    "pruefung": {
+      "gericht": "BSG",
+      "az": "B 1 KR 7/17 R",
+      "datum": "2017-11-07",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KSRE146340217/KSRE146340217.html",
+      "stelle": "Urteil, Rn. 1–2 und 11–14",
+      "befund": "Die Klägerin begehrte Liposuktionen wegen Lipödems. Das BSG nahm damals einen Naturalleistungsanspruch kraft Genehmigungsfiktion an. Es entschied nicht über Altersgrenzen künstlicher Befruchtung.",
+      "grenze": "Auch als allgemeine Fiktionsregel überholt. BSG vom 26.05.2020, B 1 KR 9/18 R, Leitsatz 1 und Rn. 16–20 gibt den eigenständigen Naturalleistungsanspruch ausdrücklich auf.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 288,
+    "gemeldet": "B 12 KR 26/09 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/krankenkasse-und-insolvenz-beitragsschuld/FACHINHALT.md:87",
+    "pruefung": {
+      "gericht": "BSG",
+      "az": "B 12 KR 26/09 R",
+      "datum": "",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung?fileNumber=B%2012%20KR%2026%2F09%20R",
+      "stelle": "Aktenzeichen bei NeuRIS und Open Legal Data, zusätzlich Sozialgerichtsbarkeit und dejure ohne Treffer",
+      "befund": "Die Behauptung, dieses Verfahren kläre GKV-Beiträge in der Insolvenz, ist unbelegt. Die generische BSG-Übersicht lässt weder den Zeitraum der Beitragsschuld noch den Verfahrensgegenstand erkennen.",
+      "grenze": "Keine Gerichtsregel über Masseverbindlichkeit oder Reichweite der Restschuldbefreiung ableiten. Zeitpunkt, Entstehung und insolvenzrechtliche Einordnung einzeln klären.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 289,
+    "gemeldet": "B 12 KR 22/18 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/krankenversicherung-arbeitgeberzuschuss-pkv-entgeltabrechnung/FACHINHALT.md:86",
+    "register": "weitere",
+    "nummer": 15
+  },
+  {
+    "id": 290,
+    "gemeldet": "B 12 KR 14/07 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/krankenversicherung-nichtversicherte-auffangpflichtversicherung/FACHINHALT.md:88",
+    "pruefung": {
+      "gericht": "BSG",
+      "az": "B 12 KR 14/07 R",
+      "datum": "2008-03-31",
+      "url": "https://www.sozialgerichtsbarkeit.de/api/public/entscheidungen/147025",
+      "stelle": "Bayerisches LSG, 27.03.2007, L 5 KR 234/05, Tatbestand und Entscheidungsgründe Abs. 1–2. Datum und Aktenzeichen der dritten Instanz laut Sozialgerichtsbarkeit",
+      "befund": "Die Vorinstanz ordnete eine 2004 ausgezahlte Kapitallebensversicherung der betrieblichen Altersversorgung zu. Der Streit betraf Beiträge aus Versorgungsbezügen eines bereits pflichtversicherten Rentners, keine rückwirkende Auffangversicherung.",
+      "grenze": "Das Datum bezeichnet nur den erfassten Verfahrensstand der dritten Instanz. dejure führt das Verfahren ohne Sachentscheidung. Kein BSG-Volltext in NeuRIS, Sozialgerichtsbarkeit oder Open Legal Data. Keine heutige Beitragsregel aus der Vorinstanz ableiten.",
+      "status": "teilweise"
+    }
+  },
+  {
+    "id": 291,
+    "gemeldet": "IV ZR 119/09",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/krankenversicherung-pkv-auslandsreise-ruecktransport-abrechnung/FACHINHALT.md:84",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "2010-02-24",
+      "az": "IV ZR 119/09",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2009/IV_ZR_119-09.pdf?__blob=publicationFile&v=1",
+      "stelle": "Urteil, Rn. 12–13 und 19–21",
+      "befund": "Die Berufsunfähigkeitsversicherung einer Auszubildenden erfasst die Berufsvorbereitung. Bei der Nachprüfung durfte der Versicherer den Übergang in die Berufsausübung hier nicht als Wechsel in einen anderen Beruf behandeln.",
+      "grenze": "Die Entscheidung trägt keine Regel zur Auslandsreisekrankenversicherung oder zum Rücktransport. Den versicherten Transportanlass anhand der vereinbarten Bedingungen prüfen.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 292,
+    "gemeldet": "IV ZR 255/17",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/krankenversicherung-pkv-beitragsanpassung-treuhaender-basistarif/FACHINHALT.md:88",
+    "register": "weitere",
+    "nummer": 18
+  },
+  {
+    "id": 293,
+    "gemeldet": "IV ZR 144/21",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/krankenversicherung-pkv-beitragsanpassung-treuhaender-basistarif/FACHINHALT.md:89",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "2022-01-26",
+      "az": "IV ZR 144/21",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2021/IV_ZR_144-21.pdf?__blob=publicationFile&v=1",
+      "stelle": "Urteil, Rn. 13 und 15–18",
+      "befund": "Der abschließende Katalog der Betriebsschließungsversicherung nach § 2 Nr. 2 ZBSV 08 erfasste weder COVID-19 noch SARS-CoV-2.",
+      "grenze": "Zur PKV-Beitragsanpassung sachfremd. Nach BGH 16.12.2020, IV ZR 294/19, Leitsatz, muss der Versicherer die auslösende Rechnungsgrundlage angeben. Die Höhe ihrer Veränderung muss er nicht mitteilen.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 294,
+    "gemeldet": "IV ZR 91/14",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/krankenversicherung-pkv-vertrag-antrag-betriebliche/FACHINHALT.md:98",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "IV ZR 91/14",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung?fileNumber=IV%20ZR%2091%2F14",
+      "stelle": "Kein nachgewiesener Altvolltext zur Vertragsanbahnung",
+      "befund": "Der frühere Sammelverweis belegt keine Frist bei Falschangaben. BGH 25.11.2015, IV ZR 277/14, Leitsatz, trennt die Fristen aus § 21 Abs. 3 VVG von der Zehnjahresfrist für die Arglistanfechtung nach § 124 Abs. 3 BGB.",
+      "grenze": "Die Ersatzentscheidung besagt nicht, dass Arglist bereits aus einer unvollständigen Gesundheitsangabe folgt. Suche nach IV ZR 91/14 bei NeuRIS und Open Legal Data ohne Treffer. BGH-PDF-Pfad 404.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 295,
+    "gemeldet": "B 1 KR 6/14 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/krankenversicherung-psychotherapie-kostenerstattung/FACHINHALT.md:88",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "",
+      "az": "B 1 KR 6/14 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/document?searchTerm=%22B%201%20KR%206%2F14%20R%22&size=10",
+      "stelle": "Exakte Suche im Rechtsinformationsportal des Bundes, kein Treffer",
+      "befund": "Ein Volltext zu Systemversagen oder zur behaupteten Begrenzung auf Kassenvergütung bei selbst beschaffter Psychotherapie ließ sich unter diesem Aktenzeichen nicht belegen.",
+      "grenze": "Keine pauschale Obergrenze ableiten. § 13 Abs. 3 SGB V stellt auf notwendige, ursächlich entstandene Kosten ab. Qualifikation nach § 95c SGB V prüfen.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 296,
+    "gemeldet": "B 1 KR 14/17 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/krankenversicherung-selbstbehalt-wahltarif-kuendigung/FACHINHALT.md:92",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "",
+      "az": "B 1 KR 14/17 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/document?searchTerm=%22B%201%20KR%2014%2F17%20R%22&size=10",
+      "stelle": "Aktenzeichensuche beim Bund ohne exakten Treffer. Ergänzende Suche in verfügbaren BSG-Terminübersichten ab 2018 ohne Fund.",
+      "befund": "Für die behauptete Prämienrückforderung und Bindung bei vorzeitigem Austritt aus dem Wahltarif fehlt ein nachprüfbarer Entscheidungsbeleg.",
+      "grenze": "Selbstbehalt nach § 53 Abs. 1 und dreijährige Mindestbindung nach Abs. 8 SGB V von der Rückforderung trennen. Abs. 9 regelt die Tariffinanzierung. Satzung und Härtefall prüfen.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 297,
+    "gemeldet": "B 12 KR 7/18 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/krankenversicherung-selbststaendige-mindestbeitrag/FACHINHALT.md:95",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "",
+      "az": "B 12 KR 7/18 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/document?searchTerm=%22B%2012%20KR%207%2F18%20R%22&size=10",
+      "stelle": "Bundesportal, Suche nach dem vollständigen Aktenzeichen ohne Ergebnis. Ergänzende Suche in verfügbaren BSG-Terminübersichten ab 2018 ohne Fund.",
+      "befund": "Die Zuschreibung zur Mindestbemessung freiwillig versicherter Selbstständiger blieb unbestätigt. Auch der genannte Monatsbetrag lässt sich so nicht belegen.",
+      "grenze": "§ 240 Abs. 4 Satz 1 SGB V setzt grundsätzlich pro Kalendertag ein Neunzigstel der monatlichen Bezugsgröße an. Beitragsjahr und Ausnahmen prüfen. § 27 SGB IV betrifft dagegen Erstattungsansprüche.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 298,
+    "gemeldet": "B 3 KS 2/16 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/kuenstlersozialkasse-und-krankenversicherung/FACHINHALT.md:86",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "2017-09-28",
+      "az": "B 3 KS 2/16 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KSRE139240214/KSRE139240214.html",
+      "stelle": "Urteil, Leitsatz und Rn. 23, 29–30",
+      "befund": "Der Verein veranstaltete eine politische Demonstration mit begleitendem Kulturprogramm. Nachhaltige Werbung oder Öffentlichkeitsarbeit für Dritte war kein wesentlicher Unternehmenszweck im Sinne von § 24 KSVG.",
+      "grenze": "Die Abgabepflicht des Verwerters ist von der Versicherungspflicht des einzelnen Künstlers zu trennen. Für dessen Mindesteinkommen § 3 KSVG prüfen.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 299,
+    "gemeldet": "B 1 KR 29/13 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/md-gutachten-angreifen-befundbericht-und-gegengutachten/FACHINHALT.md:100",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "2014-07-01",
+      "az": "B 1 KR 29/13 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KSRE139491517/KSRE139491517.html",
+      "stelle": "Urteil, Rn. 13–17, 22–23",
+      "befund": "Das Krankenhaus trug die Feststellungslast für eine erlösrelevante Hauptdiagnose. Das BSG unterschied nach damaligem Recht die sachlich-rechnerische Kontrolle der Abrechnung von der Auffälligkeitsprüfung.",
+      "grenze": "Nur der allgemeine Gedanke zur Feststellungslast ist übertragbar. Bei einem Versichertenwiderspruch Beweiswert des MD-Gutachtens und Akteneinsicht nach § 25 SGB X gesondert prüfen.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 300,
+    "gemeldet": "IV ZR 194/07",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/pkv-leistungspflicht-medizinische-notwendigkeit/FACHINHALT.md:86",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "IV ZR 194/07",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung?fileNumber=IV%20ZR%20194%2F07",
+      "stelle": "Kein nachgewiesener Altvolltext zur medizinischen Notwendigkeit",
+      "befund": "Aus dem Aktenzeichen konnte kein Prüfmaßstab gewonnen werden. § 192 Abs. 1 VVG verknüpft medizinisch notwendige Heilbehandlung wegen Krankheit oder Unfallfolgen mit dem vertraglich vereinbarten Leistungsumfang.",
+      "grenze": "§ 152 VAG betrifft den Basistarif. Seine Nennung belegt weder die konkrete medizinische Notwendigkeit noch eine bestimmte Höhe der Erstattung. Suche nach IV ZR 194/07 bei NeuRIS und Open Legal Data ohne Treffer. BGH-PDF-Pfad 404. Normtext bei Buzer geprüft. Amtlicher Abruf HTTP 503.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 301,
+    "gemeldet": "IV ZR 62/16",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/private-krankenversicherung-kuendigung-wechsel-und-schuld/FACHINHALT.md:95",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "IV ZR 62/16",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung?fileNumber=IV%20ZR%2062%2F16",
+      "stelle": "Kein nachgewiesener Altvolltext zur PKV-Kündigung",
+      "befund": "Der frühere Verweis trägt keine verifizierbare Aussage zur Kündigung. Bei einer die Pflicht aus § 193 Abs. 3 Satz 1 VVG erfüllenden Versicherung ist beim Versichererwechsel § 205 Abs. 6 VVG mit dem Nachweis lückenloser Anschlussversicherung maßgeblich.",
+      "grenze": "Den Nachweis grundsätzlich binnen zwei Monaten nach der Erklärung, bei späterem Kündigungstermin jenseits dieser Frist bis zu diesem Termin prüfen. Andere Kündigungstatbestände gesondert behandeln. Suche nach IV ZR 62/16 bei NeuRIS und Open Legal Data ohne Treffer. BGH-PDF-Pfad 404. Normtext bei Buzer geprüft. Amtlicher Abruf HTTP 503.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 302,
+    "gemeldet": "B 12 KR 10/17 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/rentner-krankenversicherung-der-rentner-kvdr/FACHINHALT.md:95",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "2018-04-12",
+      "az": "B 12 KR 10/17 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KSRE134431609/KSRE134431609.html",
+      "stelle": "Beschluss, Rn. 1, 3–5, 8–11",
+      "befund": "Die Revision zur Versicherung eines Schiffskapitäns wurde wegen verspäteter Begründung verworfen. Die Klägerin musste sich das Verschulden ihres Bevollmächtigten zurechnen lassen.",
+      "grenze": "Der Beschluss entscheidet keine Vorversicherungszeit in der Krankenversicherung der Rentner. Rahmenfrist, Belegung von neun Zehnteln der zweiten Hälfte und Kinderzeiten nach § 5 Abs. 1 Nr. 11 und Abs. 2 SGB V ermitteln.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 303,
+    "gemeldet": "B 1 KR 8/15 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/rueckforderung-unrecht-erstattungsstreit/FACHINHALT.md:86",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "2015-04-21",
+      "az": "B 1 KR 8/15 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KSRE141031517/KSRE141031517.html",
+      "stelle": "Urteil, Rn. 7, 9, 16–17",
+      "befund": "Die Kasse rechnete eine überzahlte Krankenhausvergütung auf. Für die neurologische Komplexbehandlung fehlte die vom OPS 2007 geforderte durchgehende ärztliche Besetzung im Fachgebiet Neurologie.",
+      "grenze": "Die Abrechnung zwischen Kasse und Krankenhaus trägt keine Aussage zum Vertrauensschutz eines Versicherten. Bei Leistungsbescheiden §§ 45, 48, 50 SGB X getrennt prüfen.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 304,
+    "gemeldet": "B 12 KR 3/10 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/sperrzeit-arbeitslosengeld-und-krankenversicherung/FACHINHALT.md:86",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "2011-11-09",
+      "az": "B 12 KR 3/10 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KSRE132491517/KSRE132491517.html",
+      "stelle": "Urteil, Rn. 13–17, 20–21",
+      "befund": "Nach der Kassenfusion löste der höhere Beitragssatz nach damaligem Recht ein Sonderkündigungsrecht aus. Der Kassenwechsel wurde wegen der verspäteten Bestätigung erst später wirksam.",
+      "grenze": "Das Urteil klärt keinen Versicherungsschutz während einer Sperrzeit. Für die Zeit ohne Arbeitslosengeld Ruhensgrund nach § 159 SGB III und Versicherung nach § 5 Abs. 1 Nr. 2 SGB V prüfen.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 305,
+    "gemeldet": "IV ZR 118/11",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/tarifwechsel-pkv-204-vvg/FACHINHALT.md:84",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "IV ZR 118/11",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/document?searchTerm=%22IV%20ZR%20118%2F11%22&size=60",
+      "stelle": "NeuRIS-Exaktsuche und Open Legal Data ohne Treffer, BGH-Dokumentpfad ohne Text",
+      "befund": "Der Altverweis IV ZR 118/11 im Tarifwechsel-Skill enthielt keine Entscheidungsgründe. Er belegt weder Zuschlagsfreiheit noch ein Recht zur Neueinstufung.",
+      "grenze": "Als eigenständige Vergleichsquelle gelesen, BGH 15.07.2015 – IV ZR 70/15, Rn. 11. Beim Wechsel aus einem Pauschaltarif kann die ursprüngliche Risikoklasse für einen Zuschlag im Zieltarif maßgeblich bleiben.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 306,
+    "gemeldet": "IV ZR 307/20",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/tarifwechsel-pkv-204-vvg/FACHINHALT.md:85",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "IV ZR 307/20",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/document?searchTerm=%22IV%20ZR%20307%2F20%22&size=60",
+      "stelle": "NeuRIS und Open Legal Data ohne Aktenzeichentreffer, BGH-Direktabruf ohne Volltext",
+      "befund": "Die Verbindung von IV ZR 307/20 mit Mehrleistungen beim Wechsel des PKV-Tarifs ließ sich nicht belegen. § 204 Abs. 1 Satz 1 Nr. 1 VVG knüpft die zusätzlichen Bedingungen an den Mehrschutz.",
+      "grenze": "Präziser Vergleichsfall im Volltext, BGH 13.04.2016 – IV ZR 393/15, Rn. 10. Für den Ausschluss objektiver Mehrleistungen bedarf es keines zusätzlich erhöhten persönlichen Risikos.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 307,
+    "gemeldet": "B 1 KR 14/12 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/transidentitaet-geschlechtsangleichende-behandlung/FACHINHALT.md:88",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "2012-11-13",
+      "az": "B 1 KR 14/12 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KSRE135031517/KSRE135031517.html",
+      "stelle": "Urteil, Leitsatz 1 und Rn. 15, 18, 22",
+      "befund": "Das Urteil entscheidet die Abrechnung einer Nieren- und Pankreastransplantation. Eine vorübergehende Funktionsstörung und ein ausgeräumter Abstoßungsverdacht genügten nicht für die höher vergütete Kodierung.",
+      "grenze": "Für geschlechtsangleichende Behandlung sachfremd. Bei körpermodifizierenden Maßnahmen die Methodenprüfung und den begrenzten Vertrauensschutzhinweis aus B 1 KR 16/22 R, Rn. 39, heranziehen.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 308,
+    "gemeldet": "B 2 U 23/14 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/unfallversicherung-oder-krankenkasse-zustaendigkeitsstrei/FACHINHALT.md:88",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "",
+      "az": "B 2 U 23/14 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/document?searchTerm=%22B%202%20U%2023%2F14%20R%22&size=10",
+      "stelle": "Exakte Suche nach dem Aktenzeichen beim Bund ohne Fundstelle",
+      "befund": "Die dem BSG zugeschriebene Definition des Arbeitsunfalls ist unter dieser Nummer nicht verifiziert. Daraus folgt auch keine Aussage zur Vorleistung der Krankenkasse.",
+      "grenze": "Arbeitsunfall nach § 8 Abs. 1 SGB VII und BSG, B 2 U 5/20 R, Rn. 13, prüfen. Für vorläufige Leistungen den zuerst angegangenen Träger nach § 43 SGB I ermitteln. § 105 SGB X betrifft die Erstattung an den unzuständigen Träger.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 309,
+    "gemeldet": "B 1 KR 7/15 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/vergleich-mit-krankenkasse-risiko-und-kosten/FACHINHALT.md:94",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "2015-04-21",
+      "az": "B 1 KR 7/15 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KSRE141061517/KSRE141061517.html",
+      "stelle": "Urteil, Leitsatz und Rn. 16–19",
+      "befund": "Die Kasse hatte die Rückforderung einer Krankenhausüberzahlung durch bloßen Zeitablauf nicht verwirkt. Eine Vereinbarung, die die Erstattung ausschloss, war gerade nicht festgestellt.",
+      "grenze": "Das Urteil beantwortet keine Auslegung einer Abgeltungsklausel. Für einen Vergleich nach § 54 SGB X Ungewissheit, beiderseitiges Nachgeben und Reichweite der Abgeltung festhalten.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 310,
+    "gemeldet": "B 2 U 5/20 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/verletztengeld-krankengeld-abgrenzung/FACHINHALT.md:86",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "2022-03-31",
+      "az": "B 2 U 5/20 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KSRE160140222/KSRE160140222.html",
+      "stelle": "Urteil, Rn. 13, 17–20",
+      "befund": "Das Verschlucken während einer Schulabschlussfeier war mangels spezifischer äußerer Einwirkung der versicherten Schülertätigkeit nicht zuzurechnen. Rn. 13 enthält die allgemeinen Voraussetzungen des Arbeitsunfalls.",
+      "grenze": "Als Beleg für die Höhe des Verletztengelds ungeeignet. Versicherungsfall, Leistungsanspruch und Berechnung nach §§ 8, 45, 47 SGB VII trennen.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 311,
+    "gemeldet": "B 12 KR 5/21 R",
+    "fundort": "krankenkassenrecht-krankenversicherung/skills/versorgungsbezuege-und-doppelverbeitragung/FACHINHALT.md:85",
+    "pruefung": {
+      "gericht": "BSG",
+      "datum": "",
+      "az": "B 12 KR 5/21 R",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/document?searchTerm=%22B%2012%20KR%205%2F21%20R%22&size=10",
+      "stelle": "Bundesportal, kein Treffer zum vollständigen Aktenzeichen. Ergänzende Suche in verfügbaren BSG-Terminübersichten ab 2018 ohne Fund.",
+      "befund": "Eine Entscheidung zur Berechnung des Freibetrags bei mehreren Versorgungsbezügen konnte unter dieser Nummer nicht nachgewiesen werden.",
+      "grenze": "Bei Pflichtversicherung erst die Freigrenze für die zusammenzurechnenden Einnahmen prüfen, dann den Freibetrag auf die Betriebsrenten nach § 226 Abs. 2 SGB V einmal berücksichtigen.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 312,
+    "gemeldet": "I R 36/14",
+    "fundort": "testakten/betriebspruefung-und-selbstanzeige-marquardt-handelsvertretung-augsburg/README.md:163",
+    "pruefung": {
+      "gericht": "BFH",
+      "datum": "",
+      "az": "I R 36/14",
+      "url": "https://www.bundesfinanzhof.de/de/entscheidungen/entscheidungen-online/?tx_solr%5BsearchTerms%5D%5Baktenzeichen%5D=I%20R%2036%2F14",
+      "stelle": "Amtliche BFH-Aktenzeichensuche I R 36/14 und NeuRIS ohne Treffer",
+      "befund": "Das auf der alten BFH-Startseite nicht lokalisierbare Urteil ist kein gesicherter Beleg für eine Funktionsverlagerung. § 1 Abs. 3b AStG verlangt eine Prüfung der Funktion einschließlich Chancen, Risiken und übertragener Vorteile.",
+      "grenze": "BFH 09.08.2023 – I R 54/19, Rn. 45–46, tatsächlich gelesen. Abgrenzung von einzelner Kundenbeziehung und organischem Unternehmensteil nach damaligem Recht. Die Fassung des Streitjahrs prüfen.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 313,
+    "gemeldet": "IV ZR 275/08",
+    "fundort": "testakten/bu-deckungsklage-pflegekraft-vogelweide-aachen/README.md:142",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "IV ZR 275/08",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/document?searchTerm=%22IV%20ZR%20275%2F08%22&size=60",
+      "stelle": "NeuRIS und Open Legal Data ohne passenden Nachweis, kein BGH-Dokument unter der erwarteten Adresse",
+      "befund": "Der Rechtsgedanke zur konkreten Berufsausübung ist tragfähig. Die Zuordnung zu IV ZR 275/08 blieb dagegen unbelegt.",
+      "grenze": "Der geprüfte BGH-Nachweis vom 14.12.2016 – IV ZR 527/15, Rn. 23 stützt die Rekonstruktion des zuletzt in gesunden Tagen ausgeübten Pflegeberufs. Spätere Einschränkungen gesondert erfassen.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 314,
+    "gemeldet": "IV ZR 199/22",
+    "fundort": "testakten/bu-deckungsklage-pflegekraft-vogelweide-aachen/README.md:143",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "IV ZR 199/22",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/document?searchTerm=%22IV%20ZR%20199%2F22%22&size=60",
+      "stelle": "Kein genauer Treffer bei NeuRIS oder Open Legal Data, BGH-Dokumentpfad ohne Text",
+      "befund": "IV ZR 199/22 ist als Beleg zum Rückkaufswert der Kapitallebensversicherung nicht verifiziert. Berechnungswert, Stornoabzug und Auszahlung sind verschiedene Größen.",
+      "grenze": "§ 169 Abs. 5 VVG und Übergangsrecht zum Vertrag von 2003 prüfen. BGH 14.11.2012 – IV ZR 198/10, Rn. 25 betrifft die Transparenz einer Modellrechnung zur fondsgebundenen Rentenversicherung, keine Berechnung dieses Altvertrags.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 315,
+    "gemeldet": "IV ZR 145/19",
+    "fundort": "testakten/bu-deckungsklage-pflegekraft-vogelweide-aachen/README.md:144",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "IV ZR 145/19",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/document?searchTerm=%22IV%20ZR%20145%2F19%22&size=60",
+      "stelle": "NeuRIS mit Aktenzeichen und Sachbegriffen sowie Open Legal Data ohne einschlägigen Treffer",
+      "befund": "Eine pauschal enge Auslegung von Sanktionsklauseln lässt sich mit IV ZR 145/19 hier nicht belegen. Für den Cyberfall sind Zeitpunkt der Zahlung, spätere Listung und Inhalt des Verbots getrennt zu bestimmen.",
+      "grenze": "§ 28 Abs. 2–4 VVG regelt Folgen vertraglicher Obliegenheitsverletzungen. Diese Norm klärt weder eigenständig den Tatbestand einer Sanktionsklausel noch ein gesetzliches Zahlungsverbot.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 316,
+    "gemeldet": "II ZR 234/07",
+    "fundort": "testakten/bu-deckungsklage-pflegekraft-vogelweide-aachen/README.md:145",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "2008-09-29",
+      "az": "II ZR 234/07",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2007/II_ZR_234-07.pdf?__blob=publicationFile&v=1",
+      "stelle": "Leitsatz b und Rn. 15–20, insbesondere Rn. 16–18, 20",
+      "befund": "Der BGH behandelt verbotene Auszahlungen und die Verjährung der Geschäftsführerhaftung nach § 43 Abs. 3 und 4 GmbHG. Die Frist beginnt jeweils mit der einzelnen Zahlung. Das Verjährenlassen der Ansprüche gegen sich selbst begründet hier keinen erneuten Anspruch.",
+      "grenze": "Kein Beleg für die Business Judgment Rule. Bei der Demenz-WG die konkrete Geschäftsführungsentscheidung, Pflicht und Schadensursache getrennt von der D&O-Deckung aufklären.",
+      "status": "volltext"
+    }
+  },
+  {
+    "id": 317,
+    "gemeldet": "VI ZR 10/24",
+    "fundort": "testakten/dsgvo-massenscanning-mietinteressenten-vermietercheck-app-essen/README.md:106",
+    "register": "weitere",
+    "nummer": 24
+  },
+  {
+    "id": 318,
+    "gemeldet": "X ZR 156/12",
+    "fundort": "testakten/fto-recherche-windkraft-rotorblattheizung-windsysteme-norderhof-eppendorfer-stadter/README.md:171",
+    "pruefung": {
+      "gericht": "BGH",
+      "datum": "",
+      "az": "X ZR 156/12",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/document?searchTerm=%22X%20ZR%20156%2F12%22&size=60",
+      "stelle": "NeuRIS-Exaktsuche ohne Treffer, BGH-Dokumentpfad ohne Volltext",
+      "befund": "Für die Äquivalenzprüfung zur Rotorblattheizung ist die Zuschreibung an X ZR 156/12 unbelegt. Die materielle Prüfaufgabe lässt sich mit einem anderen Leiturteil absichern.",
+      "grenze": "Der im aktuellen Text verlinkte BGH vom 12.03.2002 – X ZR 168/00, Schneidmesser I, S. 9–10 wurde im Original gelesen. Neben Gleichwirkung und Auffindbarkeit muss der Fachmann die abweichende Ausführung am Anspruch orientiert als gleichwertig ansehen.",
+      "status": "offen"
+    }
+  },
+  {
+    "id": 319,
+    "gemeldet": "I ZR 251/99",
+    "fundort": "testakten/kanzleigruendung-rechtsanwaltsgesellschaft-eckermann-friedrich-aachen/README.md:323",
+    "register": "weitere",
+    "nummer": 26
+  },
+  {
+    "id": 320,
+    "gemeldet": "II ZR 331/00",
+    "fundort": "testakten/kanzleigruendung-rechtsanwaltsgesellschaft-eckermann-friedrich-aachen/README.md:324",
+    "register": "weitere",
+    "nummer": 27
+  },
+  {
+    "id": 321,
+    "gemeldet": "VIII ZR 178/05",
+    "fundort": "testakten/kanzleigruendung-rechtsanwaltsgesellschaft-eckermann-friedrich-aachen/README.md:325",
+    "register": "weitere",
+    "nummer": 28
+  },
+  {
+    "id": 322,
+    "gemeldet": "I R 138/93",
+    "fundort": "testakten/kanzleigruendung-rechtsanwaltsgesellschaft-eckermann-friedrich-aachen/README.md:329",
+    "pruefung": {
+      "gericht": "BFH",
+      "datum": "1995-04-05",
+      "az": "I R 138/93",
+      "url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE201450124/",
+      "stelle": "BFH, Urteil vom 11.09.2013 – I R 26/12, Rn. 14 mit Nachweis BFHE 177, 427, BStBl II 1995, 478",
+      "befund": "Der BFH zitiert I R 138/93 mit dem Datum 05.04.1995 zur Erdienbarkeit einer Pensionszusage an einen Gesellschafter-Geschäftsführer. Der früher genannte 10.07.1996 und die Zuordnung zur Kanzlei-Gewerbesteuer werden dadurch nicht gestützt.",
+      "grenze": "Original von 1995 nicht im BFH-Webbestand ab 2010. Datum und zitierter Aussagebereich durch das Folgeurteil belegt. Für die Kapitalgesellschaft trägt § 2 Abs. 2 Satz 1 GewStG unmittelbar.",
+      "status": "teilweise"
+    }
+  }
+]

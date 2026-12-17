@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Offline-Invarianten der Quellenprüfung. Kein Ersatz für die inhaltliche Lektüre."""
+from collections import Counter
 import hashlib
 import json
 from pathlib import Path
@@ -45,6 +46,44 @@ class Nachpruefung(unittest.TestCase):
                         findings.append((row["gericht"], row["datum"], row["az"]))
         self.assertEqual((len(findings), len(set(findings))), (457, 424))
 
+    def test_abgleich_der_322_meldungen(self):
+        rows = load("abgleich-322")
+        self.assertEqual([x["id"] for x in rows], list(range(1, 323)))
+        index = {(k, r["id"]): r for k in ("bgh", "diesel", "weitere", "linkziele") for r in load(k)}
+        resolved = []
+        for x in rows:
+            self.assertTrue(x["gemeldet"] and x["fundort"])
+            item = x["pruefung"] if "pruefung" in x else index[x["register"], x["nummer"]]
+            self.assertTrue(item["url"].startswith("https://"))
+            self.assertTrue(all(item[k] for k in ("gericht", "az", "stelle", "befund", "grenze")))
+            if item["status"] == "volltext":
+                self.assertRegex(item["datum"], r"^\d{4}-\d{2}-\d{2}$")
+            resolved.append(item)
+        self.assertEqual(sum("pruefung" in x for x in rows), 50)
+        self.assertEqual(Counter(x["status"] for x in resolved), {"volltext": 283, "offen": 23, "teilweise": 16})
+        self.assertEqual([resolved[i]["az"] for i in (165, 166)], ["V ZB 41/26", "V ZB 37/24"])
+
+    def test_versicherte_und_traeger_auseinanderhalten(self):
+        base = ROOT / "krankenkassenrecht-krankenversicherung/skills"
+
+        def text(slug):
+            return (base / slug / "FACHINHALT.md").read_text(encoding="utf-8")
+
+        tarif = text("krankenversicherung-selbstbehalt-wahltarif-kuendigung")
+        self.assertIn("kein Rückforderungsanspruch", tarif)
+        self.assertIn("besonderen Härtefällen", tarif)
+        self.assertNotIn("§ 53 Abs. 9 SGB V** – Rückforderungsrecht", tarif)
+        erstattung = text("erstattungsstreit-zwischen-leistungstraegern")
+        geld = text("verletztengeld-krankengeld-abgrenzung")
+        for t in (erstattung, geld, text("unfallversicherung-oder-krankenkasse-zustaendigkeitsstrei")):
+            self.assertIn("§ 43 SGB I", t)
+            self.assertIn("§ 24 Satz 3 SGB IX", t)
+            self.assertNotIn("GKV muss vorleisten", t)
+        self.assertIn("Ausschlussfrist nach § 111 SGB X", erstattung)
+        self.assertIn("Verjährung nach § 113 SGB X", erstattung)
+        self.assertIn("1/360 des Höchstjahresarbeitsverdienstes", geld)
+        self.assertIn("70 Euro Verletztengeld und 63 Euro Krankengeld", geld)
+
     def test_diesel_nur_entscheidungstext(self):
         path = ROOT / "diesel-schadensersatz/references/ea288-rechtsprechung-instanzen.json"
         cases = json.loads(path.read_bytes())["entscheidungen"]
@@ -80,6 +119,27 @@ class Nachpruefung(unittest.TestCase):
         self.assertEqual(hashlib.sha256(pdf.read_bytes()).hexdigest(), tests["C"]["sha256"])
         readme = ROOT / "docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md"
         self.assertIn(tests["C"]["auftrag"], readme.read_text(encoding="utf-8"))
+
+    def test_gesellschaftervereinbarung_nur_fuenf_bgh_links_ersetzt(self):
+        path = ROOT / "gesellschaftervereinbarung/references/rechtsquellen.md"
+        text = path.read_text(encoding="utf-8")
+        # Die fünf ursprünglichen Linkziele zurücksetzen. Der Ausgangshash aus
+        # test-schwerpunkt-coverage.py vor #774 erfasst auch alle anderen URLs.
+        prior = {
+            "II ZR 173/04": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2005&Gericht=bgh&file=dokument.pdf&linked=urt&nr=34075",
+            "II ZR 216/13": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Gericht=bgh&nr=68169",
+            "II ZR 275/14": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2016-4&Gericht=bgh&file=dokument.pdf&linked=urt&nr=74918",
+            "II ZR 99/22": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Gericht=bgh&nr=138046",
+            "II ZR 255/08": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2009-4-6&Gericht=bgh&nr=47949",
+        }
+        records = load("bgh") + load("linkziele")
+        for az, original in prior.items():
+            record, = (r for r in records if r["az"] == az)
+            self.assertEqual(record["status"], "volltext")
+            self.assertIn(az, next(line for line in text.splitlines() if record["url"] in line))
+            text = text.replace(record["url"], original, 1)
+        self.assertEqual(hashlib.sha256(text.encode()).hexdigest(),
+                         "eee336e3ace832e04f8c958b74c7cf2291a513ad73b0e7057dade483b4b90c3c")
 
     def test_fassungskette_erkennt_fremde_eingriffe(self):
         for name, row in followup_rows(ROOT).items():
