@@ -25,7 +25,7 @@ Die Künstlersozialkasse (KSK) ermöglicht selbstständigen Künstlern und Publi
 - **§ 3 KSVG** – Halbe Beiträge: Künstler zahlt 50 %, KSK und Vermarkter 50 %
 - **§ 10 KSVG** – Meldepflicht Einkommen
 - **§ 35 SGB IV** – Prüfpflichten Rentenversicherung (KSK-Arbeitgeberprüfung)
-- BSG B 3 KS 2/16 R (KSK-Versicherungspflicht), BSG B 3 KS 5/12 R (Einkommensgrenze)
+- Versicherung der selbständigen Person nach §§ 1, 3 KSVG von der Künstlersozialabgabe des Verwerters trennen.
 
 ## KSK-Versicherungssystematik
 
@@ -83,7 +83,7 @@ Die Künstlersozialkasse (KSK) ermöglicht selbstständigen Künstlern und Publi
 
 - [KSVG – Künstlersozialversicherungsgesetz](https://www.gesetze-im-internet.de/ksvg/)
 - [Künstlersozialkasse – Bundesagentur](https://www.kuenstlersozialkasse.de)
-- [BSG B 3 KS 2/16 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- [§ 3 KSVG – Mindesteinkommen und Ausnahmen](https://www.gesetze-im-internet.de/ksvg/__3.html)
 - [§ 10 KSVG – Meldepflicht](https://www.gesetze-im-internet.de/ksvg/__10.html)
 - [dejure.org KSVG](https://dejure.org/gesetze/KSVG)
 - [GKV-Spitzenverband KSK](https://www.gkv-spitzenverband.de)

@@ -25,7 +25,7 @@ Bei Arbeitsunfällen und Berufskrankheiten ist die Berufsgenossenschaft (BG) zus
 - **§ 105 SGB X** – Erstattungsanspruch bei Vorleistung des nachrangigen Trägers
 - **§ 16 SGB V** – Ruhen der GKV-Leistungen bei vorrangiger Leistung der UV
 - **§ 34 SGB VII** – Heilbehandlung durch BG
-- BSG B 2 U 23/14 R (Arbeitsunfall-Definition), BSG B 1 KR 8/04 R (Vorleistung GKV)
+- Versicherte Tätigkeit, zeitlich begrenzte äußere Einwirkung, Gesundheitsschaden und Kausalität einzeln belegen.
 
 ## Zuständigkeitsabgrenzung
 
@@ -85,6 +85,6 @@ Bei Arbeitsunfällen und Berufskrankheiten ist die Berufsgenossenschaft (BG) zus
 - [§ 8 SGB VII – Arbeitsunfall](https://www.gesetze-im-internet.de/sgb_7/__8.html)
 - [§ 105 SGB X – Vorleistung](https://www.gesetze-im-internet.de/sgb_10/__105.html)
 - [§ 34 SGB VII – BG-Heilbehandlung](https://www.gesetze-im-internet.de/sgb_7/__34.html)
-- [BSG B 2 U 23/14 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- Unfallanzeige und Erstbefund auf Tätigkeit, Einwirkungszeit und Gesundheitserstschaden abgleichen.
 - [DGUV – Deutsche Gesetzliche Unfallversicherung](https://www.dguv.de)
 - [dejure.org § 8 SGB VII](https://dejure.org/gesetze/SGB_VII/8.html)

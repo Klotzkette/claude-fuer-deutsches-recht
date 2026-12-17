@@ -19,14 +19,14 @@ Beitragsrückstände können den Versicherungsschutz suspendieren. Analysiere **
 
 ## Rechtlicher Rahmen
 
-- **§ 16 Abs. 3a SGB V** – Ruhen der Leistungsansprüche bei Beitragsrückstand > 2 Monatsbeiträge (freiwillig Versicherte)
+- **§ 16 Abs. 3a SGB V** – Voraussetzungen, Ausnahmen und Ende des Leistungsruhens
 - **§ 24 SGB IV** – Säumniszuschlag: 1 % des rückständigen Betrags je angefangenen Monat
 - **§ 26 SGB IV** – Erstattung zu Unrecht entrichteter Beiträge
 - **§ 256a SGB V** – Beitragsrückstände und Stundung
 - **§ 193 Abs. 6–9 VVG** – Leistungssuspendierung PKV, Notlagentarif
 - **§ 12h VAG** – PKV-Notlagentarif
-- BSG B 12 KR 26/09 R (Ruhen der Leistung verfassungskonform)
-- BVerfG 1 BvR 347/98 (Grundrecht auf Leben und körperliche Unversehrtheit bei Leistungsruhen)
+- Beitragsschuldner und Mahnung feststellen. Rückstände des Arbeitgebers und eigene Rückstände unterscheiden.
+- Der Nikolaus-Beschluss ersetzt die gesonderte Prüfung des Leistungsruhens nach § 16 SGB V nicht.
 
 ## Berechnungslogik Säumniszuschlag
 
@@ -46,10 +46,10 @@ Beitragsrückstände können den Versicherungsschutz suspendieren. Analysiere **
 - Verjährte Forderungen identifizieren (§ 25 SGB IV: 4 Jahre)
 
 ### Schritt 2 – Ruhenstatbestand GKV (§ 16 Abs. 3a SGB V)
-- Gilt nur für freiwillig Versicherte
-- Rückstand > 2 Monatsbeiträge (Bruttobeitrag)
-- Während Ruhen: nur Behandlung bei akuten Erkrankungen und Schmerzen, Schwangerschaft und Mutterschaft
-- Wiederherstellung: vollständige Zahlung oder verbindliche Ratenzahlungsvereinbarung
+- Eigene Zahlungspflicht des Mitglieds feststellen.
+- Rückstand in Höhe der Beitragsanteile für zwei Monate und Nichtzahlung trotz Mahnung prüfen.
+- Früherkennung nach §§ 25, 26 SGB V und erforderliche Leistungen bei akuten Erkrankungen, Schmerzen, Schwangerschaft und Mutterschaft ausnehmen.
+- Hilfebedürftigkeit nach SGB II oder XII verhindert oder beendet das Ruhen. Vollständige Zahlung oder wirksame, eingehaltene Ratenvereinbarung prüfen.
 
 ### Schritt 3 – PKV-Leistungssuspendierung (§ 193 VVG)
 - Voraussetzung: Beitragsrückstand > 1 Monat nach 2. Mahnung
@@ -59,12 +59,12 @@ Beitragsrückstände können den Versicherungsschutz suspendieren. Analysiere **
 
 ### Schritt 4 – Schuldenbereinigungsstrategie
 - Verhandlung mit Kasse: Stundung (§ 76 SGB IV), Ratenzahlung, Erlass des Säumniszuschlags bei unbilliger Härte
-- Insolvenzverfahren: Beitragsschulden sind insolvenzfeste Forderungen; besondere Prüfung nötig
+- Insolvenzforderungen, Masseverbindlichkeiten und eigene Neuverbindlichkeiten nach Entstehungsgrund und Zeitraum trennen.
 - Jobcenter-Übernahme: § 26 SGB II (Leistungsberechtigte), § 32 SGB XII (Sozialhilfe)
 
 ## Typische Fallen
 
-- **Pflichtversicherte**: § 16 Abs. 3a SGB V gilt nicht für Pflichtmitglieder; bei diesen gibt es kein Leistungsruhen wegen Beitragsrückstand.
+- **Pflichtmitglieder** – Auch hier prüfen, wer die Beiträge schuldet und den Rückstand verursacht hat.
 - **Mindestbehandlung im Ruhen**: Kasse muss trotz Ruhen akute Behandlung finanzieren; Arzt darf nicht ablehnen.
 - **Säumniszuschlag-Verjährung**: Die 4-Jahres-Frist beginnt mit dem Ende des Jahres, in dem der Zuschlag entstanden ist – nicht ab Hauptschuld.
 - **PKV-Notlagentarif-Falle**: Beiträge im Notlagentarif laufen weiter und summieren sich; Schulden wachsen, auch wenn Leistungen nicht in Anspruch genommen werden.
@@ -91,7 +91,7 @@ Beitragsrückstände können den Versicherungsschutz suspendieren. Analysiere **
 - [§ 24 SGB IV – Säumniszuschlag](https://www.gesetze-im-internet.de/sgb_4/__24.html)
 - [§ 193 VVG – PKV-Beitragsverzug](https://www.gesetze-im-internet.de/vvg_2008/__193.html)
 - [§ 76 SGB IV – Stundung](https://www.gesetze-im-internet.de/sgb_4/__76.html)
-- [BVerfG 1 BvR 347/98](https://www.bverfg.de/e/rs19990109_1bvr034798.html)
+- [BVerfG, Beschl. v. 06.12.2005 – Az. 1 BvR 347/98](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2005/12/rs20051206_1bvr034798.html?nn=68060), BVerfGE 115, 25, Rn. 65–66 – grundrechtsorientierte Auslegung bei existenzieller Erkrankung.
 - [dejure.org SGB V § 16](https://dejure.org/gesetze/SGB_V/16.html)
 
 ## Hinweis: Insolvenz und Beitragsschuld

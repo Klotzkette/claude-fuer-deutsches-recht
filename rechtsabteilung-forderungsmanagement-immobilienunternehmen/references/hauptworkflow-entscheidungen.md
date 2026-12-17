@@ -2,7 +2,7 @@
 
 Diese Karte steuert konkrete Entscheidungen im Hauptworkflow. Quellenstand je Anker beachten; ein früherer Abruf wird nicht als heutige Volltextprüfung dargestellt. Nur den im Fall einschlägigen Anker in das Endprodukt übernehmen.
 
-## 1. [BGH, Urteil vom 05.10.2016 – VIII ZR 222/15](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Gericht=bgh&anz=1&nr=76934&pos=0)
+## 1. [BGH, Urteil vom 05.10.2016 – VIII ZR 222/15](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2015/VIII_ZR_222-15.pdf?__blob=publicationFile&v=1)
 
 **Arbeitsentscheidung:** Zahlungsauftrag, Kontodeckung und Banklaufzeit getrennt prüfen statt allein auf den SAP-Buchungstag abzustellen.
 

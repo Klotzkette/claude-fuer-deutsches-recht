@@ -56,9 +56,10 @@
       "Den bereits konkreten E-Mail-Einstieg erhalten; Verzögerung der Absage und offene Honoraranfrage als sachliche Verzweigungen ergänzt, ohne Rechtsgutachten in die Antwort zu zwingen.",
       "Erkannter Wunsch nach Honorarauskunft vor Mandatsübernahme muss vor Vertragsschluss beantwortet werden. Grenze: Keine allgemeine Unwirksamkeit eines Mandats ohne Honorarvereinbarung; kein pauschaler Preis.",
       "Leere Eingabe, bloße Korrespondenz und klaren Antwortauftrag trennen; eine Kanzleiabsage ersetzt den vorläufigen Terminabsatz und unnötige Nachforderungen.",
-      "Redaktion 16.10.2026: Interne Grenzen für Absage und Honorarauskunft früh ergänzt, ohne Urteilsblock in der Empfänger-E-Mail zu verlangen. Keine neue fachliche Vollprüfung und kein Live-Modelltest."
+      "Redaktion 16.10.2026: Interne Grenzen für Absage und Honorarauskunft früh ergänzt, ohne Urteilsblock in der Empfänger-E-Mail zu verlangen. Keine neue fachliche Vollprüfung und kein Live-Modelltest.",
+      "Entscheidungsnachweise am 17.12.2026 auf Ziel, Aktenzeichen und Zuordnung im Text geprüft. Keine neue Gesamtprüfung des Rechtsgebiets."
     ],
-    "sha256": "f4f2580fe3695a698eab9be9ee282c897dbda72712ad7e356d7a21e36985c9df"
+    "sha256": "679f212fee78e0a43eef10e152be8cc26f9b284cf6f4f91dfe03f9f4f31d6fc6"
   },
   "selection": {
     "positive": [
@@ -114,9 +115,10 @@
       "Angehörigenanfrage ohne belegte Befugnis neutral beantworten; gemeinsame Anfrage nicht als abgeschlossene Konfliktprüfung behandeln.",
       "Frist morgen bleibt berichtete Dringlichkeit; entschiedene Nichtannahme klar ausformulieren und interne Weiterleitung nicht vortäuschen.",
       "Unbrauchbaren Kontaktweg und ausdrückliche Preisgrenze gezielt intern klären; neue Kanzleientscheidung bis zur vollständigen Antwortdatei umsetzen.",
-      "Redaktion 16.10.2026: Interne Grenzen für Absage und Honorarauskunft früh ergänzt, ohne Urteilsblock in der Empfänger-E-Mail zu verlangen. Keine neue fachliche Vollprüfung und kein Live-Modelltest."
+      "Redaktion 16.10.2026: Interne Grenzen für Absage und Honorarauskunft früh ergänzt, ohne Urteilsblock in der Empfänger-E-Mail zu verlangen. Keine neue fachliche Vollprüfung und kein Live-Modelltest.",
+      "Entscheidungsnachweise am 17.12.2026 auf Ziel, Aktenzeichen und Zuordnung im Text geprüft. Keine neue Gesamtprüfung des Rechtsgebiets."
     ],
-    "sha256": "8bf2a39650b72549c08800e49cb3c275c6d356e9106c41fd249c836f7a099f7d"
+    "sha256": "494d9c1e106fa281de29ea1ef82801163645163c4ec30e305625b3d8e70fbb97"
   },
   "prompt_editorial_review": {
     "date": "2026-09-22",

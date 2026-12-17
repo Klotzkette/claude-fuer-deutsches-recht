@@ -22,7 +22,7 @@ Wer in der PKV zu einem günstigeren oder leistungsfähigeren Tarif beim gleiche
 - **§ 204 VVG** – Tarifwechselrecht: gleicher Versicherer, gleichartiger Tarif, Mitnahme Altersrückstellungen
 - **§ 146 Abs. 1 VAG** – Kalkulationsvorschriften (Altersrückstellungen)
 - **MB/KK 2009 § 13** – Tarifwechsel-Klausel in den Bedingungen
-- BGH IV ZR 118/11 (§ 204 VVG, Altersrückstellungen), BGH IV ZR 307/20 (Tarifwechsel und neue Risikoprüfung)
+- Bei gleichartigem Versicherungsschutz Rechte und Alterungsrückstellung anrechnen. Medizinische Prüfung auf den konkreten Mehrleistungsanteil beziehen.
 - OLG München 25 U 5677/18 (Ablehnung Tarifwechsel, Begründungspflicht)
 
 ## § 204 VVG – Kerngehalt
@@ -55,7 +55,7 @@ Wer in der PKV zu einem günstigeren oder leistungsfähigeren Tarif beim gleiche
 ### Schritt 4 – Antragstellung und PKV-Verhalten
 - Schriftlicher Antrag beim Versicherer
 - PKV hat keine bestimmte Antwortfrist; aber unverzüglich (AGB-Kontrolle)
-- Ablehnung: BGH → PKV muss Ablehnung begründen; bloßes „nicht möglich" reicht nicht
+- Bei Ablehnung eine konkrete schriftliche Begründung anfordern und mit den Leistungsunterschieden beider Tarife abgleichen.
 - Klage: Zivilgericht; Anspruch auf Tarifwechsel durchsetzen
 
 ### Schritt 5 – Wechsel zum anderen Versicherer
@@ -81,8 +81,8 @@ Wer in der PKV zu einem günstigeren oder leistungsfähigeren Tarif beim gleiche
 ## Quellen
 
 - [§ 204 VVG – Tarifwechsel](https://www.gesetze-im-internet.de/vvg_2008/__204.html)
-- [BGH IV ZR 118/11](https://www.bundesgerichtshof.de/DE/Entscheidungen/entscheidungen_node.html)
-- [BGH IV ZR 307/20](https://www.bundesgerichtshof.de/DE/Entscheidungen/entscheidungen_node.html)
+- Bei Tarifwechsel die Bedingungen des Ausgangs- und Zieltarifs in der jeweils maßgeblichen Fassung beiziehen.
+- Bei Mehrleistungen im Zieltarif Umfang und Gegenleistung gegenüberstellen und die Möglichkeit des Leistungsausschlusses prüfen.
 - [§ 146 VAG – Altersrückstellungen](https://www.gesetze-im-internet.de/vag_2016/__146.html)
 - [dejure.org § 204 VVG](https://dejure.org/gesetze/VVG/204.html)
 - [PKV-Verband Tarifwechsel](https://www.pkv.de)

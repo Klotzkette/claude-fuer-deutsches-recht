@@ -36,8 +36,8 @@ Ungeeignet bzw. abzugrenzen: Nicht geeignet als Antrag auf ein Europäisches Nac
 
 Rechtsprechungsanker:
 
-- Bundesgerichtshof, Urteil vom 05.04.2016 — XI ZR 440/15: Eine Bank darf nicht schematisch einen Erbschein verlangen, wenn ein eröffnetes eigenhändiges Testament die Erbfolge eindeutig belegt; entscheidend sind die konkreten Zweifel an der Erbenstellung. Quelle: [BGH XI ZR 440/15](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2016-4&Gericht=bgh&Sort=14&anz=294&pos=9).
-- Bundesgerichtshof, Beschluss vom 08.02.2023 — IV ZB 16/22: Nicht beschaffbare öffentliche Urkunden führen bei fehlendem Verschulden nicht automatisch zur Erfolglosigkeit; § 352 Abs. 3 Satz 2 FamFG eröffnet andere Beweismittel, die das Nachlassgericht nach § 26 FamFG aufzuklären hat. Quelle: [BGH IV ZB 16/22](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2023-2-8&Gericht=bgh&anz=23&nr=83160&pos=16).
+- Bundesgerichtshof, Urteil vom 05.04.2016 — XI ZR 440/15: Eine Bank darf nicht schematisch einen Erbschein verlangen, wenn ein eröffnetes eigenhändiges Testament die Erbfolge eindeutig belegt; entscheidend sind die konkreten Zweifel an der Erbenstellung. Quelle: [BGH XI ZR 440/15](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XI_ZS/2015/XI_ZR_440-15.pdf?__blob=publicationFile&v=1).
+- Bundesgerichtshof, Beschluss vom 08.02.2023 — IV ZB 16/22: Nicht beschaffbare öffentliche Urkunden führen bei fehlendem Verschulden nicht automatisch zur Erfolglosigkeit; § 352 Abs. 3 Satz 2 FamFG eröffnet andere Beweismittel, die das Nachlassgericht nach § 26 FamFG aufzuklären hat. Quelle: [BGH IV ZB 16/22](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2022/IV_ZB__16-22.pdf?__blob=publicationFile&v=1).
 
 ## Hinweise zur Verwendung
 

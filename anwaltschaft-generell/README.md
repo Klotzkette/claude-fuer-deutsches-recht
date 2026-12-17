@@ -144,7 +144,7 @@ All three files work independently without installation or plugin references. Th
 
 ## 1.10. Quellen und Grenzen / Sources and Limits
 
-[Fachquellen](references/fachquellen.md) dokumentieren Normgruppen, Entscheidungen, konkrete Aussagegrenzen und Abrufstatus. [Zitierweise](references/zitierweise.md) entspricht der zentralen Referenz. Gelesene Volltexte: BAG vom 30.01.2025, Az. 2 AZR 68/24, und EuGH vom 12.01.2023, Az. C-154/21, letzterer auf Englisch. BGH VIII ZR 49/15 bleibt ein Suchanker; EuGH C-487/21 ist nur über amtliche Pressemitteilung erschlossen. Gesperrte Norm- oder Urteilsabrufe werden nicht als Volltextverifikation ausgegeben. Keine Literatur aus Modellwissen.
+[Fachquellen](references/fachquellen.md) dokumentieren Normgruppen, Entscheidungen, konkrete Aussagegrenzen und Abrufstatus. [Zitierweise](references/zitierweise.md) entspricht der zentralen Referenz. Gelesene Volltexte: BAG vom 30.01.2025, Az. 2 AZR 68/24, und EuGH vom 12.01.2023, Az. C-154/21, letzterer auf Englisch. Die Quellenkarten zu BGH VIII ZR 49/15 und EuGH C-487/21 erläutern die Grenzen der Aussagen über Nacherfüllung und Datenkopie. Gesperrte Norm- oder Urteilsabrufe werden nicht als Volltextverifikation ausgegeben. Keine Literatur aus Modellwissen.
 
 The source notes distinguish verified texts from search leads and press releases. They do not promise universal currentness or replace case-specific legal review. The English official text of C-154/21 was read; German summaries are not presented as verbatim judicial wording. Drafting does not authorise sending, filing, settlement acceptance or waiver.
 

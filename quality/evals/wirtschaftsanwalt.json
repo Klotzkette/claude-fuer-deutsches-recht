@@ -445,23 +445,23 @@
       "audit_path": "quality/source-audits/2026-11-14-nachpruefung/wirtschaftsanwalt.json"
     },
     {
-      "url": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=Aktuell&Gericht=bgh&Sort=12288&anz=846&nr=130746&pos=10",
-      "checked_on": "2026-11-14",
-      "supports": "BGH, Urteil vom 28.06.2022, II ZR 112/21, Randnummern 12 bis 17 zum Liquiditätsstatus und Randnummern 18 folgende zum alten Paragraf 64 GmbHG Grenze: Direkter HTTP-Download leitete auf Suchseite um; Wiederholungsabruf teils 403; keine neuen Original-PDF-Bytes oder Bytegleichheit behauptet",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2021/II_ZR_112-21.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-17",
+      "supports": "BGH, Urteil vom 28.06.2022, II ZR 112/21, Randnummern 12 bis 17 zum Liquiditätsstatus und Randnummern 18 folgende zum alten Paragraf 64 GmbHG. Die heutige Haftung nach § 15b InsO gesondert prüfen.",
       "audit_source_id": "bgh-ii-zr-112-21",
       "audit_path": "quality/source-audits/2026-11-14-nachpruefung/wirtschaftsanwalt.json"
     },
     {
-      "url": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2017&Gericht=bgh&Seite=1&anz=3127&nr=80774&pos=38",
-      "checked_on": "2026-11-14",
-      "supports": "BGH, Urteil vom 19.12.2017, II ZR 88/16, Randnummern 17 bis 27 und 31 bis 36: Gegenvortrag und Passiva II Grenze: Alter Suchankerzugriff mit 403 gesperrt; neuer amtlicher Text sichtbar; direkter HTTP-Abruf lieferte Suchseite",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2016/II_ZR__88-16.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-17",
+      "supports": "BGH, Urteil vom 19.12.2017, II ZR 88/16, Randnummern 17 bis 27 und 31 bis 36: Gegenvortrag und Passiva II. Die Möglichkeit zur Einsicht in die Buchhaltung im Einzelfall klären.",
       "audit_source_id": "bgh-ii-zr-88-16",
       "audit_path": "quality/source-audits/2026-11-14-nachpruefung/wirtschaftsanwalt.json"
     },
     {
-      "url": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=Aktuell&Gericht=bgh&Sort=12288&anz=1152&nr=140413&pos=16",
-      "checked_on": "2026-11-14",
-      "supports": "BGH, Urteil vom 23.01.2025, IX ZR 229/22, Randnummern 34 bis 41: objektiver Bestand und Nachweiswirkung vorläufig vollstreckbarer Titel Grenze: Kein allgemeiner Beweislastsatz gegen Geschäftsführer; direkter HTTP-Abruf lieferte Suchseite; kein neuer Original-PDF-Hash",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2022/IX_ZR_229-22.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-17",
+      "supports": "BGH, Urteil vom 23.01.2025, IX ZR 229/22, Randnummern 34 bis 41: objektiver Bestand und Nachweiswirkung vorläufig vollstreckbarer Titel. Kein allgemeiner Beweislastsatz gegen Geschäftsführer.",
       "audit_source_id": "bgh-ix-zr-229-22",
       "audit_path": "quality/source-audits/2026-11-14-nachpruefung/wirtschaftsanwalt.json"
     },
@@ -550,9 +550,10 @@
       "Gerichtsvorbereitung: bestimmter Antrag, keine allgemeine Ausforschung, Amtsgerichtsgrenze 10.000 EUR, Einreichung nicht mit Zustellung gleichgesetzt; privater Vergleich nicht automatisch Vollstreckungstitel.",
       "Quellenkapitel trennt historische und heutige Abrufart; gezielte BfDI-Normprüfung statt unbelegter EUR-Lex-Konsolidierung.",
       "Vollständiger Fachinhalt, zehn Skills und Fachrouten bleiben erhalten; kein Live-Modelllauf behauptet.",
-      "Aktualitätssuche ergänzt BAG, Urteil vom 07.05.2026, 2 AZR 184/25: amtliche Gründe gelesen; auch ein vor dem Einwurf erzeugter Auslieferungsbeleg genügte im festgestellten Scan-Verfahren nicht. Frühere/offene und spätere abweichende Verfahren sowie Zeugenbeweis ausdrücklich abgegrenzt."
+      "Aktualitätssuche ergänzt BAG, Urteil vom 07.05.2026, 2 AZR 184/25: amtliche Gründe gelesen; auch ein vor dem Einwurf erzeugter Auslieferungsbeleg genügte im festgestellten Scan-Verfahren nicht. Frühere/offene und spätere abweichende Verfahren sowie Zeugenbeweis ausdrücklich abgegrenzt.",
+      "Entscheidungsnachweise am 17.12.2026 auf Ziel, Aktenzeichen und Zuordnung im Text geprüft. Keine neue Gesamtprüfung des Rechtsgebiets."
     ],
-    "sha256": "b6d98e0f37326f988e4ba25d250f94439a9fd9e2d66823a9b3e7b3ae6612baac",
+    "sha256": "b6e9a1efd163f1c78659f5cd8018b312fe8f18de5e00fefe7e215d9844fd3ac7",
     "reviewed_on": "2026-11-14",
     "method": "desk_review",
     "full_file_read_in_followup": true,

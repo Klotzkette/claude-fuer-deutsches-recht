@@ -110,5 +110,5 @@ Ordne Antrag, versprochenen Versicherungsschutz, Eintritt des Versicherungsfalls
 - [Paragraf 30 VVG](https://www.gesetze-im-internet.de/vvg_2008/__30.html)
 - [Paragraf 31 VVG](https://www.gesetze-im-internet.de/vvg_2008/__31.html)
 - [Paragraf 81 VVG](https://www.gesetze-im-internet.de/vvg_2008/__81.html)
-- [BGH, Urteil vom 12. März 2025, IV ZR 32/24](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2025&Gericht=bgh&file=dokument.pdf&linked=urt&nr=141060)
-- [BGH, Urteil vom 15. Oktober 2025, IV ZR 86/24](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2025&Gericht=bgh&file=dokument.pdf&linked=urt&nr=143351)
+- [BGH, Urteil vom 12. März 2025, IV ZR 32/24](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2024/IV_ZR__32-24.pdf?__blob=publicationFile&v=1)
+- [BGH, Urteil vom 15. Oktober 2025, IV ZR 86/24](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2024/IV_ZR__86-24.pdf?__blob=publicationFile&v=1)

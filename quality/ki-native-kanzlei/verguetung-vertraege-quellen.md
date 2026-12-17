@@ -28,7 +28,7 @@ Die Regeln gegen erfundene KI-Ersparnisstunden, über doppelte Zeiterfassung und
 |---|---|---|
 | [BFH, Urteil vom 20.10.2016 – V R 26/15](https://www.bundesfinanzhof.de/en/entscheidungen/entscheidungen-online/decision-detail/STRE201610285/) | Rn. 19–23 | Mindestangaben und zeitliche Möglichkeit der Berichtigung. Materielle Vorsteuervoraussetzungen bleiben erforderlich; keine pauschale Rückwirkung jedes beliebigen Dokuments. |
 | [BFH, Beschluss vom 26.02.2026 – V B 11/25](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202650044/) | Rn. 2, Leitsatz und Tenor | Zulassung einer Revision zur Frage ursprünglich nicht berichtigungsfähiger Dokumente. Keine Sachentscheidung über die offene Rechtsfrage. |
-| [BFH, anhängiges Verfahren V R 7/26](https://www.bundesfinanzhof.de/de/anhaengige-verfahren/aktuelle-verfahren/detail/STAH260500007/) | Amtlicher Registereintrag, Aufnahme 19.06.2026 | Der Folgestand wurde gezielt gesucht und als anhängig gefunden. Daraus folgt keine Aussage über einen späteren Ausgang. |
+| [BFH, anhängiges Verfahren V R 7/26](https://www.bundesfinanzhof.de/de/anhaengige-verfahren/recherche-aktuelle-verfahren/detail/STAH260500007/) | Amtlicher Registereintrag, Aufnahme 19.06.2026 | Der Folgestand wurde gezielt gesucht und als anhängig gefunden. Daraus folgt keine Aussage über einen späteren Ausgang. |
 
 Der Abrechnungsskill verwendet zusätzlich die passenden Zeitnachweisanker IX ZR 65/23 und IX ZR 226/22. Die Rechnungsanforderungen nach § 10 RVG und die Anforderungen einer strukturierten Rechnung werden nicht verwechselt. Ein erfolgreicher XML-Validator beweist weder den materiellen Honoraranspruch noch eine tatsächlich erbrachte Leistung.
 

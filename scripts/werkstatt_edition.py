@@ -11,6 +11,7 @@ PIN = json.loads((Path(__file__).parent / "data/werkstatt-vorfassungen-20261127.
 PROOF = Path(PIN["path"])
 PROOF_SHA256 = PIN["sha256"]
 FAMILY_PIN = json.loads((Path(__file__).parent / "data/familienrecht-kurs-vorfassungen.json").read_bytes())
+CITATION_PIN = json.loads((Path(__file__).parent / "data/entscheidungsnachweise-20261217.json").read_bytes())
 FAMILY_PLUGIN = "fachanwalt-familienrecht"
 FAMILY_MEGAPROMPT = f"testakten/megaprompts/{FAMILY_PLUGIN}.md"
 
@@ -95,7 +96,20 @@ def family_source(name):
     return name.startswith(FAMILY_PLUGIN + "/") or name == FAMILY_MEGAPROMPT
 
 
+def citation_rows(root):
+    return proof(root, CITATION_PIN).get("files", {})
+
+
+def before_citations(root, name, content, *, plugin=None):
+    """Den exakten Stand vor dem Austausch der Entscheidungsnachweise prüfen."""
+    row = citation_rows(root).get(name)
+    return content if row is None else restore_reviewed(name, content, row, plugin)
+
+
 def previous(root, name, content, *, plugin=None):
+    # Akten-READMEs werden bereits vor der historischen Aktenausgabe geprüft.
+    if not (name.startswith("testakten/") and name.endswith("/README.md")):
+        content = before_citations(root, name, content, plugin=plugin)
     content = before_platform500(root, name, content)
     if family_source(name):
         record = proof(root, FAMILY_PIN).get("files", {}).get(name)
@@ -157,6 +171,8 @@ def validate_family(root):
 
 def validate_all(root):
     validate_family(root)
+    for name, row in citation_rows(root).items():
+        before_citations(root, name, (root / name).read_bytes(), plugin=row["plugin"])
     rows = proof(root).get("files", {})
     for name, row in rows.items():
         if not is_reviewed_source(name):

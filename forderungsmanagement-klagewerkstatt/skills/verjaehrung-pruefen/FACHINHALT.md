@@ -39,7 +39,7 @@ Regelverjaehrung beginnt mit **Schluss des Jahres**, in dem
 
 Schweben Verhandlungen zwischen den Parteien über den Anspruch oder die anspruchsbegruendenden Umstaende, ist die Verjährung gehemmt, **bis der eine oder andere Teil die Fortsetzung der Verhandlungen verweigert**. Die Verjährung tritt frueherstens drei Monate nach Ende der Hemmung ein.
 
-Verhandlungen: jeder Meinungsaustausch über den Anspruch oder Umstaende, ausser bei sofortiger Ablehnung (BGH IX ZR 113/13).
+Für § 203 BGB können bereits Gespräche über den Anspruch oder seine tatsächlichen Grundlagen genügen. Einseitige Mahnung und sofortige eindeutige Ablehnung von Verhandlungen genügen nicht. Beginn, Ende und die dreimonatige Ablaufhemmung dokumentieren.
 
 ## Hemmung Paragraf 204 BGB – Rechtsverfolgung
 
@@ -97,4 +97,4 @@ Rechnung 15.04.2023, faellig sofort, Kenntnis bei Gläubiger 15.04.2023.
 - BGB Paragraf 204 [gesetze-im-internet.de/bgb/__204.html](https://www.gesetze-im-internet.de/bgb/__204.html)
 - BGB Paragraf 212 [gesetze-im-internet.de/bgb/__212.html](https://www.gesetze-im-internet.de/bgb/__212.html)
 - BGB Paragraf 214 [gesetze-im-internet.de/bgb/__214.html](https://www.gesetze-im-internet.de/bgb/__214.html)
-- BGH IX ZR 113/13 zu Verhandlungen [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
+- [BGH, Urt. v. 26.10.2006 – Az. VII ZR 194/05](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2005/VII_ZR_194-05.pdf?__blob=publicationFile&v=1), Rn. 10–11 – weiter Verhandlungsbegriff.

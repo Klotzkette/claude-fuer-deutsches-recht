@@ -41,6 +41,6 @@ Nach Aktenstück 24 wurde am 10.12.2026 ein Vergleich über 22.000 EUR und Koste
 ## 6 Rechtsquellen
 
 - [Insolvenzordnung §§ 17, 129–146](https://www.gesetze-im-internet.de/inso/BJNR286600994.html)
-- BGH, Urt. v. 08.02.2024, Az. IX ZR 107/22, zur positiven Kenntnis und zur Wissenszurechnung in einer Behörde. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=136700&Blank=1.pdf)
-- BGH, Urt. v. 25.05.2023, Az. IX ZR 116/21, Rn. 11 ff., zur Wissensvertretung und ihrer Grenze. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=134408&Blank=1.pdf)
-- BGH, Urt. v. 24.09.2015, Az. IX ZR 55/15, Rn. 22–23, zum ordentlichen Rechtsweg bei öffentlich-rechtlichem Grundverhältnis. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=73104&Blank=1.pdf)
+- BGH, Urt. v. 08.02.2024, Az. IX ZR 107/22, zur positiven Kenntnis und zur Wissenszurechnung in einer Behörde. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2022/IX_ZR_107-22.pdf?__blob=publicationFile&v=1)
+- BGH, Urt. v. 25.05.2023, Az. IX ZR 116/21, Rn. 11 ff., zur Wissensvertretung und ihrer Grenze. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2021/IX_ZR_116-21.pdf?__blob=publicationFile&v=1)
+- BGH, Urt. v. 24.09.2015, Az. IX ZR 55/15, Rn. 22–23, zum ordentlichen Rechtsweg bei öffentlich-rechtlichem Grundverhältnis. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2015/IX_ZR__55-15.pdf?__blob=publicationFile&v=1)

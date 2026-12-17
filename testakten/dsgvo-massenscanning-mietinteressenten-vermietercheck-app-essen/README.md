@@ -103,6 +103,6 @@ Federführend: RA Dr. Cornelius Specht (Datenschutzrecht)
 - Hinweisgeberschutzgesetz (HinSchG) — [dejure.org/gesetze/HinSchG](https://dejure.org/gesetze/HinSchG)
 - EDSA-Leitlinien 05/2020 (Einwilligung) — [edpb.europa.eu](https://edpb.europa.eu/our-work-tools/documents/public-consultations/2020/guidelines-052020-consent-under-regulation_de)
 - EDSA-Leitlinien 03/2022 (Art. 60 DSGVO) — [edpb.europa.eu](https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-032022-application-article-60-gdpr_de)
-- BGH, Urt. v. 18.11.2024 — VI ZR 10/24 (Schadensersatz DSGVO) — [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
+- [BGH, Urt. v. 18.11.2024 – Az. VI ZR 10/24](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KORE710342024/KORE710342024.html), Rn. 30–31 – auch kurzzeitiger Kontrollverlust kann einen Schaden begründen. Eintritt und Kausalität konkret belegen.
 - OLG Hamm, Urt. v. 15.08.2023 — 7 U 19/23 — [openjur.de](https://openjur.de)
 - NIS2-Richtlinie (EU) 2022/2555 — [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022L2555)

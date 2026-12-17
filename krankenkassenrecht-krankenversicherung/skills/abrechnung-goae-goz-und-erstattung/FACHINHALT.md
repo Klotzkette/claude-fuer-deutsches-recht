@@ -15,32 +15,32 @@ description: "Für Abrechnung GOÄ/GOZ und Erstattung: ordnet Norm, Beweislast u
 
 ## Skill-Zweck
 
-PKV und Beihilfe erstatten ärztliche Honorare nach GOÄ und GOZ. Prüfe **Abrechnungsrichtigeit, Steigerungsfaktoren, Analogleistungen und Erstattungsansprüche**.
+PKV und Beihilfe erstatten ärztliche Honorare nach GOÄ und GOZ. Prüfe **Abrechnungsrichtigkeit, Steigerungsfaktoren, Analogleistungen und Erstattungsansprüche**.
 
 ## Rechtlicher Rahmen
 
 - **GOÄ** (Gebührenordnung für Ärzte) §§ 1–12 + Gebührenverzeichnis
 - **GOZ** (Gebührenordnung für Zahnärzte) §§ 1–12 + Gebührenverzeichnis
-- **§ 4 GOÄ** – Allgemeine Bestimmungen zu Steigerungsfaktoren (1,0 bis 3,5-fach)
+- **§ 4 GOÄ** – Gebühren für eigene Leistungen
 - **§ 6 GOÄ** – Analogleistungen (nicht im Verzeichnis gelistete Leistungen)
-- **§ 12 GOÄ** – Rechnungspflichtangaben (fehlende Angaben → Rechnung anfechtbar)
-- BGH III ZR 17/18 (GOÄ-Abrechnung, Steigerungsfaktor), BGH III ZR 62/18
-- BVerfG 1 BvR 2084/05 (GOÄ und PKV-Erstattung)
+- **§ 12 GOÄ** – Fälligkeit und Pflichtangaben der Rechnung
+- § 5 GOÄ regelt die Gebührenbemessung. Die Begründungspflicht nach § 12 Abs. 3 GOÄ hängt von der jeweiligen Leistungsgruppe ab.
+- Für die Erstattung Versicherungsbedingungen oder die einschlägige Beihilfeverordnung mit der Rechnung abgleichen.
 
 ## GOÄ-Steigerungsfaktoren
 
-| Faktor | Schwellenwert | Begründungspflicht |
-|--------|--------------|-------------------|
-| 1,0-fach | Mindestsatz (selten) | Nein |
-| 1,8-fach (Regelfall) | Durchschnittliche Schwierigkeit | Nein |
-| 2,3-fach | Obergrenze ohne Begründung | Nein |
-| > 2,3-fach | Erhöhter Schwellenwert | Ja (auf Rechnung) |
-| 3,5-fach | Absolutes Maximum | Ja, ausführlich |
+| Leistungen | Schwelle nach § 5 GOÄ | Höchstsatz im Gebührenrahmen |
+|---|---|---|
+| Regelfall nach Abs. 1 und 2 | 2,3 | 3,5 |
+| Abs. 3 | 1,8 | 2,5 |
+| Abs. 4 | 1,15 | 1,3 |
+
+Abweichende Honorarvereinbarungen und die gesonderten Bestimmungen der GOZ eigenständig prüfen.
 
 ## Prüfprogramm
 
 ### Schritt 1 – Rechnungsprüfung formal
-- Enthält Rechnung alle Pflichtangaben (§ 12 GOÄ): Datum, Diagnose, Leistungsnummer, Steigerungsfaktor, Begründung bei > 2,3?
+- Angaben nach § 12 Abs. 2 GOÄ einzeln abgleichen, insbesondere Leistungsdatum, Nummer, Leistungsbezeichnung, Betrag und Steigerungssatz.
 - Fehlende Pflichtangaben: Rechnung zurückweisen, neue vollständige Rechnung verlangen
 - Digitale Rechnung: muss gleiche Pflichtangaben enthalten
 
@@ -50,9 +50,8 @@ PKV und Beihilfe erstatten ärztliche Honorare nach GOÄ und GOZ. Prüfe **Abrec
 - Zielleistungsprinzip: bei operativen Eingriffen schließen manche Leistungen andere ein (§ 4 Abs. 2a GOÄ)
 
 ### Schritt 3 – Steigerungsfaktor prüfen
-- > 2,3-fach: Begründung auf Rechnung erforderlich; pauschale Begründungen unzureichend (BGH)
-- BGH III ZR 17/18: individuelle Begründung für konkrete Behandlungssituation notwendig
-- PKV kann Abzug bei nicht begründetem Faktor vornehmen; Erstattungskürzung
+- Bei Überschreitung der jeweiligen Schwelle die schriftliche, nachvollziehbare Begründung zur einzelnen Leistung prüfen und gegebenenfalls nähere Erläuterung verlangen.
+- Den privatärztlichen Honoraranspruch von der tariflichen Kostenerstattung trennen.
 
 ### Schritt 4 – Analogleistungen (§ 6 GOÄ)
 - Nicht im Verzeichnis: Abrechnung analog zu ähnlicher Leistung
@@ -86,6 +85,6 @@ PKV und Beihilfe erstatten ärztliche Honorare nach GOÄ und GOZ. Prüfe **Abrec
 - [GOÄ – Gebührenordnung Ärzte](https://www.gesetze-im-internet.de/go__1982/)
 - [GOZ – Gebührenordnung Zahnärzte](https://www.gesetze-im-internet.de/goz_1988/)
 - [§ 12 GOÄ – Rechnungspflicht](https://www.gesetze-im-internet.de/go__1982/__12.html)
-- [BGH III ZR 17/18](https://www.bundesgerichtshof.de/DE/Entscheidungen/entscheidungen_node.html)
+- [BGH, Urt. v. 08.11.2007 – Az. III ZR 54/07](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2007/III_ZR__54-07.pdf?__blob=publicationFile&v=1), Leitsatz zur Regelspanne. Überschreitungen nach [§ 12 Abs. 3 GOÄ](https://www.gesetze-im-internet.de/go__1982/__12.html) gesondert prüfen.
 - [Bundesärztekammer GOÄ](https://www.bundesaerztekammer.de)
 - [dejure.org GOÄ](https://dejure.org/gesetze/GO%C3%84)

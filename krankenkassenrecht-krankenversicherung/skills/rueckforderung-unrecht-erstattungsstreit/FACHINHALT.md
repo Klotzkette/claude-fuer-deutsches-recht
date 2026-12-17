@@ -25,7 +25,7 @@ Krankenkassen fordern manchmal Leistungen zurück, die sie zu Unrecht erbracht h
 - **§ 24 SGB X** – Anhörung vor Rücknahme
 - **§ 45 Abs. 4 SGB X** – Rücknahmefrist: 2 Jahre nach Kenntnis
 - **§ 50 Abs. 4 SGB X** – Vierjahresfrist für den festgesetzten Erstattungsanspruch, Berechnung unter Schritt 4.
-- BSG B 1 KR 8/15 R (Rückforderung GKV-Leistungen, Vertrauensschutz)
+- Anfängliche Rechtswidrigkeit und spätere Änderung auseinanderhalten. Vertrauensschutz und Erstattung getrennt prüfen.
 
 ## Rücknahme-Matrix (§ 45 SGB X)
 
@@ -83,6 +83,6 @@ Krankenkassen fordern manchmal Leistungen zurück, die sie zu Unrecht erbracht h
 - [§ 45 SGB X – Rücknahme](https://www.gesetze-im-internet.de/sgb_10/__45.html)
 - [§ 50 SGB X – Erstattung](https://www.gesetze-im-internet.de/sgb_10/__50.html)
 - [§ 24 SGB X – Anhörung](https://www.gesetze-im-internet.de/sgb_10/__24.html)
-- [BSG B 1 KR 8/15 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- Aufhebungszeitraum und Erstattungsbetrag für jeden Leistungsmonat mit dem Ausgangsbescheid abgleichen.
 - [dejure.org § 45 SGB X](https://dejure.org/gesetze/SGB_X/45.html)
 - [§ 48 SGB X – Aufhebung](https://www.gesetze-im-internet.de/sgb_10/__48.html)

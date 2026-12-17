@@ -1,3 +1,7 @@
+## Kostenhilfe 1.1.2 und gerichtliche Fundstellen
+
+Die [Kostenhilfe](docs/releases/beratungshilfe-prozesskostenhilfe-v1.1.2.md) prüft Instandhaltung, das Zusammenwirken mehrerer Abzüge und die versandfertigen Unterlagen. Der [Prüfbericht zu den Hinweisen von psysm](quality/entscheidungsnachweise-2026-12-17/Pruefbericht.md) ordnet die Linkbefunde aus #770 ein und enthält die Direktnachweise zu den BGH-Entscheidungen.
+
 ## Beratungshilfe und Prozesskostenhilfe 1.1.1
 
 [Schnellstart und Kompaktprüfung](docs/releases/beratungshilfe-prozesskostenhilfe-v1.1.1.md) enthalten die Tabellen für die erste Rechnung ohne Netzabruf. Der Paketbau vergleicht Freibeträge, Schonbeträge und Fundstelle mit der Fachreferenz. Die Anregung zur sparsamen Chatnutzung stammt von [psysm in #771](https://github.com/Klotzkette/claude-fuer-deutsches-recht/pull/771).

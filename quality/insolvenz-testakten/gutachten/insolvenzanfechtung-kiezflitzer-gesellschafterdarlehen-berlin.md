@@ -41,5 +41,5 @@ Das fiktive Urteil 24 sprach 165.230 EUR zu und wies 20.230 EUR ab. Nach 25 wurd
 ## 5 Rechtsquellen
 
 - [Insolvenzordnung §§ 17, 19, 39, 129–146](https://www.gesetze-im-internet.de/inso/BJNR286600994.html)
-- BGH, Urt. v. 06.05.2021, Az. IX ZR 72/20, Rn. 30–48, zur Kenntnis von Krise und Benachteiligung. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=119863&Blank=1.pdf)
-- BGH, Urt. v. 05.12.2024, Az. IX ZR 122/23, Rn. 23–35, zur zusätzlich erforderlichen Unlauterkeit. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=139930&Blank=1.pdf)
+- BGH, Urt. v. 06.05.2021, Az. IX ZR 72/20, Rn. 30–48, zur Kenntnis von Krise und Benachteiligung. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2020/IX_ZR__72-20.pdf?__blob=publicationFile&v=1)
+- BGH, Urt. v. 05.12.2024, Az. IX ZR 122/23, Rn. 23–35, zur zusätzlich erforderlichen Unlauterkeit. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2023/IX_ZR_122-23.pdf?__blob=publicationFile&v=1)

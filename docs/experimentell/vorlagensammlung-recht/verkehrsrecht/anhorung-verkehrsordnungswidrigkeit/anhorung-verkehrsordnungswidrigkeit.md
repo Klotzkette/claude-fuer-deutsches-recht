@@ -66,7 +66,7 @@ Die Fahrereigenschaft kam zum Tatzeitpunkt **[Person, Vorname Name, ggf. Anschri
 *(Alternative, wenn Fahrer nicht bekannt oder nicht benannt werden soll:)*
 Wer das Fahrzeug zum Tatzeitpunkt geführt hat, kann der/die Betroffene derzeit nicht mitteilen. Weitere Ermittlungen bleiben der Behörde überlassen.
 
-Die betroffene Person macht von ihrem Schweigerecht Gebrauch, soweit eine Auskunft sie selbst belasten könnte (§§ 46 Abs. 1 OWiG, 55 OWiG). Eine Fahrtenbuchauflage nach § 31a StVZO kommt nur in Betracht, wenn die Behörde zuvor alle zumutbaren Ermittlungsmaßnahmen zur Fahrerermittlung unternommen hat (OVG Nordrhein-Westfalen, [Urteil vom 31. Mai 2023 — 8 A 2361/22](https://nrwe.justiz.nrw.de/nrwe/ovgs/ovg_nrw/j2023/8_A_2361_22_Urteil_20230531.html), Rn. 35 ff.).
+Im Übrigen macht die betroffene Person von ihrem Schweigerecht Gebrauch (§§ 46 Abs. 1, 55 OWiG in Verbindung mit § 136 Abs. 1 Satz 2 StPO). Eine Fahrtenbuchauflage nach § 31a Abs. 1 Satz 1 StVZO setzt voraus, dass der Fahrer trotz angemessener und zumutbarer Ermittlungen nicht festgestellt werden konnte. Auch bei fehlender Mitwirkung des Halters muss die Behörde naheliegenden, mit geringem Aufwand verfolgbaren Hinweisen nachgehen und das Ergebnis dokumentieren ([OVG NRW, Urt. v. 31.05.2023 – Az. 8 A 2361/22, Rn. 29–33, 42](https://nrwe.justiz.nrw.de/ovgs/ovg_nrw/j2023/8_A_2361_22_Urteil_20230531.html)).
 
 ---
 

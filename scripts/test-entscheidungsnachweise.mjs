@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { test } from 'node:test';
+import { reviewedWorkshop, workshopReviews } from './werkstatt-edition.mjs';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const records = workshopReviews(root);
+const name = 'allgemeines-notariat/allgemeines-notariat-werkstatt.md';
+const current = readFileSync(join(root, name));
+const { plugin, after_sha256: expected } = records.citations[name];
+
+test('Linkkorrektur und frühere Werkstatt bleiben unabhängig nachweisbar', () => {
+  for (const hash of [expected, records.citations[name].before_sha256, records.previous[name].before_sha256]) {
+    assert.equal(reviewedWorkshop(records, name, plugin, current, hash), true);
+  }
+  assert.equal(reviewedWorkshop(records, name, plugin, Buffer.concat([current, Buffer.from(' ')]), expected), false);
+  assert.equal(reviewedWorkshop(records, name, 'andere-werkstatt', current, expected), false);
+});
+
+test('Selbst ein passender aktueller Hash heilt keinen beschädigten Vorbeleg', () => {
+  for (const stage of ['citations', 'previous']) {
+    const broken = { ...records, [stage]: { [name]: { ...records[stage][name], reverse: [] } } };
+    assert.equal(reviewedWorkshop(broken, name, plugin, current, expected), false);
+  }
+});

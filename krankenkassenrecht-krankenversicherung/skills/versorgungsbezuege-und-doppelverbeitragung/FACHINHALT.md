@@ -20,54 +20,42 @@ Die Doppelverbeitragung von Betriebsrenten ist ein politisch und rechtlich umstr
 ## Rechtlicher Rahmen
 
 - **§ 229 SGB V** – Versorgungsbezüge als beitragspflichtige Einnahmen
-- **§ 226 Abs. 2 SGB V** – Freibetrag 2020: 1/20 der monatlichen Bezugsgröße (2025: 187,25 €)
-- **Betriebsrentenstärkungsgesetz 2019** – Einführung des Freibetrags
-- BVerfG 1 BvR 100/15 (Doppelverbeitragung verfassungskonform; aber politischer Reformdruck)
-- BSG B 12 KR 5/21 R (Freibetrag-Berechnung bei mehreren Bezügen)
+- **§ 226 Abs. 2 SGB V** – Freigrenze und Freibetrag für Betriebsrenten bei Versicherungspflicht unterscheiden.
+- Für privat fortgeführte Versicherungen den Wechsel des Versicherungsnehmers und die Finanzierung nach dem Ende des Arbeitsverhältnisses belegen.
+- Mehrere Zahlstellen und den bereits berücksichtigten Freibetrag abgleichen.
 - **BMF-Schreiben** zur steuerlichen Behandlung von Entgeltumwandlung
-
-## Doppelverbeitragung – Mechanismus
-
-| Phase | Beitragsbelastung |
-|-------|------------------|
-| Erwerbsphase (Entgeltumwandlung) | Beiträge werden aus beitragspflichtigem Entgelt geleistet (BEREITS nach GKV-Beitragsabzug) |
-| Rentenphase (Auszahlung) | Betriebsrente wieder als Versorgungsbezug verbeitragt |
-| Doppeleffekt | Gleicher Betrag zweifach verbeitragt |
-| Reform 2020 | Freibetrag 187,25 €/Monat mindert Doppelverbeitragung |
 
 ## Prüfprogramm
 
-### Schritt 1 – Entgeltumwandlung identifizieren
-- Wurde bAV durch Entgeltumwandlung finanziert (aus Bruttolohn steuerlich oder aus Nettolohn)?
-- Bei Entgeltumwandlung aus Bruttolohn: GKV-Beitragsfreiheit in Ansparphase bis 4 % der BBG (2025: bis 3.624 €/Jahr)
-- Bei Entgeltumwandlung aus Nettolohn (historisch): volle Doppelverbeitragung
+### Schritt 1 – Vertragsphasen trennen
 
-### Schritt 2 – Freibetrag anwenden (§ 226 Abs. 2 SGB V)
-- Freibetrag 187,25 €/Monat abziehen
-- Nur einmal unabhängig von Anzahl der Versorgungsbezüge
-- Beitrag nur auf Betrag über Freibetrag
+- Beschäftigung, Ende des Arbeitsverhältnisses, Wechsel des Versicherungsnehmers und jede Finanzierungsphase datieren. Eine doppelte Belastung nur nach konkretem Beitragsabgleich annehmen.
+- Leistungen aus Altersvorsorgevermögen nach § 92 EStG sowie Leistungen aus nach Beschäftigungsende als alleiniger Versicherungsnehmer ohne Arbeitgeberfinanzierung erworbenen Ansprüchen gemäß § 229 Abs. 1 Satz 1 Nr. 5 SGB V aussondern.
+
+### Schritt 2 – Freigrenze und Freibetrag
+
+- Bei Versicherungspflicht die Einnahmen nach § 226 Abs. 1 Satz 1 Nr. 3 und 4 SGB V zusammenzählen. Beiträge darauf fallen nur bei Überschreiten eines Zwanzigstels der monatlichen Bezugsgröße an.
+- Dann nur von den Einnahmen nach § 229 Abs. 1 Satz 1 Nr. 5 SGB V einmal denselben Freibetrag abziehen, höchstens bis zur Höhe dieser Einnahmen. Bei freiwilliger Versicherung § 240 SGB V separat prüfen.
 
 ### Schritt 3 – Gestaltungsoptionen
-- Kapitalzahlung vs. Rente: Kapitalzahlung auf 10 Jahre verteilt → oft geringere Gesamtbelastung
+- Bei erfassten Kapitalleistungen ein Hundertzwanzigstel für längstens 120 Monate ansetzen (§ 229 Abs. 1 Satz 3 SGB V).
 - Riester-Entgeltumwandlung: andere Beitragsregeln; weniger Doppelverbeitragung
-- Kombination verschiedener bAV-Wege wählen um Freibetrag optimal zu nutzen
+- Bei Kombination verschiedener Durchführungswege den Freibetrag nicht mehrfach ansetzen.
 
-### Schritt 4 – Laufende politische Diskussion
-- Bundesregierung diskutiert vollständige Abschaffung der Doppelverbeitragung
-- Aktueller Stand: Freibetrag aus 2020 bleibt; vollständige Abschaffung noch nicht beschlossen
-- Monitoring: Gesetzgebungsverfahren verfolgen
+### Schritt 4 – Beitragsbescheid abgleichen
+
+- Je Zahlstelle beitragspflichtigen Anteil, Beginn, Ende und Rechenweg dokumentieren. Überschneidungen bei mehreren Zahlstellen auflösen.
 
 ### Schritt 5 – Rechtliche Überprüfung
-- BVerfG hat Verfassungsmäßigkeit bestätigt
-- Neue Verfassungsbeschwerden nach Reform 2020: noch anhängig oder abgewiesen
-- Kein individueller Rechtsanspruch auf beitragsfreie Betriebsrente
+
+- Für jede Vertragsphase die anwendbare Normfassung und den konkreten Durchführungsweg feststellen. Individuelle Erstattung, Fristen und Bestandskraft des Bescheids getrennt prüfen.
 
 ## Typische Fallen
 
-- **Beitragsbefreiung in Ansparphase verleitet zur Unterschätzung**: Beitragsfreiheit in Ansparphase führt zur größeren Auszahlung, die dann vollständig verbeitragt wird.
-- **Freiwillig Versicherter vs. Pflichtmitglied**: Doppelverbeitragung trifft beide; unterschiedliche Beitragssätze.
+- **Ansparphase** – Die steuerliche Förderung allein entscheidet nicht über die Beitragspflicht bei Auszahlung.
+- **Versicherungsstatus** – Den Freibetrag für Pflichtmitglieder nicht schematisch auf freiwillige Mitglieder übertragen.
 - **Riester + Entgeltumwandlung**: Kombination kann steuerlich und sozialversicherungsrechtlich vorteilhaft sein.
-- **Geschäftsführer als AG-Alleingesellschafter**: Direktversicherung: besondere Regeln (kein sozialversicherungspflichtiges Beschäftigungsverhältnis).
+- **Gesellschafter-Geschäftsführung** – Versicherungsstatus und betriebliche Zuordnung der Versorgung jeweils eigenständig prüfen.
 
 ## Output-Formate
 
@@ -81,20 +69,17 @@ Die Doppelverbeitragung von Betriebsrenten ist ein politisch und rechtlich umstr
 
 - [§ 229 SGB V – Versorgungsbezüge](https://www.gesetze-im-internet.de/sgb_5/__229.html)
 - [§ 226 SGB V – Freibetrag](https://www.gesetze-im-internet.de/sgb_5/__226.html)
-- [BVerfG 1 BvR 100/15](https://www.bverfg.de/entscheidungen.html)
-- [BSG B 12 KR 5/21 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- [BVerfG, Beschl. v. 27.06.2018 – Az. 1 BvR 249/15, 1 BvR 100/15](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KVRE427731801/KVRE427731801.html), Rn. 19–22 – private Fortführung einer Pensionskassenversicherung.
+- Für den Freibetrag Monat, Gesamteinnahmen und Bemessungsgrundlage aus dem Beitragsbescheid belegen.
 - [GKV-Spitzenverband Betriebsrente](https://www.gkv-spitzenverband.de)
 - [dejure.org § 229 SGB V](https://dejure.org/gesetze/SGB_V/229.html)
 
-## Hinweis: BVerfG-Entscheidung 2023 und Reaktion des Gesetzgebers
+## Abgrenzung privater und betrieblicher Vorsorge
 
-- BVerfG 1 BvL 3/18 (August 2023): Doppelverbeitragung von Direktversicherungen verfassungswidrig, soweit keine steuerliche Förderung in der Ansparphase erfolgte
-- Gesetzgeber hat § 229 SGB V angepasst: Freigrenze für Versorgungsbezüge ab 2025 (1/20 der monatlichen Bezugsgröße)
-- Versicherte sollten alle Versorgungsbezüge dokumentieren und prüfen, ob die Freigrenze greift
-- Offene Erstattungsansprüche aus vergangenen Perioden: Prüfung empfohlen
+Bei einer Direktversicherung den allein privat finanzierten Anteil nach dem Wechsel der Versicherungsnehmerstellung gesondert ausweisen lassen. Für die Abgrenzung sind die Vertrags- und Finanzierungsverhältnisse maßgeblich. Eine pauschale Ausnahme wegen fehlender steuerlicher Förderung gibt es nach § 229 Abs. 1 Satz 1 Nr. 5 SGB V nicht.
 
 ## Weiterführende Quellen
 
 - [§ 229 SGB V – Versorgungsbezüge](https://www.gesetze-im-internet.de/sgb_5/__229.html)
-- [BVerfG 1 BvL 3/18 – Direktversicherung](https://www.bverfg.de/e/ls20230627_1bvl000318.html)
+- [BVerfG, Beschl. v. 28.09.2010 – Az. 1 BvR 1660/08](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2010/09/rk20100928_1bvr166008.html?nn=68060), Rn. 14–17 – Direktversicherung nach Wechsel des Versicherungsnehmers.
 - [GKV-Spitzenverband – Beitragsrecht](https://www.gkv-spitzenverband.de)

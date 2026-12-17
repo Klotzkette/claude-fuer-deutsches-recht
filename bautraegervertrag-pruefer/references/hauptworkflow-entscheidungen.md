@@ -26,7 +26,7 @@ Diese Karte steuert konkrete Entscheidungen im Hauptworkflow. Quellenstand je An
 
 **Quellenstatus:** Vorheriger Prüfstand 2026-09-25; keine erneute Volltextprüfung am 18.11.2026. Im früheren Review dokumentierter Quellenstand; am 18.11.2026 für diese Workflowzuordnung gelesen, nicht erneut im Volltext verifiziert.
 
-## 4. [BGH, Urteil vom 11.11.2022, V ZR 213/21, Rn. 18–35](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=pm&Blank=1&Datum=2022-9&Gericht=bgh&file=dokument.pdf&linked=urt&nr=132222)
+## 4. [BGH, Urteil vom 11.11.2022, V ZR 213/21, Rn. 18–35](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2021/V_ZR_213-21.pdf?__blob=publicationFile&v=1)
 
 **Arbeitsentscheidung:** BGH, Urteil vom 11.11.2022, V ZR 213/21, Rn. 18–35: Auf Mängelbeseitigung gerichtete Erwerberrechte fallen nicht schon unter Paragraf 9a Absatz 2 WEG; gemeinschaftliche Durchsetzung durch Mehrheitsbeschluss bleibt möglich. Anspruchsart und Beschlussumfang prüfen.
 
@@ -34,7 +34,7 @@ Diese Karte steuert konkrete Entscheidungen im Hauptworkflow. Quellenstand je An
 
 **Quellenstatus:** Vorheriger Prüfstand 2026-11-15; keine erneute Volltextprüfung am 18.11.2026. Im früheren Review dokumentierter Quellenstand; am 18.11.2026 für diese Workflowzuordnung gelesen, nicht erneut im Volltext verifiziert.
 
-## 5. [BGH, Urteil vom 09.11.2023, VII ZR 241/22, Rn. 32–41](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2023-11&Gericht=bgh&Seite=8&Sort=3&anz=317&nr=135795&pos=249)
+## 5. [BGH, Urteil vom 09.11.2023, VII ZR 241/22, Rn. 32–41](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2022/VII_ZR_241-22.pdf?__blob=publicationFile&v=1)
 
 **Arbeitsentscheidung:** BGH, Urteil vom 09.11.2023, VII ZR 241/22, Rn. 32–41: Im dortigen Klauselkontext die für Anspruchsbegründung unterstellte Abnahme nicht ohne Weiteres zum nachteiligen Verjährungsbeginn umdeuten. Tatsächliche spätere Abnahme bleibt gesondert zu prüfen; keine universelle dreißigjährige Mängelhaftung.
 

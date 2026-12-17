@@ -23,17 +23,17 @@ Klärt den **GKV-Anspruch auf Kinderwunschbehandlung**: Welche Paare sind anspru
 - **§ 12 SGB V** – Wirtschaftlichkeitsgebot
 - **§ 92 SGB V i.V.m. Kinderwunsch-Richtlinie (KiWu-RL)** – G-BA-Richtlinie zu Methoden und Verfahren
 - Familienzuschuss-Programme der Bundesländer (ergänzen GKV-Leistungen)
-- BSG B 1 KR 7/17 R (Kinderwunschbehandlung, Altersgrenzen), BSG B 1 KR 30/02 R (Eheerfordernis verfassungskonform)
-- BVerfG: Eheerfordernis nach § 27a SGB V von BGH als nicht diskriminierend bestätigt
+- Die Altersgrenzen folgen aus § 27a Abs. 3 SGB V. Den Behandlungsplan vor Behandlungsbeginn zur Genehmigung vorlegen.
+- Das BVerfG hat die Beschränkung in § 27a Abs. 1 Nr. 3 SGB V auf Ehepaare gebilligt. Den PKV-Tarif eines Partners eigenständig prüfen.
 
 ## Anspruchsvoraussetzungen § 27a SGB V
 
 | Kriterium | Voraussetzung |
 |-----------|--------------|
-| Versicherungsstatus | Beide Partner GKV-versichert (§ 27a Abs. 3) |
+| Versicherungsstatus | Die Krankenkasse prüft die Maßnahmen an ihrer versicherten Person. |
 | Familienstand | Verheiratet (Eheerfordernis) |
-| Alter Frau | 25–40 Jahre |
-| Alter Mann | 25–50 Jahre |
+| Alter Frau | ab 25 bis vor Vollendung des 40. Lebensjahrs |
+| Alter Mann | ab 25 bis vor Vollendung des 50. Lebensjahrs |
 | Diagnose | Medizinisch begründete Sterilität |
 | Kostentragung | GKV übernimmt 50 % der Kosten für max. 3 Versuche (IVF, ICSI) |
 
@@ -42,7 +42,7 @@ Klärt den **GKV-Anspruch auf Kinderwunschbehandlung**: Welche Paare sind anspru
 ### Schritt 1 – Grundvoraussetzungen prüfen
 - Beide Partner gesetzlich krankenversichert? (Mischpaare PKV/GKV: GKV zahlt nur für eigenes Mitglied)
 - Verheiratet? (Eheerfordernis besteht nach aktueller Rechtslage)
-- Altersgrenzen: Frau 25–40, Mann 25–50 am Behandlungsbeginn
+- Beide mindestens 25, die Frau unter 40, der Mann unter 50. Prüfstichtag für den konkreten Behandlungsschritt dokumentieren.
 - Sterilität medizinisch diagnostiziert: tubarer Befund, Spermastatus, anovulatorischer Zyklus
 
 ### Schritt 2 – Behandlungsmethoden
@@ -59,7 +59,7 @@ Klärt den **GKV-Anspruch auf Kinderwunschbehandlung**: Welche Paare sind anspru
 ### Schritt 4 – Versuchsbegrenzung
 - 3 Versuche maximal (§ 27a Abs. 1 Satz 2 SGB V)
 - „Versuch" = vollständiger Behandlungszyklus inkl. Transfer
-- Abbruch durch Komplikation (keine Befruchtung, kein Transfer): zählt in der Regel nicht als Versuch (BSG)
+- Bei abgebrochenen Behandlungen die Zählweise der einschlägigen Richtlinie anhand der tatsächlich durchgeführten Schritte prüfen.
 
 ### Schritt 5 – Genehmigungsverfahren
 - Vor Behandlungsbeginn: Antrag bei Kasse mit ärztlichem Befundbericht
@@ -93,7 +93,7 @@ Klärt den **GKV-Anspruch auf Kinderwunschbehandlung**: Welche Paare sind anspru
 
 - [§ 27a SGB V – Kinderwunsch](https://www.gesetze-im-internet.de/sgb_5/__27a.html)
 - [Kinderwunsch-Richtlinie G-BA](https://www.g-ba.de/richtlinien/85/)
-- [BSG B 1 KR 7/17 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- [BVerfG, Urt. v. 28.02.2007 – Az. 1 BvL 5/03](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2007/02/ls20070228_1bvl000503.html?nn=68060), Leitsatz zum Ehegattenerfordernis der gesetzlichen Krankenversicherung.
 - [GKV-Spitzenverband Kinderwunsch](https://www.gkv-spitzenverband.de)
 - [dejure.org § 27a SGB V](https://dejure.org/gesetze/SGB_V/27a.html)
 - [Bundesministerium für Gesundheit Kinderwunsch](https://www.bundesgesundheitsministerium.de)

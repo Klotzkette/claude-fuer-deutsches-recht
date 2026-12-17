@@ -25,7 +25,7 @@ Wer sich die PKV-Beiträge nicht leisten kann oder will, hat Optionen: **Basista
 - **§ 204 VVG** – Tarifwechsel innerhalb desselben Versicherers
 - **§ 12 Abs. 1a VVG a.F.** – Standardtarif für Altverträge (vor 2009)
 - Basistarif-Leistungsverordnung (BT-LV)
-- BGH IV ZR 117/18 (Basistarif und Beitragsberechnung), BVerfG 1 BvR 2019/17
+- Basistarif, Standardtarif und Notlagentarif nach Anlass des Wechsels, Zugangsbedingungen und Leistungsumfang getrennt prüfen.
 
 ## Vergleich der Tarife
 
@@ -96,6 +96,6 @@ Wer sich die PKV-Beiträge nicht leisten kann oder will, hat Optionen: **Basista
 - [§ 152 VAG – Basistarif](https://www.gesetze-im-internet.de/vag_2016/__152.html)
 - [§ 153 VAG – Notlagentarif](https://www.gesetze-im-internet.de/vag_2016/__153.html)
 - [§ 193 VVG – Wechsel](https://www.gesetze-im-internet.de/vvg_2008/__193.html)
-- [BVerfG 1 BvR 2019/17](https://www.bverfg.de/entscheidungen.html)
+- [§ 204 VVG – Tarifwechsel](https://www.gesetze-im-internet.de/vvg_2008/__204.html)
 - [PKV-Verband Tarife](https://www.pkv.de)
 - [dejure.org § 152 VAG](https://dejure.org/gesetze/VAG/152.html)

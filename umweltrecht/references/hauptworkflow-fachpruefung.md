@@ -134,7 +134,7 @@ Quellenstatus: Aus vorhandener dokumentierter Primärquellenprüfung übernommen
 
 ### 2. BGH, Urteil vom 27.06.2024, I ZR 98/23
 
-[Primär-/Fundquelle](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2024-6&Gericht=bgh&anz=311&nr=138206&pos=13).
+[Primär-/Fundquelle](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2023/I_ZR__98-23.pdf?__blob=publicationFile&v=1).
 
 Anwendung: Rn. 20–29: Bei der mehrdeutigen Werbung mit „klimaneutral“ die Aufklärung in der Werbung selbst prüfen. Seit 27.09.2026 zusätzlich § 3 Abs. 3 UWG mit Anhang Nr. 4a–4c prüfen.
 

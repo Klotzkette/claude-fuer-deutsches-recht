@@ -21,10 +21,10 @@ Wer zuletzt gesetzlich versichert war und keinen anderen KV-Schutz hat, wird üb
 
 - **§ 5 Abs. 1 Nr. 13 SGB V** – Auffangpflichtversicherung (zuletzt GKV-versichert)
 - **§ 5 Abs. 1 Nr. 13 lit. b SGB V** – Personen ohne anderweitige KV-Pflicht
-- **§ 188 Abs. 4 SGB V** – Beginn der Mitgliedschaft (automatisch)
+- **§ 188 Abs. 4 SGB V** – vorrangig eine freiwillige Anschlussversicherung prüfen.
 - **§ 16 Abs. 3a SGB V** – Leistungsruhen bei Beitragsrückstand
 - **§ 193 Abs. 3–5 VVG** – Auffangversicherungspflicht PKV (zuletzt privat versichert)
-- BSG B 12 KR 14/07 R (Auffangpflichtversicherung, Rückwirkung)
+- Letzte gesetzliche Mitgliedschaft und zwischenzeitliche anderweitige Absicherung getrennt dokumentieren. § 5 Abs. 8a SGB V und Beginn nach § 186 Abs. 11 prüfen.
 
 ## Auffangversicherungs-Logik
 
@@ -49,9 +49,9 @@ Wer zuletzt gesetzlich versichert war und keinen anderen KV-Schutz hat, wird üb
 - Stundung, Ratenzahlung: beantragen; Kasse hat Ermessen (§ 76 SGB IV)
 
 ### Schritt 3 – Leistungsruhen und Akutversorgung
-- Beitragsrückstand > 2 Monate: Leistungsruhen (§ 16 Abs. 3a SGB V)
+- Eigene Beitragsrückstände in Höhe der Beitragsanteile für zwei Monate, Mahnung, wirksame Ratenvereinbarung und Hilfebedürftigkeit prüfen (§ 16 Abs. 3a SGB V).
 - Aber: akute Erkrankungen und Schmerzbehandlung bleiben zugänglich
-- Schwangerschaft: immer vollständiger Leistungsanspruch trotz Rückstand
+- Leistungen bei Schwangerschaft und Mutterschaft sowie Früherkennung nach §§ 25 und 26 SGB V gesondert ausnehmen.
 
 ### Schritt 4 – PKV-Auffangpflicht
 - Zuletzt PKV-versichert und jetzt ohne Schutz: PKV muss in Basistarif aufnehmen (§ 193 Abs. 5 VVG)
@@ -85,5 +85,5 @@ Wer zuletzt gesetzlich versichert war und keinen anderen KV-Schutz hat, wird üb
 - [§ 16 Abs. 3a SGB V – Leistungsruhen](https://www.gesetze-im-internet.de/sgb_5/__16.html)
 - [§ 193 VVG – PKV-Auffangpflicht](https://www.gesetze-im-internet.de/vvg_2008/__193.html)
 - [§ 76 SGB IV – Stundung](https://www.gesetze-im-internet.de/sgb_4/__76.html)
-- [BSG B 12 KR 14/07 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- [BSG, Urt. v. 21.12.2011 – Az. B 12 KR 13/10 R](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KSRE126831514/KSRE126831514.html), Rn. 17 – letzte gesetzliche Versicherung trotz zwischenzeitlicher anderweitiger Absicherung.
 - [dejure.org § 5 SGB V](https://dejure.org/gesetze/SGB_V/5.html)

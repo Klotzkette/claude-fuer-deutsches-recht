@@ -781,7 +781,7 @@ Keine pauschale Gleichsetzung „rotes Finding = Freistellung“. Ein bekannter 
 
 ## 4. Datenraum und Aufklärung
 
-[BGH, Urteil vom 15.09.2023, V ZR 77/22](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=pm&nr=136668&linked=urt&Blank=1&file=dokument.pdf) behandelt einen Immobilienkauf: Ein Datenraum erfüllt eine Aufklärungspflicht nicht schon durch sein Vorhandensein. Entscheidend ist, ob der Verkäufer berechtigt mit Kenntnisnahme rechnen durfte. Für einen Unternehmenskauf ist die Vergleichbarkeit eigens zu begründen; der Fall beweist weder automatische Kenntnis des Käufers noch die Unwirksamkeit jeder Disclosure-Klausel.
+[BGH, Urteil vom 15.09.2023, V ZR 77/22](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2022/V_ZR__77-22.pdf?__blob=publicationFile&v=1) behandelt einen Immobilienkauf: Ein Datenraum erfüllt eine Aufklärungspflicht nicht schon durch sein Vorhandensein. Entscheidend ist, ob der Verkäufer berechtigt mit Kenntnisnahme rechnen durfte. Für einen Unternehmenskauf ist die Vergleichbarkeit eigens zu begründen; der Fall beweist weder automatische Kenntnis des Käufers noch die Unwirksamkeit jeder Disclosure-Klausel.
 
 Prüfe bei kritischen Unterlagen Upload-Zeitpunkt, Benachrichtigung, Ablage, Auffindbarkeit, verbleibende Prüfzeit und konkrete Nachfragen. Vertragliche Wissensdefinitionen getrennt von tatsächlicher Kenntnis und vorvertraglichen Pflichten nach Paragrafen 241 Absatz 2 und 311 Absatz 2 BGB auswerten.
 

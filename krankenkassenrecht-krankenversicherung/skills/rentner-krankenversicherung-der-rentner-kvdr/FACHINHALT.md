@@ -25,7 +25,7 @@ Die Krankenversicherung der Rentner (KVdR) regelt die GKV-Pflichtmitgliedschaft 
 - **§ 229 SGB V** – Versorgungsbezüge: Betriebsrenten, Direktversicherungen
 - **§ 248 SGB V** – Beitragssatz für Rentner (hälftiger Beitrag; keine AG-Hälftetragung)
 - **§ 256 SGB V** – Abzug der Beiträge durch Rentenversicherungsträger
-- BSG B 12 KR 10/17 R (KVdR-Vorversicherungszeit), BSG B 12 KR 14/14 R (Versorgungsbezüge)
+- Rahmenfrist, zweite Hälfte des Erwerbslebens und anrechenbare Zeiten einschließlich Kinderzeiten nach § 5 SGB V belegen.
 
 ## KVdR-Vorversicherungszeit
 
@@ -92,6 +92,6 @@ Die Krankenversicherung der Rentner (KVdR) regelt die GKV-Pflichtmitgliedschaft 
 - [§ 5 SGB V Nr. 11 – KVdR](https://www.gesetze-im-internet.de/sgb_5/__5.html)
 - [§ 229 SGB V – Versorgungsbezüge](https://www.gesetze-im-internet.de/sgb_5/__229.html)
 - [§ 226 SGB V – Beitragsbemessung Rentner](https://www.gesetze-im-internet.de/sgb_5/__226.html)
-- [BSG B 12 KR 10/17 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- Den Versicherungsverlauf und den Zeitpunkt des Rentenantrags mit den gemeldeten Kinderzeiten abgleichen.
 - [Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de)
 - [dejure.org § 229 SGB V](https://dejure.org/gesetze/SGB_V/229.html)

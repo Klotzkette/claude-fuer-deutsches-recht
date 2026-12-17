@@ -25,7 +25,7 @@ Kläre, wann die GKV Arzneimittelkosten übernimmt – und wann nicht. Schwerpun
 - **§ 35 SGB V** – Festbetragsgruppen (Gemeinsamer Bundesausschuss)
 - **§ 35a SGB V** – Nutzenbewertung (AMNOG-Verfahren)
 - **§ 92 SGB V** – Arzneimittel-Richtlinie (AM-RL) des G-BA
-- BSG B 1 KR 37/04 R – Grundsatzentscheidung Off-Label-Use: 3 Voraussetzungen
+- Indikation, zugelassene Alternativen und Evidenz zum konkreten Einsatz getrennt prüfen. § 35c SGB V und die Arzneimittel-Richtlinie einbeziehen.
 - BSG B 1 KR 10/12 R – Grundrechtsorientierte Auslegung § 2 Abs. 1a SGB V
 
 ## Off-Label-Use: BSG-Dreitest
@@ -60,7 +60,7 @@ Kläre, wann die GKV Arzneimittelkosten übernimmt – und wann nicht. Schwerpun
 
 ### Schritt 5 – Einzelfallentscheidung § 2 Abs. 1a SGB V
 - Verfassungsrechtlicher Anspruch: lebensbedrohlich + keine Alternative + Behandlungsaussicht
-- Kasse muss trotz fehlendem G-BA-Beschluss leisten (BVerfG 1 BvR 347/98)
+- Den Ausnahmeanspruch nach § 2 Abs. 1a SGB V vom regulären Off-Label-Use trennen. Auch bei einer wertungsmäßig vergleichbaren Erkrankung müssen eine dem allgemein anerkannten medizinischen Standard entsprechende Leistung fehlen und konkrete Indizien eine nicht ganz entfernt liegende Aussicht auf Heilung oder spürbar positive Einwirkung auf den Verlauf tragen.
 - Antrag mit Arzt-Attest, Literaturrecherche, eigenem Fachbeitrag
 
 ## Typische Fallen
@@ -83,7 +83,7 @@ Kläre, wann die GKV Arzneimittelkosten übernimmt – und wann nicht. Schwerpun
 - [§ 31 SGB V – Arzneimittel](https://www.gesetze-im-internet.de/sgb_5/__31.html)
 - [§ 35a SGB V – AMNOG](https://www.gesetze-im-internet.de/sgb_5/__35a.html)
 - [Arzneimittel-Richtlinie G-BA](https://www.g-ba.de/richtlinien/3/)
-- [BSG B 1 KR 37/04 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
-- [BVerfG 1 BvR 347/98](https://www.bverfg.de/e/rs19990109_1bvr034798.html)
+- [§ 35c SGB V – zulassungsüberschreitende Anwendung](https://www.gesetze-im-internet.de/sgb_5/__35c.html). Vor der Verordnung den aktuellen G-BA-Beschluss zum konkreten Wirkstoff und Anwendungsgebiet abgleichen.
+- [BVerfG, Beschl. v. 06.12.2005 – Az. 1 BvR 347/98](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2005/12/rs20051206_1bvr034798.html?nn=68060), BVerfGE 115, 25, Rn. 65–66 – grundrechtsorientierte Auslegung bei existenzieller Erkrankung.
 - [dejure.org § 34 SGB V](https://dejure.org/gesetze/SGB_V/34.html)
 - [IQWiG Nutzenbewertungen](https://www.iqwig.de/methoden/nutzenbewertungen/)

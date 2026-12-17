@@ -23,8 +23,8 @@ Amtliche Quellen: [§ 1601 BGB](https://www.gesetze-im-internet.de/bgb/__1601.ht
 
 Verifizierte Rechtsprechungsanker:
 
-- Bundesgerichtshof, Beschluss vom 04.10.2017 — XII ZB 55/17: Drittbetreuungskosten sind danach zuzuordnen, ob sie den Bedarf des Kindes oder allein die Erwerbstätigkeit des betreuenden Elternteils ermöglichen; eine pauschale Einordnung als Mehrbedarf ist unzulässig. Quelle: [BGH XII ZB 55/17](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2017&Gericht=bgh&Seite=7&Sort=14&anz=2752&nr=43360&pos=239).
-- Bundesgerichtshof, Beschluss vom 11.01.2017 — XII ZB 565/15: Im Wechselmodell gehören konkret festgestellte Mehrkosten zum Bedarf des Kindes; ihre Verteilung verlangt eine Gesamtbedarfs- und Haftungsquotenberechnung beider Eltern. Quelle: [BGH XII ZB 565/15](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Blank=1&Datum=2017-1-11&Gericht=bgh&Sort=6&anz=30&nr=41131&pos=24).
+- Bundesgerichtshof, Beschluss vom 04.10.2017 — XII ZB 55/17: Drittbetreuungskosten sind danach zuzuordnen, ob sie den Bedarf des Kindes oder allein die Erwerbstätigkeit des betreuenden Elternteils ermöglichen; eine pauschale Einordnung als Mehrbedarf ist unzulässig. Quelle: [BGH XII ZB 55/17](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2017/XII_ZB__55-17.pdf?__blob=publicationFile&v=1).
+- Bundesgerichtshof, Beschluss vom 11.01.2017 — XII ZB 565/15: Im Wechselmodell gehören konkret festgestellte Mehrkosten zum Bedarf des Kindes; ihre Verteilung verlangt eine Gesamtbedarfs- und Haftungsquotenberechnung beider Eltern. Quelle: [BGH XII ZB 565/15](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2015/XII_ZB_565-15.pdf?__blob=publicationFile&v=1).
 
 ## Hinweise zur Verwendung
 

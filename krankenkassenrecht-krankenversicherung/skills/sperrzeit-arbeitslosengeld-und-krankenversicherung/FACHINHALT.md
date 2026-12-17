@@ -22,31 +22,30 @@ Arbeitslose sind in der GKV pflichtversichert. Bei Sperrzeit entfällt jedoch da
 - **§ 5 Abs. 1 Nr. 2 SGB V** – Pflichtversicherung ALG-Bezieher
 - **§ 5 Abs. 1 Nr. 2a SGB V** – Pflichtversicherung Bürgergeld-Bezieher
 - **§ 251 Abs. 4a SGB V** – Beitragstragung: Bundesagentur für Arbeit bei ALG-Bezug
-- **§ 159 SGB III** – Sperrzeit: Ruhen des ALG-Anspruchs
+- **§ 159 SGB III** – Tatbestand und Ruhen des ALG-Anspruchs prüfen.
 - **§ 192 Abs. 1 Nr. 2 SGB V** – Mitgliedschaftserhaltung durch Krankengeldanspruch
-- **§ 157 SGB III** – Dauer der Sperrzeit (12 Wochen in der Regel)
-- BSG B 12 KR 3/10 R (KV während Sperrzeit)
+- Wichtigen Grund, Dauer der Sperrzeit und mögliche Verkürzungen gesondert untersuchen.
+- Klären, ob der Arbeitslosengeldanspruch allein wegen der Sperrzeit ruht. Den Versicherungsstatus unabhängig von der Auszahlung feststellen.
 
 ## Sperrzeit und KV-Schutz
 
 | Zeitraum | KV-Status |
 |----------|-----------|
 | ALG-Bezug regulär | Pflichtversicherung; BA zahlt Beiträge |
-| Sperrzeit (ruhendes ALG) | KV bleibt erhalten; ABER kein Beitragszuschuss mehr |
+| Sperrzeit (ruhendes ALG) | § 5 Abs. 1 Nr. 2 SGB V prüft auch den ausschließlichen Ruhensgrund |
 | Bürgergeld-Bezug | Pflichtversicherung; Jobcenter zahlt Beiträge |
-| Keine Leistungen mehr | Freiwillige Versicherung (3 Monate Frist) oder Pflichtversicherung wenn Voraussetzungen |
+| Keine Leistungen mehr | Vorrangige Versicherung und Anschlussversicherung nach § 188 Abs. 4 SGB V prüfen |
 
 ## Prüfprogramm
 
 ### Schritt 1 – KV-Status während Sperrzeit
 - Sperrzeit = Ruhen des ALG; keine Zahlungen der BA
 - GKV-Mitgliedschaft bleibt weiterhin durch § 5 Abs. 1 Nr. 2 SGB V erhalten solange ALG grundsätzlich besteht
-- ABER: Beiträge ruhen auch; Kasse fordert Beitrag selbst? → klären
+- Ausnahmen und andere Versicherungsgründe anhand des Bescheids prüfen.
 
 ### Schritt 2 – Beitragspflicht während Sperrzeit
-- Kein ALG = kein Arbeitsentgelt als Beitragsgrundlage
-- Kasse berechnet Beitrag aus Eigenanteil des Arbeitslosen (Mindestbeitrag für Nichtpflichtversicherte?)
-- Faktisch: Sperrzeit oft nur 12 Wochen; danach wieder ALG-Bezug; Beitragsrückstände entstehen
+
+- Versicherungszeitraum und Beitragslast nach § 251 SGB V anhand der Meldungen abgleichen. Aus der ausgebliebenen Auszahlung allein keine Selbstzahlungspflicht ableiten.
 
 ### Schritt 3 – Bürgergeld als Auffang
 - Nach ALG-Anspruchserschöpfung: Bürgergeld (SGB II) → neue Pflichtversicherung
@@ -54,7 +53,7 @@ Arbeitslose sind in der GKV pflichtversichert. Bei Sperrzeit entfällt jedoch da
 - Kein Versicherungsschutz-Lücke wenn Bürgergeld nahtlos folgt
 
 ### Schritt 4 – Freiwillige Versicherung
-- Wenn kein ALG und kein Bürgergeld: 3-Monats-Frist für freiwillige GKV (§ 9 SGB V)
+- Vor Prüfung des Beitritts nach § 9 SGB V die Anschlussversicherung nach § 188 Abs. 4 SGB V klären.
 - Beitrag: Mindestbemessungsgrundlage; oft erheblich
 - Alternative: Partnerkasse (Familienversicherung) prüfen
 
@@ -66,7 +65,7 @@ Arbeitslose sind in der GKV pflichtversichert. Bei Sperrzeit entfällt jedoch da
 ## Typische Fallen
 
 - **Sperrzeit und KV-Ruhen**: Manche meinen KV ruht auch während Sperrzeit; das ist FALSCH – KV-Mitgliedschaft bleibt.
-- **Eigeninitiative-Kündigung und Sperrzeit**: Selbst kündigen löst Sperrzeit aus; ALG wird für 12 Wochen gesperrt.
+- **Eigenkündigung** – Wichtigen Grund und mögliche Verkürzungen nach § 159 SGB III prüfen.
 - **ALG erschöpft ohne Bürgergeld-Antrag**: Lücke entsteht; sofort Bürgergeld beantragen.
 - **Hartz-IV/Bürgergeld und KV**: Neues Bürgergeld-Recht (seit 2023) hat gleiche GKV-Regelungen wie früheres ALG II.
 
@@ -83,6 +82,6 @@ Arbeitslose sind in der GKV pflichtversichert. Bei Sperrzeit entfällt jedoch da
 - [§ 5 SGB V Nr. 2 – KV Arbeitslose](https://www.gesetze-im-internet.de/sgb_5/__5.html)
 - [§ 159 SGB III – Sperrzeit](https://www.gesetze-im-internet.de/sgb_3/__159.html)
 - [§ 251 SGB V – Beitragstragung](https://www.gesetze-im-internet.de/sgb_5/__251.html)
-- [BSG B 12 KR 3/10 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- [§ 188 Abs. 4 SGB V – Anschlussversicherung](https://www.gesetze-im-internet.de/sgb_5/__188.html)
 - [Bundesagentur für Arbeit – KV](https://www.arbeitsagentur.de)
 - [dejure.org § 5 SGB V](https://dejure.org/gesetze/SGB_V/5.html)

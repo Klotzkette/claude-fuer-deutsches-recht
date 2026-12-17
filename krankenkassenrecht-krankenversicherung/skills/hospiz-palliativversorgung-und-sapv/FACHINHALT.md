@@ -24,7 +24,7 @@ Sterbende Menschen und ihre Familien haben Anspruch auf umfassende palliative Ve
 - **§ 39 SGB V** – Krankenhausbehandlung (Palliativstation)
 - **§ 27 SGB V** – Krankenbehandlung: Anspruch umfasst Palliativmedizin
 - **SAPV-Richtlinie des G-BA** (Stand 2023)
-- BSG B 1 KR 2/22 R (SAPV-Anspruch), BSG B 1 KR 14/19 R
+- Begrenzte Lebenserwartung, weit fortgeschrittene Erkrankung und besonders aufwändige Versorgung anhand der ärztlichen Verordnung belegen.
 
 ## Versorgungsformen im Überblick
 
@@ -85,6 +85,6 @@ Sterbende Menschen und ihre Familien haben Anspruch auf umfassende palliative Ve
 - [§ 37b SGB V – SAPV](https://www.gesetze-im-internet.de/sgb_5/__37b.html)
 - [§ 39a SGB V – Hospiz](https://www.gesetze-im-internet.de/sgb_5/__39a.html)
 - [SAPV-Richtlinie G-BA](https://www.g-ba.de/richtlinien/35/)
-- [BSG B 1 KR 2/22 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- Die SAPV-Verordnung und den dokumentierten besonderen Versorgungsaufwand anhand der geltenden SAPV-Richtlinie abgleichen.
 - [Deutsche Gesellschaft für Palliativmedizin](https://www.dgpalliativmedizin.de)
 - [dejure.org § 37b SGB V](https://dejure.org/gesetze/SGB_V/37b.html)

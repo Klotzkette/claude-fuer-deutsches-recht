@@ -41,6 +41,6 @@ Das Urteil 24 vom 09.07.2027 sprach die 41.750 EUR zu. Nach Schlussvermerk 25 gi
 ## 5 Rechtsquellen
 
 - [Insolvenzordnung §§ 17, 88, 129–146](https://www.gesetze-im-internet.de/inso/BJNR286600994.html)
-- BGH, Urt. v. 06.07.2017, Az. IX ZR 178/16, Rn. 6–7, zur eigenbestimmten Leistung im Vollstreckungsverfahren. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=79357&Blank=1.pdf)
-- BGH, Urt. v. 23.01.2025, Az. IX ZR 229/22, zur titulierten streitigen Forderung bei eingeleiteter Vollstreckung. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=140413&Blank=1.pdf)
+- BGH, Urt. v. 06.07.2017, Az. IX ZR 178/16, Rn. 6–7, zur eigenbestimmten Leistung im Vollstreckungsverfahren. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2016/IX_ZR_178-16.pdf?__blob=publicationFile&v=1)
+- BGH, Urt. v. 23.01.2025, Az. IX ZR 229/22, zur titulierten streitigen Forderung bei eingeleiteter Vollstreckung. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2022/IX_ZR_229-22.pdf?__blob=publicationFile&v=1)
 - BGH, Urt. v. 28.04.2022, Az. IX ZR 48/21, zur Gesamtwürdigung von Rückständen und Druckzahlungen. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=130392&Blank=1.pdf)

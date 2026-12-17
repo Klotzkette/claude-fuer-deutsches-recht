@@ -109,9 +109,10 @@
       "EuGH C-535/18 unmittelbar mit vorheriger Gewässerprüfung und einzelnen Messstellen verknüpft, keine automatische Unzulässigkeit jeder Entnahme.",
       "Konzentrationsgrenzen und Entscheidung zum Betriebsstart konkret ausgearbeitet; Werkstatt mit getrennten Maßstäben für Messwerte, Sanierung und Naturschutz.",
       "14.11.2026: gezielte amtliche Volltextprüfung und fachliche Gegenlese ausschließlich der ergänzten Entscheidungsfälle; keine erneute Gesamtprüfung der Altquellen oder Live-Modellprüfung. Anker: cbam.",
-      "CBAM-Urteil vom November bei Oktoberprüfung aus der damaligen Entscheidungsgrundlage ausnehmen."
+      "CBAM-Urteil vom November bei Oktoberprüfung aus der damaligen Entscheidungsgrundlage ausnehmen.",
+      "Entscheidungsnachweise am 17.12.2026 auf Ziel, Aktenzeichen und Zuordnung im Text geprüft. Keine neue Gesamtprüfung des Rechtsgebiets."
     ],
-    "sha256": "60fc0b8104c6ef4e650ddce67dd881ff61a416675c1232f677e8f29bdb566bfe"
+    "sha256": "24f1411c180ed4d0d0c860cdf3db5a4becf5853e46c6091fbfd9ad895d0ab83c"
   },
   "prompt_workflow_review": {
     "date": "2026-09-23",
@@ -151,7 +152,7 @@
       },
       {
         "citation": "BGH, Urteil vom 27.06.2024, I ZR 98/23",
-        "url": "https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2024-6&Gericht=bgh&anz=311&nr=138206&pos=13",
+        "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2023/I_ZR__98-23.pdf?__blob=publicationFile&v=1",
         "application": "Rn. 20–29: Bei der mehrdeutigen Werbung mit „klimaneutral“ die Aufklärung in der Werbung selbst prüfen. Seit 27.09.2026 zusätzlich § 3 Abs. 3 UWG mit Anhang Nr. 4a–4c prüfen.",
         "limit": "UWG-Fall zu einer konkreten Produktwerbung. Die späteren Verbotstatbestände und § 15b UWG anhand ihrer eigenständigen Voraussetzungen anwenden.",
         "checked_on": "2026-11-10"

@@ -5,6 +5,7 @@ import path from 'node:path';
 import { gunzipSync } from 'node:zlib';
 
 const pin = JSON.parse(fs.readFileSync(new URL('./data/werkstatt-vorfassungen-20261127.json', import.meta.url)));
+const citationPin = JSON.parse(fs.readFileSync(new URL('./data/entscheidungsnachweise-20261217.json', import.meta.url)));
 const familyPin = JSON.parse(fs.readFileSync(new URL('./data/familienrecht-kurs-vorfassungen.json', import.meta.url)));
 const digest = data => createHash('sha256').update(data).digest('hex');
 
@@ -20,7 +21,11 @@ function loadReviews(root, descriptor) {
 }
 
 export function workshopReviews(root) {
-  return { previous: loadReviews(root, pin), family: loadReviews(root, familyPin) };
+  return {
+    previous: loadReviews(root, pin),
+    family: loadReviews(root, familyPin),
+    citations: loadReviews(root, citationPin),
+  };
 }
 
 function restore(row, plugin, content) {
@@ -40,15 +45,15 @@ function restore(row, plugin, content) {
 
 
 export function reviewedWorkshop(records, relative, plugin, content, expected) {
-  const course = records.family[relative];
-  if (course) {
-    const previous = restore(course, plugin, content);
+  // Jede einschlägige Stufe verifizieren, auch bei einer Prüfung der aktuellen Fassung.
+  let matched = digest(content) === expected;
+  for (const stage of [records.citations, records.family, records.previous]) {
+    const row = stage?.[relative];
+    if (!row) continue;
+    const previous = restore(row, plugin, content);
     if (!previous) return false;
-    if (expected === digest(content)) return true;
+    matched ||= digest(previous) === expected;
     content = previous;
   }
-  const row = records.previous[relative];
-  if (!row) return expected === digest(content);
-  const previous = restore(row, plugin, content);
-  return previous !== null && (expected === digest(content) || expected === digest(previous));
+  return matched;
 }

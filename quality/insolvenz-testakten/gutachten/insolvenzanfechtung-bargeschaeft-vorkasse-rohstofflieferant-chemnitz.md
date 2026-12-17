@@ -37,6 +37,6 @@ Rechtsfolge nach § 143 Abs. 1 InsO ist Rückgewähr der konkret anfechtbaren Ge
 ## 6 Rechtsquellen
 
 - [Insolvenzordnung §§ 17, 129–146](https://www.gesetze-im-internet.de/inso/BJNR286600994.html)
-- BGH, Urt. v. 05.12.2024, Az. IX ZR 122/23, Rn. 23–35, zur zusätzlichen Unlauterkeit beim Bargeschäft. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=139930&Blank=1.pdf)
-- BGH, Urt. v. 06.05.2021, Az. IX ZR 72/20, Rn. 30–48, zur Gesamtwürdigung der subjektiven Voraussetzungen. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=119863&Blank=1.pdf)
-- BGH, Urt. v. 18.04.2024, Az. IX ZR 129/22, Rn. 20–31, zur Darlegung der Liquiditätslücke gegenüber Dritten. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=137786&Blank=1.pdf)
+- BGH, Urt. v. 05.12.2024, Az. IX ZR 122/23, Rn. 23–35, zur zusätzlichen Unlauterkeit beim Bargeschäft. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2023/IX_ZR_122-23.pdf?__blob=publicationFile&v=1)
+- BGH, Urt. v. 06.05.2021, Az. IX ZR 72/20, Rn. 30–48, zur Gesamtwürdigung der subjektiven Voraussetzungen. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2020/IX_ZR__72-20.pdf?__blob=publicationFile&v=1)
+- BGH, Urt. v. 18.04.2024, Az. IX ZR 129/22, Rn. 20–31, zur Darlegung der Liquiditätslücke gegenüber Dritten. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2022/IX_ZR_129-22.pdf?__blob=publicationFile&v=1)

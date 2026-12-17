@@ -33,5 +33,5 @@ Beweisangebote: vollständiges Verrechnungskonto und Master-/Unterkontoauszüge,
 ## 5 Rechtsquellen
 
 - [Insolvenzordnung §§ 17, 39, 129–146](https://www.gesetze-im-internet.de/inso/BJNR286600994.html)
-- BGH, Urt. v. 07.03.2013, Az. IX ZR 7/12, Rn. 15–24, zum tatsächlichen Rückführungsumfang bei revolvierender Finanzierung. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=63645&Blank=1.pdf)
-- BGH, Urt. v. 06.05.2021, Az. IX ZR 72/20, Rn. 30–48, zur gesonderten Würdigung von Vorsatz und Kenntnis. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=119863&Blank=1.pdf)
+- BGH, Urt. v. 07.03.2013, Az. IX ZR 7/12, Rn. 15–24, zum tatsächlichen Rückführungsumfang bei revolvierender Finanzierung. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2012/IX_ZR___7-12.pdf?__blob=publicationFile&v=1)
+- BGH, Urt. v. 06.05.2021, Az. IX ZR 72/20, Rn. 30–48, zur gesonderten Würdigung von Vorsatz und Kenntnis. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2020/IX_ZR__72-20.pdf?__blob=publicationFile&v=1)

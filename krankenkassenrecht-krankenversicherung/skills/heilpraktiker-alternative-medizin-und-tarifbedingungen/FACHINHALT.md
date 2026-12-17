@@ -24,7 +24,7 @@ Heilpraktiker und alternative Medizin werden zunehmend nachgefragt. Kläre **wan
 - **HeilprG** (Heilpraktikergesetz) – Erlaubnis zur Ausübung der Heilkunde
 - **§ 2 SGB V** – GKV: Leistungen müssen Qualität und Wirksamkeit entsprechen (keine alternativen Methoden ohne Nachweis)
 - **§ 11 Abs. 6 SGB V** – Satzungsleistungen: GKV kann Heilpraktikerleistungen als freiwillige Leistung anbieten
-- BGH IV ZR 84/11 (Heilpraktiker PKV, Tarifauslegung), BGH IV ZR 267/14
+- Genaue Tarifklausel zu Leistungserbringer, Methode und Erstattungshöhe belegen.
 
 ## PKV vs. GKV bei Alternativer Medizin
 
@@ -54,7 +54,7 @@ Heilpraktiker und alternative Medizin werden zunehmend nachgefragt. Kläre **wan
 ### Schritt 4 – Ablehnung durch PKV
 - PKV lehnt Heilpraktikerrechnung ab: Tarif enthält keine Klausel?
 - Oder: Tarif enthält Klausel, aber PKV bestreitet Notwendigkeit oder Zulässigkeit der Methode
-- BGH IV ZR 84/11: Tarif muss klar und transparent formuliert sein; Unklarheiten gehen zu Lasten des Versicherers
+- Bei AGB zunächst die Klausel auslegen. Verbleibende Auslegungszweifel gehen nach § 305c Abs. 2 BGB zulasten des Verwenders.
 
 ### Schritt 5 – GKV-Satzungsleistung Heilpraktiker
 - Bestimmte Kassen bieten Heilpraktiker-Leistungen als Satzungsleistung an
@@ -80,7 +80,7 @@ Heilpraktiker und alternative Medizin werden zunehmend nachgefragt. Kläre **wan
 
 - [§ 2 SGB V – Leistungsqualität](https://www.gesetze-im-internet.de/sgb_5/__2.html)
 - [HeilprG – Heilpraktikergesetz](https://www.gesetze-im-internet.de/heilprag/)
-- [BGH IV ZR 84/11](https://www.bundesgerichtshof.de/DE/Entscheidungen/entscheidungen_node.html)
+- [§ 305c Abs. 2 BGB – Auslegungszweifel bei AGB](https://www.gesetze-im-internet.de/bgb/__305c.html)
 - [G-BA Akupunktur-Beschluss](https://www.g-ba.de/beschluesse/)
 - [MB/KK 2009](https://www.pkv.de/service/broschueren/)
 - [dejure.org § 2 SGB V](https://dejure.org/gesetze/SGB_V/2.html)

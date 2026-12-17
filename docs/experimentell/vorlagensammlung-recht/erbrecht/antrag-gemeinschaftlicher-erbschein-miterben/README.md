@@ -29,7 +29,7 @@ Praxisfehler sind fehlende Personenstandsurkunden, nicht geprüfte Ausschlagunge
 
 Rechtsprechungsanker:
 
-- Bundesgerichtshof, Beschluss vom 08.02.2023 — IV ZB 16/22: Kann eine zum Nachweis der gesetzlichen Erbfolge erforderliche Urkunde ohne Verschulden nicht beschafft werden, wird der Erbscheinsantrag nicht allein dadurch unzulässig; das Nachlassgericht hat die angebotenen Ersatzbeweismittel im Rahmen der Amtsermittlung zu würdigen. Quelle: [BGH IV ZB 16/22](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Datum=2023-2-8&Gericht=bgh&anz=23&nr=83160&pos=16).
+- Bundesgerichtshof, Beschluss vom 08.02.2023 — IV ZB 16/22: Kann eine zum Nachweis der gesetzlichen Erbfolge erforderliche Urkunde ohne Verschulden nicht beschafft werden, wird der Erbscheinsantrag nicht allein dadurch unzulässig; das Nachlassgericht hat die angebotenen Ersatzbeweismittel im Rahmen der Amtsermittlung zu würdigen. Quelle: [BGH IV ZB 16/22](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IV_ZS/2022/IV_ZB__16-22.pdf?__blob=publicationFile&v=1).
 
 ## Taktische Hinweise
 

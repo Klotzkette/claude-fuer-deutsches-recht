@@ -29,8 +29,8 @@ Strukturiert die Vorbereitung, Durchführung und Nachbereitung von Mitarbeiterin
 - Rollenwechsel während des Interviews dokumentieren und Interview ggf. unterbrechen.
 
 ### 2. Belehrung des Mitarbeiters
-- **Zeugen**: Hinweis auf arbeitsrechtliche Mitwirkungspflicht, kein allgemeines Schweigerecht, aber Zeugnisverweigerungsrecht bei selbstbelastenden Aussagen (analog § 55 StPO, [gesetze-im-internet.de](https://www.gesetze-im-internet.de/stpo/__55.html)).
-- **Betroffene/Beschuldigte**: Belehrung über Schweigerecht, Recht auf Hinzuziehung eines eigenen Anwalts (§ 136 StPO analog), Hinweis auf mögliche strafrechtliche Relevanz.
+- **Auskunftspersonen** – Gegenstand und Grenzen arbeitsrechtlicher Mitwirkung klären. § 55 StPO regelt das Auskunftsverweigerungsrecht bei staatlichen Vernehmungen. Ein privates Gespräch gesondert beurteilen.
+- **Betroffene** – Bei Selbstbelastungsrisiko eigene Rechtsberatung ermöglichen und das Gespräch gegebenenfalls aussetzen. Arbeitgeberinterview und staatliche Beschuldigtenvernehmung nach § 136 StPO unterscheiden.
 - **Upjohn-Warnung** (US-Praxis): Klarstellen, dass der ermittelnde Anwalt das Unternehmen, nicht den Mitarbeiter, vertritt; der Mitarbeiter sollte einen eigenen Anwalt hinzuziehen.
 - Belehrungstext schriftlich festhalten und von Interviewtem unterzeichnen lassen.
 
@@ -49,7 +49,7 @@ Strukturiert die Vorbereitung, Durchführung und Nachbereitung von Mitarbeiterin
 - Zwei Interviewer (Fragender + Protokollant), kein Einzelinterview.
 - Keine Tonaufnahme ohne informierte Einwilligung (§ 201 StGB, [gesetze-im-internet.de](https://www.gesetze-im-internet.de/stgb/__201.html)); schriftliches Protokoll ist Standard.
 - Zeitstempel, Ort, Anwesende, Rollendefinition im Protokoll festhalten.
-- Pausen dokumentieren; Druckausübung oder Täuschung vermeiden (Verwertungsverbot!).
+- Pausen dokumentieren, Druck und Täuschung vermeiden. Bei Anzeichen von Zwang das Interview unterbrechen und mögliche Verwertungsfolgen gesondert klären.
 
 ### 6. Protokoll und Freigabe
 - Zusammenfassung vs. wörtliches Protokoll: Letzteres für Schlüsselpersonen empfohlen.
@@ -58,7 +58,7 @@ Strukturiert die Vorbereitung, Durchführung und Nachbereitung von Mitarbeiterin
 - DSGVO: Interviewprotokoll ist personenbezogenes Datum; Zugangsbeschränkung und Löschplan festlegen.
 
 ### 7. Verwertbarkeit und Beweisverwertungsverbote
-- Aussage unter Drohung (Kündigung) erzwungen → Beweisverwertungsverbot in Strafverfahren (BGH-Grundsatz; vgl. BGH, Urt. v. 3.5.2018 – 3 StR 390/17, [bgh.de](https://www.bgh.de/)).
+- Kündigungsdrohung, Zeitpunkt und Wortlaut dokumentieren. Private Befragung, staatliche Veranlassung und spätere Beschuldigtenvernehmung trennen. Aus einer Drohung folgt kein pauschal gesichertes strafprozessuales Verwertungsverbot. [BGH, Urt. v. 03.05.2018 – Az. 3 StR 390/17](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KORE607522018/KORE607522018.html), Rn. 34–35, betrifft die qualifizierte Belehrung bei einer späteren staatlichen Vernehmung. Die Entscheidung beantwortet die Frage des privaten Mitarbeiterinterviews nicht.
 - Keine unmittelbare Weitergabe von Interviewprotokollen an Staatsanwaltschaft ohne Prüfung der eigenen Interessen.
 - § 161a StPO: Zeugenpflicht gegenüber Staatsanwaltschaft; Arbeitgeber kann Mitarbeiter nicht anweisen, gegenüber Staatsanwalt zu schweigen ([gesetze-im-internet.de](https://www.gesetze-im-internet.de/stpo/__161a.html)).
 

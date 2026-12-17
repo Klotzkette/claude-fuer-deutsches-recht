@@ -160,4 +160,4 @@ Arbeitsakte zum Plugin `steuerrecht-anwalt-und-berater`.
 - UStG §§ 14, 15 — [dejure.org/gesetze/UStG](https://dejure.org/gesetze/UStG)
 - AStG §§ 7 ff., 50d — [dejure.org/gesetze/AStG](https://dejure.org/gesetze/AStG)
 - FGO §§ 40, 65, 115 — [dejure.org/gesetze/FGO](https://dejure.org/gesetze/FGO)
-- BFH I R 36/14 (Funktionsverlagerung) — [bundesfinanzhof.de](https://www.bundesfinanzhof.de)
+- [§ 1 Abs. 3b AStG](https://www.gesetze-im-internet.de/astg/__1.html) – bei Funktionsverlagerung zuerst grenzüberschreitende Geschäftsbeziehung, Übertragungsgegenstand und maßgebliche Gesetzesfassung feststellen.

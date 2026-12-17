@@ -36,4 +36,4 @@ Hilfsweise ist § 133 Abs. 1 bis 3 InsO zu prüfen. Das selektive Zahlen für di
 
 ## 7 Rechtsquellen
 
-Amtliche [Insolvenzordnung](https://www.gesetze-im-internet.de/inso/), insbesondere §§ 17, 129 bis 131, 133, 139, 140, 142 bis 146. BGH, Urteil vom 18. April 2024 – IX ZR 239/22, WM 2024, 900, Rn. 18 bis 27, zur Zukunftseinschätzung bei der Vorsatzanfechtung und zur getrennten Empfängerkenntnis. [Amtlicher Volltext](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=137422&Blank=1.pdf).
+Amtliche [Insolvenzordnung](https://www.gesetze-im-internet.de/inso/), insbesondere §§ 17, 129 bis 131, 133, 139, 140, 142 bis 146. BGH, Urteil vom 18. April 2024 – IX ZR 239/22, WM 2024, 900, Rn. 18 bis 27, zur Zukunftseinschätzung bei der Vorsatzanfechtung und zur getrennten Empfängerkenntnis. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2022/IX_ZR_239-22.pdf?__blob=publicationFile&v=1).

@@ -61,8 +61,8 @@ Fortgeltung und ihrer Übertragbarkeit auf den Einzelfall.
 
 ## Transport- und Speditionsrecht
 
-- [BGH, Urteil vom 27. Oktober 2022 — I ZR 139/21](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Blank=1&Datum=2022-10-27&Gericht=bgh&anz=13&nr=83135&pos=10) — Haftungshöchstbetrag nach Nr. 23.1.2 Satz 1 ADSp 2017 beim grenzüberschreitenden Multimodaltransport mit Seestrecke und unbekanntem Schadensort.
-- [BGH, Urteil vom 13. Oktober 2022 — I ZR 151/21](https://juris.bundesgerichtshof.de/cgi-bin/bgh_notp/document.py?Art=en&Blank=1&Datum=2022-10-13&Gericht=bgh&anz=23&nr=83196&pos=10) — qualifiziertes Verschulden des Hauptfrachtführers nach Art. 29 CMR und Rechte des Empfängers gegen Unterfrachtführer.
+- [BGH, Urteil vom 27. Oktober 2022 — I ZR 139/21](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2021/I_ZR_139-21.pdf?__blob=publicationFile&v=1) — Haftungshöchstbetrag nach Nr. 23.1.2 Satz 1 ADSp 2017 beim grenzüberschreitenden Multimodaltransport mit Seestrecke und unbekanntem Schadensort.
+- [BGH, Urteil vom 13. Oktober 2022 — I ZR 151/21](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2021/I_ZR_151-21.pdf?__blob=publicationFile&v=1) — qualifiziertes Verschulden des Hauptfrachtführers nach Art. 29 CMR und Rechte des Empfängers gegen Unterfrachtführer.
 
 ## Internationales Kauf- und Schiedsrecht
 

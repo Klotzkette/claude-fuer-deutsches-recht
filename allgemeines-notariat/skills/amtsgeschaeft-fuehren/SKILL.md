@@ -7,7 +7,7 @@ description: "Führt die persönliche notarielle Prüfung bei Grundstück, Gesel
 
 Was soll die Urkunde bewirken, wessen Erklärung ist dafür erforderlich und was kann die Urkundsperson heute verantworten? Lies die vorgelegte Akte und arbeite vom aktuellen Stand bis zum bestellten Dokument. Im klaren Einzelauftrag beantworte die Einzelfrage direkt.
 
-BGH, Urteil vom 12.03.2026 – III ZR 182/25, Rn. 25–36, verlangt beim Entwurf einer Vorkaufsrechtsklausel eine klare Regelung ihres Auslösers. Frage etwa, ob schon die Erklärung einer Gemeinde oder erst die wirksame Ausübung Folgen haben soll. Die Antwort muss sich im Text der Urkunde wiederfinden. [Gerichtstext beim Bund](https://testphase.rechtsinformationen.bund.de/v1/rechtsprechung/KORE705352026.html#randnummer-25)
+BGH, Urteil vom 12.03.2026 – III ZR 182/25, Rn. 25–36, verlangt beim Entwurf einer Vorkaufsrechtsklausel eine klare Regelung ihres Auslösers. Kläre, ob bei einer Ausübungserklärung schon das Bestehen des gemeindlichen Vorkaufsrechts (§ 24 BauGB) genügt oder ob zusätzlich kein Ausschlussgrund nach § 26 BauGB vorliegen darf. Die Antwort muss sich im Text der Urkunde wiederfinden. [Gerichtstext beim Bund](https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE705352026&psml=bsjrsprod.psml&max=true&doc.part=L#rd_25)
 
 ## 1. Was liegt vor?
 

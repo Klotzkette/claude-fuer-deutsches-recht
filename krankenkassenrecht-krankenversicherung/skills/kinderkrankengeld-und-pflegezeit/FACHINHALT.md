@@ -23,7 +23,7 @@ Klärt den **Anspruch auf Kinderkrankengeld** bei Betreuung erkrankter Kinder, d
 - **§ 616 BGB** – Entgeltfortzahlung bei vorübergehender Verhinderung (parallel)
 - **§ 45 Abs. 2a SGB V** – Erweiterte Tage durch Corona (bis Ende 2023)
 - **§ 2 PflegeZG** – Kurzzeitige Arbeitsverhinderung bei Pflege nahestehender Personen
-- BSG B 1 KR 19/18 R (Kinderkrankengeld, Voraussetzungen)
+- Erkrankung, notwendige Betreuung, fehlende Betreuungsmöglichkeit im Haushalt und Anspruchstage nach dem betroffenen Kalenderjahr prüfen.
 
 ## Kinderkrankengeld-Systematik 2025
 
@@ -84,6 +84,6 @@ Klärt den **Anspruch auf Kinderkrankengeld** bei Betreuung erkrankter Kinder, d
 - [§ 45 SGB V – Kinderkrankengeld](https://www.gesetze-im-internet.de/sgb_5/__45.html)
 - [§ 2 PflegeZG – Kurzzeitige Arbeitsverhinderung](https://www.gesetze-im-internet.de/pflegezg/__2.html)
 - [§ 616 BGB – Entgeltfortzahlung](https://www.gesetze-im-internet.de/bgb/__616.html)
-- [BSG B 1 KR 19/18 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- Ärztliches Zeugnis, bereits beanspruchte Tage und Angaben zur anderweitigen Betreuung beiziehen.
 - [GKV-Spitzenverband Kinderkrankengeld](https://www.gkv-spitzenverband.de)
 - [dejure.org § 45 SGB V](https://dejure.org/gesetze/SGB_V/45.html)

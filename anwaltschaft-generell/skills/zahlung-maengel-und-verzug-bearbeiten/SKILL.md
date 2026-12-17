@@ -37,7 +37,7 @@ Nach Reparaturangebot, Gutschrift oder Zahlung Anspruch, Frist, Zinslauf und Sch
 
 ## 4. Quellenpflicht
 
-Nutze [Zitierweise](../../references/zitierweise.md) und [Fachquellen](../../references/fachquellen.md): Paragrafen 433, 434, 437 bis 441, 631 bis 641, 280, 281, 286, 288, 320 und 323 BGB sowie Paragraf 377 HGB. BGH, Urteil vom 13.07.2016, Az. VIII ZR 49/15, ist hier nur ein amtlicher Sucheinstieg zur Nachfrist, kein verifizierter Volltext. Keine Randnummer oder tragendes Volltextzitat ohne erneute Prüfung.
+Nutze [Zitierweise](../../references/zitierweise.md) und [Fachquellen](../../references/fachquellen.md): Paragrafen 433, 434, 437 bis 441, 631 bis 641, 280, 281, 286, 288, 320 und 323 BGB sowie Paragraf 377 HGB. Prüfe bei einer Bitte um schnelle Abhilfe anhand von Wortlaut und Umständen, ob ein ernsthaftes Verlangen innerhalb eines bestimmbaren Zeitraums vorliegt (BGH, Urteil vom 13.07.2016, VIII ZR 49/15, Rn. 25–28). Vor einem tragenden Zitat die konkrete Passage im verlinkten Volltext der Fachquellen prüfen.
 
 ## 5. Ausgabeformat
 

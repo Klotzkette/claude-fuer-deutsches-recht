@@ -3776,7 +3776,7 @@ Dieser Bericht ergänzt den [Umfang und die Grenzen der Prüfung](README.md). Di
 
 ### 1.181.1. BGH, Beschluss vom 20.11.2024, VII ZR 191/23
 
-[Quellennachweis](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2024-11&Gericht=bgh&Seite=8&Sort=1024&anz=302&nr=140011&pos=256)
+[Quellennachweis](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2023/VII_ZR_191-23.pdf?__blob=publicationFile&v=1)
 
 **Anwendung:** Beweis zur korrigierten Schlussrechnung nicht vom vorgängigen Nachweis des Grunds des Vortragswechsels abhängig machen.
 

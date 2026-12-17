@@ -26,7 +26,7 @@ Der Ausgangsstand ist der Commit `6b17784f4d00d488a850a1f58645f7deacf3a2cd`. Die
 
 Drei auffällige Indexbefunde ließen sich am Dokument auflösen.
 
-- Der 31.01.2023 ist das Datum des Berichtigungsbeschlusses zu II ZR 91/21. Das Urteil erging am 08.11.2022. Die Werkstatt unterscheidet die beiden Vorgänge zutreffend. [BGH, Urteil mit Berichtigungsbeschluss](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=132670&Blank=1.pdf)
+- Der 31.01.2023 ist das Datum des Berichtigungsbeschlusses zu II ZR 91/21. Das Urteil erging am 08.11.2022. Die Werkstatt unterscheidet die beiden Vorgänge zutreffend. [BGH, Urteil mit Berichtigungsbeschluss](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2021/II_ZR__91-21.pdf?__blob=publicationFile&v=1)
 - Am 17.02.2009 erließ das BVerfG in 1 BvR 2492/08 eine einstweilige Anordnung zum Bayerischen Versammlungsgesetz. Im Index erscheinen spätere Entscheidungen unter demselben Aktenzeichen. Die Berliner Werkstatt erläutert die Grenze zur dortigen Rechtsgrundlage. [BVerfG, Beschluss vom 17.02.2009](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2009/02/rs20090217_1bvr249208.html)
 - Der Präsident des EuGH strich C-113/26 am 05.08.2026 aus dem Register. Der Beschluss beantwortet die materiellen Vorlagefragen im Dieselfall nicht. Das Dokument war über InfoCuria abrufbar. [EuGH, Streichungsbeschluss](https://juris.curia.europa.eu/juris/document/document.jsf?docid=314805&doclang=DE&mode=req&pageIndex=0&part=1)
 

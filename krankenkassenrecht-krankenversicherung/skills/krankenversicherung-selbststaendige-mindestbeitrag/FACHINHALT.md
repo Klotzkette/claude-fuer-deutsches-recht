@@ -15,16 +15,13 @@ description: "Für Selbstständige: Mindestbeitrag und Einkommensteuerbescheid: 
 
 ## Skill-Zweck
 
-Selbstständige sind in der GKV freiwillig versichert. Kläre **Beitragsbemessung, Mindestbeitrag, Nachweis­pflichten gegenüber der Kasse und Strategien bei überhöhten Beiträgen**.
+Prüfe für freiwillig versicherte Selbstständige Beitragsbemessung, Mindestgrundlage und Einkommensnachweise. Den Versicherungsstatus zuerst feststellen.
 
 ## Rechtlicher Rahmen
 
 - **§ 240 SGB V** – Beitragsbemessung freiwillig Versicherter; Einkommensbegriff
-- **§ 236 SGB V** – Mindestbemessungsgrundlage (2025: 1.178,33 €/Monat)
-- **§ 226 Abs. 2 SGB V** – Beitrag aus Arbeitseinkommen + weiteren Einkünften
-- **GKV-Spitzenverband – Beitragsverfahrensgrundsätze Selbstzahler** (BVGdS)
-- BSG B 12 KR 7/18 R (Beitragsbemessung Selbstständige), BSG B 12 KR 21/11 R
-- BVerfG 1 BvR 209/07 (Beitrag freiwillig Versicherter, Verfassungsmäßigkeit)
+- **§ 240 Abs. 4 und 4a SGB V** – Mindestgrundlage, vorläufige und endgültige Festsetzung
+- Beitragsverfahrensgrundsätze Selbstzahler des GKV-Spitzenverbands in der für den Beitragsmonat maßgeblichen Fassung heranziehen.
 
 ## Beitragsbemessung Selbstständige
 
@@ -33,10 +30,10 @@ Selbstständige sind in der GKV freiwillig versichert. Kläre **Beitragsbemessun
 | Gewinn aus Gewerbebetrieb | Ja (§ 15 EStG) |
 | Einkünfte aus selbstständiger Arbeit | Ja (§ 18 EStG) |
 | Einkünfte aus Vermietung | Ja |
-| Kapitalerträge | Ja, wenn Besteuerung nicht KapErtSt final |
+| Kapitalerträge | beitragsrechtlich gesondert prüfen, Steuerabzug allein entscheidet nicht |
 | Kindergeld | Nein |
 | Sozialhilfe | Nein |
-| Mindestbemessungsgrundlage | 1.178,33 €/Monat (auch wenn Einkommen niedriger) |
+| Mindestbemessungsgrundlage | je Kalendertag grundsätzlich 1/90 der monatlichen Bezugsgröße |
 
 ## Prüfprogramm
 
@@ -46,14 +43,13 @@ Selbstständige sind in der GKV freiwillig versichert. Kläre **Beitragsbemessun
 - Kasse setzt vorläufigen Beitrag; Spitzabrechnung nach Vorlage des ESt-Bescheids
 
 ### Schritt 2 – Mindestbeitrag
-- Auch wenn Einkommen unter 1.178,33 €/Monat: Mindestbeitrag gilt
-- Ausnahme: hauptberuflich Selbstständige mit sehr niedrigem Einkommen → Härtefallprüfung
-- Neugründer: Prognose kann unter Mindestgrundlage liegen wenn glaubhaft; Nachweis erforderlich
+- Die Bezugsgröße des Beitragsjahrs belegen und die Mindestgrundlage nach § 240 Abs. 4 SGB V berechnen.
+- Bei Neugründung die voraussichtlichen Einnahmen nachweisen. Eine Prognose allein rechtfertigt keine Unterschreitung der gesetzlichen Mindestgrundlage.
 
 ### Schritt 3 – Spitzabrechnung
 - Vorläufiger Beitrag aus Vorjahreseinkommen → Steueränderungsbescheid eingehen lassen
 - Spitzabrechnung: Kasse verrechnet Soll-Beitrag mit tatsächlichem Einkommen
-- Nachzahlung oder Erstattung; Verjährung 4 Jahre (§ 25 SGB IV)
+- Nachforderung und Erstattung getrennt prüfen (§§ 25, 27 SGB IV).
 
 ### Schritt 4 – Widerspruch bei überhöhtem Beitrag
 - Kasse setzt Beitrag auf Mindestbemessungsgrundlage oder höher fest
@@ -78,7 +74,7 @@ Selbstständige sind in der GKV freiwillig versichert. Kläre **Beitragsbemessun
 - Spitzabrechnungsantrag mit ESt-Bescheid
 - Widerspruch gegen Beitragsfestsetzung
 - Einkommens-Beitragsberechnung (Tabelle)
-- Mindestbeitrag-Härtefallantrag
+- Antrag auf Überprüfung der Beitragsfestsetzung
 
 <!-- BEGIN ausformulierungspflicht (autogen) -->
 > **Ausformulierungspflicht und Formatstandard.** Das Endprodukt wird in **vollständigen, ausformulierten Sätzen** geliefert — keine Stichwortskelette, keine leeren Klauselrümpfe, keine reinen Aufzählungen. Klauseln stehen als ausformulierte Rechtsfolgen-Sätze; Platzhalter wie `[Name der Mandantin]` werden klar markiert, der umgebende Text bleibt vollständig.
@@ -92,7 +88,6 @@ Selbstständige sind in der GKV freiwillig versichert. Kläre **Beitragsbemessun
 
 - [§ 240 SGB V – Beitragsbemessung](https://www.gesetze-im-internet.de/sgb_5/__240.html)
 - [GKV-Spitzenverband Beitragsverfahrensgrundsätze](https://www.gkv-spitzenverband.de)
-- [BSG B 12 KR 7/18 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
-- [§ 236 SGB V – Mindestbeitrag](https://www.gesetze-im-internet.de/sgb_5/__236.html)
-- [BVerfG 1 BvR 209/07](https://www.bverfg.de/entscheidungen.html)
+- Die monatliche Bezugsgröße des Beitragsjahrs mit der Rechengrößenverordnung abgleichen.
+- [§ 27 SGB IV – Verzinsung und Verjährung bei Erstattung](https://www.gesetze-im-internet.de/sgb_4/__27.html)
 - [dejure.org § 240 SGB V](https://dejure.org/gesetze/SGB_V/240.html)

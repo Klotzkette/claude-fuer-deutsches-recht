@@ -24,7 +24,7 @@ Krankenkassen bieten im Widerspruchs- oder Klageverfahren manchmal Vergleiche an
 - **§ 193 SGG** – Kostenentscheidung bei Vergleich
 - **§ 44 SGB X** – Überprüfungsantrag: auch nach Vergleich für neue Erkenntnisse
 - **§ 779 BGB** – Vergleich: Ansprüche müssen streitig gewesen sein
-- BSG B 1 KR 7/15 R (Abgeltungsklauseln im Sozialrecht)
+- Welche tatsächliche oder rechtliche Ungewissheit wird durch welche beiderseitigen Zugeständnisse beseitigt? Umfang einer Abgeltung ausdrücklich festhalten.
 
 ## Vergleichs-Bewertungsmatrix
 
@@ -91,6 +91,6 @@ Krankenkassen bieten im Widerspruchs- oder Klageverfahren manchmal Vergleiche an
 - [§ 101 SGG – Vergleich](https://www.gesetze-im-internet.de/sgg/__101.html)
 - [§ 44 SGB X – Überprüfungsantrag](https://www.gesetze-im-internet.de/sgb_10/__44.html)
 - [§ 193 SGG – Kostenentscheidung](https://www.gesetze-im-internet.de/sgg/__193.html)
-- [BSG B 1 KR 7/15 R](https://www.bsg.bund.de/DE/Entscheidungen/entscheidungen_node.html)
+- [§ 54 SGB X – Vergleichsvertrag](https://www.gesetze-im-internet.de/sgb_10/__54.html)
 - [dejure.org § 101 SGG](https://dejure.org/gesetze/SGG/101.html)
 - [§ 779 BGB – Vergleich](https://www.gesetze-im-internet.de/bgb/__779.html)

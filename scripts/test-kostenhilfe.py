@@ -143,6 +143,56 @@ class KostenhilfeTests(unittest.TestCase):
         self.assertEqual(reduced, base + 2 * share / 100)
         self.assertEqual(delta, full - reduced)
 
+    def test_strittige_abzuege_in_kombination(self):
+        # Beispiel aus dem Rechenskill. Die einzelnen Kürzungen verdecken hier den Sprung.
+        plugin = BUILD["PLUGIN"]
+        skill = (plugin / "skills/beduerftigkeit-berechnen/SKILL.md").read_text()
+        self.assertIn("**Zwei streitige Abzüge.**", skill)
+        line = skill.split("**Zwei streitige Abzüge.**")[1].splitlines()[0]
+        start, a, b, einzel_a, einzel_b, zusammen, rate = map(
+            Decimal, re.findall(r"(\d+) Euro", line))
+        self.assertEqual((start + a, start + b, start + a + b), (einzel_a, einzel_b, zusammen))
+        self.assertEqual([REGELN["monatsrate"](e) for e in (start, einzel_a, einzel_b, zusammen)],
+                         [0, 0, 0, 10])
+        self.assertEqual(rate, 10)
+        for kosten, beitrag, sperre in ((41, 0, False), (41, 1, True), (40, 0, True)):
+            self.assertEqual(REGELN["kostengrenze"](Decimal(kosten), int(rate),
+                                                     Decimal(beitrag))[1], sperre)
+        for text in (skill, (plugin / f"{plugin.name}-werkstatt.md").read_text()):
+            self.assertIn("gleichzeitig", text)
+            self.assertIn("§ 115 Abs. 4", text)
+
+    def test_angelegenheit_und_versand(self):
+        plugin = BUILD["PLUGIN"]
+        def skill(slug):
+            return (plugin / "skills" / slug / "SKILL.md").read_text()
+        werkstatt = (plugin / f"{plugin.name}-werkstatt.md").read_text()
+        for text in (skill("andere-hilfe-und-mutwilligkeit-pruefen"), werkstatt):
+            for term in ("anhängig ist oder war", "§ 4 Abs. 3", "Güteverfahren", "dieselben Beteiligten"):
+                self.assertIn(term, text)
+        for text in (skill("antrag-und-rechtsbehelf-vor-absenden-pruefen"), werkstatt):
+            for term in ("Vorlage", "Randnummer", "Summen", "Versanddatei",
+                         "Eingangsbestätigung", "§ 130a Abs. 5", "Hilfsantrag"):
+                self.assertIn(term, text)
+
+    def test_wohngebaeude_nur_szenario(self):
+        plugin = BUILD["PLUGIN"]
+        text = (plugin / "references/vermoegen-und-haerte.md").read_text()
+        self.assertIn('id="erhaltungsszenario"', text)
+        model = text.split('id="erhaltungsszenario"')[1].split('id="vorsorgevergleich"')[0]
+        for term in ("22 U 125/04", "Indexierung", "keinen Freibetrag",
+                     "Gemeinschaftsvermögen", "Sonderumlage"):
+            self.assertIn(term, model)
+        # Rechenprobe aus der Referenz, ohne eine gesetzliche Freigrenze zu unterstellen.
+        example = model.split("**Modellrechnung.**")[1].splitlines()[0]
+        kosten, anteil, schluessel, jahr, monat, beitrag, differenz = [
+            Decimal(n.replace(".", "").replace(",", "."))
+            for n in re.findall(r"[\d.]+(?:,\d+)?(?= Euro| Prozent)", example)
+        ]
+        self.assertEqual(kosten * Decimal("1.5") / 80 * anteil / 100 * schluessel / 100, jahr)
+        self.assertEqual(jahr / 12, monat)
+        self.assertEqual(monat - beitrag, differenz)
+
     def test_first_pass_and_deadline_scope(self):
         plugin = BUILD["PLUGIN"]
         for kind in ("schnellstart", "kompakt"):
