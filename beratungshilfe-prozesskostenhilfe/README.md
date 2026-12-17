@@ -69,7 +69,7 @@ Ohne Installation genügt eine Datei aus der Downloadtabelle. Der Schnellstart e
 
 ## Kostenhilfe ohne Plugin bearbeiten
 
-**Für eine erste Rechnung genügt eine Datei.** Verwenden Sie den [Schnellstart](beratungshilfe-prozesskostenhilfe-schnellstart.md) für eine einzelne Frage oder die [Kompaktprüfung](beratungshilfe-prozesskostenhilfe-kompakt.md) für einen Entwurf mit Gegenprüfung. Beide rechnen zunächst mit Ihren Angaben und den enthaltenen Tabellen. Geben Sie Wohnort, voraussichtlichen Bewilligungszeitpunkt, Einkommen, Unterhalt, Wohnkosten und Vermögen an. Unterscheiden Sie die Stadt München vom Landkreis. Die Werte für 2026 gelten für diesen Bewilligungszeitraum.
+**Für eine erste Rechnung genügt eine Datei.** Verwenden Sie den [Schnellstart](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-schnellstart.md) für eine einzelne Frage oder die [Kompaktprüfung](beratungshilfe-prozesskostenhilfe-kompakt.md) für einen Entwurf mit Gegenprüfung. Beide rechnen zunächst mit Ihren Angaben und den enthaltenen Tabellen. Geben Sie Wohnort, voraussichtlichen Bewilligungszeitpunkt, Einkommen, Unterhalt, Wohnkosten und Vermögen an. Unterscheiden Sie die Stadt München vom Landkreis. Die Tabellen gelten für Bewilligungen im Jahr 2026.
 
 > Rechnen Sie zuerst mit den beigefügten Belegen. Zeigen Sie die Tabellenzeile für jede Person und erklären Sie, was noch fehlt. Welche Werte und Fristen sollte ich vor dem Einreichen amtlich prüfen lassen?
 
