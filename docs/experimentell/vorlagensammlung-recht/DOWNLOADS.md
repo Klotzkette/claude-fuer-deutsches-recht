@@ -2,14 +2,14 @@
 
 Dieser Index führt zu jeder Hauptvorlage, ihrer Menüseite und beiden bearbeitbaren Downloadfassungen. Er erschließt außerdem jede gerichtsleitende, staatsanwaltschaftliche und amtsanwaltschaftliche Markdown-Vorlage einzeln. Er wird mit `python3 scripts/build-download-index.py` aus dem kanonischen Bestand erzeugt; einzelne Einträge werden nicht von Hand gepflegt.
 
-**Navigation:** [Startseite](README.md) · [Nach Dokumenttyp](kategorien/) · [Prozesspakete](prozessvorlagen/) · [Gerichtsleitender Sonderbereich](vorlagen-gerichtsleitend/INDEX.md) · [Arbeitsabläufe](WORKFLOWS.md)
+**[Vorlagen durchsuchen](https://klotzkette.github.io/claude-fuer-deutsches-recht/formulare.html)** · [Startseite](README.md) · [Nach Dokumenttyp](kategorien/) · [Prozesspakete](prozessvorlagen/) · [Gerichtsleitender Sonderbereich](vorlagen-gerichtsleitend/INDEX.md) · [Arbeitsabläufe](WORKFLOWS.md)
 
 ## Komplettpakete
 
 - [Alle ODT-Arbeitsfassungen herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-odt.zip)
 - [Alle Markdown-Hauptvorlagen herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-markdown.zip)
 - [Alle gerichtsleitenden Markdown-Vorlagen herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagen-gerichtsleitend-markdown.zip)
-- [Vollständiges Repository als ZIP herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-gesamt.zip)
+- [Gesamte Vorlagensammlung als ZIP herunterladen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/raw/main/docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-gesamt.zip)
 - [Neueste Veröffentlichung und Prüfsummen öffnen](https://github.com/Klotzkette/claude-fuer-deutsches-recht/tree/main/docs/experimentell/vorlagensammlung-recht/dist)
 
 **Bestand: 981 Hauptvorlagen in 41 Rechtsbereichen sowie 113 gerichtsleitende Sondervorlagen.**

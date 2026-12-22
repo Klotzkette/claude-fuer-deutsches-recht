@@ -58,4 +58,6 @@ Referenzzeitpunkt, Finanzkennzahlen, Geschäftsfelder, Dauerwirkung und Messverf
 
 ## Anwendungsbereich
 
+Die Beweislastverteilung in Abschnitt 5 ist ein **Verhandlungsvorschlag**. Der Käufer belegt die nachteilige Veränderung, der Verkäufer eine beanspruchte Ausnahme und der Käufer gegebenenfalls die Rückausnahme. Stimmen Sie die Rollen mit dem Hauptvertrag und dem anwendbaren Recht ab. Legen Sie insbesondere die Vergleichsunternehmen und den Zugang zu den nötigen Kennzahlen fest.
+
 Diese README begleitet eine M&A-Vorlage. Sie ist für vorbereitende Transaktionsdokumente, Due Diligence, Letter of Intent, NDA, Kaufvertrag, Closing, Escrow, Earn-out, W&I, Carve-out, TSA, Vendor Loan oder Warranty-Claim-Protokolle gedacht und ordnet Unterzeichnung, Bedingungen, Vollzug und Nachlauf getrennt.

@@ -3,6 +3,16 @@
 Alle nennenswerten Änderungen an dieser Vorlagensammlung werden hier
 dokumentiert. Versionsschema nach Semantic Versioning.
 
+## v4.93.0 – Formularsuche und Arbeitsfassungen (2026-12-22)
+
+- Direkteinstiege für häufige Aufgaben und eine Suche nach Stichwort, Rechtsgebiet und Dokumentart.
+- In der Redispatch-Rückmeldung bleiben beide Antwortoptionen sichtbar, im Antrag auf Informationszugang nach Landesrecht das Feld für den Namen der Behörde.
+- Die Antwort auf die Anhörung im Bußgeldverfahren beruht in ODT und im Markdown-ZIP auf demselben Text.
+- Die wettbewerbsrechtliche Abmahnung ordnet die fünf Pflichtangaben des § 13 Abs. 2 UWG zu und trennt den Kostenausschluss von der Vertragsstrafe.
+- Die MAC-Vertragsanlage trennt den Nachweis der Veränderung, der Ausnahme und der Rückausnahme als verhandelbaren Vorschlag.
+- Vier Offline-Pakete mit Abgleich von Dokumenten, Hinweisen, Suchindex und Prüfsummen. Lokale CI-Ergebnisse gehören nicht zum Gesamtarchiv.
+- Der Paketstand bezeichnet die technische Ausgabe. Eine fachliche Einzelprüfung aller Vorlagen ist damit nicht verbunden.
+
 ## v4.92.0 - Fachliche Korrekturen und aktualisierte Arbeitsfassungen (2026-10-09)
 
 ### 1. Konkrete Korrekturen

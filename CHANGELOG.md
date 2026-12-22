@@ -1,3 +1,7 @@
+## Formulare und Vorlagen
+
+Die [Formularsuche](https://klotzkette.github.io/claude-fuer-deutsches-recht/formulare.html) führt zu den bearbeitbaren Fassungen und ihren Anwendungshinweisen. Die [Vorlagensammlung](./docs/experimentell/vorlagensammlung-recht/README.md) enthält eigene Pakete für die Offline-Arbeit. Der Abgleich erfasst Einzeldateien, Archive und Prüfsummen.
+
 ## Insolvenz- und Sanierungsrecht 445.36.21
 
 Die [Komponentenausgabe](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/tag/qualitaetsrunde-v445.36.21) trennt Scheme of Arrangement und Restructuring Plan in der Anerkennungsprüfung nach § 343 InsO. Zwei Vergleichsfälle halten Gläubiger, Stimmwerte und Klageverbot konstant. Das native ZIP im Fachbereich entspricht dem veröffentlichten Download.
