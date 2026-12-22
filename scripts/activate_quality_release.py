@@ -31,6 +31,9 @@ SOURCE_GROUPS[VERGABE_TAG] = tuple(Path("vergaberecht-werkstatt") / name for nam
 QUELLEN_TAG = "qualitaetsrunde-v445.36.20"
 SOURCE_GROUPS[QUELLEN_TAG] = (Path("ki-native-kanzlei"), Path("gerichtsplugins/richter-verwaltungsgericht"))
 
+SCHEME_TAG = "qualitaetsrunde-v445.36.21"
+SOURCE_GROUPS[SCHEME_TAG] = (Path("fachanwalt-insolvenz-sanierungsrecht"),)
+
 
 def archives(plugin):
     """Dateinamen und Manifestpräfix im bereits angebotenen Format."""
@@ -111,6 +114,15 @@ def metadata_changes(root, scope, report):
     if json.loads(updated) != data:
         raise ValueError(f"{EDITION}: unerwartetes Format im Ausgabenplan")
     updates[path] = updated.encode()
+    if scope["tag"] == SCHEME_TAG:
+        plugin, = scope["plugins"]
+        index = root / "scripts/plugin-consolidations.json"
+        registry = json.loads(index.read_bytes())
+        row, = (r for r in registry["consolidations"] if r["canonical"] == plugin["name"])
+        if row["version"] not in (plugin["previous_release"]["version"], scope["version"]):
+            raise ValueError("Unbekannte Paketversion der Insolvenz-Zusammenführung")
+        row["version"] = scope["version"]
+        updates[index] = (json.dumps(registry, ensure_ascii=False, indent=2) + "\n").encode()
     return updates
 
 
