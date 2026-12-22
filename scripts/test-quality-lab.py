@@ -30,6 +30,32 @@ class ArchivierteQualitaetsprofile(unittest.TestCase):
                 self.assertEqual(json.loads(data)["plugin"], plugin)
 
 
+class EnglischeRestrukturierung(unittest.TestCase):
+    """Die Gegenprobe variiert nur das Verfahren. Die Antworten bewertet das Fallprofil."""
+
+    def test_nur_verfahrensart_wechselt(self):
+        plugin = "fachanwalt-insolvenz-sanierungsrecht"
+        profile = lab.load(lab.ROOT / "quality/evals" / f"{plugin}.json")
+        cases = {case["id"]: case for case in profile["cases"]}
+        scheme, plan = cases["scheme-part-26"], cases["plan-part-26a"]
+        labels = ("Scheme of Arrangement nach Part 26", "Restructuring Plan nach Part 26A")
+        self.assertEqual(scheme["request"].count(labels[0]), 1)
+        self.assertEqual(scheme["request"].replace(*labels), plan["request"])
+        for field in ("input_files", "target_skill", "deliverables"):
+            self.assertEqual(scheme[field], plan[field])
+        self.assertNotEqual(scheme["criteria"], plan["criteria"])
+
+        skills = lab.ROOT / plugin / "skills"
+        route = (skills / scheme["target_skill"] / "SKILL.md").read_text(encoding="utf-8")
+        module = "scheme-of-arrangement/FACHINHALT.md"
+        self.assertIn(f"](../{module})", route)
+        text = (skills / module).read_text(encoding="utf-8")
+        anchors = text.partition("## Normenanker\n")[2].partition("\n## ")[0]
+        self.assertIn("§ 343 InsO", anchors)
+        self.assertRegex(anchors, r"\bPart 26\b")
+        self.assertRegex(anchors, r"\bPart 26A\b")
+
+
 class QualityLabTests(unittest.TestCase):
     def test_invalid_workshop_review_cannot_bypass_validation(self):
         for review in ([], "reviewed", {}, {"verdict": "retained", "reason": "Geprüft", "sha256": "0" * 64}):

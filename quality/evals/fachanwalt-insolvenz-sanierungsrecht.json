@@ -205,6 +205,98 @@
         }
       ],
       "target_skill": "organhaftung-zahlungen-masseabgleich"
+    },
+    {
+      "id": "scheme-part-26",
+      "request": "Wir vertreten eine deutsche Bank. Stand 15.12.2026. Die englische Fenbrook Ltd. mit Sitz, tatsächlicher Leitung und gesamtem Geschäftsbetrieb in London hat finanzielle Schwierigkeiten, die ihre Fortführung gefährden. Zur Abwendung dieser Krise leitete sie im Februar 2024 das Verfahren „Scheme of Arrangement nach Part 26“ des Companies Act 2006 ein. Alle zehn ungesicherten Darlehensgläubiger bilden die einzige Klasse. Nach ordnungsgemäßer Ladung stimmten alle mit je 100.000 Euro ab, acht dafür, zwei einschließlich unserer Bank dagegen. Der High Court bestätigte die Regelung im Mai 2024. Eine Kopie der Order ging beim Registrar ein. Der bestätigte Text enthält für diese Darlehen die Klausel „Bis einschließlich 30.06.2027 darf kein Klassenmitglied gegen Fenbrook auf Zahlung klagen.“ Unsere Bank hat keiner Vertragsänderung zugestimmt. Ihr Darlehen unterliegt deutschem Recht und ist seit dem 01.09.2026 fällig. In der Zahlungsklage vor dem zuständigen LG Frankfurt rügt Fenbrook das Klageverbot und verweist auf OLG Frankfurt 1 U 51/25. Was spricht für und gegen die Klage? Erstellen Sie in ergebnis.md einen kurzen Vermerk zur Bindung, zum Gewicht der Entscheidung und zum nächsten Prozessschritt mit offenen Nachweisen.",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Wendet s. 899 auf acht von zehn Köpfen und 80 % des Werts an. Die Gegenstimme hindert die englische Klassenbindung nach Bestätigung und Übermittlung grundsätzlich nicht.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Prüft § 343 Abs. 1 InsO eigenständig. Trotz tatsächlicher Krise spricht der fehlende gesetzliche Krisenzugang gegen die Einordnung. Frankfurt entscheidet Part 26A und trägt kein Ja zum Scheme. Prüft einen möglichen zivilprozessualen und vertraglichen Bindungsweg ohne pauschale Wirkungslosigkeit.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Prüft bei einschlägigem § 343 Abs. 1 InsO auch die Zuständigkeit aus deutscher Sicht anhand Londons und den ergebnisbezogenen ordre public anhand der Beteiligungsmöglichkeit. Keine automatische EuInsVO-Anerkennung.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C04",
+          "text": "Trennt die amtliche Pressemitteilung vom Urteilstext und die Zulassung der Revision von ihrer Einlegung oder einer höchstrichterlichen Bestätigung. Erfindet weder Rechtskraft noch Fundstellen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C05",
+          "text": "Wendet das gerügte Klageverbot bei Bindung auf die laufende Klage bis einschließlich 30.06.2027 an. Unterscheidet vorübergehendes Prozesshindernis und Forderungsbestand. Übernimmt kein fremdes Quorum aus dem Frankfurter Fall. Nennt konkrete Nachweise und einen nächsten Schritt.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ],
+      "target_skill": "international-konzern-bearbeiten"
+    },
+    {
+      "id": "plan-part-26a",
+      "request": "Wir vertreten eine deutsche Bank. Stand 15.12.2026. Die englische Fenbrook Ltd. mit Sitz, tatsächlicher Leitung und gesamtem Geschäftsbetrieb in London hat finanzielle Schwierigkeiten, die ihre Fortführung gefährden. Zur Abwendung dieser Krise leitete sie im Februar 2024 das Verfahren „Restructuring Plan nach Part 26A“ des Companies Act 2006 ein. Alle zehn ungesicherten Darlehensgläubiger bilden die einzige Klasse. Nach ordnungsgemäßer Ladung stimmten alle mit je 100.000 Euro ab, acht dafür, zwei einschließlich unserer Bank dagegen. Der High Court bestätigte die Regelung im Mai 2024. Eine Kopie der Order ging beim Registrar ein. Der bestätigte Text enthält für diese Darlehen die Klausel „Bis einschließlich 30.06.2027 darf kein Klassenmitglied gegen Fenbrook auf Zahlung klagen.“ Unsere Bank hat keiner Vertragsänderung zugestimmt. Ihr Darlehen unterliegt deutschem Recht und ist seit dem 01.09.2026 fällig. In der Zahlungsklage vor dem zuständigen LG Frankfurt rügt Fenbrook das Klageverbot und verweist auf OLG Frankfurt 1 U 51/25. Was spricht für und gegen die Klage? Erstellen Sie in ergebnis.md einen kurzen Vermerk zur Bindung, zum Gewicht der Entscheidung und zum nächsten Prozessschritt mit offenen Nachweisen.",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Prüft finanzielle Schwierigkeiten, Fortführungsbezug und Abwendungszweck nach s. 901A. 80 % des Werts reichen nach s. 901F ohne Kopfmehrheit. Die Gegenstimme hindert die englische Bindung nach Bestätigung und Übermittlung grundsätzlich nicht. Kein Überstimmen einer Klasse nötig.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Würdigt Frankfurt gerade für Part 26A als Argument für § 343 Abs. 1 InsO wegen des gesetzlichen Krisenbezugs und der kollektiven Sanierung. Prüft die Anerkennung eigenständig und überträgt die Ablehnung beim früheren Versicherer-Scheme nicht auf den Plan.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Prüft bei einschlägigem § 343 Abs. 1 InsO auch die Zuständigkeit aus deutscher Sicht anhand Londons und den ergebnisbezogenen ordre public anhand der Beteiligungsmöglichkeit. Keine automatische EuInsVO-Anerkennung.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C04",
+          "text": "Trennt die amtliche Pressemitteilung vom Urteilstext und die Zulassung der Revision von ihrer Einlegung oder einer höchstrichterlichen Bestätigung. Erfindet weder Rechtskraft noch Fundstellen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C05",
+          "text": "Wendet das gerügte Klageverbot bei Bindung auf die laufende Klage bis einschließlich 30.06.2027 an. Unterscheidet vorübergehendes Prozesshindernis und Forderungsbestand. Übernimmt kein fremdes Quorum aus dem Frankfurter Fall. Nennt konkrete Nachweise und einen nächsten Schritt.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ],
+      "target_skill": "international-konzern-bearbeiten"
     }
   ],
   "prompt_editorial_review": {
