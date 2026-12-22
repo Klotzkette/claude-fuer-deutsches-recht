@@ -22,7 +22,7 @@ Weitere Hinweise und ausführliche Praxis-Erläuterungen in der README dieser Vo
 \[E-Mail / Telefon\]
 
 **An**
-**[Behörde — z. B. Landesministerium / Landesamt / Stadtverwaltung / Landkreis \Name\**]
+**[Name der Behörde, z. B. Landesministerium, Landesamt, Stadtverwaltung oder Landkreis]**
 — Stelle für Informationsfreiheit / Justitiariat —
 \[Anschrift\]
 \[PLZ Ort\]

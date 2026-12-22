@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Formulare und Vorlagen · Deutsches Recht</title>
+<style>
+:root { --ink:#172e3b; --muted:#4a626b; --line:#d6dedb; --teal:#08645d; --paper:#f6f7f3; --white:#fff;
+  font:16px/1.5 system-ui,sans-serif; color:var(--ink); background:var(--paper); }
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+main,nav,footer{max-width:1130px;margin:auto;padding:0 28px}
+nav,footer,.line,.actions,.examples{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav,footer,.line{justify-content:space-between}
+nav{padding-block:18px;border-bottom:1px solid var(--line);font-size:.92rem}
+.brand{font-weight:720;letter-spacing:.01em;color:var(--ink);text-decoration:none}
+.brand span{display:inline-block;background:var(--ink);color:white;font: bold 1.4rem Georgia,serif;padding:2px 10px 5px;border-radius:4px;margin-right:8px}
+a,button{color:var(--teal);text-underline-offset:3px}
+a:hover,button:hover{text-decoration:underline;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #d17223;outline-offset:3px}
+header{margin:32px 0 22px}
+h1{font:normal clamp(2.1rem,5vw,3.55rem)/1.14 Georgia,serif;letter-spacing:-.03em}
+header p,.intro{color:var(--muted);margin-top:9px}
+section{padding:21px 24px;border:1px solid var(--line);border-radius:12px;background:white}
+.filters{display:grid;grid-template-columns:1.55fr 1fr 1fr;gap:16px}
+.filters>*{min-width:0}
+input,select,button{font:inherit}
+input,select{background:white;border:1px solid #91a5a9;border-radius:6px;color:var(--ink);width:100%;height:46px;padding:0 10px;margin-top:5px;font-weight:400;font-size:1rem}
+#q{padding-left:40px}
+.find{position:relative}
+.find svg{position:absolute;left:12px;bottom:13px;color:var(--teal)}
+label{display:block;font-weight:650;font-size:.92rem}
+button{border:none;background:none;cursor:pointer;padding:5px 0;font-weight:600}
+.examples{font-size:.88rem;margin-top:14px;gap:7px;color:var(--muted)}
+.examples button{background:#e8f4ef;padding:5px 11px;border-radius:18px}
+aside{font-size:.91rem;padding:15px 0 17px;border-bottom:1px solid var(--line)}
+aside a{margin-left:10px;display:inline-block}
+.line{padding:18px 0 13px}
+h2{font-size:1.12rem;font-weight:680}
+#reset{font-size:.9rem}
+#reset:disabled{color:#5f7077;cursor:default;text-decoration:none}
+ol{list-style:none;padding:0;margin:0}
+li,.empty{background:white;padding:19px 22px;border:1px solid var(--line);border-radius:9px;margin-bottom:10px;overflow-wrap:anywhere}
+li{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:12px 24px;align-items:center}
+h3{font: bold 1.32rem/1.24 Georgia, serif;margin:6px 0 8px}
+h3 a{text-decoration:none;color:var(--ink)}
+.category{color:var(--muted);font-size:.85rem}
+.category strong{color:var(--teal)}
+.minor a,.minor button{font-size:.9rem;font-weight:500;line-height:1.5;display:inline-block;margin-right:16px;padding:2px 0;text-decoration:underline;text-underline-offset:3px}
+.actions{gap:7px}
+.actions a,#more{display:inline-block;border:1px solid var(--teal);border-radius:6px;padding:9px 14px;text-decoration:none;font-size:.92rem;color:var(--teal);font-weight:640}
+.actions a:first-child{background:var(--teal);color:white}
+.actions a:hover,#more:hover{background:#164940;color:white}
+#more{margin:14px auto 28px;display:block}
+[hidden]{display:none!important}
+footer{padding-block:22px 38px;margin-top:16px;font-size:.88rem;border-top:1px solid var(--line)}
+dialog{max-width:min(94vw,630px);border:0;border-radius:12px;color:var(--ink);padding:24px}
+dialog::backdrop{background:#10232dad}
+textarea{display:block;width:100%;resize:vertical;font:1rem/1.5 system-ui;color:var(--ink);margin:12px 0;padding:12px;border:1px solid #72858b;border-radius:6px}
+@media(max-width:850px){.filters{grid-template-columns:1fr 1fr}.find{grid-column:1/-1}li{grid-template-columns:1fr}aside a{margin:4px 10px 0 0}}
+@media(max-width:580px){main,nav,footer{padding-inline:15px}nav{gap:8px;font-size:.86rem}header{margin-top:20px}.filters{grid-template-columns:1fr;gap:10px}section,li{padding:16px}.line{gap:6px}h2{font-size:1rem}.actions a{flex-grow:1;text-align:center}aside strong{display:block}h3{font-size:1.2rem}}
+@media(max-width:580px){header p,aside{font-size:.87rem}.intro{margin-top:3px}.examples{font-size:.82rem}.examples button{padding:6px 9px}.minor a,.minor button{padding:8px 0}.line{padding:9px 0}nav{padding-block:11px}}
+</style>
+</head>
+<body>
+<nav aria-label="Hauptnavigation">
+  <a class="brand" href="https://github.com/Klotzkette/claude-fuer-deutsches-recht"><span aria-hidden="true">§</span>Deutsches Recht</a>
+  <a href="https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/docs/experimentell/vorlagensammlung-recht/README.md#downloads">Offline-Pakete</a>
+</nav>
+<main>
+<header>
+  <h1>Formulare und Vorlagen</h1>
+  <p>ODT für Word oder LibreOffice, Markdown für den Chat. Die Suche läuft lokal.</p>
+</header>
+<section id="search" aria-label="Vorlagen suchen" hidden>
+  <div class="filters" role="search">
+    <label class="find">Stichwort oder Norm
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15 L22 22"/></svg>
+      <input type="search" id="q" placeholder="z. B. Erbschein oder § 174 InsO" autocomplete="off" aria-controls="list">
+    </label>
+    <label>Rechtsgebiet oder Stelle<select id="area" aria-controls="list"><option value="">Alle Bereiche</option></select></label>
+    <label>Dokumentart<select id="kind" aria-controls="list"><option value="">Alle Dokumentarten</option></select></label>
+  </div>
+  <div class="examples">Beispiele
+    <button>Kündigungsschutzklage</button><button>Zugewinn</button><button>Forderungsanmeldung</button><button>PfÜB</button>
+  </div>
+</section>
+<aside>
+  <strong>Amtlicher Vordruck erforderlich?</strong>
+  <a href="https://service.justiz.de/beratungshilfe/beratungshilfeschein">Beratungshilfe</a>
+  <a href="https://service.justiz.de/prozesskostenhilfe/beantragung">Prozesskostenhilfe</a>
+  <a href="https://www.justiz.de/service/formular/f_mahn_vollstreckung/index.php">Vollstreckung</a>
+  <a href="https://www.justiz.de/service/formular/index.php">Justizportal</a>
+  <p class="intro">Experimentelle KI-Muster. Prüfe Hinweise, Fristen, Form und Rechtsstand vor der Verwendung.</p>
+</aside>
+<p id="fallback" class="intro"><a href="https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/docs/experimentell/vorlagensammlung-recht/DOWNLOADS.md">Alle Vorlagen im alphabetischen Verzeichnis ansehen</a></p>
+<div id="results" hidden>
+  <p id="official" class="intro" hidden></p>
+  <div class="line"><h2 aria-live="polite" aria-atomic="true" id="total"></h2><button id="reset">Filter löschen</button></div>
+  <p class="empty" id="empty" hidden>Keine passende Vorlage. Probiere einen kürzeren Begriff oder lösche einen Filter.</p>
+  <ol id="list"></ol>
+  <button id="more" hidden>Weitere Vorlagen anzeigen</button>
+</div>
+<dialog id="prompt" aria-labelledby="headline">
+  <div class="line"><h2 id="headline">Arbeitsauftrag für den Chat</h2><button id="close">Schließen</button></div>
+  <p>Lade die Vorlage und nur freigegebene, möglichst anonymisierte Belege in deinen Chat. Der Auftrag enthält keine Falldaten.</p>
+  <textarea aria-label="Kopierbarer Auftrag" readonly rows="10" id="task"></textarea>
+  <button id="copy">Auftrag kopieren</button> <span id="feedback" role="status"></span>
+</dialog>
+</main>
+<footer><a href="https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/docs/experimentell/vorlagensammlung-recht/DOWNLOADS.md">Alle Vorlagen als Liste</a>
+<a href="https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/main/docs/experimentell/vorlagensammlung-recht/RECHTLICHE-HINWEISE.md">Rechtliche Hinweise</a></footer>
+<script id="katalog" type="application/json">[]</script>
+<script>
+"use strict";
+const rows = JSON.parse(document.getElementById("katalog").textContent);
+const base = "https://github.com/Klotzkette/claude-fuer-deutsches-recht/";
+const folder = "docs/experimentell/vorlagensammlung-recht/";
+const view = base + "blob/main/" + folder;
+const raw = base + "raw/main/" + folder;
+const id = key => document.getElementById(key);
+const q = id("q"), area = id("area"), kind = id("kind"), list = id("list");
+const fmt = new Intl.NumberFormat("de-DE");
+const norm = text => text.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "")
+  .replace(/ß/g, "ss").replace(/([aou])e/g, "$1").replace(/[^a-z0-9]+/g, " ").trim();
+const byTitle = new Intl.Collator("de").compare;
+function options(select, field) {
+  const values = [...new Set(rows.map(r => r[field]))].sort(byTitle);
+  values.forEach(v => select.add(new Option(v,v)));
+}
+function openPrompt(row) {
+  const role = row.file.startsWith("vorlagen-gerichtsleitend/")
+    ? "Prüfe neutral aus Sicht der zuständigen Stelle. Trenne Parteivortrag und Feststellungen, benenne Gegenargumente und prüfe das rechtliche Gehör."
+    : "Prüfe meine Rolle, das Ziel und den Verfahrensstand. Kläre zuerst, ob eine bestimmte Form oder ein amtlicher Vordruck vorgeschrieben ist.";
+  id("task").value = "Nutze die Vorlage „" + row.title + "“ (" + row.area + "). " + role +
+    " Passt das Muster? Stelle mir nur die entscheidenden Rückfragen. Fülle belegte Felder aus, markiere offene Angaben in eckigen Klammern und erfinde nichts. Behalte die Gliederung bei. Gib den Entwurf und getrennt davon eine Liste mit Belegstellen, Widersprüchen, Fristen und offenen Prüfungen aus. Reiche nichts ein.\n\nVorlage: " + view + row.file + "\nHinweise: " + view + row.notes;
+  id("feedback").textContent = "";
+  id("prompt").showModal();
+}
+function link(text, href, title) {
+  const a = document.createElement("a");
+  a.href = href; a.textContent = text; a.setAttribute("aria-label", text + " – " + title);
+  return a;
+}
+function item(row) {
+  const li = document.createElement("li");
+  li.innerHTML = '<div><div class="category"><strong></strong> · <span></span></div><h3></h3><div class="minor"></div></div><div class="actions"></div>';
+  li.querySelector("strong").textContent = row.area;
+  li.querySelector("span").textContent = row.group;
+  li.querySelector("h3").append(link(row.title, view + row.notes, "Hinweise"));
+  const button = document.createElement("button");
+  button.textContent = "KI-Auftrag"; button.setAttribute("aria-label", "KI-Auftrag für " + row.title);
+  button.onclick = () => openPrompt(row);
+  li.querySelector(".minor").append(link("Vorschau",view + row.file,row.title),link("Hinweise",view + row.notes,row.title),button);
+  const links = li.querySelector(".actions");
+  if (!row.file.startsWith("vorlagen-gerichtsleitend/")) {
+    links.append(link("ODT",raw + row.file.slice(0,-3) + ".odt",row.title));
+  }
+  links.append(link("Markdown","https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=" + folder + row.file,row.title));
+  return li;
+}
+let found = [];
+function more() {
+  const start = list.children.length;
+  list.append(...found.slice(start,start+25).map(item));
+  id("more").hidden = list.children.length >= found.length;
+}
+function filter() {
+  const words = norm(q.value).split(" ").filter(Boolean);
+  const special = [
+    [/beratungshilfe|berhg/, "Für den Beratungshilfeantrag", "Beratungshilfe"],
+    [/prozesskostenhilfe|\bpkh\b/, "Für die Erklärung über die persönlichen und wirtschaftlichen Verhältnisse", "Prozesskostenhilfe"],
+    [/pfub|kontopfandung|vollstreckungsauftrag/, "Für den aktuellen Vollstreckungsvordruck", "Vollstreckung"]
+  ].find(([test]) => test.test(words.join(" ")));
+  const notice = id("official");
+  notice.hidden = !special;
+  if (special) {
+    const target = Array.from(document.querySelectorAll("aside a")).find(a => a.textContent === special[2]);
+    notice.replaceChildren(special[1] + " direkt zur Justiz gehen. ", target.cloneNode(true));
+  }
+  const matches = text => words.every(w => /^\d+$/.test(w) ? (" "+text+" ").includes(" "+w+" ") : text.includes(w));
+  found = rows.filter(r => (!area.value || r.area === area.value) && (!kind.value || r.group === kind.value) && matches(r.text));
+  // Titel und gebräuchliche Kurzbezeichnungen vor bloßen Erwähnungen im Begleittext.
+  if (words.length) {
+    const rank = r => matches(r.name) ? 2 : matches(r.also) ? 1 : 0;
+    found.sort((a,b) => rank(b) - rank(a));
+  }
+  id("total").textContent = (found.length === rows.length ? "" : fmt.format(found.length) + " von ") + fmt.format(rows.length) + " Vorlagen";
+  id("empty").hidden = found.length > 0;
+  id("reset").disabled = !(area.value || kind.value || q.value);
+  list.replaceChildren(); more();
+}
+function start(value = "") {
+  q.value = value; area.value = kind.value = ""; filter(); q.focus();
+}
+if (rows.length) {
+  for (const r of rows) {
+    r.name = norm(r.title);
+    r.also = norm(r.title + " " + r.aliases);
+    r.text = norm([r.also,r.area,r.group,r.file].join(" ")) + " " + r.keywords;
+  }
+  rows.sort((a,b) => byTitle(a.title,b.title));
+  options(area,"area"); options(kind,"group");
+  q.oninput = area.onchange = kind.onchange = filter;
+  id("reset").onclick = () => start();
+  document.querySelectorAll(".examples button").forEach(b => b.onclick = () => start(b.textContent));
+  id("more").onclick = () => {
+    const next = list.children.length;
+    more(); list.children[next].querySelector("a").focus();
+  };
+  id("close").onclick = () => id("prompt").close();
+  id("copy").onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(id("task").value);
+      id("feedback").textContent = "Kopiert.";
+    } catch {
+      id("task").focus(); id("task").select();
+      id("feedback").textContent = "Text markiert. Bitte mit Strg+C oder ⌘C kopieren.";
+    }
+  };
+  filter();
+  id("search").hidden = id("results").hidden = false;
+  id("fallback").hidden = true;
+}
+</script>
+</body>
+</html>

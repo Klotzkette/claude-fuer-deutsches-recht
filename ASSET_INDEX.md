@@ -1,8 +1,12 @@
 # Release-Asset-Index
 
-Stand: v500.0.0, Basisversion des Marktplatzes. Hier findest du die Downloads für Plugins, Prompts und Übungsakten.
+Stand: v500.0.0, Basisversion des Marktplatzes. Hier findest du die Downloads für Plugins, Prompts, Formulare und Übungsakten.
 
 [Repository-Start](README.md) · [Plugin-Katalog](README.md#was-ist-drin) · [Skill-Gesamtübersicht](SKILLS.md) · [Schwerpunkt-Prompts](SCHWERPUNKTE.md) · [HOAI-Phasen-Werkstätten](docs/bauwirtschaft-hoai-phasen.md) · [Qualitätslabor](QUALITY.md) · [Testakten](testakten/README.md) · [Plattformrelease v500.00.0](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/tag/v500.00.0)
+
+## Formulare und Vorlagen
+
+[Formularsuche](https://klotzkette.github.io/claude-fuer-deutsches-recht/formulare.html) · [Einzelne Vorlage als ODT oder Markdown](./docs/experimentell/vorlagensammlung-recht/DOWNLOADS.md#schnellzugriff) · [Offline-Pakete und Prüfsummen](./docs/experimentell/vorlagensammlung-recht/DOWNLOADS.md#komplettpakete)
 
 ## Sammel-Assets
 

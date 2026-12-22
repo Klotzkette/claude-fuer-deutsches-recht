@@ -26,9 +26,9 @@ Der Bearbeitungsstand ist [Entwurf / Verhandlung / freigegeben], Datum: [Datum],
 
 **1.1** Im Sinne dieses Vertrages bezeichnet **„Wesentliche nachteilige Veränderung"** (nachfolgend: **„MAC"**) jeden Umstand, jedes Ereignis, jeden Vorfall oder jede Entwicklung, der/die — einzeln oder zusammen mit anderen Umständen — nach dem Signing-Datum eingetreten ist und
 
-(a) die finanzielle Lage, das Geschäftsergebnis (einschließlich Umsatz und EBITDA), das Vermögen oder die Verbindlichkeiten der Gesellschaft wesentlich nachteilig verändert oder zu verändern droht; oder
+**1.1.1** die finanzielle Lage, das Geschäftsergebnis (einschließlich Umsatz und EBITDA), das Vermögen oder die Verbindlichkeiten der Gesellschaft wesentlich nachteilig verändert oder zu verändern droht oder
 
-(b) die Fähigkeit des Verkäufers zur Erfüllung seiner wesentlichen Pflichten aus diesem Vertrag oder zum Vollzug des Closings wesentlich beeinträchtigt oder zu beeinträchtigen droht.
+**1.1.2** die Fähigkeit des Verkäufers zur Erfüllung seiner wesentlichen Pflichten aus diesem Vertrag oder zum Vollzug des Closings wesentlich beeinträchtigt oder zu beeinträchtigen droht.
 
 **1.2** Als Wesentlichkeitsschwelle gilt ein dauerhafter, nicht vorübergehender Rückgang
 
@@ -81,14 +81,18 @@ soweit diese Rückgänge auf Ereignissen beruhen, die nach dem Signing-Datum ein
 
 ### 5. Beweislast | Burden of Proof
 
-**5.1** Die Beweislast für das Eintreten einer MAC liegt beim Käufer. Der Käufer hat nachzuweisen, dass
+**5.1** Der Käufer trägt die Beweislast für die Tatsachen, aus denen sich die wesentliche nachteilige Veränderung ergibt. Dazu weist er nach,
 
-(a) das jeweilige Ereignis nach dem Signing-Datum eingetreten ist,
-(b) das Ereignis nicht unter einen Carve-out (Ziffer 2.1) fällt,
-(c) die Wesentlichkeitsschwelle gemäß Ziffer 1.2 überschritten ist, und
-(d) die nachteilige Wirkung dauerhaft und nicht nur vorübergehend ist (Durability Test).
+**5.1.1** welches Ereignis nach dem Signing-Datum eingetreten ist und welche nachteiligen Folgen es im Sinne von Ziffer 1.1 hat,
 
-**5.2** Der Verkäufer trägt die Beweislast dafür, dass ein Carve-out einschlägig ist.
+**5.1.2** in welchem Umfang die Wesentlichkeitsschwelle gemäß Ziffer 1.2 überschritten ist und
+
+**5.1.3** dass die nachteilige Wirkung dauerhaft und nicht nur vorübergehend ist (Durability Test).
+
+**5.2** Beruft sich der Verkäufer auf eine Ausnahme nach Ziffer 2.1, trägt er die Beweislast für deren Voraussetzungen.
+
+**5.3** Beruft sich der Käufer auf eine Rückausnahme nach Ziffer 2, weist er die dafür maßgeblichen Tatsachen nach. Bei einer unverhältnismäßigen Betroffenheit nach Ziffer 2.2 legt er die Vergleichsgruppe, die Datengrundlage und das Ausmaß des zusätzlichen Nachteils dar.
+
 
 ---
 

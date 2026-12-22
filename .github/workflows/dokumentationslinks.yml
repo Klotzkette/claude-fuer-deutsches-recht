@@ -37,6 +37,13 @@ jobs:
           python scripts/test-aktenbestand.py
           python scripts/aktenarbeit_katalog.py --check
           python scripts/aktenarbeit_einstiege.py --check
+      - name: Formulare, Arbeitsdateien und Offline-Pakete prüfen
+        run: |
+          python scripts/test-formularsuche.py
+          cd docs/experimentell/vorlagensammlung-recht
+          python scripts/build-download-index.py --check
+          python scripts/check-all.py --ci
+          python scripts/build-release-assets.py --check
       - name: Ziele und Sprungmarken im Repository prüfen
         run: |
           python scripts/validate-readme-navigation.py

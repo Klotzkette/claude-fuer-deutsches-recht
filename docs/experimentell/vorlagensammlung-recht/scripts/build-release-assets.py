@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baut reproduzierbare Komplettpakete für das GitHub-Release."""
+"""Baut oder prüft die Komplettpakete für das GitHub-Release."""
 from __future__ import annotations
 
 import argparse
@@ -12,6 +12,7 @@ import sys
 import tempfile
 import unicodedata
 import zipfile
+import zlib
 from dataclasses import asdict, dataclass
 from functools import lru_cache
 from pathlib import Path, PurePosixPath
@@ -146,6 +147,18 @@ def aktuelle_version() -> str:
     return match.group(1)
 
 
+# Gleiche Suchbegriffe für die Offline-Pakete und die Formularsuche im Browser.
+SUCHNAMEN = {
+    "pfaendungs-und-ueberweisungsbeschluss-konto": "PfÜB Pfändungsbeschluss Kontopfändung",
+    "unfallaufnahmebogen-kanzlei": "Unfallformular Unfallbogen Verkehrsunfall",
+    "antrag-prozesskostenhilfe": "PKH PKH-Antrag",
+    "forderungsanmeldung-zur-tabelle": "Tabellenanmeldung Forderungsanmeldung Insolvenzforderung",
+    "vermoegensverzeichnis-zugewinn": "Vermögensaufstellung Zugewinnbilanz",
+    "kuendigungsschutzklage": "KSchG Kündigungsschutzklage Kündigung Klage",
+    "anhorung-verkehrsordnungswidrigkeit": "Anhörungsbogen Bußgeld Anhörung OWiG",
+}
+
+
 @lru_cache(maxsize=None)
 def fachliche_suchbegriffe(*dateien: Path, limit: int = 140) -> str:
     """Verdichtet Hinweise und Muster zu schnellen, vorlagenspezifischen Treffern."""
@@ -154,6 +167,10 @@ def fachliche_suchbegriffe(*dateien: Path, limit: int = 140) -> str:
         if not datei.is_file() or datei.suffix.lower() != ".md":
             continue
         text = datei.read_text(encoding="utf-8")
+        # Ein ausdrücklich ausgeschlossener Einsatz ist kein positives Suchmerkmal.
+        text = re.sub(r"(?im)^[ *-]*Nicht geeignet für[* ]*:.*$", "", text)
+        if datei.name == "README.md":
+            teile.append(SUCHNAMEN.get(datei.parent.name, ""))
         text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
         text = re.sub(r"https?://\S+", " ", text)
         fachstart = min(
@@ -231,6 +248,8 @@ def gesamt_dateien() -> list[Path]:
         teile = datei.relative_to(REPO).parts
         if any(teil in {"dist", "__pycache__"} for teil in teile):
             continue
+        if teile == ("runs", "ci.json") or datei.name in RELEASE_DATEIEN:
+            continue
         if any(teil.startswith(".") and teil not in {".github", ".gitignore", ".gitkeep"} for teil in teile):
             continue
         if datei.is_file() and (datei.suffix in endungen or datei.name in {"LICENSE-MIT", "LICENSE-APACHE", ".gitignore", ".gitkeep"}):
@@ -238,7 +257,7 @@ def gesamt_dateien() -> list[Path]:
     return relative(dateien)
 
 
-def offline_index(titel: str, eintraege: list[IndexEintrag]) -> bytes:
+def offline_index(titel: str, eintraege: list[IndexEintrag], *, dateien: set[Path] | None = None) -> bytes:
     eintraege = sorted(
         eintraege,
         key=lambda eintrag: (eintrag.rechtsgebiet.casefold(), eintrag.titel.casefold()),
@@ -371,12 +390,18 @@ def offline_index(titel: str, eintraege: list[IndexEintrag]) -> bytes:
         href = html.escape(eintrag.datei, quote=True)
         hinweis_href = html.escape(eintrag.hinweise, quote=True)
         link_titel = html.escape(eintrag.titel, quote=True)
+        link = f'<a href="{href}" aria-label="Arbeitsdatei {link_titel} öffnen">Datei öffnen</a>'
+        quelle = Path(eintrag.datei)
+        odt = quelle.with_suffix(".odt")
+        if quelle.suffix == ".md" and dateien and odt in dateien:
+            link = (f'<a href="{html.escape(odt.as_posix(), quote=True)}" aria-label="ODT {link_titel}">ODT</a> · '
+                    f'<a href="{href}" aria-label="Markdown {link_titel}">Markdown</a>')
         zeilen.append(
             f'        <tr data-search="{suchtext}" data-rechtsgebiet="{rechtsgebiet}" data-dokumenttyp="{dokumenttyp}">'
             f'<td data-label="Rechtsgebiet">{html.escape(eintrag.rechtsgebiet)}</td>'
             f'<td data-label="Dokumenttyp">{html.escape(eintrag.dokumenttyp)}</td>'
             f'<td data-label="Vorlage"><a href="{hinweis_href}" aria-label="Hinweise zu {link_titel} lesen">{html.escape(eintrag.titel)}</a></td>'
-            f'<td data-label="Arbeitsdatei"><a href="{href}" aria-label="Arbeitsdatei {link_titel} öffnen">Datei öffnen</a></td></tr>'
+            f'<td data-label="Arbeitsdatei">{link}</td></tr>'
         )
     zeilen.extend([
         "      </tbody>",
@@ -520,11 +545,10 @@ def pruefe_indexziele(paketname: str, dateien: list[Path], eintraege: list[Index
         raise RuntimeError(f"Indexziele fehlen in {paketname}: {', '.join(fehlend)}")
 
 
-def zip_schreiben(
-    ziel: Path,
+def pruefe_archivnamen(
     dateien: list[Path],
-    zusaetzliche_dateien: dict[str, bytes] | None = None,
-) -> None:
+    zusaetzliche_dateien: dict[str, bytes] | None,
+) -> set[str]:
     archivnamen = [pfad.as_posix() for pfad in dateien]
     archivnamen.extend((zusaetzliche_dateien or {}).keys())
     normiert: dict[str, str] = {}
@@ -559,6 +583,33 @@ def zip_schreiben(
                 f"Release-Paket: {normiert[schluessel]!r} und {name!r}"
             )
         normiert[schluessel] = name
+    return set(archivnamen)
+
+
+def zip_pruefen(ziel: Path, dateien: list[Path], zusatz: dict[str, bytes]) -> None:
+    """Vergleicht die entpackten Inhalte unabhängig von der verwendeten zlib-Version."""
+    erwartet = pruefe_archivnamen(dateien, zusatz)
+    with zipfile.ZipFile(ziel) as archiv:
+        vorhanden = set(archiv.namelist())
+        if len(vorhanden) != len(archiv.infolist()):
+            raise RuntimeError(f"{ziel.name} enthält doppelte Einträge")
+        if erwartet - vorhanden:
+            raise RuntimeError(f"{ziel.name} fehlt der Eintrag {min(erwartet - vorhanden)}")
+        if vorhanden - erwartet:
+            raise RuntimeError(f"{ziel.name} enthält einen unerwarteten Eintrag {min(vorhanden - erwartet)}")
+        for info in archiv.infolist():
+            name = info.filename
+            soll = zusatz[name] if name in zusatz else (REPO / name).read_bytes()
+            if info.file_size != len(soll) or archiv.read(info) != soll:
+                raise RuntimeError(f"{ziel.name} enthält eine veraltete Datei {name}")
+
+
+def zip_schreiben(
+    ziel: Path,
+    dateien: list[Path],
+    zusaetzliche_dateien: dict[str, bytes] | None = None,
+) -> None:
+    pruefe_archivnamen(dateien, zusaetzliche_dateien)
 
     ziel.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(
@@ -591,9 +642,11 @@ def zip_schreiben(
             temp_pfad.unlink()
 
 
-def paketset_bauen(ausgabe: Path) -> int:
-    """Baut ein vollständiges Release-Paketset in ein leeres Staging-Verzeichnis."""
-    ausgabe.mkdir(parents=True, exist_ok=True)
+def paketset_bauen(ausgabe: Path, *, pruefen: bool = False) -> int:
+    """Baut im Staging oder vergleicht dieselben Sollinhalte mit bestehenden Paketen."""
+    aktuelle_version.cache_clear()
+    fachliche_suchbegriffe.cache_clear()
+    dateimetadaten.cache_clear()
     vorlagen = hauptvorlagen()
     odt_eintraege = haupt_eintraege(vorlagen, "odt")
     markdown_eintraege = haupt_eintraege(vorlagen, "md")
@@ -627,18 +680,23 @@ def paketset_bauen(ausgabe: Path) -> int:
         pruefe_indexziele(name, dateien, eintraege)
         ziel = ausgabe / name
         zusatz = {
-            "index.html": offline_index(titel, eintraege),
+            "index.html": offline_index(titel, eintraege, dateien=set(dateien)),
             "manifest.json": manifest(titel, eintraege),
         }
-        zip_schreiben(ziel, dateien, zusatz)
+        if pruefen:
+            zip_pruefen(ziel, dateien, zusatz)
+        else:
+            zip_schreiben(ziel, dateien, zusatz)
         digest = hashlib.sha256(ziel.read_bytes()).hexdigest()
         summen.append(f"{digest}  {name}")
         print(f"OK  {name} ({len(dateien)} Dateien, index.html und manifest.json)")
-    text_atomar_schreiben(
-        ausgabe / "SHA256SUMS.txt",
-        "\n".join(summen) + "\n",
-        encoding="ascii",
-    )
+    summendatei = ausgabe / "SHA256SUMS.txt"
+    inhalt = "\n".join(summen) + "\n"
+    if pruefen:
+        if summendatei.read_bytes() != inhalt.encode("ascii"):
+            raise RuntimeError("SHA256SUMS.txt stimmt nicht mit den vorhandenen ZIP-Dateien überein")
+    else:
+        text_atomar_schreiben(summendatei, inhalt, encoding="ascii")
     return len(vorlagen)
 
 
@@ -690,9 +748,17 @@ def release_bauen(ausgabe: Path) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", default="dist", help="Ausgabeverzeichnis, standardmäßig dist/.")
+    parser.add_argument("--check", action="store_true", help="Pakete und Prüfsummen nur auf Aktualität prüfen.")
     args = parser.parse_args()
     ausgabe = (REPO / args.output_dir).resolve()
-    anzahl = release_bauen(ausgabe)
+    if args.check:
+        try:
+            anzahl = paketset_bauen(ausgabe, pruefen=True)
+        except (OSError, EOFError, RuntimeError, zipfile.BadZipFile, zlib.error) as exc:
+            print(f"build-release-assets FEHLER: {exc}", file=sys.stderr)
+            return 1
+    else:
+        anzahl = release_bauen(ausgabe)
     print(
         "build-release-assets OK "
         f"({anzahl} Hauptvorlagen, 4 Pakete und SHA256SUMS.txt)"

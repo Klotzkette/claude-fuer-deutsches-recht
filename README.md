@@ -2,7 +2,7 @@
 
 Mit diesen Plugins und Prompts für die deutsche Rechtspraxis können Kanzleien, Rechtsabteilungen und Berater Akten auswerten, Quellen prüfen und Verträge oder Schriftsätze entwerfen. Zum Ausprobieren stehen erfundene Fälle mit den zugehörigen Unterlagen bereit.
 
-[Schnellstart](#schnellstart) · [Plugin-Katalog A–Z](#was-ist-drin) · [Skills](./SKILLS.md) · [Werkstatt-Prompts](./docs/werkstatt-und-schnellstart-coverage.md#werkstatt-prompts) · [Mini-Prompts](./docs/werkstatt-und-schnellstart-coverage.md#schnellstart-prompts) · [Testakten](./testakten/README.md) · [Installation](./INSTALLATION_EINFACH.md) · [Downloads](./ASSET_INDEX.md) · [English](#english-quick-guide)
+[Schnellstart](#schnellstart) · [Plugin-Katalog A–Z](#was-ist-drin) · [Skills](./SKILLS.md) · [Werkstatt-Prompts](./docs/werkstatt-und-schnellstart-coverage.md#werkstatt-prompts) · [Mini-Prompts](./docs/werkstatt-und-schnellstart-coverage.md#schnellstart-prompts) · [Formulare & Vorlagen](./docs/experimentell/vorlagensammlung-recht/README.md) · [Testakten](./testakten/README.md) · [Installation](./INSTALLATION_EINFACH.md) · [Downloads](./ASSET_INDEX.md) · [English](#english-quick-guide)
 
 ## Schnellstart
 
@@ -12,6 +12,7 @@ Mit diesen Plugins und Prompts für die deutsche Rechtspraxis können Kanzleien,
 | Eine einzelne Aufgabe im Chat erledigen | Öffne einen [Mini-Prompt](./docs/werkstatt-und-schnellstart-coverage.md#schnellstart-prompts) und gib ihn zusammen mit deinem Auftrag und den Unterlagen in den Chat ein. |
 | Einen ganzen Vorgang bearbeiten | Ein [Werkstatt-Prompt](./docs/werkstatt-und-schnellstart-coverage.md#werkstatt-prompts) begleitet dich von der Akte bis zum Entwurf. Für Einzelfragen gibt es [Schwerpunkt-Prompts](./SCHWERPUNKTE.md). |
 | Für ein Plugin den Hauptskill und einen passenden Fall finden | Suche in [Vom Auftrag zur ersten Akte](./docs/plugin-arbeitswege.md) mit **Strg+F** oder **⌘F** nach deinem Thema. Jede Zeile führt zur Anleitung, zum Arbeitsablauf und zu den Übungsunterlagen. |
+| Ein Formular, einen Vertrag oder Schriftsatz ausfüllen | [Vorlagen durchsuchen](https://klotzkette.github.io/claude-fuer-deutsches-recht/formulare.html) oder [nach Rechtsgebiet auswählen](./docs/experimentell/vorlagensammlung-recht/DOWNLOADS.md#schnellzugriff). Die Muster lassen sich ohne Plugin in Word oder LibreOffice als ODT oder im Chat als Markdown bearbeiten. |
 | Mit einer Übungsakte anfangen | Wähle einen Fall aus der [Workshop-Fallauswahl](./docs/grundakten-lebenswelt/README.md) oder den [Fachakten nach Rechtsgebiet](./docs/grundakten-lebenswelt/Fachakten.md). |
 
 ### Installation in Claude Code
@@ -79,6 +80,12 @@ Werkstätten für [Betreuungsunterlagen](https://klotzkette.github.io/claude-fue
 | Methode, Sprache und Ausbildung | [Methodenlehre](./methodenlehre-buergerliches-recht/README.md), [Zitierweise](./zitierweise-deutsches-recht/README.md), [Einfache und Leichte Sprache](./einfache-leichte-sprache-jura/README.md), [Jurastudium](./jurastudium/README.md) |
 
 [Alle Fachanwaltsprofile](./_FACHANWALTSCHAFTS-PLUGINS/README.md) · [Plugin-Gruppen](./plugin-gruppen/README.md) · [Rechtsgebiete, Paketversionen und Skillzahlen](./references/rechtsgebiete-uebersicht.md) · [Klotzkettes kuratierte juristische Promptliste](./PROMPTLISTE.md)
+
+## Formulare und Vorlagen
+
+Die [Vorlagensammlung](./docs/experimentell/vorlagensammlung-recht/README.md) enthält 981 bearbeitbare Muster aus 41 Rechtsgebieten und 113 Entwürfe für Gerichte und Staatsanwaltschaften. Die [Formularsuche](https://klotzkette.github.io/claude-fuer-deutsches-recht/formulare.html) findet zum Beispiel eine **Kündigungsschutzklage**, ein **Vermögensverzeichnis** oder eine **Forderungsanmeldung**. Prüfe vor dem Ausfüllen, ob ein amtlicher Vordruck vorgeschrieben ist.
+
+[Verträge](./docs/experimentell/vorlagensammlung-recht/kategorien/01-vertragliche-vorlagen/README.md) · [Anträge, Klagen und Formulare](./docs/experimentell/vorlagensammlung-recht/kategorien/02-prozessuale-vorlagen-und-formulare/README.md) · [Arbeitshilfen](./docs/experimentell/vorlagensammlung-recht/kategorien/03-sonstige-vorlagen/README.md) · [Gericht und Staatsanwaltschaft](./docs/experimentell/vorlagensammlung-recht/vorlagen-gerichtsleitend/INDEX.md) · [Offline-Pakete](./docs/experimentell/vorlagensammlung-recht/DOWNLOADS.md#komplettpakete)
 
 ## Testakten
 

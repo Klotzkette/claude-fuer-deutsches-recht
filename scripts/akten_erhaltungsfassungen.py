@@ -10,6 +10,8 @@ from pathlib import Path
 import modefuchs_erhaltungsfassungen as modefuchs
 from readme_editions_500 import before_platform500
 
+FORMULARE = Path("quality/plugin-consolidation/2026-12-22-formulare")
+FORMULARE_SHA256 = "1f24d47c9308702b339e5d5415b8c93eb3d1f2560ef4f4d0ef91b9fa78567894"
 FALLNACHTRAG = Path("quality/plugin-consolidation/2026-12-15")
 FALLNACHTRAG_SHA256 = "8770e5a1e5a35f73bb6d7e51e8c1f59fdeaee4f91b9d2defc12a4fdcc106b59f"
 AKTENKORREKTUR = Path("quality/plugin-consolidation/2026-12-16/akten")
@@ -140,7 +142,41 @@ def modefuchs_belegt(root, name):
     return modefuchs.eintrag(root, name, geprueft) is not None
 
 
+def formularbeleg(root, name):
+    if not (name.startswith("docs/experimentell/vorlagensammlung-recht/")
+            or name in (modefuchs.KATALOG, "testakten/formatvorlagen-paradebeispiele/README.md")):
+        return None
+    if not (root / FORMULARE).is_dir():
+        return None
+    return geprueft(root / FORMULARE / "bestand.json", FORMULARE_SHA256)["dateien"].get(name)
+
+
+def vor_formularsuche(root, name, data):
+    """Rekonstruiert beide Kataloge und neun Archive vor der Ausgabe v4.93.0."""
+    beleg = formularbeleg(root, name)
+    if not beleg:
+        return data
+    if sha256(data).hexdigest() != beleg["nachher"]:
+        raise ValueError(f"{name}: abweichende Formularfassung")
+    nachweis = geprueft(root / FORMULARE / "bestand.json", FORMULARE_SHA256)
+    archiv = geprueft(root / FORMULARE / "urkunden.xz", nachweis["archiv_sha256"])
+    quellen = {"datei": data, "archiv": archiv}
+    teile = []
+    for quelle, start, umfang in beleg["teile"]:
+        if quelle not in quellen or start < 0 or umfang < 1 or start + umfang > len(quellen[quelle]):
+            raise ValueError(f"{name}: ungültiger Abschnitt im Formularnachweis")
+        teile.append(quellen[quelle][start:start + umfang])
+    alt = b"".join(teile)
+    if sha256(alt).hexdigest() != beleg["vorher"]:
+        raise ValueError(f"{name}: Formularvorfassung nicht bytegleich erhalten")
+    return alt
+
+
 def vorher(root, name, data):
+    data = vor_formularsuche(root, name, data)
+    if name == modefuchs.KATALOG:
+        # Erst die rekonstruierte Katalogfassung entspricht der Plattformausgabe.
+        data = before_platform500(root, name, data)
     nachweis = aktenkorrektur(root)
     eintrag = nachweis.get("dateien", {}).get(name)
     if eintrag:

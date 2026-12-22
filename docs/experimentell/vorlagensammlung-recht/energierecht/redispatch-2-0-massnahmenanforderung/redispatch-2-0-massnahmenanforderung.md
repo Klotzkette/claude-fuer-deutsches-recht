@@ -156,7 +156,7 @@ wir haben Ihre Maßnahmenanforderung vom [Datum, Uhrzeit] (Ticketnummer: […]) 
 
 ### 1. Bestätigung der Umsetzung
 
-[Option A — Bestätigung]:
+**[Option 1 — Bestätigung]**
 
 Wir bestätigen die Umsetzung der angeforderten Redispatch-Maßnahme für die SR [Bezeichnung / MaStR-ID] im angefragten Abrufzeitraum gemäß den nachstehenden Parametern:
 
@@ -166,7 +166,7 @@ Wir bestätigen die Umsetzung der angeforderten Redispatch-Maßnahme für die SR
 
 Die Anlage wurde zum [Uhrzeit] auf [… kW] gedrosselt. Eine Fahrplan-Anpassung wurde an den BKV [Bezeichnung] übermittelt.
 
-[Option B — Teilweise Umsetzung / Ablehnung]:
+**[Option 2 — Teilweise Umsetzung / Ablehnung]**
 
 Wir können die angeforderte Maßnahme aus folgendem Grund nicht (vollständig) umsetzen:
 
