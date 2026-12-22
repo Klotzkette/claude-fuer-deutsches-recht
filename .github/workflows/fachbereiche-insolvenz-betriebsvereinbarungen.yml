@@ -10,6 +10,8 @@ on:
       - 'insolvenzforderungen-checker/**'
       - 'scripts/*fachbereich*'
       - 'scripts/*fachpakete*'
+      - 'scripts/insolvenzpraxis_paket.py'
+      - 'scripts/test-scheme-release.py'
       - 'scripts/*betriebsvereinbarungen*'
       - 'scripts/akteneingang/belegdaten.py'
       - '.github/workflows/fachbereiche-insolvenz-betriebsvereinbarungen.yml'
@@ -45,6 +47,8 @@ jobs:
           python3 scripts/test-insolvenzforderungen-checker.py
           python3 scripts/build-insolvenz-arbeitsvorlagen.py --check
           python3 scripts/insolvenz-fachbereich-pakete.py
+          python3 scripts/test-scheme-release.py
+          python3 scripts/test-readme-editions-500.py
           python3 scripts/build-betriebsvereinbarungen.py --check
           python3 scripts/test-betriebsvereinbarungen.py
   veroeffentlichen:

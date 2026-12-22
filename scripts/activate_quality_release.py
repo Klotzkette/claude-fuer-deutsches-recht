@@ -152,6 +152,8 @@ def main(default_tag=None):
         if path.read_bytes() != contents:
             path.write_bytes(contents)
     generators = ["scripts/generate-root-plugin-catalog.py", "scripts/generate-skills-md.py"]
+    if scope["tag"] == SCHEME_TAG:
+        generators.append("scripts/generate-asset-index.py")
     if any(path.parent == Path("vergaberecht-werkstatt") for path in SOURCE_GROUPS[scope["tag"]]):
         generators.append("vergaberecht-werkstatt/scripts/generate-skills-md.py")
     for generator in generators:
