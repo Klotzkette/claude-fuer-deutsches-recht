@@ -286,6 +286,36 @@ class ConsolidationEditionTests(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         before_praxismaterial(root, name, altered)
 
+    def test_formularsuche_preserves_catalogues_and_zip_blobs_without_git(self):
+        from unittest.mock import patch
+        from akten_erhaltungsfassungen import FORMULARE, FORMULARE_SHA256, geprueft, vor_formularsuche
+
+        root = Path(__file__).resolve().parents[1]
+        manifest = geprueft(root / FORMULARE / "bestand.json", FORMULARE_SHA256)
+        inventory = json.loads((root / V["INVENTORY"]).read_bytes())
+        blobs = {row["path"]: row["git_blob"] for row in inventory["protected_files"]}
+        self.assertEqual(len(manifest["dateien"]), 11)
+        self.assertEqual(sum(name.endswith(".zip") for name in manifest["dateien"]), 9)
+        with patch("subprocess.run", side_effect=AssertionError("Git-Aufruf")):
+            for name in manifest["dateien"]:
+                with self.subTest(name=name):
+                    self.assertTrue(V["same_stored_blob"](root / name, blobs[name], root, name, None))
+                    data = (root / name).read_bytes()
+                    with self.assertRaises(ValueError):
+                        vor_formularsuche(root, name, data[:-1] + bytes([data[-1] ^ 1]))
+        name = "testakten/README.md"
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp) / FORMULARE
+            directory.mkdir(parents=True)
+            register = directory / "bestand.json"
+            register.write_bytes((root / FORMULARE / "bestand.json").read_bytes())
+            (directory / "urkunden.xz").write_bytes(b"fremde Fassung")
+            with self.assertRaises(ValueError):
+                vor_formularsuche(Path(tmp), name, (root / name).read_bytes())
+            register.write_text("{}")
+            with self.assertRaises(ValueError):
+                vor_formularsuche(Path(tmp), name, (root / name).read_bytes())
+
     def test_modefuchs_matches_protected_blobs_without_git_and_rejects_substitution(self):
         from unittest.mock import patch
 
