@@ -11,7 +11,7 @@ from readme_editions_500 import before_platform500
 from werkstatt_edition import before_citations
 from package_readme import render_readme
 from consolidation_editions import before_praxismaterial
-from insolvenzpraxis_paket import BESTAND, PLUGIN
+from insolvenzpraxis_paket import BESTAND, PLUGIN, vor_scheme_ausgabe
 from main_skill_revisions import before_fachkorrektur
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,7 +33,7 @@ def package(plugin, root=ROOT, *, portable=False):
             if hashlib.sha256(previous_notice).hexdigest() != "71780231755d9aa92f021a41bfc8b51df9acf2fd5a1502a0d9c1b3f2e89c8165":
                 raise ValueError(f"{notice}: Arbeitsausgabe hat einen unbekannten Wurzelhinweis")
             del files["README.txt"]
-    builder.check_manifests(files, plugin, VERSION)
+    builder.check_manifests(files, plugin, "445.36.21" if plugin == PLUGIN else VERSION)
     builder.verify_reachability(files)
     prefix = plugin + "/" if portable else ""
     archive = io.BytesIO()
@@ -47,6 +47,8 @@ def package(plugin, root=ROOT, *, portable=False):
                 # Der veröffentlichte Tag muss trotz neuer Entscheidungslinks bytegleich bleiben.
                 data = before_citations(root, source.relative_to(root).as_posix(),
                                         source.read_bytes(), plugin=plugin)
+                if name == ".claude-plugin/plugin.json":
+                    data = vor_scheme_ausgabe(f"{plugin}/{name}", data)
                 if source.name == "FACHINHALT.md":
                     # Die beiden ZIPs bilden den fest veröffentlichten Tag ab.
                     data = before_fachkorrektur(root, source, data, plugin=plugin)
@@ -56,7 +58,13 @@ def package(plugin, root=ROOT, *, portable=False):
             info.external_attr = (0o100000 | mode) << 16
             info.compress_type = ZIP_STORED
             output.writestr(info, data)
-    return archive.getvalue()
+    result = archive.getvalue()
+    if plugin == PLUGIN:
+        expected = ("8a78c814515c81c65ba0f1e978a46d54d62892eca787cfc4693f3212519ff45b" if portable else
+                    "038e2d622fab58d7edd2a4a52002ca049bc281743c9188d06638c6ebdd4d5c10")
+        if hashlib.sha256(result).hexdigest() != expected:
+            raise ValueError(f"{plugin}: Archiv weicht von {TAG} ab")
+    return result
 
 
 def main():

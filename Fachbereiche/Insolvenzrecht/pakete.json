@@ -7,11 +7,12 @@
     "version": "445.36.9"
   },
   "fachanwalt-insolvenz-sanierungsrecht": {
-    "quelle_sha256": "038e2d622fab58d7edd2a4a52002ca049bc281743c9188d06638c6ebdd4d5c10",
+    "quellcommit": "290dc04fafab703fffa5a0d4482deac3c8f076cd",
+    "quelle_sha256": "327eca5dc328f855e0d7b5decc7215a954568ca524bdecdd3e07e735cea6ddca",
     "readme_aus_quellbaum": false,
-    "sha256": "038e2d622fab58d7edd2a4a52002ca049bc281743c9188d06638c6ebdd4d5c10",
-    "tag": "insolvenz-fachbereich-v445.36.10",
-    "version": "445.36.10"
+    "sha256": "327eca5dc328f855e0d7b5decc7215a954568ca524bdecdd3e07e735cea6ddca",
+    "tag": "qualitaetsrunde-v445.36.21",
+    "version": "445.36.21"
   },
   "fortbestehensprognose": {
     "quelle_sha256": "f50a81a86b02ae5470a7fdd5d9d9d468f10f6477a2a7b6854d32573ab8a1319c",

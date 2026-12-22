@@ -5,6 +5,8 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
+from insolvenzpraxis_paket import vor_scheme_ausgabe
+
 REGISTER = Path("scripts/data/plattform-500-readme-vorfassungen.json")
 REGISTER_SHA256 = "309d36ebbae63e3ce8c4faa2f91f298c4935d2773ebad9376b623ef74b8b2058"
 
@@ -31,7 +33,7 @@ def before_platform500(root: Path, name: str, content: bytes) -> bytes:
         return content
     # Die Fachrevision liegt zeitlich nach der Ausgabe 500.
     from werkstatt_edition import before_followup
-    content = before_followup(root, name, content)
+    content = before_followup(root, name, vor_scheme_ausgabe(name, content))
     row = rows(root).get(name)
     if row is None or sha256(content).hexdigest() != row["after_sha256"]:
         return content

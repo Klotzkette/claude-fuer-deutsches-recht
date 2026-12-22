@@ -9,6 +9,7 @@ import re
 import subprocess
 import sys
 
+from insolvenzpraxis_paket import PLUGIN as INSOLVENZ, SCHEME_TAG
 from package_edition import EDITION, activate_routes
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,8 +32,7 @@ SOURCE_GROUPS[VERGABE_TAG] = tuple(Path("vergaberecht-werkstatt") / name for nam
 QUELLEN_TAG = "qualitaetsrunde-v445.36.20"
 SOURCE_GROUPS[QUELLEN_TAG] = (Path("ki-native-kanzlei"), Path("gerichtsplugins/richter-verwaltungsgericht"))
 
-SCHEME_TAG = "qualitaetsrunde-v445.36.21"
-SOURCE_GROUPS[SCHEME_TAG] = (Path("fachanwalt-insolvenz-sanierungsrecht"),)
+SOURCE_GROUPS[SCHEME_TAG] = (Path(INSOLVENZ),)
 
 
 def archives(plugin):
@@ -152,6 +152,8 @@ def main(default_tag=None):
         if path.read_bytes() != contents:
             path.write_bytes(contents)
     generators = ["scripts/generate-root-plugin-catalog.py", "scripts/generate-skills-md.py"]
+    if scope["tag"] == SCHEME_TAG:
+        generators.append("scripts/generate-asset-index.py")
     if any(path.parent == Path("vergaberecht-werkstatt") for path in SOURCE_GROUPS[scope["tag"]]):
         generators.append("vergaberecht-werkstatt/scripts/generate-skills-md.py")
     for generator in generators:
