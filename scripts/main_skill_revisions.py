@@ -381,7 +381,9 @@ FACHKORREKTUR_PFADE["vergaberecht"] = FACHRUNDE_DEZEMBER
 FACHKORREKTUR_PFADE["bekanntgabe-einladung"] = FACHRUNDE_DEZEMBER
 FACHKORREKTUR_PFADE["zivilprozess-schwellen"] = FACHRUNDE_DEZEMBER
 FACHKORREKTUR_PFADE["oeffentliche-fristen"] = FACHRUNDE_DEZEMBER
+FACHKORREKTUR_PFADE["scheme-anerkennung"] = "quality/fachkorrekturen-2026-12-22"
 FACHKORREKTUR_REGISTER = {
+    "scheme-anerkennung": {"fachanwalt-insolvenz-sanierungsrecht"},
     "oeffentliche-fristen": {"fachanwalt-agrarrecht", "fachanwalt-verwaltungsrecht", "strafbefehl-verteidiger", "verkehrsowi-verteidiger"},
     "sozialrecht-grundsicherung": {"fachanwalt-sozialrecht", "selbstvertreter-sozialgericht"},
     "wirtschaftsrecht-rechtsstand": {"fachanwalt-insolvenz-sanierungsrecht", "kanzlei-allgemein", "steuerrecht-anwalt-und-berater", "zwangsvollstreckung"},
@@ -402,6 +404,7 @@ FACHKORREKTUR_REGISTER = {
 }
 # Die Einzelregister binden Pfad und beide Hashes an genau diese Prüfung.
 FACHKORREKTUR_HASHES = {
+    "scheme-anerkennung": "a734e5961bd9cb2fc242019fdc81b08cebbddc95486261c6ca5130a26ae2a867",
     "oeffentliche-fristen": "772cd9fe508ba8efb34ba959c975131fd8098b449decfd56d62b7e9623adc934",
     "sozialrecht-grundsicherung": "d09548fea605ce3bd59d04042a5339ce22922a6b45e454680ad5a711467dde0f",
     "wirtschaftsrecht-rechtsstand": "4f56eca4e0b360786ae3195eeda6d616e4bd55c2d0e1a8b881e340a86f51658b",
