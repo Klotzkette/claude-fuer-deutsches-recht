@@ -4,17 +4,17 @@
 import argparse
 from copy import copy
 import hashlib
+import importlib
 import json
 from pathlib import Path, PurePosixPath
 import re
 import shutil
 import stat
-import subprocess
-import sys
 import tempfile
 from urllib.request import Request, urlopen
 from zipfile import ZIP_STORED, ZipFile
 
+from insolvenzpraxis_paket import PLUGIN, SCHEME_TAG
 from package_readme import render_readme
 from release_routing import RELEASE_BASE
 from testakte_zip_common import safe_archive_name
@@ -102,8 +102,32 @@ def verify(directory, entries, sources):
                     if archive.read(filename) != content:
                         raise ValueError(f"README weicht von der ausgelieferten Dokumentation ab: {name}/{filename}")
 
-    subprocess.run([sys.executable, str(ROOT / "scripts/build-insolvenz-fachpakete.py"),
-                    "--verify", "--dist", str(directory)], check=True)
+    historical = importlib.import_module("build-insolvenz-fachpakete")
+    for name in historical.PLUGINS:
+        original = historical.package(name)
+        path = directory / f"{name}.zip"
+        if name != PLUGIN:
+            if original != path.read_bytes():
+                raise ValueError(f"Fachpaket weicht vom Quellenstand ab: {name}")
+            continue
+
+        # Prüfe die aus dem Release übernommene ZIP-Datei gegen jedes Quellmitglied.
+        # Die README verweist auf den Freigabecommit, der dem Aktivierungscommit vorausgeht.
+        item = entries[name]
+        commit = item.get("quellcommit", "")
+        if (item["tag"] != SCHEME_TAG or item["readme_aus_quellbaum"]
+                or item["quelle_sha256"] != item["sha256"] or not re.fullmatch(r"[a-f0-9]{40}", commit)):
+            raise ValueError(f"{name}: Herkunft des Fachpakets weicht ab")
+        builder = historical.builder
+        scope = json.loads((ROOT / f"scripts/data/{SCHEME_TAG}-scope.json").read_bytes())
+        plugin, = scope["plugins"]
+        entry = builder.validate_scope(scope, ROOT)[name]
+        files = builder.source_files(ROOT, sources[name])
+        builder.verify_reachability(files)
+        _, docs = builder.package_contents(ROOT, sources[name], files, entry, plugin, scope, commit, {})
+        builder.verify_zip(path, files, documents=docs)
+        builder.CHECKS.validate_plugin_zip(directory, name, scope["version"])
+        builder.CHECKS.validate_skill_sources(path, sources[name], rendered_readmes=docs)
 
 
 def download(destination, cache, entries, sources):

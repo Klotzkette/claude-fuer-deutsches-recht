@@ -9,6 +9,7 @@ import re
 import subprocess
 import sys
 
+from insolvenzpraxis_paket import PLUGIN as INSOLVENZ, SCHEME_TAG
 from package_edition import EDITION, activate_routes
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,8 +32,7 @@ SOURCE_GROUPS[VERGABE_TAG] = tuple(Path("vergaberecht-werkstatt") / name for nam
 QUELLEN_TAG = "qualitaetsrunde-v445.36.20"
 SOURCE_GROUPS[QUELLEN_TAG] = (Path("ki-native-kanzlei"), Path("gerichtsplugins/richter-verwaltungsgericht"))
 
-SCHEME_TAG = "qualitaetsrunde-v445.36.21"
-SOURCE_GROUPS[SCHEME_TAG] = (Path("fachanwalt-insolvenz-sanierungsrecht"),)
+SOURCE_GROUPS[SCHEME_TAG] = (Path(INSOLVENZ),)
 
 
 def archives(plugin):

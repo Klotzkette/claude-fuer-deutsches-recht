@@ -1,3 +1,7 @@
+## Insolvenz- und Sanierungsrecht 445.36.21
+
+Die [Komponentenausgabe](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/tag/qualitaetsrunde-v445.36.21) trennt Scheme of Arrangement und Restructuring Plan in der Anerkennungsprüfung nach § 343 InsO. Zwei Vergleichsfälle halten Gläubiger, Stimmwerte und Klageverbot konstant. Das native ZIP im Fachbereich entspricht dem veröffentlichten Download.
+
 ## Neuralis und gerichtliche Fundstellen
 
 Die [Neuralis-Arbeitsakte](docs/workshops/status-notariat/Grundakte-zum-Bescheid/README.md) trennt Ausgangsbescheid, Änderungsurkunde, Vorschläge und Archiv. Die [Quellenprüfung](quality/nachpruefung-entscheidungen/Pruefbericht.md) dokumentiert tragende Passagen, Grenzen und offene Abrufe. Die [Kostenhilfe 1.1.3](docs/releases/beratungshilfe-prozesskostenhilfe-v1.1.3.md) beschreibt den Umgang mit fehlenden Volltexten.

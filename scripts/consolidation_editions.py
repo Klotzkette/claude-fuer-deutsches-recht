@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 from zipfile import ZipFile
 
+from insolvenzpraxis_paket import vor_scheme_ausgabe
 from readme_editions_500 import before_platform500
 from werkstatt_edition import previous as before_workshop
 from vergabestelle_revision import previous as before_vergabestelle
@@ -85,7 +86,7 @@ def before_praxismaterial(root, name, content):
 def previous(root, name, content, *, stage="edition", plugin=None):
     """Eine registrierte Ausgabe ergibt nur bei identischem Pfad und Endhash ihren Vorgänger."""
     if stage == "edition":
-        content = before_praxismaterial(root, name, content)
+        content = before_praxismaterial(root, name, vor_scheme_ausgabe(name, content))
         if name == "sozialversicherungspflicht-pruefer/README.md":
             content = vor_neuralis(root, name, content)
         content = before_workshop(root, name, content, plugin=plugin)

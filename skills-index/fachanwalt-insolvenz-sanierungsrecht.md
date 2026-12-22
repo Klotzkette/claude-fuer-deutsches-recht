@@ -2,7 +2,7 @@
 
 **Hauptskill** · [Insolvenz- und Sanierungsmandat stichtagsbezogen bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-insolvenz-sanierungsrecht/skills/juristischer-argumentationskern/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../fachanwalt-insolvenz-sanierungsrecht/README.md#zugeordnete-testakten)
 
-**12 Skills** · Stand `v445.36.10`
+**12 Skills** · Stand `v445.36.21`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../fachanwalt-insolvenz-sanierungsrecht/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)
 
@@ -14,7 +14,7 @@
 | **Kleiner Prompt (Schnellstart)** | Markdown | [`fachanwalt-insolvenz-sanierungsrecht-schnellstart.md` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-insolvenz-sanierungsrecht/fachanwalt-insolvenz-sanierungsrecht-schnellstart.md) |
 | **Schwerpunkt-Prompt (Hauptproblem)** | MD | [`fachanwalt-insolvenz-sanierungsrecht-hauptproblem.md` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=fachanwalt-insolvenz-sanierungsrecht/fachanwalt-insolvenz-sanierungsrecht-hauptproblem.md) |
 | **Alle Skills als Markdown** | ZIP | [alle-skills-markdown.zip](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/alle-skills-markdown.zip) |
-| **Plugin (installierbar)** | ZIP | [fachanwalt-insolvenz-sanierungsrecht.zip](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/v500.00.0/fachanwalt-insolvenz-sanierungsrecht.zip) |
+| **Plugin (installierbar)** | ZIP | [fachanwalt-insolvenz-sanierungsrecht.zip](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/qualitaetsrunde-v445.36.21/fachanwalt-insolvenz-sanierungsrecht.zip) |
 
 ## So benutzt man einen Skill
 

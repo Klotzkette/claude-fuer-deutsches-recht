@@ -28,6 +28,10 @@ def stage(tag, dist, root):
         files = sorted(source.glob("*.zip"))
         if len(files) != 16:
             raise ValueError("Für den Insolvenz-Fachbereich werden 16 native Pakete benötigt.")
+        # Das native Fachanwalts-ZIP im Ordner folgt der aktuellen Komponentenausgabe.
+        # Für den historischen Tag beide damaligen Fassungen aus den Quellen bauen.
+        files = [p for p in files if p.stem != INSOLVENZ.PLUGIN]
+        (dist / f"{INSOLVENZ.PLUGIN}.zip").write_bytes(INSOLVENZ.package(INSOLVENZ.PLUGIN, root))
         for plugin in INSOLVENZ.PLUGINS:
             (dist / f"{plugin}-portable.zip").write_bytes(INSOLVENZ.package(plugin, root, portable=True))
     else:
