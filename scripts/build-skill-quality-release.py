@@ -125,10 +125,18 @@ def validate_scope(scope: dict, root: Path) -> dict[str, dict]:
         active_tag = scope["tag"]
         if "previous_release" in plugin:
             prior = plugin["previous_release"]
+            # Das Insolvenzplugin stammt aus dem eigenständigen Fachbereichsrelease.
+            insolvency_predecessor = (
+                scope["tag"] == "qualitaetsrunde-v445.36.21"
+                and name == "fachanwalt-insolvenz-sanierungsrecht"
+                and isinstance(prior, dict)
+                and prior.get("version") == "445.36.10"
+                and prior.get("tag") == "insolvenz-fachbereich-v445.36.10"
+            )
             if (not isinstance(prior, dict) or set(prior) != {"tag", "version", "manifests"}
                     or not re.fullmatch(r"\d+\.\d+\.\d+", str(prior["version"]))
-                    or prior["tag"] not in ("qualitaetsrunde-v" + prior["version"],
-                                            EDITION + "-v" + prior["version"])
+                    or (not insolvency_predecessor and prior["tag"] not in (
+                        "qualitaetsrunde-v" + prior["version"], EDITION + "-v" + prior["version"]))
                     or tuple(map(int, prior["version"].split("."))) >= tuple(map(int, scope["version"].split(".")))
                     or not isinstance(prior["manifests"], dict) or not prior["manifests"]):
                 raise ValueError(f"{name}: ungültiger Vorgänger der gestuften Freigabe")

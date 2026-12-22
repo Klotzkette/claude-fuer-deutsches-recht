@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "tag": "qualitaetsrunde-v445.36.21",
+  "version": "445.36.21",
+  "title": "Insolvenz- und Sanierungsrecht 445.36.21 · Scheme und Restructuring Plan",
+  "plugins": [
+    {
+      "name": "fachanwalt-insolvenz-sanierungsrecht",
+      "variants": [
+        "native",
+        "portable"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "fachanwalt-insolvenz-sanierungsrecht-hauptproblem.md": "feb14c56a8e8d74fc8c64f2f3aefe396f818c91ea2ed7338be22e4584eff32a1",
+        "fachanwalt-insolvenz-sanierungsrecht-schnellstart.md": "e8566178e5e4691f2c3e6182a0c72db4e2685613a8f8b726304e4152473a992d",
+        "fachanwalt-insolvenz-sanierungsrecht-werkstatt.md": "73db52156889c52ea977f564cd5aeb326dc7263201cc5b504839d66ef52c1fd1"
+      },
+      "previous_release": {
+        "tag": "insolvenz-fachbereich-v445.36.10",
+        "version": "445.36.10",
+        "manifests": {
+          ".claude-plugin/plugin.json": "60309cb2bac8fbf8e10bf5691530ad16306e9e2fe59794f58ab5e6a60f28970c"
+        }
+      }
+    }
+  ]
+}
