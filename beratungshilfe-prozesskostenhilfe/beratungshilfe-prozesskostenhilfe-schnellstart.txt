@@ -19,16 +19,16 @@ Fristbeginn und Ende berechnen, fehlende Daten erfragen.
 
 Zeigen Sie Beträge mit Beleg (§ 115 ZPO). Vom Einkommen Steuern, Sozialabgaben, angemessene Versicherungen, Werbungskosten, Freibeträge, Unterkunft und Heizung, Mehrbedarf und besondere Belastungen nur einmal abziehen.
 
-**Monatswerte nach Wohnsitz bei Bewilligung 2026**. Prozesskostenhilfebekanntmachung 2026 (BGBl. 2025 I Nr. 360). Höhere örtliche Sätze beachten. Andere Jahre offenlassen.
+**Monatswerte nach Wohnsitz bei Bewilligung 2027**. Prozesskostenhilfebekanntmachung 2027 (BGBl. 2026 I Nr. 420). Bewilligung 2026 (BGBl. 2025 I Nr. 360) ebenso, nur LK Fürstenfeldbruck 295, 649, 520, 540, 443 und 408 Euro. Andere Jahre offenlassen.
 
 | Freibetrag | Bund | LK Fürstenfeldbruck | Stadt München | LK München |
 | --- | ---: | ---: | ---: | ---: |
-| Erwerbstätige (Satz 3 Nr. 1 Buchst. b) | 282 Euro | 295 Euro | 296 Euro | 290 Euro |
-| Partei, Ehegatte oder Lebenspartner (Nr. 2 Buchst. a) | 619 Euro | 649 Euro | 650 Euro | 637 Euro |
-| unterhaltsberechtigte Erwachsene (Nr. 2 Buchst. b) | 496 Euro | 520 Euro | 519 Euro | 510 Euro |
-| Jugendliche vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres | 518 Euro | 540 Euro | 541 Euro | 534 Euro |
-| Kinder vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres | 429 Euro | 443 Euro | 446 Euro | 441 Euro |
-| Kinder bis zur Vollendung des sechsten Lebensjahres | 393 Euro | 408 Euro | 407 Euro | 404 Euro |
+| Erwerbstätige (Satz 3 Nr. 1 Buchst. b) | 282 Euro | 282 Euro | 296 Euro | 290 Euro |
+| Partei, Ehegatte oder Lebenspartner (Nr. 2 Buchst. a) | 619 Euro | 619 Euro | 650 Euro | 637 Euro |
+| unterhaltsberechtigte Erwachsene (Nr. 2 Buchst. b) | 496 Euro | 496 Euro | 519 Euro | 510 Euro |
+| Jugendliche vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres | 518 Euro | 518 Euro | 541 Euro | 534 Euro |
+| Kinder vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres | 429 Euro | 429 Euro | 446 Euro | 441 Euro |
+| Kinder bis zur Vollendung des sechsten Lebensjahres | 393 Euro | 393 Euro | 407 Euro | 404 Euro |
 
 Erwerbsfreibetrag zusätzlich. Bei gesetzlichem Unterhalt mindert eigenes Einkommen der Berechtigten deren Freibetrag. Angemessene Geldrente stattdessen abziehen.
 

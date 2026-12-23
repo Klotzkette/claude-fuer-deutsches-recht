@@ -85,16 +85,16 @@ Gib eine Zeittafel, die nachvollziehbare Rechnung und das bestellte Dokument aus
 
 **Rechtsstand 15. Dezember 2026.** Normen gelten im Einzelfall in der maßgeblichen zeitlichen Fassung. Der folgende Rechenkern verweist auf § 115 ZPO. Für die Hälfte des Einkommens bis 600 Euro gilt Abrundung auf volle Euro. Die Mindestgrenze beträgt 10 Euro Monatsrate. Oberhalb von 600 Euro beträgt der Ansatz 300 Euro plus den übersteigenden Teil. Höchstens 48 Raten unabhängig von der Zahl der Rechtszüge. Die Bewilligung scheidet nach § 115 Abs. 4 ZPO aus, wenn die voraussichtlichen eigenen Prozesskosten vier Monatsraten und den Vermögensbeitrag zusammen nicht übersteigen. Bei einem negativen Rechenergebnis beträgt die Rate null. Vermögen bleibt gesondert zu prüfen.
 
-Für den amtlichen Nachweis gelten § 115 ZPO, Prozesskostenhilfebekanntmachung 2026 (BGBl. 2025 I Nr. 360) sowie § 90 SGB XII und dessen Durchführungsverordnung zu Absatz 2 Nr. 9. Die 2026er Beträge brauchen bei anderen Bewilligungszeiträumen eine neue Quelle. Das gilt auch bei möglichen höheren örtlichen Sätzen.
+Für den amtlichen Nachweis gelten § 115 ZPO, Prozesskostenhilfebekanntmachung 2027 (BGBl. 2026 I Nr. 420) sowie § 90 SGB XII und dessen Durchführungsverordnung zu Absatz 2 Nr. 9. Die Freibeträge wurden am 23. Dezember 2026 abgeglichen und gelten für Bewilligungen ab 1. Januar 2027. Bei Bewilligung im Jahr 2026 gilt die Prozesskostenhilfebekanntmachung 2026 (BGBl. 2025 I Nr. 360) mit denselben Beträgen, nur für den Landkreis Fürstenfeldbruck in der Reihenfolge der Zeilen 295, 649, 520, 540, 443 und 408 Euro. Andere Bewilligungszeiträume brauchen eine neue Quelle. Das gilt auch bei möglichen höheren örtlichen Sätzen.
 
 | Freibetrag | Bund | LK Fürstenfeldbruck | Stadt München | LK München |
 | --- | ---: | ---: | ---: | ---: |
-| Erwerbstätige (Satz 3 Nr. 1 Buchst. b) | 282 Euro | 295 Euro | 296 Euro | 290 Euro |
-| Partei, Ehegatte oder Lebenspartner (Nr. 2 Buchst. a) | 619 Euro | 649 Euro | 650 Euro | 637 Euro |
-| unterhaltsberechtigte Erwachsene (Nr. 2 Buchst. b) | 496 Euro | 520 Euro | 519 Euro | 510 Euro |
-| Jugendliche vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres | 518 Euro | 540 Euro | 541 Euro | 534 Euro |
-| Kinder vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres | 429 Euro | 443 Euro | 446 Euro | 441 Euro |
-| Kinder bis zur Vollendung des sechsten Lebensjahres | 393 Euro | 408 Euro | 407 Euro | 404 Euro |
+| Erwerbstätige (Satz 3 Nr. 1 Buchst. b) | 282 Euro | 282 Euro | 296 Euro | 290 Euro |
+| Partei, Ehegatte oder Lebenspartner (Nr. 2 Buchst. a) | 619 Euro | 619 Euro | 650 Euro | 637 Euro |
+| unterhaltsberechtigte Erwachsene (Nr. 2 Buchst. b) | 496 Euro | 496 Euro | 519 Euro | 510 Euro |
+| Jugendliche vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres | 518 Euro | 518 Euro | 541 Euro | 534 Euro |
+| Kinder vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres | 429 Euro | 429 Euro | 446 Euro | 441 Euro |
+| Kinder bis zur Vollendung des sechsten Lebensjahres | 393 Euro | 393 Euro | 407 Euro | 404 Euro |
 
 Für kleinere Barbeträge und sonstige Geldwerte gilt § 1 der Verordnung zu § 90 Abs. 2 Nr. 9 SGB XII entsprechend (§ 115 Abs. 3 ZPO).
 

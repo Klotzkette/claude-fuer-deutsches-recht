@@ -75,6 +75,11 @@
       "supports": "Freibeträge für das Jahr 2026."
     },
     {
+      "url": "https://www.recht.bund.de/bgbl/1/2026/420/VO.html",
+      "checked_on": "2026-12-23",
+      "supports": "Freibeträge für das Jahr 2027."
+    },
+    {
       "url": "https://www.gesetze-im-internet.de/bshg_88abs2dv_1988/__1.html",
       "checked_on": "2026-12-12",
       "supports": "Kleinere Barbeträge als Schonvermögen."
@@ -816,7 +821,7 @@
       "Gerichtshinweise in zwei Varianten gerechnet, Sie-Ansprache, Kryptowerte und Rechtsbeschwerde anhand der Fachprüfung abgeglichen.",
       "Gemeinsam mögliche Kürzungen, Parallelverfahren und Kontrolle der Versanddatei im Text und anhand von Grenzfällen geprüft. Die Wohngebäudeschätzung bleibt eine Variante ohne eigenen Freibetrag."
     ],
-    "sha256": "81beaa9e534f4d3295adaada85e68c1c8d300235dab4ccdf1b73c5e2e43bdc42"
+    "sha256": "7676c14568b700f320c036031630faad8e4e2c7f81afc5b11ddf895639b7ea85"
   },
   "mini_review": {
     "verdict": "revised",
@@ -828,9 +833,10 @@
       "Nachprüfung am 12. Dezember 2026: Kostenhinweise zu Beschwerde und Anhörungsrüge in der Beratungshilfe an die höchstrichterlich offene Rechtslage angepasst.",
       "Hinweis auf die Prüfung eines Ablehnungsgesuchs gegen Richter oder Rechtspfleger ergänzt.",
       "Direkte Beratung zu notwendigen Ausgaben von gezielter Vermögensverminderung getrennt und Frist des schriftlichen Vorverfahrens eingegrenzt.",
-      "Schnellstart am 17. Dezember 2026 anhand der PKHB 2026 und der Verordnung zu § 90 Abs. 2 Nr. 9 SGB XII geprüft. Ortsbezogene Tabellen, Quellenstatus und gezieltes Prüfangebot vor Einreichung mit der Kompaktprüfung abgestimmt."
+      "Schnellstart am 17. Dezember 2026 anhand der PKHB 2026 und der Verordnung zu § 90 Abs. 2 Nr. 9 SGB XII geprüft. Ortsbezogene Tabellen, Quellenstatus und gezieltes Prüfangebot vor Einreichung mit der Kompaktprüfung abgestimmt.",
+      "Freibeträge am 23. Dezember 2026 auf die PKHB 2027 umgestellt. Abweichende Beträge für den Landkreis Fürstenfeldbruck bei Bewilligung im Jahr 2026 ergänzt."
     ],
-    "sha256": "8ce8729f9a27e301577c35b30697b6fea7370c618991d0ce36c389fe151d3842"
+    "sha256": "a57b6ec7387b3f9c246cb4c4d215cc4375e503562221d3594dad6560226077dd"
   },
   "artifact_hashes": {
     "beratungshilfe-prozesskostenhilfe/testakten/erinnerung-oldenburg/gesamt-pdf/testakte-kostenhilfe-erinnerung-oldenburg_gesamt.pdf": "9ab95abab3d21d4e1d61cffd105398bf3cb9b44522754b09f3675dd7ff12af2d",

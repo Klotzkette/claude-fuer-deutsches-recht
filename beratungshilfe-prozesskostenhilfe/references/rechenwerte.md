@@ -1,21 +1,23 @@
 # Rechenwerte mit Stand und Fundstelle
 
-Die Freibeträge wurden am 13. Dezember 2026 anhand der amtlichen Bekanntmachung und § 115 Abs. 1 ZPO abgeglichen. Die übrigen Werte tragen ihre jeweiligen Fundstellen. Die Werte ändern sich, meist zum 1. Januar. Prüfe vor jeder Berechnung die aktuelle Fassung und schreibe den Stand unter das Ergebnis. Maßgeblich sind die Beträge im Zeitpunkt der Bewilligung (§ 115 Abs. 1 Satz 4 ZPO).
+Die Freibeträge wurden am 23. Dezember 2026 anhand der amtlichen Bekanntmachung und § 115 Abs. 1 ZPO abgeglichen. Die übrigen Werte tragen ihre jeweiligen Fundstellen. Die Werte ändern sich, meist zum 1. Januar. Prüfe vor jeder Berechnung die aktuelle Fassung und schreibe den Stand unter das Ergebnis. Maßgeblich sind die Beträge im Zeitpunkt der Bewilligung (§ 115 Abs. 1 Satz 4 ZPO).
 
 <a id="freibetraege"></a>
 
 ## 1. Freibeträge nach § 115 Abs. 1 ZPO
 
-Quelle: Prozesskostenhilfebekanntmachung 2026 vom 19.12.2025, BGBl. 2025 I Nr. 360. [Text](https://www.gesetze-im-internet.de/pkhb_2026/) Die Beträge gelten ab 1. Januar 2026 und sind gegenüber 2025 unverändert. Eine Bekanntmachung für 2027 war am 11.12.2026 nicht auffindbar; sie erscheint üblicherweise in der zweiten Dezemberhälfte. Suche vor jeder Berechnung ab Januar 2027 nach „Prozesskostenhilfebekanntmachung 2027".
+Quelle: Prozesskostenhilfebekanntmachung 2027 vom 18.12.2026, BGBl. 2026 I Nr. 420. [Text](https://www.recht.bund.de/bgbl/1/2026/420/VO.html) Die Beträge gelten ab 1. Januar 2027. Für den Bund, die Landeshauptstadt München und den Landkreis München sind sie gegenüber 2026 unverändert (Nr. 1). Für den Landkreis Fürstenfeldbruck gelten jetzt die Beträge des Bundes (Nr. 2).
 
 | Freibetrag | Bund | LK Fürstenfeldbruck | Stadt München | LK München |
 | --- | ---: | ---: | ---: | ---: |
-| Erwerbstätige (Satz 3 Nr. 1 Buchst. b) | 282 Euro | 295 Euro | 296 Euro | 290 Euro |
-| Partei, Ehegatte oder Lebenspartner (Nr. 2 Buchst. a) | 619 Euro | 649 Euro | 650 Euro | 637 Euro |
-| unterhaltsberechtigte Erwachsene (Nr. 2 Buchst. b) | 496 Euro | 520 Euro | 519 Euro | 510 Euro |
-| Jugendliche vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres | 518 Euro | 540 Euro | 541 Euro | 534 Euro |
-| Kinder vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres | 429 Euro | 443 Euro | 446 Euro | 441 Euro |
-| Kinder bis zur Vollendung des sechsten Lebensjahres | 393 Euro | 408 Euro | 407 Euro | 404 Euro |
+| Erwerbstätige (Satz 3 Nr. 1 Buchst. b) | 282 Euro | 282 Euro | 296 Euro | 290 Euro |
+| Partei, Ehegatte oder Lebenspartner (Nr. 2 Buchst. a) | 619 Euro | 619 Euro | 650 Euro | 637 Euro |
+| unterhaltsberechtigte Erwachsene (Nr. 2 Buchst. b) | 496 Euro | 496 Euro | 519 Euro | 510 Euro |
+| Jugendliche vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres | 518 Euro | 518 Euro | 541 Euro | 534 Euro |
+| Kinder vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres | 429 Euro | 429 Euro | 446 Euro | 441 Euro |
+| Kinder bis zur Vollendung des sechsten Lebensjahres | 393 Euro | 393 Euro | 407 Euro | 404 Euro |
+
+**Bewilligung bis 31. Dezember 2026:** Es gilt die Prozesskostenhilfebekanntmachung 2026 (BGBl. 2025 I Nr. 360). [Text](https://www.gesetze-im-internet.de/pkhb_2026/) Abweichend von der Tabelle gelten dann für den Landkreis Fürstenfeldbruck in der Reihenfolge der Zeilen 295, 649, 520, 540, 443 und 408 Euro. Die übrigen Spalten sind gleich.
 
 Maßgeblich sind der Bewilligungszeitpunkt und bei erhöhten örtlichen Regelsätzen der Wohnsitz der Partei (§ 115 Abs. 1 Satz 4 und 5 ZPO).
 

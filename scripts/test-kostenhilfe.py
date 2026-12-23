@@ -236,16 +236,19 @@ class KostenhilfeTests(unittest.TestCase):
                 self.assertIn("LK Fürstenfeldbruck | Stadt München | LK München", rows[0])
                 values = [[int(cell.split()[0]) for cell in row.split("|")[2:-1]]
                           for row in rows[2:]]
-                # PKHB 2026, BGBl. 2025 I Nr. 360, sechs Gruppen, vier Wohnorte.
+                # PKHB 2027, BGBl. 2026 I Nr. 420, sechs Gruppen, vier Wohnorte.
                 self.assertEqual(values, [
-                    [282, 295, 296, 290], [619, 649, 650, 637], [496, 520, 519, 510],
-                    [518, 540, 541, 534], [429, 443, 446, 441], [393, 408, 407, 404],
+                    [282, 282, 296, 290], [619, 619, 650, 637], [496, 496, 519, 510],
+                    [518, 518, 541, 534], [429, 429, 446, 441], [393, 393, 407, 404],
                 ])
+                # Bewilligung 2026: nur der Landkreis Fürstenfeldbruck weicht ab.
+                self.assertIn("BGBl. 2025 I Nr. 360", text)
+                self.assertIn("295, 649, 520, 540, 443 und 408 Euro", text)
                 # Erwerbstätig, alleinerziehend, ein Kind (6), ohne eigenes Einkommen.
                 # 1.520 Euro nach allen sonstigen Abzügen, ohne Geldrente.
                 rates = [REGELN["monatsrate"](Decimal(1520 - work - party - child))
                          for work, party, child in zip(values[0], values[1], values[4])]
-                self.assertEqual(rates, [95, 66, 64, 76])
+                self.assertEqual(rates, [95, 95, 64, 76])
                 self.assertIn("10 000 Euro", text)
                 self.assertIn("500 Euro", text)
 
@@ -259,7 +262,7 @@ class KostenhilfeTests(unittest.TestCase):
             for kind in ("schnellstart", "kompakt"):
                 md = copy / f"{plugin.name}-{kind}.md"
                 original = md.read_text()
-                for value in ("282 Euro", "446 Euro", "10 000 Euro", "500 Euro", "BGBl. 2025 I Nr. 360"):
+                for value in ("282 Euro", "446 Euro", "10 000 Euro", "500 Euro", "BGBl. 2026 I Nr. 420"):
                     with self.subTest(kind=kind, value=value):
                         self.assertIn(value, original)
                         for file in (md, md.with_suffix(".txt")):
