@@ -115,7 +115,9 @@ Starte mit einem Arbeitsprodukt, nicht mit einer Inventarliste: Kurzvermerk, Fri
 | 1.1.2027 | EUR 14,60 | Fuenfte Mindestlohnanpassungsverordnung vom 05.11.2025 (BGBl. 2025 I Nr. 268) |
 | Kuenftig | Empfehlung der Mindestlohn-Kommission, Umsetzung durch Verordnung BMAS | Paragraf 11 MiLoG |
 
-Quelle: bundesregierung.de / bmas.de (Pressemitteilung "Mindestlohn steigt zum 1. Januar 2026 auf 13,90 Euro"). Die Minijob-Verdienstgrenze passt sich an: 2026 = 603 EUR (Deutsche Rentenversicherung Baden-Wuerttemberg, Pressemitteilung 22.12.2025).
+Ordne jeder Arbeitsstunde den Satz am Tag der Leistung zu. Prüfe Fälligkeit, tatsächliche Zahlung und deren Zuordnung gesondert. Maßgeblich sind [Paragraf 1 MiLoG](https://www.gesetze-im-internet.de/milog/__1.html), [Paragraf 2 MiLoG](https://www.gesetze-im-internet.de/milog/__2.html), [Paragraf 1 MiLoV4](https://www.gesetze-im-internet.de/milov4/__1.html) und [Paragraf 1 MiLoV5](https://www.gesetze-im-internet.de/milov5/__1.html) (BGBl. 2025 I Nr. 268, berichtigt durch Nr. 312).
+
+**Minijob gesondert prüfen.** Für eine geringfügig entlohnte Beschäftigung vergleiche das regelmäßige monatliche Arbeitsentgelt mit der jeweiligen Grenze nach [Paragraf 8 Absatz 1 Nummer 1 und Absätze 1a bis 2 SGB IV](https://www.gesetze-im-internet.de/sgb_4/__8.html). Multipliziere den gesetzlichen Mindestlohn mit 130, teile durch 3 und runde erst das Ergebnis auf volle Euro auf. Ab 01.10.2022 gelten 520 EUR, ab 01.01.2024 538 EUR, ab 01.01.2025 556 EUR, ab 01.01.2026 603 EUR und ab 01.01.2027 633 EUR. Bei 620 EUR monatlich liegt das regelmäßige Entgelt 2026 über und 2027 unter der Grenze. Prüfe Mehrfachbeschäftigung und unvorhersehbare Überschreitungen gesondert. Auch unter der Grenze muss der Stundenlohn stimmen.
 
 ### Branchen-Mindestlöhne (Auswahl)
 
@@ -124,14 +126,19 @@ Quelle: bundesregierung.de / bmas.de (Pressemitteilung "Mindestlohn steigt zum 1
 - **Gebäudereinigung** TV-Mindestlohn
 - **Leiharbeit** TV-Mindestlohn
 
-### Berechnung
+### Berechnung nach Leistungsmonat
 
-```
-Mindestlohn-Anspruch = Stunden x Stundensatz
+Ermittle die tatsächlich vergütungspflichtigen Stunden anhand der Tagesbelege. Stelle je Monat den Mindestlohnanspruch (Stunden × Satz), das für diese Arbeit nachweisbar anrechenbare Brutto und den noch offenen Betrag gegenüber. Weise jede strittige Anrechnung als Variante aus. Ein pauschaler Wochenfaktor ersetzt keine Stundenermittlung.
 
-Beispiel:
-40 Wochenstunden x 4.33 Wochen x EUR 12,82 = EUR 2.222 Monatsmindestlohn
-```
+Beispiel ohne Sonderregelung. Die Abrechnungen belegen für beide Monate je zehn Stunden. Die Zahlungen erfolgen im Januar 2027. Je 130 EUR brutto sind dem jeweiligen Monat eindeutig zugeordnet und voll anrechenbar.
+
+| Leistung | Stunden × EUR brutto | Anspruch | Anrechenbar | Offen |
+|---|---:|---:|---:|---:|
+| Dezember 2026 | 10 × 13,90 | 139,00 EUR | 130,00 EUR | 9,00 EUR |
+| Januar 2027 | 10 × 14,60 | 146,00 EUR | 130,00 EUR | 16,00 EUR |
+| Summe | | 285,00 EUR | 260,00 EUR | 25,00 EUR |
+
+Der Zahlungstermin im Januar ändert den Satz für Dezember nicht. Ohne Zahlungsnachweise lassen sich aus den Stunden allein nur 285 EUR Bruttoanspruch ermitteln. Die Höhe der verbleibenden Forderung wäre offen.
 
 ## Schritt 4 — Arbeitszeit-Begriff
 
@@ -155,8 +162,8 @@ Beispiel:
 ### Vorprüfung
 
 - **Tatsächliche Arbeitsstunden** rekonstruieren (eigene Aufzeichnungen E-Mail-Logs Login-Logs)
-- **Bezahlte Stunden** aus Lohn-Abrechnungen
-- **Differenz** = Mindestlohn-Vorwurf
+- **Bruttobeträge** aus Abrechnung und Zahlungsnachweis mit dem jeweiligen Leistungsmonat abgleichen.
+- **Restforderung** je Monat nach geprüfter Anrechnung beziffern. Die Differenz zwischen dokumentierten und abgerechneten Stunden allein genügt dafür nicht.
 
 ### Klage-Vorbereitung
 
@@ -325,9 +332,9 @@ An das Arbeitsgericht [ORT]
 
 Klage
 
-der/des [NAME], [ADRESSE]
-- Klaeger/in -
-Prozessbevollmaechtigte: [KANZLEI]
+[NAME], [ADRESSE]
+- klagende Partei -
+Prozessbevollmächtigte: [KANZLEI]
 
 gegen
 
@@ -336,31 +343,36 @@ gegen
 
 wegen Mindestlohnzahlung
 
-Antraege:
+Antrag
 
-1. Die Beklagte wird verurteilt, an die Klaeger/in
- EUR [Differenz Mindestlohn / tatsaechlich gezahlt]
- nebst Zinsen in Hoehe von 5 Prozentpunkten ueber
- dem Basiszinssatz seit [Datum] zu zahlen.
+Die Beklagte wird verurteilt, an die klagende Partei
+ [Summe der offenen Monatsbeträge] EUR brutto
+ nebst Zinsen in Höhe von fünf Prozentpunkten über
+ dem Basiszinssatz aus [Teilbetrag] seit [Verzugsbeginn]
+ [weitere Teilbeträge mit jeweiligem Zinsbeginn] zu zahlen.
 
-Begruendung:
+Begründung
 
-Die Klaeger/in war bei der Beklagten im Zeitraum
-[von] bis [bis] beschaeftigt. Die Beklagte hat für
-diesen Zeitraum das Mindestlohnversprechen verletzt.
+Die klagende Partei war bei der Beklagten im Zeitraum
+[von] bis [bis] beschäftigt. Die Beklagte zahlte für die
+folgenden Monate weniger als den gesetzlichen Mindestlohn.
 
-Die Beklagte fuehrte kein objektives verlaessliches
-zugaengliches Arbeitszeit-Erfassungs-System
-Die Klaeger/in hat ihre Stunden dokumentiert
-(Anlage K1).
+Die Arbeitszeiten ergeben sich aus der tagesgenauen Aufstellung
+(Anlage K1). Abrechnung und Zahlungsbelege sind in Anlage K2
+den jeweiligen Leistungsmonaten zugeordnet.
 
-[Stunden-Aufstellung mit tagesgenauer Zeit]
+Im [Monat/Jahr] leistete die klagende Partei [Stunden] Stunden.
+Bei [Satz am Leistungstag] EUR brutto je Zeitstunde betrug der
+gesetzliche Mindestlohnanspruch [Betrag] EUR brutto.
+Hierauf sind [Betrag] EUR brutto aus der Zahlung vom [Datum]
+anzurechnen, weil [Zahlungszweck und Zuordnung].
+Damit verbleiben für diesen Monat [Rest] EUR brutto.
 
-Aus den nicht-bezahlten Stunden ergibt sich eine
-Forderung von EUR [Betrag] (berechnet nach dem
-jeweils geltenden gesetzlichen Mindestlohn:
-EUR 12,41 ab 1.1.2024, EUR 12,82 ab 1.1.2025,
-EUR 13,90 ab 1.1.2026).
+[Für jeden Leistungsmonat gesondert ausführen. Für Dezember
+2026 gelten 13,90 EUR und für Januar 2027 14,60 EUR je Stunde.
+Beispielwerte nur bei entsprechendem Akteninhalt verwenden.
+Fälligkeit und Verzugsbeginn je Teilbetrag gesondert begründen.]
+
 ```
 
 ## Output-Template: Mandantenschreiben Arbeitgeber-Compliance

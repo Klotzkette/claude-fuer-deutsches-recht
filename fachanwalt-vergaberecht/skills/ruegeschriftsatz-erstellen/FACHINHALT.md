@@ -14,7 +14,7 @@ description: "Für Rügeschriftsatz nach Paragraf 160 Abs: erstellt Entwurf mit 
 - Zuständige Stelle bestimmen und Adressaten richtig wählen: Mandant, Gegner, zuständige Behörde oder Gericht, Sachverständige, ggf. EU-/internationale Stelle (siehe Skill-Detail).
 - Dokumente und Beweismittel sammeln und auf Lücken prüfen: Verwaltungsakte, Vertragsurkunden, Schriftsätze, Bescheide, Protokolle, Sachverständigengutachten und externe Beweismittel des Fachgebiets — fehlende Belege durch Akteneinsicht oder Rückfrage beim Mandanten beschaffen, Live-Check für tagesaktuelle Normänderungen und Verwaltungspraxis.
 
-**Fokus:** Ruegeschriftsatz nach § 160 Abs. 3 GWB als Pflichtvoraussetzung jeder Vergabenachprüfung. Adressat öffentlicher Auftraggeber. Konkret bezeichneter Vergabeverstoß mit Norm und Sachverhalt. Antrag auf Abhilfe und hilfsweise Aufhebung. Unverzuegliche Einreichung bei Erkennbarkeit. Bei Nichtabhilfe Antragsfrist 15 Kalendertage zur Vergabekammer. Aufbau Sachverhalt, rechtlicher Verstoß, Beweismittel, Antrag. Form Schriftform oder qualifiziert elektronische Signatur. Schwellenwertprüfung nach § 106 GWB obligatorisch. Checkliste Rechtzeitigkeit, Bestimmtheitsgebot, Praeklusionsrisiko und Nachprüfungsstrategie enthalten.
+**Fokus.** Sichere Bekanntmachung, Unterlagen, Kenntnisdatum, Zugang der Rüge und frühesten Zuschlag. Formuliere für den Auftraggeber den konkreten Verstoß, Belege und verlangte Abhilfe. Bei einer [Losrüge](../losbildung-mittelstandsfoerderung/FACHINHALT.md) benenne das selbständig ausführbare Los und die versperrte Angebotschance. Prüfe § 160 Abs. 3 GWB je Verstoß. Satz 1 gilt nach Satz 2 nicht für den Feststellungsantrag nach § 135 Abs. 1 Nr. 2 GWB.
 
 ### Rügeschriftsatz nach § 160 Abs. 3 GWB
 
@@ -27,9 +27,9 @@ Ein Bieter nimmt an einem europaweiten Vergabeverfahren teil und stellt entweder
 1. Welches Vergabeverfahren (Offenes Verfahren, Verhandlungsverfahren, wettbewerblicher Dialog, Innovationspartnerschaft) und welche Vergabeverordnung (VgV, VOB/A-EU, SektVO, KonzVgV) liegt vor?
 2. Wann und auf welchem Wege (Bekanntmachung, Vergabeunterlagen, Bieterkommunikation, Zuschlagsankündigung) wurde der Verstoß erkennbar – konkretes Datum angeben?
 3. Wurde bereits gerügt oder steht die Rüge noch aus? Falls gerügt: Wie hat der Auftraggeber geantwortet?
-4. Ist der Auftragswert ober- oder unterhalb der einschlägigen EU-Schwellenwerte (§ 106 GWB: Liefer-/Dienstleistung 221.000 Euro, Bauleistung 5.538.000 Euro, Sektorenauftraggeber 443.000 Euro)?
+4. Erreicht der geschätzte Nettogesamtwert der Lose die für Auftraggeber, Auftragsart und Zeitpunkt einschlägige Schwelle nach § 106 GWB?
 5. Welcher Vergabeverstoß wird konkret gerügt – unklare Leistungsbeschreibung, diskriminierende Eignungsanforderung, fehlerhafte Wertung, unzulässige Verhandlung, Dokumentationsmangel, Zuschlagsankündigung ohne Wartefrist?
-6. Wurde bereits ein Informationsschreiben nach § 134 GWB (Zuschlagsankündigung) mit 15-Tage-Wartefrist erteilt? Wenn ja: Datum und Inhalt?
+6. Wurde eine Information nach § 134 GWB versandt? Absendetag, Übermittlungsweg, Inhalt und frühesten Vertragsschluss sichern.
 7. Besteht Eilbedürftigkeit (Zuschlagsdrohung, kurze Angebotsfrist, laufende Verhandlungsrunde), die ein gleichzeitiges Vorgehen per Nachprüfungsantrag erfordert?
 8. Liegen Beweismittel vor (Vergabeunterlagen, Korrespondenz, Angebots-Vergleichszahlen, Marktpreiserhebungen, Sachverständigengutachten)?
 
@@ -41,25 +41,25 @@ Ein Bieter nimmt an einem europaweiten Vergabeverfahren teil und stellt entweder
 | Norm | Inhalt |
 |------|--------|
 | § 97 GWB | Grundsätze: Wettbewerb, Transparenz, Gleichbehandlung, Verhältnismäßigkeit |
-| § 106 GWB | Schwellenwerte (EU-Vergabe ab 221.000 Euro Liefer-/Dienstleistung) |
+| § 106 GWB | Einschlägige Schwelle bei Verfahrensbeginn und geschätzter Nettowert |
 | § 120 GWB | Verfahrensarten (Offenes Verfahren, Verhandlungsverfahren, wettbewerblicher Dialog) |
 | § 121 GWB | Leistungsbeschreibung: eindeutig, erschöpfend, neutral |
 | § 122 GWB | Eignungskriterien: Befähigung, Zuverlässigkeit, wirtschaftliche Leistungsfähigkeit |
 | § 127 GWB | Zuschlagskriterien: wirtschaftlichstes Angebot |
-| § 134 GWB | Informationspflicht vor Zuschlag (Vorabinformation, 15-Tage-Frist) |
+| § 134 GWB | Information und Wartefrist nach Übermittlungsweg, Einzelheiten in der Fristentabelle |
 | § 135 GWB | Unwirksamkeit des Vertrags bei schwerwiegenden Vergabeverstößen |
 | § 155 GWB | Grundsatz der Vergabenachprüfung |
-| § 160 Abs. 1 GWB | Antragsbefugnis: Bieter mit Interesse am Auftrag und Vergaberechtsverstoß |
-| § 160 Abs. 2 GWB | Antrag unzulässig ohne vorherige Rüge beim Auftraggeber |
-| § 160 Abs. 3 GWB | Rügepräklusion: Nr. 1 (unverzüglich), Nr. 2 (vor Angebotsabgabe bei Bekanntmachung), Nr. 3 (vor Angebotsabgabe bei Vergabeunterlagen), Nr. 4 (15 Tage nach Nichtabhilfe) |
-| § 163 GWB | Vergabekammer: Amtsermittlung, Akteneinsicht, Beiladung |
-| § 169 GWB | Aufschiebende Wirkung: Zuschlagsverbot ab Eingang Nachprüfungsantrag |
+| § 160 Abs. 1 GWB | Einleitung nur auf Antrag |
+| § 160 Abs. 2 GWB | Antragsbefugnis des Unternehmens einschließlich Schadensdarlegung |
+| § 160 Abs. 3 GWB | Ausschlussgründe und Ausnahmen prüfen, insbesondere die getrennten Fristen unten |
+| §§ 162, 163, 165 GWB | Beiladung, begrenzte Amtsermittlung und Akteneinsicht unterscheiden |
+| § 169 Abs. 1 GWB | Zuschlagsverbot bei Information des Auftraggebers durch die Vergabekammer |
 | § 179 GWB | Schadensersatz bei schuldhaftem Vergaberechtsverstoß |
 | § 31 VgV | Leistungsbeschreibung: funktional oder konstruktiv |
 | § 46 VgV | Eignungsnachweise: Eigenerklärung, ESPD |
 | § 58 VgV | Wertungsmatrix: Kriterien und Gewichtung vorab bekanntzugeben |
 | § 60 VgV | Ungewöhnlich niedriges Angebot: Aufklärungspflicht vor Ausschluss |
-| § 134 VgV | Vergabevermerk: vollständige Dokumentationspflicht |
+| § 8 Abs. 1 und 2 VgV | Laufende Dokumentation und Vergabevermerk, insbesondere Gründe für eine Losbündelung nach Abs. 2 Satz 2 Nr. 11 |
 
 ---
 
@@ -78,18 +78,18 @@ Ein Bieter nimmt an einem europaweiten Vergabeverfahren teil und stellt entweder
 
 | Schritt | Inhalt | Grundlage |
 |---------|--------|-----------|
-| 1 | **Schwellenwertprüfung**: Liegt der Auftragswert oberhalb des einschlägigen EU-Schwellenwerts? Ohne Überschreitung kein GWB-Nachprüfungsverfahren | § 106 GWB |
-| 2 | **Antragsbefugnis prüfen**: Bieter mit Interesse am Auftrag und durch Vergabeverstoß in seinen Rechten verletzt (drohender Schaden)? | § 160 Abs. 1 GWB |
+| 1 | **Schwellenwertprüfung**. Erreicht oder überschreitet der geschätzte Nettowert die anwendbare Schwelle? | § 106 GWB |
+| 2 | **Antragsbefugnis prüfen**. Welches Interesse, welche Rechtsverletzung und welcher zumindest drohende Schaden folgen aus dem Vortrag des Unternehmens? | § 160 Abs. 2 GWB |
 | 3 | **Vergabeverstoß identifizieren**: Welche Norm ist verletzt (Leistungsbeschreibung, Eignung, Wertung, Dokumentation, Informationspflicht)? Präzise Bezeichnung erforderlich | §§ 97, 121, 122, 127, 134 GWB |
-| 4 | **Zeitpunkt der Erkennbarkeit bestimmen**: Ab wann war der Verstoß für einen fachkundigen Bieter erkennbar (Veröffentlichung, Bieterkommunikation, Submission)? | § 160 Abs. 3 Nr. 1–3 GWB |
-| 5 | **Rügefrist berechnen**: Nr. 1 (unverzüglich = 1–2 Werktage), Nr. 2–3 (vor Angebotsabgabe), Nr. 4 (15 Tage nach Nichtabhilfe). Fristversäumnis = Präklusion | § 160 Abs. 3 GWB |
-| 6 | **Form wählen**: Schriftlich (Brief, Fax, qualifiziert elektronische Signatur) mit Empfangsnachweis; E-Mail ohne QES nur wenn Auftraggeber Empfang bestätigt | § 160 Abs. 3 GWB |
-| 7 | **Adressat bestimmen**: Vergabestelle exakt nach Bekanntmachungsangaben; bei Zuständigkeitsteilung übergeordnete Behörde nachrichtlich | § 160 Abs. 2 GWB |
+| 4 | **Erkennen und Erkennbarkeit unterscheiden**. Wann erkannte das Unternehmen den Verstoß? Was war aus Bekanntmachung oder Vergabeunterlagen erkennbar? | § 160 Abs. 3 Satz 1 Nr. 1–3 GWB |
+| 5 | **Fristen berechnen**. Je Verstoß alle einschlägigen Termine der Fristentabelle prüfen und den frühesten sichern. Zuschlagsrisiko gesondert klären. | §§ 134, 160 Abs. 3 GWB |
+| 6 | **Zugang sichern**. Vorgesehenen Kommunikationsweg nutzen, Inhalt und Eingangszeit nachweisen. § 160 Abs. 3 verlangt selbst keine qualifizierte elektronische Signatur. | § 160 Abs. 3 GWB |
+| 7 | **Adressat bestimmen**. Rüge gegenüber dem Auftraggeber an die angegebene Vergabestelle richten. | § 160 Abs. 3 GWB |
 | 8 | **Sachverhalt darlegen**: Knapp, präzise; Verfahrensbezeichnung, Az, eigene Beteiligung, Stand des Verfahrens, Entdeckungszeitpunkt | Bestimmtheitsgebot |
 | 10 | **Antrag formulieren**: Primär Abhilfe (konkrete Maßnahme), hilfsweise Aufhebung; bei Zuschlagsankündigung ggf. Wiederholung der Wertung | § 160 GWB |
-| 11 | **Nachprüfungsdrohung aufnehmen**: Ankündigung des Nachprüfungsantrags bei Nichtabhilfe binnen 15 Kalendertagen | § 160 Abs. 3 Nr. 4 GWB |
+| 11 | **Nichtabhilfe**. Frist ab Eingang der Mitteilung des Auftraggebers sichern. Der Zuschlag kann früher drohen. | § 160 Abs. 3 Satz 1 Nr. 4 GWB |
 | 13 | **Nachprüfungsantrag vorbereiten**: Parallelarbeit bei Eilbedürftigkeit; Antrag an Vergabekammer Bund oder zuständige Länderkammer | §§ 161–163 GWB |
-| 14 | **Beiladungsrisiko bewerten**: Konkurrent als Beigeladener im Nachprüfungsverfahren erhält Akteneinsicht in Rügeunterlagen | § 163 Abs. 2 GWB |
+| 14 | **Beiladung**. Akteneinsicht anderer Beteiligter bedenken und Geschäftsgeheimnisse markieren. | §§ 162, 165 GWB |
 | 15 | **Schadensersatz im Blick**: Bei erfolglosem Nachprüfungsverfahren ggf. Schadensersatzanspruch gegen Auftraggeber prüfen | § 179 GWB |
 
 ---
@@ -101,8 +101,8 @@ Bevor das Template eins-zu-eins gefuellt wird, ist zu prüfen welche Variante zu
 | Konstellation | Empfohlener Weg |
 |---|---|
 | Standard — Bieter ruegt Vergaberechtsverstoß fristgerecht | Ruegeschriftsatz nach § 160 Abs. 3 GWB; Template unten |
-| Variante A — Mandant will Auftrag behalten nicht streiten | Informelles Klärungsgespraech mit Vergabestelle vor formeller Ruege |
-| Variante B — Zuschlag bereits erteilt keine 15-Tage-Frist | Nachpruefungsantrag auf Feststellung Unwirksamkeit § 135 GWB direkt |
+| Variante A — Mandant wünscht Klärung | Fristgerechte Rüge auch bei parallel geführtem Gespräch sichern |
+| Variante B — Zuschlag bereits erteilt | Informationsweg und Wartefrist nach § 134 GWB prüfen, Voraussetzungen und Fristen des § 135 GWB klären |
 | Variante C — Unterschwellenvergabe kein GWB-Nachpruefungsverfahren | Unterlassungsklage vor Zivilgericht § 1 UWG analog prüfen |
 
 Wenn die Mandantenkonstellation **nicht** ins Standardschema passt, ist das Template anzupassen oder durch ein anderes Skill abzuloesen — nicht das Mandat in das Schema zu pressen.
@@ -306,10 +306,10 @@ Eine aussergerichtliche Einigung kommt nur in Betracht wenn die Gegenseite inner
 
 | Wer trägt die Last | Gegenstand | Hinweis |
 |---|---|---|
-| Bieter (Rügeführer) | Schlüssige Darlegung des Vergabeverstoßes in der Rüge | Rüge muss konkreten Sachverhalt und Norm bezeichnen, kein Vollbeweis erforderlich |
-| Auftraggeber | Ordnungsgemäßheit des Vergabeverfahrens im Nachprüfungsverfahren | Vergabekammer kann Akteneinsicht in Vergabevermerk anordnen |
-| Bieter | Antragsbefugnis: Interesse am Auftrag, Kausalität zwischen Verstoß und drohendem Schaden | § 160 Abs. 1 GWB; OLG Düsseldorf Verg 14/21 |
-| Auftraggeber | Dokumentation der Aufklärung bei niedrigem Angebot | § 60 Abs. 3 VgV; § 134 VgV |
+| Bieter (Rügeführer) | Schlüssige Darlegung des Vergabeverstoßes in der Rüge | Die beanstandete Maßnahme und den konkreten Vergabefehler verständlich beschreiben. Einschlägige Norm nach Prüfung ergänzen. |
+| Auftraggeber bei Losrüge | Konkrete Rechtfertigung der Bündelung | Vergabevermerk und Alternativenvergleich anfordern. Grenzen der Amtsermittlung nach § 163 Abs. 1 GWB beachten. |
+| Antragsteller | Interesse, geltend gemachte Rechtsverletzung und daraus zumindest drohender Schaden | § 160 Abs. 2 GWB. Zur behaupteten Chancenlosigkeit trotz belegten Grundinteresses und grundsätzlicher Leistungsfähigkeit siehe [Losprüfung](../losbildung-mittelstandsfoerderung/FACHINHALT.md). |
+| Auftraggeber | Dokumentation der Aufklärung bei niedrigem Angebot | § 60 Abs. 1–3 und § 8 Abs. 1 VgV, bei Ablehnung auch § 8 Abs. 2 Satz 2 Nr. 4 VgV |
 | Bieter bei § 135 GWB | De-facto-Vergabe ohne Bekanntmachung | Beweislast beim Antragsteller |
 
 ---
@@ -318,14 +318,14 @@ Eine aussergerichtliche Einigung kommt nur in Betracht wenn die Gegenseite inner
 
 | Frist | Inhalt | Grundlage |
 |-------|--------|-----------|
-| Unverzüglich (1–2 Werktage) | Rüge bei erkennbaren Verstößen jenseits von Bekanntmachung und Vergabeunterlagen | § 160 Abs. 3 Nr. 1 GWB |
-| Vor Angebotsabgabe | Rüge bei erkennbaren Verstößen in der Bekanntmachung | § 160 Abs. 3 Nr. 2 GWB |
-| Vor Angebotsabgabe | Rüge bei erkennbaren Verstößen in den Vergabeunterlagen | § 160 Abs. 3 Nr. 3 GWB |
-| 15 Kalendertage | Einreichung Nachprüfungsantrag nach Nichtabhilfemitteilung | § 160 Abs. 3 Nr. 4 GWB |
-| 30 Kalendertage | Antragsfrist bei De-facto-Vergabe (§ 135 Abs. 2 GWB) ab Kenntnis | § 135 Abs. 2 GWB |
-| 6 Monate | Ausschlussfrist für § 135-Antrag nach Vertragsschluss | § 135 Abs. 2 GWB |
+| Zehn Kalendertage ab Erkennen | Vor Einreichen des Antrags erkannter Verstoß. Die Wartefrist nach § 134 Abs. 2 bleibt unberührt. | § 160 Abs. 3 Satz 1 Nr. 1 GWB |
+| Bis zum Ablauf der bekannt gemachten Bewerbungs- oder Angebotsfrist | Aus der Bekanntmachung erkennbarer Verstoß | § 160 Abs. 3 Satz 1 Nr. 2 GWB |
+| Bis zum Ablauf der Bewerbungs- oder Angebotsfrist | Erst aus den Vergabeunterlagen erkennbarer Verstoß | § 160 Abs. 3 Satz 1 Nr. 3 GWB |
+| 15 Kalendertage ab Eingang der Nichtabhilfemitteilung | Nachprüfungsantrag. Früheren Zuschlag gesondert verhindern. | § 160 Abs. 3 Satz 1 Nr. 4 GWB |
+| 30 Kalendertage | Feststellung der Unwirksamkeit nach qualifizierter Vertragsinformation oder entsprechender EU-Bekanntmachung. Inhalt und Fristauslöser einzeln prüfen. | § 135 Abs. 2 GWB |
+| Spätestens sechs Monate nach Vertragsschluss | Höchstfrist im Fall des Satzes 1 | § 135 Abs. 2 Satz 1 GWB |
 | 3 Jahre | Verjährung Schadensersatzanspruch nach § 179 GWB (Regelverjährung § 195 BGB) | § 179 GWB iVm § 195 BGB |
-| 15 Tage Zuschlagswartefrist | Auftraggeberpflicht: vor Zuschlag 15-Tage-Frist einhalten | § 134 GWB |
+| 15 Kalendertage, elektronisch oder per Fax zehn | Wartefrist ab Tag nach Absendung der Information. Ausnahmen prüfen. | § 134 Abs. 2 und 3 GWB |
 | Sofort | Zuschlagsverbot erst mit Information des Auftraggebers durch die Vergabekammer prüfen | § 169 GWB |
 
 ---
@@ -334,13 +334,13 @@ Eine aussergerichtliche Einigung kommt nur in Betracht wenn die Gegenseite inner
 
 | Gegenargument des Auftraggebers | Erwiderung |
 |---|---|
-| "Rüge erfolgte nicht unverzüglich" | Unverzüglichkeit ist objektiv zu beurteilen; 1–2 Werktage nach Erkennbarkeit sind regelmäßig ausreichend (OLG Düsseldorf Verg 23/17); bei komplexen Sachverhalten bis zu 5 Werktage anerkannt |
-| "Bieter hat Unterlagen akzeptiert durch Angebotsabgabe" | Präklusion durch Angebotsabgabe gilt nur bei erkennbaren Unterlagenfehlern vor Abgabefrist; für Wertungsfehler nach Abgabe kein Präklusionsrisiko |
-| "Rüge hat keine aufschiebende Wirkung" | Korrekt; aufschiebende Wirkung entsteht erst mit Eingang des Nachprüfungsantrags (§ 169 Abs. 1 GWB); Rüge dient als Zulässigkeitsvoraussetzung |
-| "Aufklärung nach § 60 VgV wurde intern durchgeführt" | Dokumentationspflicht aus § 134 VgV; ohne Nachweis im Vergabevermerk besteht Verstoß; Akteneinsicht via Vergabekammer möglich |
+| "Rüge erfolgte nicht unverzüglich" | Die Fristauslöser in § 160 Abs. 3 Satz 1 Nr. 1–3 GWB mit konkreten Daten und Zugang belegen. |
+| "Bieter hat Unterlagen akzeptiert durch Angebotsabgabe" | Bei Nr. 2 und 3 zählt der Fristablauf, nicht die vorzeitige Abgabe. Nr. 1 auch für später erkannte Wertungsfehler prüfen. |
+| "Rüge hat keine aufschiebende Wirkung" | Für § 169 Abs. 1 GWB kommt es auf die schriftliche oder elektronische Information des Auftraggebers über den Antrag durch den Vorsitzenden oder hauptamtlichen Beisitzer der Kammer an. Der bloße Eingang des Antrags genügt nicht. |
+| "Aufklärung nach § 60 VgV wurde intern durchgeführt" | Fordere den Nachweis der Aufklärung und Prüfung nach §§ 8 und 60 VgV an. Grenzen der Akteneinsicht nach § 165 GWB beachten. |
 | "Zuschlagskriterien waren vorab bekannt" | Kenntnis der Kriterien schließt Wertungsfehler bei der Anwendung nicht aus; fehlerhafte Punktevergabe ist eigenständiger Verstoß unabhängig von der Transparenz der Kriterien |
-| "Schwellenwert nicht erreicht" | Schwellenwertberechnung nach § 3 VgV; Aufspaltungsverbot (§ 97 Abs. 4 GWB); gesamter Auftragswert maßgeblich |
-| "Kein Schaden, da Angebot ohnehin zweigünstigst" | Keine materielle Schadensvoraussetzung bei Zulässigkeitsprüfung; drohender Schaden genügt (§ 160 Abs. 1 GWB) |
+| "Schwellenwert nicht erreicht" | Bei Anwendung der VgV Umgehungsverbot und objektive Gründe einer Unterteilung (§ 3 Abs. 2) sowie Gesamtwert und Ausnahmen (§ 3 Abs. 7–9) prüfen. Die Pflicht zur Losvergabe getrennt behandeln. |
+| "Kein Schaden, da Angebot ohnehin zweitgünstig" | Darlegen, weshalb bei vergaberechtskonformem Zuschnitt eine andere Zuschlagschance besteht. Drohender Schaden genügt (§ 160 Abs. 2 GWB). |
 
 ---
 
@@ -361,7 +361,7 @@ Eine aussergerichtliche Einigung kommt nur in Betracht wenn die Gegenseite inner
 | Situation | Empfehlung |
 |---|---|
 | Verstoß erkannt vor Angebotsabgabe | Sofort rügen und Fristverlängerung beantragen; parallele Angebotsabgabe mit Vorbehalt erwägen |
-| Informationsschreiben § 134 GWB eingegangen | 15-Tage-Wartefrist nutzen: Rüge sofort; bei Nichtabhilfe Nachprüfungsantrag vor Fristablauf stellen |
+| Information nach § 134 GWB eingegangen | Wartefrist nach Absendung und Übermittlungsweg berechnen. Rüge und rechtzeitige Kammerinformation vor Zuschlag sichern. |
 | Kurze Frist bis Zuschlagsdrohung | Rüge und Nachprüfungsantrag simultan vorbereiten; Zuschlagsverbot nach erfolgter Kammerinformation und übrige Fristen gesondert prüfen |
 | Mehrere Verstöße | Jeden Verstoß eigenständig rügen mit separater Norm; keine Sammelrüge |
 | Vertrauliche Verfahrensinformation (aus Bieteranfragen) | Öffentlich zugängliche Vergabeinformationen als Beweismittel nutzen; keine internen Informanden |
@@ -412,14 +412,14 @@ R U E G E nach § 160 Abs. 3 GWB
 2. Verstoss:
  Verletzung von [§ XY GWB / § ZY VgV]:
  [Konkrete Beschreibung]
-3. Frist: Die 10-Tage-Frist des § 160 Abs. 3 Nr. 1 GWB
- ist gewahrt (Kenntnisdatum [DATUM]).
+3. Frist: [einschlägige Nummern des § 160 Abs. 3 Satz 1 GWB,
+ Fristbeginn, Fristablauf und Belege je Verstoß].
 4. Antrag auf Abhilfe:
  [Massnahme: z.B. Neuberechnung Wertung /
  Einsicht in Wertungsunterlagen /
  Aufhebung diskriminierender Anforderung]
 5. Androhung:
- Bei Nichtabhilfe werden wir binnen 15 Tagen
+ Bei Nichtabhilfe werden wir innerhalb von 15 Kalendertagen ab Eingang Ihrer Mitteilung
  Nachpruefungsantrag bei der Vergabekammer stellen
  (§ 160 Abs. 3 Nr. 4 GWB).
 

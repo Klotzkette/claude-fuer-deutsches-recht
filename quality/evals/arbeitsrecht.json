@@ -175,6 +175,70 @@
         }
       ],
       "target_skill": "kuendigung-zugang-trennung-bearbeiten"
+    },
+    {
+      "id": "lohn-leistungsmonate",
+      "request": "In einem gewöhnlichen Arbeitsverhältnis werden im Dezember 2026 und Januar 2027 je zehn Stunden geleistet. Im Januar werden je 130 Euro brutto für den bezeichneten Monat vollständig anrechenbar gezahlt. Keine Sonderregel. Erstellen Sie in ergebnis.md eine Forderungsaufstellung mit Antragstext.",
+      "target_skill": "entgelt-urlaub-arbeitszeit-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Ordnet dem Leistungsmonat Dezember 13,90 Euro und Januar 14,60 Euro je Stunde zu.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Weist 139 und 146 Euro brutto, insgesamt 285 Euro Anspruch, gesondert aus.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Zieht jeweils 130 Euro ab und fordert 9 und 16 Euro, zusammen 25 Euro brutto. Der Zahlungstag vereinheitlicht die Sätze nicht.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lohn-grenzwechsel",
+      "request": "Eine Aushilfe soll bei gleichbleibend 620 Euro brutto regelmäßig 44 Stunden monatlich arbeiten. Vergleichen Sie 2026 und 2027 zunächst anhand des genannten Entgelts. Prüfen Sie in ergebnis.md getrennt die Minijobgrenze und den allgemeinen Stundenlohn ohne Sonderregeln oder weitere Jobs.",
+      "target_skill": "entgelt-urlaub-arbeitszeit-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Ordnet 620 Euro 2026 oberhalb von 603 Euro und 2027 unterhalb von 633 Euro ein.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Ermittelt als Mindestanspruch 611,60 Euro für 2026 und 642,40 Euro für 2027. Bei voller Anrechnung 2027 fehlen 22,40 Euro.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Trennt die Vergleichsrechnung von der abschließenden sozialversicherungsrechtlichen Entgeltprognose. Veranlasst erneute Prüfung mit dem geschuldeten Entgelt.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
     }
   ],
   "prompt_workflow_review": {

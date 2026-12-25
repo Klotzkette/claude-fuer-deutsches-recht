@@ -266,25 +266,23 @@ Die Schwellenwerte für geringfuegige Beschäftigung (Minijob) und Uebergangsber
 
 #### Workflow
 
-##### Phase 1 — MiLo-Historie und 2026
+##### Phase 1 — Mindestlohn und Monatsgrenze nach Stichtag
 
-| Stichtag | Mindestlohn EUR/Stunde | Minijob-Grenze EUR/Monat |
-|---|---|---|
-| 01.10.2022 | 12,00 | 520 |
-| 01.01.2024 | 12,41 | 538 |
-| 01.01.2025 | 12,82 | 556 |
-| 01.01.2026 | 13,90 (MiLoV5 v. 05.11.2025, BGBl. 2025 I Nr. 268; Berichtigung Nr. 312) | 603 (= 13,90 × 130 / 3 = 602,33, kfm. gerundet 603; Minijob-Zentrale) |
-| 01.01.2027 | 14,60 (MiLoV5, gleiche Verordnung) | 633 (= 14,60 × 130 / 3 = 632,67, kfm. gerundet 633; gegenpruefen bei Minijob-Zentrale) |
+| Stichtag | Mindestlohn EUR/Stunde | Mindestlohn × 130 / 3 | Minijob-Grenze EUR/Monat |
+|---|---:|---:|---:|
+| 01.10.2022 | 12,00 | 520,00 | 520 |
+| 01.01.2024 | 12,41 | 537,766… | 538 |
+| 01.01.2025 | 12,82 | 555,533… | 556 |
+| 01.01.2026 | 13,90 | 602,333… | 603 |
+| 01.01.2027 | 14,60 | 632,666… | 633 |
 
-(Werte jaehrlich prüfen — Bundesgesetzblatt, Mindestlohnkommission, Minijob-Zentrale, DATEV-Updates.)
+Quellen für die Stundensätze sind [§ 1 Abs. 2 MiLoG](https://www.gesetze-im-internet.de/milog/__1.html), [§ 1 MiLoV4](https://www.gesetze-im-internet.de/milov4/__1.html) und [§ 1 MiLoV5](https://www.gesetze-im-internet.de/milov5/__1.html), BGBl. 2025 I Nr. 268, berichtigt durch Nr. 312. Prüfe für weitere Stichtage die dann geltende Verordnung und die amtliche Bekanntmachung.
+
+Die [Geringfügigkeits-Richtlinien vom 05.01.2026, S. 3](https://www.vdek.com/vertragspartner/mitgliedschaftsrecht_beitragsrecht/geringfuegige_beschaeftigung/_jcr_content/par/download_589752654/file.res/RS%202026-025_A01.pdf#page=3) von GKV-Spitzenverband, DRV Bund, DRV Knappschaft-Bahn-See und Bundesagentur für Arbeit nennen die Grenzen für 2026 und 2027 unter Verweis auf die [Bekanntmachung des BMAS vom 07.11.2025, BAnz AT 20.11.2025 B1](https://www.bundesanzeiger.de/pub/publication/VaPRG6wPGXte9CM3jI4/content/VaPRG6wPGXte9CM3jI4/BAnz%20AT%2020.11.2025%20B1.pdf). Zu Zeitjahr und Bekanntgabe siehe dort S. 51–52 und S. 60–61.
 
 ##### Phase 2 — Berechnungsformel
 
-- § 8 Abs. 1a SGB IV: Minijob-Grenze = Mindestlohn x 130 / 3, kaufmaennisch gerundet auf volle EUR (Hintergrund: 10 Wochenstunden in Bezug auf 4,33 Wochen/Monat; die Formel des § 8 Abs. 1a SGB IV verwendet 130 als drittelte Quartalsbasis).
-- Bei MiLo 12,41 EUR: 12,41 x 130 / 3 = 537,77 — Rundung auf 538 EUR.
-- Bei MiLo 12,82 EUR (2025): 12,82 x 130 / 3 = 556,20 — Rundung auf 556 EUR (Minijob-Grenze 2025).
-- Bei MiLo 13,90 EUR (2026): 13,90 x 130 / 3 = 602,33 — Rundung auf 603 EUR (Minijob-Grenze 2026; bestaetigt durch Minijob-Zentrale; Jahresgrenze 7.236 EUR).
-- Bei MiLo 14,60 EUR (2027): 14,60 x 130 / 3 = 632,67 — Rundung voraussichtlich auf 633 EUR (Prüfung Minijob-Zentrale empfohlen).
+Nach [§ 8 Abs. 1a SGB IV](https://www.gesetze-im-internet.de/sgb_4/__8.html) multipliziere den gesetzlichen Mindestlohn mit 130, teile durch 3 und runde den ungekürzten Quotienten auf volle Euro **auf**. Bei einem bereits ganzzahligen Ergebnis bleibt es bei diesem Wert. Zwölf Beschäftigungsmonate zu je 603 EUR ergeben 2026 insgesamt 7.236 EUR.
 
 ##### Phase 3 — Uebergangsbereich
 
@@ -327,7 +325,7 @@ Stand: 05/2026.
 - MiLoG §§ 1, 4, 21.
 - Bundesgesetzblatt mit Mindestlohn-Verordnungen.
 - Mindestlohnkommission.
-- Mindestlohn 2025: 12,82 EUR/h; Minijob-Grenze 2025: 556 EUR/Monat. **Mindestlohn 2026: 13,90 EUR/h; Minijob-Grenze 2026: 603 EUR/Monat (Jahresgrenze 7.236 EUR). Mindestlohn 2027: 14,60 EUR/h; Minijob-Grenze 2027 voraussichtlich 633 EUR/Monat.** Quelle: Fuenfte Mindestlohnanpassungsverordnung (MiLoV5) vom 05.11.2025, BGBl. 2025 I Nr. 268 (Berichtigung Nr. 312); Minijob-Zentrale Pressemitteilung Dezember 2025.
+- Die Stundensätze und aufgerundeten Monatsgrenzen stehen in der Stichtagstabelle in Phase 1.
 
 <!-- UPDATE 29.05.2026 | MiLoV5: MiLo 13,90 (2026) / 14,60 (2027); Minijob-Grenze 603 (2026) / voraussichtlich 633 (2027) ergaenzt -->
 ## Minijob — 538-EUR-Grenze und Anpassungen
@@ -344,16 +342,16 @@ Auswahlsignal: Wenn es um Minijob — 538-EUR-Grenze und Anpassungen in Steuerre
 
 #### Kernsachverhalt
 
-Die geringfuegige Beschäftigung ("Minijob") ist seit 01.10.2022 dynamisch an den Mindestlohn gekoppelt: 10 Wochenstunden bei 12 EUR Mindestlohn = 480 EUR; bei 12,41 EUR (Stand 01.01.2024) ergab das 538 EUR. Bei MiLo-Anhebungen steigt die Grenze entsprechend. Pauschalabgaben des AG: 30 Prozent (15 RV + 13 KV + 2 LSt) bzw. 12 Prozent bei Privathaushalt. AN ist SV-frei (Ausnahme: RV-Pflicht mit Opt-out).
+Seit dem 01.10.2022 entspricht die Geringfügigkeitsgrenze dem auf volle Euro aufgerundeten Monatsentgelt für zehn Wochenstunden zum allgemeinen Mindestlohn. Bei 12,00 EUR waren das 520 EUR monatlich, bei 12,41 EUR ab dem 01.01.2024 waren es 538 EUR. Die versicherungsrechtlichen Folgen sind je Versicherungszweig zu prüfen.
 
 #### Kaltstart-Rueckfragen
 
 1. Welcher AN — neu eingestellt oder bestehend?
 2. Aktueller Bruttolohn pro Monat und im Jahresdurchschnitt?
-3. Ist die 538-EUR-Grenze (Stand 01.01.2024) eingehalten?
-4. Aktuell (Stand 2026): Mindestlohn 13,90 EUR/h, Minijob-Grenze 603 EUR/Monat (= 13,90 × 130 / 3 = 602,33, kfm. gerundet 603; MiLoV5 v. 05.11.2025, BGBl. 2025 I Nr. 268; Minijob-Zentrale). Ab 2027: MiLo 14,60 EUR/h, Grenze voraussichtlich 633 EUR/Monat (MiLoV5).
-5. Hat der AN bereits andere Minijobs (Mehrfachbeschaeftigung verboten über Grenze)?
-6. Hat der AN eine Hauptbeschaeftigung mit SV-Pflicht? (Dann zweiter Minijob noch möglich.)
+3. Welche Grenze gilt im jeweiligen Abrechnungszeitraum? Vergleiche die Stichtagstabelle, auch beim Jahreswechsel.
+4. War die höhere Zahlung vorhersehbar? Welche weiteren Überschreitungen gab es im Zeitjahr?
+5. Welche weiteren geringfügigen Beschäftigungen bestehen bei anderen Arbeitgebern?
+6. Besteht eine nicht geringfügige Hauptbeschäftigung?
 7. Hat der AN RV-Befreiung beantragt (Opt-out)?
 8. Welcher Pauschalsatz greift — 30 Prozent (gewerblich) oder 12 Prozent (Privathaushalt)?
 
@@ -382,12 +380,9 @@ Die geringfuegige Beschäftigung ("Minijob") ist seit 01.10.2022 dynamisch an de
 
 ##### Phase 1 — Grenzpruefung
 
-- Bruttolohn pro Monat <= 538 EUR (Stand 01.01.2024).
-- Stand 01.01.2025: 556 EUR/Monat (MiLo 12,82 EUR; § 8 Abs. 1a SGB IV).
-- Stand 01.01.2026: 603 EUR/Monat (MiLo 13,90 EUR; MiLoV5 vom 05.11.2025, BGBl. 2025 I Nr. 268; bestaetigt durch Minijob-Zentrale, Jahresgrenze 7.236 EUR).
-- Voraussichtlich 01.01.2027: 633 EUR/Monat (MiLo 14,60 EUR; MiLoV5).
-- Sonderzahlungen (Weihnachts-, Urlaubsgeld): bei regelmäßigem Anspruch JAHRES-Durchschnitt bilden, sonst Grenzverletzung.
-- Mehrfacher Minijob mehrerer AG: Summe prüfen.
+- Prüfe das regelmäßige monatliche Arbeitsentgelt einschließlich vorhersehbarer Sonderzahlungen anhand der Stichtagstabelle. Der Grenzbetrag selbst ist eingeschlossen.
+- Ein unvorhersehbares Überschreiten um höchstens die jeweilige Geringfügigkeitsgrenze in höchstens zwei Kalendermonaten des für den Abrechnungszeitraum zu bildenden Zeitjahres ist nach § 8 Abs. 1b SGB IV unschädlich.
+- Rechne gleichartige Minijobs zusammen. Neben einer nicht geringfügigen Beschäftigung bleibt ein geringfügig entlohnter Minijob von der Zusammenrechnung ausgenommen. Prüfe die Versicherungszweige getrennt.
 
 ##### Phase 2 — Pauschalabgaben AG
 
@@ -431,12 +426,12 @@ Die geringfuegige Beschäftigung ("Minijob") ist seit 01.10.2022 dynamisch an de
 
 - Aushilfen mit jahresweise variierendem Lohn: Jahresdurchschnitt prüfen.
 - Bei voraussichtlicher Grenzueberschreitung: rechtzeitig SV-pflichtige Beschäftigung statt Minijob.
-- Bei Grenzueberschreitung rueckwirkend: Nachforderung SV-Beitraege (AG- und AN-Anteil), § 28e SGB IV.
+- Kläre bei Überschreitung zunächst den Status und den Zeitpunkt seines Wechsels. Bei Versicherungspflicht infolge Zusammenrechnung gilt grundsätzlich der Tag der Bekanntgabe der Entscheidung nach § 8 Abs. 2 Satz 3 SGB IV. Satz 4 nimmt das vorsätzliche oder grob fahrlässige Versäumen der Sachverhaltsaufklärung durch den Arbeitgeber aus. Erst danach Zahlungspflicht (§ 28e SGB IV) prüfen.
 
 #### Strategie und Praxis-Tipps
 
 - 538 EUR (Stand 01.01.2024) ist nicht statisch — bei MiLo-Erhoehung neue Grenze; jeweils zum Stichtag prüfen.
-- Bei wesentlichen Sonderzahlungen Auslegung als regelmaessig im Jahresdurchschnitt — sonst Grenzverletzung.
+- Sonderzahlungen anhand ihrer Vorhersehbarkeit und der Voraussetzungen des § 8 Abs. 1b SGB IV einordnen.
 - Opt-out RV nur bei verstanden vom AN — Nachteil: keine Anrechnung auf RV-Anwartschaft.
 - Mehrfache Minijobs: AG haftet nur für eigenen Minijob; AN-Prüfpflicht aber.
 - StBVV: Minijob in Lohnpauschale; komplexe Sonderfaelle (Sonderzahlungen) Zeithonorar.
@@ -451,7 +446,7 @@ Stand: 05/2026.
 - EStG § 40a.
 - MiLoG § 17.
 - Gemeinsame Rundschreiben Spitzenverbaende KK.
-- Minijob-Grenze 2025: 556 EUR/Monat (MiLo 12,82 EUR). Minijob-Grenze 2026: 603 EUR/Monat (MiLo 13,90 EUR, MiLoV5 v. 05.11.2025, BGBl. 2025 I Nr. 268; Berichtigung Nr. 312). 2027 voraussichtlich 633 EUR/Monat (MiLo 14,60 EUR, MiLoV5).
+- Für das jeweilige Jahr die Stichtagstabelle und die dort genannten amtlichen Quellen verwenden.
 
 <!-- UPDATE 29.05.2026 | MiLoV5: Minijob-Grenze 603 EUR (2026) / voraussichtlich 633 EUR (2027) ergaenzt -->
 ## Statistik-Meldungen — Verdienststatistik Destatis

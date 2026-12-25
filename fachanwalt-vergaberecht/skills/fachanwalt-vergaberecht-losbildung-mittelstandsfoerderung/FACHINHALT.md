@@ -5,58 +5,24 @@ description: "Für Losbildung und Mittelstandsförderung: ordnet Norm, Beweislas
 
 # Losbildung und Mittelstandsfoerderung
 
-## Aufgabe
-Losbildung im Vergabeverfahren strukturieren oder eine fehlerhafte Gesamtvergabe ruegen. Schluesselregel: Aufteilung in Lose ist Grundsatz, Gesamtvergabe bedarf Begruendung.
+## 1. Was soll sich im Verfahren ändern?
 
-## Kaltstart
-1. Auftraggeber- oder Bieter-Mandat?
-2. Auftragsumfang: einheitliche Leistung oder klar trennbare Teilleistungen?
-3. Bekanntmachung schon erfolgt? Losbildung dort schon dokumentiert?
-4. Wirtschaftliche oder technische Gruende fuer Gesamtvergabe vorliegend?
-5. Fachlose nach Gewerken (Bau, IT, Beratung) sinnvoll?
+Lies die [Losprüfung mit Quellen und Bauvergaberecht](../losbildung-mittelstandsfoerderung/FACHINHALT.md) für den Prüfmaßstab. Erfasse Rolle, Verfahrensbeginn, Bekanntmachung, Leistungsverzeichnis, Bewerbungs- oder Angebotsfrist und frühesten Zuschlag. Markiere für jede zusammengefasste Leistung, wer sie separat anbieten könnte. Welche konkrete Änderung würde den Wettbewerb öffnen?
 
-## Pruefraster Losbildung
-### Grundsatz § 97 Abs. 4 GWB
-Mittelstaendische Interessen sind durch Teilung in Fach- und Teillose zu beruecksichtigen.
+- **Einleitungsrecht.** Vor dem 01.07.2026 eingeleitete Vergaben samt folgender Nachprüfung und an diesem Tag schon anhängige Nachprüfungen nach § 187 Abs. 2 GWB beurteilen. Für die damalige Losprüfung gilt § 97 Abs. 4 Satz 2 und 3 GWB a.F. Ab dem 01.07.2026 Mittelstandsinteresse (§ 97 Abs. 4 GWB) und Losregeln (§ 97a GWB) trennen.
+- **Markt und Alternative.** Stelle Teillose nach Menge oder Standort und Fachlose nach eigenständigem Markt gegenüber. Vergleiche Kosten, Übergaben, technische Abhängigkeiten und Termine. Verlange vom Auftraggeber konkrete Nachweise, weshalb wirtschaftliche oder technische Gründe gerade diese Bündelung erfordern. Übliche Koordination oder ihre Verlagerung auf einen Generalunternehmer reichen dafür nicht.
+- **Zeit.** § 97a Abs. 3 und 4 GWB setzt kumulativ voraus, dass zeitliche Gründe das Zusammenfassen erfordern, das Infrastrukturvorhaben netto mindestens das Doppelte der einschlägigen Schwelle erreicht und entweder aus dem Sondervermögen Infrastruktur und Klimaneutralität finanziert wird oder zur dort bestimmten Verkehrsinfrastruktur gehört.
+- **Unteraufträge.** Unterscheide die mögliche Mittelstandsauflage bei Gesamtvergabe nach § 97a Abs. 5 Satz 1 GWB von der zwingenden Weitergabe der Losprinzipien bei Betrauung nach Satz 2. Keine allgemeine Quote.
 
-### Fachlose § 30 VgV / § 5 VOB-A
-Trennung nach Gewerken (Rohbau, Tiefbau, Elektro, IT-Beschaffung vs. IT-Dienstleistung).
+## 2. Wer muss was darlegen?
 
-### Teillose
-Mengenmaessige Teilung (z. B. Buerobedarf nach Regionen, Standorten).
+1. Das Unternehmen beschreibt Interesse am konkreten Los, geltend gemachte Rechtsverletzung und zumindest drohenden Schaden (§ 160 Abs. 2 GWB). Belege Fachmarkt und eigene Leistungsfähigkeit. Ordne Eignungskriterien dem Los zu. Prüfe bei Bedarf Bietergemeinschaft einschließlich kartellrechtlicher Grenzen, Nachunternehmer und Eignungsleihe (§§ 36, 47 VgV im Anwendungsbereich).
+2. Behauptet der Auftraggeber trotz belegten Grundinteresses und grundsätzlicher Leistungsfähigkeit völlige Chancenlosigkeit, muss er diesen Einwand darlegen und beweisen. Fordere die tatsächlich vorgesehenen losbezogenen Anforderungen an. Prüfe die Rechtfertigung der Gesamtvergabe getrennt. Die Amtsermittlung nach § 163 Abs. 1 GWB ersetzt diesen Vortrag nicht.
+3. Pro Verstoß Zugang der Rüge sichern. Prüfe zehn Kalendertage ab Erkennen und bei Erkennbarkeit aus Bekanntmachung oder Vergabeunterlagen den Ablauf der Bewerbungs- oder Angebotsfrist (§ 160 Abs. 3 Satz 1 Nr. 1–3 GWB). Bei Nichtabhilfe ab Eingang 15 Kalendertage für den Antrag nach Nr. 4 überwachen. Ausnahmen und drohenden früheren Zuschlag gesondert klären.
 
-### Begruendung Gesamtvergabe
-Zulaessig nur, wenn wirtschaftliche oder technische Gruende dies erfordern. Begruendung im Vergabevermerk:
-- Wirtschaftlich: gravierender Kostennachteil bei Losbildung (Skalen-, Schnittstellen-, Logistikkosten).
-- Technisch: Schnittstellenrisiken, Haftungsabgrenzung, Inkompatibilitaet.
-- Sicherheit: einheitliche Verantwortung sicherheitsrelevant.
+## 3. Ergebnis
 
-## Mittelstand und Bieterstruktur
-- Eignungsleihe § 47 VgV: Bieter kann sich auf Kapazitaeten Dritter berufen.
-- Bietergemeinschaften: kartellrechtlich grundsaetzlich zulaessig (BGH KZR 25/14), wenn Bieter einzeln nicht oder schwerer leistungsfaehig.
-- Subunternehmer: Auftraggeber kann Eignung der Subunternehmer pruefen (§ 36 VgV).
-
-## Ruegestrategie fuer Mittelstandsbieter
-- Ruege § 160 Abs. 3 GWB innerhalb 10 Tagen ab Kenntnis.
-- Argumentation: Gesamtvergabe ohne tragfaehige Begruendung diskriminiert Mittelstand.
-- Beweislast: Bieter zeigt fehlerhafte Begruendung; Auftraggeber muss Gesamtvergabe rechtfertigen.
-
-## Vergabevermerk-Bausteine fuer Auftraggeber
-1. Identifizierte Fach- und Teillose (Tabelle).
-2. Pruefung wirtschaftlicher und technischer Gruende.
-3. Gegenueberstellung Kosten Losvergabe vs. Gesamtvergabe.
-4. Fazit Losentscheidung mit Begruendung.
-
-## Typische Fehler
-- Gesamtvergabe ohne dokumentierte Pruefung.
-- Wirtschaftliche Gruende werden nur pauschal genannt.
-- Fachlose ohne Beruecksichtigung von Schnittstellenpflichten beim Auftraggeber.
-- Eignungsanforderungen pro Los sind nicht losbezogen, sondern fuer Gesamtleistung formuliert.
-
-## Output
-- Losbildungs-Pruefvermerk (Auftraggeber).
-- Ruegeschriftsatz-Modul Losverzicht (Bieter).
-- Schnittstellenkonzept bei Losvergabe.
+Für den Bieter formuliere die Rüge mit den betroffenen Positionen, der versperrten Angebotschance und einem umsetzbaren Abhilfevorschlag. Für die Vergabestelle liefere einen Vergabevermerk mit Losmatrix, Vergleichsrechnung, Abwägung und Schnittstellenkonzept. Halte je Übergabe Verantwortliche, Termin und Nachweis fest.
 
 <!-- BEGIN ausformulierungspflicht (autogen) -->
 > **Ausformulierungspflicht und Formatstandard.** Das Endprodukt wird in **vollständigen, ausformulierten Sätzen** geliefert — keine Stichwortskelette, keine leeren Klauselrümpfe, keine reinen Aufzählungen. Klauseln stehen als ausformulierte Rechtsfolgen-Sätze; Platzhalter wie `[Name der Mandantin]` werden klar markiert, der umgebende Text bleibt vollständig.
@@ -67,7 +33,7 @@ Zulaessig nur, wenn wirtschaftliche oder technische Gruende dies erfordern. Begr
 <!-- END ausformulierungspflicht (autogen) -->
 
 ## Quellenregel
-OLG-Linie zu § 97 Abs. 4 GWB (OLG Duesseldorf, OLG Muenchen) vor Ausgabe ueber dejure.org verifizieren.
+[KG, 08.10.2025 – Verg 2/25](https://gesetze.berlin.de/perma?d=NJRE001636752), Rn. 13–17 zur Chancenlosigkeit, Rn. 19–28 zur Losentscheidung, Rn. 29–30 zur offengelassenen Frage des Beurteilungsspielraums. Altfall. Übertragbarkeit auf § 97a Abs. 2 GWB begründen. Weitere Entscheidungen vor Verwendung im amtlichen Volltext prüfen.
 
 
 ## Vergabe-Workbench-Boost v61.2

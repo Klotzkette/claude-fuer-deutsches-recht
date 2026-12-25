@@ -59,11 +59,11 @@ Bevor irgendetwas anderes geprueft wird, sind diese sechs Punkte zu klaeren. Jed
 
 ### C. Schwellenwert und Anwendungsbereich
 
-- Anwendung von **GWB-Vergaberecht** (4. Teil GWB, VgV, SektVO, KonzVgV, VOB/A 2. Abschnitt) nur **oberhalb** der EU-Schwelle.
+- Für Teil 4 GWB muss der geschätzte Auftrags- oder Vertragswert ohne Umsatzsteuer den einschlägigen Schwellenwert **erreichen oder überschreiten** (§ 106 Abs. 1 GWB). Auftragsart, Auftraggeber und Ausnahmen prüfen.
 - **Unterhalb** der Schwelle: Haushaltsvergaberecht der Laender, UVgO oder VOB/A 1. Abschnitt. Rechtsschutz: kein GWB-Nachpruefungsverfahren, nur Verwaltungsrecht oder Zivilrecht und ggf. Verfassungsbeschwerde nach BVerfG-Rechtsprechung zum Bewerberschutz.
-- **Schwellenwerte** sind in der jeweils geltenden Schwellenwerteverordnung festgelegt und werden zweijaehrlich durch EU-Delegierte VO angepasst.
-- Pruefung der **Auftragswertschaetzung** nach § 3 VgV (Schaetzung zum Zeitpunkt der Absendung der Bekanntmachung; netto, ohne MwSt; einschliesslich Optionen, Vertragsverlaengerungen, Preisanpassungen).
-- **Losweise Vergabe** (§ 97 Abs. 4 GWB, § 5 VgV): Schwellenwert wird durch **Addition der Lose** ermittelt; Bagatell-Lose nach § 3 Abs. 9 VgV (20 Prozent-Grenze) duerfen unterhalb der Schwelle vergeben werden.
+- **Schwellenwert** nach § 106 Abs. 2 GWB aus dem jeweils anwendbaren Unionsrecht zum maßgeblichen Zeitpunkt ermitteln.
+- Bei Anwendung der VgV **Auftragswert** bei Absendung der Bekanntmachung oder sonstiger Einleitung schätzen. Nettogesamtwert einschließlich Optionen, Vertragsverlängerungen, Prämien und Zahlungen an Bewerber oder Bieter ansetzen (§ 3 Abs. 1–3 VgV).
+- **Loswerte** bei Bauvorhaben, Dienstleistungen und gleichartigen Lieferungen nach § 3 Abs. 7 und 8 VgV zusammenrechnen. Die Ausnahme nach Abs. 9 ist nur möglich, wenn jedes ausgewählte Los netto unter 80.000 Euro bei Liefer- und Dienstleistungen bzw. unter einer Million Euro bei Bauleistungen liegt und diese Lose zusammen höchstens 20 Prozent des Gesamtwerts aller Lose ausmachen. Die [Losentscheidung](../losbildung-mittelstandsfoerderung/FACHINHALT.md) gesondert begründen.
 
 **Pflichtfrage:** "Wie wurde der Auftragswert geschaetzt, und ist die Losbildung dokumentiert? Beleg: Vergabevermerk."
 
@@ -172,7 +172,7 @@ Pruefe folgende Ausnahmekataloge auf Anwendbarkeit (eng auszulegen):
 - Sind die **Zuschlagskriterien** mit Gewichtung in der Bekanntmachung oder den Vergabeunterlagen offengelegt (§ 127 Abs. 5 GWB)?
 - Sind die **Eignungs- und Auswahlkriterien** sauber **getrennt** von den Zuschlagskriterien (Verbot der Doppelverwendung; EuGH C-31/87 "Beentjes" Linie)?
 - Wurde die EEE (Einheitliche Europaeische Eigenerklaerung) als Pflichtformat verlangt (§ 50 VgV)?
-- Stimmt die Aufteilung in Fachlose und Teillose mit § 97 Abs. 4 GWB ueberein?
+- Sind Fach- und Teillose geprüft und Ausnahmen belegt? Nach § 187 Abs. 2 GWB das Einleitungsrecht bestimmen. Vor dem 01.07.2026 § 97 Abs. 4 GWB a.F., ab diesem Tag § 97 Abs. 4 und § 97a GWB auseinanderhalten.
 - Ist die **Bestbieterzuschlagsregel** (§ 127 GWB iVm § 58 VgV) korrekt formuliert (wirtschaftlichstes Angebot, nicht bloss "guenstigstes")?
 
 ### 2.2 Vergabeunterlagen

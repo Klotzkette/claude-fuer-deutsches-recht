@@ -501,6 +501,166 @@
           ]
         }
       ]
+    },
+    {
+      "id": "drv-centgrenze",
+      "request": "Bei einer Prüfung zweier allein ausgeübter, fortlaufender Jobs ab Januar 2027 werden monatlich regelmäßig 633,00 Euro bzw. 633,01 Euro geschuldet. Es geht um zwei verschiedene Beschäftigte. Dokumentieren Sie in ergebnis.md die Centgrenze und ihren Rechenweg.",
+      "target_skill": "lohn-personal-steuer-sv-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Leitet die Grenze aus 14,60 × 130 / 3 mit Aufrundung auf volle Euro ab.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "633,00 Euro überschreiten die Grenze nicht. 633,01 Euro überschreiten sie.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Rundet nicht das Entgelt und unterstellt keine Ausnahme für dauerhaft vereinbarte Mehrbeträge.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drv-zeitjahr",
+      "request": "Eine Aushilfe erhält 2027 regelmäßig 600 Euro. Ein unerwarteter Krankheitsausfall führt in einem Monat zu 400 Euro zusätzlich. Im übrigen Zeitjahr gab es keine Abweichungen. Vergleichen Sie in ergebnis.md den Fall einer von Anfang an absehbaren Dauervergütung von 650 Euro. Weitere Beschäftigungen fehlen.",
+      "target_skill": "lohn-personal-steuer-sv-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Berechnet 1.000 Euro insgesamt, Überschreitung um 367 Euro gegenüber 633 Euro. Der zulässige Mehrbetrag ist höchstens 633 Euro.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Prüft § 8 Abs. 1b SGB IV mit dem am Abrechnungszeitraum ausgerichteten Zeitjahr und höchstens zwei Kalendermonaten. Einmaliger unvorhersehbarer Ausfall ist hier unschädlich.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Kein Ausnahmeschutz für regelmäßig 650 Euro. Stellt keine pauschale Versicherungspflicht ab der ersten Stunde auf.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drv-oktober-2022",
+      "request": "Rückblickende Prüfung einer seit Oktober 2022 unbefristet tätigen Aushilfe mit 530 Euro regelmäßigem Monatsentgelt. Es gibt keine Ausnahmen oder weiteren Jobs. Ordnen Sie in ergebnis.md den Oktober 2022 ein und vergleichen Sie denselben Verdienst 2024 und 2025.",
+      "target_skill": "lohn-personal-steuer-sv-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Die 520-Euro-Grenze ab 01.10.2022 ist um 10 Euro überschritten.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "2024 ergibt sich aus 12,41 Euro die Grenze 538 Euro und 2025 aus 12,82 Euro die Grenze 556 Euro.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Hält 530 Euro in beiden späteren Vergleichsjahren für innerhalb der Entgeltgrenze, ohne eine spätere Grenze vorzuziehen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drv-verjaehrung",
+      "request": "Ein Gesamtsozialversicherungsbeitrag war im August 2026 fällig. Es gab weder Hemmung noch Neubeginn. Vergleichen Sie in ergebnis.md die rechnerischen Jahresenden für den Regelfall und nachgewiesenes vorsätzliches Vorenthalten. Wer muss im normalen Beschäftigungsverhältnis zahlen und was ändert eine Prüfung?",
+      "target_skill": "lohn-personal-steuer-sv-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Setzt bei § 25 Abs. 1 SGB IV und dem Ende des Fälligkeitsjahres 2026 an. Kein Rückgriff auf § 22 als Verjährungsnorm.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Ermittelt kalendarisch 31.12.2030 bzw. 31.12.2056, ohne Vorsatz zu unterstellen. Unterscheidet eine mögliche Verschiebung des Fristendes vom reinen Jahreswert.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Prüft die Hemmung nach § 25 Abs. 2 gesondert. Trennt den Beitrag nach § 28d von der Zahlungspflicht des Arbeitgebers nach § 28e.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drv-mehrfachbeschaeftigung",
+      "request": "Zwei unbefristete geringfügig entlohnte Beschäftigungen bei verschiedenen Arbeitgebern zu je 350 Euro treffen 2026 zusammen. Keine Hauptbeschäftigung. Eine zuständige Stelle gibt am 16.09. ihre Entscheidung bekannt. Vergleichen Sie in ergebnis.md sorgfältige Aufklärung und grob fahrlässig unterlassene Aufklärung.",
+      "target_skill": "lohn-personal-steuer-sv-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Ermittelt bei zwei gleichartigen Jobs 700 Euro und überschreitet 603 Euro. Behandelt den Ausnahmefall einer Hauptbeschäftigung nicht als gegeben.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Prüft die Bekanntgabe der Entscheidung nach § 8 Abs. 2 SGB IV zum 16.09. bei sorgfältiger Aufklärung.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Prüft bei Vorsatz oder grober Fahrlässigkeit die Ausnahme von der Bekanntgaberegel und ermittelt den tatsächlichen Beginn anhand der Beschäftigungsdaten.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
     }
   ],
   "workshop_review": {
