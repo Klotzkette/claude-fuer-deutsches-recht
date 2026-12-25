@@ -8,7 +8,7 @@ Stand der Freibetragsprüfung 25.12.2026. Dokumentiere für jede Rechnung die ve
 
 [Bekanntmachung vom 19.12.2025](https://www.recht.bund.de/bgbl/1/2025/360/regelungstext.pdf?__blob=publicationFile&v=1) · [Bekanntmachung vom 18.12.2026](https://www.recht.bund.de/bgbl/1/2026/420/regelungstext.pdf?__blob=publicationFile&v=1) · [§ 115 ZPO](https://www.gesetze-im-internet.de/zpo/__115.html)
 
-Bei offenem Bewilligungsdatum zum Jahreswechsel für den Landkreis Fürstenfeldbruck zwei Varianten rechnen. Das Antragsdatum genügt nicht. Bei einer laufenden Bewilligung § 120a Abs. 1 Satz 2 ZPO gesondert prüfen. Der Tabellenwechsel erhöht die Rate nicht automatisch.
+Bei offenem Bewilligungsdatum zum Jahreswechsel für den Landkreis Fürstenfeldbruck zwei Varianten rechnen. Das Antragsdatum genügt nicht. Der Tabellenwechsel erhöht die Rate nicht automatisch. Bei laufender Bewilligung zählen Änderungen der Freibeträge nach § 115 Abs. 1 Satz 3 Nr. 1 Buchst. b und Nr. 2 ZPO nur auf Antrag und nur bei vollständigem Wegfall der Monatsrate (§ 120a Abs. 1 Satz 2 ZPO). Wesentliche Änderungen der persönlichen oder wirtschaftlichen Lage gesondert prüfen.
 
 **Freibeträge für Bewilligungen 2026 und 2027** nach Wohnsitz (§ 115 Abs. 1 ZPO). Fürstenfeldbruck 2026 eigene Spalte, 2027 Bund. München nach Stadt oder Landkreis. Sonst Bund. Andere Jahre prüfen.
 

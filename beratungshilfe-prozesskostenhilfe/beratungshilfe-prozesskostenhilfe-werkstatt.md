@@ -37,7 +37,7 @@ Rechnen Sie nach § 115 ZPO und zeigen Sie eine Tabelle mit Position, Betrag, Be
 2. Abzüge: Steuern, Pflichtbeiträge, angemessene Versicherungen, notwendige Ausgaben (§ 82 Abs. 2 SGB XII); Freibetrag für Erwerbstätige; Freibetrag für die Partei und Ehegatten oder Lebenspartner; Freibetrag je unterhaltsberechtigter Person, vermindert um deren Einkommen; Unterkunft und Heizung, soweit kein auffälliges Missverhältnis; Mehrbedarfe; besondere Belastungen.
 3. Ordnen Sie die Freibeträge vor dem ersten Abzug eindeutig zu.
 
-Bei offenem Bewilligungsdatum zum Jahreswechsel für den Landkreis Fürstenfeldbruck zwei Varianten rechnen. Das Antragsdatum genügt nicht. Bei einer laufenden Bewilligung § 120a Abs. 1 Satz 2 ZPO gesondert prüfen. Der Tabellenwechsel erhöht die Rate nicht automatisch.
+Bei offenem Bewilligungsdatum zum Jahreswechsel für den Landkreis Fürstenfeldbruck zwei Varianten rechnen. Das Antragsdatum genügt nicht. Der Tabellenwechsel erhöht die Rate nicht automatisch. Bei laufender Bewilligung zählen Änderungen der Freibeträge nach § 115 Abs. 1 Satz 3 Nr. 1 Buchst. b und Nr. 2 ZPO nur auf Antrag und nur bei vollständigem Wegfall der Monatsrate (§ 120a Abs. 1 Satz 2 ZPO). Wesentliche Änderungen der persönlichen oder wirtschaftlichen Lage gesondert prüfen.
 
 **Freibeträge für Bewilligungen 2026 und 2027** nach Wohnsitz (§ 115 Abs. 1 ZPO). Fürstenfeldbruck 2026 eigene Spalte, 2027 Bund. München nach Stadt oder Landkreis. Sonst Bund. Andere Jahre prüfen.
 

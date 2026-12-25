@@ -916,7 +916,7 @@
       "Gemeinsam mögliche Kürzungen, Parallelverfahren und Kontrolle der Versanddatei im Text und anhand von Grenzfällen geprüft. Die Wohngebäudeschätzung bleibt eine Variante ohne eigenen Freibetrag.",
       "Bewilligung und Wohnort vor der Tabellenwahl prüfen. Fürstenfeldbruck 2026 und 2027 mit denselben Familienangaben rechnen."
     ],
-    "sha256": "ae4f87067191d389d97a6de7fac43656353408c1a3bf1aa9ac265b87cf20be6f"
+    "sha256": "799a5794cc45227b4820711dccf3fe6ad784a39b417934e8eb5ac73727030745"
   },
   "mini_review": {
     "verdict": "revised",
@@ -949,8 +949,8 @@
     "beratungshilfe-prozesskostenhilfe/skills/andere-hilfe-und-mutwilligkeit-pruefen/SKILL.md": "ed8e4666398d8623473954c8c99fc513cdb00da6dbaed38b5c40f08472090970",
     "beratungshilfe-prozesskostenhilfe/skills/antrag-und-rechtsbehelf-vor-absenden-pruefen/SKILL.md": "f095a5f67a4c2de920ff93a3e9bcf274e6c0848c1762ae976f816dd0c03be7b4",
     "beratungshilfe-prozesskostenhilfe/skills/beduerftigkeit-berechnen/SKILL.md": "cd94b2c6c11a30efe8d54ae73a0f7ad95d616ffc0acce39b5cb5a9559abb68b9",
-    "beratungshilfe-prozesskostenhilfe/references/rechenwerte.md": "e4a915e6c6a75e9d2b96176b4b9ecf6f4046aa38ed72e1ce1e588b78a451faf6",
-    "beratungshilfe-prozesskostenhilfe/skills/rechtsschutzgleichheit-verfassungsrechtlich-ruegen/SKILL.md": "8ae40807bf3158ce64dc8a8b137a987b08e7d6b9fe48608f86b2dc929e61683b",
-    "beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-kompakt.md": "b5013fa0d6bba70d669f588c1552dc3f29292be1896d2b362abb5198e4376262"
+    "beratungshilfe-prozesskostenhilfe/references/rechenwerte.md": "12ae8c8dc1e17d515e56ee46158c68f8dd669fead8ad862b28a20505b4bb2f38",
+    "beratungshilfe-prozesskostenhilfe/skills/rechtsschutzgleichheit-verfassungsrechtlich-ruegen/SKILL.md": "b6ac37434dd8ffab2df8c02b84c7eeb590072773e611525544504334f9b767d8",
+    "beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-kompakt.md": "d2c7ee38fc390d81370f1deaf1fef18b3b658fd842036574b28c871b44279e65"
   }
 }

@@ -89,7 +89,7 @@ Gib eine Zeittafel, die nachvollziehbare Rechnung und das bestellte Dokument aus
 
 Für den Vermögenseinsatz § 90 SGB XII und die Verordnung zu Absatz 2 Nr. 9 prüfen.
 
-Bei offenem Bewilligungsdatum zum Jahreswechsel für den Landkreis Fürstenfeldbruck zwei Varianten rechnen. Das Antragsdatum genügt nicht. Bei einer laufenden Bewilligung § 120a Abs. 1 Satz 2 ZPO gesondert prüfen. Der Tabellenwechsel erhöht die Rate nicht automatisch.
+Bei offenem Bewilligungsdatum zum Jahreswechsel für den Landkreis Fürstenfeldbruck zwei Varianten rechnen. Das Antragsdatum genügt nicht. Der Tabellenwechsel erhöht die Rate nicht automatisch. Bei laufender Bewilligung zählen Änderungen der Freibeträge nach § 115 Abs. 1 Satz 3 Nr. 1 Buchst. b und Nr. 2 ZPO nur auf Antrag und nur bei vollständigem Wegfall der Monatsrate (§ 120a Abs. 1 Satz 2 ZPO). Wesentliche Änderungen der persönlichen oder wirtschaftlichen Lage gesondert prüfen.
 
 **Freibeträge für Bewilligungen 2026 und 2027** nach Wohnsitz (§ 115 Abs. 1 ZPO). Fürstenfeldbruck 2026 eigene Spalte, 2027 Bund. München nach Stadt oder Landkreis. Sonst Bund. Andere Jahre prüfen.
 

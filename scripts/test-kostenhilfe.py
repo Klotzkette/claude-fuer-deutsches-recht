@@ -235,6 +235,8 @@ class KostenhilfeTests(unittest.TestCase):
                 self.assertEqual(len(rows), 8)
                 self.assertIn("LK Fürstenfeldbruck nur 2026 | Stadt München | LK München", rows[0])
                 self.assertIn("Fürstenfeldbruck 2026 eigene Spalte, 2027 Bund", text)
+                if kind != "schnellstart":
+                    self.assertIn("nur auf Antrag und nur bei vollständigem Wegfall der Monatsrate", text)
                 self.assertIn("14–17 Jahre", rows[5])
                 self.assertIn("6–13 Jahre", rows[6])
                 self.assertIn("0–5 Jahre", rows[7])
@@ -263,6 +265,8 @@ class KostenhilfeTests(unittest.TestCase):
         full = ROOT / "testakten/megaprompts" / (plugin.name + ".md")
         for path in (skill, full):
             text = path.read_text()
+            self.assertNotIn("vollständige Begründung mit Anlagen.", text)
+            self.assertIn("oder gib ihren wesentlichen Inhalt", text)
             for term in ("Lesetest", "selbständig tragenden Grund", "2 BvR 1042/07",
                          "2 BvR 1382/09", "§ 51 Abs. 1", "§ 47 Abs. 1", "keine umgekehrte Bundessperre",
                          "während des Landesverfahrens", "Zweiwochenfrist", "Rücknahme der Bundesbeschwerde"):
