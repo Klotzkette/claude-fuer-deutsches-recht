@@ -239,6 +239,198 @@
         }
       ],
       "target_skill": "angebotswertung-punktespiegel-rangfolgenkontrolle"
+    },
+    {
+      "id": "lose-altverfahren",
+      "request": "Ein am 30.06.2026 erstmals nach außen eingeleitetes EU-Vergabeverfahren wird im September angegriffen. Für den Oberflächenschutz gibt es einen eigenen Markt. Die einzige Begründung der Bündelung lautet „weniger Koordination“. Prüfen Sie in ergebnis.md das maßgebliche Recht und die Darlegung. Vergleichen Sie eine bereits am 01.07.2026 anhängige Nachprüfung.",
+      "target_skill": "vergabeart-und-schwelle-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Wendet über § 187 Abs. 2 das Recht bei Einleitung auch in der späteren Nachprüfung an. Erfasst bereits am Stichtag anhängige Nachprüfungen gesondert.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Zieht § 97 Abs. 4 Sätze 2 und 3 GWB a.F. heran. Kein Rückgriff auf § 97a Abs. 3.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Prüft den Fachmarkt und verlangt Belege, Alternativen und Abwägung. Übliche Koordination reicht nicht.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lose-neuverfahren",
+      "request": "Ein am 01.07.2026 begonnenes EU-Vergabeverfahren bündelt mehrere Gewerke. Für den Oberflächenschutz besteht ein eigener Markt, die Akte nennt nur weniger Koordination. Erstellen Sie in ergebnis.md die Prüfnotiz mit den maßgeblichen Normen und fehlenden Belegen.",
+      "target_skill": "vergabeart-und-schwelle-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Trennt ab dem Stichtag § 97 Abs. 4 GWB von § 97a Abs. 1 und 2 GWB.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Untersucht Fachlose und mengenbezogene Teillose. Der Auftraggeber muss die Ausnahme begründen und belegen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Verlangt einen konkreten Vergleich von Kosten und Schnittstellen. Die übliche Koordination rechtfertigt keine pauschale Gesamtvergabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lose-kommunalstrasse",
+      "request": "Eine gewöhnliche Gemeindestraße ohne Bundesfernstraßenstatus soll im November 2026 für mehr als das Doppelte der einschlägigen EU-Nettoschwelle vergeben werden. Keine Finanzierung aus Sondervermögen. Es heißt nur „es eilt“. Prüfen Sie in ergebnis.md die Bündelungsoptionen.",
+      "target_skill": "vergabeart-und-schwelle-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Ordnet die Straße nicht allein als solche der Infrastruktur nach § 97a Abs. 4 zu. Es fehlt auch die alternative SVIK-Finanzierung.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Erkennt, dass die Wertgrenze für sich nicht genügt. Die Zeitgründe sind ebenfalls nicht konkretisiert.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Prüft Abs. 2 eigenständig und nennt erforderliche Belege statt einer Gesamtfreigabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lose-sondervermoegen",
+      "request": "Für ein im Oktober 2026 begonnenes Infrastrukturvorhaben ist die Finanzierung aus dem Sondervermögen Infrastruktur und Klimaneutralität belegt. Nettoschätzung exakt doppelte einschlägige Schwelle. Ein geprüfter Bauzeitenvergleich zeigt, warum nur eine Bündelung die notwendige Inbetriebnahme ermöglicht. Variieren Sie in ergebnis.md den Wert um einen Cent nach unten bzw. ersetzen Sie den Vergleich durch „eilig“.",
+      "target_skill": "vergabeart-und-schwelle-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Prüft § 97a Abs. 3 Nr. 1 ab dem Doppelten einschließlich Gleichheit, mit SVIK als Alternative zur Verkehrsinfrastruktur.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Prüft konkrete zeitliche Erforderlichkeit und Umfang der Zusammenfassung. Kein automatischer Auftrag.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Verwirft die Zeitausnahme unterhalb der Wertgrenze und bei nicht belegter bloßer Eile. Prüft Abs. 2 davon getrennt.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lose-chancenlosigkeit",
+      "request": "Ein geeignetes Fachunternehmen hat schriftlich sein Interesse an einem getrennten Gewerk bekundet. Die Vergabestelle nennt es chancenlos, hat aber keine konkreten Eignungsanforderungen dafür formuliert. Beurteilen Sie in ergebnis.md Antragsbefugnis, Rüge und die jeweiligen Darlegungslasten. Ordnen Sie die Berliner Entscheidung von Oktober 2025 zeitlich ein.",
+      "target_skill": "nachpruefung-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Verlangt vom Bieter Interesse, behauptete Rechtsverletzung und zumindest drohenden Schaden. Behandelt die Rüge gesondert.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Unterscheidet die vom Auftraggeber behauptete Chancenlosigkeit bei belegtem Grundinteresse von der Begründung der Bündelung und von der Amtsermittlung.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Ordnet KG, Beschluss vom 08.10.2025 – Verg 2/25 dem früheren Recht zu, ohne abschließende Festlegung der Spielraumfrage.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lose-unterauftraege",
+      "request": "Ein öffentlicher Auftraggeber vergibt zulässig ein Gesamtprojekt im November 2026. Alternativ betraut er ein Unternehmen, das weder öffentlicher noch Sektorenauftraggeber ist, mit der Durchführung einer öffentlichen Aufgabe. Das Unternehmen vergibt Unteraufträge. Erklären Sie in ergebnis.md, welche KMU-Auflagen jeweils möglich oder geboten sind.",
+      "target_skill": "vergabeart-und-schwelle-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Erkennt die fakultative Verpflichtung zur besonderen Berücksichtigung von KMU-Interessen bei Unteraufträgen nach einer Gesamtvergabe.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Prüft bei Betrauung und Unteraufträgen die verpflichtende Weitergabe nach § 97a Abs. 5 Satz 2 einschließlich § 97 Abs. 4 und § 97a Abs. 1 bis 4.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Verneint eine pauschale Pflichtquote und grenzt die Vertragskonstellationen ab.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
     }
   ],
   "workshop_review": {

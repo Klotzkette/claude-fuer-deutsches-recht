@@ -382,7 +382,13 @@ FACHKORREKTUR_PFADE["bekanntgabe-einladung"] = FACHRUNDE_DEZEMBER
 FACHKORREKTUR_PFADE["zivilprozess-schwellen"] = FACHRUNDE_DEZEMBER
 FACHKORREKTUR_PFADE["oeffentliche-fristen"] = FACHRUNDE_DEZEMBER
 FACHKORREKTUR_PFADE["scheme-anerkennung"] = "quality/fachkorrekturen-2026-12-22"
+FACHKORREKTUR_PFADE["aueg-rechtsfolgen"] = "quality/fachkorrekturen-2026-12-25"
+FACHKORREKTUR_PFADE["mindestlohn-minijob-drv"] = "quality/fachkorrekturen-2026-12-25"
+FACHKORREKTUR_PFADE["gwb-losbildung"] = "quality/fachkorrekturen-2026-12-25"
 FACHKORREKTUR_REGISTER = {
+    "aueg-rechtsfolgen": {"fachanwalt-arbeitsrecht"},
+    "mindestlohn-minijob-drv": {"arbeitsrecht", "steuerrecht-anwalt-und-berater"},
+    "gwb-losbildung": {"fachanwalt-vergaberecht"},
     "scheme-anerkennung": {"fachanwalt-insolvenz-sanierungsrecht"},
     "oeffentliche-fristen": {"fachanwalt-agrarrecht", "fachanwalt-verwaltungsrecht", "strafbefehl-verteidiger", "verkehrsowi-verteidiger"},
     "sozialrecht-grundsicherung": {"fachanwalt-sozialrecht", "selbstvertreter-sozialgericht"},
@@ -404,6 +410,9 @@ FACHKORREKTUR_REGISTER = {
 }
 # Die Einzelregister binden Pfad und beide Hashes an genau diese Prüfung.
 FACHKORREKTUR_HASHES = {
+    "aueg-rechtsfolgen": "4c8acd14ef80ffc12c1eea021b96d9f842aea46d88ff492d5ebeaf3207d37054",
+    "mindestlohn-minijob-drv": "365143f13b8df9486808b576f9e4be2d149375cec6b75bbb237917f442344199",
+    "gwb-losbildung": "19fde31222982b3f98aa6f5efa36759887fb2bad4c7a94a9aafa2fa7883c1182",
     "scheme-anerkennung": "a734e5961bd9cb2fc242019fdc81b08cebbddc95486261c6ca5130a26ae2a867",
     "oeffentliche-fristen": "772cd9fe508ba8efb34ba959c975131fd8098b449decfd56d62b7e9623adc934",
     "sozialrecht-grundsicherung": "d09548fea605ce3bd59d04042a5339ce22922a6b45e454680ad5a711467dde0f",
@@ -491,6 +500,10 @@ def fachkorrektur_register(root, topic, *, required=False):
             continue
         if topic == "sozialrecht-grundsicherung" and name == (
                 "selbstvertreter-sozialgericht/skills/kaltstart-triage/references/fachmodule.md"):
+            continue
+        if topic == "mindestlohn-minijob-drv" and name == (
+                "steuerrecht-anwalt-und-berater/skills/lohnabrechnung-und-arbeitgeberpflichten/"
+                "references/meldung-02.md"):
             continue
         if topic == "wirtschaftsrecht-rechtsstand" and relative.parent.as_posix() == (
                 "steuerrecht-anwalt-und-berater/skills/bwa-analyse-und-mandantenbericht/references"

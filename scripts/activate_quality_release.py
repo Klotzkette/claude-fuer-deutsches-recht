@@ -34,6 +34,12 @@ SOURCE_GROUPS[QUELLEN_TAG] = (Path("ki-native-kanzlei"), Path("gerichtsplugins/r
 
 SOURCE_GROUPS[SCHEME_TAG] = (Path(INSOLVENZ),)
 
+FACHSTAND_TAG = "qualitaetsrunde-v445.36.22"
+SOURCE_GROUPS[FACHSTAND_TAG] = (
+    Path("arbeitsrecht"), Path("fachanwalt-arbeitsrecht"),
+    Path("fachanwalt-vergaberecht"), Path("steuerrecht-anwalt-und-berater"),
+)
+
 
 def archives(plugin):
     """Dateinamen und Manifestpräfix im bereits angebotenen Format."""
@@ -152,7 +158,7 @@ def main(default_tag=None):
         if path.read_bytes() != contents:
             path.write_bytes(contents)
     generators = ["scripts/generate-root-plugin-catalog.py", "scripts/generate-skills-md.py"]
-    if scope["tag"] == SCHEME_TAG:
+    if scope["tag"] in {SCHEME_TAG, FACHSTAND_TAG}:
         generators.append("scripts/generate-asset-index.py")
     if any(path.parent == Path("vergaberecht-werkstatt") for path in SOURCE_GROUPS[scope["tag"]]):
         generators.append("vergaberecht-werkstatt/scripts/generate-skills-md.py")

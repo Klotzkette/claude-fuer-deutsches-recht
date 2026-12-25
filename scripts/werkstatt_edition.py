@@ -11,6 +11,7 @@ PIN = json.loads((Path(__file__).parent / "data/werkstatt-vorfassungen-20261127.
 PROOF = Path(PIN["path"])
 PROOF_SHA256 = PIN["sha256"]
 FAMILY_PIN = json.loads((Path(__file__).parent / "data/familienrecht-kurs-vorfassungen.json").read_bytes())
+KOSTENHILFE_PIN = json.loads((Path(__file__).parent / "data/kostenhilfe-20261225.json").read_bytes())
 FOLLOWUP_PIN = json.loads((Path(__file__).parent / "data/nachpruefung-entscheidungen.json").read_bytes())
 CITATION_PIN = json.loads((Path(__file__).parent / "data/entscheidungsnachweise-20261217.json").read_bytes())
 FAMILY_PLUGIN = "fachanwalt-familienrecht"
@@ -29,7 +30,7 @@ def is_workshop(name):
                 and path.name != "README.md"))
 
 
-@lru_cache(maxsize=4)
+@lru_cache(maxsize=6)
 def _load(path, size, mtime, ctime, expected):
     data = gzip.decompress(path.read_bytes())
     if digest(data) != expected:
@@ -98,7 +99,19 @@ def family_source(name):
 
 
 def followup_rows(root):
-    return proof(root, FOLLOWUP_PIN).get("files", {})
+    rows = proof(root, FOLLOWUP_PIN).get("files", {})
+    updates = proof(root, KOSTENHILFE_PIN).get("files", {})
+    if not updates:
+        return rows
+    # Den Dezember-Nachweis einschließlich seines alten Inhalts-Hashes erhalten.
+    rows = rows.copy()
+    for name, row in updates.items():
+        prior = rows[name]
+        if (row["plugin"] != "beratungshilfe-prozesskostenhilfe" or prior["plugin"] != row["plugin"]
+                or prior["after_sha256"] != row["before_sha256"]):
+            raise ValueError(f"{name}: Kostenhilfe-Fassungen passen nicht zusammen")
+        rows[name] = dict(row, prior=prior)
+    return rows
 
 
 def before_followup(root, name, content, *, plugin=None):
@@ -155,6 +168,8 @@ def restore_reviewed(name, content, row, plugin):
     original = b"".join(pieces)
     if digest(original) != row["before_sha256"]:
         raise ValueError(f"{name}: Vorfassung des Werkstatttexts nicht bytegleich rekonstruierbar")
+    if "prior" in row:
+        return restore_reviewed(name, original, row["prior"], plugin)
     return original
 
 

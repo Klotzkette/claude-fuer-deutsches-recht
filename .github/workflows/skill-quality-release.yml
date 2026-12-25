@@ -28,7 +28,7 @@ jobs:
     env:
       TAG: ${{ inputs.tag }}
       EXPECTED_COMMIT: ${{ inputs.expected_commit }}
-      SCOPE: ${{ inputs.tag == 'qualitaetsrunde-v445.36.12' && 'scripts/data/interstate-ag-release-scope.json' || inputs.tag == 'qualitaetsrunde-v445.36.13' && 'scripts/data/qualitaetsrunde-v445.36.13-scope.json' || contains(fromJSON('["qualitaetsrunde-v445.36.14","qualitaetsrunde-v445.36.15","qualitaetsrunde-v445.36.16","qualitaetsrunde-v445.36.17","qualitaetsrunde-v445.36.18","qualitaetsrunde-v445.36.19","qualitaetsrunde-v445.36.20","qualitaetsrunde-v445.36.21"]'), inputs.tag) && format('scripts/data/{0}-scope.json', inputs.tag) || 'scripts/data/skill-quality-release-scope.json' }}
+      SCOPE: ${{ inputs.tag == 'qualitaetsrunde-v445.36.12' && 'scripts/data/interstate-ag-release-scope.json' || inputs.tag == 'qualitaetsrunde-v445.36.13' && 'scripts/data/qualitaetsrunde-v445.36.13-scope.json' || contains(fromJSON('["qualitaetsrunde-v445.36.14","qualitaetsrunde-v445.36.15","qualitaetsrunde-v445.36.16","qualitaetsrunde-v445.36.17","qualitaetsrunde-v445.36.18","qualitaetsrunde-v445.36.19","qualitaetsrunde-v445.36.20","qualitaetsrunde-v445.36.21","qualitaetsrunde-v445.36.22"]'), inputs.tag) && format('scripts/data/{0}-scope.json', inputs.tag) || 'scripts/data/skill-quality-release-scope.json' }}
     steps:
       - name: Nur geprüften Main-Workflow zulassen
         if: github.ref != 'refs/heads/main'
@@ -94,6 +94,13 @@ jobs:
           python3 scripts/validate-testakten-gesamt-pdf.py
           python3 scripts/validate-testakten-readme-downloads.py
           python3 scripts/sync-werkstatt-visualisierung.py --check
+      - name: Arbeitsrecht, Lohn und Losbildung im jeweiligen Fachpaket prüfen
+        if: inputs.tag == 'qualitaetsrunde-v445.36.22'
+        run: |
+          python3 scripts/test-aueg-rechtsfolgen.py
+          python3 scripts/test-mindestlohn-minijob-drv.py
+          python3 scripts/test-gwb-losbildung.py
+          python3 scripts/test-fachstand-release.py
       - name: Migration und Veröffentlichungsschranken testen
         run: |
           python3 scripts/test-skill-cap-migration.py

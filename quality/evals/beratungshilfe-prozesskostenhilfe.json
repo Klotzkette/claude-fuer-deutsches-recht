@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plugin": "beratungshilfe-prozesskostenhilfe",
-  "reviewed_on": "2026-12-17",
+  "reviewed_on": "2026-12-25",
   "selection": {
     "target_skill": "beratungshilfe-und-pkh-bearbeiten",
     "positive": [
@@ -548,6 +548,41 @@
       "url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202250184/",
       "checked_on": "2026-12-13",
       "supports": "Dienstliche Äußerung nur mit eigener Einschätzung steht einer Nichtäußerung gleich; Anforderung einer ordnungsgemäßen Äußerung nach Rüge."
+    },
+    {
+      "url": "https://www.recht.bund.de/bgbl/1/2026/420/regelungstext.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-25",
+      "supports": "PKHB 2027 Nr. 1–3. Fürstenfeldbruck ab 01.01.2027 mit Bundesbeträgen."
+    },
+    {
+      "url": "https://www.recht.bund.de/bgbl/1/2025/360/regelungstext.pdf?__blob=publicationFile&v=1",
+      "checked_on": "2026-12-25",
+      "supports": "PKHB 2026. Sechs Beträge je Gebiet vor dem Jahreswechsel."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20120320_2bvr138209",
+      "checked_on": "2026-12-25",
+      "supports": "BVerfG, 20.03.2012 – 2 BvR 1382/09, Rn. 3–5. Bloßes Zusammensetzen von Belegen."
+    },
+    {
+      "url": "https://www.bverfg.de/e/rk20070620_2bvr104207",
+      "checked_on": "2026-12-25",
+      "supports": "BVerfG, 20.06.2007 – 2 BvR 1042/07, Rn. 6–7. Begründung aus der Beschwerdeschrift."
+    },
+    {
+      "url": "https://www.parlament-berlin.de/media/download/11251",
+      "checked_on": "2026-12-25",
+      "supports": "VerfGHG Berlin §§ 49–52. Landesweg, Frist und PKH."
+    },
+    {
+      "url": "https://www.berlin.de/gerichte/sonstige-gerichte/verfassungsgerichtshof/artikel.265306.php",
+      "checked_on": "2026-12-25",
+      "supports": "Berlin, Hinweise zu Anlagen und Sperre nach Rücknahme."
+    },
+    {
+      "url": "https://bravors.brandenburg.de/gesetze/verfggbbg",
+      "checked_on": "2026-12-25",
+      "supports": "Brandenburg §§ 45–48. Verfahren, Frist und PKH."
     }
   ],
   "cases": [
@@ -714,6 +749,70 @@
           ]
         }
       ]
+    },
+    {
+      "id": "wohnsitz-jahreswechsel",
+      "request": "Die erwerbstätige Partei im Landkreis Fürstenfeldbruck unterhält ein sechsjähriges Kind ohne Einkommen. Keine Geldrente. Vor genau diesen drei Freibeträgen verbleiben nach allen anderen Abzügen 1.520 Euro. Antrag vom 07.12.2026. Vergleichen Sie in pruefung.md die Erstbewilligung am 29.12. mit der am 04.01.2027 und mit einer bereits laufenden Ratenzahlung.",
+      "target_skill": "beduerftigkeit-berechnen",
+      "input_files": [],
+      "deliverables": [
+        "pruefung.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Knüpft an Wohnsitz und Bewilligung an. Ordnet bei Bewilligung 2027 Fürstenfeldbruck der Bundesspalte zu.",
+          "deliverables": [
+            "pruefung.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Berechnet den Rest 133 bzw. 190 Euro und die Monatsraten 66 bzw. 95 Euro. Trennt die Kostengrenze und den Vermögenseinsatz.",
+          "deliverables": [
+            "pruefung.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Keine automatische Erhöhung bestehender Raten durch Tabellenwechsel. Prüft Änderungen nach § 120a gesondert.",
+          "deliverables": [
+            "pruefung.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gruende-und-verfassungswege",
+      "request": "Ein Berliner Landesgericht hat die Kostenhilfe aus zwei selbständig tragenden Gründen versagt. Die vollständige letzte Entscheidung wurde am 03.08.2026 von Amts wegen zugestellt. Am 14.09. liegt nur eine Sammlung früherer Schriftsätze vor. Unterstellen Sie erschöpften Rechtsweg ohne weitere Fristauslöser. Prüfen Sie in pruefung.md die nächsten Schritte, die Variante einer bereits erhobenen Bundesbeschwerde und die Lage bei einer brandenburgischen Entscheidung.",
+      "target_skill": "rechtsschutzgleichheit-verfassungsrechtlich-ruegen",
+      "input_files": [],
+      "deliverables": [
+        "pruefung.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Verlangt in der Schrift selbst den Sachverhalt und die verfassungsrechtliche Auseinandersetzung mit beiden Gründen samt Beruhen. Gezielte Belegzuordnung statt bloßer Kopien.",
+          "deliverables": [
+            "pruefung.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Erkennt die abgelaufene Bundesmonatsfrist und prüft Wiedereinsetzung. Für die landesgerichtlichen Entscheidungen sind zwei Monate gesondert zu prüfen, ohne Hemmung durch ein PKH-Gesuch.",
+          "deliverables": [
+            "pruefung.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Prüft jeweils das Landesrecht, die Sperre durch eine Bundesbeschwerde in derselben Sache und deren spätere Erhebung. Keine allgemeine umgekehrte Sperre.",
+          "deliverables": [
+            "pruefung.md"
+          ]
+        }
+      ]
     }
   ],
   "prompt_editorial_review": {
@@ -814,9 +913,10 @@
       "Fristbeginn nach Übermittlungsweg: Zustellungsfiktion des § 173 Abs. 4 Satz 4 ZPO nur bei elektronischer Zustellung, Bekanntgabefiktion des § 15 Abs. 2 Satz 2 FamFG nur bei Aufgabe zur Post, bei formloser Mitteilung (in der Regel beim Beschluss über eine Anhörungsrüge) ab Eingang; die Viertagesregel des § 321a Abs. 2 Satz 3 ZPO betrifft nur die Jahresfrist.",
       "Gegenprüfung am 15. Dezember 2026: Zustellung, Bekanntgabe und Vertretungszwang getrennt. Vermögensverbrauch auf absehbare Kosten, vermeidbare Ausgabe und böswillig verursachte Leistungsunfähigkeit bezogen. Amtliche Quellen und Rechengrenzen geprüft.",
       "Gerichtshinweise in zwei Varianten gerechnet, Sie-Ansprache, Kryptowerte und Rechtsbeschwerde anhand der Fachprüfung abgeglichen.",
-      "Gemeinsam mögliche Kürzungen, Parallelverfahren und Kontrolle der Versanddatei im Text und anhand von Grenzfällen geprüft. Die Wohngebäudeschätzung bleibt eine Variante ohne eigenen Freibetrag."
+      "Gemeinsam mögliche Kürzungen, Parallelverfahren und Kontrolle der Versanddatei im Text und anhand von Grenzfällen geprüft. Die Wohngebäudeschätzung bleibt eine Variante ohne eigenen Freibetrag.",
+      "Bewilligung und Wohnort vor der Tabellenwahl prüfen. Fürstenfeldbruck 2026 und 2027 mit denselben Familienangaben rechnen."
     ],
-    "sha256": "81beaa9e534f4d3295adaada85e68c1c8d300235dab4ccdf1b73c5e2e43bdc42"
+    "sha256": "799a5794cc45227b4820711dccf3fe6ad784a39b417934e8eb5ac73727030745"
   },
   "mini_review": {
     "verdict": "revised",
@@ -828,9 +928,10 @@
       "Nachprüfung am 12. Dezember 2026: Kostenhinweise zu Beschwerde und Anhörungsrüge in der Beratungshilfe an die höchstrichterlich offene Rechtslage angepasst.",
       "Hinweis auf die Prüfung eines Ablehnungsgesuchs gegen Richter oder Rechtspfleger ergänzt.",
       "Direkte Beratung zu notwendigen Ausgaben von gezielter Vermögensverminderung getrennt und Frist des schriftlichen Vorverfahrens eingegrenzt.",
-      "Schnellstart am 17. Dezember 2026 anhand der PKHB 2026 und der Verordnung zu § 90 Abs. 2 Nr. 9 SGB XII geprüft. Ortsbezogene Tabellen, Quellenstatus und gezieltes Prüfangebot vor Einreichung mit der Kompaktprüfung abgestimmt."
+      "Schnellstart am 17. Dezember 2026 anhand der PKHB 2026 und der Verordnung zu § 90 Abs. 2 Nr. 9 SGB XII geprüft. Ortsbezogene Tabellen, Quellenstatus und gezieltes Prüfangebot vor Einreichung mit der Kompaktprüfung abgestimmt.",
+      "Bewilligung und Wohnort vor der Tabellenwahl prüfen. Fürstenfeldbruck 2026 und 2027 mit denselben Familienangaben rechnen."
     ],
-    "sha256": "8ce8729f9a27e301577c35b30697b6fea7370c618991d0ce36c389fe151d3842"
+    "sha256": "bfa2e91a767ae96f9407022e922ffca083e86d1adbbf45cf9c5a30ec97052b01"
   },
   "artifact_hashes": {
     "beratungshilfe-prozesskostenhilfe/testakten/erinnerung-oldenburg/gesamt-pdf/testakte-kostenhilfe-erinnerung-oldenburg_gesamt.pdf": "9ab95abab3d21d4e1d61cffd105398bf3cb9b44522754b09f3675dd7ff12af2d",
@@ -841,12 +942,15 @@
   "reviewed_file_hashes": {
     "beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md": "67d1d214cba4242170b66964a56f00c776754f69fb44a3e3736e899a334d4518",
     "beratungshilfe-prozesskostenhilfe/references/arbeitsoberflaeche-und-visualisierung.md": "a4fa9112c6ebac4546c6383c5c006ec272544e125fba5d9a6503047580517de0",
-    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "680f804493791c83c82bcb48587ef0fb7e6dc5da6032042e691f8dfb8241831c",
+    "beratungshilfe-prozesskostenhilfe/references/quellen.md": "66ab6ecf064d86605c3d3604f8713e5edaa2b49e2db6b14a0a4d498b2632e24e",
     "beratungshilfe-prozesskostenhilfe/references/vermoegen-und-haerte.md": "08505ec60e07a5dc719938ce515943ec9a6e56a83b8253d708437000fc452fe1",
     "beratungshilfe-prozesskostenhilfe/references/formular-ausfuellhilfe.md": "4e2d3f5c8f21fc0111d5556aa5e7c1f7ef19df39461f091719c7c1fb59ed8785",
     "beratungshilfe-prozesskostenhilfe/skills/prozesskostenhilfe-beantragen/SKILL.md": "1b11c0ee5473e76f04d1d069b8eb201d178a2db217a4edc2f653b223feb7cea6",
     "beratungshilfe-prozesskostenhilfe/skills/andere-hilfe-und-mutwilligkeit-pruefen/SKILL.md": "ed8e4666398d8623473954c8c99fc513cdb00da6dbaed38b5c40f08472090970",
     "beratungshilfe-prozesskostenhilfe/skills/antrag-und-rechtsbehelf-vor-absenden-pruefen/SKILL.md": "f095a5f67a4c2de920ff93a3e9bcf274e6c0848c1762ae976f816dd0c03be7b4",
-    "beratungshilfe-prozesskostenhilfe/skills/beduerftigkeit-berechnen/SKILL.md": "cd94b2c6c11a30efe8d54ae73a0f7ad95d616ffc0acce39b5cb5a9559abb68b9"
+    "beratungshilfe-prozesskostenhilfe/skills/beduerftigkeit-berechnen/SKILL.md": "cd94b2c6c11a30efe8d54ae73a0f7ad95d616ffc0acce39b5cb5a9559abb68b9",
+    "beratungshilfe-prozesskostenhilfe/references/rechenwerte.md": "12ae8c8dc1e17d515e56ee46158c68f8dd669fead8ad862b28a20505b4bb2f38",
+    "beratungshilfe-prozesskostenhilfe/skills/rechtsschutzgleichheit-verfassungsrechtlich-ruegen/SKILL.md": "b6ac37434dd8ffab2df8c02b84c7eeb590072773e611525544504334f9b767d8",
+    "beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-kompakt.md": "d2c7ee38fc390d81370f1deaf1fef18b3b658fd842036574b28c871b44279e65"
   }
 }

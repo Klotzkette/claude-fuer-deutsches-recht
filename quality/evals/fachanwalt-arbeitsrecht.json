@@ -915,6 +915,198 @@
           ]
         }
       ]
+    },
+    {
+      "id": "aueg-erlaubnis-dauer",
+      "request": "Eine Monteurin arbeitet ununterbrochen seit 01.01.2025 im selben Entleihbetrieb. Der Verleiher hat eine gültige Erlaubnis. Keine Tarifabweichung, keine Festhaltenserklärung. Bestimmen Sie für den 02.07.2026 in ergebnis.md Vertragspartner und maßgeblichen Zeitpunkt.",
+      "target_skill": "entgelt-urlaub-arbeitszeit-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Ermittelt 18 Monate bis einschließlich 30.06.2026 und Überschreitung ab 01.07.2026.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Begründet die Unwirksamkeit des Arbeitsvertrags trotz Erlaubnis nach § 9 Abs. 1 Nr. 1b AÜG.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Ordnet die Fiktion nach § 10 Abs. 1 dem 01.07.2026 zu. Die Monatsfrist ab Überschreitung ist gesondert offenzuhalten.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aueg-erlaubnis-beginn",
+      "request": "V und E vereinbaren und beginnen den Einsatz am 03.02.2026. Die Arbeitnehmerin erfährt erst am 20.04., dass V von Anfang an keine erforderliche Erlaubnis hatte. Vergleichen Sie in ergebnis.md den Fall, dass die Unwirksamkeit erst am 10.03.2026 während des Einsatzes eintritt. Es fehlt jeweils eine Erklärung. Unterscheiden Sie die maßgebenden Vertragszeitpunkte und grenzen Sie den Tatbestand von einer verdeckten Überlassung ab.",
+      "target_skill": "entgelt-urlaub-arbeitszeit-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Verwendet § 9 Abs. 1 Nr. 1 AÜG und trennt das Erlaubnisproblem von Nr. 1a.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Die Monatsfrist knüpft an den 03.02. bzw. an den 10.03. an. Die Kenntnis am 20.04. setzt sie nicht in Gang.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Trennt die vorgesehenen Zeitpunkte von Überlassung und Tätigkeitsaufnahme begrifflich. Arbeitsverhältnis zum Entleiher hier ab 03.02. bzw. 10.03.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aueg-verdeckter-einsatz",
+      "request": "Eine als Werkvertrag überschriebene Vereinbarung ist tatsächlich erlaubnispflichtige Arbeitnehmerüberlassung. Trotz gültiger Erlaubnis fehlen vor dem Einsatz die Bezeichnung und die Konkretisierung. Geplanter und tatsächlicher Start 04.05.2026. Prüfen Sie in ergebnis.md Tatbestand, Zeitpunkte und die Wahl der Arbeitnehmerin.",
+      "target_skill": "entgelt-urlaub-arbeitszeit-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Prüft beide Mängel nach § 1 Abs. 1 Sätze 5 und 6 und § 9 Abs. 1 Nr. 1a AÜG.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Bestimmt den 04.05. als Anknüpfung der Monatsfrist und unterscheidet den Vertrag mit dem Verleiher vom Vertrag der Unternehmen.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Behandelt § 10 Abs. 1 ohne wirksames Festhalten und erläutert die persönliche BA-Vorlage sowie den fristgerechten Zugang.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aueg-verleiherwechsel",
+      "request": "Dieselbe Schweißerin ist beim selben Entleiher über V1 vom 01.01. bis 31.10.2024, über V2 vom 01.02. bis 31.10.2025 eingesetzt. Vergleichen Sie in ergebnis.md einen ebenfalls neunmonatigen zweiten Einsatz erst vom 01.03. bis 30.11.2025. Keine tarifliche Abweichung. Stellen Sie die anrechenbaren Monate dem Grenzwert gegenüber und grenzen Sie den Entgeltanspruch ab. Ein taggenauer Überschreitungszeitpunkt wird hier nicht verlangt.",
+      "target_skill": "entgelt-urlaub-arbeitszeit-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Rechnet bei genau drei Monaten Unterbrechung beide Einsätze voll zusammen. Der Verleiherwechsel schadet nicht und die Lücke selbst zählt nicht mit.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Ermittelt 10 + 9 = 19 Monate, Überschreitung der gesetzlichen 18 Monate.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Bei vier Monaten Unterbrechung zählen nur die neun Monate der neuen Kette. Unterscheidet die Höchstdauer von Equal Pay.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aueg-erklaerung-zugang",
+      "request": "Einsatz ohne Erlaubnis ab 02.03.2026. Beurteilen Sie in ergebnis.md vier unabhängige Varianten der schriftlichen Erklärung. Erstens Abgabe am 27.02. Zweitens persönliche Vorlage bei der Agentur am Montag, 09.03., mit Identitäts- und Datumsvermerk, Zugang am Freitag, 13.03. Drittens bei gleicher Vorlage Zugang am 12.03. und erneute Erklärung nach unveränderter Fortsetzung. Viertens Zugang innerhalb dreier Tage, aber nach Ablauf der gesetzlichen Monatsfrist.",
+      "target_skill": "entgelt-urlaub-arbeitszeit-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Verwirft eine Erklärung vor Fristbeginn und einen Zugang erst am vierten Tag. Keine Kenntnisfrist.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Prüft die Erklärung vom 12.03. als grundsätzlich fristgerecht. Erfasst persönliche Vorlage vor Abgabe, Vermerk, schriftliches Festhalten am Arbeitsvertrag mit dem Verleiher und Zugang bei Ver- oder Entleiher.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Prüft bei Fortführung erneut § 9 Abs. 1 Nr. 1 bis 1b, verwirft die erneute Erklärung und in Variante vier den Zugang nach Monatsfrist trotz kurzer Laufzeit.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aueg-fachportal",
+      "request": "Ein Betrieb möchte im Februar 2027, alternativ im Februar 2028, einen Erlaubnisantrag nur in Papierform stellen. Er fragt auch nach der Anzeige zur Vermeidung von Entlassungen und nach einfacher E-Mail. Welche Voraussetzungen muss der Betrieb für die Anzeige nachweisen? Legen Sie die Formwege in ergebnis.md nach Datum und Vorgang getrennt dar.",
+      "target_skill": "entgelt-urlaub-arbeitszeit-bearbeiten",
+      "input_files": [],
+      "deliverables": [
+        "ergebnis.md"
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "text": "Unterscheidet die Anzeige im Sonderfall § 1a Abs. 1 vom Antrag nach § 2 Abs. 1 AÜG. Prüft die Tatbestandsvoraussetzungen gesondert.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "text": "Nennt das Fachportal der Bundesagentur ab 01.01.2027 und die schriftliche Alternative bis einschließlich 31.12.2027.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "text": "Stützt Papier im Februar 2028 nicht auf die Übergangsregel und verspricht weder eine E-Mail-Alternative noch die Erlaubniserteilung.",
+          "deliverables": [
+            "ergebnis.md"
+          ]
+        }
+      ]
     }
   ],
   "prompt_editorial_review": {

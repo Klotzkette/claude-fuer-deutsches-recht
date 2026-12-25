@@ -12,7 +12,7 @@ Dieser Skill greift, wenn ein Bieter, ein Auftraggeber oder ein Beigeladener nic
 ## Normenanker
 
 - § 97 Abs. 1 und 2 GWB: Wettbewerb, Transparenz, Gleichbehandlung.
-- § 97 Abs. 4 GWB: Losbildung und Mittelstandsschutz.
+- [Losprüfung](../losbildung-mittelstandsfoerderung/FACHINHALT.md) nach § 187 Abs. 2 GWB zeitlich zuordnen. Bei Einleitung vor dem 01.07.2026 § 97 Abs. 4 GWB a.F. auch für die spätere Nachprüfung beachten. Bei Einleitung ab diesem Tag zwischen Mittelstandsinteressen (§ 97 Abs. 4 GWB) und Losgrundsatz samt Ausnahmen (§ 97a GWB) unterscheiden.
 - § 106 GWB: Oberschwellenbereich als Eingang zum Nachprüfungsrecht.
 - § 134 GWB: Vorinformation und Stillhaltefrist.
 - § 160 Abs. 1 bis 3 GWB: Nachprüfungsantrag, Antragsbefugnis, Rügeobliegenheit und Präklusion.

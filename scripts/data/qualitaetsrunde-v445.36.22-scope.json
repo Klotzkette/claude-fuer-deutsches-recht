@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "tag": "qualitaetsrunde-v445.36.22",
+  "version": "445.36.22",
+  "title": "Arbeitsrecht, Lohnabrechnung und Vergaberecht 445.36.22",
+  "plugins": [
+    {
+      "name": "arbeitsrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "arbeitsrecht-schnellstart.md": "3b1c0bb6b4a78447462a18582b98b9522113bb47687f2f72b14e981deb74f6de",
+        "arbeitsrecht-werkstatt.md": "117b3048e7b1399bec0855b5efda5e459912047723fc3174d547e9fd7ed17393"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "5c6638666a94abb04cad71bb4f1ffc1e6ef8736eb4474607f628365188db6b10"
+        }
+      }
+    },
+    {
+      "name": "fachanwalt-arbeitsrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "fachanwalt-arbeitsrecht-hauptproblem.md": "963d4c6c4dc29182350419462eb6aa7340641652a17e3bb91ecb1ab4bc0797e5",
+        "fachanwalt-arbeitsrecht-schnellstart.md": "85087718548b539a973b3ba2d2fabd90069be98c59fc089b604fbed4255e9f11",
+        "fachanwalt-arbeitsrecht-werkstatt.md": "992a9307a78b1c6b8f5f2631a8989c0cea1762ff063ffcfbb7769c1c7f4f3c1f"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "f217e26fab916fb01e37c7b56f13ab6ba8be7b13906ed88be54f82a1ae19d536"
+        }
+      }
+    },
+    {
+      "name": "fachanwalt-vergaberecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "fachanwalt-vergaberecht-hauptproblem.md": "12a66e3269643bed0147a945ec2987d3d053fe365fdf1ade497755b115b9b0a8",
+        "fachanwalt-vergaberecht-schnellstart.md": "1e8dc447b0902688bf9674b72ec0ca3350ae39029b69a071a94fc3c1af848e54",
+        "fachanwalt-vergaberecht-werkstatt.md": "44b2c0d7d6e88101e1cd99769f5efc4322289b807dedf312e587b29e4ef8fe8a"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "9af56f259b2ee008658520ad5bb004fc883f2317b827fdfbf77b51de82d289f5"
+        }
+      }
+    },
+    {
+      "name": "steuerrecht-anwalt-und-berater",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "steuerrecht-anwalt-und-berater-hauptproblem.md": "14f1fc13848ca92be91b304293e2d0c23100ddb00ec3f48871d38284ee90152e",
+        "steuerrecht-anwalt-und-berater-schnellstart.md": "5c896243995adae199432d1e7ccade1e80c16c746aac49d0b43fc3902ec034aa",
+        "steuerrecht-anwalt-und-berater-werkstatt.md": "7474b3baeb5ff3200ad2870efcedc220b73ce33133b315002c76fc5591dd1d55"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "562f8ddac5ac598c5bc4743746923460161e2dff0a2a8d3e6f7f8216fe389f5f"
+        }
+      }
+    }
+  ]
+}

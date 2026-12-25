@@ -2,7 +2,7 @@
 
 **Hauptskill** · [Beratungshilfe und Prozesskostenhilfe vom Antrag bis zum Rechtsbehelf bearbeiten (Markdown)](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md) · [Einzelaufgabe wählen](#skills-in-diesem-plugin) · [Testakten](../beratungshilfe-prozesskostenhilfe/testakten/README.md)
 
-**17 Skills** · Stand `v1.1.2`
+**17 Skills** · Stand `v1.2.0`
 
 [Repository-Start](../README.md) · [Skill-Gesamtübersicht](../SKILLS.md) · [Plugin-README](../beratungshilfe-prozesskostenhilfe/README.md) · [Download-Index](../ASSET_INDEX.md) · [Testakten](../testakten/README.md)
 
@@ -15,7 +15,7 @@
 | **Kleiner Prompt (Schnellstart)** | Markdown | [`beratungshilfe-prozesskostenhilfe-schnellstart.md` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-schnellstart.md) |
 | **Derselbe Schnellstart-Prompt als Text** | TXT | [`beratungshilfe-prozesskostenhilfe-schnellstart.txt` herunterladen](https://klotzkette.github.io/claude-fuer-deutsches-recht/download.html?path=beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-schnellstart.txt) |
 | **Alle Skills als Markdown** | ZIP | [alle-skills-markdown.zip](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/alle-skills-markdown.zip) |
-| **Plugin (installierbar)** | ZIP | [beratungshilfe-prozesskostenhilfe.zip](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/beratungshilfe-prozesskostenhilfe-v1.1.3/beratungshilfe-prozesskostenhilfe.zip) |
+| **Plugin (installierbar)** | ZIP | [beratungshilfe-prozesskostenhilfe.zip](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/beratungshilfe-prozesskostenhilfe-v1.2.0/beratungshilfe-prozesskostenhilfe.zip) |
 
 ## So benutzt man einen Skill
 

@@ -1,23 +1,29 @@
 # Rechenwerte mit Stand und Fundstelle
 
-Die Freibeträge wurden am 13. Dezember 2026 anhand der amtlichen Bekanntmachung und § 115 Abs. 1 ZPO abgeglichen. Die übrigen Werte tragen ihre jeweiligen Fundstellen. Die Werte ändern sich, meist zum 1. Januar. Prüfe vor jeder Berechnung die aktuelle Fassung und schreibe den Stand unter das Ergebnis. Maßgeblich sind die Beträge im Zeitpunkt der Bewilligung (§ 115 Abs. 1 Satz 4 ZPO).
+Stand der Freibetragsprüfung 25.12.2026. Dokumentiere für jede Rechnung die verwendete Fassung und die Belege. Prüfe bei Änderungen einer laufenden Bewilligung § 120a ZPO gesondert.
 
 <a id="freibetraege"></a>
 
 ## 1. Freibeträge nach § 115 Abs. 1 ZPO
 
-Quelle: Prozesskostenhilfebekanntmachung 2026 vom 19.12.2025, BGBl. 2025 I Nr. 360. [Text](https://www.gesetze-im-internet.de/pkhb_2026/) Die Beträge gelten ab 1. Januar 2026 und sind gegenüber 2025 unverändert. Eine Bekanntmachung für 2027 war am 11.12.2026 nicht auffindbar; sie erscheint üblicherweise in der zweiten Dezemberhälfte. Suche vor jeder Berechnung ab Januar 2027 nach „Prozesskostenhilfebekanntmachung 2027".
+[Bekanntmachung vom 19.12.2025](https://www.recht.bund.de/bgbl/1/2025/360/regelungstext.pdf?__blob=publicationFile&v=1) · [Bekanntmachung vom 18.12.2026](https://www.recht.bund.de/bgbl/1/2026/420/regelungstext.pdf?__blob=publicationFile&v=1) · [§ 115 ZPO](https://www.gesetze-im-internet.de/zpo/__115.html)
 
-| Freibetrag | Bund | LK Fürstenfeldbruck | Stadt München | LK München |
+Bei offenem Bewilligungsdatum zum Jahreswechsel für den Landkreis Fürstenfeldbruck zwei Varianten rechnen. Das Antragsdatum genügt nicht. Der Tabellenwechsel erhöht die Rate nicht automatisch. Bei laufender Bewilligung zählen Änderungen der Freibeträge nach § 115 Abs. 1 Satz 3 Nr. 1 Buchst. b und Nr. 2 ZPO nur auf Antrag und nur bei vollständigem Wegfall der Monatsrate (§ 120a Abs. 1 Satz 2 ZPO). Wesentliche Änderungen der persönlichen oder wirtschaftlichen Lage gesondert prüfen.
+
+**Freibeträge für Bewilligungen 2026 und 2027** nach Wohnsitz (§ 115 Abs. 1 ZPO). Fürstenfeldbruck 2026 eigene Spalte, 2027 Bund. München nach Stadt oder Landkreis. Sonst Bund. Andere Jahre prüfen.
+
+Prozesskostenhilfebekanntmachung 2026 (BGBl. 2025 I Nr. 360) und Prozesskostenhilfebekanntmachung 2027 (BGBl. 2026 I Nr. 420, Nr. 2).
+
+| Freibetrag | Bund | LK Fürstenfeldbruck nur 2026 | Stadt München | LK München |
 | --- | ---: | ---: | ---: | ---: |
-| Erwerbstätige (Satz 3 Nr. 1 Buchst. b) | 282 Euro | 295 Euro | 296 Euro | 290 Euro |
-| Partei, Ehegatte oder Lebenspartner (Nr. 2 Buchst. a) | 619 Euro | 649 Euro | 650 Euro | 637 Euro |
-| unterhaltsberechtigte Erwachsene (Nr. 2 Buchst. b) | 496 Euro | 520 Euro | 519 Euro | 510 Euro |
-| Jugendliche vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres | 518 Euro | 540 Euro | 541 Euro | 534 Euro |
-| Kinder vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres | 429 Euro | 443 Euro | 446 Euro | 441 Euro |
-| Kinder bis zur Vollendung des sechsten Lebensjahres | 393 Euro | 408 Euro | 407 Euro | 404 Euro |
+| Erwerbstätige | 282 Euro | 295 Euro | 296 Euro | 290 Euro |
+| Partei, Ehegatte oder Lebenspartner | 619 Euro | 649 Euro | 650 Euro | 637 Euro |
+| Unterhaltsberechtigte ab 18 | 496 Euro | 520 Euro | 519 Euro | 510 Euro |
+| 14–17 Jahre | 518 Euro | 540 Euro | 541 Euro | 534 Euro |
+| 6–13 Jahre | 429 Euro | 443 Euro | 446 Euro | 441 Euro |
+| 0–5 Jahre | 393 Euro | 408 Euro | 407 Euro | 404 Euro |
 
-Maßgeblich sind der Bewilligungszeitpunkt und bei erhöhten örtlichen Regelsätzen der Wohnsitz der Partei (§ 115 Abs. 1 Satz 4 und 5 ZPO).
+**Kontrollrechnung für Fürstenfeldbruck.** Nach sämtlichen sonstigen Abzügen einschließlich etwaiger Mehrbedarfe bleiben 1.520 Euro vor den drei folgenden Freibeträgen. Die Partei ist erwerbstätig und unterhält ein sechsjähriges Kind ohne eigenes Einkommen. Keine Geldrente. Bei Bewilligung 2026 verbleiben 1.520 − 295 − 649 − 443 = 133 Euro, bei Bewilligung 2027 dagegen 1.520 − 282 − 619 − 429 = 190 Euro. Daraus folgen rechnerisch 66 bzw. 95 Euro Monatsrate. Vermögenseinsatz und Kostengrenze bleiben gesonderte Schritte.
 
 ## 2. Raten nach § 115 Abs. 2 ZPO
 

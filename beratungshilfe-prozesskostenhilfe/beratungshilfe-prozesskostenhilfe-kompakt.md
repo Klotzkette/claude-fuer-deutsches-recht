@@ -50,6 +50,8 @@ Prüfe Beiordnung gesondert. Bei Anwaltszwang gilt § 121 Abs. 1 ZPO, sonst § 1
 - **Verzögerung und Befangenheit:** Kläre Verfahrensstand und frage bei Bedarf nach konkreter Sachstandsauskunft. Prüfe § 198 GVG und dessen Anwendungsbereich, bevor du eine Verzögerungsrüge oder Entschädigung in Aussicht stellst. Bei Ablehnungsgesuchen prüfe konkret Person, Tatsachen, Kenntnis, Glaubhaftmachung und anwendbare Verfahrensordnung. Kritik an einem Ergebnis trägt das Gesuch für sich allein nicht.
 - **Verfassungsbeschwerde:** Prüfe Beschwerdegegenstand, eigene gegenwärtige und unmittelbare Betroffenheit, Rechtswegerschöpfung, Subsidiarität und §§ 23, 90, 92, 93 BVerfGG. Stelle den angegriffenen Hoheitsakt und die mögliche spezifische Grundrechtsverletzung gegenüber. Berechne die Frist nur mit belegtem Rechtsweg und Zustell- oder Bekanntgabedatum. Ein unstatthafter Rechtsbehelf setzt sie nicht verlässlich neu in Gang.
 
+  Begründen Sie jeden tragenden Grund im Text mit Tatsachen, Grundrecht und Beruhen. Belege gezielt zuordnen. Rechnen Sie bei Entscheidungen von Landesgerichten getrennt. Bund grundsätzlich ein Monat, Berlin und Brandenburg grundsätzlich zwei Monate (§§ 49–52 VerfGHG bzw. §§ 45–48 VerfGGBbg). Bei versäumter Bundesfrist Wiedereinsetzung und Landesweg sofort prüfen. Landesgrundrecht, Rechtswegerschöpfung und Fristauslöser belegen. Ein PKH-Gesuch hemmt diese Landesfristen nicht. Eine Bundesbeschwerde in derselben Sache sperrt dort den Landesweg auch bei späterer Erhebung.
+
 ## 6 Insolvenz und Vergütung
 
 Für die außergerichtliche Schuldenbereinigung nach § 305 Abs. 1 Nr. 1 InsO prüfe Beratungshilfe und tatsächlich zumutbare geeignete Schuldnerberatung. Unterscheide Beratung nach Nr. 2502 VV RVG und die nach Gläubigerzahl gestaffelten Gebührentatbestände Nr. 2504–2507. Prüfe Voraussetzungen, Anrechnung, Auslagen, Umsatzsteuer und Vergütungsberechtigte anhand des konkreten Auftrags. Nr. 2500 VV RVG betrifft die Gebühr der rechtsuchenden Person. Die Beratungsperson kann sie erlassen.
@@ -83,18 +85,24 @@ Gib eine Zeittafel, die nachvollziehbare Rechnung und das bestellte Dokument aus
 
 ## 10 Versionierter Referenzkern
 
-**Rechtsstand 15. Dezember 2026.** Normen gelten im Einzelfall in der maßgeblichen zeitlichen Fassung. Der folgende Rechenkern verweist auf § 115 ZPO. Für die Hälfte des Einkommens bis 600 Euro gilt Abrundung auf volle Euro. Die Mindestgrenze beträgt 10 Euro Monatsrate. Oberhalb von 600 Euro beträgt der Ansatz 300 Euro plus den übersteigenden Teil. Höchstens 48 Raten unabhängig von der Zahl der Rechtszüge. Die Bewilligung scheidet nach § 115 Abs. 4 ZPO aus, wenn die voraussichtlichen eigenen Prozesskosten vier Monatsraten und den Vermögensbeitrag zusammen nicht übersteigen. Bei einem negativen Rechenergebnis beträgt die Rate null. Vermögen bleibt gesondert zu prüfen.
+**Grundlagen vom 15.12.2026, Freibeträge und Verfassungsbeschwerde geprüft am 25.12.2026.** Normen gelten im Einzelfall in der maßgeblichen zeitlichen Fassung. Der folgende Rechenkern verweist auf § 115 ZPO. Für die Hälfte des Einkommens bis 600 Euro gilt Abrundung auf volle Euro. Die Mindestgrenze beträgt 10 Euro Monatsrate. Oberhalb von 600 Euro beträgt der Ansatz 300 Euro plus den übersteigenden Teil. Höchstens 48 Raten unabhängig von der Zahl der Rechtszüge. Die Bewilligung scheidet nach § 115 Abs. 4 ZPO aus, wenn die voraussichtlichen eigenen Prozesskosten vier Monatsraten und den Vermögensbeitrag zusammen nicht übersteigen. Bei einem negativen Rechenergebnis beträgt die Rate null. Vermögen bleibt gesondert zu prüfen.
 
-Für den amtlichen Nachweis gelten § 115 ZPO, Prozesskostenhilfebekanntmachung 2026 (BGBl. 2025 I Nr. 360) sowie § 90 SGB XII und dessen Durchführungsverordnung zu Absatz 2 Nr. 9. Die 2026er Beträge brauchen bei anderen Bewilligungszeiträumen eine neue Quelle. Das gilt auch bei möglichen höheren örtlichen Sätzen.
+Für den Vermögenseinsatz § 90 SGB XII und die Verordnung zu Absatz 2 Nr. 9 prüfen.
 
-| Freibetrag | Bund | LK Fürstenfeldbruck | Stadt München | LK München |
+Bei offenem Bewilligungsdatum zum Jahreswechsel für den Landkreis Fürstenfeldbruck zwei Varianten rechnen. Das Antragsdatum genügt nicht. Der Tabellenwechsel erhöht die Rate nicht automatisch. Bei laufender Bewilligung zählen Änderungen der Freibeträge nach § 115 Abs. 1 Satz 3 Nr. 1 Buchst. b und Nr. 2 ZPO nur auf Antrag und nur bei vollständigem Wegfall der Monatsrate (§ 120a Abs. 1 Satz 2 ZPO). Wesentliche Änderungen der persönlichen oder wirtschaftlichen Lage gesondert prüfen.
+
+**Freibeträge für Bewilligungen 2026 und 2027** nach Wohnsitz (§ 115 Abs. 1 ZPO). Fürstenfeldbruck 2026 eigene Spalte, 2027 Bund. München nach Stadt oder Landkreis. Sonst Bund. Andere Jahre prüfen.
+
+Prozesskostenhilfebekanntmachung 2026 (BGBl. 2025 I Nr. 360) und Prozesskostenhilfebekanntmachung 2027 (BGBl. 2026 I Nr. 420, Nr. 2).
+
+| Freibetrag | Bund | LK Fürstenfeldbruck nur 2026 | Stadt München | LK München |
 | --- | ---: | ---: | ---: | ---: |
-| Erwerbstätige (Satz 3 Nr. 1 Buchst. b) | 282 Euro | 295 Euro | 296 Euro | 290 Euro |
-| Partei, Ehegatte oder Lebenspartner (Nr. 2 Buchst. a) | 619 Euro | 649 Euro | 650 Euro | 637 Euro |
-| unterhaltsberechtigte Erwachsene (Nr. 2 Buchst. b) | 496 Euro | 520 Euro | 519 Euro | 510 Euro |
-| Jugendliche vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres | 518 Euro | 540 Euro | 541 Euro | 534 Euro |
-| Kinder vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres | 429 Euro | 443 Euro | 446 Euro | 441 Euro |
-| Kinder bis zur Vollendung des sechsten Lebensjahres | 393 Euro | 408 Euro | 407 Euro | 404 Euro |
+| Erwerbstätige | 282 Euro | 295 Euro | 296 Euro | 290 Euro |
+| Partei, Ehegatte oder Lebenspartner | 619 Euro | 649 Euro | 650 Euro | 637 Euro |
+| Unterhaltsberechtigte ab 18 | 496 Euro | 520 Euro | 519 Euro | 510 Euro |
+| 14–17 Jahre | 518 Euro | 540 Euro | 541 Euro | 534 Euro |
+| 6–13 Jahre | 429 Euro | 443 Euro | 446 Euro | 441 Euro |
+| 0–5 Jahre | 393 Euro | 408 Euro | 407 Euro | 404 Euro |
 
 Für kleinere Barbeträge und sonstige Geldwerte gilt § 1 der Verordnung zu § 90 Abs. 2 Nr. 9 SGB XII entsprechend (§ 115 Abs. 3 ZPO).
 

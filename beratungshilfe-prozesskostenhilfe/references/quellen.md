@@ -34,7 +34,7 @@ Ergänzung und Glaubhaftmachung: § 4 Abs. 4 und 5 BerHG [Gesetzestext](https://
 
 ## 3. Bedürftigkeit
 
-§ 1 Abs. 2 BerHG; § 115 ZPO; § 82 Abs. 2, § 90 SGB XII; Verordnung zu § 90 Abs. 2 Nr. 9 SGB XII. [Verordnung](https://www.gesetze-im-internet.de/bshg_88abs2dv_1988/__1.html) Prozesskostenhilfebekanntmachung des laufenden Jahres. [PKHB 2026](https://www.gesetze-im-internet.de/pkhb_2026/)
+§ 1 Abs. 2 BerHG; § 115 ZPO; § 82 Abs. 2, § 90 SGB XII; Verordnung zu § 90 Abs. 2 Nr. 9 SGB XII. [Verordnung](https://www.gesetze-im-internet.de/bshg_88abs2dv_1988/__1.html) Bewilligungsdatum und Wohnsitz nach [§ 115 Abs. 1 Sätze 4–5 ZPO](https://www.gesetze-im-internet.de/zpo/__115.html). [PKHB 2026, BGBl. 2025 I Nr. 360](https://www.recht.bund.de/bgbl/1/2025/360/regelungstext.pdf?__blob=publicationFile&v=1) · [PKHB 2027, BGBl. 2026 I Nr. 420, Nr. 1–3](https://www.recht.bund.de/bgbl/1/2026/420/regelungstext.pdf?__blob=publicationFile&v=1). Im Landkreis Fürstenfeldbruck gelten ab 01.01.2027 die Bundesbeträge. [Rechenwerte nach Wohnort und Jahr](rechenwerte.md#freibetraege).
 
 Vertiefung: [Vermögenseinsatz und Härte](vermoegen-und-haerte.md).
 
@@ -245,6 +245,16 @@ Art. 3 Abs. 1, Art. 19 Abs. 4, Art. 20 Abs. 1 und 3, Art. 103 Abs. 1 GG; § 23, 
 - BVerfG, Beschluss vom 26.04.1999 – 1 BvR 467/99, Rn. 3: Gegen andauerndes Unterlassen ist die Verfassungsbeschwerde ohne Frist zulässig. [Gerichtstext](https://www.bverfg.de/e/rk19990426_1bvr046799)
 - § 93d Abs. 1 BVerfGG; § 63 Abs. 2 Buchst. a, § 64 Abs. 2 GOBVerfG (Allgemeines Register nur bei offensichtlicher Unzulässigkeit oder Aussichtslosigkeit; Übertragung ins Verfahrensregister auf Verlangen). [§ 63](https://www.gesetze-im-internet.de/bverfggo_2015/__63.html) [§ 64](https://www.gesetze-im-internet.de/bverfggo_2015/__64.html)
 - Landesverfassungsbeschwerde: § 53 Abs. 1 VerfGHG NRW; VerfGH Nordrhein-Westfalen, Beschluss vom 12.11.2019 – VerfGH 11/19.VB-1, unter II. 4.: Die Folgen einer Verfassungsbeschwerde zum Bundesverfassungsgericht für die Landesverfassungsbeschwerde regelt allein § 53 Abs. 1 letzter Halbsatz VerfGHG. [Gerichtstext](https://www.verfgh.nrw.de/rechtsprechung/entscheidungen/2019/191112_11_19_VB-1.pdf)
+
+**Begründung und Belege bei der Kostenhilfeentscheidung.** [§ 23 BVerfGG](https://www.gesetze-im-internet.de/bverfgg/__23.html), [§ 92 BVerfGG](https://www.gesetze-im-internet.de/bverfgg/__92.html) und [§ 93 BVerfGG](https://www.gesetze-im-internet.de/bverfgg/__93.html). Die folgenden Entscheidungen betreffen die allgemeine Substantiierung, keine eigenständige Prüfung der Bedürftigkeit.
+
+- [BVerfG, Beschluss vom 20.06.2007 – 2 BvR 1042/07, Rn. 6–7](https://www.bverfg.de/e/rk20070620_2bvr104207). Der Vortrag muss selbst erkennen lassen, aus welchen Tatsachen sich eine Grundrechtsverletzung ergeben soll. Ein unspezifischer Verweis auf die Verfahrensakte reicht dafür nicht.
+- [BVerfG, Beschluss vom 20.03.2012 – 2 BvR 1382/09, Rn. 3–5](https://www.bverfg.de/e/rk20120320_2bvr138209). Auch ein in den Text kopierter Aktenbestand kann die fallbezogene Begründung vermissen lassen. Gezielte Zitate und Nachweise bleiben möglich.
+
+**Wegewahl bei Entscheidungen von Landesgerichten.** [§ 90 Abs. 3 BVerfGG](https://www.gesetze-im-internet.de/bverfgg/__90.html) lässt die landesrechtlichen Regeln unberührt. Für Berlin und Brandenburg jeweils Erhebung, Begründung, Fristbeginn und Stand einer Bundesbeschwerde getrennt belegen.
+
+- [Berlin, §§ 21, 49–52 VerfGHG, Fassung vom 29.04.2026](https://www.parlament-berlin.de/media/download/11251#page=24) und [Gerichtshinweise, insbesondere Nr. 3 und 9](https://www.berlin.de/gerichte/sonstige-gerichte/verfassungsgerichtshof/artikel.265306.php). Beizufügende Kopien, Darstellung des wesentlichen Inhalts und fortwirkende Sperre auch nach Rücknahme einer Bundesbeschwerde beachten.
+- [Brandenburg, §§ 20, 45–48 VerfGGBbg](https://bravors.brandenburg.de/gesetze/verfggbbg) und [Hinweise des Verfassungsgerichts](https://verfassungsgericht.brandenburg.de/verfgbbg/de/ueber-uns/aufgaben-und-stellung/besonderheiten-der-verfassungsbeschwerde/). Erhebung und Begründung in der Frist sichern. Die Berliner Hinweise zur Rücknahme sind keine brandenburgische Rechtsquelle.
 
 <a id="untaetigkeit"></a>
 

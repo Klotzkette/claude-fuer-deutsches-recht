@@ -7,7 +7,7 @@ description: "Für DRV-Sozialversicherungsprüfung — Steuerberater-Begleitung:
 
 ## Fachlicher Anker
 
-- **Normen:** § 6a, § 28p SGB IV, § 266a StGB.
+- **Normen:** §§ 6a, 8, 25, 28d, 28e und 28p SGB IV, § 1 MiLoV5, § 266a StGB.
 - **Entscheidungs-/Quellenanker:** Tragende Rechtsprechung nur mit Gericht, Datum, Aktenzeichen und frei prüfbarer Quelle einsetzen; keine Entscheidung aus Modellwissen erzwingen.
 - **Quellenhygiene:** `references/quellenhygiene.md` und `references/zitierweise.md` beachten.
 
@@ -27,17 +27,23 @@ description: "Für DRV-Sozialversicherungsprüfung — Steuerberater-Begleitung:
 
 - **§ 28p SGB IV** — Turnusmäßige Prüfung mindestens alle 4 Jahre durch DRV.
 - **§ 28a SGB IV** — Meldepflichten Arbeitgeber.
-- **§ 28d SGB IV** — Beitragsschuldner (regelmäßig AG für AG- und AN-Anteil).
-- **§ 28e SGB IV** — Beitragsforderung.
+- [§ 28d SGB IV](https://www.gesetze-im-internet.de/sgb_4/__28d.html) bestimmt, welche Beiträge als Gesamtsozialversicherungsbeitrag gezahlt werden.
+- [§ 28e Abs. 1 SGB IV](https://www.gesetze-im-internet.de/sgb_4/__28e.html) regelt die Zahlungspflicht. Regelmäßig hat der Arbeitgeber den Gesamtsozialversicherungsbeitrag zu zahlen.
+
 - **§ 7 SGB IV** — Beschäftigung; Abgrenzung Selbständigkeit/Beschäftigung.
 - **§ 7a SGB IV** — Statusfeststellungsverfahren (Clearingstelle DRV).
 - **§ 266a StGB** — Vorenthalten und Veruntreuen von Arbeitsentgelt; **Arbeitnehmeranteil** SV-Beiträge **strikt** unabhängig von Liquidität.
 - **§ 14 Abs. 2 SGB IV** — Phantomlohn: tatsächlich gezahlt = Mindestlohn × Stunden, auch wenn vertraglich weniger; Differenzbeitragspflicht.
-- **MiLoG** — Mindestlohngesetz; Anpassung Mindestlohn jährlich (12.82 EUR seit 1.1.2025; 13.90 EUR ab 1.1.2026).
-- **§ 8 Abs. 1 Nr. 1 SGB IV** — Mini-Job-Grenze (538 EUR seit 1.10.2022; dynamisch an Mindestlohn).
-- **§ 22 SGB IV** — Verjährung Beitragsforderung: vier Jahre (regelmäßig); 30 Jahre bei Vorsatz.
+- [§ 1 MiLoV5](https://www.gesetze-im-internet.de/milov5/__1.html) setzt den allgemeinen Mindestlohn ab 01.01.2026 auf 13,90 EUR und ab 01.01.2027 auf 14,60 EUR brutto je Zeitstunde fest.
+- [§ 8 Abs. 1 Nr. 1, Abs. 1a, 1b und 2 SGB IV](https://www.gesetze-im-internet.de/sgb_4/__8.html) regelt die geringfügig entlohnte Beschäftigung, die dynamische Grenze, unvorhersehbare Überschreitungen und die Zusammenrechnung.
 
-## Prüfungs-Schwerpunkte 2026
+### Beitragsverjährung
+
+Ermittle je Beitrag die Fälligkeit. Nach [§ 25 Abs. 1 SGB IV](https://www.gesetze-im-internet.de/sgb_4/__25.html) laufen ab Ende des Fälligkeitsjahres regelmäßig vier Jahre, bei vorsätzlich vorenthaltenen Beiträgen dreißig Jahre. Begründe den Vorsatz gesondert. Bei Fälligkeit 2026 ergeben sich vor weiteren Fristprüfungen rechnerisch der 31.12.2030 bzw. der 31.12.2056. Letzterer ist ein Sonntag. Prüfe die Anwendbarkeit von [§ 26 Abs. 1 und 3 SGB X](https://www.gesetze-im-internet.de/sgb_10/__26.html). Greift die Fristverschiebung nach Absatz 3, ist wegen Neujahr bei gleichbleibendem Recht der 02.01.2057 der nächste Werktag. Sichere den Anspruch vorsorglich vor dem Jahreswechsel.
+
+Prüfe Hemmung, Ablaufhemmung und Neubeginn separat nach § 25 Abs. 2 SGB IV. Bei der Arbeitgeberprüfung erfasse Beginn beim Arbeitgeber oder der beauftragten Abrechnungsstelle und Bekanntgabe des Beitragsbescheids. Die Prüfungshemmung endet spätestens sechs Kalendermonate nach Prüfungsabschluss. Bei verzögertem Beginn ohne Verantwortlichkeit der Prüfstelle zählt der ursprünglich angekündigte Tag. Unterbricht die Prüfstelle die Prüfung unmittelbar nach Beginn aus von ihr zu vertretenden Gründen für mehr als sechs Monate, greift die Prüfungshemmung nicht.
+
+## Prüfungs-Schwerpunkte
 
 ### Schwerpunkt 1 — Statusfeststellung
 
@@ -49,7 +55,7 @@ DRV prüft, ob als "freie Mitarbeiter" beschäftigte Personen tatsächlich abhä
 - Keine eigene Betriebsstätte
 - Exklusivität für einen Auftraggeber
 
-Folge bei Umqualifizierung: Nachzahlung Beiträge **rückwirkend bis 4 Jahre** (bei Vorsatz 30 Jahre).
+Bei Umqualifizierung die betroffenen Beitragsmonate, ihre Fälligkeit und die Verjährung einzeln prüfen. Der Prüfturnus bestimmt keine starre Nachforderungsdauer.
 
 ### Schwerpunkt 2 — GmbH-Geschäftsführer (SV-Status)
 
@@ -58,9 +64,11 @@ Folge bei Umqualifizierung: Nachzahlung Beiträge **rückwirkend bis 4 Jahre** (
 
 ### Schwerpunkt 3 — Mini-/Midijob und Mindestlohn-Differenz
 
-- Mini-Job-Grenze 538 EUR (dynamisch); Überschreitung → reguläre SV-Pflicht ab Stunde 1.
-- Mindestlohn-Differenz: tatsächliche Auszahlung muss ≥ Mindestlohn × Arbeitsstunden sein; sonst Phantomlohn-Nachzahlung.
-- DRV-Praxis: Stichproben Lohnabrechnung + Stundenaufzeichnungen.
+1. **Leistung und Zahlung.** Gleiche Tagesstunden, Verträge, Abrechnung und Zahlungsnachweis je Leistungsmonat ab. Ermittle den Bruttoanspruch zum jeweiligen Stundensatz, das tatsächlich anrechenbare Brutto und den offenen Rest getrennt. Prüfe die beitragsrechtlichen Folgen eigenständig.
+2. **Regelmäßiges Entgelt.** Prognostiziere das regelmäßige monatliche Arbeitsentgelt einschließlich vorhersehbarer Sonderzahlungen. Die Grenze ist der Mindestlohn × 130 / 3, auf volle Euro aufgerundet. Sie beträgt ab 01.10.2022 520 EUR, ab 01.01.2024 538 EUR, ab 01.01.2025 556 EUR, ab 01.01.2026 603 EUR und ab 01.01.2027 633 EUR. Gleichheit genügt. Regelmäßig 633,01 EUR liegen 2027 darüber.
+3. **Unerwartete Mehrarbeit.** Dokumentiere Anlass und Vorhersehbarkeit. Bei sonst bestehendem Minijob erlaubt § 8 Abs. 1b im für den jeweiligen Abrechnungszeitraum gebildeten Zeitjahr höchstens zwei Kalendermonate mit unvorhersehbarer Überschreitung um jeweils höchstens eine weitere Monatsgrenze. Bei 600 EUR und einmal unerwartet 400 EUR zusätzlich im Jahr 2027 betragen die Einnahmen 1.000 EUR und die Überschreitung 367 EUR. Bei erfüllten Voraussetzungen bleibt der Minijob bestehen. Dauerhaft vorhersehbare 650 EUR sind kein solcher Ausnahmefall.
+4. **Mehrere Beschäftigungen.** Erfasse Arbeitgeber und parallele Zeiträume. Rechne jeweils die Beschäftigungen gleicher Art nach Nr. 1 bzw. Nr. 2 zusammen. Bei einer nicht geringfügigen Beschäftigung bleibt von den geringfügig entlohnten Beschäftigungen eine von der Zusammenrechnung ausgenommen. Prüfe die Folgen je Versicherungszweig.
+5. **Zeitpunkt.** Bei Wegfall der Voraussetzungen entfällt grundsätzlich die Geringfügigkeit. Ergibt sich die Versicherungspflicht erst aus der Zusammenrechnung, greift § 8 Abs. 2 Sätze 3 und 4. Ermittle den Tag der Bekanntgabe der Entscheidung durch die zuständige Einzugsstelle oder einen anderen Rentenversicherungsträger. Die Verschiebung auf diesen Tag entfällt, wenn der Arbeitgeber die erforderliche Sachverhaltsaufklärung vorsätzlich oder grob fahrlässig versäumt hat. Halte den konkret belegten Beginn und die Beitragsfolgen getrennt fest.
 
 ### Schwerpunkt 4 — Mindestlohn-Dokumentation
 
@@ -108,7 +116,7 @@ Folge bei Umqualifizierung: Nachzahlung Beiträge **rückwirkend bis 4 Jahre** (
 
 | Konstellation | Rot | Orange | Grün |
 |---|---|---|---|
-| Freie Mitarbeiter ohne Statusfeststellung | Umqualifizierung; Nachforderung 4 Jahre | Statusfeststellung läuft | klare § 7a SGB IV-Bestätigung |
+| Freie Mitarbeiter ohne Statusfeststellung | Umqualifizierung, offene Beiträge nach § 25 SGB IV prüfen | Statusfeststellung läuft | klare § 7a SGB IV-Bestätigung |
 | GmbH-GF ohne klaren SV-Status | Nachforderung bei nachträglicher Umqualifizierung | Klärung beauftragt | Statusfeststellung vorhanden |
 | Mindestlohn unterschritten | Phantomlohn + § 266a StGB | Differenz nachbezahlt | Mindestlohn-Compliance |
 | § 17 MiLoG-Aufzeichnungen fehlen | Schätzung zu Ungunsten + Bußgeld | Stichproben | vollständige Aufzeichnungen |

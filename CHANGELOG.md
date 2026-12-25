@@ -1,3 +1,9 @@
+## Kostenhilfe 1.2.0 und Fachpakete 445.36.22
+
+Die Kostenhilfe trennt Erstbewilligungen 2026 und 2027 nach Wohnort und erfasst die Begründung und die Fristen einer Verfassungsbeschwerde für Bund, Berlin und Brandenburg. Fachliche Anregungen von psysm in #776 und #783. [Prüf- und Downloadhinweise](docs/releases/beratungshilfe-prozesskostenhilfe-v1.2.0.md).
+
+Die [vier Fachpakete](docs/releases/qualitaetsrunde-v445.36.22.md) behandeln die Rechtsfolgen der Arbeitnehmerüberlassung, die Mindestlohn- und Minijobgrenzen nach Zeitraum, Beitragsverjährung und die Losbildung vor und ab dem 1. Juli 2026.
+
 ## Formulare und Vorlagen
 
 Die [Formularsuche](https://klotzkette.github.io/claude-fuer-deutsches-recht/formulare.html) führt zu den bearbeitbaren Fassungen und ihren Anwendungshinweisen. Die [Vorlagensammlung](./docs/experimentell/vorlagensammlung-recht/README.md) enthält eigene Pakete für die Offline-Arbeit. Der Abgleich erfasst Einzeldateien, Archive und Prüfsummen.
