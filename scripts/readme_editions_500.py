@@ -27,10 +27,32 @@ def rows(root):
     return _load(path, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
 
 
+# Nur diese zwei Downloadumstellungen betreffen den belegten Plattformstand.
+FACHSTAND_22 = {
+    "fachanwalt-arbeitsrecht/README.md": "a46d835d56db16fb7afe02a2b9ef66ea31da86e3503c39f1b65e0de2633abff4",
+    "steuerrecht-anwalt-und-berater/README.md": "be0660c3c8cf581a2390377a30f04d53e400e559aeaea833d6b4cc2febf4fcb8",
+}
+
+
+def before_fachstand_22(root: Path, name: str, content: bytes) -> bytes:
+    if name not in FACHSTAND_22 or sha256(content).hexdigest() != FACHSTAND_22[name]:
+        return content
+    slug = Path(name).parent.name
+    original = content.replace(
+        f"/download/qualitaetsrunde-v445.36.22/{slug}.zip".encode(),
+        f"/download/paketpflege-20261122-v445.36.9/{slug}.zip".encode(),
+    )
+    row = rows(root).get(name)
+    if row is None or sha256(original).hexdigest() != row["after_sha256"]:
+        raise ValueError(f"{name}: Vorfassung der Paketverweise weicht ab")
+    return original
+
+
 def before_platform500(root: Path, name: str, content: bytes) -> bytes:
     """Nur die exakt dokumentierten Endbytes am registrierten Pfad zurückführen."""
     if Path(name).name not in {"README.md", "README.txt"}:
         return content
+    content = before_fachstand_22(root, name, content)
     # Die Fachrevision liegt zeitlich nach der Ausgabe 500.
     from werkstatt_edition import before_followup
     content = before_followup(root, name, vor_scheme_ausgabe(name, content))
