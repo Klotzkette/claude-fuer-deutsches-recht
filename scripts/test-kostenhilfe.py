@@ -226,28 +226,53 @@ class KostenhilfeTests(unittest.TestCase):
                 self.assertIn("überwiegend unterhalten", text)
                 self.assertIn("Geldrente", text)
 
-    def test_local_allowances_in_both_entry_points(self):
+    def test_allowances_by_year_and_residence(self):
         plugin = BUILD["PLUGIN"]
-        for kind in ("schnellstart", "kompakt"):
+        for kind in ("schnellstart", "kompakt", "werkstatt"):
             text = (plugin / f"{plugin.name}-{kind}.md").read_text()
             with self.subTest(kind=kind):
                 rows = text.split("| Freibetrag | Bund |")[-1].split("\n\n")[0].splitlines()
                 self.assertEqual(len(rows), 8)
-                self.assertIn("LK Fürstenfeldbruck | Stadt München | LK München", rows[0])
+                self.assertIn("LK Fürstenfeldbruck nur 2026 | Stadt München | LK München", rows[0])
+                self.assertIn("Fürstenfeldbruck 2026 eigene Spalte, 2027 Bund", text)
+                self.assertIn("14–17 Jahre", rows[5])
+                self.assertIn("6–13 Jahre", rows[6])
+                self.assertIn("0–5 Jahre", rows[7])
                 values = [[int(cell.split()[0]) for cell in row.split("|")[2:-1]]
                           for row in rows[2:]]
-                # PKHB 2026, BGBl. 2025 I Nr. 360, sechs Gruppen, vier Wohnorte.
+                # PKHB 2026 Nr. 1 und PKHB 2027 Nr. 1–2. Die Altspalte gilt nur für 2026.
                 self.assertEqual(values, [
                     [282, 295, 296, 290], [619, 649, 650, 637], [496, 520, 519, 510],
                     [518, 540, 541, 534], [429, 443, 446, 441], [393, 408, 407, 404],
                 ])
-                # Erwerbstätig, alleinerziehend, ein Kind (6), ohne eigenes Einkommen.
-                # 1.520 Euro nach allen sonstigen Abzügen, ohne Geldrente.
-                rates = [REGELN["monatsrate"](Decimal(1520 - work - party - child))
-                         for work, party, child in zip(values[0], values[1], values[4])]
-                self.assertEqual(rates, [95, 66, 64, 76])
-                self.assertIn("10 000 Euro", text)
-                self.assertIn("500 Euro", text)
+                for year, columns, expected in (
+                    (2026, [0, 1, 2, 3], [95, 66, 64, 76]),
+                    (2027, [0, 0, 2, 3], [95, 95, 64, 76]),
+                ):
+                    # Rest nach sonstigen Abzügen. Erwerbstätig, Kind 6, ohne Eigenmittel oder Geldrente.
+                    base = [1520 - sum(values[row][col] for row in (0, 1, 4)) for col in columns]
+                    self.assertEqual(base[1], {2026: 133, 2027: 190}[year])
+                    self.assertEqual([REGELN["monatsrate"](Decimal(v)) for v in base], expected)
+                if kind != "werkstatt":
+                    self.assertIn("10 000 Euro", text)
+                    self.assertIn("500 Euro", text)
+
+    def test_verfassungswege_und_belegkontrolle(self):
+        plugin = BUILD["PLUGIN"]
+        skill = plugin / "skills/rechtsschutzgleichheit-verfassungsrechtlich-ruegen/SKILL.md"
+        full = ROOT / "testakten/megaprompts" / (plugin.name + ".md")
+        for path in (skill, full):
+            text = path.read_text()
+            for term in ("Lesetest", "selbständig tragenden Grund", "2 BvR 1042/07",
+                         "2 BvR 1382/09", "§ 51 Abs. 1", "§ 47 Abs. 1", "keine umgekehrte Bundessperre",
+                         "während des Landesverfahrens", "Zweiwochenfrist", "Rücknahme der Bundesbeschwerde"):
+                self.assertIn(term, text)
+            self.assertGreaterEqual(text.count("Das PKH-Gesuch hemmt die Frist nicht"), 2)
+        sources = (plugin / "references/quellen.md").read_text()
+        for term in ("rk20120320_2bvr138209", "rk20070620_2bvr104207", "verfggbbg",
+                     "media/download/11251", "artikel.265306.php",
+                     "2026/420/", "2025/360/"):
+            self.assertIn(term, sources)
 
     def test_release_stops_for_stale_values_even_with_matching_txt(self):
         plugin = BUILD["PLUGIN"]
@@ -259,7 +284,8 @@ class KostenhilfeTests(unittest.TestCase):
             for kind in ("schnellstart", "kompakt"):
                 md = copy / f"{plugin.name}-{kind}.md"
                 original = md.read_text()
-                for value in ("282 Euro", "446 Euro", "10 000 Euro", "500 Euro", "BGBl. 2025 I Nr. 360"):
+                for value in ("282 Euro", "446 Euro", "10 000 Euro", "500 Euro", "BGBl. 2025 I Nr. 360",
+                              "BGBl. 2026 I Nr. 420", "2027 Bund", "649 Euro"):
                     with self.subTest(kind=kind, value=value):
                         self.assertIn(value, original)
                         for file in (md, md.with_suffix(".txt")):

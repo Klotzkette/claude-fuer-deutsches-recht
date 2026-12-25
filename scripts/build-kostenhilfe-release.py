@@ -22,20 +22,26 @@ def version():
 def check_reference(plugin=PLUGIN):
     """Beide Chat-Einstiege müssen dieselben Tabellen wie die Einzelreferenz enthalten."""
     reference = (plugin / "references/rechenwerte.md").read_text(encoding="utf-8")
-    tables = [reference[reference.index(header):].split("\n\n", 1)[0]
-              for header in ("| Freibetrag | Bund |", "| Person | Betrag |")]
-    notice = re.search(r"Prozesskostenhilfebekanntmachung (\d{4}) vom [\d.]+, (BGBl\. \d{4} I Nr\. \d+)", reference)
-    if not notice:
-        raise ValueError("Fundstelle der Prozesskostenhilfebekanntmachung fehlt")
-    citation = f"Prozesskostenhilfebekanntmachung {notice[1]} ({notice[2]})"
+    start = "**Freibeträge für Bewilligungen "
+    header = "| Freibetrag | Bund |"
+    if reference.count(start) != 1 or reference.count(header) != 1:
+        raise ValueError("Zeit- und Ortszuordnung der Freibeträge fehlt oder ist doppelt")
+    first = reference.index(start)
+    last = reference.index("\n\n", reference.index(header, first))
+    allowances = reference[first:last]
+    assets = reference[reference.index("| Person | Betrag |"):].split("\n\n", 1)[0]
+    for year, source in ((2026, "2025 I Nr. 360"), (2027, "2026 I Nr. 420")):
+        if f"Prozesskostenhilfebekanntmachung {year} (BGBl. {source}" not in allowances:
+            raise ValueError(f"Fundstelle der PKHB {year} fehlt")
     for kind in ("schnellstart", "kompakt", "werkstatt"):
         source = plugin / f"{NAME}-{kind}.md"
         if source.read_bytes() != source.with_suffix(".txt").read_bytes():
             raise ValueError(f"Markdown und TXT weichen ab: {kind}")
-        if kind in ("schnellstart", "kompakt"):
-            text = source.read_text(encoding="utf-8")
-            if citation not in text or any(text.split("\n\n").count(table) != 1 for table in tables):
-                raise ValueError(f"{kind}: Rechenwerte oder Fundstelle weichen von der Referenz ab")
+        text = source.read_text(encoding="utf-8")
+        if text.count(header) != 1 or text.count(allowances) != 1:
+            raise ValueError(f"{kind}: Jahreswahl, Wohnort oder Freibetrag weicht ab")
+        if kind != "werkstatt" and text.split("\n\n").count(assets) != 1:
+            raise ValueError(f"{kind}: Schonbeträge weichen ab")
 
 
 def reference_bundle(plugin, release):

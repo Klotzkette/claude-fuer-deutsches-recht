@@ -141,6 +141,22 @@ class Nachpruefung(unittest.TestCase):
         self.assertEqual(hashlib.sha256(text.encode()).hexdigest(),
                          "eee336e3ace832e04f8c958b74c7cf2291a513ad73b0e7057dade483b4b90c3c")
 
+    def test_kostenhilfe_sichert_beide_pruefstaende(self):
+        import werkstatt_edition as editions
+        files = editions.proof(ROOT, editions.KOSTENHILFE_PIN)["files"]
+        plugin = "beratungshilfe-prozesskostenhilfe"
+        self.assertEqual(set(files), {plugin + "/README.md", plugin + "/references/quellen.md",
+                                      "testakten/megaprompts/" + plugin + ".md"})
+        prior = editions.proof(ROOT, editions.FOLLOWUP_PIN)["files"]
+        for name, row in files.items():
+            current = (ROOT / name).read_bytes()
+            earlier = restore_reviewed(name, current, row, plugin)
+            self.assertEqual(hashlib.sha256(earlier).hexdigest(), prior[name]["after_sha256"])
+            self.assertEqual(restore_reviewed(name, earlier, prior[name], plugin),
+                             restore_reviewed(name, current, followup_rows(ROOT)[name], plugin))
+            with self.assertRaises(ValueError):
+                restore_reviewed(name, current, dict(row, prior=dict(prior[name], reverse=[])), plugin)
+
     def test_fassungskette_erkennt_fremde_eingriffe(self):
         for name, row in followup_rows(ROOT).items():
             data = (ROOT / name).read_bytes()
