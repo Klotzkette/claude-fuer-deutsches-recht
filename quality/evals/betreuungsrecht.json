@@ -203,7 +203,7 @@
   ],
   "workshop_review": {
     "verdict": "revised",
-    "reason": "Werkstatt vollständig gelesen und veraltete Normzuordnungen sowie ungeprüfte Entscheidungslisten bereinigt. Eignung, Betreuungshandlung und gerichtliche Genehmigung werden fallbezogen zugeordnet. Redaktioneller Desk-Review, kein Live-Modelltest. Individuelle Anschlussprüfung am 23.09.2026: ergänzte Arbeitswege einschließlich Gegenbelegen, Antwortfolgen, Endprodukten und Freigabegrenzen gelesen. Gezielte Ergänzung 01.10.2026; Umfang und Quellenstatus im Breitenbericht. Redaktionelle Anschlussprüfung 16.10.2026: Wünsche, Aufgabenbereich und fertiges Gerichtsdokument zuerst; zusätzliche Unterlagen-Werkstatt mit Stichtags-/Rechnungslegungsgrenze gesondert verbessert. Keine neue fachliche Vollprüfung oder Live-Ausführung. 2026-10-16: Nicht autorisierte Altbelastungen zeitnah der Bank anzeigen, Aufgabenkreis und tatsächliche Zustimmung prüfen und Erstattung in Excel mit Ursprungsausgabe verbinden; keine Doppelzählung oder automatische Geschäftsunfähigkeit aus Betreuung ableiten. Gezielter amtlicher Quellenabgleich und Änderungsreview, keine erneute Gesamtprüfung aller alten Quellen und kein Live-Modelltest.",
+    "reason": "Werkstatt vollständig gelesen und veraltete Normzuordnungen sowie ungeprüfte Entscheidungslisten bereinigt. Eignung, Betreuungshandlung und gerichtliche Genehmigung werden fallbezogen zugeordnet. Redaktioneller Desk-Review, kein Live-Modelltest. Individuelle Anschlussprüfung am 23.09.2026: ergänzte Arbeitswege einschließlich Gegenbelegen, Antwortfolgen, Endprodukten und Freigabegrenzen gelesen. Gezielte Ergänzung 01.10.2026; Umfang und Quellenstatus im Breitenbericht. Redaktionelle Anschlussprüfung 16.10.2026: Wünsche, Aufgabenbereich und fertiges Gerichtsdokument zuerst; zusätzliche Unterlagen-Werkstatt mit Stichtags-/Rechnungslegungsgrenze gesondert verbessert. Keine neue fachliche Vollprüfung oder Live-Ausführung. 2026-10-16: Nicht autorisierte Altbelastungen zeitnah der Bank anzeigen, Aufgabenkreis und tatsächliche Zustimmung prüfen und Erstattung in Excel mit Ursprungsausgabe verbinden; keine Doppelzählung oder automatische Geschäftsunfähigkeit aus Betreuung ableiten. Gezielter amtlicher Quellenabgleich und Änderungsreview, keine erneute Gesamtprüfung aller alten Quellen und kein Live-Modelltest. Bei einem Beckengurt die tatsächliche Bewegungsfähigkeit und die Wirkung des Gurts anhand des Beschlusses XII ZB 403/26 prüfen. Zurückverweisung zur Aufklärung von einer erteilten Genehmigung trennen.",
     "changes": [
       "Aktuelle Betreuungsvorschriften für Wunsch, Auswahl, Vermögensverzeichnis, Rechnung und Genehmigungen präzisiert.",
       "Familienkonflikt verlangt konkrete Eignungsfeststellungen und Prüfung von Hilfen; BVerfG-Gründe mit Grenze des Altrechts eingebaut.",
@@ -213,10 +213,11 @@
       "Gezielter Rechtsprechungsabgleich 01.10.2026: 2026: Anhörungsteilnahme und Beschwerdeumfang.",
       "Ergänzung 08.10.2026: Altbeleg-Auswertung mit Kontenabstimmung, Belegfundstellen und Anschreiben; übrige historische Prüfungen wurden nicht erneut vollständig durchgeführt.",
       "16.10.2026: Wünsche, Aufgabenbereich und fertiges Gerichtsdokument zuerst; zusätzliche Unterlagen-Werkstatt mit Stichtags-/Rechnungslegungsgrenze gesondert verbessert.",
-      "2026-10-16: Nicht autorisierte Altbelastungen zeitnah der Bank anzeigen, Aufgabenkreis und tatsächliche Zustimmung prüfen und Erstattung in Excel mit Ursprungsausgabe verbinden; keine Doppelzählung oder automatische Geschäftsunfähigkeit aus Betreuung ableiten. Gezielter amtlicher Quellenabgleich und Änderungsreview, keine erneute Gesamtprüfung aller alten Quellen und kein Live-Modelltest."
+      "2026-10-16: Nicht autorisierte Altbelastungen zeitnah der Bank anzeigen, Aufgabenkreis und tatsächliche Zustimmung prüfen und Erstattung in Excel mit Ursprungsausgabe verbinden; keine Doppelzählung oder automatische Geschäftsunfähigkeit aus Betreuung ableiten. Gezielter amtlicher Quellenabgleich und Änderungsreview, keine erneute Gesamtprüfung aller alten Quellen und kein Live-Modelltest.",
+      "26.12.2026 – Bei einem Beckengurt die tatsächliche Bewegungsfähigkeit und die Wirkung des Gurts anhand des Beschlusses XII ZB 403/26 prüfen. Zurückverweisung zur Aufklärung von einer erteilten Genehmigung trennen."
     ],
-    "sha256": "728734e1a4f601c70c31b4c1376c6604c89da9d87b24d059fc46a8d24d940f47",
-    "reviewed_on": "2026-10-16",
+    "sha256": "fc665c222589b885d916da98e13167ed70c101677c2f348b1157572abcb2e1d1",
+    "reviewed_on": "2026-12-26",
     "method": "desk_review",
     "latest_editorial_scope": "Redaktionelle Lektüre des Einstiegs, der direkten Übergänge und der ausgewählten vorhandenen Ankernachweise; Schlusskontrolle von Struktur, Größen und Spiegeln. Hash identifiziert die ganze Datei, bescheinigt aber keine erneute vollständige Lektüre oder fachliche Vollprüfung des Hauptteils. Kein neuer Primärquellenabruf, kein Live-Modelltest.",
     "previous_reviews": [
@@ -225,9 +226,15 @@
         "reviewed_on": "2026-10-16",
         "method": "desk_review",
         "latest_editorial_scope": "Redaktionelle Lektüre des Einstiegs, der direkten Übergänge und der ausgewählten vorhandenen Ankernachweise; Schlusskontrolle von Struktur, Größen und Spiegeln. Hash identifiziert die ganze Datei, bescheinigt aber keine erneute vollständige Lektüre oder fachliche Vollprüfung des Hauptteils. Kein neuer Primärquellenabruf, kein Live-Modelltest."
+      },
+      {
+        "sha256": "728734e1a4f601c70c31b4c1376c6604c89da9d87b24d059fc46a8d24d940f47",
+        "reviewed_on": "2026-10-16",
+        "method": "desk_review",
+        "review_scope": "Fachliche Änderung zu C-70/25 und zugehörige Norm- und Übergangsstellen; vorbestehende Fachgebiete nur auf Widersprüche zur Ergänzung geprüft. Hash bezeichnet die gesamte aktuelle Datei, keinen Nachweis ihrer vollständigen Neuverifikation."
       }
     ],
-    "review_scope": "Fachliche Änderung zu C-70/25 und zugehörige Norm- und Übergangsstellen; vorbestehende Fachgebiete nur auf Widersprüche zur Ergänzung geprüft. Hash bezeichnet die gesamte aktuelle Datei, keinen Nachweis ihrer vollständigen Neuverifikation."
+    "review_scope": "Gezielte Prüfung der ergänzten Entscheidungspassagen im amtlichen Volltext. Die Prüfsumme bezieht sich auf die gesamte Datei. Keine erneute Gesamtprüfung und kein Modelltest."
   },
   "prompt_workflow_review": {
     "date": "2026-09-23",

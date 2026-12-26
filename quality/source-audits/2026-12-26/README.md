@@ -1,6 +1,6 @@
 # Rechtsprechung in Skills und Werkstätten am 26. Dezember 2026
 
-Der Abgleich umfasst die 316 Plugins des Marketplace, die weiteren versionierten Skill-Texte und die eigenständigen Werkstätten. In 99 Dateien aus 37 Fachbereichen und Vorgängerfassungen wurden Entscheidungen ergänzt, Verfahrensstände berichtigt oder nicht tragfähige Belege ersetzt. Dazu gehören die betroffenen Begleittexte und Qualitätsprofile. Der Stand bezieht sich auf die Quellen im Repository. Bereits veröffentlichte Downloads behalten ihren bisherigen Inhalt.
+Der Abgleich umfasst die 316 Plugins des Marketplace, die weiteren versionierten Skill-Texte und die eigenständigen Werkstätten. In 101 Dateien aus 37 Fachbereichen und Vorgängerfassungen wurden Entscheidungen ergänzt, Verfahrensstände berichtigt oder nicht tragfähige Belege ersetzt. Dazu gehören die betroffenen Begleittexte und Qualitätsprofile. Der Stand bezieht sich auf die Quellen im Repository. Bereits veröffentlichte Downloads behalten ihren bisherigen Inhalt.
 
 [Bestand der Skills und Werkstätten](bestand.tsv) · [Fundstellen mit Quellen und Zeilennummern](fundstellen.tsv) · [86 Fälle zur Nachprüfung](nachpruefen.tsv)
 
@@ -68,4 +68,4 @@ python scripts/test-rechtsprechungs-metadaten.py
 
 Der JSON-Bericht gibt die Ergebnisse des jeweiligen Indexabrufs wieder. Die Tabellen ergänzen die Einzelrecherche, den Vergleich mehrerer Abrufe und die Auflösung von Mehrfachentscheidungen. Die Prüfsumme im Register bezieht sich bei ZIP-Quellen auf das enthaltene XML, sonst auf das abgerufene PDF oder HTML. Leere Felder bedeuten, dass dort keine Prüfsumme verzeichnet ist. Dynamische Seiten können sich auch ohne inhaltliche Änderung unterscheiden.
 
-Die Pfade und Zeilen beziehen sich auf die überarbeiteten Quellen. [Archiv der Vorfassungen](vorfassungen.json.gz) und [Prüfsumme](../../../scripts/data/rechtsprechung-20261226.json) erlauben die Rekonstruktion des Ausgangsstands `31a903c5321f4372678ee7e5425416b63159ace3` für die 99 geänderten Fachdateien.
+Die Pfade und Zeilen beziehen sich auf die überarbeiteten Quellen. [Archiv der Vorfassungen](vorfassungen.json.gz) und [Prüfsumme](../../../scripts/data/rechtsprechung-20261226.json) erlauben die Rekonstruktion des Ausgangsstands `31a903c5321f4372678ee7e5425416b63159ace3` für die 101 geänderten Fach- und Begleitdateien.

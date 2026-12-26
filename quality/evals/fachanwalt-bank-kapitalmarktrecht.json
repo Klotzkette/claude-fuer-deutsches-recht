@@ -253,7 +253,7 @@
   ],
   "workshop_review": {
     "verdict": "revised",
-    "reason": "Doppelte abstrakte Normlisten und die pauschale Beschränkung auf unverbindliche Entwürfe entfernt; die Fachwege vom Darlehen bis zum Akkreditiv bleiben auftragsbezogen nutzbar. Individuelle Text- und Quellenprüfung, kein Live-Modelltest. Workflow-Ergänzung einzeln geprüft: Technische Freigabe gegenüber Zahlungszustimmung, Sperrzeitpunkt und Betragszuordnung, Erstattungszeit und Betrugsverdachtsausnahme, beratungsbezogene Verlustrechnung sowie Kredit- und Sicherheitenkonto. 01.10.2026: gezielter amtlicher Quellen- und Textabgleich der zwei Fachgebietsanker; kein neuer Live-Modelltest. Beide Anker betreffen die bestrittene Überweisung beziehungsweise einen daneben erhobenen Datenschutzschaden und stehen auch im Hauptproblem/Fokusskill. Einstiegsredaktion 16.10.2026, Batch 2: Unberechtigte Zahlung und konkrete Reklamation werden greifbar; technische Authentifizierung wird nicht mit rechtlicher Autorisierung gleichgesetzt. Bestehenden Quellenstand wiederverwendet; keine neue Vollprüfung oder Live-Modelltests. 2026-10-16: Bankreklamation, Zahlungsrechnung und spätere Gegenanspruchsprüfung anhand der konkreten Freigabe- und Beweiskette fortführen; C-70/25 mit den begrenzten vorhandenen BGH-Ankern verbinden. Gezielter amtlicher Quellenabgleich und Änderungsreview, keine erneute Gesamtprüfung aller alten Quellen und kein Live-Modelltest. Gezielte Quellenvertiefung: Erwerbsvertrag, ursprüngliche Finanzierung, Umschuldung, Organisation und Pflichtangaben lesen beziehungsweise gezielt anfordern; danach Statusvotum, konkrete Abrechnung und bestellte Kundenantwort oder Einwendung fertigstellen.",
+    "reason": "Doppelte abstrakte Normlisten und die pauschale Beschränkung auf unverbindliche Entwürfe entfernt; die Fachwege vom Darlehen bis zum Akkreditiv bleiben auftragsbezogen nutzbar. Individuelle Text- und Quellenprüfung, kein Live-Modelltest. Workflow-Ergänzung einzeln geprüft: Technische Freigabe gegenüber Zahlungszustimmung, Sperrzeitpunkt und Betragszuordnung, Erstattungszeit und Betrugsverdachtsausnahme, beratungsbezogene Verlustrechnung sowie Kredit- und Sicherheitenkonto. 01.10.2026: gezielter amtlicher Quellen- und Textabgleich der zwei Fachgebietsanker; kein neuer Live-Modelltest. Beide Anker betreffen die bestrittene Überweisung beziehungsweise einen daneben erhobenen Datenschutzschaden und stehen auch im Hauptproblem/Fokusskill. Einstiegsredaktion 16.10.2026, Batch 2: Unberechtigte Zahlung und konkrete Reklamation werden greifbar; technische Authentifizierung wird nicht mit rechtlicher Autorisierung gleichgesetzt. Bestehenden Quellenstand wiederverwendet; keine neue Vollprüfung oder Live-Modelltests. 2026-10-16: Bankreklamation, Zahlungsrechnung und spätere Gegenanspruchsprüfung anhand der konkreten Freigabe- und Beweiskette fortführen; C-70/25 mit den begrenzten vorhandenen BGH-Ankern verbinden. Gezielter amtlicher Quellenabgleich und Änderungsreview, keine erneute Gesamtprüfung aller alten Quellen und kein Live-Modelltest. Gezielte Quellenvertiefung: Erwerbsvertrag, ursprüngliche Finanzierung, Umschuldung, Organisation und Pflichtangaben lesen beziehungsweise gezielt anfordern; danach Statusvotum, konkrete Abrechnung und bestellte Kundenantwort oder Einwendung fertigstellen. Prämiensparen anhand der Urteile XI ZR 234/20 und XI ZR 44/23 einordnen. Anpassungsrhythmus, Zinsverhältnis und Wahl der Referenzreihe an den konkreten Vertrag binden.",
     "changes": [
       "XI ZR 91/14 in alle drei Prompts als Beweisprüfung eingebunden; alte Entscheidungsnummern ohne überprüfte Aussage als Recherchefragen behandelt.",
       "Hauptproblem unterscheidet Freigabeanzeige, Gerätebindung, Rückfluss und Gegenanspruch; XI ZR 71/25 auf Kausalität begrenzt.",
@@ -262,17 +262,24 @@
       "Bank-Werkstatt und Fokus enthielten beide Anker schon zutreffend; frischer Quellenabgleich, Mini/Hauptproblem um die begrenzte DSGVO-Kausalitätsaussage ergänzt, Nachforderung konkretisiert.",
       "Einstiegsredaktion 16.10.2026, Batch 2: Unberechtigte Zahlung und konkrete Reklamation werden greifbar; technische Authentifizierung wird nicht mit rechtlicher Autorisierung gleichgesetzt. Bestehenden Quellenstand wiederverwendet; keine neue Vollprüfung oder Live-Modelltests.",
       "2026-10-16: Bankreklamation, Zahlungsrechnung und spätere Gegenanspruchsprüfung anhand der konkreten Freigabe- und Beweiskette fortführen; C-70/25 mit den begrenzten vorhandenen BGH-Ankern verbinden. Gezielter amtlicher Quellenabgleich und Änderungsreview, keine erneute Gesamtprüfung aller alten Quellen und kein Live-Modelltest.",
-      "Quellenvertiefung 16.10.2026: BGH, Urteil vom 10.03.2026, XI ZR 132/24"
+      "Quellenvertiefung 16.10.2026: BGH, Urteil vom 10.03.2026, XI ZR 132/24",
+      "26.12.2026 – Prämiensparen anhand der Urteile XI ZR 234/20 und XI ZR 44/23 einordnen. Anpassungsrhythmus, Zinsverhältnis und Wahl der Referenzreihe an den konkreten Vertrag binden."
     ],
-    "sha256": "eb729a4c708c44d695d1626dc89cb8fca41a7f64bc7d4f9032e10ca475f5778a",
+    "sha256": "276f253afefacc51e63e499d22b5a68cb64ebb5714c2cbb7079951cde362b7ce",
     "previous_reviews": [
       {
         "sha256": "9875821950e39de2e81437f2e1a821cf2b7c3852eea739b6116cd238ec5946ff"
+      },
+      {
+        "sha256": "eb729a4c708c44d695d1626dc89cb8fca41a7f64bc7d4f9032e10ca475f5778a",
+        "reviewed_on": "2026-10-16",
+        "method": "desk_review",
+        "review_scope": "Fachliche Änderung zu C-70/25 und zugehörige Norm- und Übergangsstellen; vorbestehende Fachgebiete nur auf Widersprüche zur Ergänzung geprüft. Hash bezeichnet die gesamte aktuelle Datei, keinen Nachweis ihrer vollständigen Neuverifikation."
       }
     ],
-    "reviewed_on": "2026-10-16",
+    "reviewed_on": "2026-12-26",
     "method": "desk_review",
-    "review_scope": "Fachliche Änderung zu C-70/25 und zugehörige Norm- und Übergangsstellen; vorbestehende Fachgebiete nur auf Widersprüche zur Ergänzung geprüft. Hash bezeichnet die gesamte aktuelle Datei, keinen Nachweis ihrer vollständigen Neuverifikation."
+    "review_scope": "Gezielte Prüfung der ergänzten Entscheidungspassagen im amtlichen Volltext. Die Prüfsumme bezieht sich auf die gesamte Datei. Keine erneute Gesamtprüfung und kein Modelltest."
   },
   "prompt_editorial_review": {
     "date": "2026-10-01",
