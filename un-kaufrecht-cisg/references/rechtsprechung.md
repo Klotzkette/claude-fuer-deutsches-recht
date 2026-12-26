@@ -1,6 +1,6 @@
 # 1. Rechtsprechung und Quellenstatus zum UN-Kaufrecht
 
-Prüfstand: 18.10.2026. Dokumentiert sind tatsächlich abgerufene Primärtexte und deren Aussagegrenzen. Kein Anspruch auf vollständige Rechtsprechungserfassung. Die Entscheidungen von 2001 und 2002 bleiben ältere Leitfälle; ihr Datum wird nicht durch das Abrufjahr ersetzt. Der aktuelle Schwerpunkt ergänzt sie, verdrängt sie aber nicht.
+Grundprüfung vom 18.10.2026. Am 26.12.2026 wurde das Revisionsurteil in Abschnitt 1.2 ergänzt. Dokumentiert sind tatsächlich abgerufene Primärtexte und deren Aussagegrenzen. Kein Anspruch auf vollständige Rechtsprechungserfassung. Die Entscheidungen von 2001 und 2002 bleiben ältere Leitfälle; ihr Datum wird nicht durch das Abrufjahr ersetzt. Der aktuelle Schwerpunkt ergänzt sie, verdrängt sie aber nicht.
 
 ## 1.1. BGH, Beschluss vom 31.03.2026 - Az. VIII ZR 23/25
 
@@ -10,11 +10,19 @@ Prüfstand: 18.10.2026. Dokumentiert sind tatsächlich abgerufene Primärtexte u
 - Grenze: Keine feste Sechswochenfrist, keine allgemeine Gleichsetzung mit Artikel 39. Wesentlichkeit, Nachfrist und weitere Rügefragen mussten deshalb nicht entschieden werden. Rn. 23 macht aus einer erfolglosen Aufhebung nicht automatisch eine Minderung auf null.
 - Verwendung: Aufhebungsfrist getrennt von Mängelanzeige, Nachfrist und Verjährung führen; Kenntnis, Prüfbedarf, Marktbewegung und Nachbesserungsverlauf konkret belegen.
 
-## 1.2. BGH, Beschluss vom 31.03.2026 - Az. VIII ZR 36/25
+## 1.2. Lieferverzug und Vertragsaufhebung im Maskenkauf
+
+[BGH, Urteil vom 15.12.2026 – Az. VIII ZR 36/25, Rn. 66, 71, 99–107](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE310642026.zip). ECLI:DE:BGH:2026:151226UVIIIZR36.25.0. Tenor und Gründe im amtlichen Volltext geprüft.
+
+Bei verspäteter Lieferung prüfe nach Artikel 25 und 49 Absatz 1 Buchstabe a CISG, welche Folgen der Verkäufer bei Vertragsschluss voraussehen konnte. Bloßer Verzug genügt regelmäßig nicht. Belege das besondere Termininteresse des Käufers aus Ausschreibung, Korrespondenz und Verwendungszweck. Prüfe für jeden verschobenen Termin, ob der Käufer erkennbar von diesem Interesse abgerückt ist und ob er die Lieferung selbst verhindert hat (Artikel 80 CISG).
+
+Der BGH ließ die Wirksamkeit der Fixgeschäftsklausel offen und verwies die Zahlungsklage im Umfang der Aufhebung zurück. Die Zuteilung von Lieferzeitfenstern war streitig. Die Anschlussrevision der Lieferantin wurde als unzulässig verworfen. Die Wirksamkeit der Aufhebung ist für die einzelnen Kaufverträge gesondert zu beurteilen.
+
+Zum Verfahrensgang gehört der BGH-Beschluss vom 31.03.2026 – Az. VIII ZR 36/25.
 
 - Status: Amtliches einseitiges PDF abgerufen. Es enthält nur den Hinweis auf teilweise Revisionszulassung und fehlende weitere Begründung; kein begründeter Volltext. [BGH-Kurzdokument](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2025/VIII_ZR__36-25Z.pdf?__blob=publicationFile&v=1).
 - Zusätzliche Primärquelle: [BGH-Pressemitteilung Nr. 062/2026 vom 08.04.2026](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026062.html), Abschnitte zu den Entscheidungen. Die Revision auf Beschwerde der Bundesrepublik wurde zugelassen; die Beschwerde der Auftragnehmerin wurde zurückgewiesen.
-- Grenze: Die Ausführungen zur Fixgeschäftsklausel und ihrer Inhaltskontrolle im Abschnitt zum bisherigen Prozessverlauf sind die Beurteilung des Berufungsgerichts, kein abschließender Rechtssatz des BGH. Kein in dieser Recherche verifiziertes späteres Revisionsurteil. Vor Behauptung eines heutigen offenen oder abgeschlossenen Verfahrensstands nachrecherchieren.
+- Die Mitteilung vom April schildert insoweit die Auffassung der Vorinstanz. Für den materiellen Maßstab ist das Urteil vom Dezember maßgeblich.
 - Verwendung: Nur als Verfahrens- und Recherchehinweis, nicht als tragender Beleg für die Unwirksamkeit sämtlicher Fixklauseln.
 
 ## 1.3. BGH, Beschluss vom 06.11.2025 - Az. I ZB 33/25
@@ -69,4 +77,4 @@ Prüfstand: 18.10.2026. Dokumentiert sind tatsächlich abgerufene Primärtexte u
 
 Die alten BGH-`juris`-Links lieferten Fehler oder eine HTML-Seite statt des angekündigten PDF. Erfolgreich waren die oben verlinkten `SharedDocs`-Originale; diese wurden als PDF-Text ausgelesen und an den angegebenen Stellen geprüft. Die BGH-Pressemitteilung war nach einem fehlgeschlagenen Webabruf direkt lesbar. Die UNCITRAL-Statusseiten waren als inhaltliche Webausgabe zugänglich, während direkte Abrufe teilweise gesperrt waren. Kein solcher Fehler wurde als erfolgreiche Volltextprüfung verbucht.
 
-Bei Folgearbeit zuerst die tragenden Quellen für den konkreten Auftrag aktualisieren. Neue Entscheidung mit Entscheidungsform, Original, Pinpoint, Verfahrensausgang und Grenze ergänzen. Ein späteres Revisionsurteil zu VIII ZR 36/25 darf nur nach eigenem Originalabruf eingearbeitet werden. Der Hauptskill darf bei fehlendem Zugriff trotzdem belegbare Teile des bestellten Dokuments fertigstellen und die betroffene Schlussfolgerung offenlassen.
+Bei Folgearbeit zuerst die tragenden Quellen für den konkreten Auftrag aktualisieren. Neue Entscheidung mit Entscheidungsform, Original, Pinpoint, Verfahrensausgang und Grenze ergänzen. Bei VIII ZR 36/25 den weiteren Verlauf nach der Zurückverweisung prüfen. Der Hauptskill darf bei fehlendem Zugriff trotzdem belegbare Teile des bestellten Dokuments fertigstellen und die betroffene Schlussfolgerung offenlassen.

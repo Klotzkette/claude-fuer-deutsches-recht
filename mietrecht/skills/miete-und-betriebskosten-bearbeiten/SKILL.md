@@ -54,6 +54,8 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
+Beim vermieteten Einfamilienhaus mit eigener Ölheizung ermittle zuerst die Abrechnungsmethode. Rechnet der Vermieter nach Verbrauch ab, genügen die Heizkosten als bloßer Eurobetrag auch ohne Verteilung auf mehrere Nutzer formell nicht. Verlange zumindest den Jahresverbrauch in Litern und die angesetzten Kosten. Prüfe danach, ob die Beträge sachlich stimmen. [BGH, Urteil vom 04.11.2026 – Az. VIII ZR 80/26, Rn. 20–26](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE301122026.zip). Der Fall betrifft keine bloße Weiterleitung einer Fremdrechnung.
+
 Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
 
 ## 5. Ausgabeformat

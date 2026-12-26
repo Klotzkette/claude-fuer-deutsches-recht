@@ -25,7 +25,7 @@ Beamte finanzieren ihre Krankenversorgung aus zwei Quellen: **staatliche Beihilf
 - **§ 193 VVG** – Restkostenversicherung PKV (Pflicht für Beamte)
 - GOÄ, GOZ, GHD (Beihilfefähigkeit nach BBhV)
 - BSG ist unzuständig; Verwaltungsgerichte (VG) entscheiden über Beihilfestreitigkeiten
-- BVerwG Urt. v. 12.09.2018 – 5 C 7.17 (Beihilfe und medizinische Notwendigkeit)
+- [BVerwG, Urteil vom 26.03.2015 – Az. 5 C 9.14, Rn. 29–30, 37–39](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE201500228.zip). Bei Medizinprodukten nach Berliner Landesrecht Ausschlusstatbestand und außergewöhnliche Belastung getrennt prüfen. Medizinische Notwendigkeit allein begründet noch keinen Anspruch aus der Fürsorgepflicht. Für Bundesbeamte die einschlägige BBhV-Fassung heranziehen.
 
 ## Beihilfesätze (Bundesbeamte, BBhV)
 

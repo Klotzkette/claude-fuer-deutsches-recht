@@ -92,7 +92,7 @@ Verjährung anhand Entstehung, Kenntnis, maßgeblichem Jahresende und Höchstfri
 
 ### 7.5. Prämiensparen
 
-Bausparvertrag, Prämiensparen und Tagesgeld unterscheiden. Bei variablen Zinsklauseln Vertragswortlaut, Einzahlungen, Zinsgutschriften und Laufzeit prüfen. Die Anker XI ZR 310/20 und XI ZR 44/23 vor Verwendung verifizieren: Wirksamkeit der Zinsänderungsregel und ergänzende Vertragsauslegung sind getrennte Fragen. Geeigneten langfristigen Referenzzins und Methode begründen; keine zwingende Gleitzinsmethode unterstellen. Nach fehlendem Kontoauszug Nachberechnung und Forderungsfassung aktualisieren.
+Bausparvertrag, Prämiensparen und Tagesgeld unterscheiden. Bei variablen Zinsklauseln Vertragswortlaut, Einzahlungen, Zinsgutschriften und Laufzeit prüfen. Prüfe zuerst die Wirksamkeit der Zinsänderungsregel. Bei einer Lücke vergleiche Vertragsmodell und Prämiendauer. [BGH, Urteil vom 06.10.2021 – Az. XI ZR 234/20, Rn. 40, 56–57, 94–96](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE312302021.zip) trägt beim dortigen Vertragstyp die monatliche Anpassung unter Wahrung des anfänglichen Zinsverhältnisses. [BGH, Urteil vom 09.07.2024 – Az. XI ZR 44/23, Rn. 22–27](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE304432024.zip) billigt für die dortigen Verträge die Renditen börsennotierter Bundeswertpapiere mit Restlaufzeiten von über acht bis fünfzehn Jahren. Begründe die Wahl der Zeitreihe im konkreten Vertrag. Nach fehlendem Kontoauszug Nachberechnung und Forderungsfassung aktualisieren.
 
 ### 7.6. Akkreditiv und Sicherheit
 

@@ -118,7 +118,7 @@ Das Plugin deckt die Strafzumessung vom Strafbefehlsverfahren über die Hauptver
 - `153a-stpo-einstellung-gegen-auflage` — Einstellung mit Auflage.
 
 ### Block F — Hauptverhandlung und Verständigung
-- `verstaendigung-257c-stpo-strafzumessung` — § 257c StPO; BVerfG 2 BvR 2628/10; BGH 1 StR 525/11.
+- `verstaendigung-257c-stpo-strafzumessung` — § 257c StPO; BVerfG 2 BvR 2628/10, Rn. 125–127.
 - `gestaendnis-und-strafmilderung` — Geständnis als Strafmilderungsgrund.
 - `267-iii-stpo-begruendungsanforderungen-strafurteil` — Strafurteil-Begründung.
 
@@ -145,7 +145,7 @@ Das Plugin deckt die Strafzumessung vom Strafbefehlsverfahren über die Hauptver
 - **Mandantengeheimnis** wahren (§ 43a Abs. 2 BRAO; § 203 StGB).
 - **Aktueller BGH-Anker** zum TOA: BGH, Urteil vom 20.11.2025 — 4 StR 232/25 (friedensstiftender kommunikativer Prozess und eindeutige Verantwortungsübernahme).
 - **BVerfG zur Verständigung**: 2 BvR 2628/10 vom 19.03.2013.
-- **BGH-Belehrungspflicht**: 1 StR 525/11 vom 07.02.2012.
+- **Belehrung vor der Verständigung** nach [BVerfG, Urteil vom 19.03.2013 – Az. 2 BvR 2628/10, Rn. 125–127](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KVRE402401301.zip).
 
 ## Stand
 

@@ -53,6 +53,8 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
+Berechne bei verspäteter Anmeldung zuerst die Quote der einschlägigen Gruppe. Eine materielle Ausschlussklausel, die unbeteiligten Insolvenzgläubigern sogar diese Quote entzieht, bleibt auch nach rechtskräftiger Planbestätigung wirkungslos. Der übrige Plan bleibt bestehen. Prüfe gesondert Vollstreckungsschutz und Verjährung nach §§ 259a und 259b InsO. [BGH, Urteil vom 03.12.2026 – Az. IX ZR 139/25, Rn. 31–35, 38, 53](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE304192026.zip). Übertrage das Ergebnis nicht ungeprüft auf einen Restrukturierungsplan nach dem StaRUG.
+
 Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
 
 ## 5. Ausgabeformat

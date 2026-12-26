@@ -94,6 +94,8 @@ Fehlt eine Gruppenmehrheit, nur bei entsprechendem Auftrag die Ersetzung nach Pa
 
 ## 1.8. Darstellenden und gestaltenden Teil verfassen
 
+Berechne bei verspäteter Anmeldung zuerst die Quote der einschlägigen Gruppe. Eine materielle Ausschlussklausel, die unbeteiligten Insolvenzgläubigern sogar diese Quote entzieht, bleibt auch nach rechtskräftiger Planbestätigung wirkungslos. Der übrige Plan bleibt bestehen. Prüfe gesondert Vollstreckungsschutz und Verjährung nach §§ 259a und 259b InsO. [BGH, Urteil vom 03.12.2026 – Az. IX ZR 139/25, Rn. 31–35, 38, 53](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE304192026.zip). Übertrage das Ergebnis nicht ungeprüft auf einen Restrukturierungsplan nach dem StaRUG.
+
 Der darstellende Teil nach Paragraf 220 InsO beziehungsweise Paragraf 6 StaRUG erläutert Ausgangslage, Krisenursachen, bisherige und geplante Maßnahmen, Wirkungszusammenhang, Alternative und finanzielle Folgen. Verknüpfe Zahlen mit Anlagen. Ein Sanierungsziel ist keine bereits erreichte Finanzierung.
 
 Der gestaltende Teil nach Paragraf 221 InsO beziehungsweise Paragraf 7 StaRUG regelt die Rechtsänderungen eindeutig: Position, Kürzung oder Stundung, Fälligkeit, Bedingungen, Sicherheit, Ausgleich und Folgen des Scheiterns. Eine Begründung im darstellenden Teil ersetzt die Regelung nicht. Steuerklauseln und gesellschaftsrechtliche Maßnahmen mit dem Vollzug abstimmen.

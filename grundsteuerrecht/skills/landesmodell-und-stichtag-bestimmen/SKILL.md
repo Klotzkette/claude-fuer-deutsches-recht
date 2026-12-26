@@ -29,6 +29,8 @@ Bei Berliner Wohnungseigentum Wertfeststellung nach Bundesmodell, Berliner Messz
 
 ### 3.4. Rechtsprechung passend begrenzen
 
+Hessen und Hamburg haben unterschiedliche Flächenmodelle. Für Hessen prüfe das Flächen-Faktor-Modell anhand von [BFH, Urteil vom 11.11.2026 – Az. II R 12/25, Rn. 39–40](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202610239.zip), für Hamburg das Wohnlagenmodell anhand von [BFH, Urteil vom 11.11.2026 – Az. II R 15/25, Rn. 34–35](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202610240.zip). Der BFH sah jeweils von einer Vorlage wegen Verfassungswidrigkeit ab. Das belegt weder die Richtigkeit der erfassten Flächen noch die des individuellen Messbetrags. Beide Revisionen sind entschieden. Stütze einen Antrag auf Ruhen nach Paragraf 363 Absatz 2 Satz 2 AO nur auf ein noch anhängiges Verfahren zur gleichen Rechtsfrage.
+
 BFH, Urteil vom 12.11.2025, II R 3/25, betrifft das Bundesmodell. BFH, Urteil vom 22.04.2026, II R 26/24, betrifft Baden-Württemberg und dessen Bodenwertmodell. Der dortige Nachweis nach Paragraf 38 Absatz 4 LGrStG BW ist nicht die bundesrechtliche Schwelle des Paragrafen 220 Absatz 2 BewG. Die Verfassungsmäßigkeit eines Modells beseitigt keine Tatsachen- oder Rechenfehler im individuellen Bescheid.
 
 ## 4. Quellenpflicht

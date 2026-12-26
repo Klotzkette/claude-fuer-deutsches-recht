@@ -40,6 +40,8 @@ Bilde bei einem streitigen Minderungsabzug eine nachvollziehbare Rechnung für d
 
 ## 1.4. Betriebskosten und Belegeinsicht
 
+Beim vermieteten Einfamilienhaus mit eigener Ölheizung ermittle zuerst die Abrechnungsmethode. Rechnet der Vermieter nach Verbrauch ab, genügen die Heizkosten als bloßer Eurobetrag auch ohne Verteilung auf mehrere Nutzer formell nicht. Verlange zumindest den Jahresverbrauch in Litern und die angesetzten Kosten. Prüfe danach, ob die Beträge sachlich stimmen. [BGH, Urteil vom 04.11.2026 – Az. VIII ZR 80/26, Rn. 20–26](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE301122026.zip). Der Fall betrifft keine bloße Weiterleitung einer Fremdrechnung.
+
 Prüfe Abrechnungszeitraum, Zugang, vertragliche Umlagevereinbarung, formelle Ordnungsgemäßheit, Gesamtkosten, Umlageschlüssel, Vorwegabzug und Vorauszahlungen. Gleiche BetrKV, Paragrafen 556 und 556a BGB sowie HeizkostenV mit den betroffenen Positionen ab. Trenne Abrechnungsfrist, Einwendungsfrist und Verjährung und prüfe ihre jeweiligen Voraussetzungen.
 
 Rechne Anteil und Ergebnis nach; prüfe Wirtschaftlichkeit und gegebenenfalls die Darstellung haushaltsnaher Positionen. Fehlt ein Verteilungsbeleg, benenne die konkrete Kostenposition und bereite die erforderliche Einsichts- oder Nachforderung vor. Vereinbare keinen Einsichtstermin ohne Auftrag.
@@ -105,6 +107,8 @@ Fehlt der Anfangszustand, frage nach dem Übergabeprotokoll oder anderen konkret
 Ordne jeden behaupteten Schaden einem Bauteil, Anfangs- und Endzustand sowie dem geltend gemachten Betrag zu. Vermeide doppelte Forderungen aus Renovierungspauschale und derselben Einzelreparatur. Prüfe bei Paragraf 548 BGB den für die konkrete Forderung maßgeblichen Fristbeginn aus den tatsächlichen Rückgabeumständen; setze ihn nicht automatisch mit dem vertraglichen Mietende gleich. Nach Eingang eines Schlüsselübergabebelegs ändere die Fristbewertung und die Empfehlung gemeinsam. Ein noch ungeklärter einzelner Gegenanspruch rechtfertigt im Entwurf keine unbegründete Zurückhaltung der gesamten Kaution auf unbestimmte Zeit.
 
 ## 1.9. Wohnungseigentum und Beschlussstreit
+
+Beschädigt ein Eigentümer Gemeinschaftseigentum und beeinträchtigt damit unmittelbar die Nutzung fremden Sondereigentums, trenne den eigenen Vermögensschaden des Betroffenen von den Ansprüchen der Gemeinschaft. [BGH, Urteil vom 06.11.2026 – Az. V ZR 108/25, Rn. 9–17](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE304172026.zip) bejaht bei unterbrochener Wasserversorgung die Prozessführungsbefugnis für den eigenen Mietausfall. Über Grund und Höhe des Ersatzanspruchs war nach Zurückverweisung noch zu entscheiden.
 
 Trenne Mietvertragsanspruch, Gemeinschaftseigentum, Zuständigkeit der Gemeinschaft, Verwalterhandeln und erforderliche Eigentümermitwirkung. Ein Beschluss ersetzt nicht ohne Weiteres die Prüfung der Pflichten aus dem Mietvertrag.
 

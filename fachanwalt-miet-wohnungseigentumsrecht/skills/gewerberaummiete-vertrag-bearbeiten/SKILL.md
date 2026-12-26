@@ -51,6 +51,8 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
+Trenne in der Gewerberaummiete reine Wartung von Reparatur und Erneuerung. [BGH, Urteil vom 11.11.2026 – Az. XII ZR 90/25, Rn. 23–29](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE304152026.zip) billigt eine Klausel ohne Höchstbetrag für die Wartung von Gemeinschaftsanlagen, bei der Instandhaltung und Instandsetzung angemessen begrenzt waren. Prüfe daher auch die Begriffsbestimmungen und teile gemischte Rechnungen nach Leistungen auf. Das Urteil trägt keine unbegrenzte Umlage sämtlicher Reparaturen.
+
 Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
 
 ## 5. Ausgabeformat

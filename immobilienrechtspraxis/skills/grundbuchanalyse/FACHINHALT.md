@@ -87,8 +87,8 @@ Objekttabelle und ein einheitliches Risikoschema.
 
 ## Aktuelle Rechtsprechung — Leitsaetze (Stand 05/2026, verifiziert dejure.org)
 
-- **BGH 15.04.2021, V ZB 175/20**: Grundbucheintragung — Bewilligung muss bestimmten Inhalt aufweisen; bei Auflassungsvormerkung Konkretisierung des gesicherten Anspruchs erforderlich. Quelle: dejure.org/2021,14528.
-- **BGH 17.09.2021, V ZR 12/21**: WEMoG-Reform; Bauliche Veraenderungen § 20 WEG; Folgen für Grundbucheintragungen bei Sondernutzungsrechten. Quelle: dejure.org/2021,30989.
+- [BGH, Beschluss vom 04.11.2026 – Az. V ZB 52/25, Rn. 8, 12–13](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE307502026.zip). Unterscheide den gepfändeten Eigentumsverschaffungsanspruch vom Anwartschaftsrecht. Die Pfändung allein des Anwartschaftsrechts lässt sich auch bei der Vormerkung nicht eintragen. Prüfe deshalb, welchen Gegenstand der Pfändungsbeschluss tatsächlich erfasst.
+- [BGH, Urteil vom 09.02.2024 – Az. V ZR 244/22, Rn. 14–17](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE303872024.zip). Eine ausschließliche Nutzungsbefugnis kann Folge einer beschlossenen baulichen Veränderung sein. Davon sind die Änderung einer Vereinbarung und die Eintragung eines Sondernutzungsrechts zu unterscheiden. Der Aufzugsfall gibt keine generelle Eintragungsbewilligung.
 - **BGH, Beschluss vom 12. Oktober 2017 – V ZB 131/16, Leitsatz.** Ein Pfändungs- und Überweisungsbeschluss über den Rückgewähranspruch und das „Zustimmungsrecht“ ersetzt für sich genommen die Eigentümerzustimmung zur Grundschuldlöschung und deren Nachweis in grundbuchmäßiger Form nicht. §§ 27, 29 GBO und §§ 1183, 1192 BGB getrennt prüfen. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2016/V_ZB_131-16.pdf?__blob=publicationFile&v=1)
 
 Konkrete Entscheidungen vor Ausgabe per dejure.org / bundesgerichtshof.de verifizieren.

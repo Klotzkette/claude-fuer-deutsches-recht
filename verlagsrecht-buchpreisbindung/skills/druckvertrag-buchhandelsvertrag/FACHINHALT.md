@@ -117,7 +117,7 @@ Ein Druckvertrag sollte enthalten:
 - BGB § 313: https://dejure.org/gesetze/BGB/313.html
 - FOEX-Papierpreisindex: https://www.foex.fi
 - Bundesverband Druck und Medien (bvdm): https://www.bvdm.de
-- BGH, Urt. v. 28.10.2020 – VIII ZR 141/19 (Wegfall Geschäftsgrundlage Liefervertrag): https://www.bgh.de
+- Bei einer Störung der Geschäftsgrundlage nach [§ 313 BGB](https://www.gesetze-im-internet.de/bgb/__313.html) vertragliche Risikoverteilung und Zumutbarkeit vor einer Anpassung prüfen.
 
 ## Output-Formate
 

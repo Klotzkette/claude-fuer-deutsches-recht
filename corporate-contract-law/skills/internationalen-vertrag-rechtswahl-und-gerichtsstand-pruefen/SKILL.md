@@ -27,6 +27,8 @@ Nach einer Rechtswahlentscheidung passen Sie denselben Vertrag an, insbesondere 
 
 ## 4. Quellenpflicht
 
+Für eine Gerichtsstandsklausel nach Artikel 25 Brüssel-Ia-VO sichere das Angebot, den ausdrücklichen AGB-Hinweis und den tatsächlich erreichbaren Seitenstand bei Vertragsschluss. Im entschiedenen Unternehmerfall konnte der funktionierende Link auf die Startseite genügen, weil die AGB dort mit normaler Sorgfalt zugänglich waren. Ein Direktlink und eine gesonderte Bestätigung per Klick waren dort entbehrlich. [BGH, Urteil vom 10.12.2026 – Az. VII ZR 108/25, Rn. 16–20](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE310622026.zip). Prüfe die Einigung und besondere Schutzgerichtsstände gesondert.
+
 Nutzen Sie Rom I, Brüssel Ia und amtliche CISG-Texte samt Vertragsstaatenstatus. Prüfen Sie Paragraf 38 ZPO und gegebenenfalls Paragraf 23 GVG unter https://www.gesetze-im-internet.de/. [Fachquellen](../../references/fachquellen.md) und [Zitierweise](../../references/zitierweise.md) werden nur bei Bedarf geladen. Ohne Referenzdateien bleiben https://eur-lex.europa.eu/ und https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg die Rechercheeinstiege. Ein gesperrter Statusabruf ist keine bestätigte Vertragsstaatenprüfung.
 
 ## 5. Ausgabeformat

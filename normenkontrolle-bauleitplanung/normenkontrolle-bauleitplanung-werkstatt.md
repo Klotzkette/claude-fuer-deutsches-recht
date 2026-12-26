@@ -26,6 +26,8 @@ Die Nichtzulassungsbeschwerde blieb erfolglos; der Beschluss schließt Planauße
 
 ## 1.2. Gerichtlicher Antrag und gemeindliche Rüge
 
+[BVerwG, Urteil vom 10.10.2019 – Az. 4 CN 6.18, Rn. 12–18](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE202000060.zip). Bei elektronischer Verkündung prüfe das dafür bestimmte Publikationsorgan, den Veröffentlichungswillen und das Datum der allgemein zugänglichen Bereitstellung. Sichere den Nachweis für die Jahresfrist nach § 47 Absatz 2 Satz 1 VwGO. Der Fall betraf eine bayerische Verordnung. Ein informeller Internetauftritt genügt nicht schon als solcher.
+
 Prüfe nach [Paragraf 47 VwGO](https://www.gesetze-im-internet.de/vwgo/__47.html) Statthaftigkeit, zuständiges OVG oder VGH, Antragsgegner, Antragsbefugnis, Rechtsschutzbedürfnis und Jahresfrist. Bekanntmachung und Satzungsbeschluss sind unterschiedliche Vorgänge. Das tatsächliche Veröffentlichungsmedium und das einschlägige Bekanntmachungsrecht prüfen, nicht pauschal eine bestimmte bayerische Amtsblattpraxis voraussetzen.
 
 Davon getrennt [Paragraf 215 BauGB](https://www.gesetze-im-internet.de/bbaug/__215.html) bearbeiten: erfasste Fehlerkategorie, Bekanntmachungshinweis, schriftliche Geltendmachung gegenüber der Gemeinde und hinreichende Darlegung des Sachverhalts. Nicht sämtliche materiellen Planfehler einer einheitlichen Rügefrist unterstellen. Gerichtlicher Antrag und Schreiben an die Gemeinde haben unterschiedliche Empfänger und Wirkungen.

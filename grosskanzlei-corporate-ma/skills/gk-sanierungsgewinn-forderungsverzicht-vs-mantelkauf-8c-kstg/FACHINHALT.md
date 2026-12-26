@@ -130,7 +130,7 @@ Drei Beobachtungen aus jahrzehntelanger Restrukturierungspraxis:
 - **BFH, Urt. v. 17.11.2020 — I R 2/18, BStBl. II 2021, 580** — kein Paragraf 42 AO bei Gewinn-auf-Verlust-Verschmelzung im Rueckwirkungszeitraum (Streitjahr 2008; fuer Umwandlungen ab 06.06.2013 Paragraf 2 Abs. 4 Satz 3 ff. UmwStG).
 - **FG Duesseldorf, Urt. v. 22.12.2021 — 7 K 101/18 K,G,F** — Gestaltungsmissbrauch Paragraf 42 AO bei „Hin- und Herbuchen" zwecks Tilgung Gesellschafterdarlehen; frei pruefbar ueber Justiz NRW/dejure, Revision BFH I R 11/22 nur nach aktuellem Live-Check als anhaengig oder erledigt ausgeben.
 - **FG Koeln, Urt. v. 06.03.2012 — 13 K 3006/11, GmbHR 2012, 977** (vorgehend BFH I R 34/12) — Liquidationsausstieg bei stehen gelassenen Verbindlichkeiten.
-- **BFH, Beschl. v. 05.02.2014 — I R 34/12, BFH/NV 2014, 1014** — Ls. 3.
+- [BFH, Urteil vom 05.02.2014 – Az. I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Der BFH prüfte eine verbindliche Auskunft. Er hielt die Nichtpassivierung der Restschuld gegenüber dem Gesellschafter mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Bilanzierungsregel.
 - **BVerfG, Beschl. v. 29.03.2017 – 2 BvL 6/11** (Verfassungswidrigkeit Paragraf 8c Satz 1 KStG a. F.).
 - FG Köln, Urteil vom 04.11.2025 - 12 K 1413/25: Eine Steuerbefreiung nach Paragraf 3a EStG setzt den Nachweis von Sanierungsbedürftigkeit, Sanierungsfähigkeit, Sanierungseignung, Sanierungsabsicht und betrieblicher Veranlassung des Schuldenerlasses voraus; die Eignung ist aus Sicht des Erlasszeitpunkts zu beurteilen.
 

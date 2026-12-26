@@ -101,7 +101,7 @@ Die zentrale Streitfrage in der Literatur und vor den Finanzgerichten lautet: **
 ###### Rechtsprechung
 
 - **FG Koeln, Urt. v. 06.03.2012 — 13 K 3006/11, GmbHR 2012, 977** (Os. 7): „Die Verbindlichkeit ist bis zum Abschluss der Liquidation, d.h. bis zur Loeschung im Handelsregister als Verbindlichkeit auszuweisen."
-- **BFH, Beschl. v. 05.02.2014 — I R 34/12, BFH/NV 2014, 1014** (nachgehend zu FG Koeln 13 K 3006/11), Ls. 3: „Die Rechtsauffassung, in der Liquidationsschlussbilanz sei eine verbliebene Verbindlichkeit gegenueber einem Gesellschafter mangels wirtschaftlicher Belastung nicht zu passivieren, ist nicht evident rechtsfehlerhaft." — Streitstand bewusst offen gelassen.
+- [BFH, Urteil vom 05.02.2014 – Az. I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Der BFH prüfte eine verbindliche Auskunft. Er hielt die Nichtpassivierung der Restschuld gegenüber dem Gesellschafter mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Bilanzierungsregel.
 - **BFH, Urteil vom 16.06.2015 - IX R 28/14, BFH/NV 2015, 1679** (umgekehrter Fall): Forderung der Gesellschaft gegen Gesellschafter bleibt waehrend der Liquidation grundsätzlich bestehen.
 - **FG Muenster, Urt. v. 23.07.2020 — 10 K 2222/19, DStRE 2021, 264** (rechtskraeftig): Streitfrage „diskussionswuerdig", im Einzelfall nicht entscheidungserheblich.
 
@@ -109,7 +109,7 @@ Die zentrale Streitfrage in der Literatur und vor den Finanzgerichten lautet: **
 
 - Solange wirtschaftliche Belastung mehr als nur theoretisch besteht, bleibt die Verbindlichkeit **mit dem Nennwert** passiviert.
 - Eine vorzeitige Ausbuchung ist nur in **eng begrenzten Ausnahmefaellen** geboten (Erfuellung mit an Sicherheit grenzender Wahrscheinlichkeit ausgeschlossen).
-- Die OFD-Frankfurt-Linie und die FG-Koeln-Linie tragen die Passivierung bis Loeschung; das BFH-Beschluss-Az. I R 34/12 sichert sie immerhin als „nicht evident rechtsfehlerhaft" ab.
+- Die Passivierung bis zur Löschung gesondert begründen. Das Urteil I R 34/12 lässt im Rahmen der Auskunftskontrolle gerade die gegenteilige Auffassung als vertretbar gelten.
 - **Praxisempfehlung:** Verbindliche Auskunft nach § 89 Abs. 2 AO einholen, um die Auffassung des zuständigen Finanzamts schriftlich abzusichern. Die Gebuehr lohnt sich angesichts des moeglichen Steuerrisikos.
 
 ##### Phase 3: Wegfall **beim Erloeschen der GmbH**
@@ -343,7 +343,7 @@ Andere Plugins:
 
 - **BFH, Urt. v. 19.08.2020 — XI R 32/18, BStBl. II 2021, 279** — § 5 Abs. 2a EStG bei Rangrücktritt.
 - **BFH, Urt. v. 30.11.2011 — I R 100/10, DStR 2012, 450** — Passivierung nur bei wirtschaftlicher Belastung.
-- **BFH, Beschl. v. 05.02.2014 — I R 34/12, BFH/NV 2014, 1014** — nachgehend zu FG Koeln 13 K 3006/11, Streitstand nicht evident rechtsfehlerhaft.
+- [BFH, Urteil vom 05.02.2014 – Az. I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Der BFH prüfte eine verbindliche Auskunft. Er hielt die Nichtpassivierung der Restschuld gegenüber dem Gesellschafter mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Bilanzierungsregel.
 - **BFH, Urteil vom 16.06.2015 - IX R 28/14, BFH/NV 2015, 1679** — umgekehrter Fall: Forderung Gesellschaft gegen Gesellschafter.
 - **BFH, Urt. v. 17.11.2020 — I R 2/18, BStBl. II 2021, 580** — kein § 42 AO bei Gewinn-auf-Verlust-Verschmelzung im Rueckwirkungszeitraum.
 - **FG Koeln, Urt. v. 06.03.2012 — 13 K 3006/11, GmbHR 2012, 977** — Liquidations-Kernentscheidung Os. 7.

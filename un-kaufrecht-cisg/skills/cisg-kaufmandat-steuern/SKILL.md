@@ -37,7 +37,7 @@ Lies Auftrag, Angebot, Bestellung, Bestätigung, AGB, Nachträge und jüngste M�
 
 ## 1.4. Quellenpflicht
 
-Nutze [Zitierweise](../../references/zitierweise.md), [Quellenstatus](../../references/rechtsprechung.md) und [Normen](../../references/normen-und-pruefpfade.md). Die aktuelle Nichtzulassungsbeschwerdeentscheidung ersetzt keine Prüfung der Wesentlichkeit. VIII ZR 36/25 ist nur als Zulassungsnachweis verifiziert. Vertragsstaaten und maßgebliches Vertragsdatum prüfen; Rechtswahl Deutschland bedeutet nicht automatisch CISG-Ausschluss.
+Nutze [Zitierweise](../../references/zitierweise.md), [Quellenstatus](../../references/rechtsprechung.md) und [Normen](../../references/normen-und-pruefpfade.md). Bei Lieferverzug prüfe das erkennbare Termininteresse, spätere Terminabreden und die Mitwirkung des Käufers anhand von Artikel 25, 49 und 80 CISG. [BGH, Urteil vom 15.12.2026 – Az. VIII ZR 36/25, Rn. 66, 71, 99–107](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE310642026.zip). Der BGH ließ die Wirksamkeit der Fixgeschäftsklausel offen und verwies die Zahlungsklage im Umfang der Aufhebung zurück. Die Zuteilung von Lieferzeitfenstern war streitig. Vertragsstaaten und maßgebliches Vertragsdatum prüfen; Rechtswahl Deutschland bedeutet nicht automatisch CISG-Ausschluss.
 
 ## 1.5. Ausgabeformat
 

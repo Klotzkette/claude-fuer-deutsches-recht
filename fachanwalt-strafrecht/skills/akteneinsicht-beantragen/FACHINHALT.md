@@ -89,11 +89,11 @@ Mit kollegialen Gruessen
 - Anschluss-Skill nach Aktenkenntnis: `fachanwalt-strafrecht-einlassung-vorbereiten` — Entscheidung Schweigen oder Einlassung mit Mandant abstimmen.
 - Bei Untersuchungshaft zusätzlich Haftprüfungsantrag (§ 117 StPO), mündliche Verhandlung (§§ 118, 118a StPO), Haftbeschwerde (§ 304 StPO) und Akteneinsicht in haftrelevante Informationen (§ 147 Abs. 2 S. 2 StPO) prüfen.
 
-## Aktuelle Rechtsprechung Akteneinsicht (Stand Mai 2026)
+## Akteneinsicht und Grenzen der Verwertung
 
-- BVerfG-Linie zur Akteneinsicht in Haftsachen: bei Untersuchungshaft sind alle haftrelevanten Aktenteile zugaenglich zu machen, sonst Verstoss gegen Art. 103 Abs. 1 GG (siehe BVerfG 04.10.2017 — 2 BvR 1198/17 und Fortgeltung). Offene Fundstelle (Verzeichnis): https://dejure.org/dienste/lex/StPO/147/1.html
+- Den Anwendungsbereich von [§ 147 Absatz 2 Satz 2 StPO](https://www.gesetze-im-internet.de/stpo/__147.html) genau prüfen. Befindet sich der Beschuldigte in Untersuchungshaft oder ist diese bei vorläufiger Festnahme beantragt, müssen die für die Beurteilung der Rechtmäßigkeit der Freiheitsentziehung wesentlichen Informationen zugänglich sein. In der Regel ist insoweit Akteneinsicht zu gewähren. Fehlende Unterlagen und ihre Bedeutung für den Haftgrund einzeln benennen.
 - BVerfG, Beschluss vom 23.09.2025 — 2 BvR 625/25 (ANOM): Die Verfassungsbeschwerde wurde nicht zur Entscheidung angenommen. Nach dem dortigen Vortrag begegnete die Verwertung der aus den USA übermittelten ANOM-Daten keinen verfassungsrechtlichen Bedenken. Die Entscheidung begründet kein allgemeines Recht auf Auswertungs- oder Authentifizierungsprotokolle; ein konkretes Einsichts- oder Beweisantragsbegehren ist daher aus Aktenbestand, Paragraf 147 StPO, Aufklärungspflicht und behauptetem Verwertungsmangel herzuleiten. Amtliche Quelle: https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2025/09/rk20250923_2bvr062525.html
-- Hinweis: Eine spezifische BGH-Leitentscheidung 2025/2026 zu § 147 StPO ist Stand Mai 2026 nicht im Volltext zugänglich; vor Ausgabe Aktenzeichen-Recherche unter "§ 147 StPO Akteneinsicht" durchführen.
+- Vor der Ausgabe aktuelle Rechtsprechung zur konkreten Beschränkung der Einsicht recherchieren. Den Antrag auf § 147 StPO und den belegten Informationsbedarf stützen.
 
 ## Normen Akteneinsicht
 

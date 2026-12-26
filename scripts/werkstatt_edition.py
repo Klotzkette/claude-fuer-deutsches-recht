@@ -12,6 +12,7 @@ PROOF = Path(PIN["path"])
 PROOF_SHA256 = PIN["sha256"]
 FAMILY_PIN = json.loads((Path(__file__).parent / "data/familienrecht-kurs-vorfassungen.json").read_bytes())
 KOSTENHILFE_PIN = json.loads((Path(__file__).parent / "data/kostenhilfe-20261225.json").read_bytes())
+CASELAW_PIN = json.loads((Path(__file__).parent / "data/rechtsprechung-20261226.json").read_bytes())
 FOLLOWUP_PIN = json.loads((Path(__file__).parent / "data/nachpruefung-entscheidungen.json").read_bytes())
 CITATION_PIN = json.loads((Path(__file__).parent / "data/entscheidungsnachweise-20261217.json").read_bytes())
 FAMILY_PLUGIN = "fachanwalt-familienrecht"
@@ -101,8 +102,6 @@ def family_source(name):
 def followup_rows(root):
     rows = proof(root, FOLLOWUP_PIN).get("files", {})
     updates = proof(root, KOSTENHILFE_PIN).get("files", {})
-    if not updates:
-        return rows
     # Den Dezember-Nachweis einschließlich seines alten Inhalts-Hashes erhalten.
     rows = rows.copy()
     for name, row in updates.items():
@@ -111,6 +110,13 @@ def followup_rows(root):
                 or prior["after_sha256"] != row["before_sha256"]):
             raise ValueError(f"{name}: Kostenhilfe-Fassungen passen nicht zusammen")
         rows[name] = dict(row, prior=prior)
+    for name, row in proof(root, CASELAW_PIN).get("files", {}).items():
+        prior = rows.get(name)
+        if prior is not None:
+            if row["plugin"] != prior["plugin"] or prior["after_sha256"] != row["before_sha256"]:
+                raise ValueError(f"{name}: Quellenprüfung passt nicht zur Vorfassung")
+            row = dict(row, prior=prior)
+        rows[name] = row
     return rows
 
 
@@ -175,13 +181,16 @@ def restore_reviewed(name, content, row, plugin):
 
 def preserved_in_release(root, scope, source, expected, plugin):
     """Einen erhaltenen Prompt nur im unveränderten, früher veröffentlichten Scope prüfen."""
-    prior = proof(root).get("prior_scopes", {}).get(scope["tag"])
-    if not prior:
-        return False
     canonical = json.dumps(scope, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+    name = source.relative_to(root).as_posix()
+    if digest(canonical) == CASELAW_PIN["prior_scopes"].get(scope["tag"]):
+        record = proof(root, CASELAW_PIN).get("files", {}).get(name)
+        if not record or record["before_sha256"] != expected:
+            return False
+        return digest(restore_reviewed(name, source.read_bytes(), record, plugin)) == expected
+    prior = proof(root).get("prior_scopes", {}).get(scope["tag"])
     if digest(canonical) != prior:
         return False
-    name = source.relative_to(root).as_posix()
     record = proof(root)["files"].get(name)
     if record is None or record["before_sha256"] != expected:
         return False

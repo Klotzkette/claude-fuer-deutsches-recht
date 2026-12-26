@@ -22,6 +22,8 @@ Wird ein gewünschter Angehöriger wegen eines Familienkonflikts abgelehnt oder 
 
 ## 1.2. Vertretung und Genehmigung prüfen
 
+Bei regelmäßigem oder längerem Einsatz eines Beckengurts im Heim dokumentiere, welche Bewegungen die betroffene Person mit und ohne Hilfe ausführen kann. Prüfe nach § 1831 Absatz 4 BGB, ob sich eine tatsächliche Beschränkung der Bewegungsfreiheit hinreichend sicher ausschließen lässt. Eine bloß abstrakte Aufstehmöglichkeit genügte dem Gericht für die Genehmigungsbedürftigkeit nicht. [BGH, Beschluss vom 18.11.2026 – Az. XII ZB 403/26, Rn. 6–11](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE307562026.zip). Die Sache ging zur weiteren Aufklärung zurück. Eine Genehmigung oder eine obligatorische Eins-zu-eins-Betreuung folgt daraus nicht.
+
 Vergleiche die geplante Handlung mit Beschluss und Vollmacht. Unterscheide Gesundheit, Wohnung, Vermögen und andere Aufgabenbereiche sowie Vertretungsmacht, Ausschlüsse, Einwilligungsfähigkeit und erforderliche gerichtliche Genehmigung.
 
 Fehlt der aktuelle Beschluss, fordere ihn an und bearbeite unabhängig belegte Sachverhaltsabschnitte vorläufig. Nach Eingang prüfe den tatsächlich bestellten Aufgabenbereich und überarbeite das Schreiben; unterstelle keine umfassende Vertretung. Bei Interessenkollisionen, etwa wenn der Betreuer zugleich Miteigentümer, Schuldner oder Gläubiger ist, kläre die konkrete Beteiligung und den dafür zulässigen Handlungsweg.

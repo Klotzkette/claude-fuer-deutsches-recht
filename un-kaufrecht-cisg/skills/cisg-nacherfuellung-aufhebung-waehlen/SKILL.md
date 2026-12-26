@@ -24,7 +24,9 @@ Lies Mangelbelege, Rügen, Leistungsziel, Ausfallkosten, Reparaturangebote, Nach
 
 ## 1.4. Quellenpflicht
 
-[Zitierweise](../../references/zitierweise.md), [Normen](../../references/normen-und-pruefpfade.md), [Quellenregister](../../references/rechtsprechung.md). BGH, Beschl. v. 31.03.2026 - Az. VIII ZR 23/25, Rn. 16 und 21 bis 22: einzelfallbezogene Aufhebungsfrist, sechs Wochen und zwei Tage im konkreten Maskenfall zu spät; kein Fixwert für Maschinenreparaturen. VIII ZR 36/25 belegt nur teilweise Revisionszulassung, keine Sachentscheidung zur Fixklausel.
+[Zitierweise](../../references/zitierweise.md), [Normen](../../references/normen-und-pruefpfade.md), [Quellenregister](../../references/rechtsprechung.md). BGH, Beschl. v. 31.03.2026 - Az. VIII ZR 23/25, Rn. 16 und 21 bis 22: einzelfallbezogene Aufhebungsfrist, sechs Wochen und zwei Tage im konkreten Maskenfall zu spät; kein Fixwert für Maschinenreparaturen.
+
+Der Zulassungsbeschluss vom 31.03.2026 enthielt keine Sachentscheidung. Bei verspäteter Lieferung prüfe nach Artikel 25 und 49 Absatz 1 Buchstabe a CISG, welche Folgen der Verkäufer bei Vertragsschluss voraussehen konnte. Bloßer Verzug genügt regelmäßig nicht. Belege das besondere Termininteresse des Käufers aus Ausschreibung, Korrespondenz und Verwendungszweck. Prüfe für jeden verschobenen Termin, ob der Käufer erkennbar von diesem Interesse abgerückt ist und ob er die Lieferung selbst verhindert hat (Artikel 80 CISG). [BGH, Urteil vom 15.12.2026 – Az. VIII ZR 36/25, Rn. 66, 71, 99–107](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE310642026.zip). Der BGH ließ die Wirksamkeit der Fixgeschäftsklausel offen und verwies die Zahlungsklage im Umfang der Aufhebung zurück. Die Zuteilung von Lieferzeitfenstern war streitig.
 
 ## 1.5. Ausgabeformat
 

@@ -52,6 +52,8 @@ Bei einem Gläubigerantrag nach Paragraf 14 InsO sind Gläubigerstellung, Forder
 
 ## 1.6. Restrukturierungs- oder Insolvenzplan ausarbeiten
 
+Berechne bei verspäteter Anmeldung zuerst die Quote der einschlägigen Gruppe. Eine materielle Ausschlussklausel, die unbeteiligten Insolvenzgläubigern sogar diese Quote entzieht, bleibt auch nach rechtskräftiger Planbestätigung wirkungslos. Der übrige Plan bleibt bestehen. Prüfe gesondert Vollstreckungsschutz und Verjährung nach §§ 259a und 259b InsO. [BGH, Urteil vom 03.12.2026 – Az. IX ZR 139/25, Rn. 31–35, 38, 53](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE304192026.zip). Übertrage das Ergebnis nicht ungeprüft auf einen Restrukturierungsplan nach dem StaRUG.
+
 Beim StaRUG-Plan prüfe nach Paragrafen 4 ff. StaRUG betroffene Rechte, zulässige Eingriffe, darstellenden und gestaltenden Teil sowie Gruppenbildung. Verbinde Forderungsdaten, Stimmrechte, Mehrheiten, Minderheitenschutz und Bestätigungsvoraussetzungen. Leite die Vergleichsrechnung aus belegten Planannahmen und dem maßgeblichen Alternativszenario ab; ein besseres Ergebnis darf nicht lediglich behauptet werden.
 
 Beim Insolvenzplan nach Paragrafen 217 ff. InsO prüfe zulässigen Planinhalt und disponible Regelungsgegenstände gesondert. Ordne gruppenübergreifende Zustimmung und Obstruktionsverbot, insbesondere Paragraf 245 InsO, dem Insolvenzplanrecht zu. Übertrage Mehrheiten und Regeln nicht ungeprüft zwischen InsO und StaRUG.

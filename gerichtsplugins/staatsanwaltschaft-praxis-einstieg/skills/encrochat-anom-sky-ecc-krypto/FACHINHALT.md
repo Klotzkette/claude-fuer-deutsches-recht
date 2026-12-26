@@ -29,7 +29,7 @@ description: "Für EncroChat, ANOM, Sky ECC und Kryptodienste: ordnet Norm, Bewe
 
 - EuGH, Urteil vom 30.04.2024 - C-670/22, M.N.: EncroChat-Daten verlangen Prüfung von Europäischer Ermittlungsanordnung, Zuständigkeit, Verteidigungsrechten und Zugang zum Beweismaterial.
 - BGH, Beschluss vom 02.03.2022 - 5 StR 457/21, BGHSt 67, 29: EncroChat-Daten können verwertbar sein; die konkrete Herkunft, Übermittlung und Relevanz bleiben aktenbezogen zu prüfen.
-- BVerfG, Beschluss vom 01.11.2023 - 2 BvR 1832/22, frei nachweisbar über bundesverfassungsgericht.de/dejure: Verfassungsbeschwerden gegen EncroChat-Verwertung scheitern nicht an abstrakter Skepsis, sondern an konkreter Darlegung.
+- [BVerfG, Beschluss vom 01.11.2024 – Az. 2 BvR 684/22, Rn. 42–43, 81, 90, 96–99](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2024/11/rk20241101_2bvr068422.html). Die Kammer nahm die Verfassungsbeschwerde nicht an. Für die Darlegung die Rüge konkret begründen und bei entscheidungserheblichen Änderungen ergänzen. Die Kammer beanstandete die Verwertung im konkreten Fall auch inhaltlich nicht. Für andere Datensätze Herkunft, Verfahrensfehler, Kernbereich und mögliche Verwertungsverbote gesondert prüfen.
 
 ## Antrags- bzw. Verfügungs-Bausteine
 

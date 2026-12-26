@@ -78,6 +78,8 @@ Bei Vollstreckungsfragen Titel, Klausel, Zustellung und Sondervoraussetzungen pr
 
 ### 1.5.6. Urteil und Rechtsmittel
 
+Ordne bei der Berufungsbegründung jedem selbständig tragenden Grund des angegriffenen Urteils einen konkreten Angriff zu. Trägt bereits ein Angriff den Wegfall der gesamten Begründung, erläutere diesen Zusammenhang. Eine bloße Wiederholung des erstinstanzlichen Vortrags genügt dafür nicht. [BGH, Beschluss vom 10.11.2026 – Az. VI ZB 47/24, Rn. 11–15](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE307512026.zip) betrifft die Anforderungen des § 520 Absatz 3 Satz 2 Nummer 2 ZPO und entscheidet den geltend gemachten Impfschaden nicht in der Sache.
+
 Nur bei entsprechendem Auftrag Rubrum, Tenor, Tatbestand und Gründe nach ZPO Paragrafen 313, 313a und 313b ausarbeiten. Kosten, vorläufige Vollstreckbarkeit, Streitwert, Beschwer und Berufungszugang nach Paragrafen 511 und folgende sowie 708 und folgende kontrollieren. Der Entwurf muss zu Anträgen, festgestellten Tatsachen und tatsächlich erhobenen Beweisen passen; offene Entscheidungsreife ausdrücklich benennen.
 
 ## 1.6. Aktenführung und Mandatsgrenzen

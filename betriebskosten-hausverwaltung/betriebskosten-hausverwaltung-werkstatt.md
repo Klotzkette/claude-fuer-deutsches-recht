@@ -54,6 +54,8 @@ Rechne flächenbezogene Jahreskosten als bereinigten Topf mal Wohnungsfläche ge
 
 ## 7. Rekonstruiere den Ölverbrauch und seinen Wert
 
+Beim vermieteten Einfamilienhaus mit eigener Ölheizung ermittle zuerst die Abrechnungsmethode. Rechnet der Vermieter nach Verbrauch ab, genügen die Heizkosten als bloßer Eurobetrag auch ohne Verteilung auf mehrere Nutzer formell nicht. Verlange zumindest den Jahresverbrauch in Litern und die angesetzten Kosten. Prüfe danach, ob die Beträge sachlich stimmen. [BGH, Urteil vom 04.11.2026 – Az. VIII ZR 80/26, Rn. 20–26](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE301122026.zip). Der Fall betrifft keine bloße Weiterleitung einer Fremdrechnung.
+
 Rechne Literverbrauch als Anfangsbestand plus Lieferungen minus Endbestand. Prüfe Tankkapazität, Peilung, Zeitfolge, Lieferscheine und Vorjahresanschluss. Für die vollständige Rechnung benötigst du Liter und Anschaffungswert des Anfangsbestands.
 
 Bewerte die verbrauchten Mengen anhand der dokumentierten Anschaffungsschichten. Lege die verwendete Verbrauchsfolge offen; eine FIFO-Fortschreibung verbraucht die ältesten Schichten zuerst und muss nachvollziehbar zur bisherigen Bestandsführung passen. Verwende nicht den letzten Einkaufspreis für den gesamten Vorrat. Eine Durchschnittsrechnung benötigt ebenfalls eine tragfähige und konsistente Grundlage. Dokumentiere verbliebene Liter, Kostenwert, Herkunft und CO2-Daten für das Folgejahr.

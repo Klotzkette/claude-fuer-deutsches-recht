@@ -31,7 +31,7 @@ Diese Quellenkarte sichert für **Arbeitszeugnis-Analyse** jede tragende Aussage
 
 ## Fristen mit Quellenrelevanz
 
-- BAG 5.7.2018 – 9 AZR 244/17 Anspruch entstehung
+- Bei Beendigung des Arbeitsverhältnisses entsteht der Zeugnisanspruch nach [§ 109 Absatz 1 GewO](https://www.gesetze-im-internet.de/gewo/__109.html). Prüfe ein Verlangen nach einem qualifizierten Zeugnis und mögliche Ausschlussfristen gesondert.
 - Verjährung 3 Jahre Paragraf 195 BGB
 
 ## Prüfroute

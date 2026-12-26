@@ -54,6 +54,8 @@ Beim Bauleiter konkrete Tätigkeit, Planungs- und Überwachungsumfang, mitversic
 
 ## 1.7. Gebäude und Regress
 
+Bei Rissen infolge langsamer Bodenbewegungen sichere Messreihen, Fotos und Beobachtungen zum Bewegungsablauf. Für den als naturbedingtes Abrutschen oder Abstürzen definierten Erdrutsch der VGB 2014 erfasst [BGH, Urteil vom 11.11.2026 – Az. IV ZR 41/26, Rn. 11–13, 18](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE301062026.zip) keine für einen Beobachter unmerkliche Bewegung. Vergleiche den konkreten Klauselwortlaut und prüfe eine gesondert versicherte Erdsenkung eigenständig.
+
 Bei Gebäudeschäden Ursache, versicherte Gefahr, Gebäudebestandteile, Wiederherstellung und vorbestehende Mängel trennen. Gegen Mieter oder andere Verantwortliche nicht automatisch in voller Zahlungshöhe regressieren. Paragraf 86 VVG setzt Ersatzanspruch und Versichererleistung voraus; Quotenvorrecht, häusliche Gemeinschaft und mögliche weitere Regressbegrenzungen gesondert prüfen.
 
 Bei Regressabwehr zuerst den Anspruchsteller und die konkrete Übergangsgrundlage bestimmen: Paragraf 116 beziehungsweise Paragraf 119 SGB X, Paragraf 86 VVG oder einschlägiges Beamtenrecht. Paragraf 110 SGB VII betrifft einen eigenständigen Rückgriff und ist nicht bloß dieselbe Legalzession. Grundhaftung, Kongruenz, Übergangszeitpunkt, Umfang, Privilegierung und Verjährung einzeln behandeln. BeamtVG nicht pauschal als Übergangsgrundlage für jeden Dienstherrn zitieren; Status und anwendbares Bundes- oder Landesrecht ermitteln. Fehlende Leistungsaufstellung gezielt nachfordern, danach Abwehrbetrag und Text berichtigen.

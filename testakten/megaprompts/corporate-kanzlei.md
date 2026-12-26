@@ -850,8 +850,8 @@ Bei Down-Rounds (Pre-Money unter letztem Post-Money) ist ein Bezugsrechtsausschl
 - BGH Urt. v. 15.10.2007 — II ZR 216/06 GmbHR 2008, 147 (Sachagio bei Gründung § 3 Abs. 2 GmbHG zwingend).
 - BGH Urt. v. 16.02.1981 — II ZR 168/79 BGHZ 80, 129 (Sachkapitalerhöhung Beschluss mit satzungsändernder Wirkung).
 - BGH Urt. v. 13.03.1978 — II ZR 142/76 BGHZ 71, 40 (Kali+Salz Bezugsrechtsausschluss).
-- BFH Urt. v. 27.05.2009 — I R 53/08 BFHE 226, 500 BStBl II 2010, 1004 (Aufgeld als Anschaffungskosten).
-- BFH Urt. v. 03.05.2023 — IX R 12/22 (Überpari-Emission kein § 42 AO-Missbrauch).
+- BFH, Urteil vom 27.05.2009 – Az. I R 53/08, BFHE 226, 500. Die Zuordnung des Agios zum neu erworbenen Anteil im damaligen Recht ist durch das Folgeurteil IX R 12/22, Rn. 40, belegt. Den älteren Originaltext vor einer wörtlichen Übernahme prüfen.
+- [BFH, Urteil vom 03.05.2023 – Az. IX R 12/22, Rn. 38–42, 45–50](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202310153.zip). Das Agio erhöhte im Streitjahr die Anschaffungskosten des einzelnen Anteils. Bei Veräußerungen nach dem 31.07.2019 prüfe die gleichmäßige Verteilung auf sämtliche Anteile nach § 17 Absatz 2a Satz 5 und § 52 Absatz 25a EStG. Der Verlustverkauf war im konkreten Fall kein Gestaltungsmissbrauch. Kaufpreis, Wertverhältnisse und § 42 AO für den eigenen Fall prüfen.
 - Rechtsprechung: keine weitere Entscheidung aus Modellwissen zitieren; vor Ausgabe über offizielle oder frei zugängliche Quelle mit Gericht Entscheidungsform Datum Aktenzeichen und tragender Aussage verifizieren.
 
 ## Verwaltungspraxis

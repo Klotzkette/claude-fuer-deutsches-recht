@@ -112,7 +112,7 @@ Der **Buchhandelsvertrag** zwischen Verlag (oder Auslieferung) und Buchhandlung 
 - HGB § 377: https://dejure.org/gesetze/HGB/377.html
 - Börsenverein, Konditionenabkommen: https://www.boersenverein.de
 - Barsortiment Libri: https://www.libri.de
-- BGH, Urt. v. 29.05.2018 – I ZR 171/16 (Buchhandelsvertrag): https://www.bgh.de
+- Remissionsabreden anhand des Vertragstexts prüfen. Bei Rabatten und Lieferkonditionen zusätzlich [§ 6 BuchPrG](https://www.gesetze-im-internet.de/buchprg/__6.html) berücksichtigen.
 
 ## Output-Formate
 

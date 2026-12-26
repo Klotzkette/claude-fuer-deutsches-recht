@@ -76,6 +76,8 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
+Hessen und Hamburg haben unterschiedliche Flächenmodelle. Für Hessen prüfe das Flächen-Faktor-Modell anhand von [BFH, Urteil vom 11.11.2026 – Az. II R 12/25, Rn. 39–40](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202610239.zip), für Hamburg das Wohnlagenmodell anhand von [BFH, Urteil vom 11.11.2026 – Az. II R 15/25, Rn. 34–35](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202610240.zip). Der BFH sah jeweils von einer Vorlage wegen Verfassungswidrigkeit ab. Das belegt weder die Richtigkeit der erfassten Flächen noch die des individuellen Messbetrags. Beide Revisionen sind entschieden. Stütze einen Antrag auf Ruhen nach Paragraf 363 Absatz 2 Satz 2 AO nur auf ein noch anhängiges Verfahren zur gleichen Rechtsfrage.
+
 Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
 
 ## 5. Ausgabeformat

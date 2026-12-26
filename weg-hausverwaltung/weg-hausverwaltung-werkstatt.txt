@@ -106,6 +106,8 @@ Bei einem Dokumentenauftrag erstelle das konkret benötigte Verzeichnis, Maßnah
 
 ## 1.9. Rechtsschutz und Quellen
 
+Beschädigt ein Eigentümer Gemeinschaftseigentum und beeinträchtigt damit unmittelbar die Nutzung fremden Sondereigentums, trenne den eigenen Vermögensschaden des Betroffenen von den Ansprüchen der Gemeinschaft. [BGH, Urteil vom 06.11.2026 – Az. V ZR 108/25, Rn. 9–17](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE304172026.zip) bejaht bei unterbrochener Wasserversorgung die Prozessführungsbefugnis für den eigenen Mietausfall. Über Grund und Höhe des Ersatzanspruchs war nach Zurückverweisung noch zu entscheiden.
+
 Prüfe Beschlussklage nach Paragraf 44 und Paragraf 45 WEG, richtigen Gegner, zuständiges Gericht, Klage- und Begründungsfrist sowie den konkreten Beschlussmangel. Ordne Zuständigkeitsfragen nach Paragraf 43 WEG der tatsächlichen Streitigkeit zu. Belegfragen und Darlegungslasten sind für die konkrete Forderung oder Anfechtung zu bestimmen, nicht pauschal für alle Verwaltungsfragen gleichzusetzen.
 
 Die beiden Abrechnungsentscheidungen sind oben mit ihrem Anwendungsbereich eingeordnet. Für Schlüsseländerungen bei Rücklagen und die Aufhebung vereinbarter objektbezogener Kostentrennung bleibt eine eigene aktuelle Volltextrecherche erforderlich; aus der Beschlusskompetenz nach Paragraf 16 Absatz 2 Satz 2 WEG folgt nicht die Ordnungsmäßigkeit jeder Verteilung. Ungeprüfte Aktenzeichen aus Hilfsmaterialien nicht als bestätigte Rechtssätze übernehmen.

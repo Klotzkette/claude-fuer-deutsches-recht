@@ -50,6 +50,8 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
+Bei Rissen infolge langsamer Bodenbewegungen sichere Messreihen, Fotos und Beobachtungen zum Bewegungsablauf. Für den als naturbedingtes Abrutschen oder Abstürzen definierten Erdrutsch der VGB 2014 erfasst [BGH, Urteil vom 11.11.2026 – Az. IV ZR 41/26, Rn. 11–13, 18](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE301062026.zip) keine für einen Beobachter unmerkliche Bewegung. Vergleiche den konkreten Klauselwortlaut und prüfe eine gesondert versicherte Erdsenkung eigenständig.
+
 Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
 
 ## 5. Ausgabeformat

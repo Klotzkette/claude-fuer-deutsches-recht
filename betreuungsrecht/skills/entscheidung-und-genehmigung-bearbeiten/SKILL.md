@@ -50,6 +50,8 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
+Bei regelmäßigem oder längerem Einsatz eines Beckengurts im Heim dokumentiere, welche Bewegungen die betroffene Person mit und ohne Hilfe ausführen kann. Prüfe nach § 1831 Absatz 4 BGB, ob sich eine tatsächliche Beschränkung der Bewegungsfreiheit hinreichend sicher ausschließen lässt. Eine bloß abstrakte Aufstehmöglichkeit genügte dem Gericht für die Genehmigungsbedürftigkeit nicht. [BGH, Beschluss vom 18.11.2026 – Az. XII ZB 403/26, Rn. 6–11](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE307562026.zip). Die Sache ging zur weiteren Aufklärung zurück. Eine Genehmigung oder eine obligatorische Eins-zu-eins-Betreuung folgt daraus nicht.
+
 Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
 
 ## 5. Ausgabeformat
