@@ -17,7 +17,7 @@ description: "Für Muster-Buchpreisfreigabe-Dokumentation: ordnet Akte, Belege u
 
 Erstellt und prüft die vollständige **Preisbindungs-Dokumentation** eines Verlags für ein konkretes Buch oder eine Titelgruppe. Die Dokumentation umfasst den gesamten Lebenszyklus des gebundenen Ladenpreises: von der Erstfestsetzung über erlaubte Aktionspreise und Sonderkonditionen bis hin zur rechtssicheren Aufhebung der Preisbindung.
 
-Korrekte Dokumentation ist nicht nur eine rechtliche Pflicht nach **BuchPrG §§ 3 und 7**, sondern dient auch als Beweismittel im Streitfall. Behörden (Kartellamt), der Börsenverein und klagebefugte Verbände können jederzeit Nachweis verlangen. Fehlt die Dokumentation, drohen Bußgelder nach **BuchPrG § 13** und zivilrechtliche Unterlassungsansprüche.
+Die Akte soll belegen, welchen Endpreis der Verlag oder Importeur festgesetzt und veröffentlicht hat, wie eine Ausnahme begründet wird und wann eine Aufhebung wirksam wurde. Prüfe bei einem Verstoß Unterlassung, Anspruchsberechtigung und bei Verschulden einen möglichen Schadensersatz nach § 9 BuchPrG. Ordne jedes Dokument dem konkreten Nachweiszweck zu.
 
 Der Skill richtet sich an Verlagscontrolling, Vertriebsleiter und Rechtsabteilungen, die Preisbindungsvorgänge rechtssicher nachweisen wollen.
 
@@ -25,27 +25,27 @@ Der Skill richtet sich an Verlagscontrolling, Vertriebsleiter und Rechtsabteilun
 
 | Norm | Inhalt | Quelle (URL) |
 |------|--------|-------------|
-| BuchPrG § 3 | Preisbindungspflicht; Festsetzung des Ladenpreises durch Verleger | https://www.gesetze-im-internet.de/buchprg/__3.html |
-| BuchPrG § 4 | Bindung des Letztabnehmers | https://www.gesetze-im-internet.de/buchprg/__4.html |
-| BuchPrG § 5 | Ausnahmen für Letztabnehmer | https://www.gesetze-im-internet.de/buchprg/__5.html |
-| BuchPrG § 6 | Ausnahmen von der Preisbindung | https://www.gesetze-im-internet.de/buchprg/__6.html |
-| BuchPrG § 7 | Aufhebung der Preisbindung | https://www.gesetze-im-internet.de/buchprg/__7.html |
-| BuchPrG § 9 | Durchsetzung; Klagebefugnis | https://www.gesetze-im-internet.de/buchprg/__9.html |
-| BuchPrG § 13 | Bußgeld | https://www.gesetze-im-internet.de/buchprg/__13.html |
-| MwStG / UStG | Mehrwertsteuer auf Bücher (7 % ermäßigt) | https://www.gesetze-im-internet.de/ustg_1980/__12.html |
+| § 2 BuchPrG | Produkte und Letztabnehmer | https://www.gesetze-im-internet.de/buchprg/__2.html |
+| § 3 BuchPrG | Preisbindung beim gewerbs- oder geschäftsmäßigen Verkauf an Letztabnehmer in Deutschland, Ausnahme für gebrauchte Bücher | https://www.gesetze-im-internet.de/buchprg/__3.html |
+| § 4 BuchPrG | Grenzüberschreitende Verkäufe und Umgehung | https://www.gesetze-im-internet.de/buchprg/__4.html |
+| § 5 BuchPrG | Endpreis, Veröffentlichung, Änderungen und besondere Preise | https://www.gesetze-im-internet.de/buchprg/__5.html |
+| § 6 BuchPrG | Vertriebsbedingungen | https://www.gesetze-im-internet.de/buchprg/__6.html |
+| § 7 BuchPrG | Ausnahmen, Nachlässe und Nebenleistungen | https://www.gesetze-im-internet.de/buchprg/__7.html |
+| § 8 BuchPrG | Dauer und Aufhebung der Preisbindung | https://www.gesetze-im-internet.de/buchprg/__8.html |
+| § 9 BuchPrG | Unterlassung und Schadensersatz | https://www.gesetze-im-internet.de/buchprg/__9.html |
 
 ## Dokumentationsstruktur: Lebenszyklus eines Ladenpreises
 
 ### Phase 1: Erstfestsetzung des Ladenpreises
 
-#### Pflichtinhalt der Preisfestsetzungs-Dokumentation
+#### Interne Prüffelder je Ausgabe
 
-| Dokument-Element | Inhalt | Pflichtfeld? |
-|-----------------|--------|-------------|
+| Dokument-Element | Inhalt | Für die Akte erfassen? |
+|-----------------|--------|------------------------|
 | Titel / ISBN-13 | Eindeutige Werkidentifikation | Ja |
 | Verlag (Name, Adresse) | Rechtsträger der Preisbindung | Ja |
-| Festgesetzter Ladenpreis (brutto) | Inkl. 7 % MwSt. | Ja |
-| Nettopreis (netto) | Ladenpreis ÷ 1,07 | Ja |
+| Festgesetzter Ladenpreis (brutto) | Inklusive Umsatzsteuer | Ja |
+| Nettopreis (netto) | Bei 7 % den Ladenpreis durch 1,07 teilen | Ja |
 | Gültig ab (Datum) | Datum der Preisbindungswirkung | Ja |
 | Erscheinungsdatum | Datum der Erstauslieferung | Ja |
 | VLB-Meldung | Datum und Bestätigungsnummer | Empfohlen |
@@ -55,7 +55,7 @@ Der Skill richtet sich an Verlagscontrolling, Vertriebsleiter und Rechtsabteilun
 
 ```
 Schritt 1: Titeldaten im VLB/Midas eingeben (ISBN, Titel, Preis, Erscheinungsdatum)
-Schritt 2: Preis als "Ladenpreis DE" mit Mehrwertsteuersatz 7 % anlegen
+Schritt 2: Preis als "Ladenpreis DE" mit geprüftem Steuersatz anlegen
 Schritt 3: Auslieferungsanweisung an Auslieferung: Ladenpreis = EUR [X,XX] ab [Datum]
 Schritt 4: Bestätigung der Meldung archivieren (VLB-Datenbankstand mit Zeitstempel)
 Schritt 5: Sicherungskopie der Preismeldung in Verlagsakte
@@ -65,20 +65,23 @@ Schritt 5: Sicherungskopie der Preismeldung in Verlagsakte
 
 #### Zulässige Preisänderungen
 
-| Art der Änderung | Zulässig? | Dokumentationspflicht |
+| Art der Änderung | Zulässig? | Dokumentation |
 |-----------------|----------|----------------------|
 | Reguläre Preiserhöhung | Ja | Neue VLB-Meldung mit Datum; alte Preisbindung bis Datum X, neue ab Datum Y |
 | Preissenkung (dauerhafte) | Ja | Neue VLB-Meldung |
-| Zeitlich befristete Aktion (§ 6 Abs. 1 Nr. 1 BuchPrG) | Ja, max. 3 Jahre nach Erscheinen | Aktionsdokument: Titel, Aktionspreis, Laufzeit (von–bis), Begründung |
-| Mängelexemplar-Preis (§ 6 Abs. 1 Nr. 2 BuchPrG) | Ja | Mängelnachweis: Art des Mangels, Exemplar-Menge, Neuer Preis |
-| Subskriptionspreis | Ja, vor Erscheinen | Subskriptionsangebot dokumentieren |
+| Befristete Aktion | Voraussetzungen der Preisfestsetzung oder einer Ausnahme im Einzelfall belegen | Anlass, Festsetzung, Veröffentlichung und Zeitraum vor Beginn prüfen |
+| Mängelexemplar | § 7 Abs. 1 Nr. 4 BuchPrG | Fehler und Kennzeichnung für jedes betroffene Exemplar nachweisen |
+| Subskriptionspreis | § 5 Abs. 4 BuchPrG prüfen | Angebot, Zeitraum, Preis und Adressaten dokumentieren |
 
-#### Mängelexemplar-Dokumentation (§ 6 Abs. 1 Nr. 2 BuchPrG)
+#### Mängelexemplar-Dokumentation (§ 7 Abs. 1 Nr. 4 BuchPrG)
+
+Nach [OLG Frankfurt am Main, Urteil vom 24.04.2007, 11 U 41/06, Rn. 14–20](https://www.rv.hessenrecht.hessen.de/perma?d=LARE190013259) begründet der Aufdruck allein keinen Anscheinsbeweis für den Fehler. Bei einer gestempelten Remittende ohne feststellbaren Mangel den Preisnachlass zurückstellen und Zustandsbelege anfordern. Bei nachgewiesenem Fehler zusätzlich die entsprechende Kennzeichnung sichern.
 
 ```
 Datum: [TT.MM.JJJJ]
 ISBN: [978-3-XXXXX-XXX-X]
 Exemplar-Anzahl: [Anzahl]
+Kennzeichnung und Fotobeleg je Exemplar: [___]
 Art des Mangels: □ Druckfehler (Seite ___) □ Beschädigung □ Vergilbung □ Sonstiges: ___
 Mängelpreis: EUR [X,XX] (entspricht [XX] % Nachlass auf Ladenpreis)
 Gültig ab: [Datum]
@@ -86,22 +89,21 @@ Verantwortlicher: [Name, Funktion]
 Unterschrift: ___________________
 ```
 
-### Phase 3: Ausnahmen nach § 6 BuchPrG
+### Phase 3 – Sonderfälle im Vertrieb
 
-#### Vollständige Ausnahmen-Übersicht
+| Fall | Norm im BuchPrG | Prüffrage | Beleg |
+|------|-----------------|-----------|-------|
+| Gebrauchtbuch | § 3 | Welcher Vorgang belegt den vorherigen Gebrauch bzw. Erwerb durch einen Letztabnehmer? | Herkunft und Erwerbsweg |
+| Mängelexemplar | § 7 Abs. 1 Nr. 4 | Ist das Exemplar tatsächlich fehlerhaft und entsprechend gekennzeichnet? | Mängelprotokoll |
+| Bibliothek | § 7 Abs. 2 | Welche Einrichtung kauft ein und welche Nachlassgrenze gilt? | Status und Bestellung |
+| Grenzüberschreitender Verkauf | §§ 3, 4 | Wo sitzt der Letztabnehmer und wie verlief die Lieferung? Liegt eine Umgehung vor? | Lieferkette und Rechnungen |
+| Schulbuch | § 7 Abs. 3 | Sind die Voraussetzungen für einen Nachlass erfüllt und welche Staffel gilt? | Finanzierung, Stückzahl und Auftragswert |
 
-| Ausnahme | Norm | Bedingung | Dokumentation |
-|----------|------|-----------|---------------|
-| Bücher außerhalb des Anwendungsbereichs | § 1 BuchPrG | Nicht in DE/AT erschienen und nicht in DE/AT angeboten | Nachweis: Erscheinungsland, kein Angebot in DE |
-| Mängelexemplare | § 6 Abs. 1 Nr. 2 | Sichtbarer Mangel, übliche Verkaufsbezeichnung erkennbar | Mängelprotokoll |
-| Bücher aus Bibliotheken und Restbuchhandlungen | § 6 Abs. 1 Nr. 3 | Bibliothek/Restbuchhandlung verkauft eigenen Bestand | Nachweis: Herkunft aus eigener Bibliothek |
-| Export ins Ausland | § 6 Abs. 1 Nr. 4 | Letztabnehmer außerhalb Deutschlands | Nachweis: Lieferadresse außerhalb DE |
-| Zeitlich begrenzte Sonderaktion bei Neuerscheinungen | § 6 Abs. 2 | Maximal 3 Jahre nach Ersterscheinen | Aktionsdokument (s.o.) |
-| Schulbücher (öffentliche Beschaffung) | § 5 Abs. 2 | Kauf durch Schule/Behörde | Bestellnachweis Schule/Behörde |
+### Phase 4 – Aufhebung der Preisbindung (§ 8 BuchPrG)
 
-### Phase 4: Aufhebung der Preisbindung (§ 7 BuchPrG)
+Verlag oder Importeur können die Bindung im Regelfall aufheben, wenn seit dem ersten Erscheinen der betreffenden Ausgabe mehr als 18 Monate vergangen sind. Vorzeitige Aufhebung nach Absatz 2 gesondert begründen. Den genauen Zeitpunkt und die geeignete Veröffentlichung nach § 8 in Verbindung mit § 5 belegen. Zeitablauf, Vergriffenheit und Plattformrückzug allein bewirken keine Freigabe.
 
-#### Aufhebungs-Pflichtdokument
+#### Aufhebungsvermerk
 
 ```
 BUCHPREISFREIGABE-DOKUMENT
@@ -109,74 +111,59 @@ BUCHPREISFREIGABE-DOKUMENT
 Datum der Aufhebung: [TT.MM.JJJJ]
 ISBN-13: [978-3-XXXXX-XXX-X]
 Titel: [Werktitel]
-Bisheriger Ladenpreis: EUR [X,XX] (brutto, 7 % MwSt.)
-Grund der Aufhebung: □ Vergriffenheit (§ 17 VerlG / keine Lieferbarkeit mehr)
- □ Ablauf der geplanten Lieferbarkeit
- □ Verlagsauflösung/-verkauf
- □ Sonstiger Grund: ___________________________
+Bisheriger Ladenpreis: EUR [X,XX] (brutto)
+Erstes Erscheinen dieser Ausgabe: [Datum und Nachweis]
+Grundlage: □ § 8 Abs. 1 □ § 8 Abs. 2, konkrete Begründung [___]
+Erklärung durch Verlag oder Importeur: [Name, Datum]
+Veröffentlichung: [Medium, Zeitpunkt, Beleg]
 Lagerbestand bei Aufhebung: [Anzahl] Exemplare
 Verbleib Restbestand: □ Veräußerung ohne Preisbindung □ Einmakulierung □ Weitergabe an Restbuchhandlung
-VLB-Abmeldung: □ Erfolgt am [Datum] □ Bestätigung Nr. [___]
+VLB-Preismeldung: □ Erfolgt am [Datum] □ Bestätigung Nr. [___]
 Auslieferungs-Information: □ Informiert am [Datum] per [E-Mail/Schreiben]
 Buchhandels-Information: □ Informiert am [Datum] per [E-Mail/Schreiben]
 Verantwortlicher: [Name, Funktion]
 Unterschrift: ___________________
 ```
 
-#### Fristen und Pflichten bei Aufhebung
+#### Umsetzung prüfen
 
-| Schritt | Inhalt | Frist |
-|---------|--------|-------|
-| VLB-Abmeldung | Preis als aufgehoben melden; Lieferstatus auf „vergriffen" | Unverzüglich |
-| Auslieferungs-Information | Auslieferung über Preisaufhebung informieren | Gleichzeitig mit VLB |
-| Buchhandels-Information | Sofern Restexemplare noch im Buchhandel | Unverzüglich |
-| Interne Archivierung | Aufhebungs-Dokument in Verlagsakte | Dauerhaft (10 Jahre empfohlen) |
-| Steuerliche Behandlung | MwSt.-Anpassung prüfen bei Restverkauf unter bisherigem Preis | Mit Aufhebung |
+Vergleiche das Wirksamkeitsdatum mit der Veröffentlichung und den Meldungen an Auslieferung, VLB und Buchhandel. Halte abweichende Preisstände fest, fordere Korrekturen an und archiviere die Bestätigungen. Den Lieferstatus gesondert pflegen.
 
 ## Dokumentation für digitale Produkte (E-Books)
 
-E-Books unterliegen nach deutschem Recht ebenfalls der **Buchpreisbindung** (BGH, Urt. v. 20.05.2021 — I ZR 136/20). Für digitale Produkte gelten besondere Dokumentationspflichten:
+Prüfe für das konkrete E-Book die Voraussetzungen des § 2 Absatz 1 Nummer 3 BuchPrG, insbesondere ob es zum dauerhaften Zugriff angeboten wird. Trenne den Verkauf an Letztabnehmer in Deutschland von zeitlich begrenzten Zugangsmodellen. Für die Akte empfiehlt sich folgende Dokumentation.
 
 | Dokument-Element | E-Book | Print |
 |-----------------|--------|-------|
 | Preis-Dokumentation | Ja, pro Plattform | Ja |
 | Plattform-Rabatte | Gesondert dokumentieren | n/a |
-| MwSt. | 7 % (ab 2020) | 7 % |
-| Aufhebung bei Rückzug von Plattform | Plattformvertrag kündigen + Preisaufhebungsdokument | VLB-Abmeldung |
+| Umsatzsteuer | Steuersatz je Produkt prüfen | Steuersatz je Ausgabe prüfen |
+| Rückzug aus dem Vertrieb | Plattformabmeldung und Aufhebung getrennt belegen | Lieferstatus und Aufhebung getrennt belegen |
 
 ### Plattform-Preisbindungs-Protokoll (E-Book)
 
 ```
 Plattform: [Amazon KDP / Tolino / Apple Books / ...]
 ASIN/EAN: [Kennung auf Plattform]
-Festgesetzter Preis: EUR [X,XX] (inkl. 7 % MwSt.)
+Festgesetzter Preis: EUR [X,XX] (inkl. Umsatzsteuer)
 Plattform-Rabatt: [XX] % (nach Plattformvertrag)
 Nettoerlös Verlag: EUR [X,XX]
 Datum Einstellung auf Plattform: [TT.MM.JJJJ]
 Datum Preisänderung: [TT.MM.JJJJ] → Neuer Preis: EUR [X,XX]
 Datum Rückzug von Plattform: [TT.MM.JJJJ]
-Preisaufhebung erklärt: □ Ja, Datum: [___] □ Nein, weiter auf anderer Plattform verfügbar
+Preisaufhebung erklärt: □ Ja, Datum: [___] □ Nein, Bindung gesondert prüfen
 ```
 
 ## Revisionssichere Archivierung
 
-### Aufbewahrungsfristen
-
-| Dokument | Aufbewahrungsfrist | Basis |
-|----------|--------------------|-------|
-| Preisfestsetzungs-Dokument | Mindestens 10 Jahre nach Aufhebung | Handelsrechtliche Grundsätze |
-| VLB-Meldungsbelege | Mindestens 10 Jahre | Handelsrechtliche Grundsätze |
-| Mängelexemplar-Protokolle | 5 Jahre nach Verkauf | Verjährungsrecht |
-| Aufhebungs-Dokumentation | Dauerhaft (Empfehlung) | Beweis im Streitfall |
-| Ausnahmen-Belege (§ 6) | 5 Jahre nach Vorgang | Verjährungsrecht |
+Ordne Belege nach Ausgabe und Geltungszeitraum. Notiere für jedes Dokument die anwendbare Aufbewahrungsvorschrift, den Fristbeginn und die Löschprüfung. Berücksichtige laufende Streitigkeiten. Ermittle handels- und steuerrechtliche Fristen anhand der Dokumentart.
 
 ## Typische Fallen
 
-- **VLB nicht aktualisiert**: Preis im VLB weicht von tatsächlichem Ladenpreis ab → Preisbindungsverletzung durch Buchhandel möglich.
-- **Mängelexemplar ohne Kennzeichnung**: „Als Mängelexemplar gekennzeichnet" muss sichtbar auf dem Buch stehen (Klebeband oder Stempel) — fehlt die Kennzeichnung, greift § 6 Abs. 1 Nr. 2 nicht.
-- **Exportnachweis lückenhaft**: Verlag behauptet Export ins Ausland, kann aber Lieferadresse nicht nachweisen → Preisbindungsverstoß.
-- **E-Book-Plattformrabatt nicht dokumentiert**: Plattform gewährt eigenmächtig Rabatt → Verlag muss widersprechen und dokumentieren.
-- **Aufhebung nicht kommuniziert**: Buchhandel verkauft Restexemplare weiter zum alten Preis, obwohl Preisbindung aufgehoben → Verwirrung; Verlag muss proaktiv informieren.
+- VLB, Kasse und Plattform zeigen abweichende Preisstände. Den gültig veröffentlichten Preis und den Zeitpunkt jeder Änderung feststellen.
+- Eine gestempelte Remittende ist unbeschädigt. Den konkreten Fehler vor dem verbilligten Verkauf klären.
+- Ein Plattformrabatt kann die Vergütung des Händlers oder den Preis für den Endkunden betreffen. Zahlungsfluss und Rechtsgrund getrennt prüfen.
+- Der Titel ist vergriffen. Die Freigabe anhand der veröffentlichten Aufhebung gesondert nachweisen.
 
 ## Checkliste Buchpreisfreigabe-Dokumentation
 
@@ -184,29 +171,24 @@ Preisaufhebung erklärt: □ Ja, Datum: [___] □ Nein, weiter auf anderer Platt
 - [ ] VLB-Meldung mit Zeitstempel archiviert
 - [ ] Alle Preisänderungen chronologisch dokumentiert
 - [ ] Mängelexemplar-Protokolle für Preisreduzierungen vorhanden
-- [ ] Ausnahmen nach § 6 BuchPrG mit Belegen versehen
+- [ ] Ausnahmen nach § 7 BuchPrG mit Belegen versehen
 - [ ] E-Book-Plattformpreise pro Plattform dokumentiert
-- [ ] Aufhebungs-Dokument bei Vergriffenheit erstellt
+- [ ] Aufhebungs-Dokument mit Veröffentlichung belegt
 - [ ] VLB bei Aufhebung aktualisiert
 - [ ] Auslieferung und Buchhandel informiert
-- [ ] Aufbewahrungsfristen eingehalten (mind. 10 Jahre)
+- [ ] Aufbewahrungsfristen eingehalten
 - [ ] Steuerliche Behandlung (MwSt.) bei Aufhebung geprüft
 
-## Quellenreferenzen
+## Weitere Quellen
 
-- BuchPrG § 3: https://www.gesetze-im-internet.de/buchprg/__3.html
-- BuchPrG § 6: https://www.gesetze-im-internet.de/buchprg/__6.html
-- BuchPrG § 7: https://www.gesetze-im-internet.de/buchprg/__7.html
-- BuchPrG § 13: https://www.gesetze-im-internet.de/buchprg/__13.html
-- BGH I ZR 136/20 (E-Book-Preisbindung): https://www.bgh.de/
-- dejure.org BuchPrG: https://dejure.org/gesetze/BuchPrG
-- UStG § 12 (ermäßigter Steuersatz): https://www.gesetze-im-internet.de/ustg_1980/__12.html
+- [§ 12 UStG](https://www.gesetze-im-internet.de/ustg_1980/__12.html) zum Steuersatz
+- [§ 257 HGB](https://www.gesetze-im-internet.de/hgb/__257.html) und [§ 147 AO](https://www.gesetze-im-internet.de/ao_1977/__147.html) zur Aufbewahrung
 
 ## Output-Formate
 
 - Preisfestsetzungs-Vorlage (ausfüllbares Formular)
 - Mängelexemplar-Protokoll-Vorlage
-- Aufhebungs-Dokument-Vorlage (§ 7 BuchPrG)
+- Aufhebungs-Dokument-Vorlage (§ 8 BuchPrG)
 - E-Book-Plattform-Preisbindungsprotokoll
 - Checkliste Preisbindungs-Compliance (jährliche Revisionskontrolle)
-- Ausnahmen-Belegliste nach § 6 BuchPrG
+- Ausnahmen-Belegliste nach § 7 BuchPrG

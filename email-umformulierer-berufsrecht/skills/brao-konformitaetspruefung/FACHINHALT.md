@@ -25,12 +25,12 @@ Schritt 1: Enthält das Schreiben Tatsachenbehauptungen über den Adressaten ode
 
 ## Berufsrechtlicher Hintergrund
 
-Die relevanten Normen sind: § 43a Abs. 3 BRAO (Sachlichkeitsgebot), § 43b BRAO (Werbung), § 59b Abs. 2 Nr. 1 Buchst. d BRAO (Satzungsermächtigung für BORA-Sachlichkeitsregeln). Ergänzend: BGH-Beschluss vom 25. November 2013 (AnwZ (Brfg) 2/12) zur Abgrenzung von zulässiger Kritik und unzulässiger Herabsetzung.
+Prüfe das Sachlichkeitsgebot nach § 43a Absatz 3 BRAO und Werbung gesondert nach § 43b BRAO. Bei herabsetzenden Werturteilen Anlass, Kontext und Sachbezug festhalten. Selbst scharfe Kritik ist nicht ohne Weiteres Schmähung. [BVerfG, Beschluss vom 19.05.2020 – Az. 1 BvR 2397/19, Rn. 17–19](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KVRE437042001.zip) erläutert die enge Ausnahme bei § 185 StGB. Ob die Äußerung berufsrechtlich unsachlich ist, gesondert anhand des Verhaltens der Beteiligten und des Verfahrensverlaufs prüfen.
 
 ## Beispiele Vorher/Nachher
 
 **Vorher:** "Ihre Argumentation ist an Unkenntnis des geltenden Rechts kaum zu überbieten."
-**Nachher (Prüfergebnis):** Unzulässig — Schmähkritik ohne sachliche Grundlage. Risiko: Berufsrechtliche Rüge, Beleidigungsklage. Empfehlung: "Die rechtliche Einordnung in Ihrem Schreiben weicht von der geltenden BGH-Rechtsprechung ab."
+**Prüfergebnis** Die persönliche Wertung erhöht das Konfliktrisiko. Prüfe den Kontext und bezeichne den konkreten Rechtsfehler. Vorschlag für die Antwort „Ihrer Auslegung von [Norm] steht aus unserer Sicht [konkreter Grund] entgegen.“
 
 **Vorher:** "Wir sind die führende Kanzlei für Wirtschaftsrecht in Bayern."
 **Nachher (Prüfergebnis):** Werberechtlich bedenklich nach § 43b BRAO, sofern keine objektive Grundlage (Rankings, Zertifizierungen) vorhanden. Empfehlung: Sachliche Beschreibung des Tätigkeitsschwerpunkts.

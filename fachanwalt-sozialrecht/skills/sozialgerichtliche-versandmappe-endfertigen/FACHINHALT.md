@@ -27,7 +27,7 @@ Prüfe Lesbarkeit, OCR, Rückseiten, handschriftliche Eintragungen und Vollstän
 
 Für professionelle Einreicher gelten SGG Paragraf 65a und Paragraf 65d.
 
-- BSG, Urteil vom 27. September 2023, B 2 U 1/23 R: Bei einfacher Signatur müssen verantwortende und versendende Person identisch sein; Krankheit ist keine technische Störung.
+- [BSG, Beschluss vom 27.09.2023 – Az. B 2 U 1/23 R, Rn. 16–17, 28](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KSRE144890109.zip): Bei einfacher Signatur müssen verantwortende und versendende Person identisch sein; Krankheit ist keine technische Störung.
 - BSG, Urteil vom 21. November 2024, B 8 SO 5/23 R: Eine konkret belegte gerichtsseitige Großstörung kann die Ersatzeinreichung tragen.
 
 Frist erst nach Kontrolle der automatisierten Eingangsbestätigung erledigen. Hauptdokument und Anlagen als einzelne PDFs, nicht als ZIP, übermitteln.

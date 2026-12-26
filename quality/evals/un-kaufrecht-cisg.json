@@ -446,7 +446,7 @@
     "remaining_limits": [
       "Keine vollständige weltweite Entscheidungsdatenbank",
       "Kein Live-Modelltest",
-      "Status VIII ZR 36/25 vor Folgeauftrag nachrecherchieren",
+      "Verlauf nach Zurückverweisung in VIII ZR 36/25 nachrecherchieren",
       "Incoterms-Originalklausel und nationales Ergänzungsrecht im Einzelfall prüfen"
     ],
     "files": [
@@ -463,10 +463,17 @@
         "limit": "Zurückweisung der Nichtzulassungsbeschwerde; keine starre Sechswochenfrist und keine abschließende Prüfung aller Mängelrechte."
       },
       {
+        "citation": "BGH, Urteil vom 15.12.2026 – Az. VIII ZR 36/25, Rn. 66, 71, 99–107",
+        "url": "https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE310642026.zip",
+        "source_status": "official_full_text",
+        "application": "Lieferverzug nach Artikel 25, 49 und 80 CISG anhand von Termininteresse, Vorhersehbarkeit und Mitwirkung des Käufers bewerten.",
+        "limit": "Teilaufhebung und Zurückverweisung. Die Wirksamkeit der Fixgeschäftsklausel blieb offen."
+      },
+      {
         "citation": "BGH, 31.03.2026, VIII ZR 36/25",
         "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2025/VIII_ZR__36-25Z.pdf?__blob=publicationFile&v=1",
         "source_status": "official_short_notice_and_press_release",
-        "application": "Recherchehinweis zum zugelassenen Revisionsverfahren und zur Fixgeschäftsklausel.",
+        "application": "Verfahrensgang vor dem Revisionsurteil vom 15.12.2026.",
         "limit": "Keine abschließende BGH-Inhaltskontrolle aus einer Zulassungsmitteilung ableiten."
       },
       {

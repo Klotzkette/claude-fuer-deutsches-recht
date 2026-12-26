@@ -51,7 +51,7 @@ Historisch: BFH, Beschluss vom 27.05.2024, II B 78/23 (AdV), ließ substantiiert
 
 Baden-Württemberg: BFH, Urteil vom 22.04.2026, II R 26/24, gewährt wegen abweichender Grundstückstiefe keinen automatischen Abschlag. Gutachtenweg nach Paragraf 38 Absatz 4 LGrStG prüfen: mehr als 30 Prozent, nicht die Bundesmodellschwelle.
 
-Hessen II R 12/25 und Hamburg II R 15/25: Verkündung für 10.12.2026 angekündigt. 1 BvR 472/26 und 1 BvR 551/26 sind laut BFH anhängig. Vor Ruhensantrag Rechtsfrage und [Verfahrensstand](https://www.bundesfinanzhof.de/de/anhaengige-verfahren/im-fokus-grundsteuer/) abgleichen. Flächenfehler weiterbearbeiten.
+BFH, Urteile vom 11.11.2026, II R 12/25 (Hessen) und II R 15/25 (Hamburg). 1 BvR 472/26 und 1 BvR 551/26 sind laut BFH anhängig. Vor Ruhensantrag Rechtsfrage und [Verfahrensstand](https://www.bundesfinanzhof.de/de/anhaengige-verfahren/im-fokus-grundsteuer/) abgleichen. Flächenfehler weiterbearbeiten.
 
 ## 1.7. Verwendbaren Entwurf liefern
 

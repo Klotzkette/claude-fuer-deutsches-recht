@@ -25,7 +25,9 @@ BFH, Urteil vom 12.11.2025, II R 3/25, bestätigt im geprüften Bereich die Bund
 
 ### 3.3. Anhängigkeit richtig verwenden
 
-Die [BFH-Verfahrensübersicht in den Fachquellen](../../references/grundsteuer-quellen.md) nennt am 16.11.2026 für das Bundesmodell 1 BvR 472/26 und 1 BvR 551/26, für Baden-Württemberg 1 BvR 1977/26 und 1 BvR 2005/26. Für Hessen (II R 12/25) und Hamburg (II R 15/25) ist die Verkündung für 10.12.2026 angekündigt. Bestimme zuerst Landesmodell und Streitfrage. Paragraf 363 Absatz 2 Satz 2 AO kann das Einspruchsverfahren insoweit zum Ruhen bringen. Verfolge daneben konkret falsche Flächen oder Übernahmen und prüfe einen Zahlungsaufschub gesondert. Vor Verwendung Verfahrensstatus live kontrollieren.
+Die [BFH-Verfahrensübersicht in den Fachquellen](../../references/grundsteuer-quellen.md) nennt beim Abgleich am 26.12.2026 für das Bundesmodell 1 BvR 472/26 und 1 BvR 551/26, für Baden-Württemberg 1 BvR 1977/26 und 1 BvR 2005/26. Vor Verwendung Verfahrensstatus prüfen. Einen Zahlungsaufschub gesondert beantragen, falls die Voraussetzungen vorliegen.
+
+Hessen und Hamburg haben unterschiedliche Flächenmodelle. Für Hessen prüfe das Flächen-Faktor-Modell anhand von [BFH, Urteil vom 11.11.2026 – Az. II R 12/25, Rn. 39–40](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202610239.zip), für Hamburg das Wohnlagenmodell anhand von [BFH, Urteil vom 11.11.2026 – Az. II R 15/25, Rn. 34–35](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202610240.zip). Der BFH sah jeweils von einer Vorlage wegen Verfassungswidrigkeit ab. Das belegt weder die Richtigkeit der erfassten Flächen noch die des individuellen Messbetrags. Beide Revisionen sind entschieden. Stütze einen Antrag auf Ruhen nach Paragraf 363 Absatz 2 Satz 2 AO nur auf ein noch anhängiges Verfahren zur gleichen Rechtsfrage.
 
 ### 3.4. Prozessstoff verdichten
 

@@ -72,6 +72,8 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
+Ordne bei der Berufungsbegründung jedem selbständig tragenden Grund des angegriffenen Urteils einen konkreten Angriff zu. Trägt bereits ein Angriff den Wegfall der gesamten Begründung, erläutere diesen Zusammenhang. Eine bloße Wiederholung des erstinstanzlichen Vortrags genügt dafür nicht. [BGH, Beschluss vom 10.11.2026 – Az. VI ZB 47/24, Rn. 11–15](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE307512026.zip) betrifft die Anforderungen des § 520 Absatz 3 Satz 2 Nummer 2 ZPO und entscheidet den geltend gemachten Impfschaden nicht in der Sache.
+
 Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
 
 ## 5. Ausgabeformat

@@ -18,13 +18,13 @@ description: "Für Strafrecht Spezial Subventionsbetrug 264 Stgb: ordnet Norm, B
 - Zuständige Stelle bestimmen und Adressaten richtig wählen: Mandant, Gegner, zuständige Behörde oder Gericht, Sachverständige, ggf. EU-/internationale Stelle (siehe Skill-Detail).
 - Dokumente und Beweismittel sammeln und auf Lücken prüfen: Verwaltungsakte, Vertragsurkunden, Schriftsätze, Bescheide, Protokolle, Sachverständigengutachten und externe Beweismittel des Fachgebiets — fehlende Belege durch Akteneinsicht oder Rückfrage beim Mandanten beschaffen, Live-Check für tagesaktuelle Normänderungen und Verwaltungspraxis.
 
-**Fokus:** Subventionsbetrug § 264 StGB: Anwendungsfall Verteidigung bei unrichtigen Angaben zur Erlangung einer Subvention. Prüfraster Subventionsbegriff § 264 Abs. 8 StGB, Subventionserheblichkeit § 264 Abs. 9 StGB, Tathandlungen unrichtige Angaben Subventionsgeber verwenden Subventionsgegenstand entgegen Verwendungsbeschraenkung. Trade-offs zwischen Selbstanzeige nach § 264 Abs. 6 StGB und Verteidigung im laufenden Verfahren. Output Verteidigungsstrategie mit Subsumtionsraster für Corona-Soforthilfen, EU-Foerdermittel und Forschungssubventionen.
+**Fokus** Prüfe Subventionsbegriff, Subventionserheblichkeit, Tathandlung und subjektive Voraussetzungen für jede Förderleistung getrennt. Unterscheide die freiwillige Verhinderung der Gewährung von einer späteren Rückzahlung. Erstelle eine Verteidigungsstrategie mit Belegen für die einzelnen Antragsschritte.
 
 ### Subventionsbetrug § 264 StGB
 
 ## Worum geht es
 
-Spezial-Mandat: Vorwurf Subventionsbetrug. Praxistypisch nach Corona-Soforthilfen (Bund, Länder), KfW-Programmen, EU-Foerdermitteln (EFRE, ELER, Horizon Europe), Investitionszuschuessen Wirtschaftsfoerderung, Forschungsgeldern, Landwirtschaftspraemien, Gas- und Strompreis-Bremsen. Vorsatz- und Leichtfertigkeitsdelikt § 264 Abs. 5 StGB. Strafrahmen bis fuenf Jahre, in besonders schweren Faellen ein bis zehn Jahre § 264 Abs. 2 StGB.
+Erfasse für Corona-Soforthilfen, KfW-Programme, EU-Fördermittel, Investitionszuschüsse, Forschungsgelder und Landwirtschaftsprämien jeweils Rechtsgrundlage, Empfängerkreis, Gegenleistung und Förderzweck.
 
 ## Eingaben
 
@@ -39,14 +39,14 @@ Spezial-Mandat: Vorwurf Subventionsbetrug. Praxistypisch nach Corona-Soforthilfe
 
 1. **Unrichtige oder unvollstaendige Angaben** gegenueber Subventionsgeber oder einer in das Subventionsverfahren eingeschalteten Stelle über subventionserhebliche Tatsachen, die für ihn oder einen anderen vorteilhaft sind.
 2. **Verwendung des Gegenstandes oder der Geldleistung entgegen einer Verwendungsbeschraenkung.**
-3. **Inanspruchnahme einer Subvention auf Grund einer durch unrichtige Belege erschlichenen Subventionsgenehmigung.**
-4. **Unterlassen** der Mitteilung bei nachtraeglichem Wegfall der Anspruchsvoraussetzungen.
+3. **Pflichtwidriges In-Unkenntnis-Lassen** des Subventionsgebers über subventionserhebliche Tatsachen entgegen den Vorschriften über die Subventionsvergabe.
+4. **Gebrauch einer durch unrichtige oder unvollständige Angaben erlangten Bescheinigung** über eine Subventionsberechtigung oder subventionserhebliche Tatsachen im Subventionsverfahren.
 
 ### Schlüsselbegriffe
 
-- **Subvention § 264 Abs. 8 StGB.** Leistung aus öffentlichen Mitteln nach Bundes- oder Landesrecht oder nach EU-Recht an Betriebe oder Unternehmen, wenigstens zum Teil ohne marktmäßige Gegenleistung. Corona-Soforthilfen sind nach BGH 4.5.2022 — 6 StR 392/21 Subventionen (Az. vor Verwendung verifizieren).
-- **Subventionserheblichkeit § 264 Abs. 9 StGB.** Tatsache muss durch Gesetz oder durch den Subventionsgeber als subventionserheblich bezeichnet sein. Mehrstufige Prüfung.
-- **Leichtfertigkeit § 264 Abs. 5 StGB.** Grobe Fahrlaessigkeit; auch ohne Vorsatz strafbar mit bis zu drei Jahren.
+- **Subvention nach § 264 Absatz 8 StGB.** Unterscheide Leistungen aus öffentlichen Mitteln nach Bundes- oder Landesrecht von Leistungen nach Unionsrecht. Der BGH bejahte die Voraussetzungen bei den konkret geprüften Corona-Soforthilfen als verlorenen Zuschüssen für Betriebe und Unternehmen ohne marktmäßige Gegenleistung, die jedenfalls auch die Wirtschaft fördern sollten.
+- **Subventionserheblichkeit nach § 264 Absatz 9 StGB.** Prüfe die ausdrückliche Bezeichnung durch Gesetz oder aufgrund eines Gesetzes durch den Subventionsgeber nach Nummer 1. Prüfe daneben, ob nach Gesetz oder Subventionsvertrag einer der in Nummer 2 genannten Vorgänge von der Tatsache abhängt.
+- **Leichtfertigkeit nach § 264 Absatz 5 StGB** kommt nur für Absatz 1 Nummern 1 bis 3 in Betracht. Die konkrete Sorgfaltspflichtverletzung und die persönlichen Erkenntnismöglichkeiten feststellen.
 
 ### Subjektiver Tatbestand
 
@@ -55,15 +55,15 @@ Spezial-Mandat: Vorwurf Subventionsbetrug. Praxistypisch nach Corona-Soforthilfe
 
 ### Taetige Reue § 264 Abs. 6 StGB
 
-- Wer freiwillig den Eintritt des Subventionsvorteils verhindert, wird nicht bestraft.
-- Bei nicht ursaechlicher Verhinderung genuegt freiwilliges ernsthaftes Bemuehen.
+- Entscheidend ist die freiwillige Verhinderung der Gewährung der Subvention aufgrund der Tat. Die Rückzahlung einer bereits gewährten Subvention allein genügt dafür nicht.
+- Wird die Subvention ohne Zutun des Täters nicht gewährt, prüfe, ob er sich freiwillig und ernsthaft bemüht hat, die Gewährung zu verhindern.
 
 ## Praktikertipps Verteidigung
 
-- **Subventionserheblichkeit** durchsubsumieren. War die fraglich Tatsache als subventionserheblich bezeichnet? Bei Corona-Hilfen-Antragsformularen oft pauschale Klauseln; trennscharfe Bezeichnung erforderlich (BGH staendige Rspr. dazu, dass blosse Allgemeinformel nicht ausreicht).
+- **Subventionserheblichkeit** anhand des vollständigen Antrags prüfen. Eine formelhafte Erklärung genügt nicht. Eine präzise Verweisung auf bestimmte Formularfelder kann ausreichen. Version, angekreuzte Erklärung und Inhalt der verwiesenen Felder sichern.
 - **Vorsatz oder Leichtfertigkeit?** Wenn Vorsatz schwer beweisbar, kann StA auf Leichtfertigkeit ausweichen (Abs. 5). Verteidigungsziel: weder noch.
-- **Liquiditaetslage** zum Antragszeitpunkt rekonstruieren. Bei Corona-Hilfen entscheidend: Bestand Liquiditaetsengpass nach behoerdlicher Definition (haeufig 50 Prozent Umsatzrueckgang).
-- **Taetige Reue Abs. 6** noch waehrend des Verfahrens möglich: vor Endabrechnung Rueckzahlung.
+- **Liquiditätslage** zum Antragszeitpunkt nach der maßgeblichen Programmfassung rekonstruieren. Umsatzrückgang und Liquiditätsengpass getrennt ausweisen.
+- **Tätige Reue** anhand von Antrag, Bewilligung, Auszahlung und etwaiger Intervention prüfen. Rückzahlungen als mögliche Wiedergutmachung gesondert dokumentieren.
 - **Adhaesion / Rueckforderung** parallel zum Verwaltungsverfahren.
 - **§ 153a StPO Einstellung** bei niedrigem Schaden plus Rueckzahlung.
 
@@ -71,10 +71,10 @@ Spezial-Mandat: Vorwurf Subventionsbetrug. Praxistypisch nach Corona-Soforthilfe
 
 | Strategie | Vorteil | Nachteil |
 |---|---|---|
-| Vollstaendige Rueckzahlung plus § 264 Abs. 6 StGB | Strafausschluss / Einstellung | Liquiditaetsbelastung |
+| Gewährung freiwillig verhindern | § 264 Absatz 6 StGB prüfen | Zeitliche und ursächliche Abfolge belegen |
 | Verteidigung Subventionserheblichkeit verneinen | Tatbestand entfaellt | Dogmatisch anspruchsvoll |
-| Leichtfertigkeit bestreiten | Vorsatzgrad nach unten | Bedingt nur Strafmilderung |
-| Verstaendigung § 257c StPO mit Bewaehrung | Planbarkeit | Bindung an Strafmass |
+| Vorsatz und Leichtfertigkeit bestreiten | Hinweise auf sorgfältige Prüfung belegen | Für jeden Antrag gesondert begründen |
+| Verständigung nach § 257c StPO prüfen | Möglicher Strafrahmen | Grenzen der Bindung und Belehrung beachten |
 | Verteidigung Buchhaltung als zeitgerecht | Vorsatzangriff | Sachverstaendigengutachten teuer |
 
 ## Konkurrenzen
@@ -87,29 +87,28 @@ Spezial-Mandat: Vorwurf Subventionsbetrug. Praxistypisch nach Corona-Soforthilfe
 
 ## Strafzumessung und Folgen
 
-- **Strafrahmen** bis fuenf Jahre oder Geldstrafe; Abs. 2 besonders schwere Faelle ein bis zehn Jahre (gewerbsmaessig, großen Ausmasses, Amtstraegermissbrauch, falsche Belege).
+- **Strafrahmen** nach Absatz 1 bis zu fünf Jahre oder Geldstrafe, nach Absatz 2 in besonders schweren Fällen sechs Monate bis zehn Jahre. Die Voraussetzungen der Regelbeispiele einzeln prüfen.
 - **§ 46 StGB** Schadenshoehe, Wiedergutmachung.
-- **§ 73 StGB Einziehung** zwingend (gesamte Subvention).
+- **Einziehung** nach §§ 73 ff. StGB anhand des konkret Erlangten, des Empfängers und eines möglichen Ausschlusses nach § 73e StGB prüfen.
 - **Berufsverbot § 70 StGB** insbes. bei Foerdermittel-Beratern.
 - **Verwaltungsrechtliche Folgen** Subventionsrueckforderung mit Zinsen.
-- **Disqualifikation** für kuenftige Foerdermittel-Antraege (§ 7 BHO / LHO).
-- **Eintragung in Vergaberegister** bei wirtschaftlichen Akteuren.
+- **Förderfähigkeit** für künftige Anträge anhand der jeweiligen Förderbedingungen prüfen.
+- **Wettbewerbsregister** nach den Voraussetzungen des § 2 WRegG prüfen.
 
 ## Mustertexte
 
-### Antrag taetige Reue
+### Antrag bei verhinderter Gewährung
 
-"Es wird Antrag auf Einstellung des Verfahrens gemäß § 264 Abs. 6 StGB gestellt. Der Mandant hat am [Datum] die gesamte Subvention in Höhe von [Betrag] EUR an die Investitionsbank Berlin zurueckueberwiesen (Anlage K-3). Der Eintritt des Subventionsvorteils wurde freiwillig verhindert; die Rueckzahlung erfolgte unaufgefordert vor Erlass eines Rueckforderungsbescheids."
+„Ich beantrage die Einstellung des Ermittlungsverfahrens nach § 170 Absatz 2 StPO. Mein Mandant hat am [Datum] freiwillig [konkrete Handlung] vorgenommen. Dadurch wurde die Gewährung der beantragten Subvention verhindert, wie [Bestätigung der Förderstelle] belegt. Damit liegen die Voraussetzungen des § 264 Absatz 6 Satz 1 StGB vor.“
 
 ### Bestreiten Subventionserheblichkeit
 
-"Die in der Anklageschrift bezeichnete Angabe ist nicht subventionserheblich im Sinne von § 264 Abs. 9 Nr. 1 oder Nr. 2 StGB. Das Antragsformular der [Behörde] vom [Datum] enthaelt zwar pauschal die Formulierung [...], jedoch fehlt eine konkrete Bezeichnung der streitgegenstaendlichen Tatsache als subventionserheblich. Eine pauschale Globalformel genuegt nach staendiger Rechtsprechung des BGH nicht."
+„Das Formular vom [Datum] verweist in [Abschnitt] auf [Felder]. Die hier streitige Angabe [Angabe] wird davon aus folgenden Gründen nicht erfasst [Begründung]. Eine ausdrückliche gesetzliche Bezeichnung ist [Prüfung]. Auch § 264 Absatz 9 Nummer 2 StGB greift hier aus [konkreter Prüfung des Gesetzes und des Subventionsvertrags] nicht ein.“
 
-## Quellen Stand 06/2026
+## Quellen
 
-- § 264 StGB Stand 06/2026 https://www.gesetze-im-internet.de/stgb/__264.html.
-- BGH 4.5.2022 — 6 StR 392/21 (Corona-Soforthilfe als Subvention); Az. vor Verwendung über https://www.bundesgerichtshof.de verifizieren.
-- BGH staendige Rspr. zur Subventionserheblichkeit, Az. zu prüfen.
+- [§ 264 StGB](https://www.gesetze-im-internet.de/stgb/__264.html) in der zeitlich einschlägigen Fassung prüfen.
+- [BGH, Beschluss vom 04.05.2021 – Az. 6 StR 137/21, Rn. 5–10](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Strafsenate/6_StS/2021/6_StR_137-21.pdf?__blob=publicationFile&v=1) zu den geprüften Soforthilfen und zur Bedeutung präziser Verweisungen.
 - §§ 49, 49a VwVfG für parallele Rueckforderung; Verwaltungsverfahren nach LVwVfG.
 - §§ 73, 73c StGB Einziehung; § 70 StGB Berufsverbot.
 - references/zitierweise.md.

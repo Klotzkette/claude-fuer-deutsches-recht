@@ -35,6 +35,8 @@ Rechne je getrenntem Topf K den Anteil als K mal Verbrauchsquote mal Nutzerverbr
 
 ## 4. Quellenpflicht
 
+Beim vermieteten Einfamilienhaus mit eigener Ölheizung ermittle zuerst die Abrechnungsmethode. Rechnet der Vermieter nach Verbrauch ab, genügen die Heizkosten als bloßer Eurobetrag auch ohne Verteilung auf mehrere Nutzer formell nicht. Verlange zumindest den Jahresverbrauch in Litern und die angesetzten Kosten. Prüfe danach, ob die Beträge sachlich stimmen. [BGH, Urteil vom 04.11.2026 – Az. VIII ZR 80/26, Rn. 20–26](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE301122026.zip). Der Fall betrifft keine bloße Weiterleitung einer Fremdrechnung.
+
 Lies die [Zitierweise](../../references/zitierweise.md) und die Heizkostenquellen im [Register](../../references/betriebskosten-quellen.md). Tragend sind Paragrafen 7 bis 12 HeizkostenV sowie BGH, Urteil vom 01.02.2012 - VIII ZR 156/11, Randnummern 10 bis 14, und zum Heizstrom BGH, Versäumnisurteil vom 20.02.2008 - VIII ZR 27/07, Randnummer 32. Prüfe den für 2025 geltenden Text, nicht lediglich die heutige Konsolidierung.
 
 ## 5. Ausgabeformat

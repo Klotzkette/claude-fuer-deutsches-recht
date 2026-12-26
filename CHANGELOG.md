@@ -1,3 +1,7 @@
+## Rechtsprechung in Skills und Werkstätten vom 26. Dezember 2026
+
+Die Aktualisierung berücksichtigt unter anderem das Revisionsurteil zum UN-Kaufrecht, die Grundsteuerurteile zu Hessen und Hamburg sowie neue Entscheidungen zu Insolvenzplänen, Heizkosten und Gerichtsstandsklauseln. Die Fachtexte unterscheiden Verfahrensstand, tragende Gründe und Grenzen der Übertragung. Der [Prüfbericht](quality/source-audits/2026-12-26/README.md) dokumentiert den Abgleich über alle Skills und Werkstätten sowie die [86 verbleibenden Nachprüfungen](quality/source-audits/2026-12-26/nachpruefen.tsv).
+
 ## Kostenhilfe 1.2.0 und Fachpakete 445.36.22
 
 Die Kostenhilfe trennt Erstbewilligungen 2026 und 2027 nach Wohnort und erfasst die Begründung und die Fristen einer Verfassungsbeschwerde für Bund, Berlin und Brandenburg. Fachliche Anregungen von psysm in #776 und #783. [Prüf- und Downloadhinweise](docs/releases/beratungshilfe-prozesskostenhilfe-v1.2.0.md).

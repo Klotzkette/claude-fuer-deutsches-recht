@@ -42,7 +42,7 @@ Strukturierter Arbeitsstand: Pruefungspunkte, Zitate, offene Fragen, Vorschlag z
 ## Normen & Rechtsprechung
 
 - BVerfG, Urteil vom 27.02.2008 - 1 BvR 370/07 und 1 BvR 595/07: Heimliche Zugriffe auf informationstechnische Systeme berühren das Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme; der Anker ist auf verdeckte Systemzugriffe und nicht auf jede Telekommunikationsmaßnahme beschränkt.
-- BVerfG, Urteil vom 24.06.2025 - 1 BvR 180/23: Quellen-Telekommunikationsüberwachung und Online-Durchsuchung sind nach Eingriffsintensität, Straftatenkatalog, Kernbereichsschutz und Verhältnismäßigkeit eigenständig zu prüfen.
+- [BVerfG, Beschluss vom 24.06.2025 – Az. 1 BvR 180/23, Rn. 215–219, 231](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KVRE462812501.zip). Für die Quellen-TKÜ den konkreten Eingriff und den Strafrahmen prüfen. Die Erstreckung auf Delikte mit höchstens drei Jahren Freiheitsstrafe beanstandete das Gericht als unverhältnismäßig. Tenor und geltende Fassung von § 100a StPO abgleichen. Eine Online-Durchsuchung ist gesondert nach § 100b StPO zu prüfen.
 - EuGH, Urteil vom 30.04.2024 - C-670/22, M.N.: Bei EncroChat-Daten sind Voraussetzungen der Europäischen Ermittlungsanordnung, Unterrichtungspflichten und nationale Verwertungsfolgen getrennt zu prüfen; die Entscheidung ist kein allgemeiner Freibrief für übermittelte Kommunikationsdaten.
 - StPO Paragrafen 100a bis 100e sowie Paragrafen 101 und 110d: Eingriffsnorm, Katalogtat, Subsidiarität, Richtervorbehalt, Kernbereich, Benachrichtigung und Löschung für jede Maßnahme gesondert dokumentieren.
 

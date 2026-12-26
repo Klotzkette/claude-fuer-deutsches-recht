@@ -18,7 +18,7 @@ Nutze den Skill bei langfristigen Prämiensparverträgen mit Formulierungen wie 
 
 ## 3. Verifizierte Rechtsprechungsanker
 
-- BGH, Urteil vom 24.11.2021 - XI ZR 310/20: Die im Musterverfahren geprüften variablen Zinsangaben enthielten keine wirksame Zinsänderungsregelung; die Anpassung war monatlich vorzunehmen und das anfängliche relative Verhältnis zum Referenzzins zu wahren.
+- [BGH, Urteil vom 06.10.2021 – Az. XI ZR 234/20, Rn. 40, 56–57, 94–96](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE312302021.zip). Bei den geprüften Prämiensparverträgen war monatlich anzupassen und das anfängliche Verhältnis von Vertragszins zu Referenzzins zu wahren. Prüfe vor der Nachberechnung, ob Klauseln und Sparmodell vergleichbar sind.
 - BGH, Urteil vom 09.07.2024 - XI ZR 44/23: Die Regelungslücke ist durch ergänzende Vertragsauslegung zu schließen. Der Tatrichter darf nach sachverständiger Beratung einen geeigneten langfristigen Referenzzins bestimmen; die Gleitzinsmethode ist nicht zwingend. Die Verjährungsfrage ist anspruchsbezogen zu prüfen.
 
 Die Aussagen gelten für die jeweils geprüften standardisierten Vertragsmuster. Vertragswortlaut, Laufzeit und Prämienstaffel des konkreten Falls bleiben entscheidend.

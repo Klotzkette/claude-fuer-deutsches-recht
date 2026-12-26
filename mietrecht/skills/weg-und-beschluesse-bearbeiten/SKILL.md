@@ -42,6 +42,8 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
+Beschädigt ein Eigentümer Gemeinschaftseigentum und beeinträchtigt damit unmittelbar die Nutzung fremden Sondereigentums, trenne den eigenen Vermögensschaden des Betroffenen von den Ansprüchen der Gemeinschaft. [BGH, Urteil vom 06.11.2026 – Az. V ZR 108/25, Rn. 9–17](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE304172026.zip) bejaht bei unterbrochener Wasserversorgung die Prozessführungsbefugnis für den eigenen Mietausfall. Über Grund und Höhe des Ersatzanspruchs war nach Zurückverweisung noch zu entscheiden.
+
 Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
 
 ## 5. Ausgabeformat

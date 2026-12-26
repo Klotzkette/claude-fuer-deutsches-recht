@@ -32,7 +32,7 @@ Wenn Unterlagen vorhanden sind, arbeite zuerst aus den Unterlagen. Stelle nur R�
 - **Art. 9 Abs. 2 DSGVO:** Bei besonderen Kategorien zusätzliche Erlaubnis nötig — Art. 6 alleine genügt nicht.
 
 ## Beschäftigtenkontext
-**§ 26 BDSG** als spezifische Rechtsgrundlage; nach BVerfG-Beschluss vom 11.06.2024 (1 BvR 2380/20) sind landesdatenschutzrechtliche Pendants unter Unionsrechtsvorbehalt. Im Zweifel zusätzlich Art. 6 Abs. 1 DSGVO als Auffangbegründung darstellen.
+Prüfe für Beschäftigtendaten die einschlägige Vorschrift aus § 26 BDSG oder dem Landesrecht an Artikel 88 Absätze 1 und 2 DSGVO. [EuGH, Urteil vom 30.03.2023 – C-34/21, Rn. 88–89 und Tenor](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62021CJ0034) betrifft hessische Vorschriften im Schulbereich. Fehlen die erforderlichen Schutzmaßnahmen, kläre, ob eine tragfähige Grundlage nach Artikel 6 Absatz 3 DSGVO vorliegt. Benenne den konkreten Erlaubnistatbestand und seine Voraussetzungen. Das Urteil entscheidet nicht pauschal über § 26 BDSG.
 
 ## Trade-off für die Mandantenentscheidung
 Einwilligung wirkt geräumig, ist aber widerruflich und schafft Dokumentationslast. Berechtigtes Interesse spart die Widerrufsproblematik, erfordert aber belastbare Abwägung samt Widerspruchsrecht (Art. 21). Empfehlung: pro Verarbeitungszweck genau **eine** Rechtsgrundlage benennen; Kumulation in der Praxis fehleranfällig.

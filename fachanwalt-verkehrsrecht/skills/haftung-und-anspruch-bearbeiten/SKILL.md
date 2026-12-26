@@ -58,6 +58,8 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 ## 4. Quellenpflicht
 
+Bei streitigem Fahrzeugeigentum kläre den Besitz zum Unfallzeitpunkt und die Voraussetzungen des § 1006 BGB. Trenne davon den Gegenbeweis nach § 292 ZPO. Eine sekundäre Darlegungslast zum Erwerb kommt in Betracht, entsteht aber nicht schon deshalb, weil dem Unfallgegner der Erwerbsvorgang unbekannt ist. Benenne greifbare Gegenindizien und die verfügbaren Aufklärungsmöglichkeiten. [BGH, Urteil vom 24.11.2026 – Az. VI ZR 244/23, Rn. 15–20](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE307542026.zip).
+
 Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.
 
 ## 5. Ausgabeformat

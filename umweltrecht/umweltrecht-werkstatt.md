@@ -96,6 +96,8 @@ Privatrechtliche Schutzpflichten, Schadensersatz, Verzug oder Verjährung nach B
 
 ## 1.8 Rechtsschutz und fertiges Dokument
 
+[BVerwG, Urteil vom 26.05.2026 – Az. 7 C 5.25, Rn. 8–11](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE202600385.zip). Fällt die Klage unter § 6 UmwRG, sammle innerhalb von zehn Wochen ab Klageerhebung auch Tatsachen und Beweismittel zu Einwänden ohne Umweltbezug. Die Zulässigkeit der Klage und die Folgen einer verspäteten Begründung sind getrennt zu prüfen.
+
 Bei Baubeginn, Fällung oder Sofortvollzug Eilbedarf zuerst prüfen. Klagebefugnis, Verbandsklage, materiellen Fehler, Verfahrensfehler und Fehlerfolge unterscheiden. Aufhebung, Heilung, Planergänzung oder konkrete Nebenbestimmung anhand des einschlägigen Regimes begründen.
 
 Ordne Bekanntmachung, individuelle Bekanntgabe, Auslegung und tatsächlichen Baubeginn getrennt auf der Zeitachse ein. Ermittle für jede laufende Frist die konkrete Verfahrensnorm und den belegten Auslöser; kein universelles Monatsfenster für sämtliche Umweltverfahren verwenden. Eine Stellungnahmefrist der Behörde und eine gerichtliche Rechtsbehelfsfrist bleiben getrennt, auch wenn beide denselben Bescheid betreffen. Bei drohender irreversibler Maßnahme das dazu passende Sicherungsbegehren ausarbeiten; ein Informationsantrag oder eine fachliche Nachforderung ist keine zugesagte Vollzugspause.

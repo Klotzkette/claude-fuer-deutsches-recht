@@ -37,7 +37,7 @@ Strukturierter Arbeitsstand: Prüfungspunkte, Zitate, offene Fragen, Vorschlag z
 Die folgenden Aktenzeichen und Daten sind Sucheinstiege und vor Übernahme in ein Arbeitsprodukt über bundesgerichtshof.de oder bundesverfassungsgericht.de zu verifizieren; keine ungeprüfte Verwendung. Eine Präjudizienbindung besteht nicht (Ausnahme Paragraf 31 BVerfGG).
 
 - BGH, Beschluss vom 01.02.2017 - XII ZB 601/15: Auch ein paritätisches Wechselmodell kann Umgangsregelung sein, wenn Kindeswohl und praktische Durchführbarkeit es tragen.
-- BVerfG, Beschluss vom 29.01.2015 - 1 BvR 351/13: Umgangsbeschränkungen brauchen eine am Kindeswohl ausgerichtete Tatsachengrundlage und dürfen Elternrechte nicht schematisch verkürzen.
+- [BVerfG, Beschluss vom 07.10.2025 – Az. 1 BvR 746/23, Rn. 24–26](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KVRE463982501.zip). Bei längerem oder unbefristetem Umgangsausschluss die drohenden Schäden für das Kind nach Art, Schwere und Eintrittswahrscheinlichkeit konkret feststellen. Der Nichtannahmebeschluss betraf eine mittelbare Gefährdung über die Mutter. Begründe die Dauer und prüfe mildere Mittel im Einzelfall.
 - Paragrafen 1684, 1685, 1686, 1696 BGB sowie Paragrafen 155, 156, 158, 159, 89 FamFG bilden den Pflichtstamm: Umgangsrecht, Bindungspersonen, Auskunft, Abänderung, Beschleunigung, Anhörung, Verfahrensbeistand und Ordnungsmittel.
 
 ## Prüfungsschema in Stufen

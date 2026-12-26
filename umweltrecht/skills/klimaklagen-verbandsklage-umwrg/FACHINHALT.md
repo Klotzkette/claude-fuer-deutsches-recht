@@ -31,9 +31,9 @@ description: "Für Klimaklagen und Verbandsklagen nach UmwRG: erstellt Entwurf m
 ### Typ 2 — Klimaklage gegen Bundesregierung
 
 - Verwaltungsgerichtliche Klage auf Erlass von Klimaschutz-Maßnahmen
-- **BVerwG 30.11.2023, 8 C 7.22** (Klage DUH/BUND auf Klimaschutz-Sofortprogramm § 8 KSG 2021): Aktivlegitimation und Klagebefugnis der nach § 3 UmwRG anerkannten Umweltvereinigungen für den Klimaschutzprogramm-Anspruch nach KSG. Quelle: bverwg.de — Pressemitteilung 79/2023.
+- [BVerwG, Beschluss vom 31.03.2025 – Az. 7 C 1.24, Rn. 1–5](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE202500354.zip). Der Senat setzte das Verfahren über ein Sofortprogramm nach altem § 8 KSG wegen der Gesetzesänderung aus. Dieser Beschluss entscheidet weder den Anspruch noch die Verbandsklagebefugnis abschließend. Prüfe vor Antragstellung das einschlägige Berichtsjahr, die Gesetzesfassung und den Fortgang von 1 BvR 2098/24 und 7 C 1.24.
 - OVG Berlin-Brandenburg (Vorinstanzen DUH/BUND vs. BMU) — Aktenzeichen vor Ausgabe verifizieren über berlin.de/justiz
-- KSG-Änderungsgesetz 2024 (BGBl. I 2024 S. 251) — Sofortprogramm-Mechanismus § 8 KSG modifiziert (Sektorenzielung gelockert, jahresbezogene Sektorgrenze ueberarbeitet)
+- Das Zweite Gesetz zur Änderung des Bundes-Klimaschutzgesetzes (BGBl. 2024 I Nr. 235) hat zum 17. Juli 2024 die sektorübergreifende Betrachtung eingeführt. Für aktuelle Ansprüche die Voraussetzungen der Nachsteuerung nach § 8 KSG neu bestimmen.
 
 ### Typ 3 — Klage Verband gegen Genehmigung mit Klima-Bezug
 
@@ -78,8 +78,8 @@ description: "Für Klimaklagen und Verbandsklagen nach UmwRG: erstellt Entwurf m
 
 - Verletzung umweltbezogener Rechtsvorschriften
 - Subjektive und objektive Rechte (§ 2 Abs. 4 UmwRG seit Novelle 2017)
-- **BVerwG 17.12.2020, 4 C 5.19**: Umweltverband muss substanziiert darlegen, dass das Vorhaben gegen umweltbezogene Vorschriften verstoesst; bloss formale Beanstandungen genügen nicht. Quelle: bverwg.de.
-- **BVerwG 18.07.2019, 7 C 26.17**: Anforderungen an UVP-Pflichtigkeit und Nachholbarkeit von Verfahrensfehlern; Aufhebung nur bei kausalen Verfahrensmaengeln. Quelle: bverwg.de.
+- [BVerwG, Urteil vom 26.05.2026 – Az. 7 C 5.25, Rn. 8–11](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE202600385.zip). Fällt die Klage unter § 6 UmwRG, sammle innerhalb von zehn Wochen ab Klageerhebung auch Tatsachen und Beweismittel zu Einwänden ohne Umweltbezug. Die Zulässigkeit der Klage und die Folgen einer verspäteten Begründung sind getrennt zu prüfen.
+- [BVerwG, Urteil vom 24.05.2018 – Az. 4 C 4.17, Rn. 18–21, 29–35](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE201800515.zip). Vergleiche die vorgeprüfte Variante mit dem zugelassenen Vorhaben. Wesentlich höhere Umweltauswirkungen können eine erneute Prüfung erfordern. Der Fall betraf eine Freileitung nach früherem UVPG. Prüfe heute § 5 Absatz 3 UVPG und § 4 Absätze 1, 1a und 1b UmwRG. Unterscheide das Fehlen der gebotenen Prüfung, sonstige Verfahrensfehler und die Möglichkeit, den Fehler in einem ergänzenden Verfahren zu beheben.
 
 ## Schritt 3 — BVerfG-Klimabeschluss als Argumentation
 
@@ -116,8 +116,8 @@ description: "Für Klimaklagen und Verbandsklagen nach UmwRG: erstellt Entwurf m
 
 ### Klage gegen UVP-Pflicht-Verneinung
 
-- **BVerwG 18.07.2019, 7 C 26.17**: Verfahrensfehler bei UVP-Vorpruefung begruenden Klagerecht nach § 4 UmwRG; Aufhebung jedoch nur bei moeglicher Kausalitaet für das Ergebnis.
-- **BVerwG 17.12.2020, 4 C 5.19**: Umfang und Anforderungen artenschutzrechtliche Prüfung (saP); klimaschutzrechtliche Belange im Rahmen § 5 BImSchG-Vorsorge.
+- [BVerwG, Urteil vom 24.05.2018 – Az. 4 C 4.17, Rn. 18–21, 29–35](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE201800515.zip) behandelt die Nachholbarkeit. Benenne konkret, ob die Vorprüfung fehlte oder welchen Prüfungsmaßstab die Behörde verfehlt hat.
+- [BVerwG, Urteil vom 27.06.2013 – Az. 4 C 1.12, Rn. 11](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE410019767.zip). Bei Windenergieanlagen ist das erhöhte Kollisionsrisiko art- und standortbezogen zu beurteilen. Für die heutige Prüfung insbesondere § 45b BNatSchG, die Art und den zeitlichen Anwendungsbereich klären. Der Fall von 2013 beantwortet die neuen Abstandsfragen nicht.
 - Anhörungs-Mangel begründet selbstständig Klage (§ 4 Abs. 1, 1a UmwRG)
 
 ## Schritt 5 — Materiell-rechtliche Klage-Linien
@@ -311,9 +311,9 @@ Es wird beantragt:
 - BauGB § 1
 - GG Art. 20a
 - BVerfG 24.03.2021, 1 BvR 2656/18 — Klimabeschluss (bundesverfassungsgericht.de)
-- BVerwG 30.11.2023, 8 C 7.22 — Klage auf Klimaschutz-Sofortprogramm § 8 KSG (bverwg.de)
-- BVerwG 17.12.2020, 4 C 5.19 — BImSchG-Genehmigung Wind + saP (bverwg.de)
-- BVerwG 18.07.2019, 7 C 26.17 — UVP-Vorpruefung (bverwg.de)
+- [BVerwG, Beschluss vom 31.03.2025 – Az. 7 C 1.24, Rn. 1–5](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE202500354.zip) zur Aussetzung im Klimaschutzverfahren.
+- [BVerwG, Urteil vom 26.05.2026 – Az. 7 C 5.25, Rn. 8–11](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE202600385.zip) zur Klagebegründung.
+- [BVerwG, Urteil vom 24.05.2018 – Az. 4 C 4.17, Rn. 18–21, 29–35](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE201800515.zip) zum Prüfgegenstand und zum ergänzenden Verfahren.
 - EuGH 08.11.2016, C-243/15 (Lesoochranárske) — Aarhus Art. 9 Abs. 3 (curia.europa.eu)
 - EuGH 20.12.2017, C-664/15 (Protect) — Aarhus Art. 9 Abs. 3 (curia.europa.eu)
 - EGMR Große Kammer 09.04.2024, KlimaSeniorinnen ./. Schweiz, Nr. 53600/20 (echr.coe.int)

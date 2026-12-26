@@ -74,6 +74,8 @@ Prüfe bei Abrechnung Paragraf 556 Absatz 3 BGB für Nachforderung und Einwendun
 
 ## 5. Entscheidungen prüfen und anwenden
 
+Trenne in der Gewerberaummiete reine Wartung von Reparatur und Erneuerung. [BGH, Urteil vom 11.11.2026 – Az. XII ZR 90/25, Rn. 23–29](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE304152026.zip) billigt eine Klausel ohne Höchstbetrag für die Wartung von Gemeinschaftsanlagen, bei der Instandhaltung und Instandsetzung angemessen begrenzt waren. Prüfe daher auch die Begriffsbestimmungen und teile gemischte Rechnungen nach Leistungen auf. Das Urteil trägt keine unbegrenzte Umlage sämtlicher Reparaturen.
+
 Bei Modernisierung alter, noch funktionsfähiger Bauteile wende [BGH, Versäumnisurteil vom 17.06.2020, VIII ZR 81/19](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2019/VIII_ZR__81-19.pdf?__blob=publicationFile&v=1), Rn. 27–35 und 36–49, an: Die Funktionsfähigkeit schließt einen abnutzungsbezogenen Erhaltungsabzug nicht aus; der Vermieter beweist Modernisierung und umlagefähige Kosten auch bei negativer Feststellungsklage des Mieters. Fordere Zustandsbericht, Alter und Rechnungsaufteilung an, schätze nicht ohne Grundlage. Ein unberechtigt unterbliebener Abzug betrifft die materielle Höhe, nicht ohne Weiteres die formelle Erläuterung. Bei trennbaren Maßnahmen Paragraf 139 BGB prüfen statt Gesamtnichtigkeit zu behaupten. Das Urteil betrifft altes Umlagerecht; aktuelle Sätze und besondere Heizungsregeln folgen nicht daraus.
 
 Die folgenden alten Recherchehinweise sind hier nicht neu verifiziert. Prüfe die angegebene Aussage jeweils am amtlichen Volltext, bevor sie ein Ergebnis trägt:
@@ -100,6 +102,8 @@ Prüfe vor Abschluss Widersprüche, Belege, Zuständigkeit, Fristen, Anträge, R
 
 ### 8.1. WEG-Beschluss und Klageziel
 
+Beschädigt ein Eigentümer Gemeinschaftseigentum und beeinträchtigt damit unmittelbar die Nutzung fremden Sondereigentums, trenne den eigenen Vermögensschaden des Betroffenen von den Ansprüchen der Gemeinschaft. [BGH, Urteil vom 06.11.2026 – Az. V ZR 108/25, Rn. 9–17](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE304172026.zip) bejaht bei unterbrochener Wasserversorgung die Prozessführungsbefugnis für den eigenen Mietausfall. Über Grund und Höhe des Ersatzanspruchs war nach Zurückverweisung noch zu entscheiden.
+
 WEG-Bezug nach Paragrafen 9a und 44 folgende WEG von Mietforderungen nach Paragrafen 535 folgende BGB trennen. Beschlusswortlaut, Datum, Einladung, Protokoll und Zuständigkeit auswerten. Anfechtung und Beschlussersetzung nach Paragraf 44 Absatz 1 Satz 2 WEG unterscheiden; Klage- und Begründungsfrist nach Paragraf 45 WEG getrennt berechnen.
 
 Bei fehlendem Beschlussdatum den konkreten Nachweis anfordern und nach Eingang Frist und Antrag aktualisieren. Streitwert nach Paragraf 49 GKG am Gesamtinteresse und gesetzlichen Grenzen prüfen. Bei anwaltlichem Klageauftrag keinen gerichtlichen Entscheidungstenor als Endprodukt ausgeben.
@@ -123,6 +127,8 @@ Bei Rampe, Treppenlift, Türverbreiterung, Schwellenentfernung oder Haltegriffen
 Fehlen Pläne oder Schutzvorkehrungen, gezielt anfordern und nach Eingang das Zustimmungsbegehren fertigstellen. Bei Modernisierung Rechnung, Bauteilzustand, Erhaltungsanteil, Förderung und Wohnungsanteil abgleichen; nach neuem Befund Monatsbetrag und beauftragte Einwendung gemeinsam ändern. Eine zugesandte Rechnung belegt nicht automatisch den fehlenden Erhaltungsbedarf.
 
 ### 8.5. Betriebskosten und Belegeinsicht
+
+Beim vermieteten Einfamilienhaus mit eigener Ölheizung ermittle zuerst die Abrechnungsmethode. Rechnet der Vermieter nach Verbrauch ab, genügen die Heizkosten als bloßer Eurobetrag auch ohne Verteilung auf mehrere Nutzer formell nicht. Verlange zumindest den Jahresverbrauch in Litern und die angesetzten Kosten. Prüfe danach, ob die Beträge sachlich stimmen. [BGH, Urteil vom 04.11.2026 – Az. VIII ZR 80/26, Rn. 20–26](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE301122026.zip). Der Fall betrifft keine bloße Weiterleitung einer Fremdrechnung.
 
 Vereinbarung, Abrechnungszeitraum, Zugang, Gesamtkosten, Schlüssel, Wohnungsanteil und Vorauszahlungen abgleichen. Formelle Ordnung, materielle Umlagefähigkeit und Einwendungen getrennt prüfen. Den einschlägigen Kostenkatalog der Betriebskostenverordnung und zeitlich maßgebliche Regelungen verwenden; eine nicht belegte Bezeichnung „Anlage 3“ ist keine tragende Normfundstelle.
 

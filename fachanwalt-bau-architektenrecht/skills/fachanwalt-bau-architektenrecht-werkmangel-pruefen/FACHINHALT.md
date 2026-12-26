@@ -36,7 +36,7 @@ description: "Für Werkmangel prüfen — Bau- und Werkvertragsrecht: ordnet Nor
 ## Aktuelle Rechtsprechung (BGH VII. Zivilsenat) — verifiziert dejure.org
 
 - **BGH 22.02.2018, VII ZR 46/17** (Aufgabe der Rspr. zur fiktiven Schadensberechnung im Werkvertragsrecht): Schadensersatz statt Leistung wegen Mangels kann nicht mehr nach den fiktiven Mangelbeseitigungskosten bemessen werden; Berechnung nach mangelbedingter Minderung des Werks oder nach tatsaechlichem Aufwand der Beseitigung. Quelle: https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&Datum=22.02.2018&Aktenzeichen=VII%20ZR%2046/17 / BGHZ 218, 1.
-- **BGH 08.10.2020, VII ZR 26/20**: Auftraggeber kann bei Mangel auch dann den zur Mangelbeseitigung erforderlichen Betrag als Vorschuss verlangen, wenn die Mangelbeseitigung nicht durchgefuehrt wird; spaetere Abrechnungspflicht. Quelle: dejure.org/2020,30144
+- [BGH, Urteil vom 22.02.2018 – Az. VII ZR 46/17, Rn. 48–51](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE300362018.zip). Ein Vorschuss nach § 637 Absatz 3 BGB setzt voraus, dass der Besteller den Mangel beseitigen will. Belege die beabsichtigte Selbstvornahme, schätze die erforderlichen Kosten und prüfe die Frist zur Nacherfüllung sowie mögliche Ausnahmen. Die Reparatur muss bei Antragstellung noch nicht erfolgt sein. Der Vorschuss ist zweckgebunden und abzurechnen.
 - **BGH 19.01.2017, VII ZR 301/13** (gemeinsamer Senat zur kaufrechtlichen Anspruchsmehrheit): Klargestellt, dass Werkvertragsrecht eigenstaendige Mangel-Systematik beibehaelt. Quelle: dejure.org/2017,1071
 
 Weitere Entscheidungen vor Ausgabe ueber dejure.org / bundesgerichtshof.de mit Aktenzeichen verifizieren.
@@ -211,6 +211,3 @@ Quellenregel: Keine Kommentar-, Handbuch- oder Aufsatzfundstellen aus Modellwiss
 - `fachanwalt-bau-architektenrecht-bauablauf-vbg` — parallele Bauablaufstörungen
 
 ---
-
-
-<!-- UPDATE 05/2026: BGH VII ZR 46/17 (22.02.2018), VII ZR 26/20 (08.10.2020), VII ZR 301/13 (19.01.2017) ergaenzt — alle verifiziert ueber dejure.org / BGHZ 218,1 -->

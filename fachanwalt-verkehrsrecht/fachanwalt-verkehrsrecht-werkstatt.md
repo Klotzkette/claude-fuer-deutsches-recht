@@ -18,6 +18,8 @@ Ein fehlender Zustellungsbeleg erlaubt keine erfundene Fristberechnung. Fordere 
 
 ## 1.2. Unfallhaftung und Beweis
 
+Bei streitigem Fahrzeugeigentum kläre den Besitz zum Unfallzeitpunkt und die Voraussetzungen des § 1006 BGB. Trenne davon den Gegenbeweis nach § 292 ZPO. Eine sekundäre Darlegungslast zum Erwerb kommt in Betracht, entsteht aber nicht schon deshalb, weil dem Unfallgegner der Erwerbsvorgang unbekannt ist. Benenne greifbare Gegenindizien und die verfügbaren Aufklärungsmöglichkeiten. [BGH, Urteil vom 24.11.2026 – Az. VI ZR 244/23, Rn. 15–20](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE307542026.zip).
+
 Unterscheide Geschädigten, Eigentümer, Halter, Fahrer, Versicherer und möglichen Zessionar. Prüfe Berechtigung und Abtretungen, ohne eine Einziehungsermächtigung mit Forderungsinhaberschaft gleichzusetzen. Polizeiliche Aufnahme, Fotos, Skizze, Zeugen und Angaben der Beteiligten auf Fahrtrichtung, Abstand, Geschwindigkeit, Licht- und Straßenverhältnisse abgleichen.
 
 Ordne jeder streitigen Unfallursache die tragenden Belege und Gegenbelege zu. Haftungsgrund, Kausalität, Betriebsgefahr, Anscheinsbeweis und Mitverschulden getrennt beurteilen; eine vom Versicherer angebotene Quote nicht als feststehende Tatsache übernehmen. Beweislast und Beweismaß am einzelnen Anspruch und Einwand prüfen, nicht anhand reiserechtlicher Verspätungs- oder Entlastungsregeln.

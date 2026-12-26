@@ -151,7 +151,7 @@ description: "Für Abwägungsgebot Paragraf 1 Abs. 7 BauGB: ordnet Norm, Beweisl
 
 ## Ergänzende Rechtsprechungshinweise (bisheriger Stand 05/2026)
 
-- **BVerwG 03.04.2020, 4 CN 2.19**: Erhaltungssatzung § 172 BauGB — Anforderungen an Abwaegung und Erforderlichkeit. Quelle: bverwg.de.
+- [BVerwG, Urteil vom 29.10.2020 – Az. 4 CN 2.19, Rn. 13](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE202100010.zip). Bei Bekanntmachung der Genehmigung eines Flächennutzungsplans muss der räumliche Geltungsbereich der Darstellungen hinreichend deutlich werden. Prüfe Karte und Text zusammen. Die Entscheidung betrifft § 6 Absatz 5 BauGB und begründet keine allgemeine Regel zur Erhaltungssatzung.
 - **BVerwG 23.06.2020, 9 A 22.19** (Klimaschutz-Belang Verkehrsplanung; uebertragbar auf Bauleitplanung): Klima als bei Planungen zwingend einzustellender Belang. Quelle: bverwg.de.
 
 Die verbleibenden Zuordnungen wurden bei der gezielten Gegenprüfung am 16.10.2026 nicht neu verifiziert. Konkrete Entscheidungen vor Verwendung im amtlichen Volltext prüfen.

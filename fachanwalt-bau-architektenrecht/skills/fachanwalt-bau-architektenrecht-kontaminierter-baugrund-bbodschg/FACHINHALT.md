@@ -21,7 +21,7 @@ description: "Für Kontaminierter Baugrund — Werkvertrag + BBodSchG-Sanierungs
 
 | Norm | Inhalt | Relevanz |
 |------|--------|----------|
-| § 633 BGB | Mangelbegriff Werkvertrag — vereinbarte Beschaffenheit, vorausgesetzte Verwendung | Baugrund als Beistellung des Bestellers kein Werkgegenstand selbst |
+| § 633 BGB | Mangelbegriff Werkvertrag — vereinbarte Beschaffenheit, vorausgesetzte Verwendung | Leistungsbeschreibung, Baugrundgutachten, Prüf- und Hinweispflichten sowie eine etwaige Risikozuweisung getrennt prüfen. § 645 BGB setzt einen dort geregelten Störungsfall voraus. |
 | § 634 BGB | Rechte des Bestellers bei Mängeln | Nacherfüllung, Selbstvornahme, Minderung, Rücktritt, Schadensersatz |
 | § 642 BGB | Mitwirkungspflicht Besteller; Annahmeverzug | Mehrkostenanspruch Unternehmer ohne Verschuldensnachweis |
 | § 645 BGB | Vergütungsanspruch bei Annahmeunmöglichkeit aus Besteller-Sphäre | Teilvergütung + Auslagenersatz |
@@ -45,9 +45,8 @@ description: "Für Kontaminierter Baugrund — Werkvertrag + BBodSchG-Sanierungs
 |---------|-------------|-------|-------------|--------|
 | BVerwG | 7 C 36.04 | 16.03.2006 | Sanierungspflicht § 4 BBodSchG — Zustandsstoererhaftung des Eigentuemers besteht auch ohne eigenes Verschulden; Verhaeltnismaessigkeit der Behoerden-Anordnung | bverwg.de |
 | BVerfG | 1 BvR 242/91 | 16.02.2000 | Zustandshaftung Grundstueckseigentuemer — verfassungsrechtliche Grenze bei Unverhaeltnismaessigkeit ueberbordender Kosten gegenueber Verkehrswert | bundesverfassungsgericht.de |
-| BGH | VII ZR 175/13 | 27.03.2014 | Baugrundrisiko traegt grundsaetzlich der Besteller (Beistellungspflicht § 645 BGB); Aufklaerungspflichten gemildert bei nicht-erkennbaren Risiken | dejure.org/2014,5860 |
 | BGH (V. Zivilsenat, st. Rspr.) | Aufklaerungspflicht zu Altlasten | — | Schadensersatz bei verschwiegener Altlast bei Grundstueckskauf, c.i.c. § 311 Abs. 2 BGB; konkrete Aktenzeichen vor Ausgabe per dejure.org verifizieren | dejure.org / BGH-Datenbank |
-| BVerwG | 7 C 26.17 | 18.07.2019 | UVP-Vorpruefung — Anforderungen und Bewertungsfehler (uebertragbar auf altlastenrelevante Vorhaben) | bverwg.de |
+| BVerwG, Urteil | 4 C 4.17 | 24.05.2018 | Bei wesentlich höherer Umweltrelevanz des zugelassenen Vorhabens die Vorprüfung erneut hinterfragen. Der Freileitungsfall entscheidet keine Altlastenhaftung. | [Rn. 18–21](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE201800515.zip) |
 
 Weitere Aktenzeichen vor Ausgabe per dejure.org / bverwg.de mit Datum verifizieren.
 

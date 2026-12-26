@@ -92,6 +92,8 @@ Eine Einstellung nach Paragrafen 153 oder 153a StPO nur als eigenständige Verfa
 
 Bei Verständigung nach Paragraf 257c StPO zulässigen Gegenstand, Voraussetzungen, Transparenz, Belehrung und Dokumentation prüfen. Keine Strafzusage, Zustimmung oder Verständigung selbst herbeiführen. Ein behauptetes Gespräch nicht als protokollierte Verständigung darstellen.
 
+[BVerfG, Urteil vom 19.03.2013 – Az. 2 BvR 2628/10, Rn. 125–127](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KVRE402401301.zip). Vor Abschluss der Verständigung muss der Angeklagte wissen, wann die gerichtliche Bindung entfallen kann und welche Folgen das hat. Fehlt diese Belehrung, prüfe, ob die Verständigung bestehen blieb und das darauf beruhende Geständnis ins Urteil eingeflossen ist. Die Ursächlichkeit des Fehlers für das Geständnis lässt sich nur anhand konkreter Feststellungen ausschließen.
+
 ## 1.7. Vollstreckungsfolgen und Rechtsmittel
 
 Anrechnung von Untersuchungs- und Auslieferungshaft nach Paragraf 51 StGB anhand belegter Zeiträume prüfen. Reststrafenaussetzung nach Paragrafen 57 und 57a StGB, Strafaufschub nach Paragraf 456 StPO, Unterbrechung nach Paragraf 455 StPO und Paragraf 35 BtMG sind eigenständige Fragen mit eigenen Voraussetzungen. Eine rechnerische Zeitmarke ist keine bewilligte Entlassung.

@@ -43,8 +43,8 @@ Anlagenbetreiber oder Nachbar: BImSchG-Genehmigung beantragen anfechten oder Nac
 
 ## Leitentscheidungen (Stand 05/2026, verifiziert bverwg.de / curia.europa.eu)
 
-- **BVerwG 17.12.2020, 4 C 5.19**: BImSchG-Genehmigung Windkraftanlage; Anforderungen an artenschutzrechtliche Prüfung (saP). Quelle: bverwg.de.
-- **BVerwG 18.07.2019, 7 C 26.17**: UVP-Vorpruefung; Aufhebung nur bei kausalen Verfahrensmaengeln. Quelle: bverwg.de.
+- [BVerwG, Urteil vom 27.06.2013 – Az. 4 C 1.12, Rn. 11](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE410019767.zip). Bei Windenergieanlagen ist das erhöhte Kollisionsrisiko art- und standortbezogen zu beurteilen. Für die heutige Prüfung insbesondere § 45b BNatSchG, die Art und den zeitlichen Anwendungsbereich klären. Der Fall von 2013 beantwortet die neuen Abstandsfragen nicht.
+- [BVerwG, Urteil vom 24.05.2018 – Az. 4 C 4.17, Rn. 18–21, 29–35](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE201800515.zip). Vergleiche die vorgeprüfte Variante mit dem zugelassenen Vorhaben. Wesentlich höhere Umweltauswirkungen können eine erneute Prüfung erfordern. Der Fall betraf eine Freileitung nach früherem UVPG. Prüfe heute § 5 Absatz 3 UVPG und § 4 Absätze 1, 1a und 1b UmwRG. Unterscheide das Fehlen der gebotenen Prüfung, sonstige Verfahrensfehler und die Möglichkeit, den Fehler in einem ergänzenden Verfahren zu beheben.
 - **BVerwG 28.11.2017, 7 A 17.12**: TA Laerm als antizipiertes Sachverstaendigengutachten — bindet Behörde nicht bei abweichenden Erkenntnissen im Einzelfall. Quelle: bverwg.de.
 - **EuGH 15.10.2009, C-263/08 (Djurgården)**: Beteiligungsrechte und Aarhus-Konvention; Begriff „betroffene Oeffentlichkeit". Quelle: curia.europa.eu.
 - **EuGH 16.04.2015, C-570/13 (Gruber)**: Klagebefugnis Drittbetroffener auch ohne foermliche Beteiligung am Verfahren. Quelle: curia.europa.eu.
@@ -165,7 +165,7 @@ Eine aussergerichtliche Einigung kommt nur in Betracht wenn die Gegenseite inner
 - **TA-Laerm-Anwendung**: Zu optimistische Ausbreitung, fehlende Impulshaltigkeit, Tageszeit-Staffelung fehlt → Gegengutachten beauftragen.
 - **Kumulation**: Andere vorhandene Anlagen als Vorbelastung nicht beruecksichtigt.
 - **Praeventions-Gebot**: Nebenbestimmungen statt Ablehnung — Verhältnismäßigkeit prüfen.
-- BVerwG 17.12.2020, 4 C 5.19 — saP-Prüfung Wind (bverwg.de); BVerwG 18.07.2019, 7 C 26.17 — UVP-Vorpruefung (bverwg.de); EuGH C-243/15 / C-664/15 — Aarhus-Klagebefugnis Umweltverband (curia.europa.eu).
+- [BVerwG, Urteil vom 27.06.2013 – Az. 4 C 1.12, Rn. 11](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE410019767.zip) betrifft das Kollisionsrisiko. [BVerwG, Urteil vom 24.05.2018 – Az. 4 C 4.17, Rn. 18–21, 29–35](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE201800515.zip) betrifft die Übereinstimmung von Prüf- und Zulassungsgegenstand. Für die Verbandsklagebefugnis EuGH C-243/15 und C-664/15 gesondert prüfen.
 
 ## Anschluss-Skills
 

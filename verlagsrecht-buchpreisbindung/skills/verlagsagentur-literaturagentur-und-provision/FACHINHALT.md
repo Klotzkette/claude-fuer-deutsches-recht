@@ -120,7 +120,7 @@ Literaturagenturen sind in der deutschsprachigen Verlagsbranche wichtige Mittler
 
 - HGB §§ 84, 89b: https://dejure.org/gesetze/HGB/84.html
 - BGB §§ 164–181: https://dejure.org/gesetze/BGB/164.html
-- BGH, Urt. v. 15.04.2010 – I ZR 86/08 (Literaturagentin und Provision): https://www.bgh.de
+- Für die Provision zuerst Vermittlungsauftrag und Erfolgsabrede feststellen. Bei einem Maklervertrag den Zusammenhang zwischen Tätigkeit und Vertragsschluss nach [§ 652 BGB](https://www.gesetze-im-internet.de/bgb/__652.html) prüfen.
 - Verband literarischer Agenturen (VLA): https://www.vla-literaturagenten.de
 - VerlG §§ 1 ff.: https://www.gesetze-im-internet.de/verlg/
 

@@ -159,7 +159,7 @@ Trenne Kontenklärung, Altersrente, Erwerbsminderung, Hinterbliebenenrente, Nach
 
 Führe K-/B- oder neutralen Anlagenkreis fort und stemple jede Seite. Bescheide, Versicherungsverlauf, Arbeitsnachweise, Übersetzungen und Gutachten bleiben getrennte PDFs. Gesundheitsdaten und frühere Arbeitgeber nicht in Dateinamen ausbreiten; nutze `03_20260710_AnlageK3_Gutachten.pdf`.
 
-Es gelten SGG Paragraf 65a und Paragraf 65d. BSG, Urteil vom 27. September 2023, B 2 U 1/23 R, verlangt bei einfacher Signatur Personenidentität; BSG, Urteil vom 21. November 2024, B 8 SO 5/23 R, bestätigt den Ersatzweg bei konkret belegter Großstörung.
+Es gelten SGG Paragraf 65a und Paragraf 65d. [BSG, Beschluss vom 27.09.2023 – Az. B 2 U 1/23 R, Rn. 16–17, 28](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KSRE144890109.zip), verlangt bei einfacher Signatur Personenidentität; BSG, Urteil vom 21. November 2024, B 8 SO 5/23 R, bestätigt den Ersatzweg bei konkret belegter Großstörung.
 
 ## 4. Freigabe
 

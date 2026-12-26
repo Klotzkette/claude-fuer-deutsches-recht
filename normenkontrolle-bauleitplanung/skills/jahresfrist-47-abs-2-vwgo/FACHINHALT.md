@@ -152,8 +152,8 @@ description: "Für Jahresfrist Paragraf 47 Abs. 2 VwGO: prüft Frist, Form, Zust
 
 ## Ergänzende Rechtsprechung (Stand 05/2026)
 
-- **BVerwG 17.06.2020, 4 CN 6.18**: Anforderungen an die Bekanntmachung von Bebauungsplaenen — Anstossfunktion und Fristbeginn § 47 Abs. 2 VwGO. Quelle: bverwg.de.
-- **BVerwG 03.04.2020, 4 CN 2.19** (Erhaltungssatzung): Bekanntmachung und Fristbeginn für den Normenkontrollantrag. Quelle: bverwg.de.
+- [BVerwG, Urteil vom 10.10.2019 – Az. 4 CN 6.18, Rn. 12–18](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE202000060.zip). Bei elektronischer Verkündung prüfe das dafür bestimmte Publikationsorgan, den Veröffentlichungswillen und das Datum der allgemein zugänglichen Bereitstellung. Sichere den Nachweis für die Jahresfrist nach § 47 Absatz 2 Satz 1 VwGO. Der Fall betraf eine bayerische Verordnung. Ein informeller Internetauftritt genügt nicht schon als solcher.
+- [BVerwG, Urteil vom 29.10.2020 – Az. 4 CN 2.19, Rn. 13](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE202100010.zip). Bei Bekanntmachung der Genehmigung eines Flächennutzungsplans muss der räumliche Geltungsbereich der Darstellungen hinreichend deutlich werden. Prüfe Karte und Text zusammen. Die Entscheidung betrifft § 6 Absatz 5 BauGB und begründet keine allgemeine Regel zur Erhaltungssatzung.
 - **OVG NRW** und andere OVG/VGH: laufende Rspr. zu Bekanntmachungsmaengeln und Frist; konkrete Aktenzeichen über landesrecht-nrw.de bzw. die jeweilige Landesjustiz-Datenbank verifizieren.
 
 Vor Ausgabe per bverwg.de mit Datum und Aktenzeichen verifizieren.

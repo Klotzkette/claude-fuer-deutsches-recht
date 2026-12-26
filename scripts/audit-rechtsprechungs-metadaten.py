@@ -13,10 +13,11 @@ from pathlib import Path
 import re
 import subprocess
 from urllib.parse import urlencode
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 
 from prompt_profiles import enabled
+from werkstatt_lesbarkeit import weitere_werkstaetten
 
 ROOT = Path(__file__).resolve().parents[1]
 FEDERAL = ('BVerfG', 'BVerwG', 'BGH', 'BAG', 'BFH', 'BSG', 'BPatG')
@@ -25,15 +26,22 @@ COURTS = {name.lower(): name for name in (*FEDERAL, *EU)}
 COURT_NAMES = '|'.join(COURTS)
 MONTHS = 'januar februar märz april mai juni juli august september oktober november dezember'.split()
 DOCKET = (
-    r'(?:[IVX]+[a-z]?\s+(?:Z[RBS]|ARZ|[RBSK])|\d+\s+(?:AZ[RBN]|ABR|AS|St[RB]|Bv[RLEQBF]|ARs)|'
-    r'B\s+\d+\s+[A-Z]{1,4})\s+\d+\s*/\s*\d{2}(?:\s+R\b)?'
-    r'|\d+\s+(?:A|B|C|CN|F|V|VR|WB|WD|WDS-VR)\s+\d+\.\d{2}\b|[CT][–-]\s*\d+/\d{2}\b'
+    r'(?:[IVX]+[a-z]?\s+(?:Z[RBS]|ARZ|[RBSK])|\d+\s+(?:AZ[RBN]|AB[RBN]|AS|St[RB]|Bv[RLEQBFC]|ARs)|'
+    r'B\s+\d+\s+[A-ZÜ]{1,5})\s+\d+\s*/\s*\d{2}\b(?:\s+[BRK]\b)?'
+    r'|\d+\s+(?:A|B|C|CN|F|V|VR|WB|WD|WDS-VR)\s+\d+[./]\d{2}\b'
+    r'|(?:KZR|KVR|KVZ|EnVR|EnZR|Kart|AnwZ\s*\(Brfg\)|NotZ\s*\(Brfg\)|VGS|GSSt)\s+\d+/\d{2}\b'
+    r'|[CT][‑−–-]\s*\d+/\d{2}\b'
 )
 DATED = re.compile(
     rf'(?<![\w/])(?P<court>{COURT_NAMES})(?![\w/])'
     rf'(?P<prefix>(?:(?!\b(?:{COURT_NAMES})\b)[^\n|;:]){{0,66}}?)'
     rf'(?P<day>\d{{1,2}})\.\s*(?P<month>\d{{1,2}}\s*\.|{"|".join(MONTHS)})\s*(?P<year>19\d{{2}}|20\d{{2}})'
-    rf'[\s,*–—\-:()]{{0,12}}(?:Az\.?\s*)?[`* ]{{0,4}}(?P<docket>{DOCKET})',
+    rf'[\s,.*–—\-:()]{{0,12}}(?:(?:Az\.?:?|Rs\.|Rechtssache)\s*)?[`* ]{{0,4}}(?P<docket>{DOCKET})',
+    re.IGNORECASE,
+)
+TABLE = re.compile(
+    rf'^\s*\|\s*(?P<court>{COURT_NAMES})\s*\|\s*(?P<docket>{DOCKET})\s*\|\s*'
+    r'(?P<day>\d{1,2})\.\s*(?P<month>\d{1,2})\.\s*(?P<year>19\d{2}|20\d{2})\s*\|',
     re.IGNORECASE,
 )
 KIND = re.compile(r'\b(?:Urteil|Versäumnisurteil|Teilurteil|Beschluss|Urt\.|Beschl\.|Schlussanträge)(?!\w)', re.I)
@@ -41,13 +49,15 @@ SPARQL_ENDPOINT = 'https://publications.europa.eu/webapi/rdf/sparql'
 
 
 def docket_key(value):
-    return re.sub(r'\s+', '', value.lower()).replace('–', '-')
+    # Das BVerwG verwendet z. B. „4 CN 3.22“, der Bundesindex auch „4 CN 3/22“.
+    return re.sub(r'\s+', '', value.lower()).translate(str.maketrans('‑−–.', '---/'))
 
 
 def references(lines):
     for lineno, line in enumerate(lines, 1):
-        for match in DATED.finditer(line):
-            prefix = match['prefix']
+        table = TABLE.match(line) if '|' in line else None
+        for match in ([table, *DATED.finditer(line)] if table else DATED.finditer(line)):
+            prefix = '' if match is table else match['prefix']
             if not KIND.search(prefix) and not re.fullmatch(r'[,\s*]*', prefix):
                 continue
             month = match['month'].lower()
@@ -88,7 +98,7 @@ SELECT DISTINCT ?uri ?day WHERE {{
 }}
 """
     url = SPARQL_ENDPOINT + '?' + urlencode({'query': query, 'format': 'application/sparql-results+json'})
-    with urlopen(url, timeout=45) as response:
+    with urlopen(Request(url, headers={'User-Agent': 'Rechtsprechungsabgleich/1.0'}), timeout=45) as response:
         return json.load(response)['results']['bindings']
 
 
@@ -156,11 +166,32 @@ def workshop_inventory(*, include_workflows=False):
     return len(active), result
 
 
+def skills_and_workshops():
+    """Alle versionierten Skills und ihre Fachtexte sowie eigenständige Werkstätten."""
+    count, workshops = workshop_inventory()
+    files = {row['path']: 'Werkstatt' for row in workshops}
+    for path in weitere_werkstaetten():
+        files[path.relative_to(ROOT).as_posix()] = 'Weitere Werkstatt'
+    active = {Path(p['source']) for p in json.loads(
+        (ROOT / '.claude-plugin/marketplace.json').read_text(encoding='utf-8'))['plugins']}
+    paths = subprocess.check_output(['git', 'ls-files', '-z', '--', '*/skills/*/*.md'], cwd=ROOT)
+    for name in paths.decode('utf-8').split('\0'):
+        if not name or name in files:
+            continue
+        path = Path(name)
+        if path.name == 'SKILL.md':
+            files[name] = 'Skill' if path.parents[2] in active else 'Weiterer Skill'
+        else:
+            files[name] = 'Fachtext'
+    return count, [{'path': name, 'kind': kind} for name, kind in sorted(files.items())]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--inventory', type=Path, help='Bestandsinventar mit --include-files')
     mode.add_argument('--workshops', action='store_true', help='Nur eigenständige Werkstatt-Prompts aktiver Plugins')
+    mode.add_argument('--skills-and-workshops', action='store_true', help='Alle Skills, Fachtexte und Werkstätten einschließlich Vorgänger')
     mode.add_argument('--active-workflows', action='store_true', help='Aktive Prompts, Skills und Vollprüfungen abgleichen')
     parser.add_argument('--cutoff', type=date.fromisoformat, help='Entscheidungsstichtag (JJJJ-MM-TT)')
     parser.add_argument('--federal-index', type=Path, required=True, help='Amtliche rii-toc.xml')
@@ -169,7 +200,9 @@ def main():
     args = parser.parse_args()
 
     citations = defaultdict(set)
-    if args.workshops or args.active_workflows:
+    if args.skills_and_workshops:
+        plugin_count, files = skills_and_workshops()
+    elif args.workshops or args.active_workflows:
         plugin_count, files = workshop_inventory(include_workflows=args.active_workflows)
         if args.active_workflows:
             for slug in sorted({row['plugin'] for row in files}):
@@ -190,7 +223,7 @@ def main():
     for record in files:
         path = record['path']
         found = list(references((ROOT / path).read_text(encoding='utf-8').splitlines()))
-        if args.workshops or args.active_workflows:
+        if not args.inventory:
             record['dated_citation_occurrences'] = len(found)
         for key, lineno, raw in found:
             citations[key].add((path, lineno, raw))
@@ -221,14 +254,18 @@ def main():
             ))
     report = dict(
         method='Heuristischer Metadatenabgleich. Kein Nachweis des Inhalts, der Vollständigkeit oder der Übertragbarkeit.',
-        plugins=plugin_count, files=len(files) if args.workshops or args.active_workflows else inventory['file_count'],
+        plugins=plugin_count, files=len(files) if not args.inventory else inventory['file_count'],
         distinct=dict(totals), occurrences=sum(map(len, citations.values())), candidates=candidates,
     )
     if args.cutoff:
         report.update(cutoff=args.cutoff.isoformat(), after_cutoff=after_cutoff)
+    if args.skills_and_workshops:
+        # Gleichlautende Zitate in derselben Zeile teilen sich einen Fundort.
+        report['citation_contexts'] = report['occurrences']
+        report['occurrences'] = sum(row['dated_citation_occurrences'] for row in files)
     if args.workshops:
         report.update(workshops=files, federal_index_sha256=hashlib.sha256(args.federal_index.read_bytes()).hexdigest())
-    if args.active_workflows:
+    if args.active_workflows or args.skills_and_workshops:
         report.update(workflows=files, file_types=dict(Counter(row['kind'] for row in files)),
                       federal_index_sha256=hashlib.sha256(args.federal_index.read_bytes()).hexdigest())
     args.output.parent.mkdir(parents=True, exist_ok=True)
