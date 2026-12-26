@@ -2,11 +2,15 @@
 """Offline-Tests der Fundstellenerkennung und des datierten Quellenregisters."""
 
 import csv
+import json
 from collections import Counter
 from pathlib import Path
 import runpy
 import tempfile
 import unittest
+
+from insolvenzpraxis_paket import PLUGIN, SCHEME_TAG
+from werkstatt_edition import CASELAW_PIN, preserved_in_release, proof, restore_reviewed
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,6 +49,21 @@ class Fundstellen(unittest.TestCase):
             dates = MODULE['federal_index'](path)['BVerwG', '4cn6/18']
             self.assertEqual(len(dates), 2)
             self.assertEqual(dates['2019-10-10'], {'https://example.org/0', 'https://example.org/1'})
+
+    def test_veroeffentlichter_insolvenzstand(self):
+        scope = json.loads((ROOT / f'scripts/data/{SCHEME_TAG}-scope.json').read_bytes())
+        filename = f'{PLUGIN}-werkstatt.md'
+        source = ROOT / PLUGIN / filename
+        expected = scope['plugins'][0]['preserved_prompts'][filename]
+        self.assertTrue(preserved_in_release(ROOT, scope, source, expected, PLUGIN))
+        self.assertFalse(preserved_in_release(ROOT, scope, source, '0' * 64, PLUGIN))
+        self.assertFalse(preserved_in_release(ROOT, dict(scope, title='Geändert'), source, expected, PLUGIN))
+        name = source.relative_to(ROOT).as_posix()
+        row = proof(ROOT, CASELAW_PIN)['files'][name]
+        with self.assertRaises(ValueError):
+            restore_reviewed(name, source.read_bytes() + b'X', row, PLUGIN)
+        with self.assertRaises(ValueError):
+            restore_reviewed(name, source.read_bytes(), row, 'fremdes-plugin')
 
     def test_register(self):
         def read(name):

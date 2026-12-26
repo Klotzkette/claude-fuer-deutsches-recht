@@ -181,13 +181,16 @@ def restore_reviewed(name, content, row, plugin):
 
 def preserved_in_release(root, scope, source, expected, plugin):
     """Einen erhaltenen Prompt nur im unveränderten, früher veröffentlichten Scope prüfen."""
-    prior = proof(root).get("prior_scopes", {}).get(scope["tag"])
-    if not prior:
-        return False
     canonical = json.dumps(scope, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+    name = source.relative_to(root).as_posix()
+    if digest(canonical) == CASELAW_PIN["prior_scopes"].get(scope["tag"]):
+        record = proof(root, CASELAW_PIN).get("files", {}).get(name)
+        if not record or record["before_sha256"] != expected:
+            return False
+        return digest(restore_reviewed(name, source.read_bytes(), record, plugin)) == expected
+    prior = proof(root).get("prior_scopes", {}).get(scope["tag"])
     if digest(canonical) != prior:
         return False
-    name = source.relative_to(root).as_posix()
     record = proof(root)["files"].get(name)
     if record is None or record["before_sha256"] != expected:
         return False
