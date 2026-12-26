@@ -1,6 +1,6 @@
 # Rechtsprechung in Skills und Werkstätten am 26. Dezember 2026
 
-Der Abgleich umfasst die 316 Plugins des Marketplace, die weiteren versionierten Skill-Texte und die eigenständigen Werkstätten. In 95 Dateien aus 35 Fachbereichen und Vorgängerfassungen wurden Entscheidungen ergänzt, Verfahrensstände berichtigt oder nicht tragfähige Belege ersetzt. Dazu gehören die betroffenen Begleittexte und Qualitätsprofile. Der Stand bezieht sich auf die Quellen im Repository. Bereits veröffentlichte Downloads behalten ihren bisherigen Inhalt.
+Der Abgleich umfasst die 316 Plugins des Marketplace, die weiteren versionierten Skill-Texte und die eigenständigen Werkstätten. In 99 Dateien aus 37 Fachbereichen und Vorgängerfassungen wurden Entscheidungen ergänzt, Verfahrensstände berichtigt oder nicht tragfähige Belege ersetzt. Dazu gehören die betroffenen Begleittexte und Qualitätsprofile. Der Stand bezieht sich auf die Quellen im Repository. Bereits veröffentlichte Downloads behalten ihren bisherigen Inhalt.
 
 [Bestand der Skills und Werkstätten](bestand.tsv) · [Fundstellen mit Quellen und Zeilennummern](fundstellen.tsv) · [86 Fälle zur Nachprüfung](nachpruefen.tsv)
 
@@ -10,6 +10,7 @@ Für die folgenden Beispiele wurden die angegebenen Passagen im amtlichen Vollte
 
 | Fallfrage | Entscheidung und Konsequenz |
 | --- | --- |
+| Welchem Anteil ist ein Agio zuzuordnen? | [BFH, 03.05.2023, IX R 12/22, Rn. 38–42, 45–50](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202310153.zip). Das Gericht belegt in Rn. 40 den 24.04.2007 für I R 35/05. Für Veräußerungen nach dem 31.07.2019 die Verteilungsregel in § 17 Abs. 2a Satz 5 EStG berücksichtigen. |
 | Wann trägt Lieferverzug die Aufhebung nach dem CISG? | [BGH, 15.12.2026, VIII ZR 36/25, Rn. 66, 71, 99–107](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE310642026.zip). Dem Zulassungsbeschluss vom 31. März folgte ein Urteil mit teilweiser Zurückverweisung. Termininteresse, Vorhersehbarkeit und spätere Abreden aufklären. |
 | Sind die Grundsteuerverfahren zu Hessen und Hamburg noch anhängig? | Der BFH hat am 11.11.2026 über [II R 12/25, Rn. 39–40](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202610239.zip) und [II R 15/25, Rn. 34–35](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202610240.zip) entschieden. Für ein Ruhen die Rechtsfrage eines noch anhängigen Verfahrens abgleichen. Flächenfehler gesondert rügen. |
 | Verliert ein unbeteiligter Insolvenzgläubiger die Planquote? | [BGH, 03.12.2026, IX ZR 139/25, Rn. 31–35, 38, 53](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE304192026.zip). Die geprüfte Ausschlussklausel konnte dem Gläubiger die Quote nicht entziehen. Vollstreckungsschutz und Verjährung bleiben zu prüfen. |
@@ -48,7 +49,7 @@ Der Suchlauf erkennt ausdrücklich datierte Zitate mit Gericht und Aktenzeichen 
 | Nachprüfung | 86 | 75 offene Altfälle vor 2010, vier Pressemitteilungen, vier Terminberichte, ein Zulassungsbeschluss, ein Zitat in einem Folgeurteil und ein aus einer früheren Prüfung übernommener Nachweis. |
 | Summe | 1.778 | Keine erkannte Fundstelle liegt nach dem Stichtag. |
 
-Die [Nachprüfliste](nachpruefen.tsv) führt alle betroffenen Pfade und Zeilen auf. Bei einer offenen Angabe zuerst den Originaltext beschaffen. Bis dahin den behaupteten Rechtssatz nicht ungeprüft übernehmen. Die amtlichen Terminberichte des BSG geben den Verfahrensausgang wieder. Für weitergehende Erwägungen sind die schriftlichen Gründe erforderlich.
+Die [Nachprüfliste](nachpruefen.tsv) führt alle betroffenen Pfade und Zeilen auf. Bei 40 der 75 offenen Altfälle verweist die Liste zusätzlich auf ein späteres amtliches Dokument, das Datum und Aktenzeichen zitiert. Die dort angegebene Randnummer führt zur Zitierung. Für den ursprünglichen Rechtssatz zuerst den Originaltext beschaffen. Bis dahin den behaupteten Rechtssatz nicht ungeprüft übernehmen. Die amtlichen Terminberichte des BSG geben den Verfahrensausgang wieder. Für weitergehende Erwägungen sind die schriftlichen Gründe erforderlich.
 
 Die Erfassung über alle Dateien ist ein formaler Abgleich. Nur ausgewählte Rechtssätze wurden anhand der Gründe fachlich geprüft. Die Suche erfasst insbesondere Landesgerichte, undatierte Verweise, mehrere verbundene Aktenzeichen, abweichende Zitierfolgen und Fundstellen nur in Anmerkungen oder externen Anlagen nicht zuverlässig. Ein Eintrag mit null Treffern sagt daher wenig über die fachliche Qualität des Texts aus. Für jedes Mandat sind die einschlägige Gesetzesfassung, Folgeentscheidungen und die Übertragbarkeit auf den Sachverhalt zu prüfen.
 
@@ -67,4 +68,4 @@ python scripts/test-rechtsprechungs-metadaten.py
 
 Der JSON-Bericht gibt die Ergebnisse des jeweiligen Indexabrufs wieder. Die Tabellen ergänzen die Einzelrecherche, den Vergleich mehrerer Abrufe und die Auflösung von Mehrfachentscheidungen. Die Prüfsumme im Register bezieht sich bei ZIP-Quellen auf das enthaltene XML, sonst auf das abgerufene PDF oder HTML. Leere Felder bedeuten, dass dort keine Prüfsumme verzeichnet ist. Dynamische Seiten können sich auch ohne inhaltliche Änderung unterscheiden.
 
-Die Pfade und Zeilen beziehen sich auf die überarbeiteten Quellen. [Archiv der Vorfassungen](vorfassungen.json.gz) und [Prüfsumme](../../../scripts/data/rechtsprechung-20261226.json) erlauben die Rekonstruktion des Ausgangsstands `31a903c5321f4372678ee7e5425416b63159ace3` für die 95 geänderten Fachdateien.
+Die Pfade und Zeilen beziehen sich auf die überarbeiteten Quellen. [Archiv der Vorfassungen](vorfassungen.json.gz) und [Prüfsumme](../../../scripts/data/rechtsprechung-20261226.json) erlauben die Rekonstruktion des Ausgangsstands `31a903c5321f4372678ee7e5425416b63159ace3` für die 99 geänderten Fachdateien.

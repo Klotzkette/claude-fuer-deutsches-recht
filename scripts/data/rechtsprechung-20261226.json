@@ -1,6 +1,6 @@
 {
   "path": "quality/source-audits/2026-12-26/vorfassungen.json.gz",
-  "sha256": "6c8410fa36b9bca13b882eb3459b5efd56f4d4a81ef9bb69461dd9156c7863a1",
+  "sha256": "227e0d54bb06ee3d4019e1f612640f59e6d82e1dc97287cc9f928b177d8e0170",
   "prior_scopes": {
     "qualitaetsrunde-v445.36.21": "d5f6db1dd16122adf2c08f289a5c45a56dc9ed6ad7e928fa6910053ff32baf84"
   }

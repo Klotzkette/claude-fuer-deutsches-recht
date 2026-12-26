@@ -58,7 +58,7 @@ Bei einer Series-A-Finanzierungsrunde mit Ausgabebetrag 287,77 EUR pro Geschäft
 | Bilanzposten | Paragraf 272 Abs. 2 Nr. 1 HGB | Paragraf 272 Abs. 2 Nr. 4 HGB (andere Zuzahlungen) |
 | Kapitalbindung | Ja | Geringer |
 | Steuerliches Einlagekonto | Ja Paragraf 27 KStG | Ja Paragraf 27 KStG ebenfalls |
-| Anschaffungskosten beim Gesellschafter | Ja erhöht AK (BFH I R 53/08) | Ja erhöht AK (st. Rspr.) |
+| Anschaffungskosten beim Gesellschafter | Zuordnung nach Erwerb und Veräußerungszeitpunkt prüfen | Anlass und Zuordnung der Zuzahlung klären |
 | Wirksamkeit bei Gründung ohne Satzungsaufnahme | Unwirksam | Unbeachtlich (rein schuldrechtlich) |
 | Standardgestaltung bei VC | Ja | Nein |
 
@@ -94,14 +94,14 @@ Praxisempfehlung: Im Fall 2 die Aufnahme in den Satzungstext vorsorglich vornehm
 
 ## Steuerliche Behandlung
 
-Das Agio fließt unabhängig davon ob echtes oder unechtes Agio in das steuerliche Einlagekonto nach Paragraf 27 KStG. Spätere Rückzahlungen aus der Kapitalrücklage gelten als steuerneutrale Einlagenrückgewähr und unterliegen nicht der Kapitalertragsbesteuerung.
+Erfasse tatsächliche Einlagen außerhalb des Nennkapitals im steuerlichen Einlagekonto nach § 27 KStG. Für spätere Auszahlungen die gesetzliche Verwendungsreihenfolge, den ausschüttbaren Gewinn, die Feststellung des Einlagekontos und die Bescheinigung prüfen. Die handelsrechtliche Auflösung einer Kapitalrücklage allein belegt keine steuerneutrale Einlagenrückgewähr.
 
 Beim Gesellschafter erhöht das Agio die Anschaffungskosten der Beteiligung an der GmbH. Maßgebliche Rechtsprechung:
 
-- BFH Urt. v. 27.05.2009 — I R 53/08 BFHE 226, 500, BStBl II 2010, 1004 (Aufgeld als Anschaffungskosten ausschließlich des neu erworbenen Anteils nicht der Altanteile).
-- BFH Urt. v. 03.05.2023 — IX R 12/22 (Überpari-Emission Bestätigung kein Paragraf 42 AO-Missbrauch).
+- BFH, Urteil vom 27.05.2009 – Az. I R 53/08, BFHE 226, 500. Die Zuordnung des Agios zum neu erworbenen Anteil im damaligen Recht ist durch das Folgeurteil IX R 12/22, Rn. 40, belegt. Den älteren Originaltext vor einer wörtlichen Übernahme prüfen.
+- [BFH, Urteil vom 03.05.2023 – Az. IX R 12/22, Rn. 38–42, 45–50](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202310153.zip). Das Agio erhöhte im Streitjahr die Anschaffungskosten des einzelnen Anteils. Bei Veräußerungen nach dem 31.07.2019 prüfe die gleichmäßige Verteilung auf sämtliche Anteile nach § 17 Absatz 2a Satz 5 und § 52 Absatz 25a EStG. Der Verlustverkauf war im konkreten Fall kein Gestaltungsmissbrauch. Kaufpreis, Wertverhältnisse und § 42 AO für den eigenen Fall prüfen.
 
-Beim qualifizierten Anteilstausch nach Paragraf 21 UmwStG ermöglicht das Sachagio die Buchwertfortführung ohne dass die einzubringenden Anteile vollständig in Stammkapital umgesetzt werden müssen. Das vermeidet hohes kapitalbindendes Stammkapital und erhält gleichwohl die Steuerneutralität. Die Finanzverwaltung knüpft an die materielle gesellschaftsrechtliche Wirksamkeit an nicht an die formale Satzungsredaktion (UmwSt-Erlass v. 11.11.2011 BStBl. I 2011, 1314, Rn. 21.09 ff.).
+Für einen Anteilstausch mit Sachagio die Voraussetzungen des § 21 UmwStG getrennt prüfen. Dokumentiere neue Anteile, Stimmrechtsmehrheit, sonstige Gegenleistungen, Besteuerungsrechte und den Antrag auf den Wertansatz. Die Vereinbarung eines Sachagios allein sichert keine Buchwertfortführung.
 
 ## Wirtschaftliche Funktion
 
@@ -150,16 +150,16 @@ Häufige Übersetzungsfehler:
 - Einordnung des echten Agios als Paragraf 272 Abs. 2 Nr. 4 HGB. Falsch — echtes Agio ist Nr. 1. Nr. 4 ist für sonstige Zuzahlungen.
 - Annahme bei der Kapitalerhöhung müsse jedes Agio zwingend in den Satzungstext. Falsch — nur bei Fall 2 (nachgelagerte Fälligkeit) und auch dort als Eintragungshindernis nicht als Unwirksamkeitsgrund.
 - Verwechslung von Sachagio und Sacheinlage. Sacheinlage ist die Aufbringung des Nennbetrags durch eine Sache (Paragraf 5 Abs. 4 GmbHG). Sachagio ist die Aufbringung des Aufgelds durch eine Sache zusätzlich zur Bareinlage des Nennbetrags. Praktisch relevant beim qualifizierten Anteilstausch.
-- Annahme das Agio sei eine verdeckte Einlage wenn die Summe aus Nennbetrag und Agio den Verkehrswert übersteigt. Falsch — st. Rspr. des BFH (I R 53/08 IX R 12/22): Aufgeld ist Anschaffungskosten des neu erworbenen Anteils auch bei Überpari-Emission.
+- Bei einer Überpari-Emission begründet das Überschreiten des Verkehrswerts für sich noch keine verdeckte Einlage. Für die Zurechnung der Anschaffungskosten auf den Zeitpunkt der Veräußerung achten.
 
 ## Aktuelle Rechtsprechung
 
 - BGH Urt. v. 15.10.2007 — II ZR 216/06 GmbHR 2008, 147 (Sachagio bei Gründung Paragraf 3 Abs. 2 GmbHG zwingend).
 - BGH Urt. v. 16.02.1981 — II ZR 168/79 BGHZ 80, 129 (Sachkapitalerhöhung Beschluss mit satzungsändernder Wirkung).
 - BGH Urt. v. 13.03.1978 — II ZR 142/76 BGHZ 71, 40 (Kali+Salz Bezugsrechtsausschluss sachliche Rechtfertigung).
-- BFH Urt. v. 27.05.2009 — I R 53/08 BFHE 226, 500 BStBl II 2010, 1004 (Aufgeld als Anschaffungskosten des neu erworbenen Anteils nicht der Altanteile).
-- BFH Urt. v. 03.05.2023 — IX R 12/22 (Überpari-Emission Bestätigung I R 53/08 kein Paragraf 42 AO-Missbrauch).
-- BFH Urt. v. 14.03.2007 — I R 35/05 BFHE 218, 97 BStBl II 2008, 253 (Aufgeld bei Sacheinlage).
+- BFH, Urteil vom 27.05.2009 – Az. I R 53/08, BFHE 226, 500. Die Zuordnung des Agios zum neu erworbenen Anteil im damaligen Recht ist durch das Folgeurteil IX R 12/22, Rn. 40, belegt. Den älteren Originaltext vor einer wörtlichen Übernahme prüfen.
+- [BFH, Urteil vom 03.05.2023 – Az. IX R 12/22, Rn. 38–42, 45–50](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202310153.zip). Das Agio erhöhte im Streitjahr die Anschaffungskosten des einzelnen Anteils. Bei Veräußerungen nach dem 31.07.2019 prüfe die gleichmäßige Verteilung auf sämtliche Anteile nach § 17 Absatz 2a Satz 5 und § 52 Absatz 25a EStG. Der Verlustverkauf war im konkreten Fall kein Gestaltungsmissbrauch. Kaufpreis, Wertverhältnisse und § 42 AO für den eigenen Fall prüfen.
+- BFH, Urteil vom 24.04.2007 – Az. I R 35/05, BFHE 218, 97. [Nachweis im Folgeurteil IX R 12/22, Rn. 40](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE202310153.zip) zum vereinbarten Aufgeld als Teil der Gegenleistung. Die Behandlung einer konkreten Sacheinlage erfordert eine eigene Prüfung.
 - Rechtsprechung: keine weitere Entscheidung aus Modellwissen zitieren; vor Ausgabe über offizielle oder frei zugängliche Quelle mit Gericht Entscheidungsform Datum Aktenzeichen und tragender Aussage verifizieren.
 
 ## Verwaltungspraxis
