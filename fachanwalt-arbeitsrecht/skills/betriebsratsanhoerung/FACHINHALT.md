@@ -53,9 +53,9 @@ description: "Für Betriebsratsanhörung nach Paragraf 102 BetrVG vor jeder Kün
 
 | Gericht | Aktenzeichen | Datum | Kernaussage | Quelle |
 |---|---|---|---|---|
-| BAG, 2. Senat | 2 AZR 302/96 | 27.02.1997 | Subjektive Determinationstheorie: Der Arbeitgeber muss dem Betriebsrat die Umstaende mitteilen, die seine Kuendigungsentscheidung tatsaechlich bestimmt haben; aus seiner Sicht objektiv unrichtige oder unvollstaendige Angaben fuehren zur Unwirksamkeit der Anhörung (Paragraf 102 Abs. 1 S. 3 BetrVG) | dejure.org-Vernetzung BAG 27.02.1997 - 2 AZR 302/96 |
-| BAG, 2. Senat | 2 AZR 227/97 | 05.02.1998 | Praezisierung: Mitteilungspflicht umfasst auch dem AG bekannte, für den AN guenstige Umstaende, soweit sie objektiv relevant sind | dejure.org-Vernetzung BAG 05.02.1998 - 2 AZR 227/97 |
-| BAG, 2. Senat | 2 AZR 472/01 | 10.10.2002 | Angabe der Sozialdaten bei verhaltensbedingter Kuendigung; Beginn der Stellungnahmefrist bei ergaenzenden Informationen | dejure.org-Vernetzung BAG 10.10.2002 - 2 AZR 472/01 |
+| BAG, 2. Senat | 2 AZR 302/96 | 27.02.1997 | Subjektive Determination der Anhörung. Der Arbeitgeber muss die aus seiner Sicht tragenden Umstände mitteilen. Eine spätere bloße Konkretisierung des mitgeteilten Grundes gesondert prüfen. | [Urteil, Rn. 22–23](https://www.anwalt24.de/urteile/bag/1997-02-27/2-azr-302_96) |
+| BAG, 2. Senat | 2 AZR 227/97 | 05.02.1998 | Bei außerordentlicher Kündigung mit Auslauffrist wegen tariflicher Unkündbarkeit die strengeren Beteiligungsregeln der ordentlichen Kündigung beachten. | [Urteil, Rn. 36–37](https://www.anwalt24.de/urteile/bag/1998-02-05/2-azr-227_97) |
+| BAG, 2. Senat | 2 AZR 472/01 | 10.10.2002 | Im Kopftuchfall kannte der Betriebsrat die maßgeblichen Sozialdaten. Die ausgelassenen Angaben waren im konkreten Fall entbehrlich. Den Fristbeginn bei Ergänzungen gesondert klären. | [Urteil, Rn. 21–23](https://www.anwalt24.de/urteile/bag/2002-10-10/2-azr-472_01) |
 
 Hinweis: Aktuellere Entscheidungen (Q4/2025 - Q2/2026) zur Anhörungs-Substantiierung vor Schriftsatzverwendung in offenen Quellen prüfen.
 

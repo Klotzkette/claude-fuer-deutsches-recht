@@ -48,7 +48,7 @@ Behandelt die Konstellation systematisch.
 
 > „Ist ausgeschlossen, dass ein GmbH-Gesellschafter die mit einer Rangruecktrittserklaerung verbundenen Darlehensforderungen gegenueber der GmbH erlassen wird, kann bei der Liquidation der GmbH der Verzicht nicht unterstellt und ein steuerpflichtiger Gewinn angenommen werden. Die Verbindlichkeit ist bis zum Abschluss der Liquidation, d.h. bis zur Loeschung im Handelsregister als Verbindlichkeit auszuweisen. Mit dem Erloeschen der GmbH erloeschen neben den Verbindlichkeiten auch eventuelle Verlustvortraege. Der dadurch rechtstheoretisch entstehende Gewinn ist mangels Koerperschaftsteuersubjekt nicht mehr steuerpflichtig."
 
-- **BFH, Urteil v. 26.02.2003 — II R 19/01** — Verbindlichkeiten entfallen nicht allein durch Vermögenslosigkeit oder Aufloesungsbeschluss.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - **BFH, Urteil v. 30.11.2011 — I R 100/10** — § 5 Abs. 2a EStG bei qualifiziertem Rangrücktritt (Abgrenzung).
 - **OFD Frankfurt a. M.** — Verfuegung mit der Aussage, dass der blosse Liquidationsbeschluss kein konkludenter Forderungsverzicht ist (Aktualitaet vor Anwendung prüfen).
 
@@ -118,7 +118,7 @@ GmbH solvent, Darlehen 2,4 Mio EUR, Gesellschafterin erklaert ausdruecklich Verz
 #### Quellen Stand 06/2026
 
 - **FG Koeln, Urteil v. 06.03.2012 — 13 K 3006/11, GmbHR 2012, 977** (vorgehend zu BFH I R 34/12). Os. 7 woertlich oben zitiert.
-- BFH, Urteil v. 26.02.2003 — II R 19/01.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - BFH, Urteil v. 30.11.2011 — I R 100/10 (zu § 5 Abs. 2a EStG bei qualifiziertem Rangrücktritt).
 - OFD Frankfurt a. M., Verfuegung (Aktualitaet vor Anwendung prüfen).
 - §§ 60, 65, 71, 73, 74 GmbHG; § 1 KStG, § 11 KStG; § 5 Abs. 2a EStG; § 3a EStG; § 17 EStG; § 397 BGB.
@@ -177,7 +177,7 @@ Behandelt die Konstellation systematisch.
 
 > „Ist ausgeschlossen, dass ein GmbH-Gesellschafter die mit einer Rangruecktrittserklaerung verbundenen Darlehensforderungen gegenueber der GmbH erlassen wird, kann bei der Liquidation der GmbH der Verzicht nicht unterstellt und ein steuerpflichtiger Gewinn angenommen werden. Die Verbindlichkeit ist bis zum Abschluss der Liquidation, d.h. bis zur Loeschung im Handelsregister als Verbindlichkeit auszuweisen. Mit dem Erloeschen der GmbH erloeschen neben den Verbindlichkeiten auch eventuelle Verlustvortraege. Der dadurch rechtstheoretisch entstehende Gewinn ist mangels Koerperschaftsteuersubjekt nicht mehr steuerpflichtig."
 
-- **BFH, Urteil v. 26.02.2003 — II R 19/01** — Verbindlichkeiten entfallen nicht allein durch Vermögenslosigkeit oder Aufloesungsbeschluss.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - **BFH, Urteil v. 30.11.2011 — I R 100/10** — § 5 Abs. 2a EStG bei qualifiziertem Rangrücktritt (Abgrenzung).
 - **OFD Frankfurt a. M.** — Verfuegung mit der Aussage, dass der blosse Liquidationsbeschluss kein konkludenter Forderungsverzicht ist (Aktualitaet vor Anwendung prüfen).
 
@@ -247,7 +247,7 @@ GmbH solvent, Darlehen 2,4 Mio EUR, Gesellschafterin erklaert ausdruecklich Verz
 #### Quellen Stand 06/2026
 
 - **FG Koeln, Urteil v. 06.03.2012 — 13 K 3006/11, GmbHR 2012, 977** (vorgehend zu BFH I R 34/12). Os. 7 woertlich oben zitiert.
-- BFH, Urteil v. 26.02.2003 — II R 19/01.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - BFH, Urteil v. 30.11.2011 — I R 100/10 (zu § 5 Abs. 2a EStG bei qualifiziertem Rangrücktritt).
 - OFD Frankfurt a. M., Verfuegung (Aktualitaet vor Anwendung prüfen).
 - §§ 60, 65, 71, 73, 74 GmbHG; § 1 KStG, § 11 KStG; § 5 Abs. 2a EStG; § 3a EStG; § 17 EStG; § 397 BGB.

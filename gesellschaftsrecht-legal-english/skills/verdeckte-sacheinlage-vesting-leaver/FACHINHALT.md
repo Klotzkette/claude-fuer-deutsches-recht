@@ -61,7 +61,7 @@ Verdeckte Sacheinlage ist einer der am haeufigsten uebersehenen Basics im M&A- u
 
 ## Quellen
 
-- BGH, Urt. v. 16.03.1998 - II ZR 303/96 (Lufttaxi), grundlegend zur verdeckten Sacheinlage vor MoMiG; weiterhin als Auslegungshintergrund relevant.
+- BGH, Urteil vom 16.03.1998 – II ZR 303/96, Rn. 10–12 ([Volltextkopie](https://www.anwalt24.de/urteile/bgh/1998-03-16/ii-zr-303_96)). Wirtschaftlicher Zusammenhang zwischen Bareinlage und vereinbarter Sachleistung nach damaligem Recht. Die heutigen Rechtsfolgen einschließlich Wertanrechnung nach § 19 Abs. 4 GmbHG gesondert prüfen.
 - BGH, Urt. v. 06.12.2011 - II ZR 149/10 zur Anrechnungsloesung nach MoMiG.
 - BGH, Urt. v. 20.07.2009 - II ZR 273/07 (Cash-Pool) zur Hin-und-Her-Zahlung.
 - Begruendung MoMiG, BT-Drucksache 16/6140, zu § 19 Abs. 4 und Abs. 5 GmbHG.

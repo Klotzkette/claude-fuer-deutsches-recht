@@ -81,7 +81,7 @@ Im Plaedoyer arbeiten Sie nicht mit Pauschalkritik, sondern mit konkreter Gegenu
 
 ## Quellen Stand 06/2026
 
-- BGH, Urteil vom 30.07.1999, 1 StR 618/98, BGHSt 45, 164 (Beweiswuerdigung in Aussage-gegen-Aussage-Konstellationen).
+- BGH, Urteil vom 30.07.1999 – 1 StR 618/98, BGHSt 45, 164. Aussagepsychologische Gutachten müssen die Entstehung der Aussage und alternative Erklärungen untersuchen. Realkennzeichen dürfen nicht schematisch angewandt werden.
 - BGH staendige Rechtsprechung zur Konstanzanalyse als Bestandteil der aussagepsychologischen Prüfung (Folge-Aktenzeichen mit aktueller BGH-Linie verifizieren).
 - Steller, M., Koehnken, G., zur Konstanzbewertung als eines der Prüfkriterien (Lehrbuch-Bezug, generisch).
 - Volbert, R., zur Aussagegenese und Aussageentwicklung (generisch).

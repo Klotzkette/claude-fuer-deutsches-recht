@@ -198,7 +198,7 @@ description: "Für Mündliche Verhandlung BayVGH/OVG: entwickelt Ziel, Vergleich
 
 - VwGO §§ 47 100 101 102 103 104 132 154 167
 - ZPO § 916 ff. (Beweisanträge)
-- BVerwG, Urteil vom 9.4.2008 – 4 CN 1.07 (Wirkungsausspruch)
+- BVerwG, Urteil vom 09.04.2008 – 4 CN 1.07, Rn. 20–21. Welche Belange musste die Gemeinde bei der Planung erkennen, ermitteln und bewerten (§ 2 Abs. 3 BauGB)?
 - BayVGH-Verfahrensordnung, Praxiserlasse
 
 ## Aktuelle Rechtsprechung — Leitsaetze Verhandlung

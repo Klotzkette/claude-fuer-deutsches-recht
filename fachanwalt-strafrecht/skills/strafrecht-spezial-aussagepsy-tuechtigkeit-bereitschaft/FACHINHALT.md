@@ -76,7 +76,7 @@ Im Plaedoyer trennen Sie methodisch: "Vor der Prüfung der Glaubhaftigkeit der A
 
 ## Quellen Stand 06/2026
 
-- BGH, Urteil vom 30.07.1999, 1 StR 618/98, BGHSt 45, 164 (dreistufige Prüfung: Aussagetuechtigkeit, Aussagequalitaet, Aussagezuverlaessigkeit).
+- BGH, Urteil vom 30.07.1999 – 1 StR 618/98, BGHSt 45, 164. Aussagepsychologische Gutachten müssen die Entstehung der Aussage und alternative Erklärungen untersuchen. Realkennzeichen dürfen nicht schematisch angewandt werden.
 - BGH staendige Rechtsprechung zur Aussagetuechtigkeit als Vorfrage der Beweiswuerdigung (Folge-Aktenzeichen mit aktueller BGH-Linie verifizieren).
 - Volbert, R., zur Differenzierung Aussagetuechtigkeit und Aussagebereitschaft (Lehrbuch-Bezug, generisch).
 - Methodik siehe `references/methodik-buergerliches-recht.md` (entsprechend).

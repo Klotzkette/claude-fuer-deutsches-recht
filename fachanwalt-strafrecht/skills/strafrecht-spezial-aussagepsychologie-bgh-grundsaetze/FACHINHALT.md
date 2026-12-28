@@ -20,7 +20,7 @@ description: "Für Strafrecht Spezial Aussagepsychologie BGH Grundsätze: ordnet
 
 ## Worum geht es
 
-Wenn ein Strafverfahren wesentlich auf eine einzige Belastungszeugin oder einen einzigen Belastungszeugen gestuetzt ist (Aussage-gegen-Aussage-Konstellation), verlangt der BGH eine besonders sorgfaeltige Beweiswuerdigung. Die methodischen Massstaebe hierfür hat der BGH in seinem Leiturteil BGH, Urteil vom 30.07.1999, Az. 1 StR 618/98, BGHSt 45, 164, ausgeformt. Dieses Urteil ist die zentrale Grundlage saemtlicher aussagepsychologischer Sachverstaendigengutachten in Deutschland und definiert zugleich, was das Gericht selbst als Tatrichter zu prüfen hat, wenn es kein Gutachten einholt.
+BGH, Urteil vom 30.07.1999 – 1 StR 618/98, BGHSt 45, 164, behandelt die wissenschaftlichen Mindestanforderungen an aussagepsychologische Glaubhaftigkeitsgutachten. Eine Aussage-gegen-Aussage-Konstellation löst für sich keine Pflicht zur Begutachtung aus. Das Gericht würdigt die Beweise nach § 261 StPO. Zeige konkrete Lücken oder Widersprüche auf und prüfe, ob besondere Fachkenntnisse benötigt werden.
 
 Der Skill richtet sich an Strafverteidigerinnen und Strafverteidiger und liefert die methodischen Werkzeuge, mit denen sich die Staatsanwaltsbehauptung "der Zeuge luegt" oder umgekehrt "der Zeuge sagt die Wahrheit" sachlich auf den fachlichen Pruefstand stellen lässt.
 
@@ -65,7 +65,7 @@ Im Schlussvortrag arbeiten Sie nicht mit Vorwuerfen ("die Zeugin luegt"), sonder
 ## Mustertexte
 
 **Hilfsbeweisantrag aussagepsychologisches Gutachten:**
-"Hilfsweise wird beantragt, ein aussagepsychologisches Sachverstaendigengutachten zur Frage der Erlebnisbasiertheit der Aussage der Zeugin [Name] vom [Datum] einzuholen. Begruendung: Die Verurteilung wuerde sich wesentlich auf die Aussage einer einzigen Zeugin stuetzen (Aussage-gegen-Aussage-Konstellation). Es bestehen konkrete Anhaltspunkte für suggestive Einfluesse (Mehrfachvernehmung am [Datum], therapeutische Bindung an Behandlerin [Name], Konflikt mit Mandant um [Sachverhalt]). Nach der staendigen Rechtsprechung des BGH (Urteil vom 30.07.1999, 1 StR 618/98, BGHSt 45, 164) ist in solchen Konstellationen die Hypothesen-gegen-Hypothesen-Methode mit besonderer Sorgfalt zur Anwendung zu bringen. Hierzu bedarf es sachverstaendiger Hilfe."
+"Hilfsweise wird beantragt, ein aussagepsychologisches Sachverstaendigengutachten zur Frage der Erlebnisbasiertheit der Aussage der Zeugin [Name] vom [Datum] einzuholen. Begruendung: Die Verurteilung wuerde sich wesentlich auf die Aussage einer einzigen Zeugin stuetzen (Aussage-gegen-Aussage-Konstellation). Es bestehen konkrete Anhaltspunkte für suggestive Einfluesse (Mehrfachvernehmung am [Datum], therapeutische Bindung an Behandlerin [Name], Konflikt mit Mandant um [Sachverhalt]). Eine sachverständige Untersuchung ist hier aus folgenden Gründen erforderlich, die über allgemeine richterliche Sachkunde hinausgehen [konkrete Besonderheiten]. Zur Gutachtenmethodik siehe BGH, Urteil vom 30.07.1999 – 1 StR 618/98, BGHSt 45, 164."
 
 **Mustersatz für Plaedoyer:**
 "Die Annahme, die Zeugin luege, ist methodisch unzulaessig, weil sie eine Beweisrichtung verkennt: Nach der Hypothesen-gegen-Hypothesen-Methode (BGH, 1 StR 618/98) ist nicht zu beweisen, dass die Zeugin luegt, sondern dass die Aussage ueberhaupt erlebnisbasiert ist. Bleiben alternative Hypothesen — Suggestion, Falscherinnerung, Motivation — methodisch offen, ist die Null-Hypothese nicht widerlegt, und der Angeklagte muss freigesprochen werden."

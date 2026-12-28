@@ -90,7 +90,7 @@ Im Plaedoyer arbeiten Sie strukturiert in zwei Schritten: erstens die StA-Argume
 
 ## Quellen Stand 06/2026
 
-- BGH, Urteil vom 30.07.1999, 1 StR 618/98, BGHSt 45, 164 (Hypothesen-gegen-Hypothesen-Methode, Null-Hypothese, methodische Pruefpflicht).
+- BGH, Urteil vom 30.07.1999 – 1 StR 618/98, BGHSt 45, 164. Aussagepsychologische Gutachten müssen die Entstehung der Aussage und alternative Erklärungen untersuchen. Realkennzeichen dürfen nicht schematisch angewandt werden.
 - BGH staendige Rechtsprechung zur Beweiswuerdigung in Aussage-gegen-Aussage-Konstellationen (Aktenzeichen mit aktueller BGH-Linie verifizieren).
 - Steller, M., Koehnken, G., CBCA und Realkennzeichen-Methodik (Lehrbuch-Bezug, generisch).
 - Volbert, R., zur Aussagepsychologie in Strafverfahren (Lehrbuch-Bezug, generisch).

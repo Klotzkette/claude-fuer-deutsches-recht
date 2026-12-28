@@ -195,7 +195,7 @@ Die Antragsbefugnis nach § 47 Abs. 2 VwGO ist beim VEP häufig erleichtert:
 ## Quellen (Stand 05/2026)
 
 - BauGB §§ 11, 12, 30
-- **BVerwG 18.09.2003, 4 CN 3.02** — VEP § 12 BauGB; Drei-Saeulen-Konstruktion (bverwg.de)
+- BVerwG, Urteil vom 18.09.2003 – 4 CN 3.02, Rn. 23–24. Das Vorhaben im Vorhaben- und Erschließungsplan hinreichend konkretisieren. Bei allgemein gefassten Festsetzungen zusätzlich den heutigen § 12 Abs. 3a BauGB prüfen.
 - **BVerwG 06.06.2019, 4 CN 7.18** — Anforderungen an Konkretisierung Vorhaben im VEP (bverwg.de)
 - Konkrete weitere Aktenzeichen vor Ausgabe per bverwg.de mit Datum verifizieren
 - Battis/Krautzberger/Löhr BauGB

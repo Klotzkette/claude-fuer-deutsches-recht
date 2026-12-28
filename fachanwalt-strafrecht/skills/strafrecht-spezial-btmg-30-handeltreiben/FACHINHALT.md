@@ -3,12 +3,12 @@ name: strafrecht-spezial-btmg-30-handeltreiben
 description: "Für Strafrecht Spezial Btmg 30 Handeltreiben: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt."
 ---
 
-# § 30 BtMG: bandenmäßiges, gewerbsmäßiges und mit Schusswaffe gefuehrtes Handeltreiben mit BtM
+# Bandenbegriff und Qualifikationen nach §§ 30 und 30a BtMG
 
 
 ## Arbeitsbereich
 
-**Betrug Stgb Btmg Grundtatbestand** ordnet den Fall über die tragenden Prüfungslinien: Betrug § 263 StGB Grundtatbestand, BtMG-Grundtatbestand § 29 Abs, BtMG-Qualifikation § 29a BtMG. Arbeite zuerst die tragende Rechtsfrage heraus; Nebenaspekte werden nur verarbeitet, soweit sie Frist, Zuständigkeit, Beweislast oder das konkrete Arbeitsprodukt tatsächlich beeinflussen.
+Prüfe für jede beschuldigte Person Tatzeit, Stoff, Handlung, Wirkstoffmenge und den konkreten Beitrag. Bei einer behaupteten Bande müssen die Beweise für die Abrede und für die einzelne Tat getrennt erkennbar sein.
 
 ## Arbeitsweg
 
@@ -18,86 +18,43 @@ description: "Für Strafrecht Spezial Btmg 30 Handeltreiben: ordnet Norm, Beweis
 - Zuständige Stelle bestimmen und Adressaten richtig wählen: Mandant, Gegner, zuständige Behörde oder Gericht, Sachverständige, ggf. EU-/internationale Stelle (siehe Skill-Detail).
 - Dokumente und Beweismittel sammeln und auf Lücken prüfen: Verwaltungsakte, Vertragsurkunden, Schriftsätze, Bescheide, Protokolle, Sachverständigengutachten und externe Beweismittel des Fachgebiets — fehlende Belege durch Akteneinsicht oder Rückfrage beim Mandanten beschaffen, Live-Check für tagesaktuelle Normänderungen und Verwaltungspraxis.
 
-**Fokus:** § 30 BtMG: bandenmäßiges, gewerbsmäßiges und mit Schusswaffe gefuehrtes Handeltreiben mit BtM. Verbrechen mit zwei Jahren Mindeststrafe. Abgrenzung zu § 30a BtMG. Prüfraster Bande, Waffenbegriff, minder schwerer Fall.
+## Qualifikationen zuordnen
 
-### § 30 BtMG: Qualifikationen Banden-, Gewerbs- und Waffenhandel
+Prüfe zuerst die Stoffeinordnung zur Tatzeit. Für Cannabis die Anwendbarkeit von KCanG oder MedCanG und bei Altfällen § 2 Abs. 3 StGB gesondert untersuchen.
 
-## Worum geht es
-
-§ 30 BtMG erfasst qualifizierte Begehungsformen des BtM-Handels:
-- Abs. 1 Nr. 1: gewerbsmäßiges Handeltreiben (jede auf Dauer gerichtete Gewinnerzielung)
-- Abs. 1 Nr. 2: Abgabe an Personen unter achtzehn Jahren
-- Abs. 1 Nr. 3: leichtfertige Verursachung des Todes durch BtM-Abgabe
-- Abs. 1 Nr. 4: BtM-Handel als Mitglied einer Bande
-- Abs. 2 Nr. 2: Mitfuehren einer Schusswaffe oder eines sonstigen Gegenstands zur Verletzung
-
-Strafrahmen § 30 Abs. 1: Freiheitsstrafe von zwei bis fuenfzehn Jahren (Verbrechen). Minder schwerer Fall § 30 Abs. 2: Freiheitsstrafe drei Monate bis fuenf Jahre.
-
-## Tatbestand und Stoffliche Erfassung
-
-**§ 30 Abs. 1 Nr. 4 — Banden-Handel:** Bande ist der Zusammenschluss von mindestens drei Personen mit dem Willen, kuenftig fortgesetzt mehrere selbständige Taten der im Gesetz genannten Art zu begehen (BGH GS, Beschluss vom 22.03.2001 — GSSt 1/00; BGH-Linie verifizieren).
-
-**§ 30 Abs. 1 Nr. 3 — Leichtfertige Todesverursachung:** Erfolgsqualifikation. Tod muss auf der konkreten Abgabe beruhen. Leichtfertigkeit setzt grobe Fahrlaessigkeit voraus.
-
-**§ 30 Abs. 2 — Schusswaffe:** Schusswaffenbegriff nach Waffengesetz; auch nicht funktionsfaehige Waffen, sofern objektiv geeignet, eine Schussabgabe vorzutaeuschen. "Sonstiger Gegenstand zur Verletzung": Messer, Schlagstock, etc.
-
-Stoffliche Erfassung wie § 29 BtMG; setzt nicht geringe Menge nicht voraus, jedoch in der Praxis fast immer.
-
-## Mengen und Schwellen
-
-§ 30 BtMG setzt keine bestimmte Wirkstoffmenge voraus. Anwendbar auch bei nicht geringer Menge.
-
-| Variante | Schwelle | Strafrahmen |
+| Vorschrift | Tatbestand | Was ist nachzuweisen? |
 |---|---|---|
-| § 30 Abs. 1 Nr. 1 Gewerbsmaessig | dauerhafte Gewinnerzielungsabsicht | 2 bis 15 Jahre |
-| § 30 Abs. 1 Nr. 2 Abgabe an Minderjaehrige | Opfer unter 18 | 2 bis 15 Jahre |
-| § 30 Abs. 1 Nr. 3 leichtfertige Todesfolge | objektiver Eintritt + Leichtfertigkeit | 2 bis 15 Jahre |
-| § 30 Abs. 1 Nr. 4 Bande | mindestens 3 Personen, Bandenabrede | 2 bis 15 Jahre |
-| § 30 Abs. 2 Schusswaffe | Schusswaffe oder gefaehrlicher Gegenstand | 2 bis 15 Jahre |
-| Minder schwerer Fall § 30 Abs. 2 Halbsatz 2 | abgemilderte Begleitumstaende | 3 Monate bis 5 Jahre |
+| § 30 Abs. 1 Nr. 1 BtMG | Unerlaubter Anbau, Herstellung oder Handel als Bandenmitglied | Abrede zur fortgesetzten Begehung solcher Taten und Zusammenhang mit der Einzeltat |
+| § 30 Abs. 1 Nr. 2 BtMG | Gewerbsmäßige Begehung einer Tat nach § 29a Abs. 1 Nr. 1 BtMG | Person über 21 Jahre, andere Person unter 18 Jahren, erfasste Abgabe, Verabreichung oder Überlassung zum unmittelbaren Verbrauch sowie Gewerbsmäßigkeit |
+| § 30 Abs. 1 Nr. 3 BtMG | Leichtfertig verursachter Tod | Abgabe, Verabreichung oder Überlassung zum unmittelbaren Verbrauch, Kausalität, Zurechnung und Leichtfertigkeit |
+| § 30 Abs. 1 Nr. 4 BtMG | Unerlaubte Einfuhr in nicht geringer Menge | Grenzübertritt, Wirkstoffmenge und fehlende Erlaubnis |
+| § 30 Abs. 1 Nr. 5 BtMG | Schwere Entwicklungsgefährdung eines Kindes oder Jugendlichen | Vorsätzliche Handlung nach § 29a Abs. 1 Nr. 1 und dadurch wenigstens leichtfertig verursachte schwere körperliche, geistige oder sittliche Entwicklungsgefährdung |
 
-## Praktikertipps der Verteidigung
+**Bande nach § 30 Abs. 1 Nr. 1 BtMG**
 
-- **Bandenbegriff angreifen:** Sind tatsaechlich drei Personen Mitglieder? Liegt eine Bandenabrede über kuenftige selbständige Taten vor — oder nur eine punktuelle Tatgemeinschaft? Mitverteidigung prüfen; Interessenkonflikt nach § 146 StPO.
-- **Gewerbsmaessigkeit angreifen:** Einmalige oder gelegentliche Geschäfte begruenden noch keine Gewerbsmaessigkeit. Massgeblich ist die Absicht dauerhafter Einnahmequelle.
-- **Schusswaffe — Mitfuehren:** Bewusstes Bei-sich-Tragen erforderlich; die blosse Verfuegbarkeit im Auto reicht nicht ohne weiteres. Prüfen, ob die Waffe griffbereit war und ob Vorsatz hinsichtlich des Mitfuehrens vorlag.
-- **Leichtfertige Todesfolge:** Kausalitaet zwischen Abgabe und Tod muss feststehen. Mischkonsum oder Drittstoffe können Kausalkette unterbrechen.
-- **§ 31 BtMG Aufklaerungshilfe:** bei § 30 BtMG besonders wertvoll, da Strafrahmen sehr hoch.
+[BGH, Großer Senat für Strafsachen, Beschluss vom 22.03.2001 – GSSt 1/00, BGHSt 46, 321](https://www.servat.unibe.ch/dfr/bs046321.html) bestimmt den Bandenbegriff beim Diebstahl. Mindestens drei Personen müssen sich zur Begehung mehrerer selbständiger, im Einzelnen noch ungewisser Taten der jeweiligen Art für eine gewisse Dauer verbunden haben. Beim BtMG die auf fortgesetzten unerlaubten Anbau, Herstellung oder Handel gerichtete Abrede und das Handeln als Mitglied konkret belegen.
 
-## Trade-off-Matrix
+## Gegenproben und Belege
 
-| Strategie | Vorteil | Nachteil |
-|---|---|---|
-| Bandenbegriff entkraeften | Verschiebung auf § 29a BtMG | Erfordert Detailrekonstruktion der Beziehungen |
-| Aufklaerungshilfe § 31 BtMG | Strafrahmenverschiebung nach § 49 StGB | Belastung Mitbeschuldigter, Zeugenschutz noetig |
-| Minder schwerer Fall § 30 Abs. 2 HS 2 | Bewaehrung wieder möglich | Setzt erhebliche Strafmilderungsgruende voraus |
-| Schweigen | Keine Selbstbelastung | Bei klarer Beweislage kein Aufklaerungshilfe-Bonus |
+- Stelle für jedes mutmaßliche Mitglied fest, wann es sich mit wem über welche künftigen Taten verständigt haben soll. Prüfe, ob die Belege auch eine Zusammenarbeit nur bei der konkreten Tat erklären.
+- Untersuche bei gewerbsmäßigem Handeln die Absicht, durch wiederholte Taten eine Einnahmequelle von gewisser Dauer und einigem Umfang zu schaffen. Auch eine erste Tat kann dafür Anhaltspunkte liefern.
+- Bei einer Todesfolge medizinische Befunde, Mischkonsum, Dosis und alternative Ursachen auswerten. Den subjektiven Vorwurf der Leichtfertigkeit eigenständig begründen.
+- Bei der Einfuhr den stoffbezogenen Grenzwert und die berechnete Wirkstoffmenge mit dem Gutachten abgleichen.
 
-## Konkurrenzen
+## Abgrenzung zu § 30a BtMG
 
-- § 29 / § 29a BtMG zu § 30 BtMG: Spezialitaet, § 30 verdraengt.
-- § 30 BtMG zu § 30a BtMG: § 30a (Verbrechen mit fuenf Jahren Mindeststrafe) als hoechste Qualifikation geht vor.
-- Mit § 52 StGB tateinheitlich möglich: Verstoss gegen Waffengesetz (§ 52 WaffG), § 21 StVG (Fahren ohne Fahrerlaubnis bei Drogentransport), § 53 StGB Realkonkurrenz bei mehreren Tateinheiten.
+Bei nicht geringer Menge erfasst § 30a Abs. 1 auch bandenmäßige Ein- und Ausfuhr. Für bewaffneten Handel gilt § 30a Abs. 2 Nr. 2. Die Vorschrift erfasst außerdem Einfuhr, Ausfuhr oder Sichverschaffen in nicht geringer Menge ohne Handeltreiben. Dokumentiere für jede Person die bewusste Zugriffsmöglichkeit während der Tat. Prüfe bei anderen Gegenständen neben der objektiven Verletzungseignung auch die Bestimmung zur Verletzung. Bloßer Anschein einer Schusswaffe genügt für die Einordnung als Schusswaffe nicht.
 
-## Strafzumessung und Therapie statt Strafe
+§ 30a Abs. 2 Nr. 1 gesondert prüfen, wenn eine Person über 21 Jahren eine Person unter 18 Jahren zu einer der dort bezeichneten Handlungen oder deren Förderung bestimmt.
 
-- Strafrahmen: zwei bis fuenfzehn Jahre (Verbrechen). Bewaehrung (§ 56 StGB) nur bei Strafhoehe bis zwei Jahre — bei § 30 BtMG also nur in minder schweren Faellen erreichbar.
-- Strafmildernd: Erstaeter, gestaendige Einlassung, geringe organisatorische Rolle, geringer Tatbeitrag, eigene Sucht, Aufklaerungshilfe § 31 BtMG.
-- Strafschaerfend: zentrale Rolle in Bande, internationaler Bezug, Geldwaeschebezug, Gewinnumfang.
-- § 35 BtMG denkbar nur bei minder schwerem Fall mit Reststrafe bis zwei Jahre.
+## Strafrahmen und Antrag
 
-## Mustertexte
+§ 30 Abs. 1 sieht mindestens zwei Jahre Freiheitsstrafe vor, Absatz 2 bei minder schweren Fällen drei Monate bis fünf Jahre. Bei § 30a beträgt die Mindeststrafe fünf Jahre, bei minder schweren Fällen nach Absatz 3 sechs Monate bis zehn Jahre. Konkurrenzen und eine mögliche Sperrwirkung anderer Strafrahmen gesondert darlegen.
 
-**Antrag minder schwerer Fall § 30 Abs. 2 Halbsatz 2 BtMG:**
-"Es ist ein minder schwerer Fall des § 30 BtMG anzunehmen. Mein Mandant war nicht zentrale Figur der Bande, sondern fungierte als Kurier. Er hat ein umfassendes Gestaendnis abgelegt und Aufklaerungshilfe im Sinne des § 31 BtMG geleistet. Eigene Suchtkrankheit ist durch Attest belegt. Die Strafe ist dem § 30 Abs. 2 Halbsatz 2 BtMG zu entnehmen."
+Für einen Antrag auf Annahme eines minder schweren Falls alle belastenden und entlastenden Umstände abwägen. Ordne Tatbeitrag, Dauer der Beteiligung, Eigeninteresse und gegebenenfalls Aufklärungshilfe nach § 31 BtMG konkreten Aktenstellen zu. Vermeide Doppelverwertung. Für die Strafaussetzung nach § 56 StGB kommt es auf die verhängte Strafe und die weiteren gesetzlichen Voraussetzungen an. Eine Zurückstellung nach § 35 BtMG ist gesondert zu prüfen.
 
-## Quellen Stand 06/2026
+## Quellen
 
-- § 30 BtMG in der geltenden Fassung.
-- BGH GS Beschluss zur Bandendefinition (mindestens drei Personen, Bandenabrede); Aktenzeichen mit aktueller BGH-Linie verifizieren.
-- BGH staendige Rspr. zur Gewerbsmaessigkeit (dauerhafte Einnahmequelle nicht nur unerhebliche Dauer).
-- BGH zur Auslegung "Mitfuehren" einer Schusswaffe (BGH-Linie verifizieren).
-- BGH zur Kausalitaet bei leichtfertiger Todesfolge.
-- Waffengesetz für den Begriff "Schusswaffe".
-- Methodik siehe `references/methodik-buergerliches-recht.md`.
-- Zitierregeln siehe `references/zitierweise.md`.
+- [§ 29a BtMG](https://www.gesetze-im-internet.de/btmg_1981/__29a.html)
+- [§ 30 BtMG](https://www.gesetze-im-internet.de/btmg_1981/__30.html)
+- [§ 30a BtMG](https://www.gesetze-im-internet.de/btmg_1981/__30a.html)

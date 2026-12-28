@@ -80,11 +80,11 @@ Nutze nur den zur konkreten Streitfrage passenden Anker. Übernimm Rechtssatz, t
 
 3. [BSG, Urteil vom 01.10.2026, B 3 P 2/25 R](https://www.bsg.bund.de/SharedDocs/Verhandlungen/DE/2026/2026_10_01_B_03_P_02_25_R.html). **Anwendung:** Die Wahl einer Bezugspflegekraft erlaubt keine Pflegevergütung oberhalb der vereinbarten Preise nach Paragraf 89 SGB XI. Investitionskosten können dem Entlastungsbetrag zugeordnet werden, wenn sie unmittelbar mit der Leistung verbunden, wirksam vereinbart und nach Paragraf 82 Absatz 3 oder 4 gesondert berechnet sind. Im Fall fehlte der Nachweis gesonderter Berechnung; die Revision blieb erfolglos. **Grenze:** Nur amtlicher Entscheidungsbericht vollständig gelesen, keine erfundenen Randnummern. Die Jahresübersicht verlinkte noch keine Urteilsgründe zu diesem Verfahren; daraus wird keine weltweite Nichtverfügbarkeit abgeleitet. Vor tragender Schriftsatzverwendung Gründe nachrecherchieren. Streitzeitraum 2017 mit 125 Euro nicht auf aktuellen Entlastungsbetrag von 131 Euro übertragen.
 
-   **Quellenstatus:** Übernommener dokumentierter Nachweis; am 18.11.2026 keine erneute Volltextprüfung. Übernommener Prüf-/Aktenstand: 2026-10-16.
+   **Quellenstatus.** Am 28.12.2026 mit dem Abschnitt „Terminbericht“ des BSG zum jeweiligen Verfahren abgeglichen (Terminbericht 30/26). Die schriftlichen Urteilsgründe lagen für diese Prüfung nicht vor.
 
 4. [BSG, Urteil vom 01.10.2026, B 3 P 3/25 R](https://www.bsg.bund.de/SharedDocs/Verhandlungen/DE/2026/2026_10_01_B_03_P_03_25_R.html). **Anwendung:** Bei aktueller Kostenerstattung nach Paragraf 91 Absatz 2 SGB XI ohne Pflegesatzvereinbarung kein Zuschlag nach Paragraf 43c. Nach Wechsel in das Pflegesatzregime zählen jedoch auch frühere Bezugsmonate vollstationärer Pflege nach Paragraf 91 Absatz 2 für die Zuschlagsstufe; ebenso beim Vertragswechsel desselben Heims. Revision überwiegend erfolgreich. **Grenze:** Nur amtlicher Terminbericht vollständig gelesen. Keine Zuschlagszusage für die Zeit ohne Pflegesatzvereinbarung, keine Zuschüsse auf sämtliche Heimkosten, keine Übernahme historischer Prozentsätze. Bericht vor Verwendung als solchen benennen und nach Urteilsgründen suchen.
 
-   **Quellenstatus:** Übernommener dokumentierter Nachweis; am 18.11.2026 keine erneute Volltextprüfung. Übernommener Prüf-/Aktenstand: 2026-10-16.
+   **Quellenstatus.** Am 28.12.2026 mit dem Abschnitt „Terminbericht“ des BSG zum jeweiligen Verfahren abgeglichen (Terminbericht 30/26). Die schriftlichen Urteilsgründe lagen für diese Prüfung nicht vor.
 
 #### 6.1.1. Beweis und Abschluss
 

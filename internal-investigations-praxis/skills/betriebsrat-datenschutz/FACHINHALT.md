@@ -15,7 +15,7 @@ description: "Für Betriebsrat und Mitbestimmung in Internal Investigations: ord
 
 ## Rechtlicher Rahmen
 
-Der Betriebsrat ist in Internal Investigations ein zentraler Akteur, dessen Rechte zwingend zu beachten sind. Missachtung von Mitbestimmungsrechten führt zur Unverwertbarkeit von Beweismitteln in Arbeitsgerichtsverfahren und kann das gesamte Untersuchungsergebnis delegitimieren. Die einschlägigen Normen sind §§ 80, 87, 99, 102 BetrVG ([gesetze-im-internet.de](https://www.gesetze-im-internet.de/betrvg/)). Gleichzeitig hat der Betriebsrat eine Verschwiegenheitspflicht nach § 79 BetrVG, die in Untersuchungen relevant ist, wenn er sensible Informationen über Betroffene erhält.
+Der Betriebsrat ist in Internal Investigations ein zentraler Akteur, dessen Rechte zwingend zu beachten sind. Die betriebsverfassungsrechtlichen Folgen eines Verstoßes und die prozessuale Verwertbarkeit der Beweismittel sind eigenständig zu prüfen. Die einschlägigen Normen sind §§ 80, 87, 99, 102 BetrVG ([gesetze-im-internet.de](https://www.gesetze-im-internet.de/betrvg/)). Gleichzeitig hat der Betriebsrat eine Verschwiegenheitspflicht nach § 79 BetrVG, die in Untersuchungen relevant ist, wenn er sensible Informationen über Betroffene erhält.
 
 ## Ziel dieses Skills
 
@@ -31,13 +31,13 @@ Dieser Skill stellt sicher, dass der Betriebsrat rechtzeitig, vollständig und i
 ### 2. Mitbestimmung bei technischer Überwachung (§ 87 Abs. 1 Nr. 6 BetrVG)
 - Technische Einrichtungen, die das Verhalten oder die Leistung von Arbeitnehmern überwachen, bedürfen der Zustimmung des Betriebsrats ([gesetze-im-internet.de](https://www.gesetze-im-internet.de/betrvg/__87.html)).
 - Anwendungsfälle: E-Mail-Auswertung, Keylogger, GPS-Tracking, Videoüberwachung, Chat-Monitoring.
-- Keine Mitbestimmung bei anlassbezogener forensischer Auswertung bereits existierender Daten, wenn kein fortlaufendes Überwachungssystem eingerichtet wird (BAG, Beschl. v. 26.8.2008 – 1 ABR 16/07).
-- Betriebsvereinbarung als Erlaubnisgrundlage und Schranke (§ 26 Abs. 1 S. 2 BDSG, [gesetze-im-internet.de](https://www.gesetze-im-internet.de/bdsg_2018/__26.html)).
+- Auch bei einmaliger forensischer Auswertung von Bestandsdaten die technische Funktion, den Personenbezug, die Überwachungseignung und die Reichweite bestehender Vereinbarungen prüfen. BAG, Beschluss vom 26.08.2008 – 1 ABR 16/07, Rn. 10, 22 und 36, betrifft Grenzen der Videoüberwachung durch Einigungsstellenspruch. Daraus folgt keine pauschale Ausnahme für anlassbezogene Analysen.
+- Betriebsvereinbarung als Erlaubnisgrundlage und Schranke (§ 26 Abs. 4 BDSG und Art. 88 Abs. 2 DSGVO, [gesetze-im-internet.de](https://www.gesetze-im-internet.de/bdsg_2018/__26.html)).
 
 ### 3. Mitbestimmung bei Ordnungsmaßnahmen (§ 87 Abs. 1 Nr. 1 BetrVG)
 - Verhaltensregeln, die Ordnung oder Verhalten im Betrieb betreffen, unterliegen der Mitbestimmung.
 - Interviewobliegenheiten (z. B. Pflicht zur Teilnahme an Befragungen) können als Ordnungsmaßnahme qualifizieren.
-- Mitbestimmungspflicht gilt nicht für Maßnahmen des konkreten Einzelfalls bei konkretem Verdacht.
+- Auch beim konkreten Verdacht prüfen, ob eine kollektive Regelung zum Ordnungsverhalten getroffen wird.
 
 ### 4. Anhörung vor Kündigung (§ 102 BetrVG)
 - Jede ordentliche und außerordentliche Kündigung ist vorher dem Betriebsrat mitzuteilen ([gesetze-im-internet.de](https://www.gesetze-im-internet.de/betrvg/__102.html)).

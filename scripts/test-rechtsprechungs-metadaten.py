@@ -4,13 +4,14 @@
 import csv
 import json
 from collections import Counter
+from difflib import SequenceMatcher
 from pathlib import Path
 import runpy
 import tempfile
 import unittest
 
 from insolvenzpraxis_paket import PLUGIN, SCHEME_TAG
-from werkstatt_edition import CASELAW_PIN, preserved_in_release, proof, restore_reviewed
+from werkstatt_edition import CASELAW_PIN, URTEILE_PIN, preserved_in_release, proof, restore_reviewed
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -64,6 +65,77 @@ class Fundstellen(unittest.TestCase):
             restore_reviewed(name, source.read_bytes() + b'X', row, PLUGIN)
         with self.assertRaises(ValueError):
             restore_reviewed(name, source.read_bytes(), row, 'fremdes-plugin')
+
+    def test_einzelbefunde_und_verwendungen(self):
+        def read(path):
+            with path.open(encoding='utf-8', newline='') as stream:
+                return list(csv.DictReader(stream, delimiter='\t'))
+
+        review = AUDIT.with_name('2026-12-28')
+        original = read(AUDIT / 'nachpruefen.tsv')
+        decisions = read(review / 'entscheidungen.tsv')
+        uses = read(review / 'verwendungen.tsv')
+        self.assertEqual(len(original), 86)
+        self.assertEqual(len(decisions), len(original))
+        self.assertEqual(len(uses), 316)
+        self.assertEqual(len({r['Datei'] for r in uses}), 213)
+        self.assertEqual(Counter(r['Belegart'] for r in decisions), {
+            'Gerichtsvolltext': 12, 'Volltextkopie': 57, 'Pressemitteilung': 4,
+            'Terminbericht': 4, 'Kurzdokument': 1, 'Folgezitat': 1,
+            'Abweichender Beschluss': 1, 'Fundstelle unbestätigt': 6,
+        })
+        evidence = proof(ROOT, URTEILE_PIN)
+        self.assertEqual(evidence['base'], '427f0740fb4a64ccff3cf42df5d0ed4a56e9e2ca')
+        self.assertEqual(len(evidence['files']), 104)
+        changed = set()
+        for name, row in evidence['files'].items():
+            data = (ROOT / name).read_bytes()
+            previous = restore_reviewed(name, data, row, row['plugin'])
+            self.assertNotEqual(data, previous)
+            old, new = previous.splitlines(), data.splitlines()
+            for tag, start, end, _, _ in SequenceMatcher(None, old, new, autojunk=False).get_opcodes():
+                if tag != 'equal':
+                    changed.update((name, line) for line in range(start + 1, end + 1))
+
+        expected = []
+        for number, (before, after) in enumerate(zip(original, decisions), 1):
+            self.assertEqual(int(after['Nr.']), number)
+            self.assertEqual(int(after['Ausgangszeile']), number + 1)
+            self.assertEqual(after['Gericht'], before['Gericht'])
+            self.assertEqual(after['Datum der Liste'], before['Datum'])
+            self.assertEqual(MODULE['docket_key'](after['Aktenzeichen']), before['Suchschlüssel'])
+            self.assertEqual(after['Stellen'], before['Anzahl'])
+            self.assertTrue(after['Befund und Reichweite'] and after['Fundstelle im Text'])
+            if after['Belegart'] == 'Fundstelle unbestätigt':
+                self.assertEqual(after['Beleg zur Ausgangsangabe'], '–')
+                self.assertEqual(after['Ergebnis'], 'Beleg ersetzt')
+            else:
+                self.assertTrue(after['Beleg zur Ausgangsangabe'].startswith('https://'))
+            if after['Ergebnis'] == 'Beleg ersetzt':
+                self.assertTrue(after['Zusatz- oder Ersatzbelege'].startswith('https://'))
+            locations = []
+            for item in before['Datei und Zeilen'].split(' | '):
+                filename, numbers = item.rsplit(':', 1)
+                locations.extend((filename, int(n)) for n in numbers.split(','))
+            self.assertEqual(len(locations), int(before['Anzahl']))
+            self.assertEqual(sum(pair in changed for pair in locations), int(after['Davon geändert']))
+            for name, line in locations:
+                expected.append((number, name, line, 'ja' if (name, line) in changed else 'nein'))
+        self.assertEqual(expected, [(int(r['Nr.']), r['Datei'], int(r['Zeile am 26.12.']),
+                                     r['Änderung der Zitatzeile']) for r in uses])
+        self.assertEqual(sum(r['Änderung der Zitatzeile'] == 'ja' for r in uses), 99)
+
+    def test_korrigierte_belege(self):
+        for name in proof(ROOT, URTEILE_PIN)['files']:
+            text = (ROOT / name).read_text(encoding='utf-8')
+            for citation in ('II R 19/01', 'II ZR 168/79', 'XII ZR 250/03', 'I ZR 4/01',
+                             'I ZR 52/95', 'I ZR 322/91', '7 C 36.04', '4 C 16.88', '4 C 30.72'):
+                self.assertNotIn(citation, text, name)
+        btmg = ROOT / 'fachanwalt-strafrecht/skills/strafrecht-spezial-btmg-30-handeltreiben/FACHINHALT.md'
+        text = btmg.read_text(encoding='utf-8')
+        self.assertIn('Bande nach § 30 Abs. 1 Nr. 1 BtMG', text)
+        self.assertIn('§ 30 Abs. 1 Nr. 4 BtMG | Unerlaubte Einfuhr', text)
+        self.assertIn('§ 30a Abs. 2 Nr. 2', text)
 
     def test_register(self):
         def read(name):

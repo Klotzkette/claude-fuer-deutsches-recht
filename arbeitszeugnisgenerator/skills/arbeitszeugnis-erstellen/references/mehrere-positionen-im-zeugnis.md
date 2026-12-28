@@ -80,7 +80,7 @@ Die Schlussformel bezieht sich auf das Gesamtverhältnis, nicht auf die letzte P
 ## 10. Rechtsprechungsanker und Output
 
 - BAG, Urteil vom 27.04.2021 - Az. 9 AZR 262/20, Rn. 17 bis 20: Prägende Tätigkeiten und Eigenschaften sind individuell zu gewichten; eine bloße Tabelle oder schematische Kriterienfolge genügt nicht.
-- BAG, Urteil vom 21.06.2005 - Az. 9 AZR 352/04, bestätigt in BAG, Versäumnisurteil vom 06.06.2023 - Az. 9 AZR 272/22, Rn. 35: Frühere Beurteilungen können eine tatsächliche Selbstbindung begründen. Abweichungen bei späteren Rollen brauchen nachvollziehbare neue Umstände.
+- BAG, Urteil vom 21.06.2005 – 9 AZR 352/04, Rn. 14–16. Bei einer Berichtigung bleiben unbeanstandete Teile grundsätzlich bindend. Für spätere Aufgaben und Zeiträume die jeweilige Leistung gesondert belegen. Zur Abgrenzung von der Maßregelung siehe BAG, Versäumnisurteil vom 06.06.2023 – 9 AZR 272/22, Rn. 35.
 
 Liefere eine Rollenchronologie mit Beginn, Ende, Funktion, prägender Verantwortung, Führungsspanne und Beleg. Danach folgen ein verdichteter Tätigkeitsblock und eine Gesamtbewertung; positionsbezogene Unterschiede werden nur mit dokumentierter Tatsachengrundlage ausgewiesen.
 

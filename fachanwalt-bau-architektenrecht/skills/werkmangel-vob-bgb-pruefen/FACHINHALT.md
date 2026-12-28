@@ -56,7 +56,7 @@ description: "Für Werkmangel VOB BGB Prüfen: ordnet Norm, Beweislast und Gegen
 |---------|-------------|-------|-------------|--------|
 | BGH | VII ZR 46/17 | 22.02.2018 | Aufgabe der fiktiven Mangelbeseitigungskosten als Schadensberechnung im Werkvertragsrecht; Mangelschaden nach Minderung oder tatsaechlichem Aufwand; BGHZ 218,1 | dejure.org/2018,2890 |
 | BGH | VII ZR 174/19 | 02.06.2022 | HOAI-Mindestsaetze in Altvertraegen weiter anwendbar trotz EuGH C-377/17; Folgeentscheidung Thelen | bundesgerichtshof.de PM 86/2022 |
-| BGH | VII ZR 181/00 | 09.01.2003 | Selbstvornahme und Aufwendungsersatz; NJW 2003, 1188 | dejure.org |
+| BGH | VII ZR 181/00 | 09.01.2003 | Minderung wegen mangelnder Funktionstauglichkeit bei abweichender Betongüte nach VOB/B. Den Anspruch auf Selbstvornahme im BGB-Vertrag gesondert nach § 637 BGB prüfen. | [Urteil, Rn. 14–16](https://www.anwalt24.de/urteile/bgh/2003-01-09/vii-zr-181_00) |
 | EuGH | C-377/17 | 04.07.2019 | HOAI-Mindestsaetze unionsrechtswidrig (Dienstleistungs-RL) | curia.europa.eu/juris/document/document.jsf?docid=215724 |
 | EuGH | C-261/20 | 18.01.2022 | Thelen Technopark — keine unmittelbare horizontale Wirkung der RL gegenueber Privaten | curia.europa.eu/juris/document/document.jsf?docid=252035 |
 

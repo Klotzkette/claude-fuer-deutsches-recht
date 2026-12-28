@@ -12,7 +12,7 @@ Nutze diesen Skill, wenn ein öffentlich-rechtliches Verfahren entscheidungsreif
 - Artikel 103 Absatz 1 GG: entscheidungserheblicher Vortrag muss zur Kenntnis genommen und erwogen werden.
 - Paragraf 75 SGG: notwendige Beiladung als frühes Stoppschild prüfen.
 - Paragraf 106 SGG: richterliche Aufklärung, Hinweise und Beweisanordnung früh steuern.
-- BVerfG, 19.05.1992 - 1 BvR 986/91: keine unerwartete Entscheidungswendung ohne Gehör.
+- BVerfG, Beschluss vom 19.05.1992 – 1 BvR 986/91, BVerfGE 86, 133 (144 f.). Maßgeblich ist, ob ein gewissenhafter und kundiger Beteiligter mit der entscheidenden Wendung auch bei Berücksichtigung vertretbarer Rechtsauffassungen rechnen musste. Ein allgemeiner Anspruch auf ein Rechtsgespräch besteht nicht.
 
 ## Verfahrenskniffe
 

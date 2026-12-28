@@ -60,7 +60,7 @@ Nicht dieser Skill ist primär, wenn die Verwaltungsauffassung bereits in einer 
 
 **Phase 5 – Klärung problematischer Sonderfragen:**
 
-13. **Liquidation und konkludenter Verzicht:** Nach Verlautbarung der OFD Frankfurt a. M. ist ein Liquidationsbeschluss kein konkludenter Forderungsverzicht; Verbindlichkeiten bleiben zivilrechtlich auch nach Vermögenslosigkeit erhalten. Diese Auffassung wird in BFH, Urteil vom 26.02.2003 – II R 19/01 bestätigt.
+13. Ein Liquidationsbeschluss allein belegt keinen Erlassvertrag nach § 397 BGB. Gläubigererklärung, wirtschaftliche Belastung am Stichtag und Voraussetzungen des § 3a EStG getrennt prüfen.
 14. **Mindestbesteuerung Paragraf 10d EStG und Paragraf 3a EStG:** Verwaltungsauffassung Stand 06/2026 prüfen.
 15. **Sanierungsabsicht naher Gläubiger:** strenge Linie der Verwaltung; eigene Dokumentationspflicht.
 
@@ -100,7 +100,7 @@ Drei Beobachtungen zur strategischen BMF-Ankoppelung:
 - BMF-Schreiben ohne Aktualitätscheck verwendet; neuere Verlautbarungen übersehen.
 - OFD-Verlautbarungen nicht berücksichtigt; Sachbearbeiter im Finanzamt wendet eigene Linie an.
 - Wachstumschancengesetz oder Folgegesetz übersehen; Übergangsregelung nicht beachtet.
-- Liquidation als konkludenter Forderungsverzicht behauptet; OFD Frankfurt a. M. widerspricht; BFH II R 19/01 widerspricht.
+- Ein Liquidationsbeschluss allein belegt keinen Erlassvertrag nach § 397 BGB. Gläubigererklärung, wirtschaftliche Belastung am Stichtag und Voraussetzungen des § 3a EStG getrennt prüfen.
 - Mindestbesteuerung-Frage einseitig im Sinne der aggressiven Auffassung behandelt; Restrisiko nicht aufgezeigt.
 - Gegenkurs-Strategie ohne Steuerteam-Rückendeckung gewählt.
 
@@ -118,7 +118,7 @@ Drei Beobachtungen zur strategischen BMF-Ankoppelung:
 - Paragraf 3a EStG; Paragraf 3a Abs. 3 EStG; Paragraf 7b GewStG; Paragraf 8c KStG; Paragraf 8d KStG; Paragraf 42 AO; Paragraf 89 AO; Paragraf 10d EStG – gesetze-im-internet.de.
 - BMF-Schreiben vom 27.04.2017 – Bundessteuerblatt Stand 06/2026; nachfolgende Verlautbarungen in der Aktualfassung prüfen.
 - OFD Frankfurt a. M., Verlautbarung zur Behandlung von Liquidation und Verzicht – Verlautbarung mit konkretem Datum und Aktenzeichen vom Anwender zu zitieren.
-- BFH, Urteil vom 26.02.2003 – II R 19/01 – prüfbar über bundesfinanzhof.de.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - FG Köln, Urteil vom 04.11.2025 - 12 K 1413/25: Eine Steuerbefreiung nach Paragraf 3a EStG setzt den Nachweis von Sanierungsbedürftigkeit, Sanierungsfähigkeit, Sanierungseignung, Sanierungsabsicht und betrieblicher Veranlassung des Schuldenerlasses voraus; die Eignung ist aus Sicht des Erlasszeitpunkts zu beurteilen.
 - Wachstumschancengesetz und Folgegesetze – Bundesgesetzblatt, Stand 06/2026 prüfen.
 - BFH (Großer Senat), Beschluss vom 28.11.2016 – GrS 1/15 – bundesfinanzhof.de.

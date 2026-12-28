@@ -43,7 +43,7 @@ Kläre, welche Untersuchungsergebnisse als Geschäftsgeheimnisse zu qualifiziere
 - § 5 Nr. 2 GeschGehG: Kein Geheimnisschutz, wenn Offenbarung zur Aufdeckung rechtswidrigen Verhaltens dient (Whistleblower-Ausnahme).
 - HinSchG 2023 ([gesetze-im-internet.de](https://www.gesetze-im-internet.de/hinschg/)): Hinweisgeber sind vor Repressalien geschützt, wenn sie in gutem Glauben berichten.
 - EU-Richtlinie 2019/1937 ([eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32019L1937)): Schutz auch bei Weitergabe von Geschäftsgeheimnissen, wenn Whistleblower zur Aufdeckung eines Verstoßes handelt.
-- BGH-Rechtsprechung zum Whistleblower-Schutz: BGH, Urt. v. 3.7.2003 – I ZR 4/01 (zu § 17 UWG a. F.): Arbeitnehmer, der Straftaten anzeigt, handelt nicht pflichtwidrig.
+- Bei Strafanzeigen zwischen staatsbürgerlichen Rechten, wissentlich unwahren oder leichtfertig falschen Angaben und der Weitergabe geschützter Informationen unterscheiden. [BVerfG, Beschluss vom 02.07.2001 – 1 BvR 2049/00, Rn. 20](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2001/07/rk20010702_1bvr204900.html). Für Meldungen und Offenlegungen den Anwendungsbereich und die Voraussetzungen der §§ 32, 33, 35 und 36 HinSchG sowie § 5 GeschGehG gesondert prüfen.
 
 ### 5. Kriminelle Nutzung von Untersuchungsergebnissen
 - Konkurrent, der durch Social Engineering oder Datenleck an Untersuchungsbericht gelangt: § 23 GeschGehG (strafrechtlicher Schutz).

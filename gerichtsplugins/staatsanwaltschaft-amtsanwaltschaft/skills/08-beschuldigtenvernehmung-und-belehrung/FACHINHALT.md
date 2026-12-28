@@ -34,7 +34,7 @@ Strukturierter Arbeitsstand: Pruefungspunkte, Zitate, offene Fragen, Vorschlag z
 ## Normen & Rechtsprechung
 
 - StPO Paragraf 136, Paragraf 163a und Paragraf 136a: Belehrung, Verteidigerkonsultation und verbotene Vernehmungsmethoden.
-- BGH, Beschluss vom 27.02.1992 - 5 StR 190/91: Bei einer gezielten Befragung eines Beschuldigten ist die Beschuldigtenstellung materiell und nicht nur nach der Bezeichnung durch die Ermittler zu bestimmen.
+- BGH, Beschluss vom 27.02.1992 – 5 StR 190/91, Leitsätze 1 und 2. Bei polizeilicher Beschuldigtenvernehmung ohne Hinweis auf das Schweigerecht grundsätzlich Verwertungsverbot prüfen. Kenntnis des Schweigerechts, Zustimmung und rechtzeitigen Widerspruch des verteidigten Angeklagten berücksichtigen. Den Beginn der Beschuldigtenstellung anhand der Ermittlungssituation gesondert bestimmen.
 - Belehrungszeitpunkt, Wortlaut, Verständlichkeit, Dolmetscher, Verzicht und spontane Äußerung getrennt dokumentieren.
 
 ## Prüf- und Arbeitslogik

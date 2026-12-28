@@ -48,7 +48,7 @@ Kaltstart-Fragen:
 - Paragraph 75 AO — Uebernehmerhaftung Steuern.
 - Paragraph 3a EStG — Sanierungsertrag; **nicht** typischerweise auf Asset Deal anwendbar.
 - Paragraph 16 EStG / Paragraph 8b KStG — Veraeusserungsgewinn.
-- BFH, Urteil vom 26.02.2003 — II R 19/01.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 
 ## / Schritt für Schritt
 
@@ -67,7 +67,7 @@ Kaltstart-Fragen:
 | Asset Deal im Plan + Forderungsverzicht | Veraeusserungsgewinn + Sanierungsertrag (auf Restmasse-Verzichte) | Anschaffungskosten + Step-up | Sanierungsertrag für Forderungsverzichte; Paragraph 3a EStG-Prüfung |
 | Asset Deal an Schuldner-GF (besonders Interessierte) | besondere Zustimmungserfordernisse Paragraph 162 InsO | Anschaffungskosten | dito |
 | Asset Deal mit Schuldueberlassung | i.d.R. Sanierungsertrag bei der Schuldnerin, weil Erwerber Verbindlichkeiten uebernimmt | siehe Konstellation | je nach Klausel |
-| Liquidation der Schuldnerin nach Asset Deal | spaetere Loeschung, Verbindlichkeiten bleiben (BFH II R 19/01) | abgewickelt | kein Sanierungsertrag, weil kein Verzicht |
+| Liquidation der Schuldnerin nach Asset Deal | Erlassvertrag nach § 397 BGB gesondert feststellen | Abwicklung prüfen | Liquidationsbeschluss allein belegt keinen Sanierungsertrag |
 
 ## Praxistipps der alten Hasen
 
@@ -139,5 +139,5 @@ erlauben.
 - Paragraph 8c KStG, `gesetze-im-internet.de/kstg_1977/__8c.html`.
 - Paragraph 16 EStG.
 - Paragraph 3a EStG.
-- BFH, Urteil vom 26.02.2003 — II R 19/01.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - Zitierweise und Quellenpruefung siehe `references/zitierweise.md`.

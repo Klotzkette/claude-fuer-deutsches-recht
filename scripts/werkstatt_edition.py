@@ -13,6 +13,7 @@ PROOF_SHA256 = PIN["sha256"]
 FAMILY_PIN = json.loads((Path(__file__).parent / "data/familienrecht-kurs-vorfassungen.json").read_bytes())
 KOSTENHILFE_PIN = json.loads((Path(__file__).parent / "data/kostenhilfe-20261225.json").read_bytes())
 CASELAW_PIN = json.loads((Path(__file__).parent / "data/rechtsprechung-20261226.json").read_bytes())
+URTEILE_PIN = json.loads((Path(__file__).parent / "data/urteile-20261228.json").read_bytes())
 FOLLOWUP_PIN = json.loads((Path(__file__).parent / "data/nachpruefung-entscheidungen.json").read_bytes())
 CITATION_PIN = json.loads((Path(__file__).parent / "data/entscheidungsnachweise-20261217.json").read_bytes())
 FAMILY_PLUGIN = "fachanwalt-familienrecht"
@@ -31,7 +32,7 @@ def is_workshop(name):
                 and path.name != "README.md"))
 
 
-@lru_cache(maxsize=6)
+@lru_cache(maxsize=7)
 def _load(path, size, mtime, ctime, expected):
     data = gzip.decompress(path.read_bytes())
     if digest(data) != expected:
@@ -110,13 +111,14 @@ def followup_rows(root):
                 or prior["after_sha256"] != row["before_sha256"]):
             raise ValueError(f"{name}: Kostenhilfe-Fassungen passen nicht zusammen")
         rows[name] = dict(row, prior=prior)
-    for name, row in proof(root, CASELAW_PIN).get("files", {}).items():
-        prior = rows.get(name)
-        if prior is not None:
-            if row["plugin"] != prior["plugin"] or prior["after_sha256"] != row["before_sha256"]:
-                raise ValueError(f"{name}: Quellenprüfung passt nicht zur Vorfassung")
-            row = dict(row, prior=prior)
-        rows[name] = row
+    for pin in (CASELAW_PIN, URTEILE_PIN):
+        for name, row in proof(root, pin).get("files", {}).items():
+            prior = rows.get(name)
+            if prior is not None:
+                if row["plugin"] != prior["plugin"] or prior["after_sha256"] != row["before_sha256"]:
+                    raise ValueError(f"{name}: Quellenprüfung passt nicht zur Vorfassung")
+                row = dict(row, prior=prior)
+            rows[name] = row
     return rows
 
 

@@ -393,7 +393,7 @@ PROFILE: tuple[ThemenProfil, ...] = (
         ),
         entscheidungen=(
             "BGH, Urteil vom 30.07.1999 - 1 StR 618/98: Hat das Gericht ausnahmsweise ein Glaubhaftigkeitsgutachten eingeholt, muessen Hypothesenbildung, wissenschaftlicher Methodenstand, Transparenz und alternative Entstehungserklaerungen nachvollziehbar geprueft werden; die Entscheidung ist kein allgemeiner Aussage-gegen-Aussage-Anker.",
-            "BGH, Urteil vom 29.07.1998 - 1 StR 94/98: Ist der einzige Belastungszeuge in Teilen seiner Aussage widerlegt, darf das Gericht dem verbleibenden Aussagekern nur bei gewichtigen, ausserhalb der Aussage liegenden Gruenden folgen und muss diese in den Urteilsgruenden darlegen.",
+            "BGH, Urteil vom 29.07.1998 - 1 StR 94/98: Ist ein Teil der Angaben des einzigen Belastungszeugen widerlegt, muss das Gericht regelmäßig gewichtige Gründe außerhalb der Aussage darlegen, die das Vertrauen in den verbleibenden Teil tragen (BGHSt 44, 153, Gründe zur Beweiswürdigung).",
             "BGH, Urteil vom 26.04.2017 - 2 StR 247/16: Fuer sogenannte legendierte Kontrollen besteht kein allgemeiner Vorrang der StPO vor dem Gefahrenabwehrrecht; die strafprozessuale Verwertbarkeit praeventiv gewonnener Beweise richtet sich nach StPO Paragraf 161 Absatz 2 Satz 1.",
             "BVerfG, Urteil vom 19.03.2013 - 2 BvR 2628/10: Verstaendigung im Strafverfahren verlangt Transparenz und Dokumentation.",
             "BGH, Beschluss vom 27.11.2018 - 5 StR 566/18: Ein Beweisverwertungsverbot kommt in Betracht, wenn der Richtervorbehalt bei einer Durchsuchung bewusst missachtet oder in gleichgewichtig grober Weise verkannt wird.",

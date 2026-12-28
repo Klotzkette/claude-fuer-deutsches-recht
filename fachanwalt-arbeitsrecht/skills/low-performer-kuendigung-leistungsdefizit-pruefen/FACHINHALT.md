@@ -21,7 +21,7 @@ Die Leistung eines Arbeitnehmers bleibt über längere Zeit hinter der Vergleich
 ## 3. Rechtsprechungsanker
 
 - BAG, Urteil vom 11. Dezember 2003 - 2 AZR 667/02: Der Arbeitnehmer schuldet keine objektive Durchschnittsleistung, sondern Arbeit unter angemessener Ausschöpfung seiner persönlichen Leistungsfähigkeit. Er darf das Verhältnis von Leistung und Gegenleistung nicht willkürlich beeinträchtigen.
-- BAG, Urteil vom 17. Januar 2008 - 2 AZR 536/06: Eine längerfristige deutliche Unterschreitung des Durchschnitts vergleichbarer Arbeitnehmer kann ein Indiz dafür sein, dass die persönliche Leistungsfähigkeit nicht ausgeschöpft wird. Eine Unterschreitung um mehr als ein Drittel ist keine starre Kündigungsgrenze, sondern Teil der abgestuften Darlegung.
+- BAG, Urteil vom 17. Januar 2008 – 2 AZR 536/06, Rn. 21–23. Bei qualitativer Minderleistung neben der Fehlerhäufigkeit die Art, Schwere und Folgen der Fehler im konkreten Arbeitsverhältnis darlegen. Aus dem Vergleich von Arbeitsmengen lässt sich keine feste Fehlerquote ableiten.
 - BAG, Urteil vom 20. März 2014 - 2 AZR 825/12: Bei leistungsbedingten Eingriffen bleibt entscheidend, ob ein so erhebliches Missverhältnis besteht, dass das Festhalten am unveränderten Vertrag unzumutbar ist; gesundheitlich bedingte Einschränkungen verlangen eine eigenständige Prognose und Verhältnismäßigkeitsprüfung.
 
 ## 4. Prüfprogramm

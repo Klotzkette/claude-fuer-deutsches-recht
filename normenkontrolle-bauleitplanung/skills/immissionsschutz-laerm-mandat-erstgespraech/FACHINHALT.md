@@ -137,7 +137,7 @@ description: "Für Immissionsschutz und Lärm in der Bauleitplanung: ordnet Norm
 ### Außenwohnbereiche
 - Balkone, Terrassen, Gärten
 - Passive Maßnahmen wirken nicht
-- BVerwG: Außenwohnbereiche eigenständig zu schützen
+- Die konkrete Nutzung und Lärmbelastung der Außenwohnbereiche eigenständig ermitteln.
 - Häufige Schwachstelle der Stadt-Argumentation
 
 ## Schritt 8 — Belange Schlafräume / Außenwohnbereiche
@@ -191,7 +191,7 @@ description: "Für Immissionsschutz und Lärm in der Bauleitplanung: ordnet Norm
 - TA Lärm vom 26.8.1998 (zuletzt geändert 1.6.2017)
 - RLS-19 (Richtlinien für den Lärmschutz an Straßen 2019)
 - BVerwG, Urteil vom 28.5.2014 – 6 A 1.13 (DIN 18005)
-- BVerwG, Urteil vom 9.7.2008 – 9 A 14.07 (Außenwohnbereich)
+- Für die Zumutbarkeit des Lärms im Außenwohnbereich die Schutzmaßstäbe für das jeweilige Vorhaben gesondert belegen. § 2 Abs. 3 und § 1 Abs. 7 BauGB für die kommunale Abwägung prüfen.
 - BVerwG, Urteil vom 19.4.2012 – 4 CN 3.11 (Verkehrslärmprognose)
 
 ## Paragrafenkette Lärmschutz

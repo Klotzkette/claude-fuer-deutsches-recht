@@ -49,7 +49,7 @@ Kaltstart-Fragen:
 - Paragraph 5 Absatz 1 EStG — Massgeblichkeit der Handelsbilanz.
 - Paragraph 5 Absatz 2a EStG — Rangrücktritt und auflosbare Verbindlichkeit.
 - Paragraph 3a EStG — steuerliche Begnadigung des Sanierungsertrags.
-- BFH, Urteil vom 26.02.2003 — II R 19/01: Verbindlichkeiten bleiben zivilrechtlich über die Liquidation hinaus bestehen; blosse Vermögenslosigkeit begruendet keine Ausbuchung der Verbindlichkeit — Abgrenzung zum Verzicht.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 
 ## / Schritt für Schritt
 
@@ -130,7 +130,7 @@ Die verbleibenden 20 % bleiben passiviert und werden plangemaess bedient.
 2. **Besserungsabrede genau formulieren.** Eine missverstaendliche Klausel kann den gesamten Sanierungsertrag steuerlich nach hinten verschieben — oder umgekehrt vorziehen.
 3. **HGB- und Steuerbilanz auseinander halten.** Massgeblichkeit nach Paragraph 5 Absatz 1 EStG, aber Sonderregeln greifen.
 4. **Konzern-Verzichte sind heikel.** Verdeckte Einlage Mutter zugunsten Tochter laeuft anders als über Schwesterunternehmen.
-5. **Achtung Ausbuchung mangels Schuldner.** Verbindlichkeiten bleiben nach BFH II R 19/01 über blosse Vermögenslosigkeit hinaus bestehen — keine erleichterte Ausbuchung; Verzicht ist eigene Kategorie.
+5. **Bilanzansatz.** Ob die Schuld den Rechtsträger am Stichtag wirtschaftlich belastet, ist getrennt von einem Erlassvertrag nach § 397 BGB zu prüfen.
 
 ## Mustertexte / Berechnungsbeispiele
 
@@ -169,7 +169,7 @@ EUR [...], Sanierungsertrag in Hoehe EUR [...].
 2. Besserungsschein-Klausel als unmittelbaren Verzicht behandelt.
 3. Konzern-Verzicht über Schwester ohne Beruecksichtigung der Dreiecksbeziehung verbucht.
 4. HGB- und Steuerbilanz nicht abgestimmt.
-5. Ausbuchung mangels Schuldner mit Verzicht verwechselt (BFH II R 19/01 nicht beachtet).
+5. Ausbuchung ohne Prüfung des Grundes mit einem Forderungsverzicht gleichsetzen.
 6. Bei nur teilweisem Verzicht (Plan-Quote) Buchung als Vollverzicht.
 
 ## Quellen Stand 06/2026
@@ -186,7 +186,7 @@ EUR [...], Sanierungsertrag in Hoehe EUR [...].
 
 ### Rechtsprechung (verifiziert)
 
-- **BFH, Urt. v. 26.02.2003 — II R 19/01** — Verbindlichkeiten gehen nicht allein durch Vermögenslosigkeit unter.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - **BFH, Urt. v. 30.11.2011 — I R 100/10, DStR 2012, 450** — Passivierung nur bei wirtschaftlicher Belastung.
 - **BFH, Urt. v. 19.08.2020 — XI R 32/18, BStBl. II 2021, 279** — Paragraph 5 Absatz 2a EStG bei Rangrücktritt mit Tilgungsvorbehalt aus zukuenftigen Gewinnen.
 - **FG Koeln, Urt. v. 06.03.2012 — 13 K 3006/11, GmbHR 2012, 977** — Os. 7: Rangruecktrittsbehaftete Verbindlichkeit bleibt bis Loeschung passiviert; rechtstheoretisch entstehender Gewinn nach Loeschung mangels Steuersubjekt nicht steuerpflichtig (vorgehend zu BFH I R 34/12).

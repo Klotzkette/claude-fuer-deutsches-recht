@@ -131,19 +131,19 @@ Der [amtliche Terminbericht Nummer 24/2026 vom 24. Juli 2026](https://www.bsg.bu
 
 ### 4.1. Parität mit Stichentscheid
 
-BSG, Urteil vom 23.07.2026 – B 12 BA 10/24 R, Terminbericht Nr. 4, PDF-Seite 4: Je 50 Prozent vermittelten im entschiedenen Fall keine verlässliche Verhinderungsmacht, weil bei Stimmengleichheit ein neutraler Dritter beziehungsweise ein Dreiergremium entscheiden konnte. Der Senat hatte gegen die konkrete Klausel keine Zulässigkeits- oder Bestimmtheitsbedenken. Das ist kein generelles Ende der 50-Prozent-Rechtsprechung und keine Aussage, dass unverbindliche Mediation denselben Effekt hat.
+BSG, Urteil vom 23.07.2026 – B 12 BA 10/24 R, Terminbericht 24/2026, Fall 4, PDF-Seite 4: Je 50 Prozent vermittelten im entschiedenen Fall keine verlässliche Verhinderungsmacht, weil bei Stimmengleichheit ein neutraler Dritter beziehungsweise ein Dreiergremium entscheiden konnte. Der Senat hatte gegen die konkrete Klausel keine Zulässigkeits- oder Bestimmtheitsbedenken. Das ist kein generelles Ende der 50-Prozent-Rechtsprechung und keine Aussage, dass unverbindliche Mediation denselben Effekt hat.
 
 ### 4.2. Formularbefreiung und neue Tätigkeit
 
-BSG, Urteil vom 23.07.2026 – B 12 BA 3/25 R, Terminbericht Nr. 3, PDF-Seite 3: Die frühere Befreiung für eine Krankenhausbeschäftigung erstreckte sich nicht auf die zusätzliche Tätigkeit bei einem anderen Arbeitgeber. Der formularmäßige Hinweis auf weitere berufsspezifische Tätigkeiten war keine entsprechende Regelung. Die Erstreckung nach § 6 Abs. 5 Satz 2 SGB VI griff bei der nicht von vornherein befristeten anderen Tätigkeit nicht. Tenor, damaliger Antrag und neue Tätigkeit konkret lesen; keine persönliche Dauerbefreiung ableiten.
+BSG, Urteil vom 23.07.2026 – B 12 BA 3/25 R, Terminbericht 24/2026, Fall 3, PDF-Seite 3: Die frühere Befreiung für eine Krankenhausbeschäftigung erstreckte sich nicht auf die zusätzliche Tätigkeit bei einem anderen Arbeitgeber. Der formularmäßige Hinweis auf weitere berufsspezifische Tätigkeiten war keine entsprechende Regelung. Die Erstreckung nach § 6 Abs. 5 Satz 2 SGB VI griff bei der nicht von vornherein befristeten anderen Tätigkeit nicht. Tenor, damaliger Antrag und neue Tätigkeit konkret lesen; keine persönliche Dauerbefreiung ableiten.
 
 ### 4.3. Unterricht im schulischen Rahmen
 
-BSG, Urteil vom 23.07.2026 – B 12 BA 12/24 R, Terminbericht Nr. 5, PDF-Seiten 5–6: Bei den dortigen VHS-Schulabschlusskursen trugen regulatorische Lehrplanvorgaben und tatsächliche organisatorische Einbindung die Beschäftigung. Der Parteiwille konnte die sozialversicherungsrechtliche Einordnung nicht verbindlich vorgeben. Die Aussage betrifft das Gesamtbild dieses Falls; § 127 und seine Voraussetzungen sind ein eigener Rechtsfolgenzweig.
+BSG, Urteil vom 23.07.2026 – B 12 BA 12/24 R, Terminbericht 24/2026, Fall 5, PDF-Seiten 5–6: Bei den dortigen VHS-Schulabschlusskursen trugen regulatorische Lehrplanvorgaben und tatsächliche organisatorische Einbindung die Beschäftigung. Der Parteiwille konnte die sozialversicherungsrechtliche Einordnung nicht verbindlich vorgeben. Die Aussage betrifft das Gesamtbild dieses Falls; § 127 und seine Voraussetzungen sind ein eigener Rechtsfolgenzweig.
 
 ### 4.4. Mehrere Tätigkeiten derselben Person
 
-BSG, Urteil vom 23.07.2026 – B 12 BA 7/24 R, Terminbericht Nr. 1, PDF-Seiten 1–2: Der zusätzlich vereinbarte Rufbereitschaftsdienst wurde getrennt von der belegärztlichen Tätigkeit geprüft. Der Bericht stützt die notwendige Trennung verschiedener Rechtsverhältnisse, nicht eine allgemeine Aussage über alle freien Berufe. B 12 BA 9/24 R, Nr. 2, PDF-Seiten 2–3, betrifft Verwaltungsarbeit einer Kommanditistin; GmbH-Schwellen nicht ungeprüft auf KG-Regeln übertragen.
+BSG, Urteil vom 23.07.2026 – B 12 BA 7/24 R, Terminbericht 24/2026, Fall 1, PDF-Seiten 1–2: Der zusätzlich vereinbarte Rufbereitschaftsdienst wurde getrennt von der belegärztlichen Tätigkeit geprüft. Der Bericht stützt die notwendige Trennung verschiedener Rechtsverhältnisse, nicht eine allgemeine Aussage über alle freien Berufe. B 12 BA 9/24 R, Nr. 2, PDF-Seiten 2–3, betrifft Verwaltungsarbeit einer Kommanditistin; GmbH-Schwellen nicht ungeprüft auf KG-Regeln übertragen.
 
 ## 5. Lehrkräfteübergang und Aktualisierung
 

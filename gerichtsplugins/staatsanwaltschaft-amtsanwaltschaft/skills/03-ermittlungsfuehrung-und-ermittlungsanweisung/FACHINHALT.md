@@ -36,7 +36,7 @@ Dieser Skill macht aus Anzeige, Polizeivorgang oder Aktenvermerk eine sachleiten
 ## Leitentscheidungen
 
 - BGH, Urteil vom 30.07.1999 - 1 StR 618/98, BGHSt 45, 164: Wird bei einer entscheidenden Zeugenaussage aussagepsychologische Sachkunde benötigt, muss die Begutachtung hypothesengeleitet vorgehen und alternative Entstehungshypothesen prüfen. Den Anker nicht als allgemeine Beweiswürdigungsformel verwenden.
-- BGH, Urteil vom 29.07.1998 - 1 StR 94/98: Ist der einzige Belastungszeuge in Teilen seiner Aussage widerlegt, darf dem verbleibenden Aussagekern nur bei gewichtigen, außerhalb der Aussage liegenden Gründen gefolgt werden; diese Gründe sind ausdrücklich zu dokumentieren.
+- BGH, Urteil vom 29.07.1998 - 1 StR 94/98: Ist ein Teil der Angaben des einzigen Belastungszeugen widerlegt, muss das Gericht regelmäßig gewichtige Gründe außerhalb der Aussage darlegen, die das Vertrauen in den verbleibenden Teil tragen (BGHSt 44, 153, Gründe zur Beweiswürdigung).
 
 ## Arbeitsprodukt
 

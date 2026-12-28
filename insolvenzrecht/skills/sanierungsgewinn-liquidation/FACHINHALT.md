@@ -24,9 +24,9 @@ description: "Für Sanierungsgewinn — Liquidation statt Plan, Steuer-Folgen: o
 Der Mandant hat im Krisenfall meist die Wahl zwischen Plan-Sanierung und Liquidation. Steuerlich sind das zwei sehr unterschiedliche Welten:
 
 - **Plan-Sanierung:** Forderungsverzicht möglich, Sanierungsertrag, Paragraph 3a EStG-Antrag, Unternehmensfortfuehrung.
-- **Liquidation:** Verwertung der Aktiva, Auskehrung an Gläubiger nach Quote, Restverbindlichkeiten bleiben (bei juristischer Person) zivilrechtlich bestehen, über Loeschung im Handelsregister hinaus (BFH, Urteil vom 26.02.2003 — II R 19/01).
+- **Liquidation.** Verwertung, Befriedigung der Gläubiger und Verteilung eines Überschusses unterscheiden. Für jede Restschuld Rechtsgrund, Erlassvereinbarung und wirtschaftliche Belastung am Bilanzstichtag dokumentieren.
 
-Die Liquidation produziert **keinen Sanierungsertrag**, weil keine Verbindlichkeit erlassen wird. Wenn die GmbH später Vermögen erhaelt oder ein Gläubiger sich noch meldet, leben Verbindlichkeiten wieder auf. Eine Verlautbarung der OFD Frankfurt a. M. stellt zudem klar: der Liquidationsbeschluss allein ist nicht als konkludenter Forderungsverzicht zu deuten. Adressat: Beratungs-Anwalt der Geschäftsleitung, IV, StB.
+Die Liquidation allein begründet keinen Sanierungsertrag. Zusätzliche Vereinbarungen mit Gläubigern und den Ansatz der Restschulden in der Liquidationsschlussbilanz getrennt prüfen.
 
 ## Wann dieses Modul hilft / Kaltstart-Fragen
 
@@ -50,7 +50,7 @@ Kaltstart-Fragen:
 - Paragraph 11 KStG — Liquidationsbesteuerung.
 - Paragraph 16 EStG — Veraeusserungs-/Aufgabegewinn.
 - Paragraph 3a EStG — Sanierungsertrag (Negativ-Abgrenzung).
-- BFH, Urteil vom 26.02.2003 — II R 19/01.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - OFD Frankfurt a. M.: Liquidationsbeschluss allein ist kein konkludenter Forderungsverzicht (Verlautbarung der OFD — Az/Datum vom Anwender mit aktueller OFD-Veroeffentlichung zu prüfen).
 
 ## / Schritt für Schritt
@@ -58,7 +58,7 @@ Kaltstart-Fragen:
 1. **Entscheidungsmatrix Plan vs. Liquidation** aus betriebs- und steuerwirtschaftlicher Sicht aufstellen.
 2. **Stille Reserven bewerten** — bei Liquidation werden sie aufgedeckt; bei Plan-Buchwertfortfuehrung nicht.
 3. **Verlustvortraege:** Bei Liquidation Paragraph 11 KStG-Phase (3 Jahre); bei Plan Paragraph 3a Absatz 3 EStG.
-4. **Restverbindlichkeiten:** Bei juristischer Person bleibt die Schuld zivilrechtlich bestehen (BFH II R 19/01); erst spaetere Vermögenslosigkeit oder ein expliziter Verzicht erlischt sie.
+4. **Restverbindlichkeiten.** Zahlung, Erlass oder sonstigen Erlöschensgrund einzeln feststellen. Registerlöschung, tatsächliche Vermögenslosigkeit und mögliche Nachtragsliquidation gesondert untersuchen.
 5. **OFD Frankfurt-Linie beachten:** Der Liquidationsbeschluss allein ist nicht als Verzicht zu lesen. Wer einen Sanierungsertrag aus der Liquidation herleiten will, muss eine ausdrueckliche Verzichtserklaerung der Gläubiger nachweisen.
 6. **Steuererklaerung Liquidation:** Paragraph 11 KStG Liquidationszeitraum.
 
@@ -71,9 +71,9 @@ Kaltstart-Fragen:
 | Stille Reserven | Buchwertfortfuehrung möglich | Aufdeckung |
 | Verlustvortrag | nach Paragraph 3a Absatz 3 EStG ggf. verbraucht | abbaubar im Liquidationszeitraum Paragraph 11 KStG |
 | Unternehmen fortgefuehrt | ja | nein |
-| Restverbindlichkeiten | nach Plan-Bestaetigung erlischt nicht-Plan-Verzichts-Teil ggf. weiter passiviert | bei juristischer Person bleiben bestehen (BFH II R 19/01) |
-| Erloeschen der juristischen Person | nein | mit Loeschung im Handelsregister, aber Verbindlichkeiten bleiben |
-| Bei spaeterer Vermögenslosigkeit | irrelevant | Verbindlichkeiten erloeschen erst bei expliziter Verzichtserklaerung oder Eintritt der Verjährung |
+| Restverbindlichkeiten | Wirkungen des bestätigten Plans feststellen | Erlass und wirtschaftliche Belastung je Schuld prüfen |
+| Ende der juristischen Person | Planinhalt prüfen | Löschung und Vermögenslosigkeit prüfen |
+| Bei späterer Vermögenslosigkeit | Planwirkungen prüfen | Verjährung vermittelt regelmäßig eine Einrede (§ 214 BGB). Erlass setzt einen Vertrag voraus (§ 397 BGB). |
 | Steueraufwand | Paragraph 3a EStG-Prüfung | Veraeusserungsgewinne + Liquidations-Phase |
 | Geschwindigkeit | mehrere Monate Plan-Verfahren | je nach Verwertung |
 | Kosten | typisch hoeher | typisch niedriger |
@@ -92,7 +92,7 @@ Kaltstart-Fragen:
 ## Praxistipps der alten Hasen
 
 1. **Steuermodellrechnung beide Wege.** Vergleichszahl in EUR liefern — die Mandanten wollen einen Vergleich, nicht Theorie.
-2. **Restverbindlichkeiten der GmbH nach Liquidation:** BFH II R 19/01 lesen. Wer glaubt, mit der Loeschung im Handelsregister sei alles weg, wird beim Gläubiger-Wiederantrag ueberrascht.
+2. **Restverbindlichkeiten der GmbH.** Für eine verbleibende Gesellschafterforderung die wirtschaftliche Belastung belegen. Die begrenzte Prüfung einer verbindlichen Auskunft in BFH I R 34/12 beachten.
 3. **OFD Frankfurt-Verlautbarung.** Liquidationsbeschluss ist kein Verzicht — wer den Sanierungsertrag aus reiner Liquidation herleitet, hat schlechte Karten.
 4. **Bei Personengesellschaft:** Gesellschafter haften persoenlich (Paragraph 128 HGB); Liquidation der GbR/oHG ist nicht das Ende der Schulden.
 5. **Vor Liquidationsbeschluss Steuermodellrechnung.** Manchmal ist die Plan-Sanierung wirtschaftlich besser, auch wenn die GF lieber einen "sauberen Schnitt" macht.
@@ -124,13 +124,13 @@ Buchwert Aktiva EUR 3.000.000
 abzgl. Verlustvortrag (Paragraph 10d) EUR 1.000.000
 = zu versteuern EUR 0
 Verteilung an Insolvenzglaeubiger (Quote ca. 18%)
-Verbindlichkeiten bleiben zivilrechtlich (BFH II R 19/01) bestehen
-Schuldnerin erlischt mit Loeschung im Handelsregister
+Restschulden einzeln auf Erlass und wirtschaftliche Belastung prüfen
+Löschung, Vermögenslosigkeit und Vollbeendigung gesondert feststellen
 
 III. ENTSCHEIDUNG
 Plan steuerlich teurer im Restrisiko, aber Unternehmen lebt weiter.
-Liquidation steuerlich glatt, aber Unternehmen weg + Verbindlichkeiten
-bleiben formell bestehen.
+Steuerfolgen der Liquidation hängen auch vom Bilanzansatz der
+Restschulden ab. Die Berechnung steht unter diesem Vorbehalt.
 Empfehlung: [...]
 ```
 
@@ -143,10 +143,10 @@ Voraussetzungen bleibt dieser steuerfrei. Bei alternativer Liquidation
 entstuende kein Sanierungsertrag; stattdessen wuerden stille Reserven
 aufgedeckt und ein Veraeusserungs-/Aufgabegewinn entstehen.
 
-Wichtig: Auch bei Liquidation bleiben die Restverbindlichkeiten der
-Schuldnerin (juristische Person) zivilrechtlich grundsaetzlich bestehen
-(BFH II R 19/01); die Loeschung im Handelsregister beendet die
-Verbindlichkeit nicht automatisch.
+Ob ein Erlassvertrag vorliegt, ist für jede Forderung zu prüfen.
+Davon getrennt beurteilen wir die wirtschaftliche Belastung.
+BFH I R 34/12 betrifft eine verbindliche Auskunft zur
+Passivierung einer Gesellschafterverbindlichkeit.
 
 Eine Verlautbarung der OFD Frankfurt a. M. stellt zudem klar, dass der
 Liquidationsbeschluss allein nicht als konkludenter Forderungsverzicht
@@ -158,7 +158,7 @@ Liquidation herleiten will, hat schlechte Karten.
 
 1. Annahme, Liquidation produziere automatisch einen Sanierungsertrag — falsch.
 2. Liquidationsbeschluss als Verzicht interpretieren — OFD Frankfurt verneint das.
-3. Vergessen, dass Restverbindlichkeiten der GmbH nach Loeschung im Handelsregister zivilrechtlich bestehen bleiben (BFH II R 19/01).
+3. Die Registerlöschung als alleinigen Beleg für den Fortbestand oder das Erlöschen sämtlicher Schulden verwenden.
 4. Vergleichsrechnung Plan vs. Liquidation nicht angestellt.
 5. Bei Personengesellschaft die Gesellschafter-Haftung Paragraph 128 HGB vergessen.
 6. Paragraph 11 KStG-Liquidationszeitraum nicht beachtet.
@@ -171,6 +171,6 @@ Liquidation herleiten will, hat schlechte Karten.
 - Paragraph 11 KStG, `gesetze-im-internet.de/kstg_1977/__11.html`.
 - Paragraph 16 EStG.
 - Paragraph 3a EStG.
-- BFH, Urteil vom 26.02.2003 — II R 19/01.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - OFD Frankfurt a. M.: Liquidationsbeschluss allein ist kein konkludenter Verzicht (Verlautbarung der OFD — Aktenzeichen/Datum vom Anwender mit aktueller OFD-Veroeffentlichung zu prüfen).
 - Zitierweise und Quellenpruefung siehe `references/zitierweise.md`.

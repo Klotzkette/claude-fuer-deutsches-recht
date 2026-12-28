@@ -139,7 +139,7 @@ sanierungsgewinn-starug-plan-windenergie-pellbach-2026/
 
 - **BFH, Urt. v. 19.08.2020 — XI R 32/18, BStBl. II 2021, 279** — § 5 Abs. 2a EStG bei Rangrücktritt mit Tilgungsvorbehalt aus zukünftigen Gewinnen
 - **BFH, Urt. v. 30.11.2011 — I R 100/10, DStR 2012, 450** — Voraussetzungen der Passivierung; wirtschaftliche Belastung
-- **BFH, Urt. v. 26.02.2003 — II R 19/01** — Verbindlichkeiten bleiben über Liquidation hinaus
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - **FG Köln, Urt. v. 06.03.2012 — 13 K 3006/11, GmbHR 2012, 977** — Os. 7: Wegfall mit Erlöschen mangels Steuersubjekt; vorgehend zu BFH I R 34/12
 - **BFH, Beschl. v. 05.02.2014 — I R 34/12, BFH/NV 2014, 1014** — Streitstand nicht evident rechtsfehlerhaft
 - **FG Köln, Urteil vom 04.11.2025 — 12 K 1413/25** — materielle Voraussetzungen des Sanierungsertrags und Beurteilung der Sanierungseignung aus Sicht des Erlasszeitpunkts; keine allgemeine Aussage zum Zeitpunkt des Feststellungsantrags

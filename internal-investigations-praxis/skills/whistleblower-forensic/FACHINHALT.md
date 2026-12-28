@@ -53,7 +53,7 @@ Dieser Skill stellt sicher, dass Whistleblower-Meldungen rechtskonform entgegeng
 - Rückmeldung an Hinweisgeber spätestens nach 3 Monaten (§ 17 Abs. 2 HinSchG).
 
 ### 6. Rechtsprechung vor HinSchG
-- BGH, Urt. v. 3.7.2003 – I ZR 4/01: Anzeige einer Straftat durch Arbeitnehmer ist grundsätzlich zulässig, kein Treuepflichtverstoß.
+- Bei Strafanzeigen zwischen staatsbürgerlichen Rechten, wissentlich unwahren oder leichtfertig falschen Angaben und der Weitergabe geschützter Informationen unterscheiden. [BVerfG, Beschluss vom 02.07.2001 – 1 BvR 2049/00, Rn. 20](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2001/07/rk20010702_1bvr204900.html). Für Meldungen und Offenlegungen den Anwendungsbereich und die Voraussetzungen der §§ 32, 33, 35 und 36 HinSchG sowie § 5 GeschGehG gesondert prüfen.
 - BVerfG, Beschl. v. 2.7.2001 – 1 BvR 2049/00: Schutz der Meinungsfreiheit auch für innerbetriebliche Kritik.
 - EGMR, Urt. v. 21.7.2011 – 28274/08 (Heinisch/Deutschland): Whistleblowing als EMRK Art. 10-Schutz.
 

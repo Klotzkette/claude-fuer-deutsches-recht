@@ -133,7 +133,7 @@ description: "Für Bürgerversammlung — Protokoll-Audit: ordnet Norm, Beweisla
 
 - BauGB § 3 Abs. 1
 - BayGO Art. 18 (Bürgerversammlung allgemein)
-- BVerwG, Urteil vom 5.7.1974 – 4 C 50.72 (Abwägungsausfall-Linie)
+- BVerwG, Urteil vom 22.09.2010 – 4 CN 2.10, Rn. 21 ff., zur Trennung von Abwägungsvorgang und Abwägungsergebnis unter Bezug auf BVerwG, Urteil vom 05.07.1974 – 4 C 50.72, BVerwGE 45, 309 (312 ff.). Den vollständigen Abwägungsausfall gesondert prüfen.
 - BVerwG, Urteil vom 12.12.1969 – 4 C 105.66 (Abwägungsgebot Grundlagen)
 
 ## Aktuelle Rechtsprechung — Leitsaetze

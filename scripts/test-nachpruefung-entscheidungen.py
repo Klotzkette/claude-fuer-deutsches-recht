@@ -148,14 +148,17 @@ class Nachpruefung(unittest.TestCase):
         self.assertEqual(set(files), {plugin + "/README.md", plugin + "/references/quellen.md",
                                       "testakten/megaprompts/" + plugin + ".md"})
         prior = editions.proof(ROOT, editions.FOLLOWUP_PIN)["files"]
+        updates = editions.proof(ROOT, editions.URTEILE_PIN)["files"]
         for name, row in files.items():
             current = (ROOT / name).read_bytes()
-            earlier = restore_reviewed(name, current, row, plugin)
+            published = restore_reviewed(name, current, updates[name], plugin) if name in updates else current
+            self.assertEqual(hashlib.sha256(published).hexdigest(), row["after_sha256"])
+            earlier = restore_reviewed(name, published, row, plugin)
             self.assertEqual(hashlib.sha256(earlier).hexdigest(), prior[name]["after_sha256"])
             self.assertEqual(restore_reviewed(name, earlier, prior[name], plugin),
                              restore_reviewed(name, current, followup_rows(ROOT)[name], plugin))
             with self.assertRaises(ValueError):
-                restore_reviewed(name, current, dict(row, prior=dict(prior[name], reverse=[])), plugin)
+                restore_reviewed(name, published, dict(row, prior=dict(prior[name], reverse=[])), plugin)
 
     def test_fassungskette_erkennt_fremde_eingriffe(self):
         for name, row in followup_rows(ROOT).items():
