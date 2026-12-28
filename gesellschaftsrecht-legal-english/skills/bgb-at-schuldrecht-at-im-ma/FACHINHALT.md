@@ -32,7 +32,7 @@ Behandle englische Überschriften nicht als Rechtsbegriffe. Ordne jeden Baustein
 Rechtsprechungsanker:
 
 - BGH, Urteil vom 14.04.1986 - II ZR 155/85: Sind GmbH- und Kommanditanteil nach Parteiwillen untrennbar, erfasst der Formzwang das einheitliche Geschäft.
-- BGH, Urteil vom 27.06.2001 - VIII ZR 329/99: Der notarielle Vollzugsvertrag kann den Formmangel auch bei anderen Erwerbern und geänderten Bedingungen heilen.
+- BGH, Urteil vom 27.06.2001 – VIII ZR 329/99 ([Gerichtstext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/1999/VIII_ZR_329-99.pdf?__blob=publicationFile&v=1)). Die notarielle Abtretung an andere Erwerber heilte den Formmangel hier nicht. Bei einer Weiterveräußerung prüfen, ob der Veräußerer in Kenntnis der Vertragskette unmittelbar an die Letzterwerber leistete, um gerade seine ursprüngliche Verpflichtung zu erfüllen.
 
 ## 4. Vertretung und Unterzeichnung
 

@@ -2,7 +2,7 @@
 
 Der Abgleich umfasst die 316 Plugins des Marketplace, die weiteren versionierten Skill-Texte und die eigenständigen Werkstätten. In 101 Dateien aus 37 Fachbereichen und Vorgängerfassungen wurden Entscheidungen ergänzt, Verfahrensstände berichtigt oder nicht tragfähige Belege ersetzt. Dazu gehören die betroffenen Begleittexte und Qualitätsprofile. Der Stand bezieht sich auf die Quellen im Repository. Bereits veröffentlichte Downloads behalten ihren bisherigen Inhalt.
 
-[Bestand der Skills und Werkstätten](bestand.tsv) · [Fundstellen mit Quellen und Zeilennummern](fundstellen.tsv) · [86 Fälle zur Nachprüfung](nachpruefen.tsv)
+[Bestand der Skills und Werkstätten](bestand.tsv) · [Fundstellen mit Quellen und Zeilennummern](fundstellen.tsv) · [86 Fälle zur Nachprüfung](nachpruefen.tsv) · [Ergebnisse vom 28. Dezember](../2026-12-28/README.md)
 
 ## 1. Was sich für die Fallbearbeitung ändert
 

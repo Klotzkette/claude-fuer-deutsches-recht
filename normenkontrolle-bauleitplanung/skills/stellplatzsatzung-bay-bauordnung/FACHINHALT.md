@@ -136,7 +136,7 @@ description: "Für Stellplatzsatzung — Art. 47 BayBO: ordnet Norm, Beweislast 
 - BayBO Art. 47, Art. 81 Abs. 1 Nr. 4
 - BauGB § 9 Abs. 1 Nr. 4
 - GaStellV (Bayerische Garagen- und Stellplatzverordnung)
-- BVerwG, Urteil vom 26.5.2004 – 9 A 6.03 (Verkehrsbelang)
+- BVerwG, Urteil vom 26.05.2004 – 9 A 6.03, Rn. 21–24. Luftschadstoffe im Straßenbau und Möglichkeiten der Luftreinhalteplanung nach damaligem Recht. Die konkrete Verkehrs- und Stellplatzsituation gesondert ermitteln.
 - BayVGH, Urteil vom 17.12.2018 – 15 N 16.2373 (Stellplatzreduzierung)
 - BayVGH, Urteil vom 23.6.2015 – 1 BV 13.2336 (Mobilitätskonzept)
 

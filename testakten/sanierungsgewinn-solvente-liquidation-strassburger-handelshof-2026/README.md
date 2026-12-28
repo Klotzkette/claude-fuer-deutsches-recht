@@ -66,7 +66,7 @@ Hinzu kommt auf Gesellschafterebene: Auflösungsverlust nach § 17 Abs. 4 EStG, 
 | Liquidations-Eröffnungsbilanz | 04 | § 71 GmbHG, Bewertungsfragen, Aktiva vs. Passiva |
 | Rangrücktrittsvereinbarung | 05 | Qualifizierter Rangrücktritt mit Tilgungsvorbehalt aus freiem Vermögen |
 | § 5 Abs. 2a EStG | 06 | Passivierungsverbot bei "Tilgung nur aus zukünftigen Gewinnen" — bilanzielle Wirkung |
-| BFH II R 19/01 / OFD Frankfurt | 07 | Verifizierte Rechtsprechung zur Verbindlichkeit über Liquidation hinaus |
+| BFH I R 34/12 | 07 | Begrenzter Prüfungsmaßstab bei verbindlicher Auskunft zur Liquidationsschlussbilanz |
 | Szenario A — Passivierung bis Löschung | 08 | Steuerausfall mangels Subjekt — FG Köln 13 K 3006/11 |
 | Szenario B — Ausbuchung in Liquidationsbilanz | 09 | Sanierungsertrag — § 3a EStG-Prüfung |
 | Szenario C — Freiwilliger Verzicht | 10 | Verzicht + § 17 EStG-Spiegel auf Gesellschafterebene |
@@ -116,7 +116,7 @@ Hinzu kommt auf Gesellschafterebene: Auflösungsverlust nach § 17 Abs. 4 EStG, 
 - **§ 17 EStG** und **§ 17 Abs. 4 EStG** — Auflösungsverlust auf Gesellschafterebene; Anschaffungskosten und nachträgliche Anschaffungskosten (eigenkapitalersetzende Gesellschafterdarlehen nur in den Grenzen der neuen Rspr.).
 - **§§ 60, 65, 66, 71, 72, 73, 74 GmbHG** — Auflösung, Bekanntmachung, Liquidatoren, Liquidationsbilanz, Gläubigerbefriedigung, Sperrjahr, Löschung.
 - **§ 89 Abs. 2 AO** — verbindliche Auskunft.
-- **BFH, Urt. v. 26.02.2003 — II R 19/01** — Verbindlichkeiten gehen nicht allein durch Vermögenslosigkeit oder Liquidation unter; quellverifiziert.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - **OFD Frankfurt a. M.** — Verfügung mit dem Inhalt: ein blosser Liquidationsbeschluss ist kein konkludenter Forderungsverzicht der Gesellschafterin (vor Anwendung Aktualität der Verfügung prüfen).
 - **FG Köln, Urteil v. 06.03.2012 — 13 K 3006/11**, GmbHR 2012, 977 (vorgehend zu BFH I R 34/12 — Verpflichtungsklage auf verbindliche Auskunft) — Leitsatz 7 (wörtlich): *"Ist ausgeschlossen, dass ein GmbH-Gesellschafter die mit einer Rangrücktrittserklärung verbundenen Darlehensforderungen gegenüber der GmbH erlassen wird, kann bei der Liquidation der GmbH der Verzicht nicht unterstellt und ein steuerpflichtiger Gewinn angenommen werden. Die Verbindlichkeit ist bis zum Abschluss der Liquidation, d.h. bis zur Löschung im Handelsregister als Verbindlichkeit auszuweisen. Mit dem Erlöschen der GmbH erlöschen neben den Verbindlichkeiten auch eventuelle Verlustvorträge. Der dadurch rechtstheoretisch entstehende Gewinn ist mangels Körperschaftsteuersubjekt nicht mehr steuerpflichtig."* — verifiziert vom Mandanten am 02.06.2026.
 
@@ -124,7 +124,7 @@ Hinzu kommt auf Gesellschafterebene: Auflösungsverlust nach § 17 Abs. 4 EStG, 
 
 ## Hinweise
 
-- **Quellenhygiene strict:** Keine erfundenen Aktenzeichen. Verifiziertes Az. BFH II R 19/01 und FG Köln 13 K 3006/11 (Urteil v. 06.03.2012, GmbHR 2012, 977) zitierbar; vorgehend zu BFH I R 34/12.
+- **Quellenprüfung.** Die gerichtliche Kontrolle der verbindlichen Auskunft nach BFH I R 34/12 von der abschließenden Beurteilung einer Steuerfestsetzung trennen.
 - **Drei Szenarien:** Die Akten 08, 09 und 10 sind so aufgebaut, dass sich die Liquidationsbilanz in CSV-Tabelle 18 für jedes Szenario gegenrechnen lässt.
 - **Methodik:** Gutachtenstil in den Prüfungsstücken (06, 11, 14); Urteilsstil in den Memos und Mandantenbrief (07, 19).
 - **Sprache:** Deutsch durchgehend, Sie-Form.

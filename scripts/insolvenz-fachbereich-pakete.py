@@ -18,7 +18,7 @@ from insolvenzpraxis_paket import PLUGIN, SCHEME_TAG
 from package_readme import render_readme
 from release_routing import RELEASE_BASE
 from testakte_zip_common import safe_archive_name
-from werkstatt_edition import CASELAW_PIN, previous as before_workshops, proof, restore_reviewed
+from werkstatt_edition import CASELAW_PIN, URTEILE_PIN, previous as before_workshops, proof, restore_reviewed
 
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORY = ROOT / "Fachbereiche/Insolvenzrecht"
@@ -127,17 +127,18 @@ def verify(directory, entries, sources):
         _, docs = builder.package_contents(ROOT, sources[name], files, entry, plugin, scope, commit, {})
         # Nur die archivierte Ausgabe 445.36.21 mit ihrem belegten Quellenstand
         # vergleichen. Der reguläre Paketbau verwendet weiter die aktuellen Texte.
-        records = proof(ROOT, CASELAW_PIN)["files"]
+        stages = [proof(ROOT, pin)["files"] for pin in (URTEILE_PIN, CASELAW_PIN)]
         with tempfile.TemporaryDirectory() as temp:
             previous = Path(temp) / name
             for relative, source in files.items():
                 key = source.relative_to(ROOT).as_posix()
-                if relative.startswith("skills/") or key in records:
+                if relative.startswith("skills/") or any(key in rows for rows in stages):
                     target = previous / relative
                     target.parent.mkdir(parents=True, exist_ok=True)
                     data = source.read_bytes()
-                    if key in records:
-                        data = restore_reviewed(key, data, records[key], name)
+                    for rows in stages:
+                        if key in rows:
+                            data = restore_reviewed(key, data, rows[key], name)
                     target.write_bytes(data)
                     files[relative] = target
             builder.verify_zip(path, files, documents=docs)

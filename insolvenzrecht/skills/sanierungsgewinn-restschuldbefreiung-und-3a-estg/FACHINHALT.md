@@ -51,7 +51,7 @@ Kaltstart-Fragen:
 - Paragraph 301 InsO — Wirkung der Restschuldbefreiung.
 - Paragraph 3a EStG — Sanierungsertrag.
 - Paragraph 4 Absatz 1, Paragraph 5 EStG — Gewinnermittlung.
-- BFH, Urteil vom 26.02.2003 — II R 19/01.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - Paragraph 251 AO.
 
 ## / Schritt für Schritt
@@ -165,5 +165,5 @@ Mit freundlichen Gruessen
 - Paragraph 5 EStG.
 - Paragraph 10d EStG.
 - Paragraph 227 AO.
-- BFH, Urteil vom 26.02.2003 — II R 19/01.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - Zitierweise und Quellenpruefung siehe `references/zitierweise.md`.

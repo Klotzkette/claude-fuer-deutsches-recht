@@ -57,7 +57,7 @@ Nur bei rechtlich geprüfter, sachlich erforderlicher oder ausdrücklich gewüns
 ## 9. Rechtsprechungsanker
 
 - BAG, Urteil vom 20.05.2020 - Az. 7 AZR 100/19, Rn. 42: Ein Zwischenzeugnis ist gesetzlich nicht allgemein geregelt; als vertragliche Nebenpflicht setzt es einen triftigen Grund voraus, etwa bevorstehende Beendigung, Vorgesetztenwechsel oder Tätigkeitsänderung.
-- BAG, Urteil vom 21.06.2005 - Az. 9 AZR 352/04, bestätigt in BAG, Versäumnisurteil vom 06.06.2023 - Az. 9 AZR 272/22, Rn. 35: Frühere Wissenserklärungen können eine Selbstbindung begründen; Abweichungen brauchen neue sachliche Umstände.
+- BAG, Urteil vom 21.06.2005 – 9 AZR 352/04, Rn. 14–16. Bei einer Berichtigung bleiben unbeanstandete Teile grundsätzlich bindend. Für spätere Aufgaben und Zeiträume die jeweilige Leistung gesondert belegen. Zur Abgrenzung von der Maßregelung siehe BAG, Versäumnisurteil vom 06.06.2023 – 9 AZR 272/22, Rn. 35.
 - BAG, Urteil vom 27.04.2021 - Az. 9 AZR 262/20, Rn. 16 bis 20: Auch eine Zwischenbeurteilung soll individuell gewichten und nicht auf ein Notenraster reduziert werden.
 
 ## 10. Qualitätscheck vor Ausgabe

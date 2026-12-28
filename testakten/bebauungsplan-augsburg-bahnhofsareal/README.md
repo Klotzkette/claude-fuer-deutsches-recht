@@ -58,7 +58,7 @@ Die Mandantin ist Eigentümerin eines Gründerzeit-Mietshauses unmittelbar an de
 | 2 | Schallschutzgutachten ohne Tiefgaragenzufahrt und ohne Außenwohnbereich | § 2 Abs. 3 BauGB |
 | 3 | saP Mauersegler im falschen Zeitraum (März–Mai statt Mai–August) | § 2 Abs. 3 BauGB i. V. m. § 44 BNatSchG |
 | 4 | Stellplatzschlüssel 0,3/WE ohne tragfähiges Mobilitätskonzept | Art. 47 Abs. 2 S. 2 BayBO; § 2 Abs. 3 BauGB |
-| 5 | Vorfestlegung durch Durchführungsvertrag vom 12.05.2022 vor Aufstellungsbeschluss | § 1 Abs. 7 BauGB (BVerwG 4 C 56.84) |
+| 5 | Vorfestlegung durch Durchführungsvertrag vom 12.05.2022 vor Aufstellungsbeschluss | § 1 Abs. 7 BauGB (Ergebnisoffenheit der Abwägung prüfen) |
 | 6 | Online-Veröffentlichung Umweltbericht in Auslegung fehlt | § 4a Abs. 4 BauGB |
 | 7 | Verschattungsstudie erst nach Auslegung erstellt | § 2 Abs. 3, § 3 Abs. 2 BauGB |
 | 8 | Entwidmung § 23 AEG bei Satzungsbeschluss nicht abgeschlossen | § 38 BauGB; BVerwG 4 C 7.04 |

@@ -1,3 +1,7 @@
+## Nachprüfung der Rechtsprechung vom 28. Dezember 2026
+
+Alle 86 offenen Fundstellen wurden mit ihren 316 Verwendungen abgeglichen. Die Korrekturen betreffen unter anderem die Ehevertragskontrolle, Verbindlichkeiten bei Liquidation, Betriebsratsanhörung und den Bandenbegriff. Der [Prüfbericht](quality/source-audits/2026-12-28/README.md) nennt die sechs unbestätigten Fundstellen und ihre Ersatzbelege. Die [Einzelbefunde](quality/source-audits/2026-12-28/entscheidungen.tsv) unterscheiden Volltexte, Berichte der Gerichte und mittelbare Nachweise.
+
 ## Rechtsprechung in Skills und Werkstätten vom 26. Dezember 2026
 
 Die Aktualisierung berücksichtigt unter anderem das Revisionsurteil zum UN-Kaufrecht, die Grundsteuerurteile zu Hessen und Hamburg sowie neue Entscheidungen zu Insolvenzplänen, Heizkosten und Gerichtsstandsklauseln. Die Fachtexte unterscheiden Verfahrensstand, tragende Gründe und Grenzen der Übertragung. Der [Prüfbericht](quality/source-audits/2026-12-26/README.md) dokumentiert den Abgleich über alle Skills und Werkstätten sowie die [86 verbleibenden Nachprüfungen](quality/source-audits/2026-12-26/nachpruefen.tsv).

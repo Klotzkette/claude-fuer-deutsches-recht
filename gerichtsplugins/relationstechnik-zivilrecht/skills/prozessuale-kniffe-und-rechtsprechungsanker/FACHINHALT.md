@@ -14,7 +14,7 @@ Nutze diesen Skill, wenn die Relation nicht nur examensmäßig, sondern gerichts
 - Paragraf 287 ZPO: Schadensschätzung als Werkzeug, aber nur bei tragfähiger Grundlage.
 - Paragraf 296 ZPO: Präklusion nur mit sauberer Verzögerungs- und Verschuldensprüfung.
 - Paragraf 313 ZPO: Tatbestand, Anträge, Entscheidungsgründe und Nebenentscheidungen müssen zueinander passen.
-- BVerfG, 19.05.1992 - 1 BvR 986/91: Überraschungsentscheidungen verletzen rechtliches Gehör, wenn der Fall eine unerwartete Wendung nimmt.
+- BVerfG, Beschluss vom 19.05.1992 – 1 BvR 986/91, BVerfGE 86, 133 (144 f.). Maßgeblich ist, ob ein gewissenhafter und kundiger Beteiligter mit der entscheidenden Wendung auch bei Berücksichtigung vertretbarer Rechtsauffassungen rechnen musste. Ein allgemeiner Anspruch auf ein Rechtsgespräch besteht nicht.
 
 ## Relation als Entscheidungsmaschine
 

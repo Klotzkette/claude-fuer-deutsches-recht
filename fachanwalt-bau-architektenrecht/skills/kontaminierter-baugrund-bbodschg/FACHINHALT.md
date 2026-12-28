@@ -52,12 +52,11 @@ description: "Für Kontaminierter Baugrund: Haftung, Sanierungspflicht und Koste
 | § 26 BBodSchG | Bußgeldvorschriften | Bis 50.000 EUR bei unterlassener Anzeige |
 | KrWG § 3 / § 28 | Abfallrecht — Gefahrenabfall | Pflicht zur Entsorgungsnachweis-Führung |
 
-## Leitentscheidungen (Stand 05/2026, verifiziert dejure.org / bverwg.de)
+## Leitentscheidungen zum Bodenschutz
 
 | Gericht | Aktenzeichen | Datum | Kernaussage | Quelle |
 |---------|-------------|-------|-------------|--------|
-| BVerwG | 7 C 36.04 | 16.03.2006 | Sanierungspflicht § 4 BBodSchG — Zustandsstoererhaftung des Eigentuemers besteht auch ohne eigenes Verschulden; Verhältnismäßigkeit der Behörden-Anordnung | bverwg.de |
-| BVerfG | 1 BvR 242/91 | 16.02.2000 | Zustandshaftung Grundstueckseigentuemer — verfassungsrechtliche Grenze bei Unverhaeltnismaessigkeit ueberbordender Kosten gegenueber Verkehrswert | bundesverfassungsgericht.de |
+| BVerfG | 1 BvR 242/91 und 1 BvR 315/99 | 16.02.2000 | Eigentümerhaftung für Altlasten aus der Sachherrschaft. Bei der Zumutbarkeit ist der Verkehrswert nach Sanierung ein Anhaltspunkt. Heute § 4 Abs. 3 BBodSchG gesondert prüfen. | [Beschluss, Rn. 51–59](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2000/02/rs20000216_1bvr024291.html) |
 | BGH (V. Zivilsenat, st. Rspr.) | Aufklaerungspflicht zu Altlasten | — | Schadensersatz bei verschwiegener Altlast bei Grundstueckskauf, c.i.c. § 311 Abs. 2 BGB; konkrete Aktenzeichen vor Ausgabe per dejure.org verifizieren | dejure.org / BGH-Datenbank |
 | BVerwG, Urteil | 4 C 4.17 | 24.05.2018 | Bei wesentlich höherer Umweltrelevanz des zugelassenen Vorhabens die Vorprüfung erneut hinterfragen. Der Freileitungsfall entscheidet keine Altlastenhaftung. | [Rn. 18–21](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-WBRE201800515.zip) |
 

@@ -62,7 +62,7 @@ description: "Für Statthaftigkeit Paragraf 47 VwGO: ordnet Norm, Beweislast und
 ### Regelfall
 - FNP ist Selbstbindung der Gemeinde, kein Rechtsetzungsakt mit Außenwirkung
 - Bürger kann sich nicht unmittelbar darauf berufen
-- BVerwG, Urteil vom 26.4.2007 – 4 CN 3.06 (st. Rspr.)
+- BVerwG, Urteil vom 26.04.2007 – 4 CN 3.06, Rn. 11 ff. § 47 Abs. 1 Nr. 1 VwGO analog bei Darstellungen des Flächennutzungsplans mit Ausschlusswirkung nach § 35 Abs. 3 Satz 3 BauGB. Bei Windenergie das Übergangsrecht nach § 245e BauGB prüfen.
 - Normenkontrolle gegen FNP regelmäßig unstatthaft
 
 ### Begrenzte Ausnahme für die Ausschlussentscheidung
@@ -123,7 +123,7 @@ Gezielter Abgleich am 16.10.2026: [Paragraf 47 VwGO](https://www.gesetze-im-inte
 - BauGB §§ 8 10 11 12 13 13a 30 35 246
 - BayAGVwGO Art. 5
 - BayBO Art. 81
-- BVerwG, Urteil vom 26.4.2007 – 4 CN 3.06 (FNP Windenergie Konzentration)
+- BVerwG, Urteil vom 26.04.2007 – 4 CN 3.06, Rn. 11 ff. § 47 Abs. 1 Nr. 1 VwGO analog bei Darstellungen des Flächennutzungsplans mit Ausschlusswirkung nach § 35 Abs. 3 Satz 3 BauGB. Bei Windenergie das Übergangsrecht nach § 245e BauGB prüfen.
 - BVerwG, Urteil vom 18.11.2010 – 4 CN 3.10 (Präklusion)
 - BVerwG, Beschluss vom 31.1.2017 – 4 BN 28.16 (Antragsbefugnis Nachbar)
 

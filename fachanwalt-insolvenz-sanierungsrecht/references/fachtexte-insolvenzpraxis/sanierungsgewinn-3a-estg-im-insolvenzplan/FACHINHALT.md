@@ -47,7 +47,7 @@ Kaltstart-Fragen:
 - Paragraph 3a Absatz 3 EStG — Verrechnungsreihenfolge; verdraengt Mindestbesteuerung.
 - Paragraph 7b GewStG — Gewerbesteuer-Parallel.
 - Paragraph 251 AO — Steuern im Insolvenzverfahren.
-- BFH, Urteil vom 26.02.2003 — II R 19/01: Verbindlichkeiten bleiben zivilrechtlich über die Liquidation hinaus bestehen; blosse Vermögenslosigkeit begruendet keine Ausbuchung — zur Abgrenzung Sanierungsertrag vs. Ausbuchung mangels Schuldner.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 
 ## / Schritt für Schritt
 
@@ -182,7 +182,7 @@ Paragraph 222 AO.
 
 ### Rechtsprechung (verifiziert)
 
-- **BFH, Urt. v. 26.02.2003 — II R 19/01** — Verbindlichkeiten bleiben zivilrechtlich auch in Liquidation bestehen.
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - **BFH, Urt. v. 30.11.2011 — I R 100/10, DStR 2012, 450** — Passivierung nur bei wirtschaftlicher Belastung.
 - **BFH, Urt. v. 19.08.2020 — XI R 32/18, BStBl. II 2021, 279** — Paragraph 5 Absatz 2a EStG bei Rangrücktritt.
 - **FG Koeln, Urt. v. 06.03.2012 — 13 K 3006/11, GmbHR 2012, 977** — Os. 7: Bei Liquidation rangruecktrittsbehaftete Verbindlichkeit passiviert bis Loeschung; rechtstheoretisch entstehender Gewinn mangels Steuersubjekt nicht steuerpflichtig (vorgehend zu BFH I R 34/12).

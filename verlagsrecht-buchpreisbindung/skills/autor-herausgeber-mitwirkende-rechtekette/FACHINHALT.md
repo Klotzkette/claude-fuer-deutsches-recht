@@ -130,7 +130,7 @@ Für jede Komponente prüfen:
 - UrhG §§ 4, 8, 9: https://dejure.org/gesetze/UrhG/8.html
 - UrhG § 32d: https://dejure.org/gesetze/UrhG/32d.html
 - DSM-Richtlinie 2019/790 Art. 19: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L0790
-- BGH, Urt. v. 20.01.1994 – I ZR 322/91 (Miturheber Sammelwerk): https://www.bgh.de
+- Für Auswahl oder Anordnung die eigene geistige Schöpfung nach [§ 4 UrhG](https://www.gesetze-im-internet.de/urhg/__4.html) prüfen. Die Rechte an den Einzelbeiträgen bleiben bestehen. Miturheberschaft setzt nach [§ 8 UrhG](https://www.gesetze-im-internet.de/urhg/__8.html) gemeinsam geschaffenes Werk und fehlende gesonderte Verwertbarkeit der Anteile voraus. Bei verbundenen Werken § 9 UrhG prüfen.
 - VerlG §§ 28 ff.: https://www.gesetze-im-internet.de/verlg/
 
 ## Output-Formate

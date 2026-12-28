@@ -42,9 +42,9 @@ description: "Für Erforderlichkeit Paragraf 1 Abs. 3 BauGB: ordnet Norm, Beweis
 ## Schritt 3 — Gefälligkeitsplanung
 
 ### Definition
-- Planung, die ausschließlich oder überwiegend privaten Interessen eines Investors dient
+- Private Interessen dürfen den Anstoß geben. Entscheidend ist das Fehlen eines tragfähigen eigenen Planungsziels der Gemeinde.
 - Ohne eigenständige städtebauliche Rechtfertigung
-- BVerwG, Urteil vom 11.3.1988 – 4 C 56.84
+- BVerwG, Urteil vom 27.03.2013 – 4 CN 7.11, Rn. 10. Entscheidend ist, ob die Gemeinde mit der Planung ein eigenes städtebauliches Ziel verfolgt. Die Initiative eines Investors allein belegt keine unzulässige Gefälligkeitsplanung.
 
 ### Indizien
 - Initiative ging vom Investor aus, nicht von der Stadt
@@ -85,7 +85,7 @@ description: "Für Erforderlichkeit Paragraf 1 Abs. 3 BauGB: ordnet Norm, Beweis
 
 ### Grundsätzlich unzulässig
 - Negativplanung verstößt gegen § 1 Abs. 3 BauGB
-- BVerwG, Urteil vom 18.12.1990 – 4 C 16.88
+- BVerwG, Urteil vom 27.03.2013 – 4 CN 7.11, Rn. 9–12. Auch bei Ausschluss bestimmter Nutzungen die positive städtebauliche Konzeption und ihren Bezug zur Festsetzung prüfen.
 
 ### Ausnahme positiver Auffangbereich
 - Wenn die Verhinderung des Vorhabens nur Teil eines breiteren positiven Konzepts ist
@@ -135,8 +135,8 @@ description: "Für Erforderlichkeit Paragraf 1 Abs. 3 BauGB: ordnet Norm, Beweis
 ## Quellen
 
 - BauGB § 1 Abs. 3, § 1 Abs. 7, § 8, § 12, § 215
-- BVerwG, Urteil vom 11.3.1988 – 4 C 56.84 (Gefälligkeitsplanung)
-- BVerwG, Urteil vom 18.12.1990 – 4 C 16.88 (Negativplanung)
+- BVerwG, Urteil vom 27.03.2013 – 4 CN 7.11, Rn. 10. Entscheidend ist, ob die Gemeinde mit der Planung ein eigenes städtebauliches Ziel verfolgt. Die Initiative eines Investors allein belegt keine unzulässige Gefälligkeitsplanung.
+- BVerwG, Urteil vom 27.03.2013 – 4 CN 7.11, Rn. 9–12. Auch bei Ausschluss bestimmter Nutzungen die positive städtebauliche Konzeption und ihren Bezug zur Festsetzung prüfen.
 - BVerwG, Urteil vom 27.3.2013 – 4 CN 7.11 (Vorhabenbezogener B-Plan)
 - BVerwG, Urteil vom 26.3.2009 – 4 C 21.07 (Erforderlichkeitsmaßstab)
 

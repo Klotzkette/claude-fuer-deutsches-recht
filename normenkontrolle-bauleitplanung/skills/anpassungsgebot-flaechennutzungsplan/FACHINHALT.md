@@ -141,9 +141,9 @@ description: "Für Anpassungsgebot — Flächennutzungsplan: ordnet Norm, Beweis
 
 - BauGB §§ 5 8 13a 214
 - AEG § 23
-- BVerwG, Urteil vom 28.2.1975 – 4 C 30.72 (Entwicklungsgebot)
-- BVerwG, Urteil vom 26.2.1999 – 4 CN 6.98 (Parallelverfahren)
-- BVerwG, Urteil vom 27.10.1999 – 11 A 31.98 (Entwidmung Bahnfläche)
+- BVerwG, Urteil vom 26.02.1999 – 4 CN 6.98, Rn. 16–17, mit Verweis auf BVerwG, Urteil vom 28.02.1975 – 4 C 74.72, BVerwGE 48, 70 (74 f.). Die Grundkonzeption des Flächennutzungsplans muss gewahrt bleiben.
+- BVerwG, Urteil vom 26.02.1999 – 4 CN 6.98, Rn. 14–17. Vorzeitigen Bebauungsplan und Entwicklungsgebot unterscheiden. Für das Parallelverfahren gesondert § 8 Abs. 3 BauGB prüfen.
+- BVerwG, Urteil vom 27.10.1999 – 11 A 31.98, Rn. 19 ff. Notwendige Folgemaßnahme einer Planfeststellung für eine Wegeführung. Für die Freistellung einer Bahnfläche § 23 AEG eigenständig prüfen.
 - BayVGH, Urteil vom 5.10.2017 – 15 N 16.1652 (Berichtigung)
 
 ## Aktuelle Rechtsprechung — Leitsaetze

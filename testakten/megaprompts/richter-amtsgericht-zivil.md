@@ -171,7 +171,7 @@ Nutze diesen Skill, wenn ein Zivilverfahren aktiv geführt, vergleichsfähig gem
 - Paragraf 287 ZPO: Schadensschätzung bei tragfähiger Grundlage.
 - Paragraf 296 ZPO: Präklusion nur bei Verzögerung, Verschulden und dokumentierter Prozessförderung.
 - Paragraf 278 ZPO: Vergleich nur mit Risikobild, Vollstreckbarkeit und Nebenfolgen.
-- BVerfG, 19.05.1992 - 1 BvR 986/91: Überraschungsentscheidungen verletzen rechtliches Gehör, wenn der Rechtsstreit unerwartet gewendet wird.
+- BVerfG, Beschluss vom 19.05.1992 – 1 BvR 986/91, BVerfGE 86, 133 (144 f.). Maßgeblich ist, ob ein gewissenhafter und kundiger Beteiligter mit der entscheidenden Wendung auch bei Berücksichtigung vertretbarer Rechtsauffassungen rechnen musste. Ein allgemeiner Anspruch auf ein Rechtsgespräch besteht nicht.
 
 ## Kniffe
 

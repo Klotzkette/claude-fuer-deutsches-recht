@@ -92,7 +92,7 @@ Im Schlussvortrag arbeiten Sie strukturiert: erstes Kriterium, Beleg, Bewertung;
 
 ## Quellen Stand 06/2026
 
-- BGH, Urteil vom 30.07.1999, 1 StR 618/98, BGHSt 45, 164 (methodische Grundlage in der Rechtsprechung).
+- BGH, Urteil vom 30.07.1999 – 1 StR 618/98, BGHSt 45, 164. Aussagepsychologische Gutachten müssen die Entstehung der Aussage und alternative Erklärungen untersuchen. Realkennzeichen dürfen nicht schematisch angewandt werden.
 - Undeutsch, U., Undeutsch-Hypothese (psychologische Grundlagenliteratur, generisch).
 - Steller, M., Koehnken, G., Criteria-Based Content Analysis (CBCA), Methodik der 19 Kriterien (Lehrbuch-Bezug, generisch).
 - Volbert, R., Steller, M., zur Anwendung von CBCA in der forensischen Praxis (generisch).

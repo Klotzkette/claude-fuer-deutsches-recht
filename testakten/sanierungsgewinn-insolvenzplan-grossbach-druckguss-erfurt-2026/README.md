@@ -123,7 +123,7 @@ sanierungsgewinn-insolvenzplan-grossbach-druckguss-erfurt-2026/
 - § 60 InsO — Haftung des Insolvenzverwalters: https://dejure.org/gesetze/InsO/60.html
 - § 370 AO — Steuerhinterziehung: https://dejure.org/gesetze/AO/370.html
 - FG Köln, Urteil vom 04.11.2025 — 12 K 1413/25 (materielle Voraussetzungen des Sanierungsertrags und ex-ante-Sanierungseignung; kein allgemeiner Fristenanker)
-- BFH, Urteil v. 26.02.2003 — II R 19/01 (Verbindlichkeiten bleiben über Liquidation hinaus)
+- [BFH, Urteil vom 05.02.2014 – I R 34/12, Leitsätze 1 und 3](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-STRE201450214.zip). Bei der Prüfung einer verbindlichen Auskunft hielt der BFH die fehlende Passivierung einer Gesellschafterverbindlichkeit mangels wirtschaftlicher Belastung für nicht evident rechtsfehlerhaft. Daraus folgt keine allgemeine Regel zum Fortbestand von Schulden nach Löschung.
 - FG Köln, Urteil v. 06.03.2012 — 13 K 3006/11, GmbHR 2012, 977 (vorgehend zu BFH I R 34/12) — Liquidation, Rangrücktritt und Steuerausfall mangels Körperschaftsteuersubjekt; relevanter Querverweis für das nachrangige Gesellschafterdarlehen Friedhelm Grossbach (4 Mio EUR), falls der Plan-Pfad scheitert und eine Liquidationslösung diskutiert wird.
 - OFD Frankfurt a. M. (Liquidationsbeschluss kein konkludenter Verzicht)
 

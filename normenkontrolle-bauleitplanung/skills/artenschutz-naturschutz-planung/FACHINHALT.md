@@ -32,7 +32,7 @@ description: "Für Artenschutz und Naturschutz in der Bauleitplanung: ordnet Nor
 - Sachverständige mit nachgewiesener Qualifikation
 - Begehung in der jeweils relevanten Jahreszeit
 - Dokumentation mit Karten, Fotos, Artenlisten
-- BVerwG, Urteil vom 9.7.2008 – 9 A 14.07 (saP-Anforderungen)
+- BVerwG, Urteil vom 09.07.2008 – 9 A 14.07, Rn. 62. Artenschutz im Planfeststellungsverfahren anhand von Erhebungen vor Ort und vorhandenen Erkenntnissen einschließlich Literatur beurteilen. Übertragbarkeit auf die Bauleitplanung prüfen.
 
 ## Schritt 3 — Stadtbezogene Arten
 
@@ -165,7 +165,7 @@ description: "Für Artenschutz und Naturschutz in der Bauleitplanung: ordnet Nor
 - BauGB §§ 1a 2 1 Abs. 7 9
 - FFH-Richtlinie 92/43/EWG
 - Vogelschutz-Richtlinie 2009/147/EG
-- BVerwG, Urteil vom 9.7.2008 – 9 A 14.07 (saP)
+- BVerwG, Urteil vom 09.07.2008 – 9 A 14.07, Rn. 62. Artenschutz im Planfeststellungsverfahren anhand von Erhebungen vor Ort und vorhandenen Erkenntnissen einschließlich Literatur beurteilen. Übertragbarkeit auf die Bauleitplanung prüfen.
 - BVerwG, Urteil vom 6.11.2013 – 9 A 14.12 (FCS)
 - BVerwG, Urteil vom 23.4.2014 – 9 A 25.12 (Tötungsverbot)
 - BayVGH, Urteil vom 30.3.2017 – 14 N 16.1112 (Stadtarten)

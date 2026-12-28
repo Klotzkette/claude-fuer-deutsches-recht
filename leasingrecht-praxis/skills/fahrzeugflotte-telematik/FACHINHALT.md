@@ -93,7 +93,7 @@ description: "Für Fahrzeugflotte und Telematik: Datenstrategie und Compliance: 
 - § 26 BDSG: https://www.gesetze-im-internet.de/bdsg_2018/__26.html
 - § 87 I Nr. 6 BetrVG (Mitbestimmung Überwachung): https://www.gesetze-im-internet.de/betrvg/__87.html
 - Art. 83 DSGVO (Bußgelder): https://eur-lex.europa.eu
-- BAG 29.06.2004 – 1 ABR 21/03 (Mitbestimmung IT-Kontrolle): https://openjur.de
+- BAG, Beschluss vom 29.06.2004 – 1 ABR 21/03, Rn. 25 ff. ([Volltextkopie](https://www.anwalt24.de/urteile/bag/2004-06-29/1-abr-21_03)). Verhältnismäßigkeit einer betrieblichen Videoüberwachung prüfen. Für Fahrzeugtelematik Erfassungsumfang, Zweck und Zugriff gesondert bewerten.
 
 ## Output-Formate
 

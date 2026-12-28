@@ -7,6 +7,7 @@ import { gunzipSync } from 'node:zlib';
 const pin = JSON.parse(fs.readFileSync(new URL('./data/werkstatt-vorfassungen-20261127.json', import.meta.url)));
 const kostenhilfePin = JSON.parse(fs.readFileSync(new URL('./data/kostenhilfe-20261225.json', import.meta.url)));
 const caseLawPin = JSON.parse(fs.readFileSync(new URL('./data/rechtsprechung-20261226.json', import.meta.url)));
+const decisionsPin = JSON.parse(fs.readFileSync(new URL('./data/urteile-20261228.json', import.meta.url)));
 const followupPin = JSON.parse(fs.readFileSync(new URL('./data/nachpruefung-entscheidungen.json', import.meta.url)));
 const citationPin = JSON.parse(fs.readFileSync(new URL('./data/entscheidungsnachweise-20261217.json', import.meta.url)));
 const familyPin = JSON.parse(fs.readFileSync(new URL('./data/familienrecht-kurs-vorfassungen.json', import.meta.url)));
@@ -25,6 +26,7 @@ function loadReviews(root, descriptor) {
 
 export function workshopReviews(root) {
   return {
+    decisions: loadReviews(root, decisionsPin),
     caseLaw: loadReviews(root, caseLawPin),
     previous: loadReviews(root, pin),
     family: loadReviews(root, familyPin),
@@ -53,7 +55,7 @@ function restore(row, plugin, content) {
 export function reviewedWorkshop(records, relative, plugin, content, expected) {
   // Jede einschlägige Stufe verifizieren, auch bei einer Prüfung der aktuellen Fassung.
   let matched = digest(content) === expected;
-  for (const stage of [records.caseLaw, records.kostenhilfe, records.followup, records.citations, records.family, records.previous]) {
+  for (const stage of [records.decisions, records.caseLaw, records.kostenhilfe, records.followup, records.citations, records.family, records.previous]) {
     const row = stage?.[relative];
     if (!row) continue;
     const previous = restore(row, plugin, content);

@@ -103,7 +103,7 @@ Behandelt den **Ablieferungsprozess** im Verlagsvertrag: Was der Autor abliefern
 - VerlG §§ 2–5: https://www.gesetze-im-internet.de/verlg/
 - BGB §§ 280, 286: https://dejure.org/gesetze/BGB/286.html
 - UrhG § 14 (Entstellungsverbot): https://dejure.org/gesetze/UrhG/14.html
-- BGH, Urt. v. 03.07.1997 – I ZR 52/95 (Autorenvertrag Verzug): https://www.bgh.de
+- Die Ablieferungsfrist nach Vertrag und [§ 11 VerlG](https://www.gesetze-im-internet.de/verlg/__11.html) bestimmen. Bei Verspätung Nachfrist mit Ablehnungserklärung, Ausnahmen und Erheblichkeit nach [§ 30 Abs. 1–3 VerlG](https://www.gesetze-im-internet.de/verlg/__30.html) prüfen. Verzugsrechte bleiben nach Absatz 4 unberührt.
 - Schricker/Loewenheim, Urheberrecht, § 31 Rn. 12 ff. (Nutzungsrechte im Verlagsvertrag)
 
 ## Output-Formate

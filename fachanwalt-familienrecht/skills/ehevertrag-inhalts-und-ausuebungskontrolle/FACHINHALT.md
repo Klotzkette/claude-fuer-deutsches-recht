@@ -20,7 +20,7 @@ Ein notarieller Vertrag schließt oder begrenzt Unterhalt, Versorgungsausgleich 
 ## Rechtsprechungsanker
 
 - BGH, Urteil vom 11. Februar 2004 - XII ZR 265/02: Zuerst ist in einer Gesamtwürdigung der Vereinbarung, der Umstände ihres Zustandekommens und der geplanten Lebensgestaltung nach Paragraf 138 BGB zu prüfen, ob der Kernbereich der Scheidungsfolgen evident einseitig abbedungen wurde. Hält der Vertrag stand, folgt getrennt die Ausübungskontrolle nach Paragraf 242 BGB anhand der Verhältnisse beim Scheitern der Ehe.
-- BGH, Urteil vom 17. Mai 2006 - XII ZR 250/03: Die Kontrolle darf nicht bei der isolierten Betrachtung einzelner Klauseln stehen bleiben; Kompensation, subjektive Imparität und tatsächliche Ehegestaltung gehören in die Gesamtwürdigung.
+- BGH, Beschluss vom 15.03.2017 – XII ZB 109/16, Rn. 38–40 ([Volltextkopie](https://www.anwalt24.de/urteile/bgh/2017-03-15/xii-zb-109_16)). Bei Vertragsschluss alle Klauseln zusammen würdigen. Auch bei einseitiger Lastenverteilung bedarf es für § 138 Abs. 1 BGB zusätzlicher Anhaltspunkte für eine subjektive Vertragsdisparität. Die spätere Ausübungskontrolle nach § 242 BGB gesondert prüfen.
 
 ## Prüfprogramm
 

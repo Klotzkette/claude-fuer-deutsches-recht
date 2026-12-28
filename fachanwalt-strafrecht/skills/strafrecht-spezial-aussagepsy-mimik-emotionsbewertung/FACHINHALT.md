@@ -64,14 +64,14 @@ Im Plaedoyer methodisch und respektvoll: "Es ist eine menschliche und legitime T
 ## Mustertexte
 
 **Mustersatz für Revisionsbegruendung:**
-"Die Beweiswuerdigung des Landgerichts (Urteilsumdruck S. [X]) stuetzt sich im Wesentlichen auf den persönlichen Eindruck, den die Zeugin in der Hauptverhandlung gemacht habe. Eine methodische Prüfung der Aussage anhand der Realkennzeichen, der Konstanz und der Aussagegenese fehlt. Damit ist die Beweiswuerdigung in einer Aussage-gegen-Aussage-Konstellation luckenhaft (BGH, Urt. v. 30.07.1999, 1 StR 618/98, BGHSt 45, 164)."
+"Das Urteil stützt sich auf den persönlichen Eindruck der Zeugin (S. [X]). Es lässt den entscheidungserheblichen Widerspruch zwischen [Angabe A] und [Angabe B] offen, obwohl [konkrete Auswirkung]. Diese Lücke ist anhand der Urteilsgründe darzulegen. BGH, Urteil vom 30.07.1999 – 1 StR 618/98, BGHSt 45, 164, betrifft die fachlichen Anforderungen an ein Gutachten. Aus dem Fehlen einer Merkmalsliste allein folgt kein Rechtsfehler."
 
 **Mustersatz für Plaedoyer:**
 "Bitte verzeihen Sie, wenn ich Ihnen widerspreche: Auch das geuebte Auge erkennt Luegen nicht. Die Luegenerkennungsforschung ist hier seit Jahrzehnten konsistent. Polizeiliche Erfahrung und richterliche Routine bringen statistisch keinen relevanten Vorteil gegenueber dem Zufall. Das macht die Eindrucksbewertung nicht wertlos — sie ist menschlich und unvermeidbar. Aber sie ersetzt nicht die methodische Prüfung. Und diese ist hier nicht im Sinne der Hypothesen-gegen-Hypothesen-Methode geleistet."
 
 ## Quellen Stand 06/2026
 
-- BGH, Urteil vom 30.07.1999, 1 StR 618/98, BGHSt 45, 164 (methodische Anforderung an Beweiswuerdigung, nicht Eindrucksbewertung).
+- BGH, Urteil vom 30.07.1999 – 1 StR 618/98, BGHSt 45, 164. Aussagepsychologische Gutachten müssen die Entstehung der Aussage und alternative Erklärungen untersuchen. Realkennzeichen dürfen nicht schematisch angewandt werden.
 - BGH zur Unzulaessigkeit des Polygraphen als Beweismittel (Aktenzeichen mit aktueller BGH-Linie verifizieren).
 - Bond, C. F., DePaulo, B. M., Meta-Analyse zur Luegenerkennung (psychologische Standardliteratur, generisch).
 - Ekman, P., micro expressions (Lehrbuch-Bezug, in der Wissenschaft umstritten, generisch).

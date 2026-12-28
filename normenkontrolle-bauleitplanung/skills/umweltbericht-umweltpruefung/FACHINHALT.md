@@ -162,7 +162,7 @@ description: "Für Umweltbericht und Umweltprüfung: ordnet Norm, Beweislast und
 - BNatSchG §§ 34 44
 - UVPG (BGBl. I 2017 S. 2808 zuletzt geändert)
 - BVerwG, Urteil vom 24.3.2010 – 4 CN 3.09 (Umweltbericht)
-- BVerwG, Urteil vom 9.4.2008 – 4 CN 1.07 (saP B-Plan)
+- BVerwG, Urteil vom 09.04.2008 – 4 CN 1.07, Rn. 20–21. Welche Belange musste die Gemeinde bei der Planung erkennen, ermitteln und bewerten (§ 2 Abs. 3 BauGB)?
 
 ## Aktuelle Rechtsprechung — Leitsaetze
 
