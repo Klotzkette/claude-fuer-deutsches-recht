@@ -172,7 +172,7 @@ class Fundstellen(unittest.TestCase):
         for name, lines in bindings.items():
             with self.subTest(name=name):
                 row = files[name]
-                data = (ROOT / name).read_bytes()
+                data = vor_beitraegen(ROOT, name, (ROOT / name).read_bytes(), row['plugin'])
                 old = restore_reviewed(name, data, row, row['plugin']).decode().splitlines()
                 new = data.decode().splitlines()
                 self.assertEqual(len(new), len(old))
@@ -190,9 +190,11 @@ class Fundstellen(unittest.TestCase):
                     if 'Bestandsdatenauskunft II' in line:
                         self.assertIn('BVerfGE 155, 119', line, name)
             if name.startswith('beratungshilfe-prozesskostenhilfe/') or name.endswith('/beratungshilfe-prozesskostenhilfe.md'):
+                # Der Volltext steht auch außerhalb von openJur. Beide Links gehören zusammen.
                 text = (ROOT / name).read_text(encoding='utf-8')
-                self.assertNotIn('10 UF 1456/15', text, name)
-                self.assertNotIn('openjur.de/u/2285973', text, name)
+                self.assertIn('10 UF 1456/15', text, name)
+                self.assertIn('ra.de/olgnuer/beschluss-10-uf-145615-2016-03-07', text, name)
+                self.assertIn('openjur.de/u/2285973', text, name)
 
     def test_register(self):
         def read(name):

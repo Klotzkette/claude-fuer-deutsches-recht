@@ -83,7 +83,8 @@ class WerkstattRevisionTests(unittest.TestCase):
             put(fixture, archive, (root / archive).read_bytes())
             for pin in (workshop.KOSTENHILFE_PIN, workshop.CASELAW_PIN, workshop.URTEILE_PIN,
                         workshop.ANKER_PIN, workshop.GVG_PIN, workshop.FORMAT_PIN,
-                        workshop.HAERTE_PIN, workshop.BEITRAEGE_PIN, workshop.SCHREIBWEISE_PIN):
+                        workshop.HAERTE_PIN, workshop.BEITRAEGE_PIN, workshop.SCHREIBWEISE_PIN,
+                        workshop.VORSORGE_PIN):
                 recent = Path(pin["path"])
                 put(fixture, recent, (root / recent).read_bytes())
             for name, row in rows.items():
