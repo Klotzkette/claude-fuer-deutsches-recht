@@ -40,6 +40,18 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def vor_formatvorlagen(path: str, data: bytes) -> bytes:
+    """Nur den zusätzlichen ODT-Zweig aus #790 vor der älteren Prüfung zurückführen."""
+    if (path != "scripts/build-testakte-gesamt-pdf.py"
+            or sha(data) != "6d09ab31eda764035fcb41465bc9a106917e21223c82688f1268806608fa91b9"):
+        return data
+    lines = data.splitlines(keepends=True)
+    previous = b"".join(lines[:889] + lines[897:])
+    if sha(previous) != "8c4aa814ca1754a281b2f6c8c2586edc29066ec52e79962adfb48da3b816155e":
+        raise ValueError(f"Generator vor den Formatvorlagen nicht bytegleich rekonstruierbar: {path}")
+    return previous
+
+
 def vor_scheidungsdrama(path: str, data: bytes) -> bytes:
     """Exakte Generatorstände aus 8af94edac auf die unmittelbare Vorfassung zurückführen."""
     if (path == "scripts/build-testakte-gesamt-pdf.py"
@@ -86,6 +98,7 @@ def checked_file(root, record, *, generator=False):
         raise ValueError(f"Reguläre Quelle fehlt: {path}")
     data = file.read_bytes()
     if generator and sha(data) != record["sha256"]:
+        data = vor_formatvorlagen(path.as_posix(), data)
         data = vor_scheidungsdrama(path.as_posix(), data)
     digest = sha(data)
     if digest != record["sha256"]:

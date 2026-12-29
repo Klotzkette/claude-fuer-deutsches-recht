@@ -23,7 +23,10 @@ from PIL import Image
 from pypdf import PdfReader
 import pdfplumber
 
-from bav_konzern_verify import verify_inventory, INVENTORY, PARTNERAKTEN_ADDITIONS, sha, vor_scheidungsdrama, checked_file
+from bav_konzern_verify import (
+    verify_inventory, INVENTORY, PARTNERAKTEN_ADDITIONS, sha, vor_formatvorlagen,
+    vor_scheidungsdrama, checked_file,
+)
 from testakte_file_filter import include_in_working_dump
 from testakte_grundakte import check_intake_member
 from testakte_einzelpdf_common import document_arcname_pairs
@@ -263,7 +266,17 @@ def mutation_regression(root):
             addition = PARTNERAKTEN_ADDITIONS.get(name)
             path = copy / name
             current = path.read_bytes()
-            original = vor_scheidungsdrama(name, current)
+            predecessor = vor_formatvorlagen(name, current)
+            if name == "scripts/build-testakte-gesamt-pdf.py" and b"formatvorlagen-paradebeispiele" in current:
+                assert predecessor != current
+                assert vor_formatvorlagen("anderer/pfad.py", current) == current
+                assert b"formatvorlagen-paradebeispiele" not in predecessor
+                path.write_bytes(current.replace(b"formatvorlagen-paradebeispiele", b"fremde-akte", 1))
+                rejected()
+                path.write_bytes(predecessor)
+                assert sha(checked_file(copy, generator, generator=True)) == generator["sha256"]
+                path.write_bytes(current)
+            original = vor_scheidungsdrama(name, predecessor)
             if current != original:
                 assert sha(checked_file(copy, generator, generator=True)) == generator["sha256"]
                 assert vor_scheidungsdrama("anderer/pfad.py", current) == current

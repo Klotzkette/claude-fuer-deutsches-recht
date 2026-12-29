@@ -6,6 +6,7 @@ on:
       - 'bav-strategie-konzern/**'
       - 'testakten/bav-*/**'
       - 'scripts/*bav*'
+      - 'scripts/build-testakte-gesamt-pdf.py'
       - '.claude-plugin/marketplace.json'
       - 'scripts/build-skill-quality-release.py'
       - 'scripts/validate-release-zips.py'

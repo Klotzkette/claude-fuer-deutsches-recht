@@ -1,5 +1,7 @@
 ## Werkstatt-Prompts und frühere Änderungsvorschläge
 
+Die Prüfung der vier bAV-Konzernakten rekonstruiert den früheren PDF-Generator auch nach der Ergänzung der 23 Formatbeispiele. Änderungen an diesem Generator lösen die bAV-Prüfung erneut aus.
+
 Die Paketprüfungen gleichen den aktuellen Werkstatttext mit dem Nachweis der Gegenprobe und die daraus rekonstruierte frühere Fassung mit dem damaligen Prüfprofil ab. Die bisherigen Prüfsummen bleiben erhalten. In vier arbeitsrechtlichen Werkstätten ist das Wort „Paragraf“ in der gemeinsamen Gegenprobe ausgeschrieben. Die Arbeitsmappenansicht des Verarbeitungsverzeichnisses findet Liberation Serif nun in beiden üblichen Linux-Verzeichnissen.
 
 Die [Arbeitsfassungen](docs/werkstattprompts/README.md) enthalten Gegenproben für 347 Werkstatttexte. Das [Vorgangsregister](docs/vorgangshistorie/2026-12-29.md) verbindet die GitHub-Historie bis #791 mit den einzelnen Hinweisen von Codex.
