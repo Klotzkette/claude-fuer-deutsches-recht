@@ -157,3 +157,5 @@ Schritt 6: E-Mail-Zusammenfassung binnen 48 h an Mandanten
 - `vergleichsverhandlung-strategie` — Vergleich nach Abmahnung
 
 > Quellenregel: Entscheidungen nur nach Prüfung einer amtlichen oder frei zugänglichen Quelle mit Gericht, Entscheidungsform, Datum, Aktenzeichen und tragender Aussage ausgeben.
+
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.

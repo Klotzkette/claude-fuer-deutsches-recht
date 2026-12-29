@@ -28,12 +28,11 @@ Das Modell benötigt:
 
 1. **Anspruchsgrundlage**: materiell-rechtlicher Anspruch (z. B. Paragraf 8 UWG, Paragraf 97 UrhG,
  Paragraf 1004 BGB analog, Paragrafen 823, 1004 BGB)
-2. **Dringlichkeit**: Wann hat der Antragsteller Kenntnis erlangt? (1-Monats-Frist im UWG;
- sonstige Materie: je nach Eilbedürftigkeit)
+2. **Dringlichkeit**. Kenntnis und sämtliche Zwischenschritte belegen. Die Vermutung des § 12 Abs. 1 UWG und die Praxis des angerufenen Gerichts gesondert prüfen. Keine starre Monatsfrist auf Äußerungssachen übertragen.
 3. **Glaubhaftmachungsmittel**: eidesstattliche Versicherung, Urkunden, Screenshots,
  Sachverständigengutachten
-4. **Gericht**: zuständiges LG (sachliche Zuständigkeit bei Streitwert > EUR 10.000 i. d. F. seit 1.1.2026;
- UWG: Paragraf 14 UWG; Veröffentlichungsstreitigkeiten ohne Rücksicht auf Streitwert ausschließlich LG Paragraf 71 Abs. 2 Nr. 7 GVG; spezialisierte Pressekammern Paragraf 72a Abs. 1 Nr. 5 GVG)
+4. **Gericht**. Gericht der Hauptsache bestimmen (§§ 937, 943 ZPO). Sonderzuständigkeiten vor der Wertgrenze prüfen, etwa § 14 UWG und § 71 Abs. 2 Nr. 7 GVG. Die Spezialisierung folgt aus § 72a Abs. 1 Nr. 5 GVG.
+   Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
 5. **Gegnerische Schutzschrift**: liegt eine bekannte Schutzschrift im ZSSR vor?
 
 ## Rechtlicher Rahmen
@@ -133,6 +132,8 @@ Urteilsverfügung nach mündlicher Verhandlung beantragen, um Paragraf 945 ZPO-R
  ZPO); rechtzeitige Verlängerung beachten.
 - **Berufsrecht**: Paragraf 43a Abs. 2 BRAO – keine Interessenkollision bei paralleler Abmahnung
  mehrerer Mitbewerber; Paragraf 203 StGB – Mandantendaten sichern.
+
+Im Eilverfahren das Gericht der Hauptsache nach §§ 937, 943 ZPO bestimmen. § 942 Abs. 1 ZPO setzt einen im Bezirk belegenen Streitgegenstand und besondere Dringlichkeit voraus. Örtlichen Gerichtsstand, Spezialisierung nach § 72a Abs. 1 Nr. 5 GVG und Ausnahmen für Protokollerklärungen (§ 78 Abs. 3, §§ 936, 920 Abs. 3 ZPO) gesondert prüfen. Für die Einordnung siehe [Äußerung, Bewertung oder Foto](../../references/veroeffentlichungen-und-zustaendigkeit.md).
 
 ## Quellenpflicht
 

@@ -304,3 +304,5 @@ Bevor die Handlungsempfehlung ausgesprochen wird, klaere:
 ---
 
 > Quellenregel: Entscheidungen nur nach Prüfung einer amtlichen oder frei zugänglichen Quelle mit Gericht, Entscheidungsform, Datum, Aktenzeichen und tragender Aussage ausgeben.
+
+Trenne den Anspruch des Fotografen aus dem UrhG vom Schutz der abgebildeten Person. Bei rein urheberrechtlicher Bildverwertung oder unterlassener Urheberbenennung begründet die Online-Nutzung allein keine LG-Zuständigkeit nach § 71 Abs. 2 Nr. 7 GVG. Für seit dem 01.01.2026 anhängige Zivilsachen ohne andere Sonderzuweisung bis einschließlich 10.000 Euro AG, darüber LG (§ 23 Nr. 1, § 71 Abs. 1 GVG, Altverfahren nach § 44 EGGVG). Landesrechtliche Konzentration nach § 105 UrhG prüfen. Bei öffentlicher Verletzung des Persönlichkeitsrechts dagegen regelmäßig ausschließlich LG, auch bei kleinem Wert (§ 78 Abs. 1 ZPO beachten).

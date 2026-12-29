@@ -123,6 +123,8 @@ angelegt: "TT.MM.JJJJ"
 naechste_frist: "TT.MM.JJJJ"
 ```
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG. Für die Einordnung siehe [Äußerung, Bewertung oder Foto](../../references/veroeffentlichungen-und-zustaendigkeit.md).
+
 ## Quellen und Zitierweise
 
 Verbindlich: `../references/zitierweise.md`.
@@ -134,5 +136,5 @@ Verbindlich: `../references/zitierweise.md`.
 
 - Rechtsprechung live prüfen: Keine Entscheidung aus Modellwissen zitieren; vor Ausgabe über amtliche oder frei zugängliche Quelle mit Gericht, Entscheidungsform, Datum, Aktenzeichen und tragender Aussage verifizieren.
 - **Verjährung nicht geprüft:** Vor Intake stets Verjährungsablauf ermitteln; läuft die Verjährung in < 3 Monaten, sofort Hemmungsmaßnahmen (Paragraf 204 BGB: Klageerhebung, Mahnbescheid) einleiten.
-- **Zuständigkeit falsch:** Fehlerhafte sachliche Zuständigkeit führt zur Verweisung (Paragraf 281 ZPO) und Zeitverlust; Streitwertgrenzen (AG: bis EUR 10.000; LG: über EUR 10.000, Paragraf 23 Nr. 1 GVG i. d. F. seit 1.1.2026) prüfen.
+- **Zuständigkeit.** Bei einem unzuständigen Zivilgericht Verweisung auf Antrag der Klägerseite (§ 281 ZPO), Mehrkosten und Zeitverlust prüfen.
 - **Mandant ist Verbraucher – besondere Pflichten:** Informationspflichten nach Paragraf 43d BRAO (Kostenmitteilung), Paragraf 13 RVG (Vergütungsvereinbarung).

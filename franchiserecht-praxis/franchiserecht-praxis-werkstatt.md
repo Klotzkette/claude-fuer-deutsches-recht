@@ -108,6 +108,8 @@ Vergleiche Vertrag mit gelebter Praxis: Vorgaben zu Zeit, Ort, Personal, Preis, 
 
 ## 1.13. Bewertungen und Rufschutz
 
+Bei einem Streit über eine Bewertung die beanstandete Passage wörtlich sichern. Festhalten, ob das Profil öffentlich zugänglich war und ob sich das Begehren gegen Autor, Portal oder Mitbewerber richtet. Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG. Eine bloße Plattformmeldung ist kein Gerichtsverfahren. Ansprüche aus dem UWG getrennt nach Paragraf 14 UWG behandeln.
+
 Sichere konkrete Bewertung, Datum, Konto, behaupteten Kundenkontakt und Plattformantwort. Trenne überprüfbare Tatsache, Werturteil und Werbung. Prüfe Paragrafen 823 und 1004 BGB entsprechend; Artikel 17 DSGVO nur bei personenbezogenen Daten und nach Interessenabwägung. Gefälschte geschäftliche Bewertungen nach Paragrafen 5 und 5a UWG sowie gegebenenfalls einschlägigem Anhang prüfen. Keine pauschale Löschung jeder negativen Meinung verlangen. Liefere den beauftragten konkret begründeten Hinweis oder Abwehrbrief.
 
 ## 1.14. Nachfragen, Verhandlung und Endfassung

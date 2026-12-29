@@ -45,3 +45,5 @@ Erhöhe das Risiko, wenn:
 - Bei Hyperlinks und Kommentarspalten `egmr-art-10-rechtsprechung` hinzunehmen.
 - Bei Plattformlöschung, Suchmaschinen, Labeln, DSA oder Datenschutz `eugh-grch-art-11-rechtsprechung` hinzunehmen.
 - Bei Unterlassung gegen künftige gleichwertige Inhalte `olg-kg-praxis-rechtsprechung` und `presserecht-plattformen-loeschung-dsa` hinzunehmen.
+
+Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (§ 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (§ 78 Abs. 1 ZPO). Für Direktnachrichten und tatsächlich abgrenzbare Gruppen greift Nr. 7 nicht. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (§ 23 Nr. 1, § 71 Abs. 1 GVG). War das Verfahren vor dem 01.01.2026 anhängig, gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (§ 44 EGGVG).

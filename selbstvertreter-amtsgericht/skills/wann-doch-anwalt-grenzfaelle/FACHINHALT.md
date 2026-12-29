@@ -52,10 +52,12 @@ Auch vor AG kann Anwalt sinnvoll sein bei:
 
 ### Schritt 3 — Streitwert-Prüfung
 
-Faustregel:
+Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (§ 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (§ 78 Abs. 1 ZPO).
+
+Ohne Sonderzuweisung gilt für neue Verfahren Folgendes.
 
 - Streitwert bis 1.000 EUR: Selbstvertretung oft ausreichend (auch § 495a ZPO vereinfachtes Verfahren möglich).
-- Streitwert 1.000-10.000 EUR: AG zuständig, kein Anwaltszwang — Prüfung Einzelfall.
+- Streitwert über 1.000 bis einschließlich 10.000 EUR: AG zuständig, kein Anwaltszwang — Prüfung Einzelfall.
 - Streitwert über 10.000 EUR: LG zuständig (§ 71 GVG), **Anwalt zwingend** (§ 78 I ZPO).
 
 ### Schritt 4 — Spezialmaterie

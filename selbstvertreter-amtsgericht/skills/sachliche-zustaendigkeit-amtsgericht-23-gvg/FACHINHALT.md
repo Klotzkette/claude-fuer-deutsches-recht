@@ -5,82 +5,34 @@ description: "Für Ist das Amtsgericht für Ihren Fall sachlich zuständig?: pr�
 
 # Ist das Amtsgericht für Ihren Fall sachlich zuständig?
 
-## Worum geht es?
+## Was muss ich zuerst prüfen?
 
-Sachliche Zuständigkeit heisst: Welches Gericht (Amtsgericht oder Landgericht) entscheidet über eine bestimmte Streitart? In Deutschland richtet sich das im Zivilrecht hauptsaechlich nach dem **Streitwert** (= Geldbetrag, um den es geht) und nach **Sondernormen** für bestimmte Streitarten. Wenn Sie das falsche Gericht anrufen, wird Ihre Klage verwiesen — das kostet Sie Zeit und Geld.
+Notieren Sie Eingangsdatum bei Gericht, Antrag, Klagegrund, Streitwert und Fristen aus der Gerichtspost. Entscheidend ist zuerst die Art des Anspruchs. Auch eine kleine Forderung kann vor das Landgericht gehören.
 
-## Wann brauchen Sie diese Skill?
+## 1. Was gilt für Kommentare und Bewertungen?
 
-- Sie wollen wissen, ob Sie an das AG oder ans LG müssen.
-- Sie haben einen mittleren Streitwert und sind unsicher wegen der Grenze.
-- Sie haben eine Mietsache, Reisemangel oder andere Spezialmaterie.
+Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (§ 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (§ 78 Abs. 1 ZPO). Bei einer Klage vor dem Landgericht wenden Sie sich sofort an einen Rechtsanwalt. Eine eigene E-Mail an das Gericht ersetzt die erforderliche anwaltliche Verteidigungsanzeige nicht.
 
-## Fachbegriffe (kurz erklaert)
+Für Direktnachrichten und tatsächlich abgrenzbare Gruppen greift Nr. 7 nicht. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (§ 23 Nr. 1, § 71 Abs. 1 GVG). War das Verfahren vor dem 01.01.2026 anhängig, gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (§ 44 EGGVG). Belegen Sie mit Screenshots, wer den Inhalt sehen konnte. Ist die Gruppe tatsächlich geschlossen oder für beliebige Nutzer zugänglich? Prüfen Sie eine spätere Weiterverbreitung eigenständig. Bei Ehrverletzungen vor Klageerhebung das jeweilige Landesrecht zur Schlichtung beachten (§ 15a Abs. 1 Satz 1 Nr. 3 EGZPO).
 
-- **Sachliche Zuständigkeit**: Welches Gericht (AG vs. LG) ist nach Streitart und Wert zuständig.
-- **Streitwert**: Der Geldwert dessen, worum gestritten wird. Bei Geldforderung = Forderungsbetrag.
-- **Wertzuständigkeit**: Zuständigkeit nach Streitwert (im Gegensatz zur Zuständigkeit nach Streitart).
+Wer nur Lizenzschaden für ein online genutztes Foto verlangt, fällt damit nicht unter § 71 Abs. 2 Nr. 7 GVG. Bei 800 Euro kommt das Amtsgericht in Betracht (§ 23 Nr. 1 GVG, Konzentration nach § 105 Abs. 2 UrhG prüfen). Verlangt die abgebildete Person Schutz ihres Rechts am eigenen Bild wegen der öffentlichen Verbreitung, ist dieser Anspruch gesondert einzuordnen.
 
-## Rechtsgrundlagen
+## 2. Greift eine andere Sonderzuständigkeit?
 
-- **§ 23 Nr. 1 GVG (Fassung seit 01.01.2026)** — Amtsgericht zuständig bis zur Wertgrenze von **10.000 EUR** (zehntausend Euro). Die Grenze wurde mit dem Justizstandort-Staerkungsgesetz zum 01.01.2026 von 5.000 EUR auf 10.000 EUR angehoben. **Verifizieren Sie bei Klagen kurz vor oder kurz nach dem Stichtag, welche Fassung für Ihren Fall gilt** (Uebergangsregelungen prüfen).
-- **§ 23 Nr. 2 GVG** — Bestimmte Streitarten **immer** AG, unabhaengig vom Wert.
-- **§ 23a, 23b, 23c GVG** — Familiensachen, Betreuungssachen, Nachlasssachen.
-- **§ 71 GVG** — LG-Zuständigkeit als Auffangzuständigkeit ab 10.000 EUR.
-- **§ 3 ZPO** — Streitwert nach freiem Ermessen.
+Unabhängig vom Wert gehören insbesondere Wohnraummietsachen und die in § 43 Abs. 2 WEG bezeichneten Streitigkeiten zum Amtsgericht (§ 23 Nr. 2 Buchst. a und c GVG), ebenso Wildschäden (Buchst. d). Buchst. b erfasst eng umgrenzte Reisestreitigkeiten, keine pauschale Zuweisung aller Reiseverträge. Buchst. e erfasst seit 01.01.2026 Ansprüche aus §§ 906, 910, 911 und 923 BGB sowie den genannten Landesvorschriften, außer bei Einwirkungen eines gewerblichen Betriebs. Familien-, Betreuungs- und Nachlasssachen richten sich gesondert nach § 23a GVG und FamFG. Prüfen Sie in Familiensachen die Vertretungspflicht nach § 114 FamFG.
 
-## Schritt-für-Schritt-Anleitung
+Ansprüche aus Heilbehandlungen gehören in neuen Verfahren unabhängig vom Wert zum Landgericht (§ 71 Abs. 2 Nr. 9 GVG). Eine Klage über eine Arztbewertung und ein Behandlungsfehler sind getrennt zu prüfen.
 
-### Schritt 1 — Spezialzuständigkeit prüfen
+## 3. Wie bestimme ich den Wert?
 
-Diese Streitarten sind **unabhaengig vom Streitwert immer** beim AG (§ 23 Nr. 2 GVG, § 23a GVG):
+Eine selbständig verlangte Zahlung von genau 10.000 Euro gehört ohne Sonderzuweisung noch vor das Amtsgericht. Bei 10.000,01 Euro ist das Landgericht zuständig. Für Unterlassung oder Löschung schätzt das Gericht das Interesse anhand von Reichweite, Schwere und Auswirkungen (§ 3 ZPO). Übernehmen Sie dafür weder einen symbolischen Nullwert noch einfach den zusätzlich verlangten Geldbetrag. Prüfen Sie Nebenforderungen und wirtschaftliche Überschneidungen nach §§ 4, 5 ZPO. Klage und Widerklage werden für die Zuständigkeit nicht addiert. Eine Teilklage umgeht keine ausschließliche Zuständigkeit.
 
-- Wohnraummietsachen (§ 23 Nr. 2 a GVG): Miete, Nebenkosten, Kuendigung, Raeumung, Schoenheitsreparaturen.
-- Streitigkeiten über Reisevertrag (§ 23 Nr. 2 b GVG): Reisemaengel, Reise-Erstattung.
-- Streitigkeiten über Wildschaeden (§ 23 Nr. 2 c GVG).
-- Streitigkeiten über Unterhaltsansprueche zwischen Verwandten (§ 23 Nr. 2 d GVG, Familienrechtl. ergaenzt § 23a GVG).
-- Familiensachen: Ehescheidung, Sorgerecht, Versorgungsausgleich — immer AG (Familiengericht).
-- Betreuungssachen, Nachlasssachen — immer AG (§ 23b, 23c GVG).
+## 4. Wo und wie reiche ich ein?
 
-### Schritt 2 — Wenn keine Spezialzuständigkeit: Streitwert berechnen
+Prüfen Sie gesondert den örtlichen Gerichtsstand (§§ 12 ff. ZPO), bei unerlaubter Handlung gegebenenfalls § 32 ZPO. Vor dem Amtsgericht können Sie sich im gewöhnlichen Zivilprozess grundsätzlich selbst vertreten. Wenn Sie beim falschen Gericht geklagt haben, prüfen Sie einen Antrag auf Verweisung (§ 281 ZPO) und mögliche Mehrkosten. Eine ausschließliche Zuständigkeit lässt sich nicht durch rügelose Verhandlung ändern (§§ 39, 40 Abs. 2 ZPO). Behalten Sie laufende Fristen im Blick.
 
-- **Geldforderung**: Streitwert = Forderungssumme. Beispiel: Sie wollen 8.000 EUR — Streitwert 8.000 EUR.
-- **Mehrere Forderungen**: Werden zusammengerechnet (§ 5 ZPO).
-- **Rente, wiederkehrende Leistung**: § 9 ZPO — dreieinhalbfacher Jahresbetrag.
-- **Anspruch auf Herausgabe einer Sache**: Wert der Sache.
-- **Feststellungsklage**: 80 % des positiven Anspruchswerts (Praxisregel).
-- **Mietsachen**: Bei Raeumung der Jahresbetrag der Bruttomiete (§ 41 GKG).
+## 5. Prüfergebnis
 
-### Schritt 3 — Wertgrenze prüfen (Stand 2026)
+Halten Sie das Gericht, die einschlägige Sonderregel oder Wertberechnung, den Anwaltsbedarf und die nächste Frist fest. Bleibt die Öffentlichkeit ungeklärt, stellen Sie beide möglichen Wege dar und bezeichnen den fehlenden Nachweis.
 
-- **Streitwert bis einschliesslich 10.000 EUR**: Amtsgericht (§ 23 Nr. 1 GVG). Sie können sich **selbst vertreten** — kein Anwaltszwang.
-- **Streitwert über 10.000 EUR**: Landgericht (§ 71 GVG). **Anwaltszwang** § 78 I ZPO.
-
-**Reform-Hinweis**: Die Wertgrenze wurde zum 01.01.2026 von 5.000 EUR auf 10.000 EUR angehoben. Damit gehoeren deutlich mehr Streitigkeiten zur AG-Zuständigkeit, in der Sie sich selbst vertreten können. Wenn Sie einen Streitwert knapp über 10.000 EUR haben und Anwaltszwang vermeiden wollen, kann eine **Teilklage** (nur über einen Teilbetrag klagen) erwogen werden — beachten Sie aber die Auswirkungen auf Verjährung und Streitwert. Sprechen Sie das ggf. mit der Rechtsantragsstelle (Skill `einreichung-rechtsantragsstelle-selbst`).
-
-### Schritt 4 — Bei Unsicherheit beim Streitwert
-
-Geben Sie in der Klage einen plausiblen Streitwert an. Das Gericht setzt am Ende den Streitwert endgueltig fest (§ 63 GKG). Bei Sachstreitigkeiten ohne klaren Geldwert schaetzt das Gericht nach § 3 ZPO.
-
-### Schritt 5 — Folge bei falscher Zuständigkeit
-
-Falsche Zuständigkeit ist nicht das Ende. Auf Ihren Antrag verweist das Gericht nach § 281 ZPO an das zuständige Gericht. **Aber**: Sie zahlen ggf. zusaetzliche Kosten und verlieren Zeit. Wenn der Beklagte vor dem unzuständigen Gericht ruegelos zur Sache verhandelt, wird das Gericht zuständig (§ 39 ZPO, "ruegelose Einlassung") — also nicht spekulieren, sondern richtig einreichen.
-
-## Worauf Sie besonders achten müssen
-
-- **Stichtag 01.01.2026**: Für Klagen, die vorher anhaengig waren, gilt die alte Grenze von 5.000 EUR (Uebergangsregelung beachten). Für neue Klagen ab 01.01.2026 gilt 10.000 EUR.
-- **Mietsache**: Auch eine Miet-Forderung von 50.000 EUR ist AG. Streitwert ist hier irrelevant.
-- **Familiensache**: Immer AG, aber Anwaltszwang nach § 114 FamFG. Skill `anwaltszwang-pruefen-78-zpo`.
-- **Streitwert wird beim Einreichen vorlaeufig angegeben**; das Gericht setzt am Ende endgueltig fest.
-
-## Typische Fehler
-
-- "Ich klage in jedem Fall beim AG, ist ja billiger." → Wenn LG zuständig waere (Streitwert über 10.000 EUR), wird verwiesen und Sie haben Kosten doppelt.
-- "Eine Mietsache mit 30.000 EUR Hauptforderung gehoert ans LG." → Falsch. Mietsachen sind **immer** AG, unabhaengig vom Wert.
-- "Bei Unsicherheit nehme ich den niedrigsten Streitwert an." → Falsch. Setzen Sie realistisch an; bei Untererfassung droht spaetere Streitwert-Festsetzung und Nachzahlung.
-- "Familiengerichts-Sachen kann ich selbst betreiben." → Bei Ehesachen und Folgesachen Anwaltszwang § 114 FamFG.
-- "Die Grenze ist 5.000 EUR." → Veraltet. Seit 01.01.2026 sind es 10.000 EUR.
-
-## Quellen und Aktualitaet
-
-Stand: 05/2026. § 23 Nr. 1 GVG aktuelle Fassung: AG-Wertgrenze 10.000 EUR (Anhebung von 5.000 EUR zum 01.01.2026 durch das Justizstandort-Staerkungsgesetz). Bei Klagen aus der Uebergangszeit Stichtag und Anhaengigkeit prüfen.
+Für die Abgrenzung zwischen öffentlichem Beitrag im sozialen Netzwerk und Individualkommunikation siehe [BT-Drs. 21/1849, S. 23–24](https://dserver.bundestag.de/btd/21/018/2101849.pdf#page=24). Zur reinen Lichtbildverwertung siehe [LG Köln, Beschluss vom 29.04.2026 – 14 O 113/26, Rn. 2–8](https://nrwe.justiz.nrw.de/lgs/koeln/lg_koeln/j2026/14_O_113_26_Beschluss_20260429.html). Bei der Berufung zur Quellen- und Urheberbezeichnung grenzt [OLG Köln, Beschluss vom 03.12.2026 – 6 U 116/26, Rn. 8](https://nrwe.justiz.nrw.de/olgs/koeln/j2026/6_U_116_26_Beschluss_20261203.html) den Anwendungsbereich ebenso ab. Rn. 8 verweist auf OLG Frankfurt am Main, Beschluss vom 02.07.2026 – 11 UH 25/26, Rn. 16 ff. (mittelbarer Nachweis, Original vor eigenständigem Zitat prüfen). Die Beschlüsse betreffen Urheberrecht. Die Einordnung einer konkreten Rezension ist aus Gesetz und Reichweite der Äußerung zu begründen.

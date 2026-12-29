@@ -66,6 +66,8 @@ Fehlt der Nachweis einer konkreten Produktwirkung, frage nach der zugrunde liege
 
 ## 1.3. Werbung, Rechte und Vertrag
 
+Bei einem Streit über eine Bewertung die beanstandete Passage wörtlich sichern. Festhalten, ob das Profil öffentlich zugänglich war und ob sich das Begehren gegen Autor, Portal oder Mitbewerber richtet. Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG. Eine bloße Plattformmeldung ist kein Gerichtsverfahren. Ansprüche aus dem UWG getrennt nach Paragraf 14 UWG behandeln.
+
 - UWG Paragraf 3, Paragraf 5, Paragraf 5a, Paragraf 8 und Paragraf 13: Unlauterkeit, Irreführung, Kenntlichmachung des kommerziellen Zwecks und Durchsetzung.
 - Medienstaatsvertrag Paragraf 22: Kennzeichnung und Trennung von Werbung in Telemedien.
 - DDG Paragraf 5: leicht erkennbare, unmittelbar erreichbare und ständig verfügbare Anbieterinformationen.

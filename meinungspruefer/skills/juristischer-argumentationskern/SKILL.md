@@ -13,6 +13,8 @@ description: "Äußerung vom vollständigen Kontext bis zur rechtssicheren Fassu
 
 ## 2. Den Fall in die richtige Fachroute führen
 
+Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (Paragraf 78 Abs. 1 ZPO). Für Direktnachrichten und tatsächlich abgrenzbare Gruppen greift Nr. 7 nicht. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (Paragraf 23 Nr. 1, Paragraf 71 Abs. 1 GVG). Für vor dem 01.01.2026 anhängige Verfahren gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (Paragraf 44 EGGVG).
+
 2.1. Aussagegehalt aus Sicht verständiger Empfänger im Gesamtzusammenhang bestimmen; Tatsachenbehauptung, Werturteil und untrennbare Mischung nicht durch Herauslösen einzelner Wörter verfälschen.
 
 2.2. Persönlichkeitsrecht, Meinungsfreiheit und gegebenenfalls Berufspflicht fallbezogen abwägen. Unterlassung, Widerruf, Gegendarstellung und strafrechtliche Reaktion haben verschiedene Voraussetzungen und Fristen.

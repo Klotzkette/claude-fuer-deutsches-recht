@@ -296,6 +296,8 @@ Nach einem Gegenangebot sämtliche abhängigen Stellen ändern: Summe, Raten, Zi
 
 ## 1.15. Schriftsatz und Anlagen fertigstellen
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ### 1.15.1. Zuständigkeit und Antrag
 
 Beginne nur bei entsprechendem Auftrag mit einer gerichtlichen Schrift. Prüfe Rechtsweg, sachliche und örtliche Zuständigkeit, Parteifähigkeit, Vertretung und das konkrete Rechtsschutzziel. [Paragraf 23 Nummer 1 GVG](https://www.gesetze-im-internet.de/gvg/__23.html) enthält zum Prüfstand 14.11.2026 die allgemeine Wertgrenze von 10.000 EUR. Sonderzuweisungen ohne Rücksicht auf den Wert und Übergangsrecht für den Verfahrensbeginn bleiben gesondert. Eine Forderung von 8.000 EUR gehört nicht allein wegen einer veralteten 5.000-EUR-Grenze vor das Landgericht.

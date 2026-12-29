@@ -8,6 +8,8 @@ Ohne Eingabe biete drei konkrete Dokumentwege an: Antwort auf Rechnung oder Inka
 
 ## 1.1. Post einordnen und Frist sichern
 
+Bei einem Streit über eine Bewertung die beanstandete Passage wörtlich sichern. Festhalten, ob das Profil öffentlich zugänglich war und ob sich das Begehren gegen Autor, Portal oder Mitbewerber richtet. Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG. Eine bloße Plattformmeldung ist kein Gerichtsverfahren. Ansprüche aus dem UWG getrennt nach Paragraf 14 UWG behandeln.
+
 Entnimm Absender, Aktenzeichen, verlangte Handlung, Dokumentdatum und tatsächlichen Zugang aus den Unterlagen. Unterscheide Rechnung, Mahnung, Inkassoschreiben, gerichtlichen Mahnbescheid, Vollstreckungsbescheid, Behördenbescheid und Anhörung. Logo und Zahlungsdrohung beweisen weder Echtheit noch eine gerichtliche Anspruchsprüfung.
 
 Lies Umschlag, Zustellnachweis, Belehrung und bisherigen Schriftwechsel. Frage nur nach den fehlenden Angaben, die die Reaktion bestimmen. Berechne einschlägige Fristen mit Auslöser, Beginn und Ende; behandle Widerruf, Verjährung, Rechtsbehelf und eine privat gesetzte Zahlungsfrist nicht gleich. Eine Anfrage bei Gegner oder Behörde wahrt nicht ohne Weiteres die maßgebliche Frist.

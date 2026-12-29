@@ -15,6 +15,7 @@ KOSTENHILFE_PIN = json.loads((Path(__file__).parent / "data/kostenhilfe-20261225
 CASELAW_PIN = json.loads((Path(__file__).parent / "data/rechtsprechung-20261226.json").read_bytes())
 URTEILE_PIN = json.loads((Path(__file__).parent / "data/urteile-20261228.json").read_bytes())
 ANKER_PIN = json.loads((Path(__file__).parent / "data/anker-korrektur-20261229.json").read_bytes())
+GVG_PIN = json.loads((Path(__file__).parent / "data/gvg-20261229.json").read_bytes())
 FOLLOWUP_PIN = json.loads((Path(__file__).parent / "data/nachpruefung-entscheidungen.json").read_bytes())
 CITATION_PIN = json.loads((Path(__file__).parent / "data/entscheidungsnachweise-20261217.json").read_bytes())
 FAMILY_PLUGIN = "fachanwalt-familienrecht"
@@ -33,7 +34,7 @@ def is_workshop(name):
                 and path.name != "README.md"))
 
 
-@lru_cache(maxsize=8)
+@lru_cache(maxsize=9)
 def _load(path, size, mtime, ctime, expected):
     data = gzip.decompress(path.read_bytes())
     if digest(data) != expected:
@@ -112,7 +113,7 @@ def followup_rows(root):
                 or prior["after_sha256"] != row["before_sha256"]):
             raise ValueError(f"{name}: Kostenhilfe-Fassungen passen nicht zusammen")
         rows[name] = dict(row, prior=prior)
-    for pin in (CASELAW_PIN, URTEILE_PIN, ANKER_PIN):
+    for pin in (CASELAW_PIN, URTEILE_PIN, ANKER_PIN, GVG_PIN):
         for name, row in proof(root, pin).get("files", {}).items():
             prior = rows.get(name)
             if prior is not None:

@@ -90,7 +90,7 @@ in Vollmacht des Betroffenen
 
 ## Übergabe
 
-- Bei Verweigerung durch Redaktion: einstweilige Verfügung beim Landgericht (Pressekammer § 32 ZPO Gerichtsstand Verbreitung).
+- Lehnt die Redaktion ab, Eilverfahren, Frist und Zuständigkeit anhand des einschlägigen Pressegesetzes prüfen. § 32 ZPO gibt keine pauschale Zuständigkeit der Pressekammer vor.
 - Bei rechtswidriger Berichterstattung zusätzlich Unterlassungsanspruch § 1004 BGB analog i. V. m. APR und Schadensersatzanspruch § 823 Abs. 1 BGB.
 - Bei Online-Veröffentlichung Löschung verlangen — Skill `fachanwalt-urheber-medienrecht-abmahnung-pruefen` analog anwenden für Vorbereitung.
 - Bei strafrechtlich relevanter Berichterstattung (§§ 185 ff. StGB Beleidigung Verleumdung) parallel Strafanzeige; Skill `fachanwalt-strafrecht-akteneinsicht-beantragen`.
@@ -98,3 +98,5 @@ in Vollmacht des Betroffenen
 ---
 
 > Quellenregel: Entscheidungen nur nach Prüfung einer amtlichen oder frei zugänglichen Quelle mit Gericht, Entscheidungsform, Datum, Aktenzeichen und tragender Aussage ausgeben.
+
+Für Gegendarstellung, Unterlassung, Widerruf und Geldansprüche die jeweilige Anspruchsgrundlage und das Landespresserecht prüfen. Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (§ 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (§ 78 Abs. 1 ZPO). Die Spezialkammer nach § 72a Abs. 1 Nr. 5 GVG und den örtlichen Gerichtsstand getrennt bestimmen. § 32 ZPO betrifft den Gerichtsstand der unerlaubten Handlung.

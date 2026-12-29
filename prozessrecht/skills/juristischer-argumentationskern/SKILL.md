@@ -15,6 +15,8 @@ Lies Schriftsätze, Verfügungen und Zustellbelege. Bestimme Anträge, Fristen u
 
 ## 2. Vom Aktenstand zum fertigen Ergebnis
 
+Bei Äußerungssachen zuerst die behauptete Verletzung und den damaligen Adressatenkreis feststellen. Ein öffentlicher Kommentar mit behaupteter Rufschädigung gehört bei Anhängigkeit ab 01.01.2026 regelmäßig wertunabhängig ausschließlich zum LG (Paragraf 71 Abs. 2 Nr. 7 GVG). Bei Individualkommunikation und rein urheberrechtlicher Bildnutzung ohne Sonderzuweisung bis einschließlich 10.000 Euro AG, darüber LG. Paragraf 44 EGGVG und Paragraf 78 ZPO prüfen. Für die Einordnung siehe [Äußerung, Bewertung oder Foto](../../references/veroeffentlichungen-und-zustaendigkeit.md).
+
 Aus vorhandenen Dateien, früheren Antworten und dem aktuellen Auftrag arbeiten. Nur eine Lücke nachfragen, wenn sie eine nachstehende Entscheidung tatsächlich ändern kann; unabhängige Teile währenddessen fertigstellen.
 
 1. Anträge, Zustellungen, Fristen, Verfügungen und letzte Schriftsätze auswerten; Instanz, Prozessrolle und bereits eingetretene Rechtskraft sichern.

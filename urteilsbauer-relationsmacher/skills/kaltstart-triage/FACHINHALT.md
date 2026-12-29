@@ -211,4 +211,4 @@ Spezialisierte Teilmodule decken familiengerichtliche Besonderheiten (FamFG), in
 
 - Stand: 05/2026
 - ZPO, FamFG, CISG, Rom I-VO, Rom II-VO in aktuell geltender Fassung
-- § 511 Abs. 2 Nr. 1 ZPO: Berufungsbeschwer 1.000 EUR (Anhebung durch Justizstandort-Staerkungsgesetz, ab 01.01.2026)
+- § 511 Abs. 2 Nr. 1 ZPO verlangt in der neuen Fassung eine Beschwer über 1.000 EUR. Zulassung und § 47 EGZPO gesondert prüfen.

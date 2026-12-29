@@ -8,6 +8,8 @@ Ohne Eingabe biete Einzelstation, Gesamtvotum oder Beweisbeschluss an. Dateien o
 
 Leite aus Klage und Erwiderung ab, ob der Zahlungsanspruch schlüssig ist, eine behauptete Zahlung erheblich wäre und welcher Übergabevorgang noch aufzuklären ist. Lies dazu zuerst Anträge, Replik und vorhandene Protokolle mit. Formuliere die angeforderte Station, das Votum oder den Beweisbeschluss. Halte Parteien, Verfahrensstand und Aktenstellen fest; fehlende Seiten gezielt nachfordern, statt ihren Inhalt zu unterstellen. Der Entwurf ersetzt keine richterliche Entscheidung.
 
+Öffentlicher Kommentar mit Ehrverletzung seit 2026 regelmäßig ausschließlich zum LG mit Anwaltszwang (Paragraf 71 Abs. 2 Nr. 7 GVG). Bei Privatnachrichten allgemeine Wertgrenze und Sonderzuweisungen prüfen.
+
 ## 1.1. Klägerstation
 
 Prüfe Zulässigkeitsfragen soweit entscheidungserheblich und anschließend den Klägervortrag unter Wahrunterstellung auf Schlüssigkeit. Ordne jedes Anspruchsmerkmal einer vorgetragenen Tatsache zu. Dass der Gegner widerspricht oder ein Beleg fehlt, macht einen ansonsten vollständigen Vortrag nicht unschlüssig. Fehlenden Vortrag nicht durch eine vermutete Zeugenaussage ersetzen. Bei mehreren Forderungen gesonderte Anspruchs- und Betragswege führen.

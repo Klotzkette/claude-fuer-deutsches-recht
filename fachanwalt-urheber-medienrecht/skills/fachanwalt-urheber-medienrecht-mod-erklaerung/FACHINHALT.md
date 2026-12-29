@@ -258,7 +258,7 @@ des Klägers nachweisbar]
 | Abmahnkosten bei Verbraucher § 97a Abs. 3 UrhG | Gegenstandswert EUR 1.000 → ca. EUR 124 netto Anwaltsgebühr (VV-RVG 2300, 1.3) |
 | Abmahnkosten bei Unternehmen | Nach Streitwert; EUR 500–2.500 je nach Gegenstandswert |
 | Vertragsstrafe (Hamburger Brauch) | Richterliche Festsetzung; bei einfachem Verstoß EUR 500–3.000; bei gewerblichem höher |
-| Gerichtskosten negative Feststellungsklage | Voller Streitwert des Unterlassungsanspruchs; LG bei Streitwert über EUR 10.000 |
+| Gerichtskosten negative Feststellungsklage | Wert des abgewehrten Anspruchs ermitteln. Bei Veröffentlichungsstreitigkeiten § 71 Abs. 2 Nr. 7 GVG vor einer Wertzuordnung prüfen. |
 
 ---
 

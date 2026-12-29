@@ -49,6 +49,8 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 - [Influencer-Recht: Datenschutz Newsletter Community und Discord](../infl-054-datenschutz-newsletter-community-und-discord/FACHINHALT.md)
 - [Influencer-Recht: Plattform-Analytics als Beweis](../plattform-analytics-als-beweis/FACHINHALT.md)
 
+Prüfe für Verfasser, Weiterverbreiter und Portal getrennt, auf welchen Beitrag und auf welche Pflicht sich der jeweilige Antrag stützt. Sichere Wortlaut, URL, Kontext, Datum und Sichtbarkeit. Eine Kontosperre, ein internes Meldeverfahren und ein Strafantrag sind vom zivilrechtlichen Veröffentlichungsstreit zu trennen. Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## 4. Quellenpflicht
 
 Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.

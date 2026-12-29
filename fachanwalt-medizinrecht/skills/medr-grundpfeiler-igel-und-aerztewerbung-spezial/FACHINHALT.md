@@ -54,3 +54,5 @@ Dieses Fachmodul arbeitet den konkreten Schwerpunkt aus, prüft Aktenlage, Norme
 - Keine Festlegung des Mandanten ohne dessen ausdrueckliche Entscheidung.
 - Keine Bewertung von Tatsachen, die nicht durch Unterlagen oder klare Mandantenangaben gedeckt sind.
 - Bei erkennbaren Interessenkonflikten oder Berufsrechtsfragen Hinweis an den fallfuehrenden Anwalt.
+
+Trenne Klage wegen eines Behandlungsfehlers und Ehrschutz gegen eine öffentliche Arztbewertung. Bei Anhängigkeit ab 01.01.2026 ist das Landgericht für Streitigkeiten aus Heilbehandlungen nach § 71 Abs. 2 Nr. 9 GVG, für Persönlichkeitsrechtsverletzungen durch die veröffentlichte Rezension regelmäßig nach § 71 Abs. 2 Nr. 7 GVG unabhängig vom Wert ausschließlich zuständig. Eine vertrauliche Beschwerde in der Praxis fällt aus Nr. 7 heraus. Die Schweigepflicht gilt auch bei öffentlichen Antworten. § 44 EGGVG und anwaltliche Vertretung nach § 78 ZPO prüfen.

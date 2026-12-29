@@ -76,6 +76,54 @@ def source_text(group: str) -> str:
 
 
 class ReviewedLawCorrections(unittest.TestCase):
+    def test_veroeffentlichung_und_individualkommunikation(self):
+        # Der Hauptskill und die eigenständig eingesetzten Fassungen müssen
+        # auch bei kleinen Forderungen die Ausnahme vor der Wertgrenze prüfen.
+        for plugin in ("prozessrecht", "meinungspruefer", "selbstvertreter-amtsgericht",
+                       "fachanwalt-urheber-medienrecht", "urheberrecht-de-eu",
+                       "gerichtsplugins/richter-amtsgericht-zivil",
+                       "gerichtsplugins/richter-landgericht-zivilkammer"):
+            slug = Path(plugin).name
+            for path in (ROOT / plugin / "skills/juristischer-argumentationskern/SKILL.md",
+                         ROOT / plugin / f"{slug}-werkstatt.md",
+                         ROOT / plugin / f"{slug}-schnellstart.md",
+                         ROOT / "testakten/megaprompts" / f"{slug}.md"):
+                with self.subTest(path=path):
+                    text = path.read_text(encoding="utf-8")
+                    self.assertIn("71 Abs. 2 Nr. 7 GVG", text)
+                    if path.name.endswith("-schnellstart.md"):
+                        continue
+                    self.assertIn("44 EGGVG", text)
+                    self.assertIn("10.000", text)
+                    if slug == "urheberrecht-de-eu":
+                        self.assertIn("105 UrhG", text)
+                        self.assertIn("Bildverwertung", text)
+                    else:
+                        self.assertRegex(text, r"(?:öffentlich|Öffentlich)")
+                        self.assertRegex(text, r"Direktnachricht|Individualkommunikation|abgrenzbar")
+
+    def test_foto_ist_keine_entscheidung_ueber_eine_rezension(self):
+        path = ROOT / "prozessrecht/references/veroeffentlichungen-und-zustaendigkeit.md"
+        text = path.read_text(encoding="utf-8")
+        for case in ("14 O 113/26", "6 U 116/26", "11 UH 25/26", "Mittelbarer Nachweis",
+                     "§ 281 ZPO", "§ 105 Abs. 2 UrhG", "§ 44 EGGVG", "BT-Drs. 21/1849"):
+            self.assertIn(case, text)
+        self.assertRegex(text, r"Facebook[^\n]*ausschließlich LG")
+        self.assertRegex(text, r"Elternchat[^\n]*500 Euro AG[^\n]*12.000 Euro LG")
+        self.assertRegex(text, r"800 Euro Lizenzschaden[^\n]*AG nach Wert")
+        self.assertIn("Die folgenden Urheberrechtsbeschlüsse entscheiden diese Beispiele nicht", text)
+
+    def test_selbstvertretung_keine_pauschale_wertregel(self):
+        directory = ROOT / "selbstvertreter-amtsgericht/skills"
+        for name in ("sachliche-zustaendigkeit-amtsgericht-23-gvg",
+                     "ausnahmen-streitwertgrenze-23-nr-2-gvg"):
+            text = (directory / name / "FACHINHALT.md").read_text(encoding="utf-8")
+            with self.subTest(name=name):
+                self.assertIn("71 Abs. 2 Nr. 7 GVG", text)
+                self.assertIn("78 Abs. 1 ZPO", text)
+                self.assertIn("43 Abs. 2 WEG", text)
+                self.assertNotRegex(text, r"LG-Zuständigkeit .*ab 10.000|bei jedem Anspruch aus einem Pauschalreisevertrag")
+
     def test_current_working_documents(self):
         for group, relative in FILES.items():
             with self.subTest(file=relative):

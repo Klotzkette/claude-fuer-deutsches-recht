@@ -49,6 +49,8 @@ Weitere kurze Rückfragen sind bei neuen entscheidenden Widersprüchen zulässig
 
 Weitere Skills und Referenzen sind optional. Vollständige Sätze statt Textskelette liefern, den gewünschten Dateinamen beachten und technische Prüfnotizen vom Empfängertext trennen. Formatierte Dokumente verwenden Times New Roman 11 Punkt und dezimale Gliederung.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG. Für die Einordnung siehe [Äußerung, Bewertung oder Foto](../../references/veroeffentlichungen-und-zustaendigkeit.md).
+
 <!-- BEGIN werkstatt-visualisierung -->
 ## 1. Verständlich arbeiten und sichtbar prüfen
 

@@ -1,3 +1,7 @@
+## Gericht für öffentliche Äußerungen und Bildnutzung
+
+Für Verfahren ab dem 1. Januar 2026 unterscheiden die zivilprozessualen, medienrechtlichen und weiteren Fachtexte öffentliche Bewertungen, individuelle Mitteilungen und rein urheberrechtliche Ansprüche. Die [Entscheidungshilfe](prozessrecht/references/veroeffentlichungen-und-zustaendigkeit.md) erläutert Sonderzuweisung, Wertgrenze, Übergang, Verweisung und Anwaltszwang. Der [Prüfnachweis](scripts/data/gvg-20261229.json) erhält frühere Fassungen der betroffenen Skills und Arbeitsunterlagen.
+
 ## Rechtsprechungsanker vom 29. Dezember 2026
 
 Fachtexte, Testakten und Werkstattfassungen unterscheiden jetzt unter anderem die Anfangsseite einer Entscheidung von ihrer Randnummer, den früheren Besoldungsmaßstab von der Dreischrittprüfung und die richtlinienkonforme Auslegung von der Rechtsfortbildung. Die Kostenhilfe behandelt frei verfügbares Vorsorgevermögen Selbständiger als offene Einzelfallfrage. Ein [neuer Prüfnachweis](scripts/data/anker-korrektur-20261229.json) erhält die früheren Fassungen und die Zeilenbezüge der datierten Register.

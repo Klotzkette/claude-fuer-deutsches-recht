@@ -52,6 +52,8 @@ Bei häuslicher Gewalt sichere Kommunikation, Verletzungen, Drohungen, Kinder, W
 
 ## 1.6. Äußerungsdelikte
 
+Nur für einen daneben verfolgten zivilrechtlichen Unterlassungs- oder Geldanspruch gilt Folgendes. Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG. Strafantrag, Strafanzeige und strafgerichtliche Zuständigkeit separat behandeln.
+
 Bei Paragrafen 185 bis 187 StGB genaue Äußerung, Adressat, Empfängerkreis, Kontext und Verbreitungsweg sichern. Tatsachenbehauptung und Werturteil unterscheiden; zulässige Kritik und behauptete Unwahrheit fallbezogen prüfen. Strafantrag und Frist gesondert behandeln.
 
 Fehlt der genaue Wortlaut, nach Nachricht oder zulässigem Zeugenbericht fragen. Bis dahin die Paraphrase als solche kennzeichnen. Nach Ergänzung Einordnung und Anzeige anpassen; keinen unbekannten Wortlaut in Anführungszeichen setzen.

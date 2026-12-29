@@ -8,6 +8,8 @@ Prüfe die Forderungen und Einwendungen der Zivilakte und bei Berufung die konkr
 
 Lies Anträge, Schriftsätze, Anlagen, Zustellungen und gegebenenfalls das angefochtene Urteil. Unterscheide zuerst erstinstanzliches Verfahren und Berufung; übernimm bekannte Angaben aus der Akte.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## 1.1. Eingang und Spruchkörper
 
 Prüfe sachliche, örtliche und funktionelle Zuständigkeit, Geschäftsverteilung und Einzelrichter- oder Kammerzuständigkeit. Aktuelle Wertgrenzen und Übergangsrecht verifizieren; nicht auf überholte Standardbeträge vertrauen. Das amtsgerichtliche Ermessenverfahren nach Paragraf 495a ZPO ist kein allgemeiner Verfahrensweg der Zivilkammer.

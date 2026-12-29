@@ -74,6 +74,8 @@ Ist eine hauseigene Vorlage vorhanden, lies `assets/vorlagen-leer/standardklage.
 
 ## 1.6. Zahlungsklage und Versandunterlagen
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 Für Paragraf 253 ZPO formuliere bestimmte Anträge, individualisiere jede Rechnung und erläutere den Zahlungsanspruch in chronologischem Zusammenhang. Verbinde streitige Tatsachen mit konkreten Beweisangeboten und Anlagen; Paragraf 286 ZPO regelt die Beweiswürdigung, nicht den materiellen Verzug. Ordne Vertrag, Bestellung, Leistungsnachweis, Rechnung, Zugang, Zahlung und Mahnung den betreffenden Absätzen zu.
 
 Kontrolliere Summe und Zinsantrag gegen das Forderungskonto. Relevante Kontoauszüge begrenzen; interne Inkassonotizen und Vergleichsvorschläge nicht ungeprüft in die Gerichtsakte übernehmen. Prüfe Parteifähigkeit, Vertretung, Zustellanschrift und elektronischen Einreichungsweg. Eine Versandmappe ist ein fertiger Entwurf mit Anlagen, keine automatische Einreichung.

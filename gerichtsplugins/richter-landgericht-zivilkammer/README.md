@@ -86,6 +86,8 @@ Gezielter Quellenabgleich vom 16.10.2026: [Paragraf 23 GVG](https://www.gesetze-
 
 ## Rechtsrahmen
 
+Bei Äußerungssachen zuerst die behauptete Verletzung und den damaligen Adressatenkreis feststellen. Ein öffentlicher Kommentar mit behaupteter Rufschädigung gehört bei Anhängigkeit ab 01.01.2026 regelmäßig wertunabhängig ausschließlich zum LG (§ 71 Abs. 2 Nr. 7 GVG). Bei Individualkommunikation und rein urheberrechtlicher Bildnutzung ohne Sonderzuweisung bis einschließlich 10.000 Euro AG, darüber LG. § 44 EGGVG und § 78 ZPO prüfen.
+
 ZPO, BGB, HGB, GVG, GKG, RVG, EGZPO
 
 ## Inhalt

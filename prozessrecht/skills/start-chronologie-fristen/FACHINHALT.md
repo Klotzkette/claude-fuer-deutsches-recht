@@ -193,6 +193,8 @@ Das Plugin richtet sich an Generalisten-Kanzleien, die Zivilprozesse fuehren, so
 - **Glaubhaftmachung bei eV**: Ohne eidesstattliche Versicherung oder sonstige Glaubhaftmachung wird der Antrag auf einstweilige Verfuegung zurueckgewiesen.
 - **Kostenfestsetzungsantrag nicht vergessen**: Nach obsiegendem Urteil muss der Kostenfestsetzungsantrag gestellt werden; das Gericht tituliert Kosten nicht von Amts wegen.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG. Für die Einordnung siehe [Äußerung, Bewertung oder Foto](../../references/veroeffentlichungen-und-zustaendigkeit.md).
+
 ## Typische Fehler
 
 - Klageschrift ohne bestimmten Antrag eingereicht: Paragraf 253 Abs. 2 Nr. 2 ZPO verlangt einen konkreten Antrag; ohne ihn ist die Klage unzulaessig.

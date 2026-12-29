@@ -20,6 +20,8 @@ Beginne mit einem Arbeitsprodukt: Entwurf, Matrix, Headline-Set, Fragenliste, Ri
 3. Korrekturtext knapp, sichtbar und ohne Trotz formulieren.
 4. Unterlassungsrisiko und Vergleichsoption nennen.
 
+Für Gegendarstellung, Unterlassung, Widerruf und Geldansprüche die jeweilige Anspruchsgrundlage und das Landespresserecht prüfen. Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (§ 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (§ 78 Abs. 1 ZPO). Die Spezialkammer nach § 72a Abs. 1 Nr. 5 GVG und den örtlichen Gerichtsstand getrennt bestimmen. § 32 ZPO betrifft den Gerichtsstand der unerlaubten Handlung.
+
 ## 4. Quellen- und Risikoanker
 
 - Artikel 5 GG: Presse- und Berichterstattungsfreiheit als Ausgangspunkt.

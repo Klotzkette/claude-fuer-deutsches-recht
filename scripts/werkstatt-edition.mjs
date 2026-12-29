@@ -9,6 +9,7 @@ const kostenhilfePin = JSON.parse(fs.readFileSync(new URL('./data/kostenhilfe-20
 const caseLawPin = JSON.parse(fs.readFileSync(new URL('./data/rechtsprechung-20261226.json', import.meta.url)));
 const decisionsPin = JSON.parse(fs.readFileSync(new URL('./data/urteile-20261228.json', import.meta.url)));
 const ankerPin = JSON.parse(fs.readFileSync(new URL('./data/anker-korrektur-20261229.json', import.meta.url)));
+const gvgPin = JSON.parse(fs.readFileSync(new URL('./data/gvg-20261229.json', import.meta.url)));
 const followupPin = JSON.parse(fs.readFileSync(new URL('./data/nachpruefung-entscheidungen.json', import.meta.url)));
 const citationPin = JSON.parse(fs.readFileSync(new URL('./data/entscheidungsnachweise-20261217.json', import.meta.url)));
 const familyPin = JSON.parse(fs.readFileSync(new URL('./data/familienrecht-kurs-vorfassungen.json', import.meta.url)));
@@ -27,6 +28,7 @@ function loadReviews(root, descriptor) {
 
 export function workshopReviews(root) {
   return {
+    gvg: loadReviews(root, gvgPin),
     anker: loadReviews(root, ankerPin),
     decisions: loadReviews(root, decisionsPin),
     caseLaw: loadReviews(root, caseLawPin),
@@ -57,7 +59,7 @@ function restore(row, plugin, content) {
 export function reviewedWorkshop(records, relative, plugin, content, expected) {
   // Jede einschlägige Stufe verifizieren, auch bei einer Prüfung der aktuellen Fassung.
   let matched = digest(content) === expected;
-  for (const stage of [records.anker, records.decisions, records.caseLaw, records.kostenhilfe,
+  for (const stage of [records.gvg, records.anker, records.decisions, records.caseLaw, records.kostenhilfe,
                        records.followup, records.citations, records.family, records.previous]) {
     const row = stage?.[relative];
     if (!row) continue;

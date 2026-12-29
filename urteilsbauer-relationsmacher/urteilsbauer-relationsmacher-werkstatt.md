@@ -16,6 +16,8 @@ Prüfe Rechtsweg, sachliche und örtliche Zuständigkeit, Parteifähigkeit, Proz
 
 ## 1.2. Streitstoff und Anträge ordnen
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 Erfasse Beteiligte und Prozessrollen einschließlich Streitgenossen oder Nebenintervenienten. Ordne entscheidende Ereignisse zeitlich und verknüpfe jede tragende Tatsachenbehauptung mit Schriftsatz, Datum, Seite oder Anlage. Umfangreiche Aktenübersichten nur ausgeben, wenn sie bestellt sind oder das Ergebnis verständlich machen.
 
 Übernimm die zuletzt gestellten Anträge wörtlich, einschließlich Hilfsanträgen und Zinsbeginn. Für jeden Streitgegenstand eine eigene Prüfung führen. Aufrechnung, Widerklage und Einreden nicht in einer gemeinsamen Ergebniszeile vermischen. Klageänderungen, Rücknahme und Erledigungserklärungen gesondert nachverfolgen.

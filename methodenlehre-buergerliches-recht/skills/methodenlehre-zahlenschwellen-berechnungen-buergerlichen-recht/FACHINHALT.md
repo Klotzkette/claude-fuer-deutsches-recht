@@ -51,6 +51,8 @@ description: "Für Zahlenschwellen und Berechnungen im bürgerlichen Recht: rech
 - Der Basiszinssatz wird nicht aktuell abgerufen, was zu falschen Zinssätzen nach § 288 Abs. 2 BGB führt.
 - Die Schriftformgrenze bei der Bürgschaft wird bei niedrigen Beträgen als bedeutungslos abgetan.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## Quellen
 
 - [§ 288 BGB auf gesetze-im-internet.de](https://www.gesetze-im-internet.de/bgb/__288.html)

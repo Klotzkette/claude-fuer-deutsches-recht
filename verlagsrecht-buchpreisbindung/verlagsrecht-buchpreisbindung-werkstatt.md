@@ -48,6 +48,8 @@ Bei [Paragraf 32 UrhG](https://www.gesetze-im-internet.de/urhg/__32.html) vertra
 
 ## 1.4. Open Access und Zweitveröffentlichung
 
+Für Gegendarstellung, Unterlassung, Widerruf und Geldansprüche die jeweilige Anspruchsgrundlage und das Landespresserecht prüfen. Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (Paragraf 78 Abs. 1 ZPO). Die Spezialkammer nach Paragraf 72a Abs. 1 Nr. 5 GVG und den örtlichen Gerichtsstand getrennt bestimmen. Paragraf 32 ZPO betrifft den Gerichtsstand der unerlaubten Handlung.
+
 Trenne unmittelbare freie Veröffentlichung, spätere Zweitveröffentlichung, CC-Lizenz und Finanzierung über Artikel- oder Buchpublikationsgebühren. Kläre Förderer, Vertrag, Lizenzversion, Namensnennung und erfasstes Drittmaterial. Ein frei zugänglicher Text erlaubt nicht jede Nachnutzung.
 
 [Paragraf 38 Absatz 4 UrhG](https://www.gesetze-im-internet.de/urhg/__38.html) nicht auf alle wissenschaftlichen Bücher oder Beiträge erweitern: Forschungsförderung mindestens zur Hälfte aus öffentlichen Mitteln, mindestens zweimal jährlich erscheinende Sammlung, zwölf Monate seit Erstveröffentlichung, akzeptierte Manuskriptversion, nichtgewerblicher Zweck und Quellenangabe prüfen. Vertragliche Erlaubnisse gesondert behandeln.

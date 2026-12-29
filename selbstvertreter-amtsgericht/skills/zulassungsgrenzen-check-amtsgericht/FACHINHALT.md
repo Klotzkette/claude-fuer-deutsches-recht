@@ -37,10 +37,13 @@ Prüfen Sie bei alten Verfahren immer die Übergangslage:
 
 ### 2. Gibt es Sonderzuständigkeit?
 
-Amtsgericht unabhängig vom Wert kann insbesondere relevant sein bei:
+Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (§ 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (§ 78 Abs. 1 ZPO). Für Direktnachrichten und tatsächlich abgrenzbare Gruppen greift Nr. 7 nicht. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (§ 23 Nr. 1, § 71 Abs. 1 GVG). War das Verfahren vor dem 01.01.2026 anhängig, gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (§ 44 EGGVG).
+
+Das Amtsgericht kann unabhängig vom Wert insbesondere zuständig sein bei
 
 - Wohnraummietsachen;
-- bestimmten Nachbarrechtssachen;
+- den Nachbaransprüchen aus § 23 Nr. 2 Buchst. e GVG außer bei Einwirkungen gewerblicher Betriebe,
+- Streitigkeiten nach § 43 Abs. 2 WEG,
 - Wildschaden;
 - Familiensachen, Betreuung, Nachlass;
 - weiteren gesetzlichen Zuweisungen.
@@ -52,7 +55,7 @@ Bei Familiensachen gesondert prüfen: Amtsgericht bedeutet nicht automatisch "oh
 - Normale Zivilsache vor dem Amtsgericht: kein Anwaltszwang.
 - Landgericht und höher: grundsätzlich Anwaltszwang nach § 78 ZPO.
 - Familiengericht: § 114 FamFG prüfen.
-- Berufung zum Landgericht: spätestens für die Berufungsbegründung Anwalt erforderlich.
+- Bei Berufung zum Landgericht bereits für die Einlegung anwaltliche Vertretung sichern (§§ 78, 519 ZPO).
 
 ### 4. Rechtsmittelgrenze prüfen
 

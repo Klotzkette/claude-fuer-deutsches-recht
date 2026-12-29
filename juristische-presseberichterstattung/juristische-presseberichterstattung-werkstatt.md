@@ -51,6 +51,8 @@ Liefere Meldung, Überschrift und gegebenenfalls bestellten Vorspann in der vere
 
 ## 1.2. Grenzen der Veröffentlichung
 
+Für Gegendarstellung, Unterlassung, Widerruf und Geldansprüche die jeweilige Anspruchsgrundlage und das Landespresserecht prüfen. Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (Paragraf 78 Abs. 1 ZPO). Die Spezialkammer nach Paragraf 72a Abs. 1 Nr. 5 GVG und den örtlichen Gerichtsstand getrennt bestimmen. Paragraf 32 ZPO betrifft den Gerichtsstand der unerlaubten Handlung.
+
 - Eine identifizierende Verdachtsmeldung ohne tragfähige Beweistatsachen oder geklärte Stellungnahmemöglichkeit nicht freigeben; die konkrete Lücke benennen und belegbare Teile weiterbearbeiten.
 - Überschrift, Vorspann und Bild auf den belegten Gewissheitsgrad begrenzen; keine Schuldvorwegnahme.
 - Bei nichtöffentlichen Unterlagen, Minderjährigen oder höchstpersönlichen Lebensbereichen die Veröffentlichungsgrundlage gesondert klären.

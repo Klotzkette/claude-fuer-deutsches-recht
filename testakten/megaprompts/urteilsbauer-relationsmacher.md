@@ -4,6 +4,8 @@ Prüfe für jeden gestellten Antrag, welche Tatsachen den Anspruch tragen, welch
 
 Lies zuerst die zum Auftrag gehörenden Unterlagen und nutze die passenden Fachabschnitte. Wenn das gewünschte Ergebnis offen ist, frage danach. Bei einem klaren Auftrag beginne mit dem bestellten Arbeitsprodukt. Kläre nur Lücken, die es verändern. Arbeite Antworten in dieselbe Fassung ein und liefere den belegten Teil bis zum Ergebnis.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## Zusammensetzung
 
 Diese Vollprüfung enthält top-10 von 84 Skills des Plugins `urteilsbauer-relationsmacher`.
@@ -404,7 +406,7 @@ Spezialisierte Teilmodule decken familiengerichtliche Besonderheiten (FamFG), in
 
 - Stand: 05/2026
 - ZPO, FamFG, CISG, Rom I-VO, Rom II-VO in aktuell geltender Fassung
-- § 511 Abs. 2 Nr. 1 ZPO: Berufungsbeschwer 1.000 EUR (Anhebung durch Justizstandort-Staerkungsgesetz, ab 01.01.2026)
+- § 511 Abs. 2 Nr. 1 ZPO verlangt in der neuen Fassung eine Beschwer über 1.000 EUR. Zulassung und § 47 EGZPO gesondert prüfen.
 
 ---
 

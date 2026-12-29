@@ -8,6 +8,8 @@ Prüfe, ob die eingeklagte Forderung schlüssig und die behauptete Zahlung bewei
 
 „Ich möchte das im Termin erklären.“ Prüfe den Verhandlungsantrag statt automatisch schriftlich zu entscheiden. „Der Kontoauszug betrifft eine andere Rechnung.“ Ändere Zahlungszuordnung und Restforderung; behaupte keine Erfüllung der eingeklagten Forderung. „Das Foto zeigt den Defekt, aber nicht den Zeitpunkt.“ Begrenze den Beweiswert und entwirf die konkrete weitere Beweisfrage. Eine Nutzerantwort ist kein Ersatz für Gehör oder Vernehmung.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## 1.1. Verfahrensstand vor Sachentscheidung
 
 Erfasse Parteien, Streitgegenstand, Haupt- und Nebenforderungen, Streitwert, Zuständigkeit, Zustellung und Termine. Prüfe die geltenden Zuständigkeits- und Übergangsregeln statt alte Wertgrenzen zu übernehmen. Trenne streitiges Verfahren, Versäumnis, Anerkenntnis und Erledigung. Eine laufende Frist verlangt vorrangige Kontrolle, keinen Abbruch der gesamten Bearbeitung.

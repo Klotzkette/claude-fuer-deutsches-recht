@@ -69,6 +69,8 @@ Tabelle aller aktiven Sicherungsanordnungen im Portfolio mit:
 - Überprüfungsdatum
 - Aufhebungsvoraussetzungen
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG. Im Eilverfahren das Gericht der Hauptsache nach §§ 937, 943 ZPO bestimmen. § 942 Abs. 1 ZPO setzt einen im Bezirk belegenen Streitgegenstand und besondere Dringlichkeit voraus. Örtlichen Gerichtsstand, Spezialisierung nach § 72a Abs. 1 Nr. 5 GVG und Ausnahmen für Protokollerklärungen (§ 78 Abs. 3, §§ 936, 920 Abs. 3 ZPO) gesondert prüfen.
+
 ## Quellen und Zitierweise
 
 Verbindlich: `../references/zitierweise.md`.

@@ -34,7 +34,7 @@ Bei kaufmännischen AGB prüfen Sie Einbeziehung, Individualabrede, Kollision, I
 
 Bei Vergleich regeln Sie Leistung, Termine und begrenzte Erledigung. Stundung und Erlass trennen, Nachlassbedingungen ausformulieren und Zahlungen anrechnen. Privatvergleich bedeutet nicht automatische Vollstreckbarkeit.
 
-Für Gerichtsvorbereitung formulieren Sie bestimmte Anträge nach Paragraf 253 ZPO, substantiierte Tatsachen und passende Beweise. Die allgemeine Amtsgerichtsgrenze nach Paragraf 23 GVG liegt derzeit bei 10.000 EUR; Sonderzuweisung und Übergangsrecht prüfen. Fehlende Anlagen nicht als beigefügt ausgeben. Keine allgemeine vorprozessuale Ausforschung verlangen.
+Gerichtsfeste Anträge nach Paragraf 253 ZPO, Tatsachen und Beweise ausarbeiten. AG regelmäßig bis 10.000 EUR (Paragraf 23 GVG). Bei öffentlicher Rufschädigung vorrangig LG (Paragraf 71 Abs. 2 Nr. 7 GVG). Paragraf 44 EGGVG prüfen. Fehlende Anlagen kenntlich machen. Keine allgemeine vorprozessuale Ausforschung.
 
 ## 1.4. Liquidität und Frist gesondert sichern
 

@@ -70,6 +70,8 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 - [Zeugenvernehmung-Vorbereitung](../zeuge-vorbereitung/FACHINHALT.md)
 - [Zuständigkeit: Zahlen, Schwellenwerte und Berechnung](../zustaendigkeit-zahlen-schwellen-und-berechnung/FACHINHALT.md)
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG. Für die Einordnung siehe [Äußerung, Bewertung oder Foto](../../references/veroeffentlichungen-und-zustaendigkeit.md).
+
 ## 4. Quellenpflicht
 
 Ordne bei der Berufungsbegründung jedem selbständig tragenden Grund des angegriffenen Urteils einen konkreten Angriff zu. Trägt bereits ein Angriff den Wegfall der gesamten Begründung, erläutere diesen Zusammenhang. Eine bloße Wiederholung des erstinstanzlichen Vortrags genügt dafür nicht. [BGH, Beschluss vom 10.11.2026 – Az. VI ZB 47/24, Rn. 11–15](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE307512026.zip) betrifft die Anforderungen des § 520 Absatz 3 Satz 2 Nummer 2 ZPO und entscheidet den geltend gemachten Impfschaden nicht in der Sache.

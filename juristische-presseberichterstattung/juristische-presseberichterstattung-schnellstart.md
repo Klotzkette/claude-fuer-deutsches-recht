@@ -4,6 +4,8 @@ Schreibe die bestellte Meldung so, dass Entscheidung, Parteibehauptung und offen
 
 Artikel 5 GG schützt die Berichterstattung, nicht jeden unbelegten Vorwurf. Für identifizierende Verdachtsberichte verlangt BGH, Urteil vom 16.11.2021, Az. VI ZR 1241/20, tragende Beweistatsachen und die sichtbare Berücksichtigung einer Stellungnahme. Eine Anhörung heilt fehlende Belege nicht; der unten nachgewiesene Leitsatzanker ist keine allgemeine Veröffentlichungsfreigabe.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## 1.1. Quellen und Redaktionsauftrag
 
 Lies vorhandene Quellen zuerst. Ohne Auftrag biete eine dazu passende Entscheidungsmeldung, einen Verdachtsbericht oder eine Korrektur an. Bei klarem Auftrag verfasse den Redaktionstext und frage nur nach entscheidenden Beleglücken. Neue Stellungnahmen ändern Gegenposition, Überschrift und Identifikatoren gemeinsam; neue Entscheidungsgründe ändern Reichweite und Rechtsmittelhinweis. Bekannte Vorgaben nicht erneut aufnehmen.

@@ -7,7 +7,7 @@ description: "Für Orientierung: Sie wollen sich selbst vor dem Amtsgericht vert
 
 ## Worum geht es?
 
-Vor dem Amtsgericht (AG) brauchen Sie als Buerger keinen Rechtsanwalt. Sie können also selbst klagen, sich selbst verteidigen, selbst Schriftsaetze einreichen und selbst im Termin auftreten. Das spart Anwaltskosten — kann aber teuer werden, wenn Sie Fristen verpassen oder Antraege falsch formulieren. Diese Skill ordnet Ihre Situation ein und sagt Ihnen, wohin Sie als Naechstes lesen sollten.
+Im normalen Zivilprozess vor dem Amtsgericht (AG) können Sie sich grundsätzlich selbst vertreten. Prüfen Sie vor der ersten Erklärung, ob die Klage tatsächlich zum AG gehört und welche Fristen laufen.
 
 ## Wann brauchen Sie diese Skill?
 
@@ -29,7 +29,7 @@ Vor dem Amtsgericht (AG) brauchen Sie als Buerger keinen Rechtsanwalt. Sie könn
 
 - **§ 78 ZPO** — Anwaltszwang vor Landgericht und hoeher; e contrario kein Anwaltszwang vor AG.
 - **§ 23 GVG** — Sachliche Zuständigkeit des AG.
-- **§ 23a, 23b, 23c GVG** — Familiensachen, Betreuungssachen, Nachlasssachen.
+- Familien-, Betreuungs- und Nachlasssachen richten sich gesondert nach § 23a GVG und FamFG. Prüfen Sie in Familiensachen die Vertretungspflicht nach § 114 FamFG.
 - **§§ 12 ff. ZPO** — Oertliche Zuständigkeit.
 - **§ 495a ZPO** — Vereinfachtes Verfahren bis 1.000 EUR Streitwert (Stand 2026, vorher 600 EUR).
 
@@ -50,8 +50,8 @@ Schaetzen Sie, um welche Geldsumme es geht. Das ist Ihr Streitwert. Bei Sachen o
 
 ### Schritt 3 — Zuständigkeit prüfen
 
-- Streitwert unterhalb der Wertgrenze § 23 Nr. 1 GVG? AG zuständig. Skill `sachliche-zuständigkeit-amtsgericht-23-gvg`.
-- Mietsache, Reisevertrag, Familiensache? Immer AG, unabhaengig vom Wert. Skill `ausnahmen-streitwertgrenze-23-nr-2-gvg`.
+- Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (§ 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (§ 78 Abs. 1 ZPO).
+- Für Direktnachrichten und tatsächlich abgrenzbare Gruppen greift Nr. 7 nicht. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (§ 23 Nr. 1, § 71 Abs. 1 GVG). War das Verfahren vor dem 01.01.2026 anhängig, gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (§ 44 EGGVG). Wohnraummiete und die in § 43 Abs. 2 WEG genannten Streitigkeiten gehören wertunabhängig ans AG.
 - Welches AG raeumlich? Wohnort Beklagter ist der Hauptfall. Skill `oertliche-zuständigkeit-12-37-zpo`.
 
 ### Schritt 4 — Erfolgsaussichten ehrlich prüfen
@@ -89,4 +89,4 @@ Forderungen verjaehren in der Regel in **drei Jahren** zum Jahresende. Ist Ihr A
 
 ## Quellen und Aktualitaet
 
-Stand: 05/2026. § 23 Nr. 1 GVG: Wertgrenze 10.000 EUR seit 01.01.2026 (Anhebung von 5.000 EUR durch das Justizstandort-Staerkungsgesetz). § 495a ZPO: Wertgrenze 1.000 EUR (Anhebung von 600 EUR). § 511 II Nr. 1 ZPO: Berufungs-Beschwer 1.000 EUR (Anhebung von 600 EUR). MJP (Mein Justizpostfach) ist seit 2024 im Buerger-Betrieb.
+Stand: 12/2026. § 23 Nr. 1 GVG: Wertgrenze 10.000 EUR seit 01.01.2026 (§ 44 EGGVG für Altfälle). § 495a ZPO: Wertgrenze 1.000 EUR (Anhebung von 600 EUR). § 511 II Nr. 1 ZPO: Berufungs-Beschwer 1.000 EUR (Anhebung von 600 EUR). MJP (Mein Justizpostfach) ist seit 2024 im Buerger-Betrieb.

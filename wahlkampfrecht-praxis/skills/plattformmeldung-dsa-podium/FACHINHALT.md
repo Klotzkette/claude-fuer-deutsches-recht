@@ -75,6 +75,8 @@ Sammelt URL, Screenshot, Zeit, Rechtsgrund, Meldeweg, Ticket und Follow-up.
 - Ist der Output für Menschen im Wahlkampfstress schnell lesbar und unmittelbar ausführbar?
 - Sind Belege, Screenshots, Genehmigungen, Freigaben und Verantwortliche dokumentiert?
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## Quellen- und Aktualitätsregel
 
 - Bundes- und Landesrecht live prüfen; bei Plakatierung immer die konkrete Gemeinde oder Straßenbaubehörde heranziehen.

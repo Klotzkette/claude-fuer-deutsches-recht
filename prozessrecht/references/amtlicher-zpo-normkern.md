@@ -12,7 +12,7 @@ Dieser Referenzanker verdichtet die bereitgestellte XML-Fassung der ZPO. Er soll
 
 | Prozessfrage | Normen | Prüfachse |
 | --- | --- | --- |
-| Wert/Zuständigkeit | §§ 1-11 ZPO, GVG | sachliche Zuständigkeit, Wert, Nebenforderungen, Zusammenrechnung |
+| Wert/Zuständigkeit | §§ 1-11 ZPO, GVG | Sonderzuweisung vor Wert, Nebenforderungen und Zusammenrechnung. Bei [Veröffentlichungen](veroeffentlichungen-und-zustaendigkeit.md) § 71 Abs. 2 Nr. 7 GVG und § 44 EGGVG prüfen |
 | Gerichtsstand | §§ 12-40 ZPO | allgemeiner, besonderer, ausschließlicher Gerichtsstand, Vereinbarung, rügelose Einlassung |
 | Parteien/Vertretung | §§ 50-90 ZPO | Parteifähigkeit, Prozessfähigkeit, Streitgenossenschaft, Nebenintervention, Anwaltsprozess, Prozessvollmacht |
 | Kosten/PKH | §§ 91-127 ZPO | Kostenfolge, sofortiges Anerkenntnis, Kostenfestsetzung, Prozesskostenhilfe |

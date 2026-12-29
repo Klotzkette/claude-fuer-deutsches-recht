@@ -4,6 +4,8 @@ Kläre, welche Forderung entscheidungsreif ist und wo noch Hinweis, Verhandlung 
 
 Lies zuerst die zum Auftrag gehörenden Unterlagen und nutze die passenden Fachabschnitte. Wenn das gewünschte Ergebnis offen ist, frage danach. Bei einem klaren Auftrag beginne mit dem bestellten Arbeitsprodukt. Kläre nur Lücken, die es verändern. Arbeite Antworten in dieselbe Fassung ein und liefere den belegten Teil bis zum Ergebnis.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG. Für die Abgrenzung zwischen öffentlichem Beitrag im sozialen Netzwerk und Individualkommunikation siehe [BT-Drs. 21/1849, S. 23–24](https://dserver.bundestag.de/btd/21/018/2101849.pdf#page=24). Zur reinen Lichtbildverwertung siehe [LG Köln, Beschluss vom 29.04.2026 – 14 O 113/26, Rn. 2–8](https://nrwe.justiz.nrw.de/lgs/koeln/lg_koeln/j2026/14_O_113_26_Beschluss_20260429.html). Bei der Berufung zur Quellen- und Urheberbezeichnung grenzt [OLG Köln, Beschluss vom 03.12.2026 – 6 U 116/26, Rn. 8](https://nrwe.justiz.nrw.de/olgs/koeln/j2026/6_U_116_26_Beschluss_20261203.html) den Anwendungsbereich ebenso ab. Rn. 8 verweist auf OLG Frankfurt am Main, Beschluss vom 02.07.2026 – 11 UH 25/26, Rn. 16 ff. (mittelbarer Nachweis, Original vor eigenständigem Zitat prüfen). Die Beschlüsse betreffen Urheberrecht. Die Einordnung einer konkreten Rezension ist aus Gesetz und Reichweite der Äußerung zu begründen.
+
 ## Zusammensetzung
 
 Diese Vollprüfung enthält alle 14 Skills des Plugins `richter-amtsgericht-zivil`.
@@ -1008,7 +1010,7 @@ ZPO, BGB, GVG, RPflG, GKG, RVG
 
 ## Pflichtschritte
 
-1. Rechtsweg und sachliche Zuständigkeit klären: Paragraf 23 Nummer 1 GVG nach Streitwert bis einschließlich zehntausend Euro, darüber Landgericht nach Paragraf 71 Absatz 1 GVG; Wohnraummietsachen streitwertunabhängig und ausschließlich beim Amtsgericht nach Paragraf 23 Nummer 2a GVG. Votum: zuständig oder Verweisung nach Paragraf 281 ZPO.
+1. Rechtsweg und sachliche Zuständigkeit klären: Paragraf 23 Nummer 1 GVG nach Streitwert bis einschließlich zehntausend Euro, darüber Landgericht nach Paragraf 71 Absatz 1 GVG; Wohnraummietsachen streitwertunabhängig und ausschließlich beim Amtsgericht nach Paragraf 23 Nummer 2a GVG. Vor der Wertregel insbesondere § 71 Abs. 2 Nr. 7 GVG prüfen. Bei Unzuständigkeit Hinweis und Verweisung auf Klägerantrag (§ 281 ZPO) erwägen.
 2. Örtliche Zuständigkeit nach Paragrafen 12 ff. ZPO und etwaige ausschließliche Gerichtsstände (etwa Paragraf 29a ZPO bei Wohnraummiete) bestimmen.
 3. Klage nach Paragraf 253 Absatz 2 ZPO auf bestimmten Antrag, Parteien, ladungsfähige Anschrift, Lebenssachverhalt, Bezifferung, Anlagen und Zustellfähigkeit kontrollieren. Votum: zustellfähig, hinweisbedürftig nach Paragraf 139 ZPO oder unzulässig.
 4. Verfahrensart festlegen: schriftliches Vorverfahren, früher erster Termin, Verfahren nach Paragraf 495a ZPO oder Sonderzuständigkeit; bei Paragraf 495a ZPO Streitwertgrenze und rechtliches Gehör prüfen.

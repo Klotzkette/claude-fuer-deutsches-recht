@@ -62,6 +62,8 @@ Bei einer überlassenen Adressliste kläre Herkunft, Erhebungszweck und vorgeleg
 
 ## 1.5. Amtliche Ressourcen und öffentliche Äußerungen
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 Bei Regierungsmitgliedern, Bürgermeistern und Abgeordneten Amtsbezug, verwendete Kanäle, Personal, Räume, Kosten und Anlass feststellen. Sichere Wortlaut, Veröffentlichungszeit, Domain, Absender und Reichweite. Ein Parteiamt beseitigt nicht automatisch den Amtsbezug einer Veröffentlichung über staatliche Ressourcen.
 
 Bei einem Parteikanal Inhalt, Tatsachengrundlage und Kommunikationsregeln prüfen. Tatsachen, Wertungen und Zitate auseinanderhalten; rufrelevante Vorwürfe benötigen belastbare Belege. Kritik an Wahlleitung und Organisation auf dokumentierte Vorgänge beziehen, ohne unbelegte Manipulation zu behaupten. Formuliere die bestellte sachliche Korrektur oder Anfrage; ein Kommunikationsproblem führt nicht automatisch zu einem Verfassungsprozess.

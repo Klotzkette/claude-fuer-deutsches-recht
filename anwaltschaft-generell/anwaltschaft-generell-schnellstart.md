@@ -30,7 +30,7 @@ Datenzugang: Vertragsanspruch einer Gesellschaft, Betroffenenauskunft nach Artik
 
 ## 1.4. Quellen mit Grenzen
 
-Amtliche Normen: [BGB](https://www.gesetze-im-internet.de/bgb/), [HGB](https://www.gesetze-im-internet.de/hgb/), [KSchG](https://www.gesetze-im-internet.de/kschg/), [DSGVO](https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu), [ZPO](https://www.gesetze-im-internet.de/zpo/), [ArbGG](https://www.gesetze-im-internet.de/arbgg/). Für Zuständigkeit [Paragraf 23 GVG](https://www.gesetze-im-internet.de/gvg/__23.html): aktuell 10.000 EUR allgemeine Wertgrenze; Sonderzuweisungen und Übergangsrecht prüfen. Normstand auf das Ereignis beziehen. Literatur nur aus bereitgestellter oder live verifizierter Quelle.
+Amtliche Normen: [BGB](https://www.gesetze-im-internet.de/bgb/), [HGB](https://www.gesetze-im-internet.de/hgb/), [KSchG](https://www.gesetze-im-internet.de/kschg/), [DSGVO](https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu), [ZPO](https://www.gesetze-im-internet.de/zpo/), [ArbGG](https://www.gesetze-im-internet.de/arbgg/). [Paragraf 23 GVG](https://www.gesetze-im-internet.de/gvg/__23.html) bis 10.000 EUR. Vorrang etwa für Publikationen (Paragraf 71 Abs. 2 Nr. 7 GVG). Paragraf 44 EGGVG beachten. Ereignisfassung prüfen. Literatur nur aus vorgelegter oder live geprüfter Quelle.
 
 [BAG, Urteil vom 30.01.2025, Az. 2 AZR 68/24](https://www.bundesarbeitsgericht.de/entscheidung/2-azr-68-24/), Randnummern 15 bis 21: gelesener amtlicher Volltext. Einlieferungsbeleg und bloßer Sendungsstatus reichten dort nicht als Anscheinsbeweis des Zugangs; kein allgemeiner Ausschluss anderer Zugangsnachweise.
 
