@@ -105,16 +105,17 @@ class AlltagsaktenTests(unittest.TestCase):
                     self.assertIsNone(z.testzip())
                     names = z.namelist()
                     self.assertEqual(len(names), len(set(names)))
-                    self.assertTrue(all(safe_archive_name(n, allow_directories=not suffix and original_zip_preserves_directories(case_dir)) for n in names))
+                    self.assertTrue(all(safe_archive_name(n, allow_directories=original_zip_preserves_directories(case_dir)) for n in names))
                     self.assertTrue(z.read('README.txt').decode().startswith(NOTICE_TEXT))
                     if not suffix:
                         self.assertEqual(set(names), originals | {'README.txt'})
                         for name in originals:
                             self.assertEqual(z.read(name), native_pairs[name].read_bytes(), name)
                     else:
-                        self.assertEqual(set(names), {arc for p,arc in document_arcname_pairs(directory(case))} | {'README.txt'})
+                        pdf_paths = dict(document_arcname_pairs(case_dir))
+                        self.assertEqual(set(names), set(pdf_paths.values()) | {'README.txt'})
                         for item in case['documents']:
-                            p = PdfReader(io.BytesIO(z.read(Path(item['file']).stem+'.pdf')))
+                            p = PdfReader(io.BytesIO(z.read(pdf_paths[case_dir / item['file']])))
                             text = '\n'.join(page.extract_text() or '' for page in p.pages)
                             self.assertNotIn(NOTICE_DE,text); self.assertNotIn(NOTICE_EN,text)
                             for paragraph in re.split(r'\n\s*\n', item['body']):

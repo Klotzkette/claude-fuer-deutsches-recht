@@ -263,20 +263,23 @@ class Originals(unittest.TestCase):
             original_pairs = working_dump_archive_pairs(folder, include_gesamt_pdf=include_combined)
             self.assertEqual({p for p, _ in original_pairs},
                              {folder / n for n in case["files"]} | ({total} if include_combined else set()))
+            printed = {p.name: Path(n).with_suffix(".pdf").as_posix()
+                       for p, n in original_pairs if p != total}
+            self.assertEqual(set(printed), set(case["files"]))
             for suffix in ["", "-einzelpdfs"]:
                 archive = args.assets / f"testakte-{slug}{suffix}.zip"
                 with zipfile.ZipFile(archive) as z:
                     names = z.namelist()
-                    expected = ({Path(n).stem + ".pdf" for n in case["files"]} if suffix
+                    expected = (set(printed.values()) if suffix
                                 else {name for _, name in original_pairs}) | {"README.txt"}
                     self.assertEqual(set(names), expected)
                     self.assertEqual(len(names), len(expected))
-                    allow_directories = not suffix and original_zip_preserves_directories(folder)
+                    allow_directories = original_zip_preserves_directories(folder)
                     self.assertTrue(all(safe_archive_name(n, allow_directories=allow_directories) for n in names))
                     self.assertEqual(z.read("README.txt"), NOTICE_BYTES)
                     if suffix:
                         for name in case["files"]:
-                            self.assertFalse(pdf_content_errors(z.read(Path(name).stem + ".pdf")))
+                            self.assertFalse(pdf_content_errors(z.read(printed[name])))
                     else:
                         for source, name in original_pairs:
                             self.assertEqual(z.read(name), source.read_bytes())

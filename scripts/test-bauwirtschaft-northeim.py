@@ -25,6 +25,7 @@ from pypdf import PdfReader
 from office_process import run_office
 from testakte_office_pdf import office_binary
 from testakte_disclaimer import NOTICE_BYTES, pdf_content_errors
+from testakte_einzelpdf_common import document_arcname_pairs
 from testakte_zip_common import (
     original_zip_preserves_directories,
     source_zip_includes_gesamt_pdf,
@@ -166,8 +167,9 @@ class CaseTests(unittest.TestCase):
             filename=f'testakte-{SLUG}-einzelpdfs.zip'
             single=next(p for p in (ASSETS/filename,ASSETS/'testakten-einzelpdfs'/filename) if p.is_file())
             with zipfile.ZipFile(single) as archive:
+                printed = dict(document_arcname_pairs(CASE))
                 for file in documents:
-                    reader=PdfReader(io.BytesIO(archive.read(file.stem+'.pdf')))
+                    reader=PdfReader(io.BytesIO(archive.read(printed[file])))
                     exported=' '.join(' '.join(p.extract_text() or '' for p in reader.pages).split())
                     for clause in clauses[0]:self.assertIn(clause,exported,file.name)
 
@@ -188,12 +190,13 @@ class CaseTests(unittest.TestCase):
         self.assertEqual({p for p, _ in original_pairs}, sources | ({combined} if include_combined else set()))
         rz.assert_same('Originale', rz.expected_entries(CASE),
                        rz.zip_entries(source, require_notice=True, allow_directories=original_zip_preserves_directories(CASE)))
-        ez.assert_same('Einzel-PDF',[ez.NOTICE_FILENAME,*ez.expected_arcnames(CASE)],ez.zip_entries(single,expected_suffix='.pdf'))
+        ez.assert_same('Einzel-PDF',[ez.NOTICE_FILENAME,*ez.expected_arcnames(CASE)],ez.zip_entries(single,expected_suffix='.pdf',allow_directories=original_zip_preserves_directories(CASE)))
         with zipfile.ZipFile(single) as z:
             self.assertEqual(len(z.namelist()),46)
             for n in z.namelist():
                 if n=='README.txt':self.assertTrue(z.read(n).startswith(NOTICE_BYTES));continue
                 reader=PdfReader(io.BytesIO(z.read(n)))
+                n = Path(n).name
                 if n.startswith(('04_','08_','10_','12_')):
                     t='\n'.join(p.extract_text() or '' for p in reader.pages)
                     for p in ('01.010','01.100','01.200'):self.assertIn(p,t)

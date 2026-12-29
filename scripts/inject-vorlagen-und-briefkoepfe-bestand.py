@@ -7,6 +7,8 @@ import hashlib
 import io
 import json
 import re
+from email import policy
+from email.parser import BytesParser
 from functools import lru_cache
 from importlib import import_module
 from pathlib import Path
@@ -61,6 +63,15 @@ def pinned_paths() -> set[str]:
     hashes = set()
     for manifest in quality.rglob("*.json"):
         hashes.update(re.findall(rb"[a-f0-9]{64}", manifest.read_bytes()))
+    # Auch ein außerhalb der E-Mail abgelegtes Original eines MIME-Anhangs
+    # muss bytegleich mit dem beim Mandat eingegangenen Dokument bleiben.
+    for mail in CASES.rglob("*.eml"):
+        if mail.is_symlink():
+            continue
+        for part in BytesParser(policy=policy.default).parsebytes(mail.read_bytes()).walk():
+            if part.is_multipart() or not (part.get_filename() or part.get_content_disposition() == "attachment"):
+                continue
+            hashes.add(hashlib.sha256(part.get_payload(decode=True) or b"").hexdigest().encode())
     for path in CASES.rglob("*.docx"):
         if not path.is_symlink() and hashlib.sha256(path.read_bytes()).hexdigest().encode() in hashes:
             pinned.add(path.relative_to(REPO).as_posix())

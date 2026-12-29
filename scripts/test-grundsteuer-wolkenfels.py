@@ -61,7 +61,7 @@ class WolkenfelsTests(unittest.TestCase):
                 archive_path, _ = builder.build_single(CASE, Path(directory))
                 validator = load_builder(builder_name.replace("build-", "validate-", 1))
                 if "einzelpdf" in builder_name:
-                    actual = validator.zip_entries(archive_path, expected_suffix=".pdf")
+                    actual = validator.zip_entries(archive_path, expected_suffix=".pdf", allow_directories=True)
                     validator.assert_same(SLUG, sorted(expected | {"README.txt"}), actual)
                 else:
                     actual = validator.zip_entries(archive_path, require_notice=True, allow_directories=True)
@@ -69,7 +69,7 @@ class WolkenfelsTests(unittest.TestCase):
                 with zipfile.ZipFile(archive_path) as archive:
                     names = archive.namelist()
                     self.assertEqual(len(names), len(set(names)))
-                    prefix = "" if "einzelpdf" in builder_name else "Grundakte/"
+                    prefix = "Grundakte/"
                     self.assertTrue(all("/" not in name.removeprefix(prefix) and "\\" not in name for name in names))
                     self.assertFalse(any(name.endswith(".md") for name in names))
                     self.assertEqual(archive.read("README.txt"), NOTICE_BYTES)

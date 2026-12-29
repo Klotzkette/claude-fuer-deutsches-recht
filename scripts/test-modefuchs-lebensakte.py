@@ -24,7 +24,7 @@ from lxml import html
 from pypdf import PdfReader
 from testakte_disclaimer import NOTICE_BYTES, pdf_content_errors
 from testakte_einzelpdf_common import document_arcname_pairs
-from testakte_zip_common import source_zip_includes_gesamt_pdf, working_dump_archive_pairs
+from testakte_zip_common import safe_archive_name, source_zip_includes_gesamt_pdf, working_dump_archive_pairs
 
 ROOT = Path(__file__).resolve().parents[1]
 CASE = ROOT / 'testakten/inkasso-zahlungsklage-modefuchs'
@@ -551,7 +551,7 @@ class ModefuchsCase(unittest.TestCase):
             self.assertEqual(archive.read('README.txt'), NOTICE_BYTES)
             for name in archive.namelist():
                 if name.endswith('.pdf'):
-                    self.assertNotIn('/', name)
+                    self.assertTrue(safe_archive_name(name, allow_directories=name.startswith('Grundakte/')), name)
                     self.assertTrue(PdfReader(io.BytesIO(archive.read(name))).pages)
             for path, name in expected:
                 if path.suffix.lower() == '.pdf':
@@ -563,7 +563,7 @@ class ModefuchsCase(unittest.TestCase):
                     self.assertIn(typeset_text('Von' + str(message['From'])), text, name)
             for name, fragments in GROUND_RECORDS.items():
                 with self.subTest(grundaktendruck=name):
-                    pdf = PdfReader(io.BytesIO(archive.read(Path(name).with_suffix('.pdf').name)))
+                    pdf = PdfReader(io.BytesIO(archive.read('Grundakte/' + Path(name).with_suffix('.pdf').name)))
                     printed = typeset_text(' '.join(page.extract_text() for page in pdf.pages))
                     for fragment in fragments:
                         self.assertIn(typeset_text(fragment), printed)

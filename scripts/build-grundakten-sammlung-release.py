@@ -10,7 +10,7 @@ from zipfile import ZipFile
 
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_FILENAME
 from testakte_grundakte import FOLDER, selection
-from testakte_zip_common import working_dump_archive_pairs
+from testakte_zip_common import original_zip_preserves_directories, working_dump_archive_pairs
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -134,7 +134,7 @@ def inspect(dist, tag, groups, pdf_cases):
         for slug in pdf_cases:
             directory = ROOT / "testakten" / slug
             asset = dist / pdf_archive_name(slug)
-            members = pdf_checker.zip_entries(asset, expected_suffix=".pdf")
+            members = pdf_checker.zip_entries(asset, expected_suffix=".pdf", allow_directories=original_zip_preserves_directories(directory))
             expected = pdf_checker.expected_arcnames(directory)
             pdf_checker.assert_same(asset.name, [NOTICE_FILENAME, *expected], members)
             result["individual_pdfs"][slug] = {"documents": len(expected), "sha256": digest(asset)}

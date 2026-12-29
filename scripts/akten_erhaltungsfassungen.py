@@ -13,7 +13,7 @@ from readme_editions_500 import before_platform500
 AKTENEINGANG = Path("quality/plugin-consolidation/2026-12-29-akteneingang")
 AKTENEINGANG_SHA256 = "399e27089d39858f8d10d8222c2a36fc53fdd79959bb6ac6f0cd72406a7c7fc1"
 LEBENSAKTEN = Path("quality/plugin-consolidation/2026-12-29-lebensakten")
-LEBENSAKTEN_SHA256 = "e5eaafdddcd14a136370fca355046eacf7f3e75a36001be26d5d663ecfcd7640"
+LEBENSAKTEN_SHA256 = "38a8ef6ca4ef57bd550e324704e5d12255bb2a794b05cec60f8160a1e7381a07"
 FREIGABE = Path("quality/plugin-consolidation/2026-12-29-freigabe")
 FREIGABE_SHA256 = "edc61552640860952eb9c6b610673ffd3d45e3f66e025cd61e715de76af577c1"
 FORMULARE = Path("quality/plugin-consolidation/2026-12-22-formulare")

@@ -21,7 +21,7 @@ from openpyxl import load_workbook
 from pypdf import PdfReader
 from testakte_disclaimer import NOTICE_BYTES, pdf_content_errors
 from fintech_schriftsatz_satz import approved_original_hashes
-from testakte_einzelpdf_common import expected_arcnames
+from testakte_einzelpdf_common import document_arcname_pairs, expected_arcnames
 from testakte_zip_common import source_zip_includes_gesamt_pdf, working_dump_archive_pairs
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -322,8 +322,9 @@ class FintechCase(unittest.TestCase):
                     self.assertIn('(500.000,00)', text)
                     self.assertIn('(21.300,00)', text)
             supplements = json.loads((FIXTURES/'supplements.json').read_text())
+            printed = dict(document_arcname_pairs(CASE))
             for mail in supplements['emails']:
-                path = supplements['folder']+'/'+mail['id']+'.pdf'
+                path = printed[CASE / supplements['folder'] / (mail['id'] + '.eml')]
                 text = '\n'.join(page.extract_text() for page in PdfReader(io.BytesIO(archive.read(path))).pages)
                 for attachment in mail.get('attachments', []):
                     self.assertIn(attachment, re.sub(r'\s+', '', text))

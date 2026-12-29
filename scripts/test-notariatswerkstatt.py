@@ -185,7 +185,8 @@ class NotariatswerkstattTests(unittest.TestCase):
                         self.assertEqual(archive.read('README.txt'), NOTICE_BYTES)
                         self.assertIsNone(archive.testzip())
                         if 'einzelpdf' in filename:
-                            self.assertTrue(all('/' not in n and chr(92) not in n for n in names))
+                            self.assertEqual({name for name in names if "/" in name},
+                                             {f"{FOLDER}/{Path(name).stem}.pdf" for name in intake})
                             self.assertEqual(set(names), expected | {'README.txt'})
                             for name in expected:
                                 data = archive.read(name)

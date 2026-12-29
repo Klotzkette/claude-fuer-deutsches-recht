@@ -127,7 +127,7 @@ class MunicipalCasesTest(unittest.TestCase):
                     self.assertIsNone(archive.testzip())
                     names = archive.namelist()
                     self.assertEqual(len(names), len(set(names)))
-                    self.assertTrue(all(safe_archive_name(n, allow_directories=not suffix and original_zip_preserves_directories(case_dir)) for n in names))
+                    self.assertTrue(all(safe_archive_name(n, allow_directories=original_zip_preserves_directories(case_dir)) for n in names))
                     notice = archive.read(NOTICE_FILENAME).decode('utf-8')
                     self.assertTrue(notice.startswith(NOTICE_TEXT))
                     self.assertIn(NOTICE_EN, notice)

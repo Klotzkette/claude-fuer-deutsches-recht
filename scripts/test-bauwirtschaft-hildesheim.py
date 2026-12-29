@@ -491,7 +491,7 @@ class HildesheimCase(unittest.TestCase):
                 names = z.namelist()
                 self.assertEqual(names[0], 'README.txt')
                 self.assertEqual(len(names), len(set(n.casefold() for n in names)))
-                allow_directories = archive == original_zip and original_zip_preserves_directories(CASE)
+                allow_directories = original_zip_preserves_directories(CASE)
                 self.assertTrue(all(safe_archive_name(n, allow_directories=allow_directories)
                                     and not n.startswith('.') for n in names))
                 notice = z.read('README.txt')
@@ -511,10 +511,12 @@ class HildesheimCase(unittest.TestCase):
         self.assertGreater(starts[1], 0)
         self.assertEqual(starts, sorted(set(starts)))
         with zipfile.ZipFile(single_zip) as z:
-            self.assertEqual(set(z.namelist()), {'README.txt', *(p.stem + '.pdf' for p in self.paths)})
+            printed = {p: Path(n).with_suffix(".pdf").as_posix() for n, p in expected_originals.items() if p in self.paths}
+            self.assertEqual(set(printed), set(self.paths))
+            self.assertEqual(set(z.namelist()), {'README.txt', *printed.values()})
             for i, original in enumerate(self.paths, 1):
                 with self.subTest(rendered=original.name):
-                    single = PdfReader(io.BytesIO(z.read(original.stem + '.pdf')))
+                    single = PdfReader(io.BytesIO(z.read(printed[original])))
                     end = starts[i + 1] if i + 1 < len(starts) else len(total.pages)
                     self.assertFalse(single.is_encrypted)
                     self.assert_export_contains_original(original, list(single.pages))

@@ -18,7 +18,7 @@ from pypdf import PdfReader, PdfWriter
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_FILENAME, notice_text_errors, pdf_content_errors
 from testakte_grundakte import FOLDER, base_selection, check_intake_member
 from testakte_einzelpdf_common import document_arcname_pairs
-from testakte_zip_common import safe_archive_name, source_zip_includes_gesamt_pdf, working_dump_archive_pairs
+from testakte_zip_common import original_zip_preserves_directories, safe_archive_name, source_zip_includes_gesamt_pdf, working_dump_archive_pairs
 
 ROOT = Path(__file__).resolve().parents[1]
 TAG = "grundakten-pflegerecht-v1.0.0"
@@ -253,7 +253,7 @@ def inspect_release(dist):
         directory = ROOT / "testakten" / slug
         path = dist / f"testakte-{slug}-einzelpdfs.zip"
         names = pdf_check.expected_arcnames(directory)
-        pdf_check.assert_same(path.name, [NOTICE_FILENAME, *names], pdf_check.zip_entries(path, expected_suffix=".pdf"))
+        pdf_check.assert_same(path.name, [NOTICE_FILENAME, *names], pdf_check.zip_entries(path, expected_suffix=".pdf", allow_directories=original_zip_preserves_directories(directory)))
         combined = dist / f"{slug}_gesamt.pdf"
         if combined.read_bytes() != (directory / "gesamt-pdf" / combined.name).read_bytes() or pdf_content_errors(combined.read_bytes()):
             raise ValueError(f"Unstimmige Lesefassung: {combined.name}")

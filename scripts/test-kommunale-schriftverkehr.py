@@ -83,7 +83,7 @@ class SchriftverkehrTest(unittest.TestCase):
    root=directory(c);native={a:p for p,a in working_dump_archive_pairs(root,include_gesamt_pdf=source_zip_includes_gesamt_pdf(root))};pdfs={a:p for p,a in document_arcname_pairs(root)}
    for suffix,expected in [('',native),('-einzelpdfs',pdfs)]:
     with zipfile.ZipFile(base/f"testakte-{c['slug']}{suffix}.zip") as z:
-     self.assertIsNone(z.testzip());self.assertEqual(set(z.namelist()),set(expected)|{'README.txt'});self.assertEqual(len(z.namelist()),len(set(z.namelist())));self.assertTrue(all(safe_archive_name(n, allow_directories=not suffix and original_zip_preserves_directories(root)) for n in z.namelist()));self.assertTrue(z.read('README.txt').decode().startswith(NOTICE_TEXT))
+     self.assertIsNone(z.testzip());self.assertEqual(set(z.namelist()),set(expected)|{'README.txt'});self.assertEqual(len(z.namelist()),len(set(z.namelist())));self.assertTrue(all(safe_archive_name(n, allow_directories=original_zip_preserves_directories(root)) for n in z.namelist()));self.assertTrue(z.read('README.txt').decode().startswith(NOTICE_TEXT))
      for name,p in expected.items():
       if not suffix or p.suffix=='.pdf':self.assertEqual(z.read(name),p.read_bytes(),name)
      if suffix:
