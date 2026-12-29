@@ -4,9 +4,11 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 
 ---
 
-## A. Formelle Fehler
+## 1. Formelle Fehler
 
-### A1. Aufstellungsbeschluss § 2 Abs. 1 BauGB
+### 1.1. Aufstellungsbeschluss
+
+Prüfen Sie § 2 Abs. 1 BauGB in der maßgeblichen Fassung.
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
@@ -16,7 +18,9 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 | Ortsübliche Bekanntmachung | | □ ok □ Fehler |
 | Räumlicher Geltungsbereich abgrenzbar | | □ ok □ Fehler |
 
-### A2. Frühe Beteiligung § 3 Abs. 1 BauGB
+### 1.2. Frühe Beteiligung
+
+Prüfen Sie § 3 Abs. 1 BauGB in der maßgeblichen Fassung.
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
@@ -25,7 +29,9 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 | Niederschrift Stellungnahmen | | □ ok □ Fehler |
 | Anstoßfunktion Einladung | | □ ok □ Fehler |
 
-### A3. Frühe Behördenbeteiligung § 4 Abs. 1 BauGB
+### 1.3. Frühe Behördenbeteiligung
+
+Prüfen Sie § 4 Abs. 1 BauGB in der maßgeblichen Fassung.
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
@@ -33,34 +39,42 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 | Stellungnahmen vollständig | | □ ok □ Fehler |
 | Stellungnahmen ausgewertet | | □ ok □ Fehler |
 
-### A4. Förmliche Auslegung § 3 Abs. 2 BauGB
+### 1.4. Veröffentlichung im Internet
+
+Prüfen Sie § 3 Abs. 2 BauGB in der maßgeblichen Fassung.
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
-| Dauer mindestens 1 Monat | | □ ok □ Fehler |
-| Bekanntmachung mindestens 1 Woche vorher | | □ ok □ Fehler |
+| Ein Monat, mindestens 30 Tage, bei wichtigem Grund angemessen länger | | □ ok □ Fehler |
+| Ortsübliche Bekanntmachung vor Fristbeginn | | □ ok □ Fehler |
 | Anstoßfunktion Bekanntmachung | | □ ok □ Fehler |
 | Identität Planfassung mit Bekanntmachung | | □ ok □ Fehler |
-| Vollständigkeit ausgelegter Unterlagen | | □ ok □ Fehler |
+| Vollständigkeit der veröffentlichten Unterlagen | | □ ok □ Fehler |
 | Hinweis Art Stellungnahmen | | □ ok □ Fehler |
 
-### A5. Online-Veröffentlichung § 4a Abs. 4 BauGB
+### 1.5. Zusätzlicher Zugang und Landesportal
+
+Prüfen Sie § 3 Abs. 2 BauGB in der maßgeblichen Fassung.
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
-| Veröffentlichung auf Gemeinde-Website | | □ ok □ Fehler |
-| Veröffentlichung im Landes-Portal | | □ ok □ Fehler |
+| Leicht erreichbarer zusätzlicher Zugang, etwa Lesegerät oder Auslegung | | □ ok □ Fehler |
+| Zugang über das zentrale Internetportal des Landes | | □ ok □ Fehler |
 | Vollständigkeit aller Unterlagen | | □ ok □ Fehler |
 
-### A6. Erneute Auslegung § 4a Abs. 3 BauGB
+### 1.6. Erneute Veröffentlichung und Beteiligung
+
+Prüfen Sie § 4a Abs. 3 BauGB in der maßgeblichen Fassung.
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
-| Wesentliche Änderung nach Auslegung | | □ ja □ nein |
-| Erneute Auslegung durchgeführt | | □ ja □ nein |
+| Änderung oder Ergänzung nach Beteiligung und Ausnahme nach § 4a Abs. 3 Satz 1 BauGB | | □ ja □ nein |
+| Erneute Veröffentlichung und Beteiligung durchgeführt | | □ ja □ nein |
 | Bei Beschränkung: Hinweis im Bekanntmachungstext | | □ ja □ nein |
 
-### A7. Förmliche Behördenbeteiligung § 4 Abs. 2 BauGB
+### 1.7. Förmliche Behördenbeteiligung
+
+Prüfen Sie § 4 Abs. 2 BauGB in der maßgeblichen Fassung.
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
@@ -68,7 +82,9 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 | Mindestens 1 Monat Frist | | □ ok □ Fehler |
 | Stellungnahmen vollständig erfasst | | □ ok □ Fehler |
 
-### A8. Satzungsbeschluss § 10 Abs. 1 BauGB
+### 1.8. Satzungsbeschluss
+
+Prüfen Sie § 10 Abs. 1 BauGB in der maßgeblichen Fassung.
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
@@ -78,7 +94,9 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 | Abwägungsdokumentation als Anlage | | □ ok □ Fehler |
 | Beschlussfähigkeit / Befangenheit | | □ ok □ Fehler |
 
-### A9. Bekanntmachung Satzung § 10 Abs. 3 BauGB
+### 1.9. Bekanntmachung Satzung
+
+Prüfen Sie § 10 Abs. 3 BauGB in der maßgeblichen Fassung.
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
@@ -92,7 +110,9 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 | Ortsübliche Form | | □ ok □ Fehler |
 | Anstoßfunktion erfüllt | | □ ok □ Fehler |
 
-### A10. Umweltbericht § 2 Abs. 4 BauGB, § 2a BauGB
+### 1.10. Umweltbericht
+
+Prüfen Sie § 2 Abs. 4 BauGB, § 2a BauGB in der maßgeblichen Fassung.
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
@@ -107,9 +127,11 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 
 ---
 
-## B. Materielle Fehler
+## 2. Materielle Fehler
 
-### B1. Erforderlichkeit § 1 Abs. 3 BauGB
+### 2.1. Erforderlichkeit
+
+Prüfen Sie § 1 Abs. 3 BauGB in der maßgeblichen Fassung.
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
@@ -120,7 +142,9 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 | Keine Negativplanung | | □ ok □ Fehler |
 | Räumlicher Umgriff angemessen | | □ ok □ Fehler |
 
-### B2. Anpassungsgebot § 8 Abs. 2 BauGB
+### 2.2. Entwicklungsgebot
+
+Prüfen Sie § 8 Abs. 2 BauGB in der maßgeblichen Fassung.
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
@@ -129,7 +153,9 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 | Übereinstimmung Entwicklungsgebot | | □ ok □ Fehler |
 | Bei Abweichung: Parallelverfahren / Berichtigung dokumentiert | | □ ok □ Fehler |
 
-### B3. Abwägung § 1 Abs. 7 BauGB
+### 2.3. Abwägung
+
+Prüfen Sie § 1 Abs. 7 BauGB in der maßgeblichen Fassung.
 
 | Stufe | Befund |
 |---|---|
@@ -138,7 +164,7 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 | Fehlgewichtung | □ ja □ nein |
 | Disproportionalität (Ergebnis) | □ ja □ nein |
 
-#### Konkrete Belange
+#### 2.3.1. Konkrete Belange
 
 | Belang | Erkannt | Substantiell behandelt | Sachgerecht gewichtet |
 |---|---|---|---|
@@ -153,7 +179,7 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 | Wertminderung | □ | □ | □ |
 | Sichtbeziehung | □ | □ | □ |
 
-### B4. Spezialregeln
+### 2.4. Spezialregeln
 
 | Punkt | Befund | Bewertung |
 |---|---|---|
@@ -162,25 +188,25 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 | § 50 BImSchG Trennungsgrundsatz | | □ ok □ Fehler |
 | § 44 BNatSchG Artenschutz | | □ ok □ Fehler |
 | § 34 BNatSchG FFH-Vorprüfung | | □ ok □ Fehler |
-| Art. 47 BayBO Stellplätze | | □ ok □ Fehler |
+| Örtliche Stellplatzsatzung und einschlägiges Landesrecht | | □ ok □ Fehler |
 
 ---
 
-## C. Beachtlichkeit und Rüge
+## 3. Beachtlichkeit und Rüge
 
 | Fehler-Bündel | § 214 BauGB | Rügepflicht § 215 BauGB | Rüge erfolgt am |
 |---|---|---|---|
-| Bekanntmachung | beachtlich | ja | __.__.____ |
-| Auslegung | beachtlich | ja | __.__.____ |
-| Umweltbericht | beachtlich | ja | __.__.____ |
+| Verkündung der Satzung | § 214 Abs. 1 Satz 1 Nr. 4 BauGB | nicht nach § 215 Abs. 1 BauGB | __.__.____ |
+| Beteiligung | § 214 Abs. 1 Satz 1 Nr. 2 BauGB samt Ausnahmen | soweit beachtlich | __.__.____ |
+| Umweltbericht | § 214 Abs. 1 Satz 1 Nr. 3 BauGB | soweit beachtlich | __.__.____ |
 | Erforderlichkeit | stets beachtlich | nein | — |
 | Abwägungsvorgang | beachtlich (offens. + Ergebnis) | ja | __.__.____ |
 | Abwägungsergebnis | stets beachtlich | nein | — |
-| Anpassungsgebot | beachtlich | ja | __.__.____ |
+| Entwicklungsgebot | § 214 Abs. 2 BauGB | soweit beachtlich | __.__.____ |
 
 ---
 
-## D. Zusammenfassung
+## 4. Zusammenfassung
 
 **Stärkste Angriffspunkte (in Reihenfolge des Schriftsatzes):**
 
@@ -195,3 +221,7 @@ Systematische Prüfung in zwei Stufen: erst formelle, dann materielle Fehler. F�
 - [ ] offen — Mandat mit Risiko-Aufklärung
 - [ ] gut — Mandat plus Eilantrag prüfen
 - [ ] sehr gut — Mandat plus Eilantrag plus Parallel-Klage
+
+## 5. Zeitlicher Maßstab
+
+Prüfen Sie die bei Verfahrensbeginn maßgebliche Gesetzesfassung und die Überleitungsvorschriften. Dokumentieren Sie Bekanntmachung, Dauer und Zugänglichkeit. Für eine erneute Beteiligung prüfen Sie, ob eine Änderung offensichtlich keine Belange erstmals oder stärker berührt. Berechnen Sie die Antragsfrist des § 47 Abs. 2 VwGO und die Rügefrist des § 215 BauGB getrennt. Prüfen Sie bei Letzterer den Hinweis und die schriftliche Darlegung gegenüber der Gemeinde.

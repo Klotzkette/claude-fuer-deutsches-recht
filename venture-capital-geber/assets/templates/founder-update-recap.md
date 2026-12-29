@@ -1,8 +1,8 @@
 # Founder Update Recap
 
-## Kurzfassung
+## 1. Kurzfassung
 
-## KPIs
+## 2. KPIs
 
 | KPI | Vorperiode | Aktuell | Trend | Kommentar |
 | --- | ---: | ---: | --- | --- |
@@ -12,8 +12,8 @@
 | Pipeline |  |  |  |  |
 | Churn |  |  |  |  |
 
-## Zusagen des Founders
+## 3. Zusagen des Founders
 
-## Offene Requests
+## 4. Offene Requests
 
-## Nächster VC-Schritt
+## 5. Nächster VC-Schritt

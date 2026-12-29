@@ -1,6 +1,6 @@
 # beA-Versandkontrolle
 
-## Vorgang
+## 1. Vorgang
 
 | Feld | Wert |
 | --- | --- |
@@ -13,7 +13,7 @@
 | Signatur-/Versandweg | [OFFEN] |
 | Paket-Fingerprint | [NACH PAKETBAU] |
 
-## Paketabgleich
+## 2. Paketabgleich
 
 - [ ] Hauptdokument ist die anwaltlich freigegebene Endfassung.
 - [ ] Rubrum, Anträge, Gericht, Aktenzeichen und Datum sind kontrolliert.
@@ -25,7 +25,7 @@
 - [ ] Paketauftrag, Manifest, Dateihashes und Anlagenverzeichnis sind deckungsgleich.
 - [ ] `bea-paket-pruefer.py` meldet `BESTANDEN`, null Fehler und null Warnungen.
 
-## beA-Handkontrolle
+## 3. beA-Handkontrolle
 
 - [ ] Richtiger Empfänger und richtige Nachrichtart im beA ausgewählt.
 - [ ] Aktenzeichen/Neueingang und Betreff korrekt eingetragen.
@@ -34,7 +34,7 @@
 - [ ] Nach Versand automatisierte gerichtliche Eingangsbestätigung geprüft und gespeichert.
 - [ ] Bestätigte Dateinamen, Empfänger, Status und Zeitpunkt stimmen mit dem Auftrag überein.
 
-## Freigabe
+## 4. Freigabe
 
 **Status:** `FREIGABE_AUSSTEHEND`
 

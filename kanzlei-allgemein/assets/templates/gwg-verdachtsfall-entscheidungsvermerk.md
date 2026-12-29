@@ -1,6 +1,6 @@
 # GwG-Verdachtsfall und Entscheidungsvermerk
 
-## Auslöser
+## 1. Auslöser
 
 - Akte:
 - Datum:
@@ -9,7 +9,7 @@
 - Verdachtsmoment:
 - Rechtsgebiet / Transaktion:
 
-## Sofortmaßnahmen
+## 2. Sofortmaßnahmen
 
 - Bearbeitung pausiert:
 - Berufsträger informiert:
@@ -18,7 +18,7 @@
 - Frist / Eilsache bewertet:
 - goAML-Registrierung vorhanden:
 
-## Prüfung
+## 3. Prüfung
 
 | Punkt | Befund | Bewertung |
 | --- | --- | --- |
@@ -30,7 +30,7 @@
 | ungewöhnliche Zahlung |  |  |
 | Widersprüchliche Angaben |  |  |
 
-## Entscheidung
+## 4. Entscheidung
 
 - Mandat annehmen:
 - Mandat ablehnen:
@@ -40,7 +40,7 @@
 - Begründung:
 - Freigabe:
 
-## Ablage
+## 5. Ablage
 
 - Vermerk abgelegt:
 - Zugriff beschränkt:

@@ -1,6 +1,6 @@
 # Rechtsprechungsmonitor
 
-## Monitoring-Auftrag
+## 1. Monitoring-Auftrag
 
 - Akte:
 - Rechtsfrage:
@@ -11,13 +11,13 @@
 - Laufzeit:
 - Benachrichtigung an:
 
-## Suchbegriffe
+## 2. Suchbegriffe
 
 | Priorität | Suchbegriff | Quelle | Notiz |
 | --- | --- | --- | --- |
 | hoch/mittel/niedrig |  |  |  |
 
-## Trefferprüfung
+## 3. Trefferprüfung
 
 - Neu seit letzter Prüfung:
 - Amtlicher Volltext vorhanden:
@@ -25,7 +25,7 @@
 - Relevanz für Schriftsatz / Vertrag / Beratung:
 - Ablage erfolgt:
 
-## Sicherheitsgrenzen
+## 4. Sicherheitsgrenzen
 
 - Keine vertraulichen Mandatsdaten in öffentliche Suchabfragen.
 - Keine stille Online-Ablage ohne Freigabe.

@@ -1,6 +1,6 @@
 # Personalstammblatt
 
-## Person
+## 1. Person
 
 - Name:
 - Personalnummer:
@@ -14,7 +14,7 @@
 - Arbeitsort:
 - Remote-Regel:
 
-## Vertrag und Vergütung
+## 2. Vertrag und Vergütung
 
 - Arbeitsvertrag:
 - Nachträge:
@@ -26,7 +26,7 @@
 - Vertraulichkeit:
 - Datenschutzunterweisung:
 
-## Payroll-Stammdaten
+## 3. Payroll-Stammdaten
 
 - Steuer-ID:
 - ELStAM-Status:
@@ -36,7 +36,7 @@
 - Bankverbindung:
 - Notfallkontakt:
 
-## Zugänge
+## 4. Zugänge
 
 - E-Mail:
 - DMS:
@@ -46,7 +46,7 @@
 - Schlüssel:
 - beA-Berechtigung:
 
-## Offene Punkte
+## 5. Offene Punkte
 
 - Fehlende Daten:
 - Rückfrage:

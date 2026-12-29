@@ -11,11 +11,11 @@
 | VK/OLG | Aktenvorlage, Akteneinsicht/Schwärzung, Beiladung, Eilantrag, Vergleichsfenster, Beschwerdefrist, Kostenrisiko |
 | Nächste Aktion | Abhilfe, Nichtabhilfe, Berichtigung, Fristverlängerung, Stellungnahme VK, Vergleichsvorschlag, Beschwerdeerwiderung, Aufhebung |
 
-## Startbildschirm
+## 1. Startbildschirm
 
 Nutze bei Akten-Upload, Rüge oder unklarem Auftrag zuerst `startbildschirm-applet-dashboard.md`. Stelle höchstens fünf Rückfragen: Was liegt vor, welche Rolle, welcher Verfahrensstand, welches Ziel, welcher Output.
 
-## Pflicht-Applets
+## 2. Pflicht-Applets
 
 | Applet | Mindestinhalt |
 |---|---|

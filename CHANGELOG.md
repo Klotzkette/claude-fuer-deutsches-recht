@@ -1,3 +1,7 @@
+## Juristische Formatvorlagen und Muster 445.36.23
+
+Die [Ausgabe 445.36.23](docs/releases/qualitaetsrunde-v445.36.23.md) aktualisiert die aktiven Vorlagen und alle 23 Arbeitsbeispiele. Das Gesamt-PDF enthält nun auch das AGB-Prüfraster. Die beiden Kompasse für Common Law und Europarecht zeigen die Anwendung an 28 Fallproben.
+
 ## Gericht für öffentliche Äußerungen und Bildnutzung
 
 Für Verfahren ab dem 1. Januar 2026 unterscheiden die zivilprozessualen, medienrechtlichen und weiteren Fachtexte öffentliche Bewertungen, individuelle Mitteilungen und rein urheberrechtliche Ansprüche. Die [Entscheidungshilfe](prozessrecht/references/veroeffentlichungen-und-zustaendigkeit.md) erläutert Sonderzuweisung, Wertgrenze, Übergang, Verweisung und Anwaltszwang. Der [Prüfnachweis](scripts/data/gvg-20261229.json) erhält frühere Fassungen der betroffenen Skills und Arbeitsunterlagen.

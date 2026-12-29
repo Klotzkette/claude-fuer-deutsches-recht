@@ -1,6 +1,6 @@
 # Rechnungsdatenblatt
 
-## Stammdaten
+## 1. Stammdaten
 
 - Akte:
 - Mandant:
@@ -12,7 +12,7 @@
 - Rechtsschutzversicherung:
 - Abweichender Zahler:
 
-## Honorargrundlage
+## 2. Honorargrundlage
 
 - RVG:
 - Stundenhonorar:
@@ -22,13 +22,13 @@
 - Mandatsvereinbarung geprüft:
 - Haftungsbegrenzung / Honorarvereinbarung verknüpft:
 
-## Leistungen
+## 3. Leistungen
 
 | Datum | Leistung | Quelle | Bearbeiter | Dauer | Menge | Einzelpreis | Netto | USt-Satz | Narrative |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Timesheet / RVG / Auslage |  |  |  |  |  |  |  |
 
-## RVG und Auslagen
+## 4. RVG und Auslagen
 
 - Gegenstands- oder Streitwert:
 - Gebührennummern:
@@ -41,7 +41,7 @@
 - Gerichtskosten:
 - Fremdgeld getrennt:
 
-## Zahlungen
+## 5. Zahlungen
 
 - Vorschüsse:
 - Bereits gezahlt:
@@ -50,7 +50,7 @@
 - Zahlungsziel:
 - Verwendungszweck:
 
-## Prüfvermerk
+## 6. Prüfvermerk
 
 - Summen geprüft:
 - Umsatzsteuer geprüft:

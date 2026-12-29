@@ -1,6 +1,6 @@
 # Ordner-Briefing und datensparsame Ordnerliste
 
-## Briefing
+## 1. Briefing
 
 - Ruhig bleiben, keine Diskussionen eskalieren.
 - Leitung und Einsatzleitung der Polizei sind zentrale Kommunikationspunkte.
@@ -8,7 +8,7 @@
 - Störungen dokumentieren und an die Leitung melden.
 - Keine Auskünfte an Presse oder Polizei jenseits der eigenen Rolle ohne Leitung.
 
-## Datensparsame Liste
+## 2. Datensparsame Liste
 
 | Nr. | Name | Kontakt intern | Ersetzt durch | Bemerkung |
 | --- | --- | --- | --- | --- |

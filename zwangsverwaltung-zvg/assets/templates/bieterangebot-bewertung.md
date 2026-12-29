@@ -1,6 +1,6 @@
 # Bieterangebot / ZVG-Objekt Bewertung
 
-## Kurzentscheidung
+## 1. Kurzentscheidung
 
 | Kategorie | Ergebnis |
 | --- | --- |
@@ -10,14 +10,14 @@
 | Ampel | GRÜN / GELB / ROT |
 | Entscheidung | bieten / weiter prüfen / nicht bieten |
 
-## Mindestgebot / geringstes Gebot
+## 2. Mindestgebot / geringstes Gebot
 
 - Umgangssprachlich wird oft "Mindestgebot" gesagt.
 - Rechtlich ist das **geringste Gebot** maßgeblich.
 - Es besteht aus den nach den Versteigerungsbedingungen zu übernehmenden Rechten und dem mindestens zu bietenden Bargebot.
 - Es ist keine Aussage darüber, ob ein Erwerb wirtschaftlich sinnvoll ist.
 
-## Wert- und Risikoabgleich
+## 3. Wert- und Risikoabgleich
 
 | Punkt | Befund | Risiko | Nachforderung |
 | --- | --- | --- | --- |
@@ -30,7 +30,7 @@
 | Sanierung / Instandhaltung | | | |
 | Finanzierung / Liquidität | | | |
 
-## Bietlimit
+## 4. Bietlimit
 
 | Position | Betrag |
 | --- | ---: |
@@ -43,6 +43,6 @@
 | bestehenbleibende Rechte | |
 | hartes Bietlimit | |
 
-## Ergebnisvermerk
+## 5. Ergebnisvermerk
 
 - Bietlimit, tragende Annahmen, Ausschlussrisiken und Freigabeentscheidung:

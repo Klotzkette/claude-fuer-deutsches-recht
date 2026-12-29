@@ -1,6 +1,8 @@
-# Closing-Deliverables-Register.
+# Closing-Deliverables-Register
 
-## Kontext
+## 1. Kontext
+
+Halten Sie fest, für welche Partei und anhand welcher Dokumentfassung Sie die Prüfung vornehmen.
 
 | Feld | Wert | Quelle | Owner | Status |
 | --- | --- | --- | --- | --- |
@@ -9,20 +11,24 @@
 | Partei/Perspektive |  |  |  |  |
 | Version |  |  |  |  |
 
-## Arbeitsblock
+## 2. Arbeitsblock
+
+Ordnen Sie jedem Befund die genaue Fundstelle zu. Beschreiben Sie die Auswirkung und den nächsten Schritt.
 
 | Punkt | Bewertung | Beleg | Risiko | Nächste Aktion |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
-## Freigabe
+## 3. Freigabe
+
+Nennen Sie die zuständige Person und dokumentieren Sie, welche Bedingung vor einer Freigabe noch zu erfüllen ist.
 
 | Ampel | Freigabe erforderlich von | Offene rote Schwelle |
 | --- | --- | --- |
 | GELB |  |  |
 
-## Notizen
+## 4. Notizen
 
-- Annahmen:
-- Nicht geprüft:
-- Human-in-the-loop:
+- Welche Annahmen tragen die Bewertung?
+- Welche Punkte sind noch ungeprüft?
+- Wer hat das Ergebnis persönlich geprüft und wann?

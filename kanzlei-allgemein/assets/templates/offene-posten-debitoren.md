@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  | nicht fällig / 0-30 / 31-60 / 61-90 / >90 | 0 | offen |
 
-## Summen
+## 1. Summen
 
 - Gesamt offen:
 - Überfällig:

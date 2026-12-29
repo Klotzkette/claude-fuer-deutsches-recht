@@ -1,74 +1,41 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Gläubigerantrag (Paragraf 14 InsO)
+# Gläubigerantrag auf Eröffnung des Insolvenzverfahrens
 
-An das Amtsgericht [Ort] — Insolvenzgericht —
+An das Amtsgericht [Ort] – Insolvenzgericht – [Anschrift]
 
-[Anschrift]
+Der Gläubiger [Name und Anschrift], vertreten durch [Vertretung], beantragt die Eröffnung des Insolvenzverfahrens über das Vermögen der Schuldnerin [Firma, Rechtsform, Sitz, Registerdaten und Vertretung].
 
-**Antrag auf Eröffnung des Insolvenzverfahrens**
+## 1. Zuständigkeit und rechtliches Interesse
 
-des Gläubigers
+Der Mittelpunkt der selbständigen wirtschaftlichen Tätigkeit der Schuldnerin liegt in [Ort und Tatsachen] (§ 3 InsO). Der Gläubiger erstrebt die gemeinschaftliche Befriedigung der Gläubiger. Sein rechtliches Interesse an der Eröffnung ergibt sich aus [konkreter Sachverhalt].
 
-[Gläubiger Name/Firma], [Anschrift], vertreten durch [Anwalt/Anwältin]
+## 2. Forderung und Glaubhaftmachung
 
-über das Vermögen
+Aus [Vertrag und Leistung] schuldet die Schuldnerin seit [Fälligkeit] noch [Betrag] Euro. Teilzahlungen und Einwendungen sind wie folgt berücksichtigt. [Abrechnung und Stellungnahme].
 
-der [Schuldner Firma], [HR-Eintragung], gesetzl. Vertretung [Name], Geschäftsanschrift [Anschrift]
-
-— Schuldner —
-
-## 1. Antrag
-
-Es wird beantragt, das Insolvenzverfahren über das Vermögen der Schuldnerin zu eröffnen (Paragraf 14 InsO).
-
-## 2. Forderung des Gläubigers
-
-Der Gläubiger hat gegen die Schuldnerin eine fällige und vollstreckbare Forderung in Höhe von [Betrag] EUR. Sie ergibt sich aus [Rechtsgrund, z. B. Werklohnforderung, Mietruckstand, Darlehensrückzahlung].
-
-Belege: vollstreckbarer Titel (Anlage A1: [z. B. Versäumnisurteil LG (Ort) (Az.) vom (Datum)]) und Mahnungen Anlage A2, A3.
+Der Gläubiger macht die Forderung durch [Vertrag, Leistungsnachweis und Rechnung] sowie [weitere Mittel der Glaubhaftmachung] glaubhaft (Anlagen A 1 und A 2). Ein vollstreckbarer Titel ist nach § 14 Abs. 1 InsO keine allgemeine Voraussetzung.
 
 ## 3. Eröffnungsgrund
 
-[Option A — Zahlungsunfähigkeit Paragraf 17 InsO:] Die Schuldnerin ist zahlungsunfähig. Trotz Mahnung und Vollstreckungsversuch ist die titulierte Forderung nicht beglichen. Vollstreckungsversuch durch Gerichtsvollzieher [Name] am [Datum] erfolglos (Anlage A4 — Pfändungsprotokoll). Damit ist die Zahlungsunfähigkeit indiziert (Paragraf 17 Abs. 2 Satz 2 InsO).
+Die Schuldnerin kann ihre fälligen Zahlungspflichten nicht erfüllen (§ 17 InsO). Für die Zahlungseinstellung sprechen [Fälligkeiten, Dauer, Höhe und weitere ausgebliebene Zahlungen]. Dies belegen [Vollstreckungsprotokoll und weitere Nachweise] (Anlagen A 3 und A 4). Gegen eine bloße Zahlungsstockung spricht [Tatsache].
 
-[Option B — Drohende Zahlungsunfähigkeit / Überschuldung:] Aus folgenden Tatsachen ergibt sich Überschuldung gem. Paragraf 19 InsO: [Liquiditätsplan, Bilanzbild, Verbindlichkeiten-Saldenliste].
+## 4. Anlagen
 
-## 4. Rechtsschutzbedürfnis
+Die Anlagen A 1 bis A 4 belegen Forderung und Eröffnungsgrund getrennt. Registerauszug und Vollmacht sind als Anlagen A 5 und A 6 beigefügt.
 
-Das rechtliche Interesse des Gläubigers an der Verfahrenseröffnung besteht darin, dass die Forderung im Falle eines Wettbewerbs einer geordneten anteiligen Befriedigung zugeführt wird (Paragrafen 174 ff. InsO).
+[Ort und Datum] – [Name und Unterschrift]
 
-## 5. Anlagen
+## 5. Verwendungskontrolle
 
-- A1: Vollstreckbarer Titel
+Machen Sie Forderung und Eröffnungsgrund jeweils glaubhaft. Beruht der Eröffnungsgrund allein auf der bestrittenen Antragsforderung, ist deren Bestand grundsätzlich voll zu beweisen. Eine einzelne unbezahlte Rechnung genügt für sich nicht.
 
-- A2-A3: Mahnungen
+Drohende Zahlungsunfähigkeit nach § 18 InsO trägt nur einen Eigenantrag des Schuldners. Überschuldung nach § 19 InsO kommt bei den dort erfassten Schuldnern gesondert in Betracht. Prüfen Sie die Deckung der Verbindlichkeiten und die Fortführungsaussichten für zwölf Monate.
 
-- A4: Fruchtloser Vollstreckungsversuch
-
-- A5: HR-Auszug Schuldnerin
-
-- A6: Vollmacht
-
-[Ort], [Datum]
-
-_______________________________
-
-[Rechtsanwalt/Rechtsanwältin]
-
-## Verwendungskontrolle
-
-- Forderung, Fälligkeit, Glaubhaftmachung, Titelstand und Vollstreckungsversuche streng voneinander trennen.
-- Insolvenzgrund nicht behaupten, sondern mit Zahlungseinstellung, erfolgloser Vollstreckung oder weiteren Indizien belegen.
-- Missbrauchsrisiko, Kostenvorschuss und Rücknahmestrategie vor Einreichung mit dem Gläubiger klären.
-- Anlagen so ordnen, dass Forderung und Insolvenzindiz jeweils ohne Suche nachvollziehbar sind.
+Prüfen Sie Zahlungen nach Antragstellung, das Kostenrisiko und mögliche Anzeichen eines bloßen Druckantrags.
 
 ---
 
-## Ausfüllfelder
+## 6. Ausfüllfelder
 
-- `[Gläubiger Name/Firma + Anschrift]`
-- `[Schuldner + HR + Anschrift]`
-- `[Forderungsbetrag]`
-- `[Rechtsgrund + Titel-Daten]`
-- `[Eröffnungsgrund]`
+`[Ort]` · `[Anschrift]` · `[Name und Anschrift]` · `[Vertretung]` · `[Firma, Rechtsform, Sitz, Registerdaten und Vertretung]` · `[Ort und Tatsachen]` · `[konkreter Sachverhalt]` · `[Vertrag und Leistung]` · `[Fälligkeit]` · `[Betrag]` · `[Abrechnung und Stellungnahme]` · `[Vertrag, Leistungsnachweis und Rechnung]` · `[weitere Mittel der Glaubhaftmachung]` · `[Fälligkeiten, Dauer, Höhe und weitere ausgebliebene Zahlungen]` · `[Vollstreckungsprotokoll und weitere Nachweise]` · `[Tatsache]` · `[Ort und Datum]` · `[Name und Unterschrift]`

@@ -27,7 +27,7 @@ E-Mail: [E-Mail]
 **Per Einschreiben/Rückschein** *(zur Fristwahrung)*
 
 An die:
-**[Name der Bußgeldbehörde/Verwaltungsbehörde]**
+**[Verwaltungsbehörde, die den Bußgeldbescheid erlassen hat]**
 [Straße, PLZ Ort]
 
 ---
@@ -47,7 +47,7 @@ gegen den oben bezeichneten Bußgeldbescheid lege ich [bei anwaltlicher Vertretu
 
 **Einspruch**
 
-gemäß § 67 Abs. 1 OWiG ein. Der Einspruch ist form- und fristgerecht erhoben.
+gemäß § 67 Abs. 1 OWiG ein. Maßgeblich ist der Eingang bei der erlassenden Verwaltungsbehörde innerhalb von zwei Wochen nach Zustellung. Der Einspruch ist schriftlich oder zur Niederschrift bei dieser Behörde einzulegen.
 
 **[Variante A: Umfassender Einspruch]**
 

@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | offen |
 
-## Pflichtprüfungen
+## 1. Pflichtprüfungen
 
 - Parteien und Vertretung:
 - Handelsregister:

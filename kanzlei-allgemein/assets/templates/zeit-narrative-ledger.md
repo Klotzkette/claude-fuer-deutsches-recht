@@ -4,13 +4,13 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | 6 min |  |  | Frist / Schriftsatz / Kontakt / beA / intern |  |  | ja/nein | RVG/Stunde/pauschal | offen | ja/nein | offen |
 
-## Offene Zuordnung
+## 1. Offene Zuordnung
 
 - Tätigkeit ohne Akte:
 - Mögliche Akten:
 - Rückfrage an Nutzer:
 
-## Rechnungsübergabe
+## 2. Rechnungsübergabe
 
 - Abrechnungsreife Einträge:
 - Gesperrte Einträge:

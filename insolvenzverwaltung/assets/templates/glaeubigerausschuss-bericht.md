@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | [ ] | [ ] | [ ] | [ ] |
 
-## Offenlegung
+## 1. Offenlegung
 
 - Interessenkonflikte: [ ]
 - Kosten: [ ]

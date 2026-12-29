@@ -1,6 +1,6 @@
 # beA-Nachrichtenjournal
 
-## Lauf
+## 1. Lauf
 
 - Postfach:
 - Zeitraum:
@@ -10,7 +10,7 @@
 - Startzeit:
 - Ende:
 
-## Journal-Sicherung
+## 2. Journal-Sicherung
 
 - Nachrichtenjournal geöffnet:
 - Filter:
@@ -19,19 +19,19 @@
 - Ablageort:
 - Prüfsumme oder eindeutiger Dateiname:
 
-## Eingegangene Nachrichten
+## 3. Eingegangene Nachrichten
 
 | Empfang | Absender | Betreff / Aktenzeichen | Akte | ZIP-Archiv | Entpackt nach | Anlagen geprüft | EB erforderlich | EB-Status | Frist / Action |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | nein / ja / unklar | offen / vorbereitet / abgegeben / nicht erforderlich |  |
 
-## Versandte Nachrichten
+## 4. Versandte Nachrichten
 
 | Versandzeit | Empfänger | Betreff / Aktenzeichen | Akte | Versandstatus | ZIP-Archiv | Entpackt nach | Screenshot | Anlagen abgeglichen | Fristbezug |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  |
 
-## Elektronisches Empfangsbekenntnis
+## 5. Elektronisches Empfangsbekenntnis
 
 - Nachricht:
 - EB angefordert:
@@ -42,7 +42,7 @@
 - EB-Nachweis:
 - Nachjournalisierung erfolgt:
 
-## Offene Punkte
+## 6. Offene Punkte
 
 - Fehlende ZIP-Archive:
 - Fehlende Screenshots:

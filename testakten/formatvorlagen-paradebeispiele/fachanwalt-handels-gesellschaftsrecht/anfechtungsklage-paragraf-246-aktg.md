@@ -1,6 +1,6 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Anfechtungsklage Hauptversammlungsbeschluss (Paragraf 246 AktG)
+# Anfechtungsklage Hauptversammlungsbeschluss
 
 An das Landgericht [Sitz Gesellschaft] — Kammer für Handelssachen —
 
@@ -16,33 +16,33 @@ vertreten durch [Anwalt]
 
 gegen
 
-[Gesellschaft AG/SE], [Anschrift], vertreten durch den Vorstand
+[Gesellschaft AG], [Anschrift], vertreten durch Vorstand und Aufsichtsrat (§ 246 Abs. 2 AktG)
 
 — Beklagte —
 
-## Anträge
+## 1. Anträge
 
-1. Der in der Hauptversammlung der Beklagten vom [Datum HV] gefasste Beschluss zu TOP [Nr.] mit folgendem Inhalt: "[Beschlusswortlaut]" wird für nichtig erklärt (Paragraf 246 Abs. 1 AktG).
+1. Der in der Hauptversammlung der Beklagten vom [Datum HV] gefasste Beschluss zu TOP [Nr.] mit folgendem Inhalt: "[Beschlusswortlaut]" wird für nichtig erklärt (§ 246 Abs. 1 AktG).
 
 2. Die Kosten des Rechtsstreits werden der Beklagten auferlegt.
 
-## Begründung
+## 2. Begründung
 
-### 1. Klagefrist Paragraf 246 Abs. 1 AktG
+### 2.1. Klagefrist
 
-Die HV fand am [Datum] statt; die Klage wird binnen eines Monats nach dem Beschluss erhoben. Frist gewahrt.
+Der Beschluss wurde am [Tag] gefasst. Die Monatsfrist nach § 246 Abs. 1 AktG endet am [Datum]. Die Klage geht am [Tag] ein. Für die Rückwirkung der Zustellung ist § 167 ZPO zu prüfen.
 
-### 2. Anfechtungsbefugnis Paragraf 245 AktG
+### 2.2. Anfechtungsbefugnis
 
-Die Klägerseite ist Aktionär:in der Beklagten (Paragraf 245 Nr. 1 AktG), in der HV erschienen, hat Widerspruch zur Niederschrift erklärt (Anlage A1: Niederschrift, Anlage A2: Widerspruchserklärung).
+Die Klägerseite erwarb die Aktien am [Erwerbstag] vor Bekanntmachung der Tagesordnung, erschien in der Hauptversammlung und erklärte gegen den Beschluss Widerspruch zur Niederschrift (§ 245 Nr. 1 AktG). Dies belegen [Depotnachweis und Protokoll].
 
-### 3. Anfechtungsgründe Paragraf 243 AktG
+### 2.3. Anfechtungsgründe
 
-Der Beschluss verstößt gegen Gesetz oder Satzung (Paragraf 243 Abs. 1 AktG): [Konkreter Verstoß, z. B. Verletzung des Auskunftsrechts Paragraf 131 AktG / Verletzung des Beschlussquorums / Verletzung Treuepflicht].
+Der Beschluss verstößt gegen Gesetz oder Satzung (§ 243 Abs. 1 AktG): [Konkreter Verstoß, z. B. Verletzung des Auskunftsrechts § 131 AktG / Verletzung des Beschlussquorums / Verletzung Treuepflicht].
 
 [Konkrete Subsumtion mit Tatsachenangaben.]
 
-## Beweismittel
+## 3. Beweismittel
 
 Anlage A1: HV-Niederschrift
 
@@ -60,21 +60,12 @@ _______________________________
 
 [Anwalt]
 
-## Verwendungskontrolle
+## 4. Verwendungskontrolle
 
-- Beschlussdatum, Bekanntmachung, Klagefrist, Zuständigkeit und Aktivlegitimation lückenlos belegen.
-- Formelle Einberufungs-, Teilnahme-, Auskunfts- und Beurkundungsfehler getrennt von materiellen Mängeln prüfen.
-- Freigabeverfahren, Registerdruck und Vergleichsfenster taktisch vorwegdenken.
-- Anlagen nach Einladung, Teilnehmerverzeichnis, Protokoll, Beschluss und Korrespondenz sortieren.
+Belegen Sie Aktionärsstellung, Einberufung, Teilnahme und Widerspruch. Prüfen Sie Frist und Zuständigkeit. Trennen Sie Auskunfts- und Beurkundungsfehler von materiellen Mängeln. Ordnen Sie die Anlagen chronologisch und berücksichtigen Sie ein mögliches Freigabeverfahren vor der Registereintragung.
 
 ---
 
-## Ausfüllfelder
+## 5. Ausfüllfelder
 
-- `[Aktionär + Anschrift]`
-- `[Aktienanzahl]`
-- `[Gesellschaft]`
-- `[Sitz Gesellschaft]`
-- `[Datum HV]`
-- `[Beschluss-TOP + Wortlaut]`
-- `[Konkreter Verstoß]`
+`[Sitz Gesellschaft]` · `[Aktionär Name]` · `[Anschrift]` · `[Anzahl]` · `[Anwalt]` · `[Gesellschaft AG]` · `[Datum HV]` · `[Nr.]` · `[Beschlusswortlaut]` · `[Tag]` · `[Datum]` · `[Erwerbstag]` · `[Depotnachweis und Protokoll]` · `[Konkrete Subsumtion mit Tatsachenangaben.]` · `[Namen]` · `[Ort]`

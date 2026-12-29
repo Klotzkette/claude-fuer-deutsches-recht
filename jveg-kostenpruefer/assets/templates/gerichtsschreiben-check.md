@@ -1,13 +1,13 @@
 # Check Gerichtsschreiben
 
-## Aussage des Gerichts
+## 1. Aussage des Gerichts
 
 - Anerkannt:
 - Abgelehnt:
 - Begründung:
 - Beleganforderungen:
 
-## Prüfung
+## 2. Prüfung
 
 - Norm genannt:
 - Tatbestandsmerkmal richtig:
@@ -16,7 +16,7 @@
 - Rechenfehler:
 - Antwortfrist / Handlungsdruck:
 
-## Reaktion
+## 3. Reaktion
 
 - sofort akzeptieren:
 - klarstellen:

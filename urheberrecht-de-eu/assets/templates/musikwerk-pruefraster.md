@@ -1,25 +1,29 @@
 # Musikwerk-Prüfraster
 
-## Gegenstand
+## 1. Gegenstand
+
 - Titel / Arbeitstitel:
 - Fassung / Datei / Zeitcode:
 - Beanspruchter Teil: Melodie / Hook / Text / Beat / Arrangement / Aufnahme / Sample
 
-## Schutz und Rechte
+## 2. Schutz und Rechte
+
 - Komposition:
 - Text:
 - Tonaufnahme / Master:
 - Performer / Producer:
 - Verlag / Label / Distributor:
 
-## Belege
+## 3. Belege
+
 - DAW-Projekt:
 - Notation / MIDI:
 - Split-Sheet:
 - Upload- und Veröffentlichungsdaten:
 - Verträge:
 
-## Risiken
+## 4. Risiken
+
 - Ähnlichkeit:
 - Zugang:
 - Schranke / Lizenz:

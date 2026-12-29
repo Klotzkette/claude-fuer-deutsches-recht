@@ -1,6 +1,6 @@
 # Kanzleitag-Simulation
 
-## Steuerung
+## 1. Steuerung
 
 - Modus: Echtlauf / Simulation
 - Tempo: Echtzeit / beschleunigt
@@ -9,7 +9,7 @@
 - Aktive Integrationen:
 - Simulierte Integrationen:
 
-## Tagesplan
+## 2. Tagesplan
 
 | Uhrzeit | Station | Ereignis | Entscheidung | Ergebnis | Zeitnarrativ |
 | --- | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@
 | 17:30 | Versand | beA / E-Mail / Fax |  |  |  |
 | 18:00 | Abschluss | Fristen / Aufgaben / Zeiten |  |  |  |
 
-## Haltepunkte
+## 3. Haltepunkte
 
 - Frist:
 - EB:

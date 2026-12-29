@@ -1,10 +1,10 @@
 # Startbildschirm-Applets Konkurrentenrechtsschutz
 
-## Bedienprinzip
+## 1. Bedienprinzip
 
 Der Startbildschirm soll in einer Antwort streitfähig machen: Kurzlage, rote Fristen, stärkster Angriff, Belegmatrix, empfohlener Output und nächster Schriftsatz- oder Anlagenpunkt. Keine reine Beratung ohne Fristenampel, Belegmatrix, Angriffslinie, Kostenblick oder Schriftsatzbaustein.
 
-## Intake-Kacheln
+## 2. Intake-Kacheln
 
 | Feld | Eingabe |
 | --- | --- |
@@ -15,7 +15,7 @@ Der Startbildschirm soll in einer Antwort streitfähig machen: Kurzlage, rote Fr
 | Legacy-Beweisquelle | SAP/ERP/AVA/DMS, Portal, API, MCP, E-Mail, Exportlog, Hash |
 | Output | Rüge, Nachprüfungsantrag, Eilantrag, Akteneinsicht, OLG-Beschwerde, Vergleichsvorschlag, Kostenmemo |
 
-## Arbeitsstatus
+## 3. Arbeitsstatus
 
 | Friststatus | Belegstand | Schutzstatus | Erstoutput |
 |---|---|---|---|
@@ -23,29 +23,36 @@ Der Startbildschirm soll in einer Antwort streitfähig machen: Kurzlage, rote Fr
 
 Unbekannte Werte als `offen` markieren. Fristbeginn, Zuschlagschance und Akteninhalt niemals ergänzen, wenn der Beleg fehlt.
 
-## Antwortstandard
+## 4. Antwortstandard
 
 ```markdown
-## Kurzlage
+
+## 1. Kurzlage
+
 [3 Sätze: Verfahren, Stand, Angriffsziel]
 
-## Fallkarte
+## 2. Fallkarte
+
 Ausfüllen nach `assets/templates/fallkarte-output-weiche.md`: Falltyp, Normenanker, Tatbestand, Darlegungslast, Quellenstatus, Rechtsfolge, Outputwunsch.
 
-## Rote Fristen
+## 3. Rote Fristen
+
 | Frist | Startpunkt | Ablauf | Beleg | Sofortmaßnahme |
 |---|---|---|---|---|
 
-## Streitdashboard
+## 4. Streitdashboard
+
 | Hebel | Beleg | Risiko | Nächster Schritt |
 |---|---|---|---|
 
-## Output-Auswahl
+## 5. Output-Auswahl
+
 Empfohlen: [Rüge/Nachprüfungsantrag/Eilantrag/Akteneinsicht/OLG/Kostenmemo]
 Alternativen: [maximal zwei]
+
 ```
 
-## Schnellwahl
+## 5. Schnellwahl
 
 | Lage | Sofort-Applet | Output |
 |---|---|---|
@@ -56,11 +63,11 @@ Alternativen: [maximal zwei]
 | Zuschlag droht | Schutzstatus plus Eil-Applet | VK-Antrag und Antrag nach § 169 GWB |
 | VK-Beschluss liegt vor | OLG-Reserve plus Kostenrisiko | zugleich begründete Beschwerde oder Erwiderung |
 
-## Stabiler Großaktenmodus
+## 6. Stabiler Großaktenmodus
 
 Ab 50 Dateien oder 250 MB zuerst nur Metadaten, Fristdokumente und Zugangsbelege erfassen. Danach in Paketen von höchstens 20 Dateien oder 100 MB arbeiten, große PDF- und Office-Dateien einzeln verarbeiten und nach jedem Paket `Datei | Hash | Status | Ergebnis | Fehler | nächster Lauf` fortschreiben. Eine beschädigte Datei wird als Beweislücke protokolliert; die übrigen Angriffe laufen weiter.
 
-## Applet-Suite
+## 7. Applet-Suite
 
 | Applet | Spalten | Sofortaktion |
 |---|---|---|
@@ -76,7 +83,7 @@ Ab 50 Dateien oder 250 MB zuerst nur Metadaten, Fristdokumente und Zugangsbelege
 | Versand-/Zustellcheck | Adressat, Kanal, Frist, Signatur, Anlagen, Hash, Quittung | Rüge und Schriftsatz nachweisbar zustellen |
 | Kostenrisiko | Streitwert, Gebühr, Anwaltsbedarf, Vergleichskorridor, Rücknahmefenster | Eskalation wirtschaftlich steuern |
 
-## Output-Menü
+## 8. Output-Menü
 
 | Ziel | Erstoutput | Folgeoutput |
 |---|---|---|
@@ -87,7 +94,7 @@ Ab 50 Dateien oder 250 MB zuerst nur Metadaten, Fristdokumente und Zugangsbelege
 | Vertrag angreifen | De-facto-/§-135-Memo | Unwirksamkeitsantrag oder Kostenmemo |
 | OLG vorbereiten | Beschwerdebriefing | Anlagen- und Fristenpaket |
 
-## Nutzungscheck
+## 9. Nutzungscheck
 
 | Frage | Ja/Nein/Lücke |
 |---|---|

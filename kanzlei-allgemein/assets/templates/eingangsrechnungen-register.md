@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Miete / Strom / Cloud / KI / beA / E-Akte / Telefon / Porto |  |  |  |  |  |  |  | offen | ja/nein/unklar |  |
 
-## Belegprüfung
+## 1. Belegprüfung
 
 - Pflichtangaben vollständig:
 - Beleg lesbar:

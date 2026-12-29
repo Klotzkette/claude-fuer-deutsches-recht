@@ -1,15 +1,15 @@
 # Antrag Stabilisierung
 
-## Betroffene Gläubiger und Rechte
+## 1. Betroffene Gläubiger und Rechte
 
-## Vollstreckungs- oder Verwertungsdruck
+## 2. Vollstreckungs- oder Verwertungsdruck
 
-## Erforderlichkeit
+## 3. Erforderlichkeit
 
-## Verhältnismäßigkeit
+## 4. Verhältnismäßigkeit
 
-## Dauer
+## 5. Dauer
 
-## Auswirkungen auf Planverhandlungen
+## 6. Auswirkungen auf Planverhandlungen
 
-## Nachweise
+## 7. Nachweise

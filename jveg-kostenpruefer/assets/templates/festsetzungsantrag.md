@@ -2,15 +2,15 @@
 
 In der JVEG-Angelegenheit [Aktenzeichen] beantrage ich die gerichtliche Festsetzung der Vergütung / Entschädigung.
 
-## Angegriffene Position
+## 1. Angegriffene Position
 
 [Position, Betrag, bisherige Entscheidung]
 
-## Begründung
+## 2. Begründung
 
 [Norm, Tatsachen, Belege, Rechenweg]
 
-## Anlagen
+## 3. Anlagen
 
 1. [Anlage]
 2. [Anlage]

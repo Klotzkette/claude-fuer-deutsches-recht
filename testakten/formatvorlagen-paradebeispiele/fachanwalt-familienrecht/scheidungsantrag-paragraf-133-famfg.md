@@ -1,6 +1,6 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Scheidungsantrag (Paragraf 133 FamFG, Paragrafen 1564 ff. BGB)
+# Scheidungsantrag
 
 An das Amtsgericht — Familiengericht — [Ort]
 
@@ -20,31 +20,31 @@ gegen
 
 — Antragsgegner —
 
-## Anträge
+## 1. Anträge
 
-1. Die am [Eheschließungsdatum] vor dem Standesamt [Ort], Reg.-Nr. [Nr.], geschlossene Ehe wird geschieden (Paragraf 1564 BGB).
+1. Die am [Eheschließungsdatum] vor dem Standesamt [Ort], Reg.-Nr. [Nr.], geschlossene Ehe wird geschieden (§ 1564 BGB).
 
-2. Im Verbund wird der Versorgungsausgleich durchgeführt (Paragraf 137 II 2 FamFG i. V. m. VersAusglG).
+Der Versorgungsausgleich wird grundsätzlich von Amts wegen durchgeführt. Bei einer Ehezeit von bis zu drei Jahren wird er nur auf Antrag durchgeführt (§ 3 Abs. 3 VersAusglG). [Erklärung zum Antrag].
 
-3. [Optional: weitere Verbundsachen — Unterhalt, Zugewinn, elterliche Sorge, Hausrat]
+Zu weiteren Folgesachen werden [genaue Anträge mit Begründung] gestellt.
 
-4. Die Antragstellerin wird von den Verfahrenskosten freigestellt; hilfsweise wird Verfahrenskostenhilfe beantragt.
+Ein etwaiger Antrag auf Verfahrenskostenhilfe wird mit gesonderter Erklärung und Belegen eingereicht.
 
-## Sachverhalt
+## 2. Sachverhalt
 
 Die Parteien sind seit dem [Eheschließungsdatum] verheiratet. Kinder aus der Ehe: [Anzahl, Namen, Geburtsdaten — wenn keine: "Aus der Ehe sind keine gemeinsamen Kinder hervorgegangen."].
 
-Die Parteien leben seit dem [Trennungsdatum] dauernd getrennt; das Trennungsjahr ist abgelaufen (Paragraf 1567 BGB). Eine Wiederherstellung der ehelichen Lebensgemeinschaft ist nicht zu erwarten; die Ehe ist gescheitert (Paragraf 1565 I BGB).
+Die Parteien leben seit dem [Trennungsdatum] dauernd getrennt; das Trennungsjahr ist abgelaufen (§ 1567 BGB). Eine Wiederherstellung der ehelichen Lebensgemeinschaft ist nicht zu erwarten; die Ehe ist gescheitert (§ 1565 Abs. 1 BGB).
 
-Die Antragstellerin und der Antragsgegner sind sich [einig / nicht einig] hinsichtlich der Scheidung. [Wenn einvernehmlich: Antragsgegner stimmt nach Paragraf 1566 I BGB zu.]
+Die Ehe ist gescheitert (§ 1565 BGB). Zur Zustimmung und den Voraussetzungen der Vermutungen des § 1566 BGB trage ich [Tatsachen] vor. Die folgenden Angaben betreffen die gemeinsamen minderjährigen Kinder und ihren gewöhnlichen Aufenthalt. [Namen, Geburtsdaten und Aufenthaltsorte]. Zu Sorge, Umgang, Kindesunterhalt, Ehegattenunterhalt, Ehewohnung und Haushalt haben die Eheleute [Stand der Einigung] erklärt. Weitere Familiensachen sind [Gericht, Aktenzeichen oder keine] anhängig (§ 133 FamFG).
 
-## Belege
+## 3. Belege
 
 - Anlage A1: Heiratsurkunde Standesamt [Ort]
 
 - Anlage A2: Geburtsurkunden der Kinder (sofern vorhanden)
 
-- Anlage A3: Erklärung Antragsgegner zur Scheidung (sofern liegt vor)
+- Anlage A3 umfasst die vorliegende Erklärung zur Scheidung.
 
 - Anlage A4: Auskunfts-Fragebogen Versorgungsausgleich (V10)
 
@@ -54,21 +54,12 @@ _______________________________
 
 [Rechtsanwalt/Rechtsanwältin]
 
-## Verwendungskontrolle
+## 4. Verwendungskontrolle
 
-- Trennungsdatum, gewöhnlichen Aufenthalt, internationale Bezüge und Anwaltszwang vor Einreichung prüfen.
-- Versorgungsausgleich, Unterhalt, Zugewinn, Sorge und Umgang nur aufnehmen, wenn Verbund oder Auftrag das trägt.
-- Personenstandsurkunden, Heiratsurkunde und Geburtsurkunden der Kinder als Anlagen sauber bezeichnen.
-- Verfahrenskostenhilfe, Eilbedarf und Zustelladresse gesondert entscheiden.
+Prüfen Sie Trennung, gewöhnlichen Aufenthalt, internationale Bezüge, Anwaltszwang und Zustellung. Ergänzen Sie Folgesachen passend zu Auftrag und Verbund. Ordnen Sie die Personenstandsurkunden den Beteiligten zu und klären Sie Verfahrenskostenhilfe und Eilbedarf gesondert.
 
 ---
 
-## Ausfüllfelder
+## 5. Ausfüllfelder
 
-- `[Antragstellerin Name, Geburtsdatum, Anschrift]`
-- `[Antragsgegner Name, Geburtsdatum, Anschrift]`
-- `[Eheschließungsdatum]`
-- `[Standesamt + Reg.-Nr.]`
-- `[Trennungsdatum]`
-- `[Kinder Namen + Geburtsdaten]`
-- `[Familiengerichts-Ort]`
+`[Ort]` · `[Anschrift]` · `[Vorname Nachname]` · `[Datum]` · `[Anwalt/Anwältin]` · `[Kanzlei]` · `[Vorname Nachname Antragsgegner]` · `[Eheschließungsdatum]` · `[Nr.]` · `[Erklärung zum Antrag]` · `[genaue Anträge mit Begründung]` · `[Trennungsdatum]` · `[Tatsachen]` · `[Namen, Geburtsdaten und Aufenthaltsorte]` · `[Stand der Einigung]` · `[Gericht, Aktenzeichen oder keine]` · `[Rechtsanwalt/Rechtsanwältin]`

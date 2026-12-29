@@ -1,0 +1,940 @@
+{
+  "archiv_sha256": "9ff4cce2d574177cf85a47868004211d03d469d3cf5dbcc08aa962b3a251186a",
+  "basis": "a55f86401a41d3ce509f617c27858ecbf5b4b4a3",
+  "dateien": {
+    "docs/experimentell/vorlagensammlung-recht/arbeitsrecht/aufhebungsvertrag/aufhebungsvertrag.md.zip": {
+      "nachher": "182067c2b0d29b9113fe42c785837eb2178dd9bbd5ea965ef5107a0eadef946e",
+      "teile": [
+        [
+          "archiv",
+          0,
+          7813
+        ]
+      ],
+      "vorher": "c267c2e8f52e97fdf93b0f526f8a57f1470ebbf045449721d8f16863b495c523"
+    },
+    "docs/experimentell/vorlagensammlung-recht/arbeitsrecht/kuendigungsschutzklage/kuendigungsschutzklage.md.zip": {
+      "nachher": "bd0322c20ede2372cea0dbd78cd168e505c2ed88e7b81272caa9fab8a59c89f6",
+      "teile": [
+        [
+          "archiv",
+          7813,
+          7918
+        ]
+      ],
+      "vorher": "fd0efd92ace44e2748e126affa5f42add8587dcaded618b7392cc1c1fc8b02e3"
+    },
+    "docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-gesamt.zip": {
+      "nachher": "ccaa3f542b94a764797ed009acf0dd2b9cc753b00f8ea1f967f1ce6507ed11b8",
+      "teile": [
+        [
+          "datei",
+          0,
+          2918585
+        ],
+        [
+          "archiv",
+          15731,
+          31888
+        ],
+        [
+          "datei",
+          2950912,
+          699295
+        ],
+        [
+          "archiv",
+          47619,
+          32089
+        ],
+        [
+          "datei",
+          3682879,
+          10371053
+        ],
+        [
+          "archiv",
+          79708,
+          24492
+        ],
+        [
+          "datei",
+          14079066,
+          2068570
+        ],
+        [
+          "archiv",
+          104200,
+          22057
+        ],
+        [
+          "datei",
+          16170135,
+          1053528
+        ],
+        [
+          "archiv",
+          126257,
+          19768
+        ],
+        [
+          "datei",
+          17244265,
+          105243
+        ],
+        [
+          "archiv",
+          146025,
+          32698
+        ],
+        [
+          "datei",
+          17382898,
+          48939
+        ],
+        [
+          "archiv",
+          178723,
+          22353
+        ],
+        [
+          "datei",
+          17454676,
+          165677
+        ],
+        [
+          "archiv",
+          201076,
+          21450
+        ],
+        [
+          "datei",
+          17642380,
+          7223257
+        ],
+        [
+          "archiv",
+          222526,
+          19055
+        ],
+        [
+          "datei",
+          24885204,
+          3652719
+        ],
+        [
+          "archiv",
+          241581,
+          1736624
+        ]
+      ],
+      "vorher": "137149234e3c30f4d423551640c1087749d3c1c2b4e58085179db2348dee7ff7"
+    },
+    "docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-markdown.zip": {
+      "nachher": "af2328eea29c9c0ce91de4b96be4a16f19baf4ec63ea8bed58a871534b0af9bf",
+      "teile": [
+        [
+          "datei",
+          0,
+          1062962
+        ],
+        [
+          "archiv",
+          1978205,
+          7756
+        ],
+        [
+          "datei",
+          1070755,
+          220920
+        ],
+        [
+          "archiv",
+          1985961,
+          7861
+        ],
+        [
+          "datei",
+          1299622,
+          3226440
+        ],
+        [
+          "archiv",
+          1993822,
+          5053
+        ],
+        [
+          "datei",
+          4531223,
+          686322
+        ],
+        [
+          "archiv",
+          1998875,
+          6821
+        ],
+        [
+          "datei",
+          5224429,
+          316548
+        ],
+        [
+          "archiv",
+          2005696,
+          3779
+        ],
+        [
+          "datei",
+          5544920,
+          38555
+        ],
+        [
+          "archiv",
+          2009475,
+          8147
+        ],
+        [
+          "datei",
+          5591737,
+          14093
+        ],
+        [
+          "archiv",
+          2017622,
+          4957
+        ],
+        [
+          "datei",
+          5610837,
+          55896
+        ],
+        [
+          "archiv",
+          2022579,
+          4371
+        ],
+        [
+          "datei",
+          5671187,
+          2110838
+        ],
+        [
+          "archiv",
+          2026950,
+          3690
+        ],
+        [
+          "datei",
+          7785779,
+          1026665
+        ],
+        [
+          "archiv",
+          2030640,
+          1212889
+        ]
+      ],
+      "vorher": "92b75eb3e5c0c2ff97ccc4c12031155fedc7af3f91c45cd0ec37b876aff68c5e"
+    },
+    "docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-odt.zip": {
+      "nachher": "c427347818abfb9e2ba147a524076cefa5e30d021580c606acc28bf84d998dae",
+      "teile": [
+        [
+          "datei",
+          0,
+          1874244
+        ],
+        [
+          "archiv",
+          3243529,
+          16232
+        ],
+        [
+          "datei",
+          1890848,
+          403106
+        ],
+        [
+          "archiv",
+          3259761,
+          16221
+        ],
+        [
+          "datei",
+          2310588,
+          6091652
+        ],
+        [
+          "archiv",
+          3275982,
+          14233
+        ],
+        [
+          "datei",
+          8416901,
+          1158235
+        ],
+        [
+          "archiv",
+          3290215,
+          14946
+        ],
+        [
+          "datei",
+          9590466,
+          627402
+        ],
+        [
+          "archiv",
+          3305161,
+          12047
+        ],
+        [
+          "datei",
+          10230421,
+          62435
+        ],
+        [
+          "archiv",
+          3317208,
+          16249
+        ],
+        [
+          "datei",
+          10309564,
+          30047
+        ],
+        [
+          "archiv",
+          3333457,
+          12273
+        ],
+        [
+          "datei",
+          10352266,
+          94789
+        ],
+        [
+          "archiv",
+          3345730,
+          12549
+        ],
+        [
+          "datei",
+          10460015,
+          4259697
+        ],
+        [
+          "archiv",
+          3358279,
+          11518
+        ],
+        [
+          "datei",
+          14731618,
+          1998273
+        ],
+        [
+          "archiv",
+          3369797,
+          1201848
+        ]
+      ],
+      "vorher": "a5dcfe9d40852b6f7f4686d1a5b6186accd5b8efcc5993f4f027bb5c092d85aa"
+    },
+    "docs/experimentell/vorlagensammlung-recht/insolvenzrecht/insolvenzantrag-glaeubiger/insolvenzantrag-glaeubiger.md.zip": {
+      "nachher": "c76726ab6336a6e1797964a7f4ecec98328453458e72312e8a595918cdf49d1c",
+      "teile": [
+        [
+          "archiv",
+          4571645,
+          5108
+        ]
+      ],
+      "vorher": "3825ed4c2245724573974205df29ec528df78e7f3cb2d176ff3a4858126299b8"
+    },
+    "docs/experimentell/vorlagensammlung-recht/medizinrecht/antrag-einsicht-patientenakte/antrag-einsicht-patientenakte.md.zip": {
+      "nachher": "38e0cf758f7bc679e9a005e26a8e548b62488c45b589d5b0260e5fbd6343d88e",
+      "teile": [
+        [
+          "archiv",
+          4576753,
+          3532
+        ]
+      ],
+      "vorher": "74222c0996c779788f4a3c686b012122d09758f1c57a701bfa4c3f37d1f1e54b"
+    },
+    "docs/experimentell/vorlagensammlung-recht/mietrecht-und-wohnungseigentumsrecht/fristlose-kuendigung-zahlungsverzug/fristlose-kuendigung-zahlungsverzug.md.zip": {
+      "nachher": "5e1a95b850411f599231d106df92391357e6650963cf94f69c801b3a255497ca",
+      "teile": [
+        [
+          "archiv",
+          4580285,
+          3812
+        ]
+      ],
+      "vorher": "43a065f91077f6b27d934537f25839134da0719c1d417a6e3b678489615a104d"
+    },
+    "docs/experimentell/vorlagensammlung-recht/mietrecht-und-wohnungseigentumsrecht/grundstueckskaufvertrag-notariell/grundstueckskaufvertrag-notariell.md.zip": {
+      "nachher": "7ce4a4f29060b9daf8521ef631a9fffea249b980b3663f3f2c8b7ae9b611049a",
+      "teile": [
+        [
+          "archiv",
+          4584097,
+          8180
+        ]
+      ],
+      "vorher": "6bf479787b4449e87ab366f81e3c0ccd7394e532ca32600911ed44adf0d4e052"
+    },
+    "docs/experimentell/vorlagensammlung-recht/mietrecht-und-wohnungseigentumsrecht/klage-maengelbeseitigung-mietminderung/klage-maengelbeseitigung-mietminderung.md.zip": {
+      "nachher": "9362c84bd2451141b1a779ce3b086cd45dab2ab8b9d617f796e3ea0245b7d0fc",
+      "teile": [
+        [
+          "archiv",
+          4592277,
+          4990
+        ]
+      ],
+      "vorher": "2a2e2c2e4b048a11b08633963d44ceedf7aec4498dbcae1a985647cdec4f98fe"
+    },
+    "docs/experimentell/vorlagensammlung-recht/mietrecht-und-wohnungseigentumsrecht/ordentliche-kuendigung-wohnraum/ordentliche-kuendigung-wohnraum.md.zip": {
+      "nachher": "f15fe5a8ea94f9eb814f2232f1bc76d63d7425534121c812872e662b200cb8d0",
+      "teile": [
+        [
+          "archiv",
+          4597267,
+          4404
+        ]
+      ],
+      "vorher": "71fc005661c19aa0e8129cd1d05b7119744967027bcd78b4beedd28028a4f478"
+    },
+    "docs/experimentell/vorlagensammlung-recht/verkehrsrecht/einspruch-bussgeldbescheid/einspruch-bussgeldbescheid.md.zip": {
+      "nachher": "75db8d7cdf2cb50aafbbb8bbab891a53f5eea70fc0fb3d91e3350c1c4d5819ab",
+      "teile": [
+        [
+          "archiv",
+          4601671,
+          3746
+        ]
+      ],
+      "vorher": "b33cfb13ec8f6ef50b0e56fee89dbdea0d4e86effb3071666a6b94f0a7950b45"
+    },
+    "testakten/formatvorlagen-paradebeispiele/agb-recht-pruefer/agb-pruefraster-klauselrisiko-paragraf-307-bgb.md": {
+      "nachher": "d121b946daae666da587a8ac0b4cd9155d2de584a8c7479f2dcd998fe4888351",
+      "teile": [
+        [
+          "archiv",
+          4605417,
+          3639
+        ]
+      ],
+      "vorher": "0181663eeec76550f6008aa0cbfd25815467c21c929abbc91e33633130991eba"
+    },
+    "testakten/formatvorlagen-paradebeispiele/agb-recht-pruefer/agb-pruefraster-klauselrisiko-paragraf-307-bgb.odt": {
+      "nachher": "11ced98b5dc74275cbaefd4f652e4702430af994abfa16706acf8a85004ae953",
+      "teile": [
+        [
+          "archiv",
+          4609056,
+          5297
+        ]
+      ],
+      "vorher": "e44668a29521cc86e3d853c5170f5bbd08774f7e07d3b9059e9c74827102ba94"
+    },
+    "testakten/formatvorlagen-paradebeispiele/bauplanungsrecht/normenkontrollantrag-paragraf-47-vwgo.md": {
+      "nachher": "bfbcb565a75fc43052d56ac1d561d6c58a7314ab9c0267162234668b31bb4a95",
+      "teile": [
+        [
+          "archiv",
+          4614353,
+          3449
+        ]
+      ],
+      "vorher": "954ad2843b38d5351d2c1224bbfb8c4807ffbf9ce276dfb13985d793979732a1"
+    },
+    "testakten/formatvorlagen-paradebeispiele/bauplanungsrecht/normenkontrollantrag-paragraf-47-vwgo.odt": {
+      "nachher": "eb1bf558f39fe9f17f7c072cd34f8232fed073619f622bbe5a12e2e96a2f180e",
+      "teile": [
+        [
+          "archiv",
+          4617802,
+          5204
+        ]
+      ],
+      "vorher": "3ec8abe7566a331c054ce6a73b938644a0b1ae33b5cda5ab37b6c7145de85d84"
+    },
+    "testakten/formatvorlagen-paradebeispiele/datenschutzrecht/datenschutz-folgenabschaetzung-art-35-dsgvo.md": {
+      "nachher": "63c22c67dec32e4bf6b9ca8b40719b2020449855e80a202ca04d1495192313d1",
+      "teile": [
+        [
+          "archiv",
+          4623006,
+          3181
+        ]
+      ],
+      "vorher": "67ec047b25f3346074f71fe9db053c26ff97adf87cf78a7285792168c24933d5"
+    },
+    "testakten/formatvorlagen-paradebeispiele/datenschutzrecht/datenschutz-folgenabschaetzung-art-35-dsgvo.odt": {
+      "nachher": "9427431f51ce58cb7da16b4e873b1f5cb56dee40242411c4b1e4c429ed035548",
+      "teile": [
+        [
+          "archiv",
+          4626187,
+          4958
+        ]
+      ],
+      "vorher": "c1f25746241f957fd5d103658d6f528e94808c863ee20b66a1eaaba8881ccd82"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-arbeitsrecht/aufhebungsvertrag-arbeitsverhaeltnis.md": {
+      "nachher": "0308a8030e3254d0e28e82fad30a6835031be09ad73424cb72e342bf84fcb67a",
+      "teile": [
+        [
+          "archiv",
+          4631145,
+          6391
+        ]
+      ],
+      "vorher": "2f72a7f80b9baa63a769d8c391ff8c215384c32fb8bd808b3e2574ec28dbe30d"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-arbeitsrecht/aufhebungsvertrag-arbeitsverhaeltnis.odt": {
+      "nachher": "ad82573d8eeb68716a0b5e2557e74a3ebfb9bc28c0fa6da4e9448d53fd0eccc4",
+      "teile": [
+        [
+          "archiv",
+          4637536,
+          6392
+        ]
+      ],
+      "vorher": "97c992cf1b515b906d5a1a80b5e8d94a195cb653bb4557740a3b889b88b24890"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-arbeitsrecht/kuendigungsschutzklage-paragraf-4-kschg.md": {
+      "nachher": "30822091d052745a3760d9dd4d405f7abcfc3446541207c1e0001d25ed3c5975",
+      "teile": [
+        [
+          "archiv",
+          4643928,
+          5699
+        ]
+      ],
+      "vorher": "1c2ca576b2b9a0bf2aef3a7415a4da4630c0447893ec39b30b87fa1818d97120"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-arbeitsrecht/kuendigungsschutzklage-paragraf-4-kschg.odt": {
+      "nachher": "0c5497b138616f7dfa024d4a3dbff6412c45d30f1f2f2c79f7865183850a4ed5",
+      "teile": [
+        [
+          "archiv",
+          4649627,
+          6052
+        ]
+      ],
+      "vorher": "0318732498d030da07f82e6f216445c2445389c53983bae383fee98411a852ae"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-erbrecht/erbscheinantrag-paragraf-2353-bgb.md": {
+      "nachher": "4376f6d0f97dff5f4d08127819f2177a6848cdb24f6aec5d17cb73333012f2b8",
+      "teile": [
+        [
+          "archiv",
+          4655679,
+          3230
+        ]
+      ],
+      "vorher": "1ff9c0facffea309e54e57abb88f3d740998145beb1ab7f16fa7c92952ce924a"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-erbrecht/erbscheinantrag-paragraf-2353-bgb.odt": {
+      "nachher": "5412f692523dfbe8cd4227c2e419f21451a5e5343c70b28c02b15be272c6eb3a",
+      "teile": [
+        [
+          "archiv",
+          4658909,
+          4776
+        ]
+      ],
+      "vorher": "66079a59f9a9f6bf26da4c85e49a2aaa987fc9f5c2505fae2cd77a7c3c7389dc"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-familienrecht/scheidungsantrag-paragraf-133-famfg.md": {
+      "nachher": "0547498ec4a7924c9b00189f73d4ece6d0ab952c46c2d79c1710539361403b7d",
+      "teile": [
+        [
+          "archiv",
+          4663685,
+          2754
+        ]
+      ],
+      "vorher": "3e077a9f0d350b111fb53138f246197202b3a5693fed7256e5b8ad640521c566"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-familienrecht/scheidungsantrag-paragraf-133-famfg.odt": {
+      "nachher": "b9b60cf94a4cf689f53014d9f43309c1de93a2f9f59c3d6b0c5351f070db1835",
+      "teile": [
+        [
+          "archiv",
+          4666439,
+          4492
+        ]
+      ],
+      "vorher": "002350f2cb2905b78814f826ffe5f97fc0fc63d9151f2d6e6c1f50715cab6412"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-handels-gesellschaftsrecht/anfechtungsklage-paragraf-246-aktg.md": {
+      "nachher": "cc6a5a1f7de2b4fe70af84a184ce0d59532345800336d50ef63bba8876b3ec54",
+      "teile": [
+        [
+          "archiv",
+          4670931,
+          2455
+        ]
+      ],
+      "vorher": "8b11ea9a633541563360d646ec01c8aa83d09a06631474f506b4b1187aae81bc"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-handels-gesellschaftsrecht/anfechtungsklage-paragraf-246-aktg.odt": {
+      "nachher": "2e26f96383079c96a7ca7c306308664c2542f833aa9d25b8ecef7da6e0ac7cb9",
+      "teile": [
+        [
+          "archiv",
+          4673386,
+          4395
+        ]
+      ],
+      "vorher": "8e0c549e4f96cef72dfe6739b2424c2f7cbfd4382e6514dd27414890e1741389"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-insolvenz-sanierungsrecht/glaeubigerantrag-paragraf-14-inso.md": {
+      "nachher": "67e4a4fd6111181c5a3deadac1d99642dcddb66891c24c29002328d721020485",
+      "teile": [
+        [
+          "archiv",
+          4677781,
+          2841
+        ]
+      ],
+      "vorher": "3564c065f69fe554dbb3306f88400a91d30f99ec638a238d8baae5a2bdc05617"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-insolvenz-sanierungsrecht/glaeubigerantrag-paragraf-14-inso.odt": {
+      "nachher": "93f14174c25be722142377f6b6e9a04b6837df5c7251f79d318f28082639ccef",
+      "teile": [
+        [
+          "archiv",
+          4680622,
+          4571
+        ]
+      ],
+      "vorher": "7831001b860544b3cb0c5d7eb400e49395a8895ddcbea9ded98e1b6ed3e6d0a5"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-medizinrecht/befundherausgabe-paragraf-630g-bgb.md": {
+      "nachher": "d7f3a02874937c775747fb7a484a8a2826d5c8a3eeba4800645f9f02a2f88eb8",
+      "teile": [
+        [
+          "archiv",
+          4685193,
+          2658
+        ]
+      ],
+      "vorher": "b8adb48bb6cd8d70cff5c3636a2cde228eeba3505e154d8a2b57493f732f9304"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-medizinrecht/befundherausgabe-paragraf-630g-bgb.odt": {
+      "nachher": "02e343c964135dbd9d2f62910c688d3a17dd214d5fbd494ee6e5363278f92852",
+      "teile": [
+        [
+          "archiv",
+          4687851,
+          4527
+        ]
+      ],
+      "vorher": "9ed45e32b7b1d1b15db6ea24e994d90beb70e79fe9f9529373f0579fa11afdc4"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-miet-wohnungseigentumsrecht/mietminderung-anzeige-paragraf-536-bgb.md": {
+      "nachher": "88c80b67cf64d3b406250be916e190a54fde66a3a9d4cee3d05d35484cbcf966",
+      "teile": [
+        [
+          "archiv",
+          4692378,
+          2799
+        ]
+      ],
+      "vorher": "9a6deea97c28a952ac86505add05aeed43819a09d0e1af0a092e18db23185d45"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-miet-wohnungseigentumsrecht/mietminderung-anzeige-paragraf-536-bgb.odt": {
+      "nachher": "82b4a39884674e7b6bf60291ec5703a135f03d7cf3122ac38e20647ff14e5fcf",
+      "teile": [
+        [
+          "archiv",
+          4695177,
+          4547
+        ]
+      ],
+      "vorher": "1212bbbfa3cd179d2461069958fdee07b350c43d0d5c45a8851f9d68a7754ec9"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-sozialrecht/widerspruch-sozialleistungsbescheid-paragraf-78-sgg.md": {
+      "nachher": "25088b129bb2423ca8573667c9df74746b10989557e5a16c460d3b00f9a0c771",
+      "teile": [
+        [
+          "archiv",
+          4699724,
+          2286
+        ]
+      ],
+      "vorher": "1c3e7cde7d831bf945e9b64c7c563f46e40984aefef1edce066400ef851527d4"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-sozialrecht/widerspruch-sozialleistungsbescheid-paragraf-78-sgg.odt": {
+      "nachher": "f025e36dff4797ed410584dbb78a5b0c264b211a6a2c5f66401c23ecea9c3def",
+      "teile": [
+        [
+          "archiv",
+          4702010,
+          4459
+        ]
+      ],
+      "vorher": "3eba0736e6064cb07fb82ae240e291377973759abd7e3b977887fb0f512c8aea"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-strafrecht/akteneinsichtsantrag-paragraf-147-stpo.md": {
+      "nachher": "800a12b8eef4567eed154c92c27a55bf4bf861943300e0368a90553dda1b76a4",
+      "teile": [
+        [
+          "archiv",
+          4706469,
+          2355
+        ]
+      ],
+      "vorher": "37c640e5339d8821dc411772540dc3e54e16eb0dccc2905ee4c4f0ee5bbe587c"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-strafrecht/akteneinsichtsantrag-paragraf-147-stpo.odt": {
+      "nachher": "9fe6f763abb917265042a068d6cfc9d3460565d605b0854afd3a3b6801ef70c2",
+      "teile": [
+        [
+          "archiv",
+          4708824,
+          4296
+        ]
+      ],
+      "vorher": "fbd3770a9eb2147e15fab546664a9929885fe4757f09fffaba7d65cdc05c9056"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-verkehrsrecht/einspruch-bussgeldbescheid-paragraf-67-owig.md": {
+      "nachher": "67be8773f3303de3682da99fd704e42f8e8baa366772be9b672c26778ab7680e",
+      "teile": [
+        [
+          "archiv",
+          4713120,
+          2249
+        ]
+      ],
+      "vorher": "10986f610b6a978e5b3053c67e93a5c8f95b93d73376ccee41733282012e837a"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-verkehrsrecht/einspruch-bussgeldbescheid-paragraf-67-owig.odt": {
+      "nachher": "c988a8d4a425ef27d6f2fcdfc9b6454dca702ac18fea5354e7004a025ea11baf",
+      "teile": [
+        [
+          "archiv",
+          4715369,
+          4316
+        ]
+      ],
+      "vorher": "26c38c29d50b47195de47357228e0984e13fc19e8a50d04f188e12b3a4cab368"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-versicherungsrecht/deckungsklage-paragraf-100-vvg.md": {
+      "nachher": "0106623e2819460549a9e2de5a8a772632ca86b2f763dbc79aab40162dc512e5",
+      "teile": [
+        [
+          "archiv",
+          4719685,
+          3312
+        ]
+      ],
+      "vorher": "27c5cf435dfc7ac5e6240548e981c1ab06840b7a3a3406d8776888e6c70bf648"
+    },
+    "testakten/formatvorlagen-paradebeispiele/fachanwalt-versicherungsrecht/deckungsklage-paragraf-100-vvg.odt": {
+      "nachher": "3aaa197d563176bf7f251a211ee8baa7aa944bce0c0bf31d928175b4d2ada408",
+      "teile": [
+        [
+          "archiv",
+          4722997,
+          4737
+        ]
+      ],
+      "vorher": "62fe0f86bbd4538bb7dc4f8d39174f56635abb521f3c02821a35f6fd2ce9329f"
+    },
+    "testakten/formatvorlagen-paradebeispiele/gesamt-pdf/formatvorlagen-paradebeispiele_gesamt.pdf": {
+      "nachher": "9d5454c313ba663fb852f7fd0b1e9efd7226da7d63045f995dd0560b6b8d6e33",
+      "teile": [
+        [
+          "archiv",
+          4727734,
+          864211
+        ]
+      ],
+      "vorher": "64ce4be057eb65c9f06dd28674a53e6f3c65e96a2d9561a9f8ec4eb873e190c3"
+    },
+    "testakten/formatvorlagen-paradebeispiele/lizenzvertragsersteller/patent-lizenz-kurzform-bilingual.md": {
+      "nachher": "feceba8c5149b70dff3abdc6e03107a037fb1dd801b746db25670fcf851901a0",
+      "teile": [
+        [
+          "archiv",
+          5591945,
+          3387
+        ]
+      ],
+      "vorher": "d825b13da303ad705bedcade87bf0c0799d1053cd265974257611498731a38bb"
+    },
+    "testakten/formatvorlagen-paradebeispiele/lizenzvertragsersteller/patent-lizenz-kurzform-bilingual.odt": {
+      "nachher": "8f96c1d16c52cfa618d497ca33e6f16d7fdb84bbabc03521c855565f42d07a8d",
+      "teile": [
+        [
+          "archiv",
+          5595332,
+          4852
+        ]
+      ],
+      "vorher": "4f92e613e3be8894a8e222db76e98f56b93d025431e7a42e7997745ad935acf8"
+    },
+    "testakten/formatvorlagen-paradebeispiele/mietrecht/eigenbedarfskuendigung-paragraf-573-bgb.md": {
+      "nachher": "4c3100e069fae0a1bd659a3dad1081caea8baa2e7555ea4f81319f25e908dc23",
+      "teile": [
+        [
+          "archiv",
+          5600184,
+          3415
+        ]
+      ],
+      "vorher": "a33a41d9877180a66c5a1345e02c4ca571eec87b51afa861ee1302315a29ac25"
+    },
+    "testakten/formatvorlagen-paradebeispiele/mietrecht/eigenbedarfskuendigung-paragraf-573-bgb.odt": {
+      "nachher": "287954ed2a29733d6ffad3a46876d3ff91646f0b8ce1aea6b7369335a88d2c43",
+      "teile": [
+        [
+          "archiv",
+          5603599,
+          4925
+        ]
+      ],
+      "vorher": "936ff295f9df8204c49a8d345c750e1b7b25b254cf05446c2a8d3c126e2e88de"
+    },
+    "testakten/formatvorlagen-paradebeispiele/notarrecht/grundstueckskaufvertrag-auflassung-paragraf-925-bgb.md": {
+      "nachher": "b9da1edd8cf1f632d90bd47c540acd12e0b8909491b35210c3776c7804ac0476",
+      "teile": [
+        [
+          "archiv",
+          5608524,
+          4087
+        ]
+      ],
+      "vorher": "7e3139fb8e3dc4ab8054c1511e6705af5e85b6da357bf0f51484849742d0f5ed"
+    },
+    "testakten/formatvorlagen-paradebeispiele/notarrecht/grundstueckskaufvertrag-auflassung-paragraf-925-bgb.odt": {
+      "nachher": "0ba97058f1f7834b466fde776cd5a4735e3f53936f2d26cf576983ad2515ac17",
+      "teile": [
+        [
+          "archiv",
+          5612611,
+          5310
+        ]
+      ],
+      "vorher": "011fdb2d641b505135848edcd4705d44ff007466c28b9a4d69b0f94e74a50945"
+    },
+    "testakten/formatvorlagen-paradebeispiele/preussisches-allgemeines-landrecht-pralr/kauf-contract-ueber-ein-koenigliches-rittergutsgrundstueck-im-stil-des-alr.md": {
+      "nachher": "3e7708744e668b8f528bc9b1e5898b4c4b993cf618ebe2868ba1b0d794f3f903",
+      "teile": [
+        [
+          "archiv",
+          5617921,
+          7353
+        ]
+      ],
+      "vorher": "3abd7d4c68def7b52db30a0da350d0a6b3acca658911ddadbed38a0f5f7f840c"
+    },
+    "testakten/formatvorlagen-paradebeispiele/preussisches-allgemeines-landrecht-pralr/kauf-contract-ueber-ein-koenigliches-rittergutsgrundstueck-im-stil-des-alr.odt": {
+      "nachher": "59e9135a41e1b40bc8ea64f60413e27c0977f27a047e0906101c51fc6d5f75f1",
+      "teile": [
+        [
+          "archiv",
+          5625274,
+          6992
+        ]
+      ],
+      "vorher": "fa8bdcb72c2a4cd6342c24c9335fda00c7d27aab2ce3d87ad67fd02a99cd692b"
+    },
+    "testakten/formatvorlagen-paradebeispiele/roemisch-katholisches-kirchenrecht/supplicatio-de-dispensatione-can-401-cic.md": {
+      "nachher": "39073080cf42a6135fed9cd2bd143bf1a52beb41b86d2f731ff4cdb63594ec7b",
+      "teile": [
+        [
+          "archiv",
+          5632266,
+          4560
+        ]
+      ],
+      "vorher": "f0eeedb542acdf17231acd50bb23db2b326072a9e14bded1647ea1d8c17eb468"
+    },
+    "testakten/formatvorlagen-paradebeispiele/roemisch-katholisches-kirchenrecht/supplicatio-de-dispensatione-can-401-cic.odt": {
+      "nachher": "d324c2217b3102a6a852991763ff4b4bec02d2720c14ff5ff7eac226d0344966",
+      "teile": [
+        [
+          "archiv",
+          5636826,
+          5788
+        ]
+      ],
+      "vorher": "586241c05575f5d3825fd6bf0c7e735514f02500ced9863da578a2e2ae3a4621"
+    },
+    "testakten/formatvorlagen-paradebeispiele/roemisches-recht/emptio-venditio-de-amphoris-vini.md": {
+      "nachher": "137e6170ef0bce85fd78eabb9130d1c46a3fa269ae7dd9a4716c61e63668aec8",
+      "teile": [
+        [
+          "archiv",
+          5642614,
+          6102
+        ]
+      ],
+      "vorher": "4db985d576510f9402c35c62f891562e0b098d590c09b86084e5564f7160930b"
+    },
+    "testakten/formatvorlagen-paradebeispiele/roemisches-recht/emptio-venditio-de-amphoris-vini.odt": {
+      "nachher": "ac870da8b72425995d0a9e0a2274366962fd8134545f005d33b37d19d16b794e",
+      "teile": [
+        [
+          "archiv",
+          5648716,
+          6576
+        ]
+      ],
+      "vorher": "b1e7f7d1c041b515becb6fa2878fc02c33928cb9501e8145d2ea5e22fd145d91"
+    },
+    "testakten/formatvorlagen-paradebeispiele/steuerrecht-anwalt-und-berater/einspruch-steuerbescheid-paragraf-347-ao.md": {
+      "nachher": "e60ffefd1a254f62f12e4f9be6f5db34684e19034d3219a514116fc71f8918a3",
+      "teile": [
+        [
+          "archiv",
+          5655292,
+          2521
+        ]
+      ],
+      "vorher": "c92336b9cf5ab822fc0965b6aeed534413cbef1bb47949ac241a820159b56144"
+    },
+    "testakten/formatvorlagen-paradebeispiele/steuerrecht-anwalt-und-berater/einspruch-steuerbescheid-paragraf-347-ao.odt": {
+      "nachher": "1784540f7c3ba7e2da2bf933f96bfa8b437e2d7106a59a5737f561e6fab325d5",
+      "teile": [
+        [
+          "archiv",
+          5657813,
+          4525
+        ]
+      ],
+      "vorher": "f5f67c71616e28ed86767cf39bbc769b257af69bec9d8517f635b51567577b71"
+    },
+    "testakten/formatvorlagen-paradebeispiele/verfassungsrecht/verfassungsbeschwerde-paragraf-93-iii-bverfgg-skelett.md": {
+      "nachher": "8673331a096d0f1df163f7a060f8c2892e57c2ab04453fe2b966d8eb33b60eb6",
+      "teile": [
+        [
+          "archiv",
+          5662338,
+          3071
+        ]
+      ],
+      "vorher": "f06c73082079216b8da5f6faaaee90dbd9fcb123bae26fbdf269fa0a840f0578"
+    },
+    "testakten/formatvorlagen-paradebeispiele/verfassungsrecht/verfassungsbeschwerde-paragraf-93-iii-bverfgg-skelett.odt": {
+      "nachher": "a283f93087d3a1335684268c2e590ab883bf115b8565e8e03c82ece3b4f33434",
+      "teile": [
+        [
+          "archiv",
+          5665409,
+          4803
+        ]
+      ],
+      "vorher": "a763797be27c9c18232c9ba932d5750b5bc9865ed0035d4c7e6eb2f621090346"
+    }
+  }
+}

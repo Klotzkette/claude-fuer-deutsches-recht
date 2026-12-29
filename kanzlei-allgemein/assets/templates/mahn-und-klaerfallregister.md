@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | Zahlung unklar / offen / Teilzahlung / Doppelzahlung / Fremdgeld |  |  |  |  | offen |
 
-## Mahnwesen
+## 1. Mahnwesen
 
 - Zahlungserinnerung:
 - Erste Mahnung:
@@ -13,7 +13,7 @@
 - Keine Mahnung wegen Mandatsbeziehung:
 - Rückfrage an Berufsträger:
 
-## Klärung
+## 2. Klärung
 
 - Rückfrage Mandant:
 - Rückfrage Bank:

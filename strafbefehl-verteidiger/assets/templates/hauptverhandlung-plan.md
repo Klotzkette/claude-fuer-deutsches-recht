@@ -2,16 +2,18 @@
 
 Plugin: **Strafbefehl-Verteidiger**
 
-## Zweck
+## 1. Zweck
 
 Diese Vorlage ist ein freistehendes Arbeitsblatt. Sie darf direkt in eine Mandatsakte kopiert, im Chat ausgefüllt oder als Checkliste für eine Besprechung verwendet werden.
 
-## Pflichtfelder
+## 2. Pflichtfelder
+
+Prüfen Sie die folgenden Punkte anhand der Akte und ergänzen Sie jeweils den Beleg.
 
 - Ablauf, Anträge, Einlassung, Zeugen, Plädoyer, letztes Wort, Vergleichsziel.
 - Mandanten-Coaching auf einer Seite.
 
-## Arbeitsblatt
+## 3. Arbeitsblatt
 
 | Feld | Eintrag | Quelle oder Beleg | Status |
 | --- | --- | --- | --- |
@@ -22,10 +24,10 @@ Diese Vorlage ist ein freistehendes Arbeitsblatt. Sie darf direkt in eine Mandat
 | Risiko |  |  | offen |
 | Nächster Schritt |  |  | offen |
 
-## Qualitätstor
+## 4. Qualitätstor
 
-- Frist geprüft: ja/nein
-- Mandantenfreigabe vorhanden: ja/nein
-- Belege vollständig: ja/nein
-- Offene Annahmen benannt: ja/nein
-- Versand- oder Terminrisiko geprüft: ja/nein
+- Ist die Frist geprüft? [Ja/Nein]
+- Liegt die Freigabe der Mandantschaft vor? [Ja/Nein]
+- Sind die Belege vollständig? [Ja/Nein]
+- Sind die offenen Annahmen benannt? [Ja/Nein]
+- Ist das Versand- oder Terminrisiko geprüft? [Ja/Nein]

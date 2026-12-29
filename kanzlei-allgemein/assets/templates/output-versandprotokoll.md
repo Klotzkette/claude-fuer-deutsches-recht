@@ -1,6 +1,6 @@
 # Output- und Versandprotokoll
 
-## Ausgang
+## 1. Ausgang
 
 - Akte:
 - Dokument:
@@ -11,7 +11,7 @@
 - Signatur erforderlich:
 - Fristbezug:
 
-## Sicherheitscheck
+## 2. Sicherheitscheck
 
 - Richtige Akte:
 - Richtiger Empfänger:
@@ -21,7 +21,7 @@
 - Frist und Versandweg geprüft:
 - Berufsträger-Freigabe:
 
-## beA-Sondercheck
+## 3. beA-Sondercheck
 
 - Sicherer Übermittlungsweg erforderlich:
 - Versandberechtigte Person:

@@ -84,7 +84,7 @@ Aktenangabe: Mängelbeseitigung, Mietminderung und Feststellung aus Wohnraummiet
 
 3.12 Von den Rechten aus § 536 BGB kann bei Wohnraummiete nicht zum Nachteil der Mieterseite abgewichen werden (§ 536 Abs. 4 BGB); eine etwa entgegenstehende Klausel des Mietvertrags wäre unwirksam.
 
-3.13 Die Minderung der Bruttomiete erfasst auch die Vorauszahlungen auf Betriebs- und Heizkosten. Über die spätere Abrechnung der Vorauszahlungen wird die Minderungsquote nicht korrigiert, sondern der Abrechnungssaldo aus den geminderten Vorauszahlungen fortgeschrieben; die Berechnung in Anlage K 9 weist beide Ebenen getrennt aus.
+3.13 Die Minderung bemisst sich nach der Bruttowarmmiete einschließlich Betriebskostenpauschalen oder Vorauszahlungen für Betriebs- und Heizkosten (BGH, Urteil vom 20.07.2005 – VIII ZR 347/04). Für die Jahresabrechnung werden die geminderte Gesamtmiete auf Basis der tatsächlichen Kosten und die geleisteten Zahlungen verglichen. Anlage K 9 weist die Rechenschritte ohne Doppelabzug aus.
 
 ### 4. Beweis und Anlagen
 

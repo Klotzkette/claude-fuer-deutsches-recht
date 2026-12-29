@@ -1,96 +1,51 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Verfassungsbeschwerde-Skelett (Paragraf 90 i.V.m. Paragraf 93 III BVerfGG)
+# Verfassungsbeschwerde gegen eine Rechtsnorm
 
-An das Bundesverfassungsgericht
+An das Bundesverfassungsgericht, Karlsruhe
 
-Postfach 1771, 76131 Karlsruhe
+[Name und Anschrift], vertreten durch [Bevollmächtigte und Kanzlei], erhebt Verfassungsbeschwerde gegen [Norm mit genauer Fassung, Fundstelle und Inkrafttreten].
 
-**Verfassungsbeschwerde**
+## 1. Antrag
 
-des/der
+Es wird beantragt festzustellen, dass [konkrete Norm] die beschwerdeführende Person in ihrem Grundrecht aus Art. [Grundrechtsnorm] GG verletzt. Es wird beantragt, die notwendigen Auslagen zu erstatten (§ 34a BVerfGG).
 
-[Beschwerdeführer Name, geboren (Datum), Anschrift]
+## 2. Zulässigkeit
 
-vertreten durch [Anwalt]
+### 2.1. Beschwerdebefugnis
 
-wegen Verletzung der Grundrechte aus Art. [Art.-Nr.] GG ggf. iVm Art. 19 IV GG
+Die Norm betrifft die beschwerdeführende Person selbst, gegenwärtig und unmittelbar. Sie bewirkt ohne weiteren Vollzugsakt [konkrete Rechtsfolge]. Eine Verletzung des genannten Grundrechts erscheint möglich, weil [Begründung].
 
-gegen [letzte Entscheidung — Datum, Az., Gericht — und alle vorhergehenden]
+### 2.2. Rechtsweg und Subsidiarität
 
-## I. Anträge
+Gegen die Norm selbst ist kein Rechtsweg eröffnet. Eine vorherige fachgerichtliche Klärung, etwa durch Feststellungsklage, ist aus [konkrete Gründe] nicht möglich oder unzumutbar. Die folgenden Rechtsschutzmöglichkeiten wurden geprüft oder ausgeschöpft. [Verfahren und Ergebnisse].
 
-1. Das Urteil/den Beschluss [Az.] wird aufgehoben; die Sache wird zur erneuten Entscheidung an das [Gericht] zurückverwiesen.
+### 2.3. Frist und Form
 
-2. Es wird festgestellt, dass [Norm/Akt der öffentlichen Gewalt] den Beschwerdeführer in seinen Grundrechten aus Art. [Nr.] GG verletzt.
+Die angegriffene Regelung trat am [Datum] in Kraft. Die Jahresfrist nach § 93 Abs. 3 BVerfGG endet am [Fristende]. Die vollständige Begründung und die zum Verständnis erforderlichen Unterlagen werden innerhalb der Frist eingereicht.
 
-3. Hilfsanträge ggf.
+## 3. Begründetheit
 
-4. Auslagenerstattung nach Paragraf 34a BVerfGG.
+### 3.1. Schutzbereich und Eingriff
 
-## II. Zulässigkeit
+Art. [Grundrechtsnorm] GG schützt [persönlicher und sachlicher Schutzbereich]. Die Norm greift durch [Wirkung] in diesen Schutzbereich ein.
 
-1. Beschwerdefähigkeit: [Persönliche Grundrechtsträgerschaft, ggf. inländische jur. Person]
+### 3.2. Rechtfertigung
 
-2. Beschwerdegegenstand: [konkreter Akt der öffentl.. Gewalt]
+Der Eingriff lässt sich aus [Gründe] nicht rechtfertigen. Die formellen Anforderungen und die Schranken des betroffenen Grundrechts verlangen [Maßstab]. Der Gesetzgeber verfolgt [Zweck]. Zu Eignung, Erforderlichkeit einschließlich milderer Mittel und Zumutbarkeit im konkreten Fall ergibt sich [Subsumtion].
 
-3. Beschwerdebefugnis: [eigene, gegenwärtige, unmittelbare Betroffenheit; substantiierte Möglichkeit der Grundrechtsverletzung]
+## 4. Anlagen
 
-4. Rechtswegerschöpfung Paragraf 90 II 1 BVerfGG: [Instanzenzug erschöpft] / Subsidiarität
+Beigefügt sind der Normtext mit Verkündungsnachweis, [Nachweise zur eigenen Betroffenheit], [Dokumentation des fachgerichtlichen Rechtsschutzes] und die ausdrücklich auf das Verfahren bezogene Vollmacht.
 
-5. Frist Paragraf 93 I BVerfGG: 1 Monat ab Zustellung der letzten Entscheidung
+[Ort und Datum] – [Name und Signatur]
 
-6. Form Paragraf 23 BVerfGG: Schriftform, Begründung, Unterschrift
+## 5. Verwendungskontrolle
 
-## III. Begründetheit — Aufbau Stufenprüfung
-
-1. **Schutzbereich** des einschlägigen Grundrechts (persönlich + sachlich)
-
-2. **Eingriff** (klassisch + modern)
-
-3. **Rechtfertigung** — Schranke + Schranken-Schranken (Verhältnismäßigkeit):
-
-   a) legitimer Zweck
-
-   b) Geeignetheit
-
-   c) Erforderlichkeit
-
-   d) Angemessenheit (Abwägung mit triadischer Skala nach Alexy — siehe Skill abwaegungsgesetz-und-gewichtsformel-alexy im Verhältnismäßigkeitsprüfer-Plugin)
-
-Verweis auf einschlägige BVerfG-Linien (Apotheken BVerfGE 7, 377 / Volkszählung 65, 1 / Klimaschutz 157, 30 / Bundesnotbremse 159, 223 — live verifizieren).
-
-## IV. Anlagen
-
-VB1: letzte Entscheidung
-
-VB2: vorhergehende Entscheidungen
-
-VB3: Schriftsätze des Beschwerdeführers im Verfahren
-
-VB4: Vollmacht
-
-VB5: einschlägige Norm-Texte
-
-[Ort], [Datum]
-
-_______________________________
-
-[Anwalt]
-
-## Verwendungskontrolle
-
-- Beschwerdegegenstand, Beschwerdeführer, Frist, Rechtswegerschöpfung und Subsidiarität vor jeder Grundrechtsprüfung sichern.
-- Grundrechtsverletzung anhand Schutzbereich, Eingriff und verfassungsrechtlicher Rechtfertigung aufbauen.
-- Annahmevoraussetzungen, besondere Bedeutung und schwerer Nachteil ausdrücklich adressieren.
-- Anlagen nach Entscheidungsinstanzen, Zustellnachweisen und fachgerichtlichem Vortrag ordnen.
+Unterscheiden Sie die unmittelbare Normbeschwerde von der Urteilsverfassungsbeschwerde mit grundsätzlich einmonatiger Frist nach § 93 Abs. 1 BVerfGG. Prüfen Sie §§ 23, 23a bis 23c, 90 und 92 BVerfGG, insbesondere die Pflicht zur elektronischen Einreichung für Rechtsanwälte. Ordnen Sie jeder Grundrechtsrüge den einschlägigen Entscheidungsmaßstab und die konkrete Betroffenheit zu.
 
 ---
 
-## Ausfüllfelder
+## 6. Ausfüllfelder
 
-- `[Beschwerdeführer]`
-- `[einschlägiges Grundrecht Art.]`
-- `[letztinstanzliche Entscheidung]`
-- `[Az.]`
-- `[Rechtsweg]`
+`[Name und Anschrift]` · `[Bevollmächtigte und Kanzlei]` · `[Norm mit genauer Fassung, Fundstelle und Inkrafttreten]` · `[konkrete Norm]` · `[Grundrechtsnorm]` · `[konkrete Rechtsfolge]` · `[Begründung]` · `[konkrete Gründe]` · `[Verfahren und Ergebnisse]` · `[Datum]` · `[Fristende]` · `[persönlicher und sachlicher Schutzbereich]` · `[Wirkung]` · `[Gründe]` · `[Maßstab]` · `[Zweck]` · `[Subsumtion]` · `[Nachweise zur eigenen Betroffenheit]` · `[Dokumentation des fachgerichtlichen Rechtsschutzes]` · `[Ort und Datum]` · `[Name und Signatur]`

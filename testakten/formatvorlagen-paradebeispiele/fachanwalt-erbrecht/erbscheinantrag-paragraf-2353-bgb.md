@@ -1,6 +1,6 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Erbscheinantrag (Paragraf 2353 BGB, Paragrafen 352 ff. FamFG)
+# Erbscheinantrag
 
 An das Amtsgericht [Ort] — Nachlassgericht —
 
@@ -12,7 +12,7 @@ Az. [Nachlassgericht-Az., wenn schon eröffnet]
 
 **Antrag auf Erteilung eines Erbscheins**
 
-Namens und in Vollmacht von [Antragsteller], geboren [Datum], wohnhaft [Anschrift], beantragen wir die Erteilung eines Erbscheins, der den Antragsteller als [Allein-Erben / Mit-Erben zu [Bruchteil]] des am [Sterbedatum] verstorbenen [Erblasser Name] ausweist.
+Namens und in Vollmacht von [Antragsteller], geboren [Datum], wohnhaft [Anschrift], beantragen wir die Erteilung eines Erbscheins, der den Antragsteller als [Alleinerben oder Miterben mit Erbquote] des am [Sterbedatum] verstorbenen [Erblasser Name] ausweist.
 
 ## 1. Erblasser
 
@@ -22,21 +22,21 @@ Geboren: [Datum, Ort]
 
 Gestorben: [Datum, Ort]
 
-Letzter gewöhnlicher Aufenthalt: [Ort]
+Der letzte gewöhnliche Aufenthalt war in [Ort]. Die Staatsangehörigkeit war [Staatsangehörigkeit].
 
 Familienstand bei Tod: [verheiratet/verwitwet/geschieden/ledig]
 
 ## 2. Berufungsgrund
 
-[Option A — Gesetzliche Erbfolge:] Die Berufung des Antragstellers folgt aus gesetzlicher Erbfolge. Verwandtschaftsgrad: [Kind / Ehegatten / sonstige]. Erbquote: [Anteil] (BGB Paragrafen 1924 ff., bei Ehegatten zusätzlich Paragraf 1371 BGB Zugewinngemeinschaft).
+Bei gesetzlicher Erbfolge ergibt sich das Erbrecht aus [Verwandtschaft, Ehe und Güterstand].
 
-[Option B — Testamentarische Erbfolge:] Die Berufung folgt aus dem Testament des Erblassers vom [Datum]; dieses ist als Anlage A1 beigefügt. Das Testament wurde am [Datum] vom Nachlassgericht eröffnet (Paragraf 348 FamFG).
+Bei gewillkürter Erbfolge ergibt sich das Erbrecht aus [Verfügung, Datum, Fundstelle und Eröffnung]. Weitere Verfügungen sind [Angaben].
 
 [Option C — Erbvertrag:] Die Berufung folgt aus dem Erbvertrag vom [Datum] (notariell beurkundet, UR-Nr. [Nr.], Notar [Name]).
 
 ## 3. Andere Erben / Pflichtteilsberechtigte
 
-[Liste aller bekannten weiteren gesetzlichen Erben / Pflichtteilsberechtigten mit Anschriften zur Anhörung nach Paragraf 352a FamFG.]
+Die Erbfolge und das Ausscheiden vorrangig berufener Personen ergeben sich aus [Angaben mit Urkunden]. Der Antragsteller hat die Erbschaft angenommen. Zum Streit über das Erbrecht erkläre ich [Angaben zu anhängigen Verfahren oder Negativerklärung]. Die Beteiligung richtet sich nach § 345 FamFG. Bei einem gemeinschaftlichen Erbschein ist § 352a FamFG zu beachten.
 
 ## 4. Nachlassumfang (vorläufig)
 
@@ -44,13 +44,13 @@ Aktiva (geschätzt): [Betrag] EUR — bestehend aus [Immobilien, Konten, Wertpap
 
 Passiva (geschätzt): [Betrag] EUR
 
-Der Wert ist erforderlich zur Bemessung des Geschäftswerts (Paragraf 40 GNotKG).
+Der Wert ist erforderlich zur Bemessung des Geschäftswerts (§ 40 GNotKG).
 
 ## 5. Eidesstattliche Versicherung
 
-Die Vorlage einer eidesstattlichen Versicherung gemäß Paragraf 352 FamFG wird angekündigt; sie wird im Anhörungstermin abgegeben.
+Die Versicherung an Eides statt nach § 352 Abs. 3 FamFG zu den dort genannten Angaben wird vor dem Nachlassgericht oder einem Notar abgegeben, soweit das Gericht sie nicht erlässt.
 
-## Anlagen
+## 6. Anlagen
 
 - A1: Sterbeurkunde
 
@@ -70,19 +70,12 @@ _______________________________
 
 [Rechtsanwalt/Rechtsanwältin]
 
-## Verwendungskontrolle
+## 7. Verwendungskontrolle
 
-- Erbfolge, Güterstand, Ausschlagungen, Pflichtteilsrechte und lebzeitige Verfügungen sauber voneinander trennen.
-- Personenstandsurkunden, Testamentseröffnung und eidesstattliche Versicherung vor Antragstellung vollständig prüfen.
-- Quoten nicht schätzen: gesetzliche und testamentarische Erbteile rechnerisch ausweisen.
-- Nachlassgericht, örtliche Zuständigkeit und Kostenwert mit Nachlassverzeichnis abgleichen.
+Unterscheiden Sie Erbfolge, Güterstand, Ausschlagungen, Pflichtteilsrechte und lebzeitige Verfügungen. Belegen Sie sämtliche Erbquoten und das Fehlen anderer vorrangiger Verfügungen. Prüfen Sie Personenstandsurkunden, Testamentseröffnung, eidesstattliche Versicherung, Zuständigkeit und Geschäftswert.
 
 ---
 
-## Ausfüllfelder
+## 8. Ausfüllfelder
 
-- `[Erblasser]`
-- `[Sterbedatum + -ort]`
-- `[Antragsteller + Geburtsdatum + Anschrift]`
-- `[Berufungsgrund]`
-- `[Nachlasswert]`
+`[Ort]` · `[Anschrift]` · `[Verstorbener Vorname Nachname]` · `[Sterbedatum]` · `[Sterbeort]` · `[Nachlassgericht-Az., wenn schon eröffnet]` · `[Antragsteller]` · `[Datum]` · `[Alleinerben oder Miterben mit Erbquote]` · `[Erblasser Name]` · `[Erblasser]` · `[Datum, Ort]` · `[Staatsangehörigkeit]` · `[verheiratet/verwitwet/geschieden/ledig]` · `[Verwandtschaft, Ehe und Güterstand]` · `[Verfügung, Datum, Fundstelle und Eröffnung]` · `[Angaben]` · `[Option C — Erbvertrag:]` · `[Nr.]` · `[Name]` · `[Angaben mit Urkunden]` · `[Angaben zu anhängigen Verfahren oder Negativerklärung]` · `[Betrag]` · `[Immobilien, Konten, Wertpapieren etc.]` · `[Rechtsanwalt/Rechtsanwältin]`

@@ -1,6 +1,6 @@
 # UStVA-Vorbereitungsblatt
 
-## Zeitraum
+## 1. Zeitraum
 
 - Monat:
 - Jahr:
@@ -9,7 +9,7 @@
 - Dauerfristverlängerung:
 - Sondervorauszahlung relevant:
 
-## Ausgangsumsätze
+## 2. Ausgangsumsätze
 
 - Steuerpflichtige Umsätze 19 Prozent:
 - Steuerpflichtige Umsätze 7 Prozent:
@@ -17,7 +17,7 @@
 - Reverse-Charge-Ausgang:
 - Korrekturen / Storno:
 
-## Vorsteuer
+## 3. Vorsteuer
 
 - Vorsteuer aus Eingangsrechnungen:
 - Vorsteuer aus innergemeinschaftlichem Erwerb:
@@ -25,7 +25,7 @@
 - Nicht abziehbare Vorsteuer:
 - Unklare Belege:
 
-## Ergebnis
+## 4. Ergebnis
 
 - Umsatzsteuer:
 - Vorsteuer:
@@ -33,7 +33,7 @@
 - Rundung:
 - Abstimmung mit Rechnungsregister:
 
-## Übergabe
+## 5. Übergabe
 
 - ELSTER oder Fachsystem:
 - Steuerberater:

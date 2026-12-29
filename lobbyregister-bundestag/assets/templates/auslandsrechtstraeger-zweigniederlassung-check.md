@@ -1,15 +1,23 @@
-# Auslandsrechtstraeger und unselbststaendige Zweigniederlassung
+# Auslandsrechtsträger und unselbstständige Zweigniederlassung
 
-| Prüfpunkt | Befund | Beleg | Risiko | Naechste Handlung |
+## 1. Vorgang und Nachweise
+
+Erfassen Sie für jeden Vorgang den konkreten Befund und die zugehörige Fundstelle. Kennzeichnen Sie fehlende Angaben als offen.
+
+| Prüfpunkt | Befund | Beleg | Risiko | Nächste Handlung |
 |---|---|---|---|---|
-| Ausländischer Rechtstraeger existiert |  |  |  |  |
-| Deutsche Zweigniederlassung ist unselbststaendig |  |  |  |  |
+| Ausländischer Rechtsträger existiert |  |  |  |  |
+| Deutsche Zweigniederlassung ist unselbstständig |  |  |  |  |
 | Handelsregistereintragung DE |  |  |  |  |
 | Bank-/Aufsichtserlaubnis oder Passporting |  |  |  |  |
-| Wer betreibt Interessenvertretung tatsaechlich |  |  |  |  |
+| Wer betreibt Interessenvertretung tatsächlich |  |  |  |  |
 | Kontaktpersonen in Deutschland |  |  |  |  |
-| Hauptstadtrepraesentanz/Buero |  |  |  |  |
-| Ein Registereintrag des Rechtstraegers deckt die Zweigniederlassung ab |  |  |  |  |
-| Separater Zweigniederlassungs-Eintrag waere irrefuehrend |  |  |  |  |
+| Hauptstadtrepräsentanz/Büro |  |  |  |  |
+| Ein Registereintrag des Rechtsträgers deckt die Zweigniederlassung ab |  |  |  |  |
+| Separater Zweigniederlassungs-Eintrag wäre irreführend |  |  |  |  |
 
-**Arbeitsregel:** Die Zweigniederlassung nicht vorschnell als eigene juristische Person behandeln. Wenn unklar bleibt, ob das Portal eine gesonderte technische Darstellung erwartet, Entwurf einer Anfrage an die registerfuehrende Stelle erstellen.
+**Arbeitsregel:** Die Zweigniederlassung nicht vorschnell als eigene juristische Person behandeln. Wenn unklar bleibt, ob das Portal eine gesonderte technische Darstellung erwartet, Entwurf einer Anfrage an die registerführende Stelle erstellen.
+
+## 2. Entscheidung
+
+Aus [maßgeblicher Befund] folgt [konkrete Maßnahme]. [Name] übernimmt die Bearbeitung bis [Datum]. Die Frist ergibt sich aus [Quelle und Berechnung].

@@ -4,7 +4,7 @@
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 
-## Mahnstrategie
+## 1. Mahnstrategie
 
 - Erinnerung: [ ]
 - Mahnung: [ ]

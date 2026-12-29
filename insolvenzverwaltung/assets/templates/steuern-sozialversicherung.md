@@ -4,7 +4,7 @@
 | --- | --- | ---: | --- | --- | --- |
 | [ ] | [ ] | [ ] | [Insolvenzforderung/Masse] | [ ] | [ ] |
 
-## Haftungs- und Zahlungsprüfung
+## 1. Haftungs- und Zahlungsprüfung
 
 - § 15b InsO betroffen: [ ]
 - § 266a StGB-Schnittstelle: [ ]

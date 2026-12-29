@@ -1,6 +1,6 @@
 # VK-OLG-Streitdashboard Bieter
 
-## Kurz-Cockpit
+## 1. Kurz-Cockpit
 
 | Feld | Inhalt |
 |---|---|
@@ -15,7 +15,7 @@
 | OLG-Reserve | Verfahrensbeginn, § 187 Abs. 2 GWB, anwendbare Fassung der §§ 172 und 173 GWB, VK-Beschluss, Zwei-Wochen-Notfrist, Anlagenpaket, Kostenrisiko |
 | Nächster Schritt | Verantwortlicher, Frist, Entwurfsformat, Anlagen, Freigabe |
 
-## Streitfall-Applets
+## 2. Streitfall-Applets
 
 | Applet | Pflichtfelder | Ergebnis |
 |---|---|---|
@@ -28,13 +28,13 @@
 | Vergleich | Mindestziel, Konzession, neue Frist/Wertung, Kosten, Umsetzung | Vergleichsvorschlag |
 | Kostenrisiko | Streitwert, Vorschuss, Gebührenrisiko, Gegnerkosten, interne Freigabe | Go-/No-Go-Vermerk |
 
-## Beleg- und Anlagenmatrix
+## 3. Beleg- und Anlagenmatrix
 
 | Behauptung | Beleg | Datei/Seite/Position | Gegnerargument | Replik | Anlagenzeichen |
 |---|---|---|---|---|---|
 | [Rügepunkt] | [Belegstelle] | [Datei] | [Einwand] | [Antwort] | [B-Anlage] |
 
-## Abschlussstatus
+## 4. Abschlussstatus
 
 | Prüffrage | Status |
 |---|---|

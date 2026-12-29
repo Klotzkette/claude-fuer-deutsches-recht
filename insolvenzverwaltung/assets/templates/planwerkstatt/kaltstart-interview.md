@@ -1,6 +1,6 @@
 # Kaltstart-Interview
 
-## Basis
+## 1. Basis
 
 - Schuldner:
 - Rechtsform und Register:
@@ -9,7 +9,7 @@
 - Gericht und Aktenzeichen, falls vorhanden:
 - Verfahrensstand:
 
-## Krise
+## 2. Krise
 
 - Wann begann die Krise?
 - Hauptursachen:
@@ -17,14 +17,14 @@
 - Kritische Fristen:
 - Drohende Maßnahmen von Gläubigern:
 
-## Ziel
+## 3. Ziel
 
 - Planziel:
 - Fortführung, Verkauf oder geordnete Abwicklung:
 - Gewünschte Eingriffe:
 - Nicht verhandelbare Punkte:
 
-## Fehlende Unterlagen
+## 4. Fehlende Unterlagen
 
 | Unterlage | Warum wichtig | Status | Verantwortlich |
 | --- | --- | --- | --- |

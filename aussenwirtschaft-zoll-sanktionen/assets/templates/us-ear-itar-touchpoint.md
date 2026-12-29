@@ -1,10 +1,14 @@
 # US EAR/ITAR-Touchpoint-Check
 
-## Zweck
+## 1. Zweck
 
-US-Origin, Reexport, OFAC, De-minimis, FDP-Regel und Counsel-Trigger.
+Der Prüfauftrag umfasst folgende Punkte.
 
-## Eingaben
+- US-Origin, Reexport, OFAC, De-minimis, FDP-Regel und Counsel-Trigger.
+
+## 2. Eingaben
+
+Halten Sie fest, welche der folgenden Angaben belegt sind und welche noch fehlen.
 
 - Mandant, Rolle und Geschäftsmodell
 - Ware, Dienstleistung, Software, Technologie oder Zahlung
@@ -13,7 +17,7 @@ US-Origin, Reexport, OFAC, De-minimis, FDP-Regel und Counsel-Trigger.
 - Frist, Behörde, Bescheid, Prüfung oder Presseanfrage
 - vorhandene Dokumente und offene Nachweise
 
-## Arbeitsblatt
+## 3. Arbeitsblatt
 
 | Feld | Eintrag |
 | --- | --- |
@@ -29,16 +33,18 @@ US-Origin, Reexport, OFAC, De-minimis, FDP-Regel und Counsel-Trigger.
 | Risikoampel | |
 | Nächste Handlung | |
 
-## Prüfschritte
+## 4. Prüfschritte
 
-- Sachverhalt und Transaktionskette normalisieren
-- offizielle Quellen mit Abrufdatum prüfen
-- Verbote, Genehmigungen, Meldungen, Abgaben und Dokumentencodes trennen
-- Zahlen und Schwellenwerte nachrechnen oder als offen markieren
-- Sofortmaßnahmen und Eskalation festlegen
-- behörden-, gericht- oder mandantenfähiges Arbeitsprodukt entwerfen
+- Ordnen Sie die Tatsachen jeder Station der Transaktion zu.
+- Prüfen Sie die amtlichen Quellen und vermerken Sie das Abrufdatum.
+- Trennen Sie Verbote, Genehmigungen, Meldungen, Abgaben und Dokumentencodes.
+- Rechnen Sie Beträge und Schwellenwerte nach oder kennzeichnen Sie sie als offen.
+- Legen Sie Sofortmaßnahmen und die zuständige Ansprechperson fest.
+- Entwerfen Sie das Schreiben an die Behörde, das Gericht oder die Mandantschaft.
 
-## Ergebnis
+## 5. Ergebnis
+
+Legen Sie die folgenden Unterlagen zur Entscheidung vor.
 
 - Ampelmatrix
 - Quellen- und Anlagenliste
@@ -46,7 +52,7 @@ US-Origin, Reexport, OFAC, De-minimis, FDP-Regel und Counsel-Trigger.
 - Entwurf oder Prüfvermerk
 - nächste Schritte mit Verantwortlichen
 
-## Qualitätstor
+## 6. Qualitätstor
 
 - Sind Verbote, Genehmigungspflichten, Meldepflichten, Dokumentencodes und Abgaben sauber getrennt?
 - Sind Sanktionslisten, Embargos, TARIC, CBAM und AWV-Quellen mit Abrufdatum dokumentiert?

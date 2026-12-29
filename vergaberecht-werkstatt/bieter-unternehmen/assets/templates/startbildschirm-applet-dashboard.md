@@ -1,10 +1,10 @@
 # Startbildschirm-Applets Bieter
 
-## Bedienprinzip
+## 1. Bedienprinzip
 
 Der Startbildschirm soll in einer Antwort handlungsfähig machen: Kurzlage, rote Fristen, Dokumentenmatrix, empfohlener Output und nächste konkrete Handlung. Keine reine Beratung ohne Angebotspaket, Matrix, Checkliste, Rüge, Schriftsatzbaustein oder Uploadpaket.
 
-## Intake-Kacheln
+## 2. Intake-Kacheln
 
 | Frage | Antwortfeld | Zweck |
 |---|---|---|
@@ -14,7 +14,7 @@ Der Startbildschirm soll in einer Antwort handlungsfähig machen: Kurzlage, rote
 | Welches Ziel? | Angebot retten, Unterlagen ändern, Ausschluss angreifen, Konkurrent ausschließen, Zuschlag stoppen, Akteneinsicht, Vergleich, Kostenrisiko begrenzen | Output auf Entscheidung ausrichten |
 | Welcher Output? | Schriftsatz, Rüge, Nachprüfungsantrag, Eilantrag, Tabelle, Checkliste, Memo, Angebotspaket, Uploadpaket | Nicht in Beratungstext stecken bleiben |
 
-## Arbeitsstatus
+## 3. Arbeitsstatus
 
 | Friststatus | Unterlagenstand | Freigabestatus | Erstoutput |
 |---|---|---|---|
@@ -22,29 +22,36 @@ Der Startbildschirm soll in einer Antwort handlungsfähig machen: Kurzlage, rote
 
 Unbekannte Werte als `offen` markieren. Fristen, Portalvorgaben und Angebotsinhalte niemals ergänzen, wenn der Beleg fehlt.
 
-## Antwortstandard
+## 4. Antwortstandard
 
 ```markdown
-## Kurzlage
+
+## 1. Kurzlage
+
 [3 Sätze: Verfahren, Stand, Ziel]
 
-## Fallkarte
+## 2. Fallkarte
+
 Ausfüllen nach `assets/templates/fallkarte-output-weiche.md`: Falltyp, Normenanker, Tatbestand, Darlegungslast, Quellenstatus, Rechtsfolge, Outputwunsch.
 
-## Rote Fristen
+## 3. Rote Fristen
+
 | Frist | Startpunkt | Ablauf | Beleg | Sofortmaßnahme |
 |---|---|---|---|---|
 
-## Arbeitsdashboard
+## 4. Arbeitsdashboard
+
 | Applet | Wichtigster Befund | Lücke | Nächster Schritt |
 |---|---|---|---|
 
-## Output-Auswahl
+## 5. Output-Auswahl
+
 Empfohlen: [Schriftsatz/Rüge/Tabelle/Checkliste/Angebotspaket/Uploadpaket]
 Alternativen: [maximal zwei]
+
 ```
 
-## Schnellwahl
+## 5. Schnellwahl
 
 | Lage | Sofort-Applet | Output |
 |---|---|---|
@@ -56,11 +63,11 @@ Alternativen: [maximal zwei]
 | Zuschlag droht | Fristenampel plus VK-/OLG-Streitdashboard | Rüge, Eilantrag, Nachprüfungsantrag |
 | Akteneinsicht nötig | Belegmatrix plus Geheimnisschutzprüfung | Akteneinsichtsantrag |
 
-## Stabiler Großaktenmodus
+## 6. Stabiler Großaktenmodus
 
 Ab 50 Dateien oder 250 MB zuerst nur Metadaten, Bekanntmachung und Fristdokumente erfassen. Danach in Paketen von höchstens 20 Dateien oder 100 MB arbeiten, große PDF- und Office-Dateien einzeln verarbeiten und nach jedem Paket `Datei | Hash | Status | Ergebnis | Fehler | nächster Lauf` fortschreiben. Eine beschädigte Datei wird protokolliert; Angebot und Fristprüfung laufen mit den übrigen Dateien weiter.
 
-## Applet-Suite
+## 7. Applet-Suite
 
 | Applet | Spalten | Sofortaktion |
 |---|---|---|
@@ -74,7 +81,7 @@ Ab 50 Dateien oder 250 MB zuerst nur Metadaten, Bekanntmachung und Fristdokument
 | Legacy-/MCP-Integrationscheck | Quellsystem, Objekt, Schlüssel, Version, Hash, Angebotsmapping, Zielsystem, Freigabe, Rückmeldung | Altsysteme und moderne Schnittstellen kontrolliert anbinden |
 | Upload-/Formatexport-Check | Zielformat, Tool, Dateiname, Hash, Signatur, Portalnachweis, Freigabe | Angebot oder Schriftsatz abgabefähig machen |
 
-## Output-Menü
+## 8. Output-Menü
 
 | Ziel | Erstoutput | Folgeoutput |
 |---|---|---|
@@ -85,7 +92,7 @@ Ab 50 Dateien oder 250 MB zuerst nur Metadaten, Bekanntmachung und Fristdokument
 | Vergleich suchen | Vergleichskorridor mit Mindestziel | Kosten- und Umsetzungsplan |
 | Angebot abgeben | Format- und Uploadpaket | Portalnachweis und Freigabevermerk |
 
-## Nutzungscheck
+## 9. Nutzungscheck
 
 | Frage | Ja/Nein/Lücke |
 |---|---|

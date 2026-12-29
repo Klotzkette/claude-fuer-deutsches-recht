@@ -3,6 +3,6 @@
 | Beteiligter | Gruppe oder Klasse | Einwand | Ohne-Plan-Wert | Planwert | Differenz | Risiko | Reaktion |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
-## Sicherheitsleistung oder Nachbesserung
+## 1. Sicherheitsleistung oder Nachbesserung
 
-## Beschwerderisiko
+## 2. Beschwerderisiko

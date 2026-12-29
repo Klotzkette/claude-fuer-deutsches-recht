@@ -1,6 +1,6 @@
 # Rechtsprechungsrecherche-Suchplan
 
-## Auftrag
+## 1. Auftrag
 
 - Akte:
 - Arbeitsprodukt: Klage / Replik / Antrag / Vertrag / Gutachten / Mandantenbrief / Sonstiges
@@ -10,14 +10,14 @@
 - Bearbeiter:
 - Ablageort:
 
-## Vertraulichkeit
+## 2. Vertraulichkeit
 
 - Mandatsdaten abstrahiert:
 - Personen/Gegner pseudonymisiert:
 - Öffentliche Suchbegriffe freigegeben:
 - Online-Ablage freigegeben:
 
-## Suchmatrix
+## 3. Suchmatrix
 
 | Spur | Norm / Begriff | Synonyme | Gerichtsbarkeit | Zeitraum | Quelle |
 | --- | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@
 | 2 |  |  |  |  |  |
 | 3 |  |  |  |  |  |
 
-## Quellenkaskade
+## 4. Quellenkaskade
 
 - [ ] rechtsprechung-im-internet.de
 - [ ] Justizportal des Bundes und der Länder
@@ -40,7 +40,7 @@
 - [ ] OpenJur
 - [ ] dejure.org
 
-## Gegenrecherche
+## 5. Gegenrecherche
 
 - Abweichende Senate:
 - Spätere Entscheidungen:
@@ -48,7 +48,7 @@
 - Gegenauffassung:
 - Überholungsrisiko:
 
-## Erwartete Ausgabe
+## 6. Erwartete Ausgabe
 
 - Fundstellenregister:
 - Verwertungsnotiz:

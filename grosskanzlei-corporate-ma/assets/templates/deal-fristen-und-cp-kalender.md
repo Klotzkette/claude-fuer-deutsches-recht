@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | open |  |  |
 
-## Fristtypen
+## 1. Fristtypen
 
 - Bid Deadline.
 - Q&A Cut-off.

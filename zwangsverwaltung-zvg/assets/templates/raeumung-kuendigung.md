@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- |
 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 
-## Stopper
+## 1. Stopper
 
 - Schuldnerwohnräume geprüft: [ ]
 - Wohnraummietrecht geprüft: [ ]

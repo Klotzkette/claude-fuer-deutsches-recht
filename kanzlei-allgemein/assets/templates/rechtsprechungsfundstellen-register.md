@@ -4,19 +4,17 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A/B/C/GEGEN/UNSICHER |  |  |  | amtlich/OpenJur/dejure |  |  |  |  |  |
 
-## Auswertung
+## 1. Auswertung
 
-### Zentrale Linie
+### 1.1. Zentrale Linie
 
+### 1.2. Offene Recherchepunkte
 
-### Offene Recherchepunkte
-
-
-### Zitierfähige Bausteine
+### 1.3. Zitierfähige Bausteine
 
 - Fundstelle, tragender Rechtssatz und konkrete Verwendung:
 
-## Aktualitätscheck
+## 2. Aktualitätscheck
 
 - Spätere Entscheidungen geprüft:
 - Parallelentscheidungen geprüft:

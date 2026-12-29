@@ -1,6 +1,6 @@
 # API-Abfrageplan Lobbyregister
 
-## Zweck
+## 1. Zweck
 
 - Mandat oder Monitoring:
 - Eigener Eintrag, Gegenpartei, Auftraggeber, Unterauftragnehmer oder Marktbeobachtung:
@@ -8,13 +8,13 @@
 - Verantwortliche Person:
 - Wiedervorlage:
 
-## Offizielle Quelle
+## 2. Offizielle Quelle
 
 - Open Data/API: https://www.lobbyregister.bundestag.de/informationen-und-hilfe/open-data-1049716
 - API V2 YAML: https://api.lobbyregister.bundestag.de/rest/v2/R2.21-de.yaml
 - Referenz im Plugin: ../../references/open-data-api-v2.md
 
-## Suchprofil
+## 3. Suchprofil
 
 | Suche | Begriff oder Registernummer | Ziel | Erwartetes Ergebnis | Risiko bei Abweichung |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@
 | Version |  | Änderungshistorie prüfen |  |  |
 | Statistik | `statistics/registerentries` | Datenstand der Abfrage dokumentieren |  |  |
 
-## Abfragebefehle
+## 4. Abfragebefehle
 
 ```bash
 test -n "${LOBBYREGISTER_API_KEY:?LOBBYREGISTER_API_KEY fehlt}"
@@ -39,27 +39,27 @@ curl -H "Authorization: ApiKey ${LOBBYREGISTER_API_KEY}" \
   "https://api.lobbyregister.bundestag.de/rest/v2/registerentries/R001234/1?format=json"
 ```
 
-## Cursor-Protokoll
+## 5. Cursor-Protokoll
 
-| Lauf | Suchparameter | Eingesetzter Cursor | Antwort-Cursor | Trefferzahl | Hash der Antwort | Naechste Aktion |
+| Lauf | Suchparameter | Eingesetzter Cursor | Antwort-Cursor | Trefferzahl | Hash der Antwort | Nächste Aktion |
 |---|---|---|---|---|---|---|
 | 1 |  | keiner |  |  |  |  |
 | 2 |  |  |  |  |  |  |
-| Abschluss |  | unveraendert | unveraendert |  |  | Akte schliessen |
+| Abschluss |  | unverändert | unverändert |  |  | Akte schliessen |
 
-## Mindestpruefung
+## 6. Mindestprüfung
 
 - `sourceDate` und Abrufzeitpunkt gesichert
 - `registerNumber` und `version` gesichert
 - `detailsPageUrl` und `pdfUrl` gesichert
-- Status aktiv/inaktiv geprueft
-- letzte Aktualisierung und fehlende Updates geprueft
-- `refusedAnything` und Kodexverstoesse geprueft
-- Name, Rechtsform, Adresse und betraute Personen gegen interne Akte geprueft
-- Regelungsvorhaben, Stellungnahmen und Auftraggeber gegen interne Akte geprueft
-- Finanzaufwendungen, Zuwendungen, Schenkungen, Mitgliedsbeitraege und Berichte gegen Freigabe geprueft
+- Status aktiv/inaktiv geprüft
+- letzte Aktualisierung und fehlende Updates geprüft
+- `refusedAnything` und Kodexverstöße geprüft
+- Name, Rechtsform, Adresse und betraute Personen gegen interne Akte geprüft
+- Regelungsvorhaben, Stellungnahmen und Auftraggeber gegen interne Akte geprüft
+- Finanzaufwendungen, Zuwendungen, Schenkungen, Mitgliedsbeiträge und Berichte gegen Freigabe geprüft
 
-## Ergebnis
+## 7. Ergebnis
 
 - Keine Treffer:
 - Ein Treffer:

@@ -1,57 +1,57 @@
 # Registerexport-Diff
 
-## Abgleich
+## 1. Abgleich
 
 - Interne Akte:
 - Portalaktion:
-- Veroeffentlichter Registereintrag:
+- Veröffentlichter Registereintrag:
 - Registernummer:
 - API-Abruf am:
 - `sourceDate`:
 - Version:
 - Bearbeiterin/Bearbeiter:
 
-## Kurzbefund
+## 2. Kurzbefund
 
 - Status:
 - Rechtliche Relevanz:
 - Technische Relevanz:
 - Portalaktion erforderlich:
 
-## Feldvergleich
+## 3. Feldvergleich
 
 | Bereich | Interne Freigabe | API/API-Export | Bewertung | Aktion |
 |---|---|---|---|---|
-| Rechtstraeger/Name |  |  |  |  |
+| Rechtsträger/Name |  |  |  |  |
 | aktive/inaktive Interessenvertretung |  |  |  |  |
 | Adresse/Niederlassung |  |  |  |  |
 | Vertretungsberechtigte Personen |  |  |  |  |
-| Betraute Personen/VZAE |  |  |  |  |
-| Taetigkeitsbeschreibung |  |  |  |  |
+| Betraute Personen/VZÄ |  |  |  |  |
+| Tätigkeitsbeschreibung |  |  |  |  |
 | Interessenbereiche |  |  |  |  |
 | Regelungsvorhaben |  |  |  |  |
 | Stellungnahmen/Gutachten |  |  |  |  |
 | Auftraggeber/Auftraege |  |  |  |  |
 | Finanzaufwendungen |  |  |  |  |
-| Oeffentliche Zuwendungen |  |  |  |  |
+| Öffentliche Zuwendungen |  |  |  |  |
 | Schenkungen/Sponsoring |  |  |  |  |
-| Mitgliedsbeitraege |  |  |  |  |
+| Mitgliedsbeiträge |  |  |  |  |
 | Jahresabschluss/Bericht |  |  |  |  |
 | Verhaltenskodex |  |  |  |  |
 | verweigerte Angaben |  |  |  |  |
-| Kodexverstoss/verspaetetes Update |  |  |  |  |
+| Kodexverstoss/verspätetes Update |  |  |  |  |
 
-## Dubletten- und Zweigniederlassungscheck
+## 4. Dubletten- und Zweigniederlassungscheck
 
 | Suche | Ergebnis | Risiko | Entscheidung |
 |---|---|---|---|
-| Name Rechtstraeger |  |  |  |
+| Name Rechtsträger |  |  |  |
 | Name Zweigniederlassung |  |  |  |
 | Marken-/Handelsname |  |  |  |
-| fruehere Schreibweise |  |  |  |
+| frühere Schreibweise |  |  |  |
 | Auftraggeber/verbundene Organisationen |  |  |  |
 
-## Abschluss
+## 5. Abschluss
 
 - Keine Abweichung:
 - Formale Abweichung ohne Portalbedarf:

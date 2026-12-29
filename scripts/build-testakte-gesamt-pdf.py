@@ -887,6 +887,14 @@ def extract_readme_summary(readme_path: Path) -> tuple[str | None, str | None]:
 
 def collect_files(testakte_dir: Path) -> dict[str, list[Path]]:
     files_by_type: dict[str, list[Path]] = {t: [] for t in TYPE_ORDER}
+    if testakte_dir.name == "formatvorlagen-paradebeispiele":
+        # Hier ist auch das AGB-Prüfraster ein Arbeitsbeispiel. In Fallakten
+        # bleibt der allgemeine Ausschluss interner Prüfraster unverändert.
+        examples = sorted(path.with_suffix(".odt") for path in testakte_dir.glob("*/*.md"))
+        if len(examples) != 23 or any(not odt.is_file() or odt.is_symlink() for odt in examples):
+            raise ValueError("Für die Formatvorlagen werden genau 23 vollständige MD/ODT-Paare benötigt")
+        files_by_type["odt"] = examples
+        return files_by_type
     for f in testakte_dir.rglob("*"):
         if not include_in_working_dump(f, testakte_dir):
             continue

@@ -1,6 +1,6 @@
 # Mandatsbezogene GwG-Risikobewertung
 
-## Basis
+## 1. Basis
 
 - Akte:
 - Mandat:
@@ -9,7 +9,7 @@
 - Bearbeiter:
 - Freigabe:
 
-## Risikofaktoren
+## 2. Risikofaktoren
 
 | Kategorie | Befund | Risiko | Maßnahme |
 | --- | --- | --- | --- |
@@ -22,7 +22,7 @@
 | wirtschaftlich Berechtigte |  | niedrig / normal / erhöht / hoch / unklar |  |
 | Dokumentenlage |  | niedrig / normal / erhöht / hoch / unklar |  |
 
-## Sorgfaltspflichten
+## 3. Sorgfaltspflichten
 
 - vereinfachte Sorgfalt:
 - allgemeine Sorgfalt:
@@ -31,7 +31,7 @@
 - Mittelherkunft prüfen:
 - laufende Überwachung / Review:
 
-## Ergebnis
+## 4. Ergebnis
 
 - Gesamtrisiko:
 - Annahme möglich:

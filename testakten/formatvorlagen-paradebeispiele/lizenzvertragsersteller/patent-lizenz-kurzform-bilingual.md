@@ -14,35 +14,35 @@ und / and
 
 [Lizenznehmer-Firma] ("Lizenznehmer" / "Licensee"), [Anschrift]
 
-## Paragraf 1 Lizenzgegenstand / Licensed IP
+## 1. Lizenzgegenstand / Licensed IP
 
 (DE) Der Lizenzgeber räumt dem Lizenznehmer eine [einfache / ausschließliche] Lizenz an dem in Anlage A bezeichneten Patent [Reg.-Nr.] ("Lizenzpatent") für das Anwendungsfeld [Feld] im Territorium [Gebiet] ein.
 
 (EN) Licensor hereby grants Licensee a [non-exclusive / exclusive] licence under the patent listed in Annex A (Reg. no. [Reg.-No.]) (the "Licensed Patent") for the field of use of [Field] in the territory of [Territory].
 
-## Paragraf 2 Vergütung / Royalties
+## 2. Vergütung / Royalties
 
 (DE) Der Lizenznehmer zahlt eine Running Royalty in Höhe von [X] % des Nettoumsatzes mit Lizenzprodukten, abzurechnen kalenderquartalsweise.
 
 (EN) Licensee shall pay a running royalty of [X] % of Net Sales of Licensed Products, payable quarterly.
 
-## Paragraf 3 Laufzeit / Term
+## 3. Laufzeit / Term
 
-(DE) Der Vertrag läuft fest bis zum Ablauf des Lizenzpatents; außerordentliche Kündigung aus wichtigem Grund möglich.
+(DE) Der Vertrag läuft bis zum Ablauf des Lizenzpatents. Die Kündigung aus wichtigem Grund bleibt möglich.
 
 (EN) The Agreement runs until the expiration of the Licensed Patent; termination for cause is permitted.
 
-## Paragraf 4 Vertraulichkeit / Confidentiality
+## 4. Vertraulichkeit / Confidentiality
 
 (DE) Die Parteien halten Geschäftsgeheimnisse 5 Jahre über das Vertragsende hinaus vertraulich.
 
 (EN) The Parties shall keep trade secrets confidential for 5 years beyond termination.
 
-## Paragraf 5 Rechtswahl und Gerichtsstand / Governing Law and Jurisdiction
+## 5. Rechtswahl und Gerichtsstand / Governing Law and Jurisdiction
 
-(DE) Dieser Vertrag unterliegt deutschem Recht unter Ausschluss des UN-Kaufrechts. Gerichtsstand ist [Ort].
+(DE) Es gilt deutsches Recht unter Ausschluss des UN-Kaufrechts. Soweit zulässig, sind die Gerichte in [Ort] ausschließlich zuständig.
 
-(EN) This Agreement shall be governed by the laws of the Federal Republic of Germany; the United Nations Convention on Contracts for the International Sale of Goods (CISG) shall not apply. Jurisdiction: [City].
+(EN) German law governs this agreement. The CISG does not apply. To the extent permitted by law, the courts of [City] have exclusive jurisdiction.
 
 (DE) **Bei Divergenzen zwischen der deutschen und der englischen Fassung ist die deutsche Fassung maßgebend.**
 
@@ -54,21 +54,12 @@ _______________________________   _______________________________
 
 Lizenzgeber / Licensor             Lizenznehmer / Licensee
 
-## Verwendungskontrolle
+## 6. Verwendungskontrolle
 
-- Schutzrechte, Inhaberschaft, Registerstand, Territory, Field of Use und Exklusivität vor Unterzeichnung prüfen.
-- Royalty-Mechanik, Audit-Recht, Mindestumsatz, Unterlizenzierung und Steuerabzug rechnerisch klären.
-- Gewährleistung, Freedom-to-Operate, Verletzungsverteidigung und Rechtsbeständigkeit getrennt regeln.
-- Deutsche Maßgeblichkeitsklausel und englische Arbeitsfassung auf Widersprüche prüfen.
+Prüfen Sie Patentbestand, Inhaberschaft, Lizenzgebiet, Anwendungsfeld und Exklusivität. Definieren Sie Nettoumsatz, Prüfrechte, Mindestumsatz, Unterlizenzen und Steuerabzug. Regeln Sie die Verteidigung gegen Verletzungsvorwürfe und die Folgen einer Nichtigerklärung. Gleichen Sie beide Sprachfassungen ab.
 
 ---
 
-## Ausfüllfelder
+## 7. Ausfüllfelder
 
-- `[Lizenzgeber-Firma + Anschrift]`
-- `[Lizenznehmer-Firma + Anschrift]`
-- `[Patent Reg.-Nr.]`
-- `[Anwendungsfeld]`
-- `[Territorium]`
-- `[Royalty %]`
-- `[Gerichtsstand]`
+`[Lizenzgeber-Firma]` · `[Anschrift]` · `[Lizenznehmer-Firma]` · `[einfache / ausschließliche]` · `[Reg.-Nr.]` · `[Feld]` · `[Gebiet]` · `[non-exclusive / exclusive]` · `[Reg.-No.]` · `[Field]` · `[Territory]` · `[X]` · `[Ort]` · `[City]` · `[Ort/Place]` · `[Datum/Date]`

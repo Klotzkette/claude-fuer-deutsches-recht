@@ -1,6 +1,6 @@
 # GoBD-Rechnungsprotokoll
 
-## Vorgang
+## 1. Vorgang
 
 - Akte:
 - Rechnungsnummer:
@@ -10,7 +10,7 @@
 - Freigebende Person:
 - Rechnungsformat:
 
-## Unveränderbarkeit und Nachvollziehbarkeit
+## 2. Unveränderbarkeit und Nachvollziehbarkeit
 
 - Entwurfsfassung getrennt abgelegt:
 - Freigegebene Fassung abgelegt:
@@ -21,7 +21,7 @@
 - Änderungsprotokoll vorhanden:
 - Korrektur nur über Storno / Gutschrift / Korrekturrechnung:
 
-## Aufbewahrung
+## 3. Aufbewahrung
 
 - Ablageort:
 - Dateinamen:
@@ -31,7 +31,7 @@
 - Exportfähigkeit:
 - Verfahrensdokumentation:
 
-## Versand
+## 4. Versand
 
 - Versandweg:
 - Empfänger:
@@ -40,7 +40,7 @@
 - Rückläufer:
 - Erneuter Versand:
 
-## Offene Punkte
+## 5. Offene Punkte
 
 - Fehlende Pflichtangaben:
 - Validierung offen:

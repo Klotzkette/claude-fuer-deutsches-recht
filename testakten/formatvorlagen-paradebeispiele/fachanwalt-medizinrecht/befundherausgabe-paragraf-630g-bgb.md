@@ -1,67 +1,41 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Aufforderung zur Herausgabe der Behandlungsdokumentation (Paragraf 630g BGB)
+# Einsicht in die Behandlungsakte und erste Kopie
 
-An die [Klinik / Praxis] [Name]
+An [Praxis oder Klinik und Anschrift]
 
-[Anschrift]
-
-Patientensache: [Patientenname], geboren [Datum]
-
-Behandlungszeitraum: [von - bis]
-
-Aktenzeichen Klinik: [Pat.-Nr.]
-
-**Antrag auf Einsichtnahme und Kopien der Behandlungsdokumentation**
+Patient [Name und Geburtsdatum], Behandlungszeitraum [von und bis], Aktenzeichen [Nummer]
 
 Sehr geehrte Damen und Herren,
 
-namens und in Vollmacht des oben genannten Patienten (Vollmacht als Anlage V1) bitte ich Sie um Einsichtnahme in die vollständige Patientenakte sowie um Aushändigung von Kopien aller Behandlungsunterlagen gem. Paragraf 630g Abs. 1 und 2 BGB.
+namens und in Vollmacht der oben bezeichneten Person verlange ich unverzüglich Einsicht in die vollständige Behandlungsakte und eine erste elektronische Abschrift gemäß § 630g Abs. 1 BGB. Die Vollmacht liegt bei.
 
-Der Anspruch umfasst:
+## 1. Umfang
 
-- vollständige Behandlungsdokumentation (Paragraf 630f BGB)
+Bitte übermitteln Sie die Behandlungsdokumentation einschließlich Aufklärungsunterlagen, Befunden, Operationsberichten, Pflegekurven, Laborwerten, Bilddaten und zugehöriger Korrespondenz. Ich verlange zugleich Auskunft nach Art. 15 Abs. 1 DSGVO und eine vollständige, verständliche Kopie der personenbezogenen Daten. Soweit dies zum Verständnis erforderlich ist, umfasst die Kopie ganze Dokumente.
 
-- alle bildgebenden Befunde (Röntgen, CT, MRT, Sonographie)
+## 2. Kosten
 
-- Laborbefunde, EKGs, OP-Berichte, Anästhesieprotokolle, Pflegedokumentation
+Die erste Abschrift ist unentgeltlich (§ 630g Abs. 1 Satz 4 BGB). Auch nach Art. 12 Abs. 5 und Art. 15 Abs. 3 DSGVO ist die erste Kopie grundsätzlich kostenlos. Das gilt auch zur Prüfung möglicher Haftungsansprüche (EuGH, Urteil vom 26.10.2023 – C-307/22, FT gegen DW). Weitere kostenpflichtige Abschriften sind nicht bestellt.
 
-- Korrespondenz mit weiteren Behandlern
+## 3. Übermittlung und Frist
 
-- ePA-Daten (sofern angeschlossen)
+Bitte senden Sie Unterlagen als PDF und Bilddaten möglichst im DICOM-Format über [sicherer Übermittlungsweg]. Stimmen Sie andernfalls bis [Datum] einen Einsichtstermin mit uns ab.
 
-## Form und Frist
+Für die datenschutzrechtliche Antwort gilt Art. 12 Abs. 3 DSGVO. Antworten Sie unverzüglich, spätestens binnen eines Monats ab Eingang. Eine zulässige Verlängerung teilen Sie bitte binnen des ersten Monats unter Angabe der Gründe mit.
 
-Wir bitten um Aushändigung in elektronischer Form (PDF, DICOM-Bilder) per beA an die unten genannte Adresse. Hilfsweise per Post.
-
-Frist: 14 Tage ab Zugang dieses Schreibens. Bei Fristablauf werden wir die Herausgabe gerichtlich nach Paragraf 630g BGB durchsetzen und die hierdurch entstehenden Kosten geltend machen.
-
-## Kostentragung
-
-Die durch die Anfertigung von Kopien entstehenden Kosten werden vom Patienten getragen (Paragraf 630g Abs. 2 Satz 2 BGB). Bitte teilen Sie die voraussichtlichen Kosten vorab mit.
-
-## Rechtlicher Hintergrund
-
-Das Einsichtsrecht ist umfassend und kann nur in seltenen Ausnahmefällen (Paragraf 630g Abs. 1 Satz 1 BGB: erhebliche therapeutische Gründe / Rechte Dritter) verweigert werden; Einschränkungen sind zu begründen. Verweigerungsentscheidungen sind anfechtbar.
+Falls erhebliche therapeutische Gründe oder sonstige erhebliche Rechte Dritter entgegenstehen, begründen Sie bitte jede Einschränkung nach § 630g Abs. 2 BGB. Geben Sie die übrigen Teile frei und prüfen Sie erforderlichenfalls eine Schwärzung.
 
 Mit freundlichen Grüßen
 
-_______________________________
+[Name und Unterschrift]
 
-[Rechtsanwalt/Rechtsanwältin]
+## 4. Verwendungskontrolle
 
-## Verwendungskontrolle
-
-- Patientenstellung, Bevollmächtigung, Identität und Umfang der gewünschten Unterlagen vor Versand festlegen.
-- Befunddaten, Bildgebung, OP-Berichte, Pflegekurve, Aufklärung und Abrechnung ausdrücklich einzeln anfordern.
-- Frist, elektronisches Format, Kostenerstattung und Herausgabe an Behandler oder Kanzlei klar formulieren.
-- Bei Ablehnung sofort Datenschutz- und Patientenrechtepfad sowie einstweilige Sicherung prüfen.
+Prüfen Sie Identität, Empfangsvollmacht, vorangegangene Kopien und sichere Zustellung. Trennen Sie das Einsichtsrecht der behandelten Person von Anfragen nach deren Tod (§ 630g Abs. 3 BGB).
 
 ---
 
-## Ausfüllfelder
+## 5. Ausfüllfelder
 
-- `[Klinik/Praxis Name + Anschrift]`
-- `[Patientenname + Geburtsdatum]`
-- `[Behandlungszeitraum]`
-- `[Pat.-Nr.]`
+`[Praxis oder Klinik und Anschrift]` · `[Name und Geburtsdatum]` · `[von und bis]` · `[Nummer]` · `[sicherer Übermittlungsweg]` · `[Datum]` · `[Name und Unterschrift]`

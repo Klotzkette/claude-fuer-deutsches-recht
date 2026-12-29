@@ -14,7 +14,7 @@
 | 09_PMI | Integration, Synergien, Day One | PMI Lead | Normal / Privileged | PMI_Workstream_Datum |
 | 90_Archive | Closing Bible, Audit Trail, Final Versions | Closing Manager | Privileged | Final_Dokument_Datum |
 
-## Regeln
+## 1. Regeln
 
 - Keine Clean-Room-Datei in Normalordner kopieren.
 - Jede finale Datei braucht Quelle, Version, Owner und Freigabe.

@@ -1,5 +1,9 @@
 # Checkliste Eilrechtsschutz Versammlungsrecht
 
+## 1. Prüfung und Nachweise
+
+Halten Sie die folgenden Angaben mit Datum und Beleg fest.
+
 - Bescheid oder schriftliche Auflage vorhanden?
 - Sofortvollzug angeordnet oder gesetzlich vorgesehen?
 - Termin der Versammlung und verbleibende Zeit?

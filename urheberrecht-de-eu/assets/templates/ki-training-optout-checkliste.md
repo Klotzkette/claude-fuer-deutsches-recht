@@ -1,5 +1,9 @@
 # KI-Training und TDM Opt-out Checkliste
 
+## 1. Prüfung und Nachweise
+
+Halten Sie die folgenden Angaben mit Datum und Beleg fest.
+
 - Rechtmäßig zugängliches Material identifizieren
 - Rechteinhaber und Lizenzkette erfassen
 - Bestehende Lizenzbedingungen prüfen

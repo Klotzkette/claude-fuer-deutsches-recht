@@ -1,6 +1,6 @@
 # Zahlungseingang-Matching
 
-## Zahlung
+## 1. Zahlung
 
 - Datum:
 - Betrag:
@@ -9,13 +9,13 @@
 - Konto:
 - Quelle:
 
-## Match-Vorschläge
+## 2. Match-Vorschläge
 
 | Rang | Rechnung | Akte | Schuldner | Offener Betrag | Match-Grund | Risiko |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 |  |  |  |  | Rechnungsnummer / Betrag / Name | niedrig |
 
-## Entscheidung
+## 3. Entscheidung
 
 - Match angenommen:
 - Teilzahlung:

@@ -1,14 +1,14 @@
 # Cowork-Designsystem
 
-## Titel
+## 1. Titel
 
 Kanzlei-Allgemein-Plugin
 
-## Wirkung
+## 2. Wirkung
 
 Ruhig, präzise, hochwertig, schnell. Die Oberfläche soll wie ein Kanzlei-Cockpit wirken: zuerst Status, dann Entscheidung, dann Arbeit.
 
-## Farbwelt
+## 3. Farbwelt
 
 | Rolle | Name | Verwendung |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Ruhig, präzise, hochwertig, schnell. Die Oberfläche soll wie ein Kanzlei-Cockp
 | Stop | Rot | nicht versenden, nicht annehmen, nicht buchen, nicht melden |
 | Go | Grün | arbeitsfähig, freigegeben, erledigt |
 
-## Markdown-Regeln
+## 4. Markdown-Regeln
 
 - Erste Bildschirmhöhe: Akte, Ampel, Frist, nächste Aktion.
 - Danach drei Schritte, nicht mehr.
@@ -26,7 +26,7 @@ Ruhig, präzise, hochwertig, schnell. Die Oberfläche soll wie ein Kanzlei-Cockp
 - Jede lange Checkliste braucht eine Kurzfassung.
 - Jede Freigabe braucht ein klares `Darf jetzt` und `Darf noch nicht`.
 
-## Textton
+## 5. Textton
 
 - Kurz.
 - Souverän.

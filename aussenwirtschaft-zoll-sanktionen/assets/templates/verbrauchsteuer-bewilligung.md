@@ -1,10 +1,14 @@
 # Verbrauchsteuer-Bewilligungs- und Entlastungscheck
 
-## Zweck
+## 1. Zweck
 
-Energie, Strom, Alkohol, Tabak, Kaffee, Steuerlager, EMCS, Befreiung und Entlastung.
+Der Prüfauftrag umfasst folgende Punkte.
 
-## Eingaben
+- Energie, Strom, Alkohol, Tabak, Kaffee, Steuerlager, EMCS, Befreiung und Entlastung.
+
+## 2. Eingaben
+
+Halten Sie fest, welche der folgenden Angaben belegt sind und welche noch fehlen.
 
 - Mandant, Rolle und Geschäftsmodell
 - Ware, Dienstleistung, Software, Technologie oder Zahlung
@@ -13,7 +17,7 @@ Energie, Strom, Alkohol, Tabak, Kaffee, Steuerlager, EMCS, Befreiung und Entlast
 - Frist, Behörde, Bescheid, Prüfung oder Presseanfrage
 - vorhandene Dokumente und offene Nachweise
 
-## Arbeitsblatt
+## 3. Arbeitsblatt
 
 | Feld | Eintrag |
 | --- | --- |
@@ -29,16 +33,18 @@ Energie, Strom, Alkohol, Tabak, Kaffee, Steuerlager, EMCS, Befreiung und Entlast
 | Risikoampel | |
 | Nächste Handlung | |
 
-## Prüfschritte
+## 4. Prüfschritte
 
-- Sachverhalt und Transaktionskette normalisieren
-- offizielle Quellen mit Abrufdatum prüfen
-- Verbote, Genehmigungen, Meldungen, Abgaben und Dokumentencodes trennen
-- Zahlen und Schwellenwerte nachrechnen oder als offen markieren
-- Sofortmaßnahmen und Eskalation festlegen
-- behörden-, gericht- oder mandantenfähiges Arbeitsprodukt entwerfen
+- Ordnen Sie die Tatsachen jeder Station der Transaktion zu.
+- Prüfen Sie die amtlichen Quellen und vermerken Sie das Abrufdatum.
+- Trennen Sie Verbote, Genehmigungen, Meldungen, Abgaben und Dokumentencodes.
+- Rechnen Sie Beträge und Schwellenwerte nach oder kennzeichnen Sie sie als offen.
+- Legen Sie Sofortmaßnahmen und die zuständige Ansprechperson fest.
+- Entwerfen Sie das Schreiben an die Behörde, das Gericht oder die Mandantschaft.
 
-## Ergebnis
+## 5. Ergebnis
+
+Legen Sie die folgenden Unterlagen zur Entscheidung vor.
 
 - Ampelmatrix
 - Quellen- und Anlagenliste
@@ -46,7 +52,7 @@ Energie, Strom, Alkohol, Tabak, Kaffee, Steuerlager, EMCS, Befreiung und Entlast
 - Entwurf oder Prüfvermerk
 - nächste Schritte mit Verantwortlichen
 
-## Qualitätstor
+## 6. Qualitätstor
 
 - Sind Verbote, Genehmigungspflichten, Meldepflichten, Dokumentencodes und Abgaben sauber getrennt?
 - Sind Sanktionslisten, Embargos, TARIC, CBAM und AWV-Quellen mit Abrufdatum dokumentiert?

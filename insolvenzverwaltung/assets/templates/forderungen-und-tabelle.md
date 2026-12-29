@@ -4,7 +4,7 @@
 | --- | --- | ---: | --- | --- | --- | --- |
 | [ ] | [ ] | [ ] | [ ] | [ ] | [feststellen/bestreiten] | [ ] |
 
-## Rückfrage
+## 1. Rückfrage
 
 Sehr geehrte Damen und Herren,
 

@@ -102,7 +102,7 @@ Die Kündigung wird zum **[Enddatum]** ausgesprochen, **hilfsweise zum nächstzu
 
 Gemäß § 574 BGB können Sie der Kündigung widersprechen und die Fortsetzung des Mietverhältnisses verlangen, wenn die Beendigung für Sie, Ihre Familie oder sonstige Angehörige Ihres Haushalts eine **nicht zu rechtfertigende Härte** bedeuten würde, die auch unter Würdigung meiner berechtigten Interessen nicht hinnehmbar ist. Als Härtegründe kommen insbesondere in Betracht: hohes Lebensalter in Verbindung mit Verwurzelung, schwere Krankheit, Behinderung, Schwangerschaft, lange Mietdauer, fehlender zumutbarer Ersatzwohnraum.
 
-Der Widerspruch ist **schriftlich** zu erklären (§ 574b Abs. 1 BGB) und muss **spätestens 2 Monate vor Beendigung des Mietverhältnisses**, also spätestens bis zum **[Datum = 2 Monate vor Enddatum]**, bei mir eingehen (§ 574b Abs. 2 BGB).
+Der Widerspruch ist in **Textform** zu erklären, etwa per E-Mail oder Brief. Er soll mir spätestens zwei Monate vor Beendigung des Mietverhältnisses, hier bis zum [Datum], zugehen (§ 574b Abs. 1 und 2 BGB). Bei Verspätung kann ich die Fortsetzung ablehnen. Fehlt ein rechtzeitiger Hinweis auf Möglichkeit, Form und Frist des Widerspruchs, können Sie noch im ersten Termin des Räumungsrechtsstreits widersprechen.
 
 ---
 

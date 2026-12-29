@@ -1,8 +1,8 @@
-# 1. Vollzugs- und Fristenvermerk
+# Vollzugs- und Fristenvermerk
 
 Vorgang: [Geschäft]. Zu prüfende Handlung: [Zahlung oder Einreichung]. Geplanter Zeitpunkt: [Datum und Uhrzeit]. Verantwortlicher: [Name].
 
-## 1.1. Rechtsgrund getrennt prüfen
+## 1. Rechtsgrund getrennt prüfen
 
 | Hindernis | Auslöser und Beleg | Wegfallbedingung |
 | --- | --- | --- |
@@ -11,7 +11,7 @@ Vorgang: [Geschäft]. Zu prüfende Handlung: [Zahlung oder Einreichung]. Geplant
 | Kundenprüfung | [Unerfüllte Pflicht nach Paragraf 10 Absatz 9] | [Nachweis und gesetzliche Ausnahme prüfen] |
 | Sanktion | [Konkreter Rechtsakt und Treffer] | [Keine automatische Erledigung durch GwG-Fristablauf] |
 
-## 1.2. Tageszählung
+## 2. Tageszählung
 
 Abgangstag: [Datum und Nachweis]. Dieser Tag zählt nicht mit. Samstag zählt nicht als Werktag. Feiertage und deren maßgeblichen Bezug feststellen.
 
@@ -21,7 +21,7 @@ Abgangstag: [Datum und Nachweis]. Dieser Tag zählt nicht mit. Samstag zählt ni
 
 Jeden Tag bis zum Ende der drei beziehungsweise fünf Wartewerktage einzeln eintragen. Ohne frühere Zustimmung nicht schon zu Beginn des letzten Wartewerktags ausführen.
 
-## 1.3. Entscheidung und Kommunikation
+## 3. Entscheidung und Kommunikation
 
 Die Handlung ist derzeit [nicht ausführbar oder nach belegter Prüfung ausführbar], weil [konkrete Grundlage]. Andere Hindernisse wurden gesondert geprüft: [Ergebnis]. Eine Ausnahme nach Paragraf 46 Absatz 2 wird nur mit dokumentierten Tatsachen und unverzüglicher Nachmeldung genutzt. Gewöhnlicher Termindruck genügt nicht.
 

@@ -1,6 +1,6 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Widerspruch gegen Sozialleistungsbescheid (Paragraf 84 SGG / Paragraf 36 VwVfG)
+# Widerspruch gegen Sozialleistungsbescheid
 
 An [Sozialleistungsträger]
 
@@ -12,19 +12,17 @@ Bescheid vom [Datum], zugegangen am [Zugangsdatum]
 
 **Widerspruch**
 
-Namens und in Vollmacht von [Mandant Name, geb. (Datum), Adresse] (Anlage V1) lege ich gegen den oben genannten Bescheid hiermit
+Namens und in Vollmacht von [Name und Anschrift] (Anlage W2) lege ich gegen den bezeichneten Bescheid Widerspruch ein.
 
-**WIDERSPRUCH**
-
-ein (Paragraf 84 SGG, einmonatige Widerspruchsfrist ab Zugang).
+Die Frist nach § 84 SGG beträgt grundsätzlich einen Monat nach Bekanntgabe, bei Bekanntgabe im Ausland drei Monate. Die Belehrung und den Fristbeginn habe ich anhand von [Beleg] geprüft.
 
 ## 1. Anträge
 
-1. Den angefochtenen Bescheid aufzuheben.
+1. Ich beantrage die Aufhebung des Bescheids.
 
-2. Hilfsweise: Den Bescheid zugunsten der Mandantschaft so abzuändern, dass [Konkrete Änderung; z. B. Leistung in Höhe von (Betrag) gewährt wird].
+2. Hilfsweise beantrage ich die Änderung des Bescheids und die Gewährung von [Leistung und Zeitraum].
 
-3. Hinsichtlich der Aussetzung der Vollziehung von Nachforderungen wird ggf. parallel beantragt; [siehe Eilantrag Paragraf 86b SGG].
+Ein gesonderter Antrag auf Aussetzung der Vollziehung oder gerichtlichen Eilrechtsschutz bleibt nach Prüfung der aufschiebenden Wirkung vorbehalten (§§ 86a, 86b SGG).
 
 ## 2. Sachverhalt
 
@@ -32,11 +30,11 @@ ein (Paragraf 84 SGG, einmonatige Widerspruchsfrist ab Zugang).
 
 ## 3. Rechtliche Begründung
 
-Der Bescheid ist rechtswidrig, weil [konkrete Begründung]:
+Der Bescheid ist aus [konkrete Begründung] rechtswidrig. Hierzu sind folgende Punkte erheblich.
 
 - [SGB II / SGB III / SGB V / SGB VI / SGB XII Normverstoß]
 
-- [Verfahrensfehler Paragrafen 24, 33 SGB X (Anhörung, Sachverhaltsaufklärung)]
+- [Fehler bei der Amtsermittlung, Anhörung oder Bestimmtheit nach §§ 20, 24, 33 SGB X]
 
 - [Beweismäßige Fehler — Überforderung der Mandantschaft, fehlende Antragsprüfung]
 
@@ -54,19 +52,12 @@ _______________________________
 
 [Rechtsanwalt / Sozialberatungsstelle]
 
-## Verwendungskontrolle
+## 5. Verwendungskontrolle
 
-- Zugang, Monatsfrist, Rechtsbehelfsbelehrung und zuständige Widerspruchsstelle zuerst absichern.
-- Leistungsart, Bedarf, Versicherungsstatus, medizinische Tatsachen und Mitwirkungslage getrennt darstellen.
-- Akteneinsicht, Befundberichte und Amtsermittlung nach SGB X ausdrücklich anfordern.
-- Eilverfahren nach Paragraf 86b SGG markieren, wenn Existenzsicherung, Gesundheit oder Pflege betroffen ist.
+Sichern Sie den Nachweis der Bekanntgabe. Prüfen Sie Belehrung, zuständige Stelle und Frist. Stellen Sie Leistungsart, Bedarf, Versicherungsstatus, medizinische Befunde und Mitwirkung getrennt dar. Fordern Sie Akteneinsicht und notwendige Ermittlungen an. Bei existenziellen Nachteilen prüfen Sie sofort § 86b SGG.
 
 ---
 
-## Ausfüllfelder
+## 6. Ausfüllfelder
 
-- `[Sozialleistungsträger]`
-- `[Mandant Daten]`
-- `[Az.]`
-- `[Bescheid-Datum + Zugang]`
-- `[Konkrete Streitpunkte]`
+`[Sozialleistungsträger]` · `[Anschrift]` · `[Az.]` · `[Datum]` · `[Zugangsdatum]` · `[Name und Anschrift]` · `[Beleg]` · `[Leistung und Zeitraum]` · `[konkrete Begründung]` · `[SGB II / SGB III / SGB V / SGB VI / SGB XII Normverstoß]` · `[Ort]` · `[Rechtsanwalt / Sozialberatungsstelle]`

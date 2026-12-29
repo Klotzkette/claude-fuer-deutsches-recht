@@ -4,7 +4,7 @@
 | --- | --- | ---: | --- | --- | --- | --- |
 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 
-## Liquidität
+## 1. Liquidität
 
 - erwartete Mieten: [ ]
 - notwendige Ausgaben: [ ]

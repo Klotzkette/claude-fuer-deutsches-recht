@@ -1,6 +1,6 @@
 # E-Rechnung, GoBD und Billing
 
-## Rechnungsstamm
+## 1. Rechnungsstamm
 
 | Feld | Inhalt | Status |
 | --- | --- | --- |
@@ -12,13 +12,13 @@
 | Format | PDF / XRechnung / ZUGFeRD | offen |
 | Export | DATEV / CSV / manuell | offen |
 
-## Leistungspositionen
+## 2. Leistungspositionen
 
 | Datum | Fee Earner | Workstream | Tätigkeit | Dauer | Satz | Betrag | Narrative | Beleg |
 | --- | --- | --- | --- | ---: | ---: | ---: | --- | --- |
 |  |  |  |  |  |  |  |  |  |
 
-## XRechnung-Datenblock
+## 3. XRechnung-Datenblock
 
 | Pflichtfeld | Wert | Quelle |
 | --- | --- | --- |
@@ -30,7 +30,7 @@
 | Line item net amount |  |  |
 | VAT category |  |  |
 
-## GoBD-Protokoll
+## 4. GoBD-Protokoll
 
 - Rechnungsnummer fortlaufend und nicht doppelt vergeben.
 - Jede Änderung protokolliert.

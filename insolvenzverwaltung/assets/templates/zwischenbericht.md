@@ -1,10 +1,10 @@
 # Zwischenbericht
 
-## Berichtszeitraum
+## 1. Berichtszeitraum
 
 [Datum bis Datum]
 
-## Stand
+## 2. Stand
 
 - Masse: [ ]
 - Tabelle: [ ]
@@ -14,7 +14,7 @@
 - Steuern/SV: [ ]
 - Risiken: [ ]
 
-## Nächste Schritte
+## 3. Nächste Schritte
 
 | Aufgabe | Verantwortlich | Frist |
 | --- | --- | --- |

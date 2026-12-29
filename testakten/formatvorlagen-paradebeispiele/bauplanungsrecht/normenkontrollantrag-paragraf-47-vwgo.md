@@ -1,110 +1,51 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Normenkontrollantrag gegen Bebauungsplan (Paragraf 47 VwGO)
+# Normenkontrollantrag gegen einen Bebauungsplan
 
-An das Oberverwaltungsgericht [Land]
+An [zuständiges Oberverwaltungsgericht oder Verwaltungsgerichtshof]
 
-**Normenkontrollantrag**
+[Antragsteller und Anschrift], vertreten durch [Prozessbevollmächtigte], beantragt gegen die Gemeinde [Ort], vertreten durch [Vertretungsorgan], die gerichtliche Kontrolle des Bebauungsplans [Nummer und Bezeichnung].
 
-der/des
+## 1. Anträge
 
-[Antragsteller Name + Anschrift]
+1. Der am [Beschlusstag] beschlossene und am [Bekanntmachungstag] bekannt gemachte Bebauungsplan wird für unwirksam erklärt.
 
-vertreten durch [Anwalt]
+2. Die Antragsgegnerin trägt die Kosten des Verfahrens.
 
-gegen die Stadt/Gemeinde [Ort], vertreten durch [Oberbürgermeister/Bürgermeister]
+## 2. Zulässigkeit
 
-wegen Bebauungsplan Nr. [Nr.] "[Bezeichnung]" der Stadt [Ort]
+Die Satzung unterliegt § 47 Abs. 1 Nr. 1 VwGO. Der Antragsteller ist [Rechtsstellung und Grundstück]. Er kann durch [Festsetzung und konkrete Auswirkungen] in [eigenes Recht oder abwägungserheblicher Belang] verletzt sein. Die Jahresfrist nach § 47 Abs. 2 Satz 1 VwGO endet am [Fristende]. Ein Vorverfahren ist nicht erforderlich.
 
-## Anträge
+## 3. Begründetheit
 
-1. Der Bebauungsplan Nr. [Nr.] "[Bezeichnung]" der Stadt [Ort], beschlossen am [Datum] / bekannt gemacht am [Datum], wird für unwirksam erklärt.
+### 3.1. Verfahren und Umweltprüfung
 
-2. Hilfsweise: Es wird festgestellt, dass der Bebauungsplan unwirksam ist.
+Die Gemeinde hat [konkreter Vorgang] am [Datum] veranlasst. Gemessen an der einschlägigen Fassung der §§ 3, 4 und 4a BauGB liegt darin [Fehler]. Belegt wird dies durch [Bekanntmachung, Internetveröffentlichung, weiterer Zugang oder Beteiligungsakte]. Zu den Änderungen nach der Beteiligung und der erneuten Veröffentlichung ergibt sich [Befund]. Die Umweltprüfung und der Umweltbericht weisen [konkreter Mangel] auf.
 
-3. Die Antragsgegnerin trägt die Kosten des Verfahrens.
+### 3.2. Abwägung
 
-## 1. Zulässigkeit
+Die Ermittlung und Bewertung der Belange nach § 2 Abs. 3 BauGB war in [Punkt] fehlerhaft. Die Abwägung nach § 1 Abs. 7 BauGB verkennt [Belang und Gewicht]. Das ergibt sich aus [Abwägungstabelle und Sitzungsunterlagen].
 
-a) Statthaftigkeit Paragraf 47 I Nr. 1 VwGO: Der Bebauungsplan ist eine Satzung, die nach Paragraf 47 VwGO der Normenkontrolle unterliegt.
+### 3.3. Materielle Festsetzungen
 
-b) Antragsbefugnis Paragraf 47 II 1 VwGO: Der Antragsteller ist [Eigentümer des Grundstücks Flur (Nr.), Flurstück (Nr.) im Plangebiet / Nachbar mit drohender Beeinträchtigung].
+Die Festsetzung [Wortlaut] überschreitet [Ermächtigung] aus [Grund]. Planungserfordernis, Ziele der Raumordnung, Entwicklung aus dem Flächennutzungsplan, Bestimmtheit und Artenschutz sind wie folgt betroffen. [Konkrete Subsumtion].
 
-c) Frist Paragraf 47 II 1 VwGO: 1 Jahr ab Bekanntmachung; eingehalten ([Datum Bekanntmachung] bis [Datum Klageeinreichung]).
+### 3.4. Beachtlichkeit
 
-d) Vorverfahren: nicht erforderlich.
+Für jeden geltend gemachten Fehler ergibt sich aus § 214 BauGB [Beachtlichkeit und gegebenenfalls Einfluss auf das Ergebnis]. Soweit § 215 BauGB einschlägig ist, wurde der Sachverhalt gegenüber der Gemeinde am [Rügetag] schriftlich dargelegt. Den Zugang belegt [Beleg].
 
-## 2. Begründetheit — Verstöße
+## 4. Anlagen
 
-### a) Verfahrensfehler
+Beigefügt sind Satzung, Bekanntmachung, Lageplan, Beteiligungsunterlagen, Rügeschreiben und Zugangsnachweis.
 
-- Versäumte Bürgerbeteiligung Paragraf 3 BauGB
+[Ort und Datum] – [Name und Signatur]
 
-- Verfahrensmängel bei Auslegung Paragraf 3 II BauGB (Fristen, Bekanntmachung, Auslegungsmodalitäten)
+## 5. Verwendungskontrolle
 
-- Fehlende erneute Auslegung nach Änderung im Verfahren Paragraf 4a III 1 BauGB
-
-- Behördenbeteiligung Paragraf 4 BauGB unzureichend
-
-### b) Abwägungsfehler (Paragraf 1 VII BauGB)
-
-- Ermittlungsdefizit: relevante Belange nicht ermittelt
-
-- Bewertungsdefizit: ermittelte Belange falsch bewertet
-
-- Abwägungsdisproportionalität: Gewichte verkannt
-
-- Abwägungsausfall: einzelne Belange übersehen
-
-### c) Materielle Festsetzungsfehler
-
-- Festsetzungen über den Paragraf-9-Katalog hinaus / unzureichend bestimmt
-
-- Verstoß gegen Anpassungspflicht Paragraf 1 IV BauGB (Ziele der Raumordnung)
-
-- Erforderlichkeit Paragraf 1 III BauGB nicht gegeben
-
-### d) Sonstige Verstöße
-
-- Naturschutzfachliche Prüfung Paragraf 1a III BauGB / saP fehlerhaft
-
-- Schallschutzgutachten unvollständig
-
-- Bodenschutz-/Altlasten-Aspekte nicht ermittelt
-
-## 3. Anlagen
-
-Anlage K1: Bebauungsplan + Begründung
-
-Anlage K2: Auslegungsbekanntmachungen + Sitzungsprotokolle
-
-Anlage K3: Einwendungen Antragsteller im Aufstellungsverfahren
-
-Anlage K4: Eigentumsnachweis Antragsteller
-
-Anlage K5: Schallschutzgutachten / saP
-
-Anlage K6: Stellungnahmen Träger öffentlicher Belange
-
-[Ort], [Datum]
-
-_______________________________
-
-[Anwalt]
-
-## Verwendungskontrolle
-
-- Antragsbefugnis, Jahresfrist, Bekanntmachung und Satzungsfassung mit Amtsblatt, Planzeichnung und Begründung abgleichen.
-- Abwägungsmaterial, Umweltprüfung, Beteiligungsfehler und Heilung nach BauGB getrennt darstellen.
-- Eilrechtsschutz, Bauvollzug und drohende irreversible Nachteile ausdrücklich prüfen.
-- Anlagen nach Planurkunde, Bekanntmachung, Einwendungen, Ratsvorlage und Betroffenheitsbelegen ordnen.
+Prüfen Sie Vertretungszwang, elektronischen Zugang, Überleitungsvorschriften sowie die beiden Jahresfristen unabhängig voneinander. Erwägen Sie bei Dringlichkeit einen eigenen Antrag nach § 47 Abs. 6 VwGO.
 
 ---
 
-## Ausfüllfelder
+## 6. Ausfüllfelder
 
-- `[Antragsteller + Anschrift]`
-- `[Stadt/Gemeinde]`
-- `[B-Plan-Nr. + Bezeichnung]`
-- `[Beschluss- + Bekanntmachungsdatum]`
-- `[Konkrete Mängel]`
+`[zuständiges Oberverwaltungsgericht oder Verwaltungsgerichtshof]` · `[Antragsteller und Anschrift]` · `[Prozessbevollmächtigte]` · `[Ort]` · `[Vertretungsorgan]` · `[Nummer und Bezeichnung]` · `[Beschlusstag]` · `[Bekanntmachungstag]` · `[Rechtsstellung und Grundstück]` · `[Festsetzung und konkrete Auswirkungen]` · `[eigenes Recht oder abwägungserheblicher Belang]` · `[Fristende]` · `[konkreter Vorgang]` · `[Datum]` · `[Fehler]` · `[Befund]` · `[konkreter Mangel]` · `[Punkt]` · `[Belang und Gewicht]` · `[Abwägungstabelle und Sitzungsunterlagen]` · `[Wortlaut]` · `[Ermächtigung]` · `[Grund]` · `[Konkrete Subsumtion]` · `[Beachtlichkeit und gegebenenfalls Einfluss auf das Ergebnis]` · `[Rügetag]` · `[Beleg]` · `[Ort und Datum]` · `[Name und Signatur]`

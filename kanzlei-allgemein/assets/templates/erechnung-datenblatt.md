@@ -1,6 +1,6 @@
 # E-Rechnungsdatenblatt
 
-## Formatentscheidung
+## 1. Formatentscheidung
 
 - Format: XRechnung / ZUGFeRD / sonstiges
 - Profil:
@@ -11,7 +11,7 @@
 - Buyer Reference:
 - Versandweg:
 
-## Aktualitätscheck
+## 2. Aktualitätscheck
 
 - KoSIT-/XRechnung-Version geprüft:
 - Validator-Konfiguration:
@@ -19,7 +19,7 @@
 - BMF-/USt-Hinweise geprüft:
 - Ergebnis: gültig / Validierung offen / nicht verwendbar
 
-## EN-16931-Pflichtdaten
+## 3. EN-16931-Pflichtdaten
 
 - Rechnungsnummer:
 - Rechnungsdatum:
@@ -36,7 +36,7 @@
 - Gesamtbrutto:
 - Rundungsdifferenz:
 
-## Kanzlei-Sonderdaten
+## 4. Kanzlei-Sonderdaten
 
 - Akte:
 - Mandant:
@@ -49,7 +49,7 @@
 - Leistungsbeschreibung im strukturierten Teil ausreichend:
 - Anlagen nur ergänzend, nicht als Ersatz für Pflichtdaten:
 
-## XRechnung
+## 5. XRechnung
 
 - XML-Datei erstellt:
 - XRechnung-Version:
@@ -58,7 +58,7 @@
 - Fehler:
 - Warnungen:
 
-## ZUGFeRD
+## 6. ZUGFeRD
 
 - PDF/A-3 erstellt:
 - XML eingebettet:
@@ -68,7 +68,7 @@
 - XML-Validierung:
 - ZUGFeRD-Dateiname:
 
-## Freigabe
+## 7. Freigabe
 
 - Fachliche Prüfung:
 - Steuerliche Prüfung:

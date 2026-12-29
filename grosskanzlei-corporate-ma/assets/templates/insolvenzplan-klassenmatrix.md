@@ -6,7 +6,7 @@
 | 2 |  |  |  |  |  |  |  |
 | 3 |  |  |  |  |  |  |  |
 
-## Prüffragen
+## 1. Prüffragen
 
 - Ist die Klasse sachgerecht gebildet?
 - Wird ein Gläubiger schlechter gestellt?

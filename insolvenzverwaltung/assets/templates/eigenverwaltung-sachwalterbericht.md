@@ -8,7 +8,7 @@
 | Gläubigerinteressen | [ ] | [ ] | [ ] |
 | Haftung/Anfechtung | [ ] | [ ] | [ ] |
 
-## Empfehlung
+## 1. Empfehlung
 
 - Fortführung Eigenverwaltung: [ ]
 - Auflagen/Nachbesserung: [ ]

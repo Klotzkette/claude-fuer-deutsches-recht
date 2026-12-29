@@ -1,6 +1,6 @@
 # VK-OLG-Streitdashboard Vergabestelle
 
-## Kurz-Cockpit
+## 1. Kurz-Cockpit
 
 | Feld | Inhalt |
 |---|---|
@@ -15,7 +15,7 @@
 | OLG-Reserve | Verfahrensbeginn, § 187 Abs. 2 GWB, anwendbare Fassung der §§ 172 und 173 GWB, VK-Beschluss, Zwei-Wochen-Notfrist, Aktenauszug, Kostenrisiko |
 | Nächster Schritt | Verantwortlicher, Frist, Entwurfsformat, Anlagen, Freigabe |
 
-## Streitfall-Applets
+## 2. Streitfall-Applets
 
 | Applet | Pflichtfelder | Ergebnis |
 |---|---|---|
@@ -28,13 +28,13 @@
 | Vergleich | zulässige Abhilfe, neue Wertung/Frist, Kosten, Projektfolge, Freigabe | Vergleichsvorschlag |
 | Kostenrisiko | Streitwert, Gebühren, Verzögerung, Interimsbeschaffung, Haushaltsfolge | Behördenvermerk |
 
-## Akten- und Schwärzungsmatrix
+## 3. Akten- und Schwärzungsmatrix
 
 | Aktenteil | Offenlegen | Schwärzen | Grund | Betroffener Bieter | VK-Hinweis |
 |---|---|---|---|---|---|
 | [Dokument] | [ja/nein] | [Passage] | [Geschäftsgeheimnis/irrelevant] | [Name] | [Begründung] |
 
-## Abschlussstatus
+## 4. Abschlussstatus
 
 | Prüffrage | Status |
 |---|---|

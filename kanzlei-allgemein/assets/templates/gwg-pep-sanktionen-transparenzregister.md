@@ -1,6 +1,6 @@
 # PEP-, Sanktionen- und Transparenzregister-Check
 
-## PEP
+## 1. PEP
 
 - Mandant PEP:
 - wirtschaftlich Berechtigter PEP:
@@ -10,7 +10,7 @@
 - Quelle:
 - Ergebnis:
 
-## Sanktionen und Hochrisiko
+## 2. Sanktionen und Hochrisiko
 
 - Sanktionslistencheck erforderlich:
 - Treffer:
@@ -18,7 +18,7 @@
 - Wohnsitz / Sitz / Bank / Mittelherkunft:
 - Maßnahme:
 
-## Transparenzregister / Unstimmigkeit
+## 3. Transparenzregister / Unstimmigkeit
 
 - Transparenzregistereinsicht erforderlich:
 - wirtschaftlich Berechtigte plausibel:
@@ -26,7 +26,7 @@
 - Unstimmigkeitsmeldung prüfen:
 - Dokument:
 
-## Entscheidung
+## 4. Entscheidung
 
 - verstärkte Sorgfalt:
 - Annahme nur mit Freigabe:

@@ -1,126 +1,53 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Klageschrift Kündigungsschutzklage (Paragraf 4 KSchG)
+# Kündigungsschutzklage
 
-An das Arbeitsgericht [Ort]
+An das Arbeitsgericht [Ort], [Gerichtsanschrift]
 
-[Straße, Hausnummer]
+[Name und Anschrift der klagenden Person], vertreten durch [Kanzlei und Anschrift], erhebt Klage gegen [Firma, Rechtsform und Anschrift], gesetzlich vertreten durch [Vertretungsorgan und Name].
 
-[PLZ Ort]
+## 1. Anträge
 
-**Klage**
+1. Es wird festgestellt, dass das Arbeitsverhältnis der Parteien durch die Kündigung der Beklagten vom [Datum der Kündigung], zugegangen am [Zugangstag], nicht aufgelöst worden ist.
 
-des [Vorname Nachname], geboren am [Geburtsdatum], wohnhaft [Anschrift]
+2. Für den Fall des Obsiegens mit dem ersten Antrag wird die Beklagte verurteilt, die Klägerseite bis zum rechtskräftigen Abschluss des Kündigungsschutzverfahrens zu unveränderten Bedingungen als [Tätigkeit] in [Arbeitsort] weiterzubeschäftigen.
 
-- Kläger -
+## 2. Sachverhalt
 
-vertreten durch [Rechtsanwalt/Rechtsanwältin], [Kanzlei], [Anschrift]
+Die Klägerseite ist seit [Eintritt] mit [Wochenstunden] Wochenstunden für [Monatsentgelt] Euro brutto beschäftigt. Die Beklagte kündigte das Arbeitsverhältnis mit dem als Anlage K 1 beigefügten Schreiben zum [Beendigungstermin]. Das Schreiben ging durch [Art und Umstände des Zugangs] zu. Der Arbeitsvertrag liegt als Anlage K 2 bei.
 
-gegen
+Im Betrieb arbeiten regelmäßig [Zahl und Stundenanteile] Beschäftigte. Nach der Gewichtung des § 23 Abs. 1 KSchG sind es mehr als zehn. Die Wartezeit von sechs Monaten war bei Zugang abgelaufen.
 
-die [Firma der Beklagten] GmbH/AG, vertreten durch die Geschäftsführung/den Vorstand [Name], [Anschrift]
+## 3. Rechtliche Würdigung
 
-- Beklagte -
+### 3.1. Klagefrist
 
-**wegen Kündigungsschutzklage**
+Die Frist von drei Wochen ab Zugang der schriftlichen Kündigung nach § 4 Satz 1 KSchG endet am [Fristende]. Die Klage wahrt die Frist.
 
-Streitwert: vorläufig festgesetzt auf [Bruttomonatsgehalt x 3] EUR (Paragraf 42 II GKG: ein Vierteljahresverdienst).
+### 3.2. Unwirksamkeit und Weiterbeschäftigung
 
-## Anträge
+Die Kündigung ist sozial ungerechtfertigt (§ 1 KSchG). Der behauptete Grund [Vorbringen der Beklagten] trägt die Kündigung aus folgenden Gründen nicht. [Konkrete Gegentatsachen und anderweitige Beschäftigungsmöglichkeit]. Das Interesse an der Weiterbeschäftigung nach einem stattgebenden Urteil überwiegt aus [Umstände des Einzelfalls] (BAG, Großer Senat, Beschluss vom 27.02.1985 – GS 1/84).
 
-Namens und in Vollmacht der Klägerseite stelle ich folgende Anträge:
+## 4. Beweisangebote
 
-1. Es wird festgestellt, dass das Arbeitsverhältnis der Parteien durch die Kündigung der Beklagten vom [Datum der Kündigungserklärung], zugegangen am [Zugangsdatum], nicht aufgelöst worden ist.
+Zum Beweis von [Tatsache] wird die Vernehmung von [Zeuge und ladungsfähige Anschrift] beantragt. Die Urkunde [Bezeichnung] belegt [Beweisthema] (Anlage K 3).
 
-2. Hilfsweise: Festzustellen, dass das Arbeitsverhältnis auch durch andere Beendigungstatbestände nicht aufgelöst worden ist und über den [vom Arbeitgeber genannten Beendigungstermin] hinaus zu unveränderten Bedingungen fortbesteht.
+Soweit der Beweis nicht vollständig mit anderen Beweismitteln geführt ist, wird die Parteivernehmung der Beklagten durch ihren gesetzlichen Vertreter [Name] zu [konkrete Tatsache] nach § 445 Abs. 1 ZPO in Verbindung mit § 46 Abs. 2 ArbGG beantragt.
 
-3. Die Beklagte wird verurteilt, die Klägerseite über den Ablauf der Kündigungsfrist hinaus zu den bisherigen Arbeitsbedingungen als [Position] weiter zu beschäftigen (allgemeiner Weiterbeschäftigungsanspruch nach BAG GS, st. Rspr., live verifizieren auf bundesarbeitsgericht.de).
+## 5. Annahmeverzug
 
-## Sachverhalt
+Die Klägerseite war ab [Datum] leistungsfähig und leistungswillig. Die Beklagte wies ihr trotz [Angebot oder Tatsachen zur Entbehrlichkeit] keine Arbeit zu. Bei Fortbestand des Arbeitsverhältnisses befindet sich die Beklagte seit [Verzugsbeginn] in Annahmeverzug (§§ 293 ff., 615 Satz 1 BGB). Die Vergütung wird nach Prüfung der Anrechnung nach § 11 KSchG gesondert geltend gemacht. Die Klage umfasst derzeit keinen Zahlungsantrag.
 
-Die Klägerseite ist seit [Eintrittsdatum] bei der Beklagten als [Position] zu einem Bruttomonatsentgelt von [Betrag] EUR beschäftigt. Die regelmäßige Arbeitszeit beträgt [Stunden/Woche].
+[Ort und Datum] – [Name und Signatur]
 
-Mit Schreiben vom [Datum der Kündigung], zugegangen am [Zugangsdatum] - [Zustellungsart: per Bote / Einschreiben / persönliche Übergabe] - hat die Beklagte das Arbeitsverhältnis [ordentlich / außerordentlich; mit/ohne soziale Auslauffrist] zum [Beendigungsdatum] gekündigt. Die Kündigung ist als Anlage K 1 beigefügt.
+## 6. Verwendungskontrolle
 
-[Wenn besonderer Kündigungsgrund von Arbeitgeber genannt: hier kurz beschreiben und bestreiten. Wenn keine Begründung vorgetragen: hierauf hinweisen.]
+Prüfen Sie jede weitere Kündigung separat. Belegen Sie Zugang, Betriebsgröße und gegebenenfalls den Übergangsfall des § 23 KSchG. Prüfen Sie Betriebsratsanhörung, Form, Sonderkündigungsschutz und Massenentlassung anhand der Akte.
 
-Die Beklagte beschäftigt regelmäßig mehr als 10 Arbeitnehmer (Vollzeitäquivalente; Paragraf 23 KSchG); das Kündigungsschutzgesetz findet Anwendung. Das Arbeitsverhältnis besteht länger als sechs Monate (Paragraf 1 Abs. 1 KSchG).
-
-[Wenn Sonderkündigungsschutz greift - Schwangerschaft, Mutterschutz, Schwerbehinderung, Betriebsrat, Wahlvorstand -: hier ausführen und entsprechende Belege als Anlagen K2 ff. einführen.]
-
-## Rechtliche Würdigung
-
-### 1. Klagefrist Paragraf 4 Satz 1 KSchG
-
-Die Klage ist binnen drei Wochen ab Zugang der schriftlichen Kündigung beim Arbeitsgericht zu erheben. Die Kündigung ist am [Zugangsdatum] zugegangen; die Drei-Wochen-Frist endet am [Ablauf 3 Wochen]. Die Klageerhebung erfolgt rechtzeitig.
-
-### 2. Unwirksamkeit der Kündigung
-
-Die Kündigung ist aus folgenden Gründen unwirksam:
-
-a) **Soziale Rechtfertigung Paragraf 1 KSchG**: Die Beklagte hat keinen anerkannten Kündigungsgrund vorgetragen. [Wenn betriebsbedingt: Sozialauswahl bestritten. Wenn personenbedingt: Negativprognose bestritten. Wenn verhaltensbedingt: Pflichtverletzung bestritten oder fehlende Abmahnung gerügt.]
-
-b) **Anhörung des Betriebsrats** (Paragraf 102 BetrVG): [Wenn BR existiert: ordnungsgemäße Anhörung bestritten / Vorliegen der Stellungnahme gerügt.]
-
-c) **Form Paragraf 623 BGB**: [Wenn elektronisch zugegangen oder Unterschrift fraglich: hier rügen.]
-
-d) **Massenentlassung Paragraf 17 KSchG**: [Wenn Schwellenwerte berührt: Anzeigemangel rügen.]
-
-## Beweismittel
-
-Zum Beweis der Sachverhaltsangaben dienen:
-
-- Anlage K 1: Kündigungsschreiben der Beklagten vom [Datum]
-
-- Anlage K 2: Arbeitsvertrag vom [Datum]
-
-- Anlage K 3: [weitere relevante Unterlagen, z. B. Lohnabrechnungen, Schriftverkehr, BR-Anhörung]
-
-- Zeugnis [Name, Adresse] zum Beweis von [Beweisthema]
-
-- Parteivernehmung der Klägerseite (Paragraf 448 ZPO)
-
-## Vergütungsanspruch / Annahmeverzug
-
-Die Klägerseite hält sich zur Erfüllung ihrer Arbeitsleistung weiter bereit und befindet sich in Annahmeverzug (Paragraf 615 BGB iVm Paragraf 11 KSchG). Vergütungsansprüche für den Zeitraum nach Ablauf der Kündigungsfrist werden gesondert geltend gemacht; eine Bezifferung erfolgt im Verlauf des Verfahrens.
-
-## Schluss
-
-Es wird beantragt, einen Gütetermin baldmöglichst zu bestimmen (Paragraf 54 ArbGG).
-
-[Ort], den [Datum]
-
-[Unterschrift Rechtsanwalt/Rechtsanwältin]
-
-[Name in Druckbuchstaben, Berufsbezeichnung]
-
-## Verwendungskontrolle
-
-- Zugang der Kündigung und Dreiwochenfrist taggenau berechnen; nachträgliche Zulassung nur als Rettungspfad markieren.
-- KSchG-Anwendbarkeit, Sonderkündigungsschutz, Betriebsratsanhörung und Schriftform jeweils eigenständig prüfen.
-- Weiterbeschäftigungsantrag, Annahmeverzug und Vergleichsziel mit Mandantenauftrag abstimmen.
-- Anlagen K 1 ff. in derselben Reihenfolge führen wie Tatsachenvortrag und Beweisangebote.
+Übernehmen Sie den zweiten Antrag nur bei entsprechendem Auftrag. Prüfen Sie Ausschlussfristen für den Lohn, den elektronischen Rechtsverkehr und den Streitwert nach § 42 Abs. 2 GKG. Ein Vierteljahresentgelt ist für den Bestandsschutz die Obergrenze.
 
 ---
 
-## Ausfüllfelder
+## 7. Ausfüllfelder
 
-- `[Vorname Nachname Kläger]`
-- `[Geburtsdatum]`
-- `[Anschrift Kläger]`
-- `[Rechtsanwalt/Rechtsanwältin]`
-- `[Kanzlei]`
-- `[Firma der Beklagten]`
-- `[Anschrift Beklagte]`
-- `[Geschäftsführung/Vorstand]`
-- `[Eintrittsdatum]`
-- `[Position]`
-- `[Bruttomonatsentgelt]`
-- `[Stunden/Woche]`
-- `[Datum der Kündigung]`
-- `[Zugangsdatum]`
-- `[Zustellungsart]`
-- `[Ordentlich/Außerordentlich]`
-- `[Beendigungsdatum]`
-- `[Ablauf 3 Wochen]`
-- `[Ort des Arbeitsgerichts]`
+`[Ort]` · `[Gerichtsanschrift]` · `[Name und Anschrift der klagenden Person]` · `[Kanzlei und Anschrift]` · `[Firma, Rechtsform und Anschrift]` · `[Vertretungsorgan und Name]` · `[Datum der Kündigung]` · `[Zugangstag]` · `[Tätigkeit]` · `[Arbeitsort]` · `[Eintritt]` · `[Wochenstunden]` · `[Monatsentgelt]` · `[Beendigungstermin]` · `[Art und Umstände des Zugangs]` · `[Zahl und Stundenanteile]` · `[Fristende]` · `[Vorbringen der Beklagten]` · `[Konkrete Gegentatsachen und anderweitige Beschäftigungsmöglichkeit]` · `[Umstände des Einzelfalls]` · `[Tatsache]` · `[Zeuge und ladungsfähige Anschrift]` · `[Bezeichnung]` · `[Beweisthema]` · `[Name]` · `[konkrete Tatsache]` · `[Datum]` · `[Angebot oder Tatsachen zur Entbehrlichkeit]` · `[Verzugsbeginn]` · `[Ort und Datum]` · `[Name und Signatur]`

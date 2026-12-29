@@ -116,7 +116,7 @@ Der Bearbeitungsstand ist [Entwurf / Verhandlung / Unterzeichnung / Vollzug], Da
 
 11.1 Dieser Aufhebungsvertrag bedarf zu seiner Wirksamkeit der Schriftform nach § 623 BGB; beide Parteien müssen eigenhändig auf derselben Urkunde oder auf gleichlautenden Ausfertigungen unterzeichnen (§ 126 Abs. 2 BGB). Die elektronische Form ist durch § 623 Halbsatz 2 BGB ausdrücklich ausgeschlossen; eine nur eingescannte, per E-Mail übermittelte oder mit einfacher oder qualifizierter elektronischer Signatur versehene Erklärung beendet das Arbeitsverhältnis nicht.
 
-11.2 Änderungen und Ergänzungen bedürfen ebenfalls der Schriftform, soweit nicht gesetzlich eine strengere Form gilt.
+11.2 Für Änderungen und Ergänzungen gelten die gesetzlichen Formvorschriften. Individuelle Abreden haben nach § 305b BGB Vorrang. Die zwingende Schriftform für die Aufhebung des Arbeitsverhältnisses bleibt unberührt.
 
 11.3 Abschnitt 1 ist Bestandteil dieses Vertrags und hat Regelungsgehalt.
 

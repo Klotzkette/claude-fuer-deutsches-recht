@@ -1,6 +1,6 @@
 # Mandatsblatt
 
-## Kanzleiakte
+## 1. Kanzleiakte
 
 - Eigenes Aktenzeichen:
 - Status: Anfrage / Konfliktprüfung / angenommen / laufend / ruhend / abgeschlossen
@@ -9,7 +9,7 @@
 - Eröffnet am:
 - Letzte Aktualisierung:
 
-## Mandant
+## 2. Mandant
 
 - Name:
 - Rolle:
@@ -23,7 +23,7 @@
 - PEP-/Hochrisiko-Check:
 - Datenschutz-Hinweis erteilt:
 
-## Gegenseite und Dritte
+## 3. Gegenseite und Dritte
 
 | Rolle | Name | Aktenzeichen | Kontakt | Hinweis |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@
 | Gericht oder Behörde |  |  |  |  |
 | Versicherung |  |  |  |  |
 
-## Mandatsumfang
+## 4. Mandatsumfang
 
 - Gegenstand:
 - Rechtsgebiet:
@@ -39,7 +39,7 @@
 - Ausgeschlossen:
 - Sofortmaßnahmen:
 
-## Konflikt- und Annahmeprüfung
+## 5. Konflikt- und Annahmeprüfung
 
 - Konfliktprüfung durchgeführt am:
 - Ergebnis:
@@ -52,7 +52,7 @@
 - KI-/Datenschutzhinweis:
 - Mandatsannahme bestätigt durch:
 
-## Verknüpfte Aktenzeichen
+## 6. Verknüpfte Aktenzeichen
 
 | Typ | Aktenzeichen | Quelle | Notiz |
 | --- | --- | --- | --- |

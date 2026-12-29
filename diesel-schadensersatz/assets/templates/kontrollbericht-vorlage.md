@@ -1,6 +1,6 @@
 # Kontrollbericht E-Akte
 
-## Exportstatus
+## 1. Exportstatus
 
 | Feld | Wert |
 |---|---|
@@ -10,27 +10,27 @@
 | Exportdatum | [ausfüllen] |
 | Ampel | grün / gelb / rot |
 
-## Quellen- und Konfliktkontrolle
+## 2. Quellen- und Konfliktkontrolle
 
 | Feld oder Dokument | Quelle | Konfliktstatus | Maßnahme |
 |---|---|---|---|
 | [ausfüllen] | [ausfüllen] | kein Konflikt / ungeklärt / Widerspruch | [ausfüllen] |
 
-## Pflichtfeldkontrolle
+## 3. Pflichtfeldkontrolle
 
 | Vertrag | Ergebnis | Offene Pflichtfelder |
 |---|---|---|
 | `fallakte.schema.json` | bestanden / nicht bestanden | [ausfüllen] |
 | `dms-register.schema.json` | bestanden / nicht bestanden | [ausfüllen] |
 
-## Datenschutz und Berechtigung
+## 4. Datenschutz und Berechtigung
 
 Datenschutzklassen, Zweckbindung, Vollmacht oder Abtretung und vorgesehene Empfänger sind hier zu dokumentieren. Ein ungeklärter Schreibzugriff oder eine unzulässige Weitergabe führt zur roten Ampel.
 
-## Testimport
+## 5. Testimport
 
 Zielsystem, Testumfang, Importdatum, Prüfergebnis und Rückmeldung der Administration sind hier einzutragen. Ohne bestätigten Testimport wird keine produktive Importfähigkeit behauptet.
 
-## Freigabe und nächster Schritt
+## 6. Freigabe und nächster Schritt
 
 Fachliche Freigabe, technische Freigabe, offene Rückfragen, Frist und genau ein nächster Schritt sind hier festzuhalten.

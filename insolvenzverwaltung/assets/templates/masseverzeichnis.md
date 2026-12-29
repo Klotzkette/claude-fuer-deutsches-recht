@@ -4,7 +4,7 @@
 | --- | --- | ---: | ---: | --- | --- | --- |
 | M-001 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 
-## Nicht freie Masse / streitige Positionen
+## 1. Nicht freie Masse / streitige Positionen
 
 | Position | Grund | Beleg | Entscheidung |
 | --- | --- | --- | --- |

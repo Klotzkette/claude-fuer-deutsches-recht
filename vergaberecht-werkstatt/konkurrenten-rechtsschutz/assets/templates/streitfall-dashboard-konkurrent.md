@@ -1,6 +1,6 @@
 # VK-OLG-Streitdashboard Konkurrentenrechtsschutz
 
-## Kurz-Cockpit
+## 1. Kurz-Cockpit
 
 | Feld | Inhalt |
 |---|---|
@@ -15,7 +15,7 @@
 | OLG-Reserve | Verfahrensbeginn, § 187 Abs. 2 GWB, anwendbare Fassung der §§ 172 und 173 GWB, VK-Beschluss, Zwei-Wochen-Notfrist, Anträge, Anlagen und Kostenrisiko |
 | Nächster Schritt | Verantwortlicher, absolute Frist, Entwurfsformat, Anlagen, Versandweg und Freigabe |
 
-## Streitfall-Applets
+## 2. Streitfall-Applets
 
 | Applet | Pflichtfelder | Ergebnis |
 |---|---|---|
@@ -28,13 +28,13 @@
 | Vergleich | Mindestziel, akzeptable Korrektur, neue Frist oder Wertung, Kosten, Umsetzung | Vergleichsvorschlag mit Rückfallposition |
 | Kostenrisiko | Streitwert, Vorschuss, Gebühren, notwendige Aufwendungen, Rücknahmefenster, Vergleichskorridor | Go-/No-Go-Memo |
 
-## Beleg- und Anlagenmatrix
+## 3. Beleg- und Anlagenmatrix
 
 | Behauptung | Beleg | Datei/Seite/Position | Zugang/Herkunft | Gegnerargument | Replik | Anlagenzeichen |
 |---|---|---|---|---|---|---|
 | [Rügepunkt] | [Belegstelle] | [Datei] | [Portal/Akte/eigene Unterlage] | [Einwand] | [Antwort] | [K-Anlage] |
 
-## Abschlussstatus
+## 4. Abschlussstatus
 
 | Prüffrage | Status |
 |---|---|

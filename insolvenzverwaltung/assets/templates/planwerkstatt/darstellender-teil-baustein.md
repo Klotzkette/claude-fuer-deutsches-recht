@@ -1,15 +1,15 @@
 # Baustein Darstellender Teil
 
-## Entscheidungserhebliche Tatsache
+## 1. Entscheidungserhebliche Tatsache
 
-## Quelle
+## 2. Quelle
 
-## Planrelevanz
+## 3. Planrelevanz
 
-## Auswirkung im Planfall
+## 4. Auswirkung im Planfall
 
-## Auswirkung ohne Plan
+## 5. Auswirkung ohne Plan
 
-## Risiko und Gegenmaßnahme
+## 6. Risiko und Gegenmaßnahme
 
-## Offene Rückfrage
+## 7. Offene Rückfrage

@@ -11,10 +11,9 @@
 | Letzter Eingang |  |
 | Nächste Aktion |  |
 
-## Kurzlage
+## 1. Kurzlage
 
-
-## Drei Schritte
+## 2. Drei Schritte
 
 1. Sofortmaßnahme:
 2. Folgeschritt:
