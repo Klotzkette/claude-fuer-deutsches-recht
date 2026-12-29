@@ -12,6 +12,8 @@ from readme_editions_500 import before_platform500
 
 FORMULARE = Path("quality/plugin-consolidation/2026-12-22-formulare")
 FORMULARE_SHA256 = "1f24d47c9308702b339e5d5415b8c93eb3d1f2560ef4f4d0ef91b9fa78567894"
+ZITIERWEISE = Path("quality/plugin-consolidation/2026-12-29-zitierweise")
+ZITIERWEISE_SHA256 = "7a306858b55dfc57cc72a0e2fdd3f0c3ddeb47fc50038082edfe06f18def158e"
 FALLNACHTRAG = Path("quality/plugin-consolidation/2026-12-15")
 FALLNACHTRAG_SHA256 = "8770e5a1e5a35f73bb6d7e51e8c1f59fdeaee4f91b9d2defc12a4fdcc106b59f"
 AKTENKORREKTUR = Path("quality/plugin-consolidation/2026-12-16/akten")
@@ -41,7 +43,7 @@ NEURALIS_VERWEISE = {
 }
 
 
-@lru_cache(maxsize=4)
+@lru_cache(maxsize=6)
 def _lesen(pfad, groesse, mtime, ctime, erwartet):
     data = pfad.read_bytes()
     if sha256(data).hexdigest() != erwartet:
@@ -151,15 +153,12 @@ def formularbeleg(root, name):
     return geprueft(root / FORMULARE / "bestand.json", FORMULARE_SHA256)["dateien"].get(name)
 
 
-def vor_formularsuche(root, name, data):
-    """Rekonstruiert beide Kataloge und neun Archive vor der Ausgabe v4.93.0."""
-    beleg = formularbeleg(root, name)
-    if not beleg:
-        return data
+def formular_vorfassung(ort, nachweis, name, data):
+    """Rekonstruiere eine Ausgabe aus geschützten Abschnitten und den unveränderten Bytes."""
+    beleg = nachweis["dateien"][name]
     if sha256(data).hexdigest() != beleg["nachher"]:
         raise ValueError(f"{name}: abweichende Formularfassung")
-    nachweis = geprueft(root / FORMULARE / "bestand.json", FORMULARE_SHA256)
-    archiv = geprueft(root / FORMULARE / "urkunden.xz", nachweis["archiv_sha256"])
+    archiv = geprueft(ort / "urkunden.xz", nachweis["archiv_sha256"])
     quellen = {"datei": data, "archiv": archiv}
     teile = []
     for quelle, start, umfang in beleg["teile"]:
@@ -170,6 +169,23 @@ def vor_formularsuche(root, name, data):
     if sha256(alt).hexdigest() != beleg["vorher"]:
         raise ValueError(f"{name}: Formularvorfassung nicht bytegleich erhalten")
     return alt
+
+
+def vor_formularsuche(root, name, data):
+    """Rekonstruiert beide Kataloge und neun Archive vor der Ausgabe v4.93.0."""
+    beleg = formularbeleg(root, name)
+    if not beleg:
+        return data
+    # Nur drei ZIPs enthalten den Zitierleitfaden. Zuerst deren früheren
+    # Eintrag und die davon abhängigen Positionen im ZIP-Verzeichnis einsetzen.
+    if name.endswith(".zip") and (root / ZITIERWEISE).is_dir():
+        korrektur = geprueft(root / ZITIERWEISE / "bestand.json", ZITIERWEISE_SHA256)
+        if name in korrektur["dateien"]:
+            if korrektur["dateien"][name]["vorher"] != beleg["nachher"]:
+                raise ValueError(f"{name}: Lücke zwischen Zitierleitfaden und Formularsuche")
+            data = formular_vorfassung(root / ZITIERWEISE, korrektur, name, data)
+    nachweis = geprueft(root / FORMULARE / "bestand.json", FORMULARE_SHA256)
+    return formular_vorfassung(root / FORMULARE, nachweis, name, data)
 
 
 def vorher(root, name, data):
