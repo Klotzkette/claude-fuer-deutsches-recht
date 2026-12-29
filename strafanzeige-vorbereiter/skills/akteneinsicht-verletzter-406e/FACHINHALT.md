@@ -24,12 +24,11 @@ Konkret zu prüfen:
 - § 406e StPO (Akteneinsicht Verletzter)
 - § 475 StPO (Akteneinsicht Dritter)
 - § 478 StPO
-- BVerfGE 84, 239
 - Art. 15 DSGVO
-- § 406e Abs. 1 StPO (berechtigtes Interesse)
-- § 406e Abs. 2 StPO (überwiegende schutzwürdige Interessen)
-- § 406e Abs. 4 StPO
-- BVerfG NJW 2007, 1052
+- § 406e Abs. 1 StPO (berechtigtes Interesse; bei Nebenklageberechtigten nach § 406e Abs. 1 Satz 2 StPO entbehrlich)
+- § 406e Abs. 2 StPO (Versagung bei überwiegenden schutzwürdigen Interessen des Beschuldigten oder Dritter)
+- § 406e Abs. 4 StPO (gerichtliche Entscheidung nach § 161a Abs. 3 Satz 2-4 StPO entsprechend)
+- BVerfG, NJW 2007, 1052 (Az. 2 BvR 67/06: Grundrecht auf informationelle Selbstbestimmung und Abwägung bei Akteneinsicht)
 - §§ 406d-406l StPO (Verletztenrechte)
 - §§ 397 ff. StPO (Nebenklage)
 - § 68b StPO (Zeugenbeistand)

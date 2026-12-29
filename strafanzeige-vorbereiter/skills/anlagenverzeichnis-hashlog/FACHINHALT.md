@@ -21,11 +21,10 @@ StPO; ZPO Beweis; DSGVO.
 
 Konkret zu prüfen:
 
-- § 168b StPO (Aufzeichnungspflicht)
-- § 110 Abs. 3 StPO (Netzwerkdurchsicht)
-- BGH NStZ 2019, 297
-- § 168b StPO
-- § 110 StPO
+- §§ 94, 95 StPO (Sicherstellung und Herausgabepflicht von Beweisgegenständen)
+- § 110 Abs. 3 StPO (Durchsicht elektronischer Speichermedien)
+- § 168b StPO (aktenmäßige Dokumentation der Ermittlungshandlungen)
+- § 261 StPO (freie Beweiswürdigung: Nachweis der Authentizität und Integrität digitaler Beweismittel / Chain of Custody)
 - Nr. 9-13 RiStBV
 
 ## Red Flags

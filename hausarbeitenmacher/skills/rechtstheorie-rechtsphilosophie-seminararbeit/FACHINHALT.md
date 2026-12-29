@@ -66,7 +66,7 @@ Es gibt überpositives Recht, das jeden positiven Norm-Setzungs-Anspruch begrenz
 
 #### Anwendung in Deutschland
 
-- **Mauerschützen-Prozesse** (BVerfGE Band 95 Seite 96; BGH-Linie nach 1989)
+- **Mauerschützen-Prozesse** (BVerfGE 95, 96; BGHSt 39, 1; 39, 168; 41, 101)
 - **Radbruch'sche Formel** als Korrektur extremer positiv-rechtlicher Verbrechen
 
 ### Hermeneutische Rechtstheorie

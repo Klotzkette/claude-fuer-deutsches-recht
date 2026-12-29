@@ -22,8 +22,8 @@ StGB § 266; GmbHG § 43; AktG § 93.
 Konkret zu prüfen:
 
 - § 266 StGB (Untreue)
-- BVerfGE 126, 170
-- BGHSt 50, 331 (gravierende Pflichtverletzung)
+- BVerfGE 126, 170 (Bestimmtheitsgebot bei § 266 StGB: deutliche Pflichtverletzung und konkret bezifferbarer Vermögensnachteil)
+- BGHSt 50, 331 (Mannesmann: Pflichtwidrigkeit bei unternehmerischen Entscheidungen; Aufgabe eines selbständigen Zusatzmerkmals der „gravierenden“ Pflichtverletzung)
 
 ## Red Flags
 

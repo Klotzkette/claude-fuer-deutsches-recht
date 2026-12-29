@@ -37,7 +37,7 @@ Das Verhältnis von Staat und Kirche in Deutschland ist historisch gewachsen und
 1. WRV Art. 137 Abs. 1: Was bedeutet keine Staatskirche in der Praxis?
 2. Kirchensteuer: Ist staatlich eingezogene Kirchensteuer mit der Trennung vereinbar?
 3. Kirchliches Arbeitsrecht und GG Art. 9: Darf die Kirche Mitarbeiter nach eigenem Recht behan?
-4. BVerfGE 70, 138 (Jehovah's Witnesses): Wann wird Koerperschaftsstatus verweigert?
+4. BVerfGE 102, 370 (Zeugen Jehovas): Unter welchen Voraussetzungen darf der Körperschaftsstatus nach Art. 140 GG i.V.m. Art. 137 Abs. 5 WRV verweigert werden (Rechtstreue)? (Abgrenzung zu BVerfGE 70, 138 – kirchliches Arbeitsrecht/Loyalitätspflichten)
 5. Islamische Verbaende und Koerperschaftsstatus: Wie weit reicht GG Art. 140?
 
 ## Methodik

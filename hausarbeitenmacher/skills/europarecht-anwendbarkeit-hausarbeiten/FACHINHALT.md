@@ -202,7 +202,7 @@ Wenn Du argumentierst: "Hier könnte ein Vorabentscheidungs-Verfahren nach Art. 
 
 - BVerfG anerkennt EU-Vorrang grundsätzlich
 - Solange EU eigenständige Grundrechts-Sicherung gewährleistet
-- BVerfGE Band 73 Seite 339 (Solange II)
+- BVerfGE 73, 339 (Solange II)
 
 ### Identitäts-Kontrolle
 

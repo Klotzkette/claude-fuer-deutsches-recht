@@ -20,7 +20,7 @@ Materielles Recht:
 
 ## Rechtsprechungsanker
 
-- BGH, Beschluss vom 16.07.1970 - 1 StR 169/70: Beim Eingehungsbetrug tritt der Vermoegensschaden bereits mit dem Abschluss des Vertrages ein, wenn der vereinbarten Leistung keine gleichwertige Gegenleistungserwartung gegenuebersteht. Das Aktenzeichen ist vor Verwendung an amtlicher Quelle zu verifizieren.
+- BGH, Beschluss vom 16.07.1970 - 4 StR 505/69 (BGHSt 23, 300): Beim Eingehungsbetrug tritt der Vermoegensschaden bereits mit Vertragsschluss ein, wenn der Wert des Anspruchs auf die Gegenleistung hinter dem Wert der eingegangenen Verpflichtung zurueckbleibt (einschliesslich der Grundsaetze zum persoenlichen Schadenseinschlag); ergaenzend zum Bezifferungsgebot beim Eingehungsbetrug: BVerfG, Beschluss vom 07.12.2011 - 2 BvR 2500/09, 2 BvR 1857/10 (BVerfGE 130, 1).
 - Zur Bestimmung des Vermoegensschadens und zum Erfordernis der wirtschaftlichen Gesamtbetrachtung beim Betrug sowie zur Stoffgleichheit zwischen Schaden und erstrebtem Vorteil: staendige Rechtsprechung des Bundesgerichtshofs zu Paragraf 263 StGB; die einschlaegigen Aktenzeichen sind vor Verwendung an amtlicher Quelle zu verifizieren.
 - Zu den Anforderungen an die Feststellung des Betrugsvorsatzes und der Bereicherungsabsicht bei Vorkasse-Geschaeften: staendige Rechtsprechung des Bundesgerichtshofs; ein konkretes, einzeln belegtes Aktenzeichen ist zu ergaenzen und zu verifizieren.
 

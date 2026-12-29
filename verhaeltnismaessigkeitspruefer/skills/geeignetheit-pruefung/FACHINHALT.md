@@ -10,7 +10,7 @@ description: "Für Geeignetheit Prüfung: ordnet Norm, Beweislast und Gegenargum
 Das Mittel muss den Zweck **foerdern können**. Nicht erforderlich ist,
 dass es den Zweck **vollstaendig erreicht**.
 
-BVerfGE 30, 292 (Erdoelbevorratung) (Erdoelbevorratung): "Geeignet ist eine Maßnahme
+BVerfGE 30, 292 (Erdoelbevorratung): "Geeignet ist eine Maßnahme
 schon dann, wenn mit ihrer Hilfe der gewuenschte Erfolg gefoerdert werden kann."
 
 ## Prüfungsperspektive
@@ -40,8 +40,8 @@ Drei Kontrolldichten:
 
 ## Beispiele aus der Rechtsprechung
 
-- BVerfGE 30 292 Erdoelbevorratung: geeignet.
-- BVerfGE 19, 330 (Sachkundenachweis Einzelhandel) (Sachkundenachweis Einzelhandel): geeignet.
-- BVerfGE 102, 197 (Spielbankenmonopol) (Spielbankenmonopol): geeignet.
+- BVerfGE 30, 292 (Erdoelbevorratung): geeignet.
+- BVerfGE 19, 330 (Sachkundenachweis Einzelhandel): geeignet.
+- BVerfGE 102, 197 (Spielbankenmonopol): geeignet.
 - Geeignetheit verneint wurde in BVerfGE selten; die meisten Faelle
   scheitern erst an Erforderlichkeit oder Angemessenheit.

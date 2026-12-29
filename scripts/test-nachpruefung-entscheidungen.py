@@ -149,9 +149,13 @@ class Nachpruefung(unittest.TestCase):
                                       "testakten/megaprompts/" + plugin + ".md"})
         prior = editions.proof(ROOT, editions.FOLLOWUP_PIN)["files"]
         updates = editions.proof(ROOT, editions.URTEILE_PIN)["files"]
+        corrections = editions.proof(ROOT, editions.ANKER_PIN)["files"]
         for name, row in files.items():
             current = (ROOT / name).read_bytes()
-            published = restore_reviewed(name, current, updates[name], plugin) if name in updates else current
+            published = current
+            for stage in (corrections, updates):
+                if name in stage:
+                    published = restore_reviewed(name, published, stage[name], plugin)
             self.assertEqual(hashlib.sha256(published).hexdigest(), row["after_sha256"])
             earlier = restore_reviewed(name, published, row, plugin)
             self.assertEqual(hashlib.sha256(earlier).hexdigest(), prior[name]["after_sha256"])

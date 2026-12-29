@@ -23,8 +23,8 @@ Konkret zu prüfen:
 
 - § 263 StGB (Betrug)
 - § 263 Abs. 3 StGB (besonders schwerer Fall)
-- BGHSt 51, 165 (Saldierungsprinzip)
-- BVerfGE 126, 170 (bezifferbarer Schaden)
+- BGHSt 51, 165 (Hoyzer: konkludente Täuschung und Vermögensschaden/Gesamtsaldierung)
+- BVerfGE 130, 1 (Bezifferungsgebot beim Vermögensschaden nach § 263 StGB; vgl. BVerfGE 126, 170 zu § 266 StGB)
 - § 185 StGB (Beleidigung)
 - § 186 StGB (üble Nachrede)
 - § 187 StGB (Verleumdung)

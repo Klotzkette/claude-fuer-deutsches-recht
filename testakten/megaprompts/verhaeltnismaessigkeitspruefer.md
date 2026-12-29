@@ -427,7 +427,7 @@ Gleitender Maßstab: Je groesser die Naehe zu personenbezogenen Merkmalen aus Ar
 | Personenbezogene Differenzierung nah an Art. 3 Abs. 3 GG | strenge Verhältnismäßigkeit | BVerfGE 88, 87 Transsexuelle |
 | Personengruppe mit eingeschraenkter Änderungsmoeglichkeit | strenge Verhältnismäßigkeit | BVerfGE 130, 240 Elterngeld-Ost |
 | Sachbezogene Differenzierung mit Auswirkung auf Grundrechte | mittlere Prüfung | BVerfGE 122, 1 Agrardiesel |
-| Reine Sachdifferenzierung im Verwaltungsalltag | Willkuerformel | BVerfGE 12, 326 |
+| Reine Sachdifferenzierung ohne Personenbezug | Willkuerformel | BVerfGE 1, 14 (52); BVerfGE 4, 144 (155) |
 
 ## Verhältnismäßigkeit der Differenzierung
 
@@ -447,8 +447,8 @@ Besonderheit gegenueber der Eingriffsverhaeltnismaessigkeit: Die Abwaegung erfol
 - BVerfGE 88, 87 — Transsexuellengesetz, strenge Massstaebe bei personenbezogenen Merkmalen
 - BVerfGE 122, 1 — Agrardiesel, mittlere Prüfungsdichte bei wirtschaftslenkenden Normen
 - BVerfGE 130, 240 — Elterngeld-Ost, Verhältnismäßigkeit als Maßstab
-- BVerfGE 152, 274 — Hartz IV Sanktionen, gleitender Maßstab bei Existenzsicherung
-- BVerfGE 158, 282 — Solidaritaetszuschlag, Willkuerformel im Steuerrecht
+- BVerfGE 152, 274 — Erstausbildungskosten (§ 9 Abs. 6 EStG), Leistungsfaehigkeitsprinzip und Typisierungsbefugnis im Steuerrecht (zu Hartz-IV-Sanktionen vgl. BVerfGE 152, 68)
+- BVerfGE 158, 282 — Vollverzinsung im Steuerrecht (§ 233a AO: 6 % p.a. ab 2014 mit Art. 3 Abs. 1 GG unvereinbar)
 
 ## Fallstricke
 

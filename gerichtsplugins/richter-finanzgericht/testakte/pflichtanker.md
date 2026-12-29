@@ -25,8 +25,8 @@ Materielles Recht:
 
 ## Rechtsprechungsanker
 
-- BFH, Urteil vom 25.03.2015 - X R 20/13: Eine Schaetzung muss in sich schluessig, wirtschaftlich moeglich und vernuenftig sein; Grund und Hoehe der Schaetzung sind getrennt zu pruefen.
-- BFH, Urteil vom 12.07.2017 - X B 16/17: Der Zeitreihenvergleich unterliegt engen Voraussetzungen und ist nur bei hinreichend verlaesslicher Datengrundlage als Schaetzungsmethode geeignet.
+- BFH, Urteil vom 25.03.2015 - X R 20/13 (BFHE 250, 1, BStBl II 2015, 743): Grundsatzentscheidung zu den engen materiellen Voraussetzungen und Grenzen des Zeitreihenvergleichs; eine Schaetzung muss in sich schluessig, wirtschaftlich moeglich und vernuenftig sein, wobei Schätzungsbefugnis dem Grunde nach und Schaetzungshoehe/Methodenwahl getrennt zu pruefen sind.
+- BFH, Beschluss vom 12.07.2017 - X B 16/17 (BFHE 257, 523): Aufzeichnungspflichten bei Einnahmen-Ueberschuss-Rechnung (§ 4 Abs. 3 EStG) und offener Ladenkasse sowie Anforderungen an mathematisch-statistische Verprobungs- und Schaetzungsmethoden (Summarische Risikopruefung, Quantilsschaetzung).
 - Zum Verhaeltnis von Amtsermittlung nach Paragraf 76 FGO und erhoehter Mitwirkungspflicht im Schaetzungsfall: staendige Rechtsprechung des Bundesfinanzhofs; das einschlaegige Aktenzeichen ist vor Verwendung an amtlicher Quelle zu verifizieren.
 
 ## Live-Verifikationspflicht

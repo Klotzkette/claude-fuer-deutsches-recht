@@ -286,6 +286,25 @@ class ConsolidationEditionTests(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         before_praxismaterial(root, name, altered)
 
+    def test_zitierleitfaden_verbindet_drei_archive_mit_dem_formularbestand(self):
+        from akten_erhaltungsfassungen import (ZITIERWEISE, ZITIERWEISE_SHA256,
+                                              formular_vorfassung, formularbeleg, geprueft)
+
+        root = Path(__file__).resolve().parents[1]
+        ort = root / ZITIERWEISE
+        beleg = geprueft(ort / "bestand.json", ZITIERWEISE_SHA256)
+        self.assertEqual(len(beleg["dateien"]), 3)
+        ref = "references/zitierweise.md"
+        for name, row in beleg["dateien"].items():
+            with self.subTest(name=name):
+                path = root / name
+                self.assertEqual(row["vorher"], formularbeleg(root, name)["nachher"])
+                alt = formular_vorfassung(ort, beleg, name, path.read_bytes())
+                with zipfile.ZipFile(io.BytesIO(alt)) as vorher, zipfile.ZipFile(path) as jetzt:
+                    self.assertEqual(vorher.namelist(), jetzt.namelist())
+                    self.assertEqual(jetzt.read(ref), (path.parent.parent / ref).read_bytes())
+                    self.assertEqual([p for p in jetzt.namelist() if vorher.read(p) != jetzt.read(p)], [ref])
+
     def test_formularsuche_preserves_catalogues_and_zip_blobs_without_git(self):
         from unittest.mock import patch
         from akten_erhaltungsfassungen import FORMULARE, FORMULARE_SHA256, geprueft, vor_formularsuche

@@ -22,8 +22,8 @@ des Grundrechts?
 **Klassischer Eingriff** (vier Merkmale): final, unmittelbar, rechtsfoermig, imperativ.
 
 **Moderner Eingriff**: jede Beeintraechtigung die einem Hoheitstraeger zurechenbar ist.
-BVerfGE 105, 252 (Glykol) (Glykol) und BVerfGE 105, 279 (Osho)
-(Osho) haben den modernen Eingriffsbegriff entwickelt für faktische und
+BVerfGE 105, 252 (Glykol) und BVerfGE 105, 279 (Osho)
+haben den modernen Eingriffsbegriff entwickelt für faktische und
 mittelbare Beeintraechtigungen durch staatliches Informationshandeln.
 
 ### 3. Verfassungsrechtliche Rechtfertigung

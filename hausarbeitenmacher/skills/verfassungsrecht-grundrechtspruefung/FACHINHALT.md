@@ -121,7 +121,7 @@ Welches Gesetz erlaubt den Eingriff?
 ### Art. 1 GG — Menschenwürde
 
 - Absoluter Schutz, keine Abwägung
-- BVerfGE Band 75 Seite 369 (Bertolt-Brecht-Lied)
+- BVerfGE 115, 118 (Luftsicherheitsgesetz — Objektformel) und BVerfGE 75, 369 (Strauß-Karikatur — Menschenwürdekern als Grenze der Kunstfreiheit; vgl. BVerfGE 67, 213 — Anachronistischer Zug)
 - Schranken sind verfassungs-immanent
 
 ### Art. 2 I GG — Allgemeine Handlungsfreiheit
@@ -134,7 +134,7 @@ Welches Gesetz erlaubt den Eingriff?
 
 - Drei Sphären: Intimsphäre, Privatsphäre, Sozialsphäre
 - Mittelbare Drittwirkung im Zivilrecht (BGB-Anspruch auf Unterlassung)
-- BVerfGE Band 99 Seite 185 zu Werbung mit Lichtbild
+- BVerfGE 120, 180 (Caroline von Monaco III — Recht am eigenen Bild / kommerzielle Berichterstattung) sowie BVerfGE 99, 185 (Helnwein — Persönlichkeitsrechtsschutz gegen falsche Zuschreibungen)
 
 ### Art. 3 GG — Gleichheit
 
@@ -152,7 +152,7 @@ Welches Gesetz erlaubt den Eingriff?
 
 - Meinung vs. Tatsachenbehauptung
 - Schmähkritik nicht geschützt
-- BVerfGE Band 90 Seite 241 (Holocaust-Leugnung)
+- BVerfGE 90, 241 (Auschwitzlüge / Holocaust-Leugnung)
 
 ### Art. 6 GG — Ehe und Familie
 
@@ -164,7 +164,7 @@ Welches Gesetz erlaubt den Eingriff?
 
 - Versammlung: mindestens zwei Personen mit gemeinsamem Zweck
 - Im Freien vs. in Räumen
-- BVerfGE Band 69 Seite 315 (Brokdorf)
+- BVerfGE 69, 315 (Brokdorf)
 
 ### Art. 9 GG — Vereinigungs-Freiheit
 
@@ -183,7 +183,7 @@ Welches Gesetz erlaubt den Eingriff?
 - Schutzbereich: Eigentum + Erbrecht
 - Schranke: Inhalts- und Schranken-Bestimmung Art. 14 I 2 GG
 - Enteignung Art. 14 III GG (Schwellen-Wert; Entschädigung)
-- BVerfGE Band 58 Seite 300 (Nassauskiesung)
+- BVerfGE 58, 300 (Nassauskiesung)
 
 ### Art. 16a GG — Asyl
 

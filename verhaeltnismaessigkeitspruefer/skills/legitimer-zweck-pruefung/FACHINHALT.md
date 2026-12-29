@@ -36,7 +36,7 @@ Nur Verfassungsgueter mit Verfassungsrang.
 
 ## Verbotene Zwecke
 
-- reine Mehrheitsmoral (BVerfGE 60, 348 (Pornografie) Pornografie zurueckhaltend)
+- blosse Durchsetzung reiner Moralvorstellungen ohne Rechtsgüter-/Drittschutzbezug (vgl. zum Jugendschutz als Verfassungsrang gegenueber Kunstfreiheit BVerfGE 83, 130 – Josefine Mutzenbacher)
 - Bevormundung muendiger Buerger ohne Drittschutz
 - Reine Fiskalinteressen ohne erkennbares Sachziel
 - Diskriminierung Art 3 III GG

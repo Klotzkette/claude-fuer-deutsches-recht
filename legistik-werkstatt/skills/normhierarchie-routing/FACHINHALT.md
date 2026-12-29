@@ -54,7 +54,7 @@ Prüfen mit Skill `verordnungsermaechtigung-art80`. Wenn keine ausreichende Erma
 ### E - Wenn Satzung: Gibt es Satzungskompetenz?
 
 - Kommunale Satzungen: Selbstverwaltungsgarantie Art. 28 Abs. 2 GG plus Gemeindeordnung des Landes plus ggf. spezielle Fachgesetze (z.B. BauGB für Bebauungspläne, KAG für Beitragssatzungen, BImSchG für Laermsatzungen).
-- Berufsstaendische Satzungen: Kammerngesetz (z.B. BRAO, BAeO, IHK-Gesetz) plus Vorbehalt des Gesetzes BVerfG E 33 / 125 (Facharzt).
+- Berufsstaendische Satzungen: Kammerngesetz (z.B. BRAO, BAeO, IHK-Gesetz) plus Vorbehalt des Gesetzes nach BVerfGE 33, 125 (Facharztbeschluss).
 - Hochschulsatzungen: Hochschulgesetz Land plus Selbstverwaltung Art. 5 Abs. 3 GG.
 - Sozialversicherungsträger: Satzungsbefugnis nach SGB IV.
 - Rundfunkanstalten: Rundfunkstaatsvertrag plus Landesrundfunkgesetze.

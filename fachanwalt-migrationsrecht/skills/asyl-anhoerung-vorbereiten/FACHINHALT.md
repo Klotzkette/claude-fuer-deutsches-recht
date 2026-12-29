@@ -63,7 +63,8 @@ Für die Kriterien der Zuständigkeit ist der Registrierungsstichtag 1. Juli 202
 
 | Aktenzeichen | Gericht/Datum | Leitsatz |
 |---|---|---|
-| BVerwGE 124, 276 | BVerwG, 18.02.2021 | Subsidiärer Schutz bewaffneter Konflikt; innerstaatliche Fluchtalternative |
+| 1 C 4.20 (BVerwGE 171, 300) | BVerwG (Urt. 2021) | Innerstaatliche Fluchtalternative (§ 3e AsylG): Maßstab der Existenzsicherung am Zielort |
+| 1 C 11.19 (BVerwGE 168, 129) | BVerwG (Urt. 2020) | Subsidiärer Schutz (§ 4 Abs. 1 S. 2 Nr. 3 AsylG): innerstaatlicher bewaffneter Konflikt und Gefahrendichte |
 
 ---
 

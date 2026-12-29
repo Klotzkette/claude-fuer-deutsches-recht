@@ -1,0 +1,84 @@
+{
+  "archiv_sha256": "91448919293a8532caedf47adef9b0d43f778f3019df1a59572788244d6f221e",
+  "basis": "14a5f3ae2a2f2ed22a086d2702bd5feecda8f220",
+  "dateien": {
+    "docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-gesamt.zip": {
+      "nachher": "137149234e3c30f4d423551640c1087749d3c1c2b4e58085179db2348dee7ff7",
+      "teile": [
+        [
+          "datei",
+          0,
+          18671996
+        ],
+        [
+          "archiv",
+          0,
+          1715
+        ],
+        [
+          "datei",
+          18673756,
+          11347098
+        ],
+        [
+          "archiv",
+          1715,
+          248486
+        ]
+      ],
+      "vorher": "5511a843b14a2102c0ee58734d939b0d82dbc743fd9e2687a7ffc931d04d7d65"
+    },
+    "docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-markdown.zip": {
+      "nachher": "92b75eb3e5c0c2ff97ccc4c12031155fedc7af3f91c45cd0ec37b876aff68c5e",
+      "teile": [
+        [
+          "datei",
+          0,
+          5988523
+        ],
+        [
+          "archiv",
+          0,
+          1715
+        ],
+        [
+          "datei",
+          5990283,
+          3945297
+        ],
+        [
+          "archiv",
+          250201,
+          88983
+        ]
+      ],
+      "vorher": "bb5b3d4dca7ef207519de663f6a05720126c7f5ba6499ca18f74ba141ddb8728"
+    },
+    "docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-odt.zip": {
+      "nachher": "a5dcfe9d40852b6f7f4686d1a5b6186accd5b8efcc5993f4f027bb5c092d85aa",
+      "teile": [
+        [
+          "datei",
+          0,
+          11093562
+        ],
+        [
+          "archiv",
+          0,
+          1715
+        ],
+        [
+          "datei",
+          11095322,
+          6743344
+        ],
+        [
+          "archiv",
+          339184,
+          89330
+        ]
+      ],
+      "vorher": "0e9377b3fcba9533dd19a3ccb7ebbcc17f2313f9d6555704a732ca5478e6d4d9"
+    }
+  }
+}

@@ -4,10 +4,10 @@
 Hintergrund: Der Cowork-Plugin-Validator bricht bei Sequenzen wie `Zahl, Zahl`
 im description-Feld (z. B. `BGHZ 217, 129` oder `§§ 5, 6 DDG`). Dieses Skript
 ersetzt das Komma in solchen Sequenzen durch ein Wort (`und`) oder eine
-Randnummern-Notation (`Rn`), abhaengig vom Kontext.
+Seitenangabe (`S.`) bei amtlichen Entscheidungssammlungen.
 
 Regeln:
-- `BGHZ <Zahl>, <Zahl>`        -> `BGHZ <Zahl> Rn <Zahl>`
+- `BGHZ <Zahl>, <Zahl>`        -> `BGHZ <Zahl> S. <Zahl>`
 - `§§ <Zahl>, <Zahl>`          -> `§§ <Zahl> und <Zahl>`
 - generisch `<Zahl>, <Zahl>`   -> `<Zahl> und <Zahl>`
 
@@ -23,9 +23,9 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 
-# Order matters: BGHZ first, then §§, then generic.
+# Sammlungszitate vor Paragrafen und allgemeinen Zahlenfolgen bearbeiten.
 PATTERNS = [
-    (re.compile(r"(BGHZ\s+\d+)\s*,\s*(\d+)"), r"\1 Rn \2"),
+    (re.compile(r"((?:BGHZ|BGHSt|BVerfGE|BVerwGE|BAGE|BSGE|BFHE)\s+\d+)\s*,\s*(\d+)"), r"\1 S. \2"),
     (re.compile(r"(§§\s*\d+[a-z]?)\s*,\s*(\d+[a-z]?)"), r"\1 und \2"),
     (re.compile(r"(\b\d+[a-z]?)\s*,\s*(\d+[a-z]?\b)"), r"\1 und \2"),
 ]

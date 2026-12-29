@@ -29,11 +29,11 @@ description: "Für Bestimmtheit und Normklarheit: ordnet Norm, Beweislast und Ge
 | BVerfGE 113, 348 | Praeventive TK-Ueberwachung Niedersachsen | Bestimmtheit im Gefahrenvorfeld |
 | BVerfGE 125, 260 | Vorratsdatenspeicherung | Hohe Bestimmtheits- und Loeschungsanforderungen |
 | BVerfGE 141, 220 | BKAG-Urteil | Bestimmtheit der heimlichen Datenerhebung |
-| BVerfGE 154, 152 | Bestandsdatenauskunft II | Doppelter Auslegungsmassstab Bestand/Inhalt |
+| BVerfGE 155, 119 | Bestandsdatenauskunft II | Doppeltürmodell (Übermittlungs- und Abrufbefugnis), Bestimmtheit der Eingriffsschwellen |
 
 ## Strafrechtliche Linien (Art 103 II GG)
 
-- BVerfGE 71, 108 (Anti-Atomkraft-Sitzblockade): Konkretisierung des Gewaltbegriffs.
+- BVerfGE 73, 206 (Sitzblockade I) und BVerfGE 71, 108 (Anti-Atomkraft-Plakette): Analogieverbot (Art. 103 Abs. 2 GG) und Wortlautgrenze bei Auslegung von Straf- und Ordnungswidrigkeitentatbestaenden.
 - BVerfGE 92, 1 (Sitzblockade II): Bestimmtheit der Noetigung Paragraf 240 StGB.
 - BVerfGE 126, 170 (Untreue): Bestimmtheit der Vermögensbetreuungspflicht Paragraf 266 StGB.
 
@@ -52,7 +52,7 @@ Wenn ein Gesetz bereits an der Bestimmtheit scheitert, kommt die Verhältnismä�
 ## Quellen mit Schlagwort
 
 - BVerfGE 65, 1 (Volkszaehlung, informationelle Selbstbestimmung)
-- BVerfGE 71, 108 (Sitzblockade I, Gewaltbegriff)
+- BVerfGE 73, 206 (Sitzblockade I, Gewaltbegriff) und BVerfGE 71, 108 (Anti-Atomkraft-Plakette, Analogieverbot)
 - BVerfGE 92, 1 (Sitzblockade II, Bestimmtheit Paragraf 240 StGB)
 - BVerfGE 100, 313 (G10-Gesetz, Bestimmtheit TK-Ueberwachung)
 - BVerfGE 110, 33 (Zollkriminalamt, Eingriffsbestimmtheit)
@@ -60,4 +60,4 @@ Wenn ein Gesetz bereits an der Bestimmtheit scheitert, kommt die Verhältnismä�
 - BVerfGE 125, 260 (Vorratsdatenspeicherung, hohe Bestimmtheit)
 - BVerfGE 126, 170 (Untreue-Beschluss, Bestimmtheit Paragraf 266 StGB)
 - BVerfGE 141, 220 (BKAG-Urteil, heimliche Datenerhebung)
-- BVerfGE 154, 152 (Bestandsdatenauskunft II)
+- BVerfGE 155, 119 (Bestandsdatenauskunft II)

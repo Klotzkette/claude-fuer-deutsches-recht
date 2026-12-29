@@ -74,7 +74,7 @@ description: "Für Aufenthaltstitel Prüfung: ordnet Norm, Beweislast und Gegena
 
 | Aktenzeichen | Gericht/Datum | Inhalt |
 |---|---|---|
-| BVerwGE 162, 130 | BVerwG, 09.09.2021 | Ausweisungsinteresse; Ermessensabwägung; Bleibeinteressen |
+| 1 C 3.16 (BVerwGE 157, 325) / 1 C 6.21 (BVerwGE 175, 16) | BVerwG (Grundsatzlinie § 53 AufenthG) | Ausweisungsinteresse und Bleibeinteresse: ergebnisoffene gebundene Abwägung (keine Ermessensentscheidung) |
 
 ---
 

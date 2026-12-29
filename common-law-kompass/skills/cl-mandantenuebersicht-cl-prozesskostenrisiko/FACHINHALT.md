@@ -34,8 +34,8 @@ Frage zu Beginn nur ab, was für den naechsten Schritt unverzichtbar ist. Wenn M
 | **Representation** | Vertretung | Tatsachenbehauptung; misrepresentation fuehrt zu rescission / damages, im Unterschied zu Anfechtung § 119 II BGB |
 | **Equity** | Kapital, Eigenkapital | Billigkeitsrechtsprechung mit eigenen Rechtsbehelfen (injunction, specific performance, rescission) |
 | **Specific performance** | Konkrete Leistung | Naturalerfuellungsanspruch — im Common Law Ausnahme, im deutschen Recht Regel (§ 241 I BGB) |
-| **Liquidated damages** | Liquidierter Schaden | Vertraglich vereinbarte Schadenspauschale; nur wirksam wenn "genuine pre-estimate of loss" (UK Cavendish v. Makdessi 2015) |
-| **Penalty** | Strafe | Unzulaessig im Common Law als nicht-genuine pre-estimate; in DE Vertragsstrafe §§ 339 ff. BGB zulässig |
+| **Liquidated damages** | Liquidierter Schaden | Vertraglich vereinbarte Schadenspauschale; in UK seit *Cavendish Square Holding BV v Makdessi* [2015] UKSC 67 wirksam, solange sie ein *legitimate interest* schützt und nicht *out of all proportion* (extravagant/unconscionable) ist (Ablösung des starren *Dunlop*-Tests "genuine pre-estimate of loss"); in den USA nach UCC § 2-718(1) / Restatement (Second) of Contracts § 356 Angemessenheit gemessen am erwarteten oder tatsächlichen Schaden |
+| **Penalty** | Strafe | Im Common Law unzulässige Sekundärklausel mit bloßem Abschreckungs-/Strafcharakter außer Verhältnis zu jedem legitimen Erfüllungsinteresse; in DE Vertragsstrafe §§ 339 ff. BGB grundsätzlich zulässig (Herabsetzung nach § 343 BGB, kaufmännisch § 348 HGB) |
 | **Tort** | Unrecht | Deliktsrecht ohne Generalklausel; einzelne torts (negligence, nuisance, defamation) — vgl. § 823 ff. BGB |
 | **Estoppel** | Sperre | Treu-und-Glauben-Konstrukt für Vertrauensschutz; vergleichbar § 242 BGB, aber technischer |
 | **Privity of contract** | Vertraulichkeit | Vertragsbindung nur für Parteien; UK seit 1999 Contracts (Rights of Third Parties) Act gelockert |

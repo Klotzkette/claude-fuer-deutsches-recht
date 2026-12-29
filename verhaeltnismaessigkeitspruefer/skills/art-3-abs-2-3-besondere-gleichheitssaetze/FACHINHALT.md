@@ -55,8 +55,8 @@ Art. 3 Abs. 2 und Abs. 3 GG sind lex specialis. Greift ein besonderer Gleichheit
 - BVerfGE 89, 276 — Schadensersatz bei Geschlechtsdiskriminierung Vorlaeufer AGG
 - BVerfGE 92, 91 — Feuerwehrabgabe nur für Maenner verfassungswidrig
 - BVerfGE 96, 288 — Sonderschulzuweisung bei Behinderung
-- BVerfGE 121, 241 — Quotenregelung im oeffentlichen Dienst
-- BVerfGE 128, 138 — Vornamenwahl und geschlechtsneutrale Identitaet
+- BVerfGE 121, 241 — Versorgungsabschlag bei Teilzeitbeamten als mittelbare Benachteiligung wegen des Geschlechts
+- BVerfGE 128, 109 — Transsexuellengesetz VI (Ehe- und Eingetragene-Lebenspartnerschafts-Anerkennung, geschlechtliche Identitaet)
 - BVerfGE 147, 1 — Dritte Option bei intersexuellen Personen
 
 ## Fallstricke

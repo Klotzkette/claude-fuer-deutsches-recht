@@ -11,7 +11,7 @@ import tempfile
 import unittest
 
 from insolvenzpraxis_paket import PLUGIN, SCHEME_TAG
-from werkstatt_edition import CASELAW_PIN, URTEILE_PIN, preserved_in_release, proof, restore_reviewed
+from werkstatt_edition import ANKER_PIN, CASELAW_PIN, URTEILE_PIN, preserved_in_release, proof, restore_reviewed
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -84,12 +84,17 @@ class Fundstellen(unittest.TestCase):
             'Terminbericht': 4, 'Kurzdokument': 1, 'Folgezitat': 1,
             'Abweichender Beschluss': 1, 'Fundstelle unbestätigt': 6,
         })
+        corrections = proof(ROOT, ANKER_PIN)
+        self.assertEqual(corrections['base'], '14a5f3ae2a2f2ed22a086d2702bd5feecda8f220')
         evidence = proof(ROOT, URTEILE_PIN)
         self.assertEqual(evidence['base'], '427f0740fb4a64ccff3cf42df5d0ed4a56e9e2ca')
         self.assertEqual(len(evidence['files']), 104)
         changed = set()
         for name, row in evidence['files'].items():
             data = (ROOT / name).read_bytes()
+            # Die 316 Verwendungen vergleichen die beiden historischen Ausgaben.
+            if name in corrections['files']:
+                data = restore_reviewed(name, data, corrections['files'][name], row['plugin'])
             previous = restore_reviewed(name, data, row, row['plugin'])
             self.assertNotEqual(data, previous)
             old, new = previous.splitlines(), data.splitlines()
@@ -136,6 +141,41 @@ class Fundstellen(unittest.TestCase):
         self.assertIn('Bande nach § 30 Abs. 1 Nr. 1 BtMG', text)
         self.assertIn('§ 30 Abs. 1 Nr. 4 BtMG | Unerlaubte Einfuhr', text)
         self.assertIn('§ 30a Abs. 2 Nr. 2', text)
+
+    def test_ankerkorrektur_und_zeilenbindung(self):
+        files = proof(ROOT, ANKER_PIN)['files']
+        self.assertEqual(len(files), 95)
+        bindings = {
+            'gesellschaftsrecht/skills/agio-und-kapitalruecklage/FACHINHALT.md':
+                [71, 101, 102, *range(157, 163)],
+            'fachanwalt-migrationsrecht/skills/aufenthaltstitel-pruefung/FACHINHALT.md': [328],
+            'deutsche-rechtsgeschichte/skills/drg-neu-020-historische-verfassungsvergleiche-als-argumentations/FACHINHALT.md': [39],
+            'beratungshilfe-prozesskostenhilfe/skills/beduerftigkeit-berechnen/SKILL.md': [42, 46],
+        }
+        for name, lines in bindings.items():
+            with self.subTest(name=name):
+                row = files[name]
+                data = (ROOT / name).read_bytes()
+                old = restore_reviewed(name, data, row, row['plugin']).decode().splitlines()
+                new = data.decode().splitlines()
+                self.assertEqual(len(new), len(old))
+                for n in lines:
+                    if name.startswith('deutsche-rechtsgeschichte/'):
+                        # Hier ändert sich der Sammlungsnachweis in der Zitatzeile selbst.
+                        self.assertIn('BVerfGE 95, 96', new[n - 1])
+                        self.assertEqual([key for key, _, _ in MODULE['references']([new[n - 1]])],
+                                         [('BVerfG', '2bvr1851/94', '1996-10-24')])
+                    else:
+                        self.assertEqual(new[n - 1], old[n - 1])
+        for name in files:
+            if name.startswith('verhaeltnismaessigkeitspruefer/'):
+                for line in (ROOT / name).read_text(encoding='utf-8').splitlines():
+                    if 'Bestandsdatenauskunft II' in line:
+                        self.assertIn('BVerfGE 155, 119', line, name)
+            if name.startswith('beratungshilfe-prozesskostenhilfe/') or name.endswith('/beratungshilfe-prozesskostenhilfe.md'):
+                text = (ROOT / name).read_text(encoding='utf-8')
+                self.assertNotIn('10 UF 1456/15', text, name)
+                self.assertNotIn('openjur.de/u/2285973', text, name)
 
     def test_register(self):
         def read(name):

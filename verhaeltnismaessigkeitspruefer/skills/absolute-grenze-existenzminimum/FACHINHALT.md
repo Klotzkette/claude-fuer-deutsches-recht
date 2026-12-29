@@ -26,9 +26,9 @@ Kernaussagen:
 | Entscheidung | Schlagwort | Bedeutung |
 | --- | --- | --- |
 | BVerfGE 132, 134 | Asylbewerberleistungen | Existenzminimum ist migrationspolitisch nicht relativierbar |
-| BVerfGE 137, 34 | Sanktionen SGB II Teil I | Kuerzungen brauchen ein Mindestmass an Sicherung |
-| BVerfGE 152, 68 | Hartz-IV-Sanktionen | 30-Prozent-Kuerzung verfassungsmaessig nur unter strikten Bedingungen, 60- und 100-Prozent-Kuerzungen verfassungswidrig |
-| BVerfGE 153, 1 | Sozialrechtliche Bedarfssaetze | Verfahrensanforderungen weiter konkretisiert |
+| BVerfGE 137, 34 | Regelbedarfs-Ermittlung SGB II/XII | Gesetzgeberischer Gestaltungsspielraum, aber Pflicht zu folgerichtiger und realitaetsgerechter Bedarfsermittlung |
+| BVerfGE 152, 68 | Sanktionen im SGB II (Hartz-IV-Sanktionen) | 30-Prozent-Minderung nur unter strikten Verhaeltnismaessigkeitsanforderungen, 60- und 100-Prozent-Minderungen in der damaligen Form verfassungswidrig |
+| BVerfGE 163, 254 | Sonderbedarfsstufe AsylbLG (§ 2 Abs. 1 Satz 4 Nr. 1 AsylbLG) | Pauschale 10-%-Absenkung für Alleinstehende in Sammelunterkuenften ohne tragfaehige Erkenntnisgrundlage verfassungswidrig |
 
 ## Prüfraster
 
@@ -46,6 +46,6 @@ Die Prüfung Stufe 1 bis 4 entfaellt nicht völlig, aber Stufe 4 wird durch das 
 
 - BVerfGE 125, 175 (Hartz-IV-Urteil, Existenzminimum)
 - BVerfGE 132, 134 (Asylbewerberleistungsgesetz, Existenzminimum)
-- BVerfGE 137, 34 (SGB II-Sanktionen Teil I)
-- BVerfGE 152, 68 (Hartz-IV-Sanktionen Teil II)
-- BVerfGE 153, 1 (Sozialrechtliche Bedarfssaetze)
+- BVerfGE 137, 34 (Regelbedarfs-Ermittlung SGB II/XII)
+- BVerfGE 152, 68 (Sanktionen im SGB II / Hartz-IV-Sanktionen)
+- BVerfGE 163, 254 (Sonderbedarfsstufe Sammelunterkuenfte AsylbLG)

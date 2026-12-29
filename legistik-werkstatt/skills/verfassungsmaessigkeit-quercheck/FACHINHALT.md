@@ -40,11 +40,11 @@ Prüfen pro Adressat:
 
 ## Prüfstation 3 - Art. 3 GG Gleichbehandlung
 
-Bei Ungleichbehandlung: ist sie sachlich gerechtfertigt? Wenn personenbezogen: strenge Prüfung (neue Formel BVerfG E 88 / 87).
+Bei Ungleichbehandlung: ist sie sachlich gerechtfertigt? Wenn personenbezogen: strenge Verhältnismäßigkeitsprüfung nach der Neuen Formel (begründet in BVerfGE 55, 72 [88]; stufenlose Verschärfung bei personenbezogenen Merkmalen in BVerfGE 88, 87 [96]).
 
 ## Prüfstation 4 - Art. 12 GG Berufsfreiheit
 
-Drei-Stufen-Theorie (BVerfGE 7 / 377 Apotheker):
+Drei-Stufen-Theorie (BVerfGE 7, 377 – Apotheken-Urteil):
 - Berufsausübung: leichter zu rechtfertigen
 - Subjektive Zulassung: sachliche Gründe, Verhältnismaessigkeit
 - Objektive Zulassung: überwiegende Interessen der Allgemeinheit

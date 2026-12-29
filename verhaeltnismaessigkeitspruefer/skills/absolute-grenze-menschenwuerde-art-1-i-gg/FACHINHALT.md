@@ -25,13 +25,13 @@ Eine Verletzung liegt vor, wenn der Mensch zum **blossen Objekt** staatlichen Ha
 
 | Konstellation | BVerfG mit Schlagwort | Rechtsfolge |
 | --- | --- | --- |
-| Folter, erniedrigende Behandlung | BVerfGE 1, 332 (Schubhaft) und staendige Rspr | Absolutes Verbot |
+| Folter, grausame oder erniedrigende Strafe/Behandlung | BVerfGE 1, 332 (Vollstreckung sowjetzonales Strafurteil); Art. 1 Abs. 1, Art. 104 Abs. 1 Satz 2 GG | Absolutes Verbot |
 | Aufopferung Unbeteiligter | BVerfGE 115, 118 (Luftsicherheitsgesetz) | Abschuss-Ermaechtigung verfassungswidrig |
 | Lebenslange Freiheitsstrafe | BVerfGE 45, 187 (Lebenslange Freiheitsstrafe) | Nur mit realer Aussicht auf Wiedererlangung der Freiheit |
 | Existenzminimum | BVerfGE 125, 175 (Hartz IV); BVerfGE 132, 134 (Asylbewerberleistungen) | Sozialleistungen müssen menschenwuerdiges Existenzminimum sichern |
 | Sicherungsverwahrung ohne Therapie | BVerfGE 109, 133 (Sicherungsverwahrung I); BVerfGE 128, 326 (Sicherungsverwahrung II) | Verfassungswidrig ohne Abstandsgebot und Therapieangebot |
 | Online-Durchsuchung in Intimbereich | BVerfGE 120, 274 (Online-Durchsuchung) | Kernbereichsschutz, Loeschungspflicht |
-| Aufklaerung NSA-Massueberwachung | BVerfGE 154, 152 (Bestandsdatenauskunft II); BVerfGE 154, 17 (BND-Auslandsaufklaerung) | Strikte Eingriffsschwellen |
+| Auslands-Fernmeldeaufklaerung / Bestandsdaten | BVerfGE 154, 152 (BND-Auslandsaufklaerung); BVerfGE 155, 119 (Bestandsdatenauskunft II) | Bindung deutscher Staatsgewalt im Ausland (Art. 1 Abs. 3 GG), strikte Eingriffsschwellen |
 
 ## Vorgehen in der Prüfung
 
@@ -51,7 +51,7 @@ Siehe `absolute-grenze-wesensgehalt-art-19-ii-gg` und `absolute-grenze-existenzm
 
 ## Quellen mit Schlagwort
 
-- BVerfGE 1, 332 (Folter und erniedrigende Behandlung)
+- BVerfGE 1, 332 (Unmenschliche Strafe / Rechtshilfegrenze Art. 1 Abs. 1 GG)
 - BVerfGE 27, 1 (Mikrozensus-Urteil)
 - BVerfGE 30, 1 (Abhoer-Urteil, Objektformel)
 - BVerfGE 45, 187 (Lebenslange Freiheitsstrafe)
@@ -62,5 +62,5 @@ Siehe `absolute-grenze-wesensgehalt-art-19-ii-gg` und `absolute-grenze-existenzm
 - BVerfGE 125, 175 (Hartz IV, Existenzminimum)
 - BVerfGE 128, 326 (Sicherungsverwahrung II)
 - BVerfGE 132, 134 (Asylbewerberleistungsgesetz)
-- BVerfGE 154, 17 (BND-Auslandsaufklaerung)
-- BVerfGE 154, 152 (Bestandsdatenauskunft II)
+- BVerfGE 154, 152 (BND-Auslandsaufklaerung)
+- BVerfGE 155, 119 (Bestandsdatenauskunft II)

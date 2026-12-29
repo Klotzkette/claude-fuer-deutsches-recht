@@ -1,3 +1,7 @@
+## Rechtsprechungsanker vom 29. Dezember 2026
+
+Fachtexte, Testakten und Werkstattfassungen unterscheiden jetzt unter anderem die Anfangsseite einer Entscheidung von ihrer Randnummer, den früheren Besoldungsmaßstab von der Dreischrittprüfung und die richtlinienkonforme Auslegung von der Rechtsfortbildung. Die Kostenhilfe behandelt frei verfügbares Vorsorgevermögen Selbständiger als offene Einzelfallfrage. Ein [neuer Prüfnachweis](scripts/data/anker-korrektur-20261229.json) erhält die früheren Fassungen und die Zeilenbezüge der datierten Register.
+
 ## Nachprüfung der Rechtsprechung vom 28. Dezember 2026
 
 Alle 86 offenen Fundstellen wurden mit ihren 316 Verwendungen abgeglichen. Die Korrekturen betreffen unter anderem die Ehevertragskontrolle, Verbindlichkeiten bei Liquidation, Betriebsratsanhörung und den Bandenbegriff. Der [Prüfbericht](quality/source-audits/2026-12-28/README.md) nennt die sechs unbestätigten Fundstellen und ihre Ersatzbelege. Die [Einzelbefunde](quality/source-audits/2026-12-28/entscheidungen.tsv) unterscheiden Volltexte, Berichte der Gerichte und mittelbare Nachweise.

@@ -52,7 +52,7 @@ Quelle [eur-lex.europa.eu](https://eur-lex.europa.eu)
 ## Zitierhinweise
 
 - BGH-Entscheidungen mit Aktenzeichen und Datum
-- BVerfGE Band X Rn Y
+- BVerfGE <Band>, <Anfangsseite> (ggf. <konkrete Seite> oder Rn. <Randnummer>)
 - ZPO und BGB ohne Klammerzitate
 
 ## Quellen

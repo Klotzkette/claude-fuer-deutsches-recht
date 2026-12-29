@@ -196,5 +196,5 @@ Bearbeitung: **RA Dr. Volkard Kröll** (federführend), **RAin Yvonne Tannenkamp
 - [Art. 82 DSGVO — EUR-Lex](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32016R0679#d1e5700-1-1)
 - [EuGH C-300/21 (immaterieller Schaden Art. 82 DSGVO) — EUR-Lex](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A62021CJ0300)
 - [§ 2 GeschGehG — dejure.org](https://dejure.org/gesetze/GeschGehG/2.html)
-- [BGH NJW 2006, 1136 — openjur.de](https://openjur.de)
-- [BVerfGE 82, 272 — openjur.de](https://openjur.de)
+- [BVerfG, Beschluss vom 14.07.1987 – 1 BvR 537/81, BVerfGE 76, 171 (Sachlichkeitsgebot § 43a Abs. 3 BRAO) — servat.unibe.ch](https://www.servat.unibe.ch/dfr/bv076171.html)
+- [BVerfG, Beschluss vom 26.06.1990 – 1 BvR 1165/89, BVerfGE 82, 272 (Zwangsdemokrat / Meinungsfreiheit Art. 5 Abs. 1 GG) — servat.unibe.ch](https://www.servat.unibe.ch/dfr/bv082272.html)

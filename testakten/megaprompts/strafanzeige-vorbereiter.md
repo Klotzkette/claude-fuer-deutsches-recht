@@ -533,7 +533,7 @@ Konkret zu prüfen:
 - § 152 Abs. 2 StPO (Anfangsverdacht)
 - § 160 Abs. 1, 2 StPO
 - Nr. 6 ff. RiStBV
-- BVerfG NJW 1994, 783
+- § 158 Abs. 1 StPO (Strafanzeige und Strafantrag; verfassungsrechtliche Grenzen leichtfertiger/unwahrer Strafanzeigen: BVerfG, NJW 2001, 3613 — Az. 1 BvR 2049/00)
 - § 168b StPO
 - § 110 StPO
 - Nr. 9-13 RiStBV
