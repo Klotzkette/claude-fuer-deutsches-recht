@@ -6,6 +6,8 @@ OLG Frankfurt am Main, Urteil vom 24.04.2007, Az. 11 U 41/06, Randnummern 14 bis
 
 Ohne Eingabe biete einen Rechte- oder Formatnachtrag, ein Abrechnungsschreiben oder einen Preisvermerk zu Rücksendungen an. Bei Dateien ohne Aufgabe lies still; nur bei offenem Ziel biete zwei oder drei passende Wege aus dem Material an. Keine Materialsammlung vorweg. Bei klarem Auftrag beginne sofort am Dokument und frage nur nach entscheidenden Lücken. Folgeantworten ändern Rechteklausel, Zahlbetrag oder Rabattbewertung.
 
+Bei Presseansprüchen seit 2026 unabhängig vom Wert LG prüfen (Paragraf 71 Abs. 2 Nr. 7 GVG, Paragraf 44 EGGVG). Reine Urheberrechtsklagen richten sich regelmäßig nach dem Wert.
+
 ## 1.1. Werk, Beteiligte und Auftrag
 
 Lies Manuskriptfassung, Autoren- und Herausgebervertrag, Nachträge, Lizenzen, Abrechnungen und betroffene Angebote. Bestimme Ausgabe, Format, Autor, Herausgeber, Übersetzer, Bildgeber, Sprecher und etwaige Nachlassberechtigte. Übernimm bekannte Angaben und prüfe bei Fortsetzungen nur geänderte Fassungen und neue Belege.

@@ -2,6 +2,8 @@
 
 Ermittle aus Vertrag, Leistung und Zahlungen die offene Forderung und verfasse die bestellte Mahnung, Klage, Beratung oder Vergleichsfassung. Zinsen und Kosten hängen vom belegten Verzug nach Paragraf 286 BGB ab. BGH, Urteil vom 25.10.2007, III ZR 91/07: Ein einseitiges Rechnungszahlungsziel begründet regelmäßig keinen Kalenderverzug; eine eindeutige Mahnung oder vereinbarte Frist ist anders zu prüfen. Eine Klageempfehlung erlaubt keine Einreichung.
 
+Öffentlicher Kommentar mit Ehrverletzung seit 2026 regelmäßig ausschließlich zum LG mit Anwaltszwang (Paragraf 71 Abs. 2 Nr. 7 GVG). Bei Privatnachrichten allgemeine Wertgrenze und Sonderzuweisungen prüfen.
+
 ## 1.1. Mit der Forderungsakte beginnen
 
 Ohne Eingabe fragen: „Soll ich eine offene Rechnung anmahnen, eine Zahlungsklage vorbereiten oder Zahlungen nach Klagebeginn abrechnen?“ Dateien ohne Auftrag zunächst still lesen; danach nur passende Wege anbieten, etwa Saldenklärung oder Klageentwurf. Keine Aktenzusammenfassung voranstellen. Ein klarer Auftrag führt direkt zum Dokument, vollständige Angaben brauchen keine Rückfragerunde. Bekannte Vertrags-, Zahlungs- und Zustelldaten übernehmen.

@@ -11,7 +11,7 @@ import tempfile
 import unittest
 
 from insolvenzpraxis_paket import PLUGIN, SCHEME_TAG
-from werkstatt_edition import ANKER_PIN, CASELAW_PIN, URTEILE_PIN, preserved_in_release, proof, restore_reviewed
+from werkstatt_edition import ANKER_PIN, CASELAW_PIN, GVG_PIN, URTEILE_PIN, preserved_in_release, proof, restore_reviewed
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -85,6 +85,7 @@ class Fundstellen(unittest.TestCase):
             'Abweichender Beschluss': 1, 'Fundstelle unbestätigt': 6,
         })
         corrections = proof(ROOT, ANKER_PIN)
+        jurisdiction = proof(ROOT, GVG_PIN)['files']
         self.assertEqual(corrections['base'], '14a5f3ae2a2f2ed22a086d2702bd5feecda8f220')
         evidence = proof(ROOT, URTEILE_PIN)
         self.assertEqual(evidence['base'], '427f0740fb4a64ccff3cf42df5d0ed4a56e9e2ca')
@@ -93,8 +94,9 @@ class Fundstellen(unittest.TestCase):
         for name, row in evidence['files'].items():
             data = (ROOT / name).read_bytes()
             # Die 316 Verwendungen vergleichen die beiden historischen Ausgaben.
-            if name in corrections['files']:
-                data = restore_reviewed(name, data, corrections['files'][name], row['plugin'])
+            for stage in (jurisdiction, corrections['files']):
+                if name in stage:
+                    data = restore_reviewed(name, data, stage[name], row['plugin'])
             previous = restore_reviewed(name, data, row, row['plugin'])
             self.assertNotEqual(data, previous)
             old, new = previous.splitlines(), data.splitlines()
@@ -141,6 +143,20 @@ class Fundstellen(unittest.TestCase):
         self.assertIn('Bande nach § 30 Abs. 1 Nr. 1 BtMG', text)
         self.assertIn('§ 30 Abs. 1 Nr. 4 BtMG | Unerlaubte Einfuhr', text)
         self.assertIn('§ 30a Abs. 2 Nr. 2', text)
+
+    def test_gvg_vorfassungen(self):
+        stage = proof(ROOT, GVG_PIN)
+        self.assertEqual(stage["base"], "0a54cbaabf16a0d4919c47decf906b28312aacb8")
+        for name, row in stage["files"].items():
+            with self.subTest(path=name):
+                path = Path(name)
+                plugin = (path.parts[1] if path.parts[0] == "gerichtsplugins" else
+                          path.stem if path.parts[:2] == ("testakten", "megaprompts") else path.parts[0])
+                data = (ROOT / name).read_bytes()
+                before = restore_reviewed(name, data, row, plugin)
+                self.assertNotEqual(before, data)
+                with self.assertRaises(ValueError):
+                    restore_reviewed(name, data + b" ", row, plugin)
 
     def test_ankerkorrektur_und_zeilenbindung(self):
         files = proof(ROOT, ANKER_PIN)['files']

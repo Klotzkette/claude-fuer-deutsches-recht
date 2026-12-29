@@ -129,6 +129,8 @@ Verifiziert:
   Geschaeftsstelle: ...
 ```
 
+Für das spätere Streitgericht, getrennt vom Mahngericht, den Klagegrund feststellen. Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## Quellen
 - GVG Paragraf 23, Paragraf 71 [gesetze-im-internet.de/gvg/](https://www.gesetze-im-internet.de/gvg/)
 - ZPO Paragrafen 12-32, Paragraf 38 [gesetze-im-internet.de/zpo/](https://www.gesetze-im-internet.de/zpo/__12.html)

@@ -97,6 +97,8 @@ Das Plugin funktioniert vollständig ohne beide Integrationen; diese sind additi
 | **Hauptjustiziar / Leiter Rechtsabteilung** | Schneller Portfoliostatus, Tiefeneinblick in einzelne Mandate |
 | **Außenanwalt** | Per-Mandat-Verlaufsdokumentation, Schriftsatzentwürfe, Fristen |
 
+Für Klagen wegen eines Kommentars, einer Bewertung oder eines Fotos hilft die [Prüfung der Zuständigkeit](references/veroeffentlichungen-und-zustaendigkeit.md) mit Beispielen, Übergangsregel und Gerichtsentscheidungen.
+
 ## Anwendungsbereich
 
 Das Plugin deckt das **deutsche Zivilprozessrecht (ZPO)** als Kernbereich ab und enthält spezialisierte Skills für:

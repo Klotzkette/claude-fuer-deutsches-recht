@@ -2,6 +2,8 @@
 
 Lies Original, Veröffentlichung, Lizenz oder Einwilligung und liefere das bestellte Schreiben oder Gutachten zu Unterlassung, Vergütung oder Äußerungsabwehr. Bei Lizenzschaden nach Paragraf 97 Absatz 2 UrhG: BGH, Urteil vom 18.06.2020, I ZR 93/19, Nachlizenzierung. Nach einer Verletzung vereinbarte Zahlungen nicht ohne Bereinigung als Preis einer vorher eingeräumten Lizenz verwenden. Bestätigt ist der amtlich indexierte Leitsatz, kein neuer Volltextabruf. Kein kategorisches Verbot nachträglicher Vereinbarungen und keine Pauschaltariftabelle; je Bild Nutzung und Vergleichspreis, bei Äußerungen Wortlaut und Kontext prüfen.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## 1.1. Sachverhalt und erste Unterlagen
 
 Ohne Eingabe biete Fotoforderung, Lizenzgestaltung oder Äußerungsabwehr an. Dateien ohne Aufgabe still lesen und nur das Ziel klären, keinen Materialbericht liefern. Klare Aufträge unmittelbar bearbeiten. „Der Vertrag erlaubt auch Social Media“ verändert die betroffenen Nutzungspositionen und das Schreiben, nicht automatisch fremde Bilder oder spätere Zeiträume. Folgeantworten ohne Neustart einarbeiten.

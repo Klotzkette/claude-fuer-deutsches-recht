@@ -32,9 +32,9 @@ Vor dem Amtsgericht können Sie sich grundsätzlich **selbst** vertreten. Das ne
 
 ### Schritt 1 — Welches Gericht?
 
-- AG (Zivilkammer): Kein Anwaltszwang.
+- Amtsgericht im gewöhnlichen Zivilprozess. Selbstvertretung grundsätzlich möglich (§ 79 Abs. 1 ZPO).
 - AG (Familiengericht) in Ehesachen, Versorgungsausgleich, Folgesachen: **Anwaltszwang nach § 114 FamFG**.
-- AG (Familiengericht) in isolierten Unterhaltssachen ohne Verbund: Kein Anwaltszwang, **aber** in der Praxis schwierig ohne Anwalt.
+- In selbständigen Familienstreitsachen wie Unterhaltsverfahren grundsätzlich anwaltliche Vertretung (§ 114 Abs. 1 FamFG). Ausnahmen nach Abs. 4 prüfen.
 - LG, OLG, BGH: Anwaltszwang nach § 78 ZPO.
 
 ### Schritt 2 — Welcher Antrag?
@@ -43,9 +43,9 @@ Selbst vor LG/OLG können Sie folgende Antraege **selbst** stellen:
 
 - Antrag auf Prozesskostenhilfe (§ 78 Abs. 3 ZPO).
 - Antrag auf Ablehnung eines Richters (§§ 42 ff. ZPO).
-- Einlegung von Rechtsmitteln gegen Versaeumnisurteile (§ 338 ZPO) durch Einspruch, das ist **kein Rechtsmittel** im technischen Sinn.
+- Eine einstweilige Verfügung kann unter den Voraussetzungen von § 78 Abs. 3, §§ 936, 920 Abs. 3 ZPO zu Protokoll beantragt werden.
 
-Aber Achtung: Die **Begruendung** eines Rechtsmittels vor LG/OLG (z. B. Berufungsbegruendung) braucht einen Anwalt.
+Beim Landgericht brauchen Sie grundsätzlich schon für den Einspruch gegen ein Versäumnisurteil und für die Einlegung einer Berufung einen Anwalt (§§ 78, 340, 519 ZPO). Klären Sie die Frist sofort.
 
 ### Schritt 3 — Berufung gegen AG-Urteil?
 
@@ -57,7 +57,7 @@ Nur weil kein Anwaltszwang besteht, ist Selbstvertretung nicht immer klug. Bei k
 
 ### Schritt 5 — Bevollmaechtigter ohne Anwaltszulassung?
 
-Vor dem AG können Sie sich auch durch eine andere Person vertreten lassen, wenn keine geschäftsmäßige Rechtsberatung vorliegt (§ 79 Abs. 2 ZPO):
+Vor dem AG dürfen Sie sich ausschließlich durch die gesetzlich zugelassenen Personen vertreten lassen. Prüfen Sie Personenkreis und Voraussetzungen einschließlich der erforderlichen Unentgeltlichkeit im jeweiligen Fall (§ 79 Abs. 2 ZPO). Beispiele sind
 
 - Volljaehrige Familienangehoerige.
 - Mitarbeiter Ihres Unternehmens.
@@ -70,6 +70,8 @@ Vor dem AG können Sie sich auch durch eine andere Person vertreten lassen, wenn
 - **§ 114 FamFG bei Ehesachen**: Sie können keine Ehescheidung selbst betreiben. Hier ist Anwalt **zwingend**. Auch wenn die Scheidung einvernehmlich ist, brauchen mindestens Sie selbst (oder im Verbund mit Folgesachen) einen Anwalt.
 - **Rechtsmittel**: Berufung vor LG ist Anwaltszwang. Wenn Sie im AG-Prozess unsicher sind, ob Sie verlieren werden, planen Sie das Anwalts-Risiko für die Berufung ein.
 - **Schriftsaetze**: Auch ohne Anwaltszwang müssen Schriftsaetze formale Mindestanforderungen erfuellen — Antrag, Vortrag, Beweis. Skill `klageschrift-pflichtbestandteile-253-zpo`.
+
+Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (§ 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (§ 78 Abs. 1 ZPO). Bei Zustellung einer LG-Klage umgehend anwaltliche Vertretung für die fristgerechte Verteidigungsanzeige organisieren. Bei einer privaten Direktnachricht zunächst andere Sonderzuweisungen und den Zuständigkeitswert prüfen.
 
 ## Typische Fehler
 

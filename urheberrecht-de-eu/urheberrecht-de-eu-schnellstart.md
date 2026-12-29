@@ -36,7 +36,7 @@ Unterricht, Forschung, Privatkopie, Berichterstattung, Parodie, Pastiche und Tex
 
 ## 1.4. Ansprüche und Vertrag ausformulieren
 
-Bei einer Beanstandung Unterlassung und Schadensersatz nach Paragraf 97 UrhG trennen; Verschulden nicht für beide gleich behandeln. Für Paragraf 97a UrhG Berechtigung, konkrete Nutzung, Forderungen und Abmahnung abgleichen. Reichweite und Vertragsstrafe einer geforderten Unterlassungserklärung prüfen, nicht ungeprüft übernehmen. Ansprüche auf Auskunft, Kosten oder Löschung benötigen ihre eigenen Voraussetzungen.
+Unterlassung und verschuldensabhängigen Schadensersatz nach Paragraf 97 UrhG trennen. Nach Paragraf 97a UrhG Berechtigung, Nutzung, Forderung und Abmahnung abgleichen. Erklärung und Vertragsstrafe prüfen. Auskunft, Kosten und Löschung einzeln begründen. Reine Fotolizenzklage nach Wert, öffentliche Bildnisverletzung seit 2026 zum LG (Paragraf 71 Abs. 2 Nr. 7 GVG).
 
 Miturheber: Paragraf 8 Absatz 2 UrhG erlaubt eigene Verletzungsklage, aber nur Leistung an alle. [EuGH, Urteil vom 18.12.2025, Az. C-182/24, SACD](https://juris.curia.europa.eu/juris/document/document.jsf?docid=307234&doclang=DE), Rn. 58 bis 78: Beteiligungsregeln dürfen Klagen nicht unmöglich oder übermäßig schwer machen. Bei fehlenden Erben Suchaufwand und nationalen Klageweg prüfen, Antrag anpassen. Französischer Verfahrensfall, keine alleinige Lizenzierungsbefugnis.
 

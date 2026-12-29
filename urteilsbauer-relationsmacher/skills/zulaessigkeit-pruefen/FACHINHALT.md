@@ -29,7 +29,7 @@ Schritt-für-Schritt Prüfung der Zulässigkeit nach klassischem Schema.
 1. **Rechtsweg (§ 13 GVG):** Ist die ordentliche Gerichtsbarkeit eröffnet (kein Arbeits-, Verwaltungs- oder Sozialrecht)?
 2. **Internationale Zuständigkeit:** Auslandsbezug → EuGVVO oder nationales IPR-Zuständigkeitsrecht.
 3. **Örtliche Zuständigkeit (§§ 12 ff. ZPO):** Allgemeiner oder besonderer Gerichtsstand?
-4. **Sachliche Zuständigkeit (§§ 23, 71 GVG):** Streitwert bestimmen → AG oder LG?
+4. **Sachliche Zuständigkeit (§§ 23, 71 GVG):** Sonderzuweisung vor Streitwert prüfen. AG oder LG?
 5. **Partei- und Prozessfähigkeit (§§ 50, 51 ZPO):** Beide Parteien rechtsfähig und prozessfähig?
 6. **Anwaltszwang (§ 78 ZPO):** Vor LG und höheren Gerichten zwingend.
 7. **Rechtsschutzbedürfnis:** Allgemeines Feststellungsinteresse (§ 256 ZPO) — nur bei Feststellungsklage.
@@ -51,7 +51,7 @@ Schritt-für-Schritt Prüfung der Zulässigkeit nach klassischem Schema.
 
 Die Klage ist zulässig.
 
-**Rechtsweg:** Der ordentliche Rechtsweg nach § 13 GVG ist eröffnet. [Alternativ: Verwiesen nach § 281 ZPO.]
+**Rechtsweg:** Der ordentliche Rechtsweg nach § 13 GVG ist eröffnet. [Ist ein anderer Rechtsweg eröffnet, § 17a GVG prüfen.]
 
 **Sachliche Zuständigkeit:** Das Amtsgericht [ORT] ist sachlich zuständig nach § 23 Nr. 1 GVG,
 da der Streitwert [BETRAG] EUR beträgt und damit die aktuelle Grenze von 10.000 EUR nicht überschreitet; Übergangsfälle und Sonderzuständigkeiten sind gesondert geprüft.
@@ -87,3 +87,5 @@ da der Streitwert [BETRAG] EUR beträgt und damit die aktuelle Grenze von 10.000
 Tabelle: Prüfpunkt / Norm / Ergebnis / Begründung.
 
 > Quellenregel: Entscheidungen nur nach Prüfung einer amtlichen oder frei zugänglichen Quelle mit Gericht, Entscheidungsform, Datum, Aktenzeichen und tragender Aussage ausgeben.
+
+Bei seit dem 01.01.2026 anhängigen Verfahren vor der Wertprüfung § 71 Abs. 2 Nr. 7 GVG prüfen. Eine Klage wegen öffentlicher Verletzung des Persönlichkeitsrechts gehört regelmäßig auch bei 500 Euro ausschließlich vor das LG mit grundsätzlichem Anwaltszwang (§ 78 Abs. 1 ZPO). Bei Individualkommunikation im abgrenzbaren Kreis und rein urheberrechtlicher Bildnutzung bleibt es vorbehaltlich anderer Sonderzuweisungen bei der Wertzuständigkeit. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (§ 23 Nr. 1, § 71 Abs. 1 GVG). War das Verfahren vor dem 01.01.2026 anhängig, gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (§ 44 EGGVG).

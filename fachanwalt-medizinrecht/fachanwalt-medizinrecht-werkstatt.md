@@ -54,6 +54,8 @@ Im Vertragsarztrecht Versorgungsstatus, Ermächtigung oder Zulassung nach Paragr
 
 ## 1.7. Honorar, Apotheke und Werbung
 
+Trenne Klage wegen eines Behandlungsfehlers und Ehrschutz gegen eine öffentliche Arztbewertung. Bei Anhängigkeit ab 01.01.2026 ist das Landgericht für Streitigkeiten aus Heilbehandlungen nach Paragraf 71 Abs. 2 Nr. 9 GVG, für Persönlichkeitsrechtsverletzungen durch die veröffentlichte Rezension regelmäßig nach Paragraf 71 Abs. 2 Nr. 7 GVG unabhängig vom Wert ausschließlich zuständig. Eine vertrauliche Beschwerde in der Praxis fällt aus Nr. 7 heraus. Die Schweigepflicht gilt auch bei öffentlichen Antworten. Paragraf 44 EGGVG und anwaltliche Vertretung nach Paragraf 78 ZPO prüfen.
+
 Bei Honorarfragen Leistungsdatum, erbrachte Leistung, Rechnung und Vereinbarung mit Paragraf 1, Paragraf 2, Paragraf 4, Paragraf 5, Paragraf 6 und Paragraf 12 GOÄ abgleichen, soweit einschlägig. Gebührenanspruch gegen den Patienten und Erstattung durch dessen Versicherer trennen. Eine Reformvorlage ist keine geltende Gebührenordnung.
 
 Bei Arzneimittelabgabe Verschreibungspflicht nach Paragraf 48 AMG, Dringlichkeitsweg nach Paragraf 4 AMVV und Abgabeprüfung nach Paragraf 17 ApBetrO unterscheiden. Betäubungsmittelrecht nur bei entsprechendem Produkt anwenden. Retaxation folgt nicht automatisch jeder berufsrechtlichen Abweichung; maßgeblichen Versorgungsvertrag lesen.

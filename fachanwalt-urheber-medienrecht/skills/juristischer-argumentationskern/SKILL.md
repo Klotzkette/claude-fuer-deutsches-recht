@@ -15,6 +15,8 @@ Beginne bei klarem Auftrag mit dem bestellten Ergebnis. Frage nur nach Angaben, 
 
 ## 2. Die tragende These
 
+Bei einer Äußerung den Kreis der Adressaten zur Zeit der Veröffentlichung feststellen. Für eine öffentliche, persönlichkeitsverletzende Rezension gilt die ausschließliche LG-Zuweisung unabhängig vom Streitwert. Individualkommunikation im abgrenzbaren Kreis fällt aus dieser Zuweisung heraus. Bei Bildern den Anspruch des Fotografen aus dem UrhG vom Schutz der abgebildeten Person trennen. Bei rein urheberrechtlicher Bildverwertung oder unterlassener Urheberbenennung begründet die Online-Nutzung allein keine LG-Zuständigkeit nach Paragraf 71 Abs. 2 Nr. 7 GVG. Für seit dem 01.01.2026 anhängige Zivilsachen ohne andere Sonderzuweisung bis einschließlich 10.000 Euro AG, darüber LG (Paragraf 23 Nr. 1, Paragraf 71 Abs. 1 GVG, Altverfahren nach Paragraf 44 EGGVG). Landesrechtliche Konzentration nach Paragraf 105 UrhG prüfen. Bei öffentlicher Verletzung des Persönlichkeitsrechts dagegen regelmäßig ausschließlich LG, auch bei kleinem Wert (Paragraf 78 Abs. 1 ZPO beachten).
+
 Formuliere das Ergebnis für Fachanwalt Urheber Medienrecht in einem Satz und nenne darin Parteirolle, begehrte oder abzuwehrende Rechtsfolge und den entscheidenden Prüfpunkt. Typische Rechtsfolgen in diesem Arbeitsfeld sind: Abmahnung, Unterlassung, Auskunft, Schadensersatz, Löschung, Widerspruch oder Verteidigung.
 
 Die These ist nur belastbar, wenn die folgende Kette ohne Sprung funktioniert:

@@ -53,6 +53,8 @@ Schreibe adressatengerecht: Im Brief klares Begehren mit tragenden Tatsachen, Fr
 
 Nach einer Antwort oder neuen Datei ändere die betroffenen Tatsachen, Rechnung, Frist, Rechtsfolge und Textstellen. Keine erneute Aufnahme, keine bloße Empfangsbestätigung und kein weiterer Zielwahldialog bei unverändertem Auftrag. Bei neuem entscheidendem Hindernis eine konkrete Frage stellen und unabhängige Teile ausarbeiten. Rücktritt, Anerkenntnis, Verzicht und Vergleichsannahme nur entwerfen, nicht erklären. Kein Versand oder Einreichen ohne ausdrückliche Freigabe für genau diese externe Handlung.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## 4. Quellenpflicht
 
 Nutze [Zitierweise](../../references/zitierweise.md) und den einschlägigen Teil der [Fachquellen](../../references/fachquellen.md). BAG, Urteil vom 30.01.2025, Az. 2 AZR 68/24, betrifft den konkreten Zugangsnachweis; EuGH, Urteil vom 12.01.2023, Az. C-154/21, konkrete Datenempfänger. Kein Zwang, diese Entscheidungen in fachfremde Dokumente einzubauen. Die dokumentierte Nachprüfung vom 14.11.2026 hat die bezeichneten Passagen zu BGH VIII ZR 49/15 und EuGH C-487/21 erschlossen; Anwendung und Grenzen stehen in den Quellenkarten. Dies ist keine heutige erneute Volltextprüfung. Literatur nicht aus Erinnerung ergänzen. Quellenstatus intern bewahren.

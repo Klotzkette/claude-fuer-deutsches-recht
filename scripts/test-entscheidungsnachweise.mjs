@@ -11,6 +11,21 @@ const name = 'allgemeines-notariat/allgemeines-notariat-werkstatt.md';
 const current = readFileSync(join(root, name));
 const { plugin, after_sha256: expected } = records.citations[name];
 
+test('GVG-Nachtrag wahrt die Kette bis vor die frühere Rechtsprechungsprüfung', () => {
+  const file = 'prozessrecht/prozessrecht-werkstatt.md';
+  const data = readFileSync(join(root, file));
+  const row = records.gvg[file];
+  const prior = records.caseLaw[file];
+  assert.equal(row.before_sha256, prior.after_sha256);
+  for (const sha of [row.after_sha256, row.before_sha256, prior.before_sha256]) {
+    assert.equal(reviewedWorkshop(records, file, row.plugin, data, sha), true);
+    for (const stage of ['gvg', 'caseLaw']) {
+      const damaged = { ...records, [stage]: { [file]: { ...records[stage][file], reverse: [] } } };
+      assert.equal(reviewedWorkshop(damaged, file, row.plugin, data, sha), false);
+    }
+  }
+});
+
 test('Kostenhilfe behält die geprüfte Fassung vor der Ankerkorrektur', () => {
   const file = 'beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.md';
   const data = readFileSync(join(root, file));

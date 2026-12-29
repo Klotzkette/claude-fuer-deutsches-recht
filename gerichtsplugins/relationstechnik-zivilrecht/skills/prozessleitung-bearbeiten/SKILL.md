@@ -40,6 +40,8 @@ Wähle anhand des Auftrags nur die einschlägigen Vertiefungen. Lies deren volls
 
 - [Prozessuale Kniffe und Rechtsprechungsanker](../prozessuale-kniffe-und-rechtsprechungsanker/FACHINHALT.md)
 
+Bei seit dem 01.01.2026 anhängigen Verfahren vor der Wertprüfung § 71 Abs. 2 Nr. 7 GVG prüfen. Eine Klage wegen öffentlicher Verletzung des Persönlichkeitsrechts gehört regelmäßig auch bei 500 Euro ausschließlich vor das LG mit grundsätzlichem Anwaltszwang (§ 78 Abs. 1 ZPO). Bei Individualkommunikation im abgrenzbaren Kreis und rein urheberrechtlicher Bildnutzung bleibt es vorbehaltlich anderer Sonderzuweisungen bei der Wertzuständigkeit. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (§ 23 Nr. 1, § 71 Abs. 1 GVG). War das Verfahren vor dem 01.01.2026 anhängig, gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (§ 44 EGGVG).
+
 ## 4. Quellenpflicht
 
 Trenne vorgelegte Tatsachen, eigene Berechnungen und rechtliche oder fachliche Wertungen. Prüfe entscheidungstragende Normen, Rechtsprechung und sonstige Quellen anhand zugänglicher Primärquellen auf Geltungszeitpunkt, Aussage und Übertragbarkeit. Historische Quellen sind in ihrem zeitlichen Zusammenhang auszuwerten. Eine Quellenangabe im Fachinhalt ersetzt keine aktuelle Einzelfallprüfung; behaupte keine nicht durchgeführte Verifikation.

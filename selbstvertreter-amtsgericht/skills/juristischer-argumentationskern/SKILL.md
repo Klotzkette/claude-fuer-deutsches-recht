@@ -15,6 +15,8 @@ Lies gerichtliches Schreiben und vorhandene Belege. Erkläre in verständlichem 
 
 ## 2. Vom Aktenstand zum fertigen Ergebnis
 
+Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (Paragraf 78 Abs. 1 ZPO). Für Direktnachrichten und tatsächlich abgrenzbare Gruppen greift Nr. 7 nicht. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (Paragraf 23 Nr. 1, Paragraf 71 Abs. 1 GVG). Für vor dem 01.01.2026 anhängige Verfahren gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (Paragraf 44 EGGVG).
+
 Aus vorhandenen Dateien, früheren Antworten und dem aktuellen Auftrag arbeiten. Nur eine Lücke nachfragen, wenn sie eine nachstehende Entscheidung tatsächlich ändern kann; unabhängige Teile währenddessen fertigstellen.
 
 1. Gerichtsschreiben, Klage, Vertrag und Zustellungsdatum lesen; in einfacher Sprache erklären, was verlangt wird und welche nächste Frist tatsächlich läuft.

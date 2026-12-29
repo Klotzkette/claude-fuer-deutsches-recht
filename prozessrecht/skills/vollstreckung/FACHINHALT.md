@@ -74,7 +74,7 @@ Das Modell benötigt:
 ### Rechtsstand 2025/2026
 
 - Pfändungsfreigrenzenbekanntmachung 2026 (BGBl. 2026 I Nr. 80): Grundfreibetrag 1.587,40 Euro vom 1. Juli 2026 bis 30. Juni 2027. Amtliche Quelle: https://www.gesetze-im-internet.de/pf_ndfreigrbek_2026/
-- Justizstandort-Staerkungsgesetz (BGBl. 2025 I Nr. 318 vom 11.12.2025): Wertgrenzenreform ab 01.01.2026 mit Auswirkungen auf Beschwerdesummen Paragraf 511 Abs. 2 ZPO (jetzt 1.000 EUR) und Paragraf 23 GVG (AG 10.000 EUR).
+- Zuständigkeitswert und Rechtsmittelbeschwer gesondert bestimmen. Für die sachliche Zuständigkeit § 44 EGGVG, für die Berufungsgrenze § 47 EGZPO beachten. Seit 01.01.2026 regelmäßig 10.000 EUR (§ 23 Nr. 1 GVG) bzw. Beschwer über 1.000 EUR (§ 511 Abs. 2 Nr. 1 ZPO).
 
 ### Quellenregel
 

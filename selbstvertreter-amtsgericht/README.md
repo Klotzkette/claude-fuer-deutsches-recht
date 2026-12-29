@@ -74,6 +74,8 @@ Jede Akte ist getrennt als lesbares Gesamt-PDF, ZIP mit Originaldateien und ZIP 
 Wenn du das hier öffnest, willst du deinen Fall strukturieren, die einschlägigen Normen prüfen und ein verwertbares Arbeitsprodukt erhalten.
 ## Für wen?
 
+Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (§ 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (§ 78 Abs. 1 ZPO). Für Direktnachrichten und tatsächlich abgrenzbare Gruppen greift Nr. 7 nicht. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (§ 23 Nr. 1, § 71 Abs. 1 GVG). War das Verfahren vor dem 01.01.2026 anhängig, gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (§ 44 EGGVG).
+
 - Sie wollen eine Geldforderung bis zur Wertgrenze des Paragrafen 23 Nummer 1 GVG einklagen (seit 01.01.2026: 10.000 EUR). Besondere Zuständigkeiten bleiben gesondert zu prüfen.
 - Sie sind verklagt worden und wollen sich selbst verteidigen.
 - Sie wollen eine Wohnraummietsache, Reisemängel oder einen anderen Zivilstreit bearbeiten. Familienunterhalt ist dagegen eine Familiensache: Dort gelten eigene Verfahrensregeln und grundsätzlich Anwaltszwang nach Paragraf 114 FamFG; Ausnahmen müssen konkret geprüft werden.

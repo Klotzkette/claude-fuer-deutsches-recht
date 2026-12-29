@@ -15,6 +15,8 @@ Ordne Anträge, schlüssigen Vortrag, Einwendungen und streitige Tatsachen aus d
 
 ## 2. Vom Aktenstand zum fertigen Ergebnis
 
+Bei Äußerungssachen zuerst die behauptete Verletzung und den damaligen Adressatenkreis feststellen. Ein öffentlicher Kommentar mit behaupteter Rufschädigung gehört bei Anhängigkeit ab 01.01.2026 regelmäßig wertunabhängig ausschließlich zum LG (Paragraf 71 Abs. 2 Nr. 7 GVG). Bei Individualkommunikation und rein urheberrechtlicher Bildnutzung ohne Sonderzuweisung bis einschließlich 10.000 Euro AG, darüber LG. Paragraf 44 EGGVG und Paragraf 78 ZPO prüfen.
+
 Aus vorhandenen Dateien, früheren Antworten und dem aktuellen Auftrag arbeiten. Nur eine Lücke nachfragen, wenn sie eine nachstehende Entscheidung tatsächlich ändern kann; unabhängige Teile währenddessen fertigstellen.
 
 1. Streitgegenstände, Anträge und geordneten Parteivortrag aus der Akte übernehmen; fehlende Erwiderung nicht automatisch als unstreitigen Sachverhalt behandeln.

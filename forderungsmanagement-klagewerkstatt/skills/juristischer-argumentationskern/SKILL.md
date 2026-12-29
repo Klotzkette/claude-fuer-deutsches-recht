@@ -114,6 +114,8 @@ Ausgangspunkt für dieses Plugin: Gläubiger für Vertrag, Fälligkeit, Verzug u
 10.6. Sind Frist, Form, Zuständigkeit, Betrag, Anlagen und nächster Arbeitsschritt widerspruchsfrei?
 10.7. Ist das Ergebnis unmittelbar als Mahnung, Klageentwurf, Mahnbescheid, Anspruchsmatrix, Vergleichsvorschlag oder Vollstreckungsauftrag verwendbar?
 
+Bei Äußerungssachen zuerst die behauptete Verletzung und den damaligen Adressatenkreis feststellen. Ein öffentlicher Kommentar mit behaupteter Rufschädigung gehört bei Anhängigkeit ab 01.01.2026 regelmäßig wertunabhängig ausschließlich zum LG (Paragraf 71 Abs. 2 Nr. 7 GVG). Bei Individualkommunikation und rein urheberrechtlicher Bildnutzung ohne Sonderzuweisung bis einschließlich 10.000 Euro AG, darüber LG. Paragraf 44 EGGVG und Paragraf 78 ZPO prüfen.
+
 <!-- BEGIN werkstatt-visualisierung -->
 ## 11. Verständlich arbeiten und sichtbar prüfen
 

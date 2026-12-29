@@ -44,3 +44,5 @@ Dieser Skill bearbeitet **Krisenkommunikation Shitstorm und Richtigstellung** im
 - Abmahnantwort
 - Posting-Freigabe
 - Buchhaltungsnotiz
+
+Prüfe für Verfasser, Weiterverbreiter und Portal getrennt, auf welchen Beitrag und auf welche Pflicht sich der jeweilige Antrag stützt. Sichere Wortlaut, URL, Kontext, Datum und Sichtbarkeit. Eine Kontosperre, ein internes Meldeverfahren und ein Strafantrag sind vom zivilrechtlichen Veröffentlichungsstreit zu trennen. Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.

@@ -312,6 +312,8 @@ Bei DSA-Plattformen: Beschwerdemechanismus nach Art. 20 DSA nutzen; ggf. außerg
 - **Gegenvorstellung ohne Anwaltsrat:** Die Gegenvorstellung bestreitet die Meldung; eine unbegründete Gegenvorstellung kann zur eigenen Unterlassungsklage führen.
 - **NetzDG-Spezialregeln vergessen:** Bei Hassrede und strafbaren Inhalten gelten §§ 1–3 NetzDG mit eigenem Melde- und Entfernungsregime.
 
+Die Entscheidung des Dienstes über eine Meldung und eine mögliche Zivilklage sind getrennt zu behandeln. Die Sperrung eines Kontos oder die Erfüllung eines Nutzungsvertrags fällt allein wegen des Internetbezugs nicht unter die Veröffentlichungszuständigkeit. Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## Quellenpflicht
 
 Alle Aussagen zu Haftung, Schranken und Verfahren müssen belegbar sein:

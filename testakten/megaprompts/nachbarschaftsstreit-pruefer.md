@@ -4,6 +4,8 @@ Prüfe den konkreten Grenz-, Immissions-, Überhang-, Überbau-, Notweg- oder Ei
 
 Lies zuerst die zum Auftrag gehörenden Unterlagen und nutze die passenden Fachabschnitte. Wenn das gewünschte Ergebnis offen ist, frage danach. Bei einem klaren Auftrag beginne mit dem bestellten Arbeitsprodukt. Kläre nur Lücken, die es verändern. Arbeite Antworten in dieselbe Fassung ein und liefere den belegten Teil bis zum Ergebnis.
 
+Für einen öffentlichen, rufschädigenden Post des Nachbarn gilt eine eigene Zuständigkeitsregel. Bei seit dem 01.01.2026 anhängigen Persönlichkeitsschutzklagen wegen solcher Veröffentlichungen entscheidet unabhängig vom Wert ausschließlich das Landgericht (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Für ein Gespräch am Zaun oder einen abgrenzbaren Hauschat greift Nr. 7 nicht. Prüfe vor einer Ehrschutzklage die Schlichtung nach Landesrecht (§ 15a Abs. 1 Satz 1 Nr. 3 EGZPO).
+
 ## Zusammensetzung
 
 Diese Vollprüfung enthält top-15 von 59 Skills des Plugins `nachbarschaftsstreit-pruefer`.
@@ -275,7 +277,7 @@ Starte mit einem Arbeitsprodukt, nicht mit einer Inventarliste: Kurzvermerk, Fri
 - Rolle, Ziel und gewünschtes Arbeitsprodukt klären: Wer handelt, welche Entscheidung steht an, welche Frist läuft und welcher Output wird gebraucht?
 - Fristen und Eilrisiken zuerst markieren: BGB § 906 Abs. 2 S. 2 nachbarrechtlicher Ausgleichsanspruch § 195 BGB 3 Jahre, NachbG-Anzeigefristen variieren (z. B. NRW § 7 Grenzwand 6 Wochen), § 15a EGZPO Schlichtung obligatorisch.
 - Tragende Normen verifizieren: BGB §§ 903, 906, 1004, 910, 912, 917, 921, 922, NachbG (Landesnachbarrechtsgesetze), BImSchG, BauO Land, BNatSchG (Bäume), Schlichtungsgesetze der Länder (z. B. § 15a EGZPO BW) — Fundstellen über gesetze-im-internet.de, dejure.org, openJur, BVerfG-/BGH-/EuGH-Datenbank live prüfen; keine Modellwissen-Zitate.
-- Zuständige Stelle und Adressat bestimmen: Grundstücksnachbar, nach Landesrecht erforderliche Gütestelle, Amtsgericht bei einem Streitwert bis einschließlich 10.000 Euro, sonst Landgericht sowie je nach Begehren Ordnungsamt, Bauaufsichts- oder Naturschutzbehörde; wertunabhängige Zuweisungen und den maßgeblichen Stichtag gesondert prüfen.
+- Nachbar, Gütestelle oder zuständige Bau-, Ordnungs- oder Naturschutzbehörde bestimmen. Bei seit dem 01.01.2026 anhängigen Verfahren vor der Wertgrenze § 23 Nr. 2 Buchst. e GVG prüfen. Die erfassten Nachbaransprüche gehören unabhängig vom Wert ans AG, außer bei Einwirkungen gewerblicher Betriebe. Ohne Sonderzuweisung bis einschließlich 10.000 Euro AG, darüber LG (§ 44 EGGVG für Altfälle).
 - Dokumente und Beweismittel sammeln und auf Lücken prüfen: Schlichtungsantrag, Klage AG, Lichtbilder, Lärm-/Geruchsprotokoll, Sachverständigengutachten, Anwaltsschreiben, Vermessungsprotokoll — fehlende Belege durch Akteneinsicht oder Rückfrage beim Mandanten beschaffen, Live-Check für tagesaktuelle Normänderungen und Verwaltungspraxis.
 
 ## Spezialwissen: Nachbarrecht: Erstprüfung, Rollenklärung und Mandatsziel
@@ -368,7 +370,7 @@ _Für Prüfer: Fristennotiz und nächster Schritt: prüft Frist, Form, Zuständi
 - Rolle, Ziel und gewünschtes Arbeitsprodukt klären: Wer handelt, welche Entscheidung steht an, welche Frist läuft und welcher Output wird gebraucht?
 - Fristen und Eilrisiken zuerst markieren: BGB § 906 Abs. 2 S. 2 nachbarrechtlicher Ausgleichsanspruch § 195 BGB 3 Jahre, NachbG-Anzeigefristen variieren (z. B. NRW § 7 Grenzwand 6 Wochen), § 15a EGZPO Schlichtung obligatorisch.
 - Tragende Normen verifizieren: BGB §§ 903, 906, 1004, 910, 912, 917, 921, 922, NachbG (Landesnachbarrechtsgesetze), BImSchG, BauO Land, BNatSchG (Bäume), Schlichtungsgesetze der Länder (z. B. § 15a EGZPO BW) — Fundstellen über gesetze-im-internet.de, dejure.org, openJur, BVerfG-/BGH-/EuGH-Datenbank live prüfen; keine Modellwissen-Zitate.
-- Zuständige Stelle und Adressat bestimmen: Grundstücksnachbar, nach Landesrecht erforderliche Gütestelle, Amtsgericht bei einem Streitwert bis einschließlich 10.000 Euro, sonst Landgericht sowie je nach Begehren Ordnungsamt, Bauaufsichts- oder Naturschutzbehörde; wertunabhängige Zuweisungen und den maßgeblichen Stichtag gesondert prüfen.
+- Nachbar, Gütestelle oder zuständige Bau-, Ordnungs- oder Naturschutzbehörde bestimmen. Bei seit dem 01.01.2026 anhängigen Verfahren vor der Wertgrenze § 23 Nr. 2 Buchst. e GVG prüfen. Die erfassten Nachbaransprüche gehören unabhängig vom Wert ans AG, außer bei Einwirkungen gewerblicher Betriebe. Ohne Sonderzuweisung bis einschließlich 10.000 Euro AG, darüber LG (§ 44 EGGVG für Altfälle).
 - Dokumente und Beweismittel sammeln und auf Lücken prüfen: Schlichtungsantrag, Klage AG, Lichtbilder, Lärm-/Geruchsprotokoll, Sachverständigengutachten, Anwaltsschreiben, Vermessungsprotokoll — fehlende Belege durch Akteneinsicht oder Rückfrage beim Mandanten beschaffen, Live-Check für tagesaktuelle Normänderungen und Verwaltungspraxis.
 
 ## Spezialwissen: Prüfer: Fristennotiz und nächster Schritt
@@ -644,7 +646,7 @@ _Für Klage: Beweislast, Darlegungslast und Substantiierung: erstellt Entwurf mi
 - Rolle, Ziel und gewünschtes Arbeitsprodukt klären: Wer handelt, welche Entscheidung steht an, welche Frist läuft und welcher Output wird gebraucht?
 - Fristen und Eilrisiken zuerst markieren: BGB § 906 Abs. 2 S. 2 nachbarrechtlicher Ausgleichsanspruch § 195 BGB 3 Jahre, NachbG-Anzeigefristen variieren (z. B. NRW § 7 Grenzwand 6 Wochen), § 15a EGZPO Schlichtung obligatorisch.
 - Tragende Normen verifizieren: BGB §§ 903, 906, 1004, 910, 912, 917, 921, 922, NachbG (Landesnachbarrechtsgesetze), BImSchG, BauO Land, BNatSchG (Bäume), Schlichtungsgesetze der Länder (z. B. § 15a EGZPO BW) — Fundstellen über gesetze-im-internet.de, dejure.org, openJur, BVerfG-/BGH-/EuGH-Datenbank live prüfen; keine Modellwissen-Zitate.
-- Zuständige Stelle und Adressat bestimmen: Grundstücksnachbar, nach Landesrecht erforderliche Gütestelle, Amtsgericht bei einem Streitwert bis einschließlich 10.000 Euro, sonst Landgericht sowie je nach Begehren Ordnungsamt, Bauaufsichts- oder Naturschutzbehörde; wertunabhängige Zuweisungen und den maßgeblichen Stichtag gesondert prüfen.
+- Nachbar, Gütestelle oder zuständige Bau-, Ordnungs- oder Naturschutzbehörde bestimmen. Bei seit dem 01.01.2026 anhängigen Verfahren vor der Wertgrenze § 23 Nr. 2 Buchst. e GVG prüfen. Die erfassten Nachbaransprüche gehören unabhängig vom Wert ans AG, außer bei Einwirkungen gewerblicher Betriebe. Ohne Sonderzuweisung bis einschließlich 10.000 Euro AG, darüber LG (§ 44 EGGVG für Altfälle).
 - Dokumente und Beweismittel sammeln und auf Lücken prüfen: Schlichtungsantrag, Klage AG, Lichtbilder, Lärm-/Geruchsprotokoll, Sachverständigengutachten, Anwaltsschreiben, Vermessungsprotokoll — fehlende Belege durch Akteneinsicht oder Rückfrage beim Mandanten beschaffen, Live-Check für tagesaktuelle Normänderungen und Verwaltungspraxis.
 
 ## Spezialwissen: Klage: Beweislast, Darlegungslast und Substantiierung
@@ -713,7 +715,7 @@ _Für Grenzbaum: Schriftsatz-, Brief- und Memo-Bausteine: erstellt Entwurf mit A
 - Rolle, Ziel und gewünschtes Arbeitsprodukt klären: Wer handelt, welche Entscheidung steht an, welche Frist läuft und welcher Output wird gebraucht?
 - Fristen und Eilrisiken zuerst markieren: BGB § 906 Abs. 2 S. 2 nachbarrechtlicher Ausgleichsanspruch § 195 BGB 3 Jahre, NachbG-Anzeigefristen variieren (z. B. NRW § 7 Grenzwand 6 Wochen), § 15a EGZPO Schlichtung obligatorisch.
 - Tragende Normen verifizieren: BGB §§ 903, 906, 1004, 910, 912, 917, 921, 922, NachbG (Landesnachbarrechtsgesetze), BImSchG, BauO Land, BNatSchG (Bäume), Schlichtungsgesetze der Länder (z. B. § 15a EGZPO BW) — Fundstellen über gesetze-im-internet.de, dejure.org, openJur, BVerfG-/BGH-/EuGH-Datenbank live prüfen; keine Modellwissen-Zitate.
-- Zuständige Stelle und Adressat bestimmen: Grundstücksnachbar, nach Landesrecht erforderliche Gütestelle, Amtsgericht bei einem Streitwert bis einschließlich 10.000 Euro, sonst Landgericht sowie je nach Begehren Ordnungsamt, Bauaufsichts- oder Naturschutzbehörde; wertunabhängige Zuweisungen und den maßgeblichen Stichtag gesondert prüfen.
+- Nachbar, Gütestelle oder zuständige Bau-, Ordnungs- oder Naturschutzbehörde bestimmen. Bei seit dem 01.01.2026 anhängigen Verfahren vor der Wertgrenze § 23 Nr. 2 Buchst. e GVG prüfen. Die erfassten Nachbaransprüche gehören unabhängig vom Wert ans AG, außer bei Einwirkungen gewerblicher Betriebe. Ohne Sonderzuweisung bis einschließlich 10.000 Euro AG, darüber LG (§ 44 EGGVG für Altfälle).
 - Dokumente und Beweismittel sammeln und auf Lücken prüfen: Schlichtungsantrag, Klage AG, Lichtbilder, Lärm-/Geruchsprotokoll, Sachverständigengutachten, Anwaltsschreiben, Vermessungsprotokoll — fehlende Belege durch Akteneinsicht oder Rückfrage beim Mandanten beschaffen, Live-Check für tagesaktuelle Normänderungen und Verwaltungspraxis.
 
 ## Spezialwissen: Grenzbaum: Schriftsatz-, Brief- und Memo-Bausteine

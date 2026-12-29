@@ -32,6 +32,8 @@ Gegenbelege aus derselben Entscheidung haben Vorrang vor einer zugespitzten Wuns
 
 ## 1.3. Aussagen, Verdacht und Persönlichkeitsschutz
 
+Für Gegendarstellung, Unterlassung, Widerruf und Geldansprüche die jeweilige Anspruchsgrundlage und das Landespresserecht prüfen. Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (Paragraf 78 Abs. 1 ZPO). Die Spezialkammer nach Paragraf 72a Abs. 1 Nr. 5 GVG und den örtlichen Gerichtsstand getrennt bestimmen. Paragraf 32 ZPO betrifft den Gerichtsstand der unerlaubten Handlung.
+
 Trenne Tatsachenbehauptung, Verdacht, Werturteil, Zitat, Gerichtsposition und eigene Einordnung. Ordne rufbeeinträchtigenden Aussagen ihre Beweistatsachen und Gegenquellen zu. Eine interne Quellenübersicht dient der Prüfung, muss aber nicht dem bestellten Artikel vorangestellt werden.
 
 Prüfe vor identifizierender Verdachtsberichterstattung Tatsachengrundlage, öffentliches Interesse, erforderliche Stellungnahmemöglichkeit und offene Statussprache. Eine Stellungnahmeanfrage muss die maßgeblichen Vorwürfe konkret benennen und den Umständen entsprechend Zeit zur Antwort geben. Fehlende Antwort nicht als Bestätigung behandeln. Nach Eingang die Einwände inhaltlich auswerten und betroffene Aussagen, Überschrift und Vorspann anpassen; weitere erhebliche Widersprüche können eine gezielte Nachfrage verlangen.

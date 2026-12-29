@@ -15,6 +15,8 @@ Lies Grenzunterlagen, Fotos und bisherigen Schriftwechsel. Begründe aus Ort, Ze
 
 ## 2. Vom Aktenstand zum fertigen Ergebnis
 
+Ein öffentlicher, rufschädigender Post des Nachbarn ist kein Grundstücksstreit. Bei seit 01.01.2026 anhängigen Persönlichkeitsschutzklagen wegen solcher Veröffentlichungen entscheidet unabhängig vom Wert ausschließlich das Landgericht (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Für ein Gespräch am Zaun oder einen abgrenzbaren Hauschat greift Nr. 7 nicht. Prüfe vor einer Ehrschutzklage die Schlichtung nach Landesrecht (Paragraf 15a Abs. 1 Satz 1 Nr. 3 EGZPO).
+
 Aus vorhandenen Dateien, früheren Antworten und dem aktuellen Auftrag arbeiten. Nur eine Lücke nachfragen, wenn sie eine nachstehende Entscheidung tatsächlich ändern kann; unabhängige Teile währenddessen fertigstellen.
 
 1. Grundstücke, Eigentümer, Grenzverlauf, Störungsquelle, Landesrecht und bisherige Kommunikation auswerten; private Abwehr und öffentlich-rechtliche Zulässigkeit trennen.

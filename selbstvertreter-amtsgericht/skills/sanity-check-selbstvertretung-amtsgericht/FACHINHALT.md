@@ -75,3 +75,5 @@ Jede gelbe oder rote Ampel bekommt einen Reparaturschritt:
 - "Zeugen mit vollständiger Anschrift benennen";
 - "Fristende mit `fristen-berechnen-187-188-bgb` prüfen";
 - "Vor Einreichung `zulassungsgrenzen-check-amtsgericht` ausführen".
+
+Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (§ 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (§ 78 Abs. 1 ZPO). Bei Zustellung einer LG-Klage umgehend anwaltliche Vertretung für die fristgerechte Verteidigungsanzeige organisieren. Bei einer privaten Direktnachricht zunächst andere Sonderzuweisungen und den Zuständigkeitswert prüfen.

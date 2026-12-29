@@ -282,7 +282,7 @@ _Für Orientierung: Sie wollen sich selbst vor dem Amtsgericht vertreten: ordnet
 
 ## Worum geht es?
 
-Vor dem Amtsgericht (AG) brauchen Sie als Buerger keinen Rechtsanwalt. Sie können also selbst klagen, sich selbst verteidigen, selbst Schriftsaetze einreichen und selbst im Termin auftreten. Das spart Anwaltskosten — kann aber teuer werden, wenn Sie Fristen verpassen oder Antraege falsch formulieren. Diese Skill ordnet Ihre Situation ein und sagt Ihnen, wohin Sie als Naechstes lesen sollten.
+Im normalen Zivilprozess vor dem Amtsgericht (AG) können Sie sich grundsätzlich selbst vertreten. Prüfen Sie vor der ersten Erklärung, ob die Klage tatsächlich zum AG gehört und welche Fristen laufen.
 
 ## Wann brauchen Sie diese Skill?
 
@@ -304,7 +304,7 @@ Vor dem Amtsgericht (AG) brauchen Sie als Buerger keinen Rechtsanwalt. Sie könn
 
 - **§ 78 ZPO** — Anwaltszwang vor Landgericht und hoeher; e contrario kein Anwaltszwang vor AG.
 - **§ 23 GVG** — Sachliche Zuständigkeit des AG.
-- **§ 23a, 23b, 23c GVG** — Familiensachen, Betreuungssachen, Nachlasssachen.
+- Familien-, Betreuungs- und Nachlasssachen richten sich gesondert nach § 23a GVG und FamFG. Prüfen Sie in Familiensachen die Vertretungspflicht nach § 114 FamFG.
 - **§§ 12 ff. ZPO** — Oertliche Zuständigkeit.
 - **§ 495a ZPO** — Vereinfachtes Verfahren bis 1.000 EUR Streitwert (Stand 2026, vorher 600 EUR).
 
@@ -325,8 +325,8 @@ Schaetzen Sie, um welche Geldsumme es geht. Das ist Ihr Streitwert. Bei Sachen o
 
 ### Schritt 3 — Zuständigkeit prüfen
 
-- Streitwert unterhalb der Wertgrenze § 23 Nr. 1 GVG? AG zuständig. Skill `sachliche-zuständigkeit-amtsgericht-23-gvg`.
-- Mietsache, Reisevertrag, Familiensache? Immer AG, unabhaengig vom Wert. Skill `ausnahmen-streitwertgrenze-23-nr-2-gvg`.
+- Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (§ 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (§ 78 Abs. 1 ZPO).
+- Für Direktnachrichten und tatsächlich abgrenzbare Gruppen greift Nr. 7 nicht. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (§ 23 Nr. 1, § 71 Abs. 1 GVG). War das Verfahren vor dem 01.01.2026 anhängig, gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (§ 44 EGGVG). Wohnraummiete und die in § 43 Abs. 2 WEG genannten Streitigkeiten gehören wertunabhängig ans AG.
 - Welches AG raeumlich? Wohnort Beklagter ist der Hauptfall. Skill `oertliche-zuständigkeit-12-37-zpo`.
 
 ### Schritt 4 — Erfolgsaussichten ehrlich prüfen
@@ -364,7 +364,7 @@ Forderungen verjaehren in der Regel in **drei Jahren** zum Jahresende. Ist Ihr A
 
 ## Quellen und Aktualitaet
 
-Stand: 05/2026. § 23 Nr. 1 GVG: Wertgrenze 10.000 EUR seit 01.01.2026 (Anhebung von 5.000 EUR durch das Justizstandort-Staerkungsgesetz). § 495a ZPO: Wertgrenze 1.000 EUR (Anhebung von 600 EUR). § 511 II Nr. 1 ZPO: Berufungs-Beschwer 1.000 EUR (Anhebung von 600 EUR). MJP (Mein Justizpostfach) ist seit 2024 im Buerger-Betrieb.
+Stand: 12/2026. § 23 Nr. 1 GVG: Wertgrenze 10.000 EUR seit 01.01.2026 (§ 44 EGGVG für Altfälle). § 495a ZPO: Wertgrenze 1.000 EUR (Anhebung von 600 EUR). § 511 II Nr. 1 ZPO: Berufungs-Beschwer 1.000 EUR (Anhebung von 600 EUR). MJP (Mein Justizpostfach) ist seit 2024 im Buerger-Betrieb.
 
 ---
 
@@ -523,85 +523,27 @@ _Für Wann ist das Amtsgericht **immer** zuständig (egal wie hoch der Streitwer
 
 ## Worum geht es?
 
-Manche Streitarten gehoeren immer ans Amtsgericht — auch wenn es um 200.000 EUR Mietnebenkosten geht. Das spart in der Praxis erhebliche Kosten, weil das LG nicht angerufen werden muss und kein Anwaltszwang besteht. Aber Vorsicht: Wenn Sie eine Forderung versehentlich beim LG einreichen, wird sie verwiesen — Zeit- und Kostenverlust.
+Prüfen Sie zuerst den Rechtsweg und das Datum, an dem das Verfahren bei Gericht anhängig wurde. Erst wenn keine Sonderzuweisung greift, entscheidet die allgemeine Wertgrenze.
 
-## Wann brauchen Sie diese Skill?
+### 1. Welche Streitigkeiten gehören unabhängig vom Wert zum Amtsgericht?
 
-- Sie haben eine Mietsache (egal welcher Betrag).
-- Es geht um eine Reisemangel-Erstattung.
-- Sie streiten um Unterhalt.
-- Sie sind unsicher, ob Ihr Streit unter eine Sonderzuständigkeit faellt.
+Unabhängig vom Wert gehören insbesondere Wohnraummietsachen und die in § 43 Abs. 2 WEG bezeichneten Streitigkeiten zum Amtsgericht (§ 23 Nr. 2 Buchst. a und c GVG), ebenso Wildschäden (Buchst. d). Buchst. b erfasst eng umgrenzte Reisestreitigkeiten, keine pauschale Zuweisung aller Reiseverträge. Buchst. e erfasst seit 01.01.2026 Ansprüche aus §§ 906, 910, 911 und 923 BGB sowie den genannten Landesvorschriften, außer bei Einwirkungen eines gewerblichen Betriebs.
 
-## Fachbegriffe (kurz erklaert)
+Für eine Wohnungsräumung bleibt das Amtsgericht auch bei hohen Rückständen zuständig. Bei einem Gewerberaummietvertrag prüfen Sie dagegen die allgemeine Wertzuständigkeit. Ein reiner Zahlungsanspruch von 12.000 Euro aus einer Pauschalreise gehört ohne Sonderregelung zum Landgericht.
 
-- **Wohnraummietsache**: Streit aus einem Mietverhaeltnis über Wohnraum (= Wohnung, nicht Gewerbe).
-- **Reisevertrag**: Pauschalreisevertrag nach §§ 651a ff. BGB. Auch verbundene Reise.
-- **Wildschaden**: Schaden, den Wild (Reh, Wildschwein) z. B. an einem Acker angerichtet hat.
-- **Familiensache**: Scheidung, Sorgerecht, Versorgungsausgleich u. a., § 111 FamFG.
+Familien-, Betreuungs- und Nachlasssachen richten sich gesondert nach § 23a GVG und FamFG. Prüfen Sie in Familiensachen die Vertretungspflicht nach § 114 FamFG.
 
-## Rechtsgrundlagen
+### 2. Was gilt für Äußerungen unter Nachbarn?
 
-- **§ 23 Nr. 2 a GVG** — Wohnraummietsachen ohne Wertgrenze.
-- **§ 23 Nr. 2 b GVG** — Reisevertrag.
-- **§ 23 Nr. 2 c GVG** — Wildschaeden.
-- **§ 23 Nr. 2 d GVG** — Unterhalt unter Verwandten (greift heute nur noch ergaenzend; Hauptregelung über § 23a, § 111 FamFG).
-- **§ 23a GVG** — Familiensachen, Anhang.
-- **§ 23b GVG** — Betreuungssachen.
-- **§ 23c GVG** — Nachlass- und Teilungssachen.
+Für einen öffentlichen, rufschädigenden Post des Nachbarn gilt eine eigene Zuständigkeitsregel. Bei seit dem 01.01.2026 anhängigen Persönlichkeitsschutzklagen wegen solcher Veröffentlichungen entscheidet unabhängig vom Wert ausschließlich das Landgericht (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Für ein Gespräch am Zaun oder einen abgrenzbaren Hauschat greift Nr. 7 nicht. Prüfe vor einer Ehrschutzklage die Schlichtung nach Landesrecht (§ 15a Abs. 1 Satz 1 Nr. 3 EGZPO).
 
-## Schritt-für-Schritt-Anleitung
+Für Direktnachrichten und tatsächlich abgrenzbare Gruppen greift Nr. 7 nicht. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (§ 23 Nr. 1, § 71 Abs. 1 GVG). War das Verfahren vor dem 01.01.2026 anhängig, gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (§ 44 EGGVG).
 
-### Schritt 1 — Prüfen Sie, ob Wohnraummietsache vorliegt
+### 3. Welche weiteren Ausnahmen gelten?
 
-Voraussetzung: Mietvertrag über **Wohnraum**. Gewerbliche Vermietung faellt **nicht** unter § 23 Nr. 2 a GVG — dort gilt die normale Streitwert-Regelung des § 23 Nr. 1 GVG.
+Zivilrechtliche Streitigkeiten über öffentliche Vergaben unter dem Vorbehalt des vierten Teils des GWB und Streitigkeiten aus Heilbehandlungen sind seit der Reform ebenfalls dem Landgericht zugewiesen (§ 71 Abs. 2 Nr. 8 und 9 GVG). Für vor dem 01.01.2026 anhängige Verfahren finden weder diese neuen Zuweisungen noch § 23 Nr. 2 Buchst. e GVG Anwendung (§ 44 EGGVG).
 
-Wohnraum heisst: Raeume, die zum dauerhaften Wohnen vermietet sind. Mischformen (Wohnen + Geschäft) sind nach Schwerpunkt zu beurteilen.
-
-Typische Fragen:
-
-- Nachforderung Nebenkosten 8.500 EUR? → AG, weil Wohnraummiete.
-- Kuendigung wegen Eigenbedarf? → AG.
-- Mieterhoehungs-Klage? → AG.
-- Schadensersatz wegen Mietsach-Beschaedigung 12.000 EUR? → AG.
-- Gewerbemiete 12.000 EUR? → regelmäßig LG, weil über der aktuellen § 23 Nr. 1 GVG-Grenze von 10.000 EUR.
-
-### Schritt 2 — Reisevertrag?
-
-§ 23 Nr. 2 b GVG greift bei jedem Anspruch aus einem Pauschalreisevertrag (§§ 651a ff. BGB). Beispiele:
-
-- Erstattung wegen Reisemangel (kakerlakenverseuchtes Hotel).
-- Schadensersatz wegen abgebrochener Reise.
-- Bei Pauschalreisen Beratungspflichtverstoss.
-
-Bei Einzelleistungen (nur Flug, nur Hotel) ist die Lage nicht eindeutig — moeglicherweise greift § 23 Nr. 1 GVG. Im Zweifel beim AG einreichen, das ist meist guenstiger.
-
-### Schritt 3 — Familiensache?
-
-Ehesachen, Folgesachen (Versorgungsausgleich, Hausrat), Sorgerecht, Umgang, Kindesunterhalt — alles AG (Familiengericht), aber **mit Anwaltszwang nach § 114 FamFG**. Skill `anwaltszwang-pruefen-78-zpo`.
-
-### Schritt 4 — Unterhalt zwischen Verwandten?
-
-Heute Hauptregelung über Familienverfahrensgesetz (FamFG) und § 23a GVG i. V. m. § 231 FamFG. Praktisch immer AG (Familiengericht), Anwaltszwang gilt für Ehegattenunterhalt nach Trennung in Verbund mit Ehesache.
-
-### Schritt 5 — Nachlass- oder Betreuungssache?
-
-Erbschein-Antraege, Testamentsvollstreckung, Betreuung. Immer AG (§ 23b, 23c GVG), oft als FG-Verfahren nach FamFG.
-
-## Worauf Sie besonders achten müssen
-
-- **"Wohnraum" eng auslegen**: Eine reine Garagen-Vermietung ohne Wohnraum-Verbund ist **kein** § 23 Nr. 2 a GVG. Wenn die Garage Annex der Wohnung ist, hingegen schon.
-- **Reiseveranstalter-Insolvenz** ist eine andere Materie (Reisesicherungsschein-Anspruechre gegen Sicherungsfonds). Hier kann die Zuständigkeit anders liegen.
-- **Mischformen** (Mieter wohnt und arbeitet von zuhause): Im Zweifel Schwerpunkt-Lehre — wo ist der Schwerpunkt? Aufgaben-, Flaechen- oder Mietzweck.
-
-## Typische Fehler
-
-- "Bei 50.000 EUR Mietnebenkosten muss ich ans LG." → Nein, AG nach § 23 Nr. 2 a GVG.
-- "Reiseversicherungs-Anspruch gegen Versicherer ist Reisevertrag." → Nein, das ist Versicherungsvertrag. Streitwertgrenze § 23 Nr. 1 GVG anwendbar.
-- "Ehevertrag-Streit ist allgemeine Zivilsache." → Wenn er die Ehe betrifft, ist es Familiensache und Anwaltszwang.
-
-## Quellen und Aktualitaet
-
-Stand: 05/2026. § 23 Nr. 2 GVG unveraendert. Reform der Wertgrenze § 23 Nr. 1 GVG betrifft die Sonderzuständigkeiten nicht.
+Dokumentieren Sie Gericht, Begründung, Vertretungsbedarf und die nächste Frist. Bei einer offenen Tatsachenfrage nennen Sie die fehlende Unterlage und erklären Sie, welche Zuordnung davon abhängt.
 
 ---
 

@@ -154,6 +154,8 @@ in: Hartmann, KostenG, 54. Aufl. 2024, Paragraf 45 GKG Rn. 18.)*
 - **Keine KI-Garantie:** Gebührentabellen und Gegenstandswerte sind anhand der
  aktuellen GKG-Anlage und RVG-Anlage 2 manuell zu prüfen.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG. Für die Einordnung siehe [Äußerung, Bewertung oder Foto](../../references/veroeffentlichungen-und-zustaendigkeit.md).
+
 ## Quellenpflicht
 
 Jede Aussage zu Streitwert, Gebühren oder Kostenerstattung ist zu belegen nach

@@ -6,6 +6,8 @@ Ohne Eingabe frage knapp: „Geht es um eine Klage gegen Sie, eine eigene Forder
 
 Bereite die rechtzeitige Verteidigung gegen die konkrete Forderung vor: Welche Erklärung muss jetzt zum Amtsgericht, welcher Betrag ist bestritten und welche Zahlung bereits erfolgt? Lies Verfügung, Klage, Anlagen und Zustellumschlag zuerst. Formuliere das beauftragte Schreiben oder die Beratung verständlich aus Sicht der Partei, keine eigene gerichtliche Entscheidung.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (Paragraf 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## 1.1. Was muss zuerst geschehen?
 
 Erfasse Gericht, Aktenzeichen, eigene Rolle, Forderung, Zustelltag und jede im Gerichtsschreiben genannte Frist. Prüfe, ob Selbstvertretung im konkreten Verfahren möglich ist; nicht aus dem Wort Amtsgericht auf fehlenden Anwaltszwang in jeder Verfahrensart schließen.

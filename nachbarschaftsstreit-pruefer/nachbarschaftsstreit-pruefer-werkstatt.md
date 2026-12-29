@@ -100,6 +100,8 @@ Unterscheide den vorübergehenden Gerüstzugang vom dauernden Befahren einer Zuf
 
 ## 5. Schreiben, Einigung oder Verfahren
 
+Für einen öffentlichen, rufschädigenden Post des Nachbarn gilt eine eigene Zuständigkeitsregel. Bei seit dem 01.01.2026 anhängigen Persönlichkeitsschutzklagen wegen solcher Veröffentlichungen entscheidet unabhängig vom Wert ausschließlich das Landgericht (Paragraf 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach Paragraf 78 Abs. 1 ZPO). Für ein Gespräch am Zaun oder einen abgrenzbaren Hauschat greift Nr. 7 nicht. Prüfe vor einer Ehrschutzklage die Schlichtung nach Landesrecht (Paragraf 15a Abs. 1 Satz 1 Nr. 3 EGZPO). Für Direktnachrichten und tatsächlich abgrenzbare Gruppen greift Nr. 7 nicht. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (Paragraf 23 Nr. 1, Paragraf 71 Abs. 1 GVG). War das Verfahren vor dem 01.01.2026 anhängig, gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (Paragraf 44 EGGVG).
+
 ### 5.1. Aufforderung an den Nachbarn
 
 Formuliere Betreff, identifizierbare Störung, belegten Sachverhalt, konkrete Abhilfe und sachgerechten Termin. Ordne die genannten Anlagen eindeutig zu. Stelle streitige Tatsachen nicht als unstreitig dar und fordere keine weitergehende Maßnahme, als der geprüfte Anspruch und Auftrag tragen.

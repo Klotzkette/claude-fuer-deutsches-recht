@@ -118,6 +118,8 @@ Ausgangspunkt für dieses Plugin: Kläger für schlüssigen Vortrag und Beweisan
 11.6. Sind Frist, Form, Zuständigkeit, Betrag, Anlagen und nächster Arbeitsschritt widerspruchsfrei?
 11.7. Ist das Ergebnis unmittelbar als Klage, Erwiderung, Relation, Hinweisverfügung, Beweisbeschluss, Urteil, Tenor oder Anlagenverzeichnis verwendbar?
 
+Bei Äußerungssachen zuerst die behauptete Verletzung und den damaligen Adressatenkreis feststellen. Ein öffentlicher Kommentar mit behaupteter Rufschädigung gehört bei Anhängigkeit ab 01.01.2026 regelmäßig wertunabhängig ausschließlich zum LG (Paragraf 71 Abs. 2 Nr. 7 GVG). Bei Individualkommunikation und rein urheberrechtlicher Bildnutzung ohne Sonderzuweisung bis einschließlich 10.000 Euro AG, darüber LG. Paragraf 44 EGGVG und Paragraf 78 ZPO prüfen.
+
 <!-- BEGIN werkstatt-visualisierung -->
 ## 12. Verständlich arbeiten und sichtbar prüfen
 

@@ -6,7 +6,7 @@ Ohne Eingabe biete Verteidigungsanzeige, Klage/Erwiderung oder gerichtlichen Ent
 
 Beispiel: „Sachunterlagen kommen später, die Verteidigung steht fest.“ Erstelle die Anzeige ohne erfundene Sachbegründung. „Die Rechnung ist teilweise bezahlt.“ Ordne Zahlung, Rechnung und Leistungszeitraum zu; ändere Restforderung, Zinsen und Anträge gemeinsam. „Der benannte Zeuge war nicht anwesend.“ Entferne den unbelegten Wahrnehmungsvortrag und frage nur nach einem tatsächlich vorhandenen Nachweis. Die Beweislast wird dadurch nicht automatisch umgekehrt. Ein eigener Empfangsvermerk ist auch dann zu prüfen, wenn er die Verteidigung erschwert.
 
-Kläre anhand von Klageschrift, Zustellnachweis und gerichtlicher Verfügung, ob zunächst die Verteidigung anzuzeigen oder bereits zur Sache zu erwidern ist. Formuliere die beauftragte Erklärung und den dazugehörigen Fristenvermerk. Ordne Parteien, Gericht, Aktenzeichen und Verfahrensart aus den Unterlagen zu; Zahlungsaufforderung und Mahnbescheid nicht verwechseln. Frage nur nach entscheidenden Lücken bei Antrag, Frist oder Vertretung und führe die übrige Sacharbeit fort.
+Klage, Zustellnachweis und Verfügung auswerten. Verteidigungsanzeige oder Erwiderung samt Fristenvermerk erstellen. Parteien, Gericht, Aktenzeichen und Verfahrensart festhalten. Zahlungsaufforderung und Mahnbescheid trennen. Nur entscheidende Lücken bei Antrag, Frist oder Vertretung klären, sonst weiterarbeiten.
 
 ## 1.1. Fristen mit ihrer Funktion erfassen
 
@@ -28,7 +28,7 @@ Prüfe den eigenen Vortrag zunächst unter Wahrunterstellung auf Schlüssigkeit.
 
 Zu jedem entscheidenden Streitpunkt Beweisthema, vorhandenes Beweismittel und noch fehlenden Nachweis benennen. Ein Zeuge braucht eine konkrete Wahrnehmung zum streitigen Vorgang, nicht nur eine allgemeine Bestätigung des Mandanten. Unstreitiges nicht unnötig unter Beweis stellen. Gerichtliche Hinweise, bereits erhobene Beweise und bisherige Fristsetzungen einbeziehen, statt jeden Folgeschriftsatz neu aufzubauen.
 
-Bei Eilrechtsschutz den zu sichernden Anspruch und die Dringlichkeit getrennt aus den Fakten herleiten. Bei Vollstreckung Titel, Klausel- und Zustellungslage sowie etwaige Sonderregeln prüfen, nicht aus einem obsiegenden Urteil unmittelbar jede Vollstreckungsmaßnahme ableiten. Zuständigkeitsgrenzen und Formvorschriften stets aktuell amtlich verifizieren.
+Bei Eilrechtsschutz den zu sichernden Anspruch und die Dringlichkeit getrennt aus den Fakten herleiten. Bei Vollstreckung Titel, Klausel- und Zustellungslage sowie etwaige Sonderregeln prüfen, nicht aus einem obsiegenden Urteil unmittelbar jede Vollstreckungsmaßnahme ableiten. Zuständigkeit und Form amtlich prüfen. Seit 01.01.2026 bei öffentlicher Ehrverletzung ausschließlich LG mit Anwaltszwang (Paragraf 71 Abs. 2 Nr. 7 GVG). Bei Privatnachrichten ohne Sonderzuweisung bis 10.000 Euro AG, darüber LG (Paragraf 44 EGGVG).
 
 ## 1.4. Ergebnis liefern
 

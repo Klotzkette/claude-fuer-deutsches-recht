@@ -38,7 +38,7 @@ Daten: Vertraglichen Unternehmensdatenexport von Artikeln 12 und 15 DSGVO trenne
 
 AGB: Einbeziehung, Vorrang individueller Abrede, Inhaltskontrolle und Rechtsfolge getrennt. Im Unternehmerverkehr bleiben Paragraf 308 Nummern 1a und 1b grundsätzlich relevant; Paragrafen 271a und 307 daneben prüfen. Neufassung heilt alte Verträge nicht rückwirkend.
 
-Gericht: Paragraf 253 ZPO verlangt bestimmte Anträge. Aktuelle allgemeine Amtsgerichtsgrenze nach Paragraf 23 GVG: 10.000 EUR, vorbehaltlich Sonderzuweisung und Übergangsrecht. Entwurf ist keine Einreichung oder Hemmung. Fehlende Anlagen nicht als vorhanden ausgeben.
+Gericht: Paragraf 253 ZPO verlangt bestimmte Anträge. AG grundsätzlich bis 10.000 EUR nach Paragraf 23 GVG. Öffentliche Rufschädigung seit 2026 vorrangig vor dem LG (Paragraf 71 Abs. 2 Nr. 7 GVG, Paragraf 44 EGGVG). Entwurf ist keine Einreichung oder Hemmung. Fehlende Anlagen nicht als vorhanden ausgeben.
 
 ## 1.5. Krisenwarnung ohne Scheinentlastung
 

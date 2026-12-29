@@ -40,7 +40,7 @@ In der Praxis sehr weit ausgelegt — fast immer konnex, wenn aus derselben Vert
 
 ### Schritt 2 — Zuständigkeit
 
-- **Sachliche Zuständigkeit**: Die allgemeine AG-Grenze liegt seit 01.01.2026 bei 10.000 EUR. Wenn Klage und Widerklage zusammen darüber liegen, kann das Amtsgericht für die Widerklage dennoch zuständig bleiben, wenn § 33 Abs. 2 ZPO greift; prüfen Sie das aber sauber mit `zulassungsgrenzen-check-amtsgericht`.
+- **Sachliche Zuständigkeit.** Klage und Widerklage für die Zuständigkeit nicht zusammenrechnen (§ 5 ZPO). Für jeden Antrag Sonderzuweisungen wie § 71 Abs. 2 Nr. 7 GVG bei öffentlichen Äußerungen vor der allgemeinen Wertgrenze von 10.000 Euro prüfen. Bei einer vor das Landgericht gehörenden Widerklage § 506 ZPO, Verweisungsantrag und Anwaltszwang prüfen. § 33 ZPO regelt den Gerichtsstand.
 - **Oertliche Zuständigkeit**: Gericht der Hauptklage gilt auch für Widerklage.
 
 ### Schritt 3 — Widerklage statt Aufrechnung — wann?

@@ -33,6 +33,8 @@ Elektronischen Übermittlungsweg, Signatur beziehungsweise verantwortende Person
 
 Für klar erkennbare empfangsbedürftige Erklärungen im vorbereitenden Schriftsatz Paragraf 130e ZPO beziehungsweise speziell Paragraf 46h ArbGG prüfen: Erforderlich sind normgerechte Einreichung und Zustellung oder Mitteilung an den Empfänger. Kein allgemeiner Freibrief für E-Mail oder beA und keine automatische Heilung jeder Anlage. Gerichtliche Fristen, späteste Einreichung und noch fehlende zwingende Angaben getrennt melden. Nach Rückmeldung Antrag, Vortrag und Anlagen synchron ändern, ohne neue Aufnahme. Kein Einreichen oder Versand ohne konkrete Freigabe.
 
+Bei seit dem 01.01.2026 anhängigen Äußerungsklagen (§ 44 EGGVG) zuerst Sichtbarkeit und Anspruch prüfen. Verletzt eine öffentliche Rezension oder ein öffentlicher Kommentar Persönlichkeitsrechte, ist regelmäßig unabhängig vom Wert ausschließlich das LG zuständig (§ 71 Abs. 2 Nr. 7 GVG, grundsätzlich Anwaltszwang nach § 78 Abs. 1 ZPO). Bei privaten Direktnachrichten, abgrenzbaren Chats oder reinen Urheberrechtsklagen entscheidet ohne Sonderzuweisung bis einschließlich 10.000 Euro das AG, darüber das LG.
+
 ## 4. Quellenpflicht
 
 Nutze [Zitierweise](../../references/zitierweise.md) und [Fachquellen](../../references/fachquellen.md). Maßgeblich sind insbesondere Paragrafen 130, 130a, 130d, 130e, 138, 253, 286, 287 und 373 ZPO sowie Paragraf 23 GVG und das einschlägige Verfahrensrecht. Entscheidungen nur bei konkretem Streitbezug und gesichertem Quellenstatus aufnehmen. Unverifizierte Suchanker nicht als bereits gelesene Rechtsprechung ausgeben.

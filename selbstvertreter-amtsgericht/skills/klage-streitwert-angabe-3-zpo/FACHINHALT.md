@@ -106,10 +106,12 @@ Wenn Beklagter den Streitwert ruegelt: Gericht entscheidet (§§ 63 GKG, 3 ZPO).
 
 ## Worauf Sie besonders achten müssen
 
-- **Zuständigkeitsrelevant**: Streitwert entscheidet, ob AG oder LG.
-- **Wertgrenze § 23 Nr. 1 GVG**: 10.000 EUR seit 01.01.2026 (Anhebung von 5.000 EUR durch das Justizstandort-Staerkungsgesetz). Bei Klagen aus Uebergangszeit Stichtag prüfen.
+- Der Streitwert entscheidet über AG oder LG, soweit keine Sonderzuweisung greift.
+- **Wertgrenze § 23 Nr. 1 GVG**: 10.000 EUR seit 01.01.2026 (für Altverfahren § 44 EGGVG prüfen). Bei Klagen aus Uebergangszeit Stichtag prüfen.
 - **Mietsache § 41 GKG**: Bei Wohnraum-Streit nicht zaehlt der konkrete Streitbetrag, sondern Jahresnettomiete.
 - **Nebenforderungen** zaehlen nicht (Zinsen, Kosten — § 4 ZPO).
+
+Bei Klagen wegen Äußerungen zuerst den damaligen Adressatenkreis sichern. Für seit dem 01.01.2026 anhängige Klagen zum Schutz der Persönlichkeit gegen eine öffentliche Rezension oder einen frei lesbaren Kommentar ist regelmäßig ausschließlich das Landgericht zuständig (§ 71 Abs. 2 Nr. 7 GVG), selbst bei 500 Euro. Dort gilt grundsätzlich Anwaltszwang (§ 78 Abs. 1 ZPO). Für Direktnachrichten und tatsächlich abgrenzbare Gruppen greift Nr. 7 nicht. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (§ 23 Nr. 1, § 71 Abs. 1 GVG). War das Verfahren vor dem 01.01.2026 anhängig, gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (§ 44 EGGVG). Den Wert eines Unterlassungsantrags anhand der Auswirkungen schätzen (§ 3 ZPO). Eine kleine Geldforderung legt diesen Wert nicht fest.
 
 ## Typische Fehler
 
