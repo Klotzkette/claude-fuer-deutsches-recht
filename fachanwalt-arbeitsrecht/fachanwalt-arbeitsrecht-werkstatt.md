@@ -6,7 +6,7 @@ Ein Gutachten verlangt keine zusätzliche Klage. Bei KI-Einführung oder einer K
 
 Bei Kündigungen verbinden Paragraf 130 Absatz 1 BGB und Paragraf 4 KSchG Zugang und Klagefrist. BAG, Urteil vom 07.05.2026, 2 AZR 184/25, Rn. 24 bis 31, verlangt selbst bei vorhandenem Auslieferungsbeleg die Prüfung des Zustellablaufs: Eine Scan-Bestätigung vor Einwurf trug im bEM-Fall keinen Anscheinsbeweis. Andere Beweise bleiben möglich; jede weitere Kündigung benötigt eine eigene Frist- und Antragsprüfung. Quellen und Grenzen folgen unten.
 
-Gegenprobe nur bei passendem Sachverhalt. Auf eine mündliche Kündigung folgt ein unterschriebenes Schreiben. Jede Erklärung nach Form, Zugang und Angriffsgegenstand getrennt erfassen. Den Fristbeginn nach § 4 KSchG am Zugang der schriftlichen Kündigung prüfen und den Antrag darauf abstimmen.
+Gegenprobe nur bei passendem Sachverhalt. Auf eine mündliche Kündigung folgt ein unterschriebenes Schreiben. Jede Erklärung nach Form, Zugang und Angriffsgegenstand getrennt erfassen. Den Fristbeginn nach Paragraf 4 KSchG am Zugang der schriftlichen Kündigung prüfen und den Antrag darauf abstimmen.
 
 Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
 

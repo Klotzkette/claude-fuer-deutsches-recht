@@ -1,5 +1,7 @@
 ## Werkstatt-Prompts und frühere Änderungsvorschläge
 
+Die Paketprüfungen gleichen den aktuellen Werkstatttext mit dem Nachweis der Gegenprobe und die daraus rekonstruierte frühere Fassung mit dem damaligen Prüfprofil ab. Die bisherigen Prüfsummen bleiben erhalten. In vier arbeitsrechtlichen Werkstätten ist das Wort „Paragraf“ in der gemeinsamen Gegenprobe ausgeschrieben. Die Arbeitsmappenansicht des Verarbeitungsverzeichnisses findet Liberation Serif nun in beiden üblichen Linux-Verzeichnissen.
+
 Die [Arbeitsfassungen](docs/werkstattprompts/README.md) enthalten Gegenproben für 347 Werkstatttexte. Das [Vorgangsregister](docs/vorgangshistorie/2026-12-29.md) verbindet die GitHub-Historie bis #791 mit den einzelnen Hinweisen von Codex.
 
 Die Fachtexte unterscheiden unter anderem Zahlungs- und Prüfungsfristen in Einkaufsbedingungen, Einlegung und Begründung beim BFH sowie die Voraussetzungen für einen Schutzschirm. Die Sozialgerichtsmodule prüfen Verfahrenshindernisse vor dem Entscheidungsvorschlag. Die Kostenhilfe erfasst auch vorübergehende mehrmonatige Einkommensverbesserungen. Wer die Python-Funktion `mitteilung_noetig` mit benannten Argumenten verwendet, gibt dafür jetzt `nicht_nur_einmalig` an. Bei unterschiedlich langen Änderungen lässt sich der Wegfall einer Belastung separat angeben.

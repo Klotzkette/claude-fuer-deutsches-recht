@@ -2,7 +2,6 @@
 """Paket-, Beleg- und Inhaltsregressionen; kein Ersatz für Modellläufe."""
 from pathlib import Path
 import csv
-import hashlib
 import json
 import re
 import unittest
@@ -18,6 +17,7 @@ from pypdf import PdfReader
 from prompt_limits import mini_within_limits
 from prompt_profiles import validate_files
 from testakte_file_filter import include_in_working_dump
+from werkstatt_edition import prompt_review_digest
 
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = 'eigenbedarfskuendigungschecker'
@@ -50,8 +50,8 @@ class Eigenbedarf(unittest.TestCase):
         review=json.loads((ROOT/'quality/evals'/f'{SLUG}.json').read_text())
         self.assertEqual(len(review['cases']),10)
         for key,suffix in [('mini_review','schnellstart'),('workshop_review','werkstatt')]:
-            content=(PLUGIN/f'{SLUG}-{suffix}.md').read_bytes()
-            self.assertEqual(review[key]['sha256'],hashlib.sha256(content).hexdigest())
+            path = PLUGIN / f'{SLUG}-{suffix}.md'
+            self.assertEqual(review[key]['sha256'], prompt_review_digest(ROOT, path, SLUG))
         self.assertEqual({c['target_skill'] for c in review['cases']},{p.parent.name for p in (PLUGIN/'skills').glob('*/SKILL.md')})
 
     def test_current_form_and_distinct_legal_questions(self):

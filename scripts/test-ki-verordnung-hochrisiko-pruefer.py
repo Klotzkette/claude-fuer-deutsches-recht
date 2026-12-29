@@ -5,7 +5,6 @@ import argparse
 import contextlib
 import copy
 import csv
-import hashlib
 import importlib.util
 import io
 import json
@@ -24,6 +23,7 @@ from docx import Document
 from pypdf import PdfReader
 
 import quality_lab
+from werkstatt_edition import prompt_review_digest
 
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = "ki-verordnung-hochrisiko-pruefer"
@@ -111,8 +111,9 @@ class PluginTests(unittest.TestCase):
         self.assertLessEqual(len(mini), 7500)
         self.assertLessEqual(len(mini.decode()), 7500)
         self.assertGreater(len(workshop), 14000)
-        for data, key in ((mini, "mini_review"), (workshop, "workshop_review")):
-            self.assertEqual(hashlib.sha256(data).hexdigest(), self.profile[key]["sha256"])
+        for kind, key in (("schnellstart", "mini_review"), ("werkstatt", "workshop_review")):
+            path = PLUGIN / f"{SLUG}-{kind}.md"
+            self.assertEqual(prompt_review_digest(ROOT, path, SLUG), self.profile[key]["sha256"])
         for kind in ("schnellstart", "werkstatt", "hauptproblem"):
             self.assertEqual((PLUGIN / f"{SLUG}-{kind}.md").read_bytes(), (PLUGIN / f"{SLUG}-{kind}.txt").read_bytes())
         self.assertLessEqual(len((PLUGIN / f"{SLUG}-hauptproblem.md").read_bytes()), 7500)

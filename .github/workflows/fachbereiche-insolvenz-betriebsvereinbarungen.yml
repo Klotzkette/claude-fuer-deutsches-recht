@@ -8,6 +8,7 @@ on:
       - 'testakten/betriebsvereinbarung-copilot-maschinenbau-kassel/**'
       - 'fachanwalt-insolvenz-sanierungsrecht/**'
       - 'insolvenzforderungen-checker/**'
+      - 'scripts/test-insolvenzforderungen-checker.py'
       - 'scripts/*fachbereich*'
       - 'scripts/*fachpakete*'
       - 'scripts/insolvenzpraxis_paket.py'

@@ -2,7 +2,6 @@
 """Topic-specific structural and native evidence regressions, never a model score."""
 
 import csv
-import hashlib
 import importlib.util
 import json
 import re
@@ -20,6 +19,7 @@ import yaml
 from pypdf import PdfReader
 
 from quality_lab import validate_profile
+from werkstatt_edition import prompt_review_digest
 
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = "vergesellschaftung-artikel-15"
@@ -77,9 +77,10 @@ class VergesellschaftungTests(unittest.TestCase):
         validate_profile(PROFILE, SLUG, PLUGIN, ROOT)
         self.assertGreaterEqual(len(PROFILE["cases"]), 5)
         for kind, review in (("schnellstart", "mini_review"), ("werkstatt", "workshop_review")):
-            raw = (PLUGIN / f"{SLUG}-{kind}.md").read_bytes()
-            self.assertEqual(hashlib.sha256(raw).hexdigest(), PROFILE[review]["sha256"])
+            path = PLUGIN / f"{SLUG}-{kind}.md"
+            self.assertEqual(prompt_review_digest(ROOT, path, SLUG), PROFILE[review]["sha256"])
             if kind == "schnellstart":
+                raw = path.read_bytes()
                 self.assertLessEqual(len(raw), 7500)
                 self.assertLessEqual(len(raw.decode()), 7500)
         self.assertEqual(PROFILE["prompt_workflow_review"]["method"], "desk_review")

@@ -4,7 +4,6 @@
 from __future__ import annotations
 
 import csv
-import hashlib
 import importlib.util
 import io
 import json
@@ -25,6 +24,7 @@ from quality_lab import validate_profile
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_DE, NOTICE_EN, pdf_content_errors
 from testakte_file_filter import include_in_working_dump
 from testakte_grundakte import FOLDER, selection
+from werkstatt_edition import prompt_review_digest
 
 ROOT = Path(__file__).resolve().parent.parent
 SLUG = "enteignung-artikel-14"
@@ -97,8 +97,8 @@ class EnteignungTests(unittest.TestCase):
         validate_profile(self.profile, SLUG, PLUGIN, ROOT)
         self.assertEqual(self.profile["prompt_workflow_review"]["method"], "desk_review")
         for kind, key in (("schnellstart", "mini_review"), ("werkstatt", "workshop_review")):
-            data = (PLUGIN / f"{SLUG}-{kind}.md").read_bytes()
-            self.assertEqual(hashlib.sha256(data).hexdigest(), self.profile[key]["sha256"])
+            path = PLUGIN / f"{SLUG}-{kind}.md"
+            self.assertEqual(prompt_review_digest(ROOT, path, SLUG), self.profile[key]["sha256"])
 
     def test_prompt_limits_and_decimal_structure(self):
         mini = (PLUGIN / f"{SLUG}-schnellstart.md").read_bytes()

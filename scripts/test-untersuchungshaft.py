@@ -17,6 +17,7 @@ from docx import Document
 from pypdf import PdfReader
 
 from release_routing import case_asset_url
+from werkstatt_edition import prompt_review_digest
 from testakte_disclaimer import NOTICE_DE, NOTICE_EN, NOTICE_BYTES
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,8 +66,14 @@ def check(dist=None):
         require(text.startswith(f"---\nname: {path.parent.name}\n"), f"Frontmatter {path}")
         require("§" not in text and "**" not in text, f"Stil {path}")
         require(len(text.splitlines()) <= 500, f"Kontextbudget {path}")
+        sections = text
+        if path.parent.name == "uhaft-verfahren-steuern":
+            reference = "../../references/hauptworkflow-fachpruefung.md"
+            require(f"]({reference})" in text, "Verweis auf die Fachprüfung fehlt")
+            sections = (path.parent / reference).read_text(encoding="utf-8")
+            text = text + "\n" + sections
         for number in range(1, 7):
-            require(f"## 1.{number}." in text, f"Fachabschnitt {path}/{number}")
+            require(f"## 1.{number}." in sections, f"Fachabschnitt {path}/{number}")
         for target in re.findall(r"`([a-z]+(?:-[a-z]+)+)`", text):
             require(target in names, f"Toter Skillverweis {target}")
         for target in re.findall(r"`(\.\./[^`]+)`", text):
@@ -94,8 +101,9 @@ def check(dist=None):
     require(all(c in mini for c in mini_anchors), "Konkrete Mini-Anker fehlen")
     readme = (PLUGIN / "README.md").read_text()
     require("fünfzehn" in readme and "neun ausgewählten Entscheidungen" in readme, "README-Ankerzahlen stimmen nicht mit den Prompts überein")
-    for kind, body in (("mini", mini), ("workshop", workshop)):
-        require(hashlib.sha256(body.encode()).hexdigest() == profile[f"{kind}_review"]["sha256"], "Redaktionelle Prüfung nicht aktuell")
+    for kind, suffix, body in (("mini", "schnellstart", mini), ("workshop", "werkstatt", workshop)):
+        path = PLUGIN / f"untersuchungshaft-{suffix}.md"
+        require(prompt_review_digest(ROOT, path, PLUGIN.name) == profile[f"{kind}_review"]["sha256"], "Redaktionelle Prüfung nicht aktuell")
         require("Times New Roman 11 pt" in body and "vollständigen Sätzen" in body, "Enddokumentstandard")
         require("§" not in body and "**" not in body, "Promptstil")
     for phrase in ("ausdrücklich offen", "kein erfolgreicher Entlassungsbeschluss", "keine allgemeine Untätigkeitsbeschwerde",

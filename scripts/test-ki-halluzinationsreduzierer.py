@@ -15,6 +15,7 @@ import zipfile
 import pdfplumber
 from pypdf import PdfReader
 import yaml
+from werkstatt_edition import prompt_review_digest
 
 from main_skill_revisions import historical_bytes
 from release_routing import validate_plugin_version
@@ -141,7 +142,8 @@ class HallucinationReducerTests(unittest.TestCase):
                 if kind != "werkstatt":
                     self.assertLessEqual(len(data), 7500)
                     self.assertLessEqual(len(data.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")), 7500)
-                self.assertEqual(profile[key]["prompt_sha256" if kind == "hauptproblem" else "sha256"], sha(path))
+                expected = profile[key]["prompt_sha256" if kind == "hauptproblem" else "sha256"]
+                self.assertEqual(expected, prompt_review_digest(ROOT, path, NAME))
         expected = profile["focus_review"]["skill_sha256"]
         reviewed = historical_bytes(
             ROOT, PLUGIN / "skills/halluzinationspruefung-steuern/SKILL.md", expected, plugin=NAME)

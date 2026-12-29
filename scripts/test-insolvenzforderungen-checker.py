@@ -5,7 +5,6 @@ from datetime import date
 from email import policy
 from email.parser import BytesParser
 from email.utils import parsedate_to_datetime
-import hashlib
 import json
 from pathlib import Path
 import re
@@ -17,6 +16,7 @@ from pypdf import PdfReader
 from openpyxl import load_workbook
 from prompt_limits import mini_within_limits
 from prompt_profiles import validate_files
+from werkstatt_edition import prompt_review_digest
 from testakte_file_filter import include_in_working_dump
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -68,8 +68,9 @@ class Forderungspruefung(unittest.TestCase):
         review = json.loads((ROOT / "quality/evals" / f"{SLUG}.json").read_text())
         self.assertEqual({c["target_skill"] for c in review["cases"]}, {p.parent.name for p in (PLUGIN / "skills").glob("*/SKILL.md")})
         for key, suffix in (("mini_review", "schnellstart"), ("workshop_review", "werkstatt")):
-            content = (PLUGIN / f"{SLUG}-{suffix}.md").read_bytes()
-            self.assertEqual(review[key]["sha256"], hashlib.sha256(content).hexdigest())
+            path = PLUGIN / f"{SLUG}-{suffix}.md"
+            content = path.read_bytes()
+            self.assertEqual(review[key]["sha256"], prompt_review_digest(ROOT, path, SLUG))
             for anchor in ("IX ZR 114/23", "IX ZR 47/19", "IX ZR 195/01"):
                 self.assertIn(anchor, content.decode())
 
