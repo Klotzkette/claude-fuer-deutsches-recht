@@ -17,6 +17,7 @@ URTEILE_PIN = json.loads((Path(__file__).parent / "data/urteile-20261228.json").
 ANKER_PIN = json.loads((Path(__file__).parent / "data/anker-korrektur-20261229.json").read_bytes())
 GVG_PIN = json.loads((Path(__file__).parent / "data/gvg-20261229.json").read_bytes())
 FORMAT_PIN = json.loads((Path(__file__).parent / "data/formatvorlagen-20261229.json").read_bytes())
+HAERTE_PIN = json.loads((Path(__file__).parent / "data/kostenhilfe-haerte-20261229.json").read_bytes())
 FOLLOWUP_PIN = json.loads((Path(__file__).parent / "data/nachpruefung-entscheidungen.json").read_bytes())
 CITATION_PIN = json.loads((Path(__file__).parent / "data/entscheidungsnachweise-20261217.json").read_bytes())
 FAMILY_PLUGIN = "fachanwalt-familienrecht"
@@ -114,7 +115,7 @@ def followup_rows(root):
                 or prior["after_sha256"] != row["before_sha256"]):
             raise ValueError(f"{name}: Kostenhilfe-Fassungen passen nicht zusammen")
         rows[name] = dict(row, prior=prior)
-    for pin in (CASELAW_PIN, URTEILE_PIN, ANKER_PIN, GVG_PIN, FORMAT_PIN):
+    for pin in (CASELAW_PIN, URTEILE_PIN, ANKER_PIN, GVG_PIN, FORMAT_PIN, HAERTE_PIN):
         for name, row in proof(root, pin).get("files", {}).items():
             prior = rows.get(name)
             if prior is not None:

@@ -1,3 +1,7 @@
+## Härteprüfung bei der Kostenhilfe
+
+Die Werkstatt zeigt, was vom Vermögen nach Berücksichtigung geschützter Gegenstände und des Schonbetrags verbleibt. Für die Härteprüfung vergleicht sie die Liquidität vor und nach einem möglichen Einsatz und zeigt, wie sich Rendite, Rentenbeginn und unsichere Einnahmen einzeln auf den Bedarf auswirken.
+
 ## Juristische Formatvorlagen und Muster 445.36.23
 
 Die [Ausgabe 445.36.23](docs/releases/qualitaetsrunde-v445.36.23.md) aktualisiert die aktiven Vorlagen und alle 23 Arbeitsbeispiele. Das Gesamt-PDF enthält nun auch das AGB-Prüfraster. Die beiden Kompasse für Common Law und Europarecht zeigen die Anwendung an 28 Fallproben.

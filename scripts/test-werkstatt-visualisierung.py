@@ -255,6 +255,36 @@ class VisualisierungTests(unittest.TestCase):
             self.assertIn(expected_runtime, reference)
         self.assertIn('**Erste Ansicht:**', V.block('# Auftrag\n', 'bauunternehmer-einkauf'))
 
+    def test_kostenhilfe_separates_hardship_estimate_from_asset_protection(self):
+        import werkstatt_edition as editions
+        slug = 'beratungshilfe-prozesskostenhilfe'
+        _, view, interaction, _, _ = V.ROUTE_OVERRIDES[slug]
+        for term in ('Stufendiagramm', 'geschützten Gegenstände', 'Nettoerlös', 'Schonbetrag',
+                     'bis zum Rentenbeginn und ab dann', 'keinen zusätzlichen Freibetrag'):
+            self.assertIn(term, view)
+        for term in ('jeweils nur eine Annahme', 'Rendite', 'Rentenbeginn', 'unsicheren Einnahmen',
+                     'am stärksten', 'Rechtsauffassungen', 'Liquidität davor und danach',
+                     'ohne eine Bewilligungswahrscheinlichkeit', 'Ansicht für das Gericht'):
+            self.assertIn(term, interaction)
+        files = editions.proof(ROOT, editions.HAERTE_PIN)['files']
+        self.assertEqual(set(files), {
+            f'{slug}/skills/beratungshilfe-und-pkh-bearbeiten/SKILL.md',
+            f'{slug}/references/{V.REFERENCE}', f'{slug}/{slug}-werkstatt.md',
+            f'{slug}/{slug}-werkstatt.txt', f'testakten/megaprompts/{slug}.md',
+        })
+        for name, row in files.items():
+            with self.subTest(path=name):
+                current = (ROOT / name).read_bytes()
+                old = editions.restore_reviewed(name, current, row, slug)
+                self.assertEqual(current.count(view.encode()), 1)
+                self.assertEqual(current.count(interaction.encode()), 1)
+                changes = [line for line, prior in zip(current.splitlines(keepends=True),
+                                                       old.splitlines(keepends=True), strict=True)
+                           if line != prior]
+                self.assertEqual(len(changes), 2)
+                self.assertIn(view.encode(), changes[0])
+                self.assertIn(interaction.encode(), changes[1])
+
     def test_trade_and_sanctions_routes_use_mandate_specific_inputs_and_outputs(self):
         self.assertEqual(V.family('transport_handel'), 'vertrag')
         for slug, terms in {

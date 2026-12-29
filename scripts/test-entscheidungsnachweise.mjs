@@ -26,14 +26,18 @@ test('GVG-Nachtrag wahrt die Kette bis vor die frühere Rechtsprechungsprüfung'
   }
 });
 
-test('Kostenhilfe behält die geprüfte Fassung vor der Ankerkorrektur', () => {
+test('Härtevergleich erhält die Kostenhilfe vor und nach der Ankerkorrektur', () => {
   const file = 'beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.md';
   const data = readFileSync(join(root, file));
   const row = records.anker[file];
-  for (const sha of [row.before_sha256, row.after_sha256]) {
+  const latest = records.haerte[file];
+  assert.equal(latest.before_sha256, row.after_sha256);
+  for (const sha of [row.before_sha256, row.after_sha256, latest.after_sha256]) {
     assert.equal(reviewedWorkshop(records, file, row.plugin, data, sha), true);
-    const broken = { ...records, anker: { [file]: { ...row, reverse: [] } } };
-    assert.equal(reviewedWorkshop(broken, file, row.plugin, data, sha), false);
+    for (const stage of ['haerte', 'anker']) {
+      const broken = { ...records, [stage]: { [file]: { ...records[stage][file], reverse: [] } } };
+      assert.equal(reviewedWorkshop(broken, file, row.plugin, data, sha), false);
+    }
   }
 });
 

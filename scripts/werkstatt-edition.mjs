@@ -11,6 +11,7 @@ const decisionsPin = JSON.parse(fs.readFileSync(new URL('./data/urteile-20261228
 const ankerPin = JSON.parse(fs.readFileSync(new URL('./data/anker-korrektur-20261229.json', import.meta.url)));
 const gvgPin = JSON.parse(fs.readFileSync(new URL('./data/gvg-20261229.json', import.meta.url)));
 const formatPin = JSON.parse(fs.readFileSync(new URL('./data/formatvorlagen-20261229.json', import.meta.url)));
+const haertePin = JSON.parse(fs.readFileSync(new URL('./data/kostenhilfe-haerte-20261229.json', import.meta.url)));
 const followupPin = JSON.parse(fs.readFileSync(new URL('./data/nachpruefung-entscheidungen.json', import.meta.url)));
 const citationPin = JSON.parse(fs.readFileSync(new URL('./data/entscheidungsnachweise-20261217.json', import.meta.url)));
 const familyPin = JSON.parse(fs.readFileSync(new URL('./data/familienrecht-kurs-vorfassungen.json', import.meta.url)));
@@ -30,6 +31,7 @@ function loadReviews(root, descriptor) {
 export function workshopReviews(root) {
   return {
     templates: loadReviews(root, formatPin),
+    haerte: loadReviews(root, haertePin),
     gvg: loadReviews(root, gvgPin),
     anker: loadReviews(root, ankerPin),
     decisions: loadReviews(root, decisionsPin),
@@ -61,7 +63,7 @@ function restore(row, plugin, content) {
 export function reviewedWorkshop(records, relative, plugin, content, expected) {
   // Jede einschlägige Stufe verifizieren, auch bei einer Prüfung der aktuellen Fassung.
   let matched = digest(content) === expected;
-  for (const stage of [records.templates, records.gvg, records.anker, records.decisions, records.caseLaw, records.kostenhilfe,
+  for (const stage of [records.haerte, records.templates, records.gvg, records.anker, records.decisions, records.caseLaw, records.kostenhilfe,
                        records.followup, records.citations, records.family, records.previous]) {
     const row = stage?.[relative];
     if (!row) continue;
