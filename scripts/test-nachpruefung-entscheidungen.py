@@ -151,10 +151,11 @@ class Nachpruefung(unittest.TestCase):
         updates = editions.proof(ROOT, editions.URTEILE_PIN)["files"]
         corrections = editions.proof(ROOT, editions.ANKER_PIN)["files"]
         hardship = editions.proof(ROOT, editions.HAERTE_PIN)["files"]
+        pension = editions.proof(ROOT, editions.VORSORGE_PIN)["files"]
         for name, row in files.items():
             current = (ROOT / name).read_bytes()
             published = current
-            for stage in (hardship, corrections, updates):
+            for stage in (pension, hardship, corrections, updates):
                 if name in stage:
                     published = restore_reviewed(name, published, stage[name], plugin)
             self.assertEqual(hashlib.sha256(published).hexdigest(), row["after_sha256"])

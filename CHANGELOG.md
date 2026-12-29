@@ -12,6 +12,10 @@ Die Einbürgerungsvorlage trennt Altanträge zur Sicherung des Lebensunterhalts 
 
 In der Kurpfalz-Testakte folgen beide Freigaben dem berechneten Prüfstatus. Die Verträge von Eberle und Nowak verweisen wieder auf die passenden Abschnitte. Das Gesamt-PDF enthält diese Änderungen. Die historischen Mailanlagen bleiben erhalten.
 
+## Altersvorsorge Selbständiger bei der Kostenhilfe
+
+Der Beschluss des OLG Nürnberg vom 07.03.2016 – 10 UF 1456/15 ist mit frei zugänglichem Volltext wieder aufgenommen. Die Härteprüfung stellt ihn der Anforderung des Bundesgerichtshofs gegenüber und berücksichtigt Alter, Gesundheit und die Aussicht auf weiteren Vorsorgeaufbau. Hinzu kommen Beschlüsse aus Stuttgart, Hamm und Berlin. Beim Beschluss des Kammergerichts zu 16 WF 154/21 ist klargestellt, dass er Geld für Steuervorauszahlungen betraf. Bei den Gesundheitsangaben ist richtiggestellt, dass die Beschlüsse des OLG Brandenburg zu 9 WF 316/19 und 9 WF 69/24 Kontoauszüge betreffen. Der [Prüfnachweis](scripts/data/kostenhilfe-vorsorge-20261229.json) erhält die früheren Fassungen.
+
 ## Härteprüfung bei der Kostenhilfe
 
 Die Werkstatt zeigt, was vom Vermögen nach Berücksichtigung geschützter Gegenstände und des Schonbetrags verbleibt. Für die Härteprüfung vergleicht sie die Liquidität vor und nach einem möglichen Einsatz und zeigt, wie sich Rendite, Rentenbeginn und unsichere Einnahmen einzeln auf den Bedarf auswirken.

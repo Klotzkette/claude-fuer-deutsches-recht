@@ -20,6 +20,7 @@ FORMAT_PIN = json.loads((Path(__file__).parent / "data/formatvorlagen-20261229.j
 HAERTE_PIN = json.loads((Path(__file__).parent / "data/kostenhilfe-haerte-20261229.json").read_bytes())
 BEITRAEGE_PIN = json.loads((Path(__file__).parent / "data/beitraege-20261229.json").read_bytes())
 SCHREIBWEISE_PIN = json.loads((Path(__file__).parent / "data/werkstatt-schreibweise-20261229.json").read_bytes())
+VORSORGE_PIN = json.loads((Path(__file__).parent / "data/kostenhilfe-vorsorge-20261229.json").read_bytes())
 FOLLOWUP_PIN = json.loads((Path(__file__).parent / "data/nachpruefung-entscheidungen.json").read_bytes())
 CITATION_PIN = json.loads((Path(__file__).parent / "data/entscheidungsnachweise-20261217.json").read_bytes())
 FAMILY_PLUGIN = "fachanwalt-familienrecht"
@@ -117,7 +118,8 @@ def followup_rows(root):
                 or prior["after_sha256"] != row["before_sha256"]):
             raise ValueError(f"{name}: Kostenhilfe-Fassungen passen nicht zusammen")
         rows[name] = dict(row, prior=prior)
-    for pin in (CASELAW_PIN, URTEILE_PIN, ANKER_PIN, GVG_PIN, FORMAT_PIN, HAERTE_PIN, BEITRAEGE_PIN, SCHREIBWEISE_PIN):
+    for pin in (CASELAW_PIN, URTEILE_PIN, ANKER_PIN, GVG_PIN, FORMAT_PIN, HAERTE_PIN, BEITRAEGE_PIN, SCHREIBWEISE_PIN,
+                VORSORGE_PIN):
         for name, row in proof(root, pin).get("files", {}).items():
             prior = rows.get(name)
             if prior is not None:
@@ -190,7 +192,7 @@ def restore_reviewed(name, content, row, plugin, *, expected=None):
 
 
 def vor_beitraegen(root, name, content, plugin):
-    for pin in (SCHREIBWEISE_PIN, BEITRAEGE_PIN):
+    for pin in (VORSORGE_PIN, SCHREIBWEISE_PIN, BEITRAEGE_PIN):
         record = proof(root, pin).get("files", {}).get(name)
         if record is not None:
             content = restore_reviewed(name, content, record, plugin)
