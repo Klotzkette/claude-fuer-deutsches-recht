@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 import unittest
 from skill_limits import MAX_ACTIVE_SKILLS_PER_PLUGIN
+from werkstatt_edition import prompt_review_digest
 from skill_sources import fachinhalt_path, original_skill_sources, active_owner, registry
 
 
@@ -425,9 +426,9 @@ class ArbeitszeugnisprueferTests(unittest.TestCase):
     def test_review_hashes_match_both_prompts(self):
         profile = json.loads((ROOT / "quality/evals/arbeitszeugnispruefer.json").read_text(encoding="utf-8"))
         quickstart = (PLUGIN / "arbeitszeugnispruefer-schnellstart.md").read_bytes()
-        workshop = (PLUGIN / "arbeitszeugnispruefer-werkstatt.md").read_bytes()
+        workshop = PLUGIN / "arbeitszeugnispruefer-werkstatt.md"
         self.assertEqual(profile["mini_review"]["sha256"], hashlib.sha256(quickstart).hexdigest())
-        self.assertEqual(profile["workshop_review"]["sha256"], hashlib.sha256(workshop).hexdigest())
+        self.assertEqual(profile["workshop_review"]["sha256"], prompt_review_digest(ROOT, workshop, PLUGIN.name))
         criteria = "\n".join(
             criterion["text"]
             for case in profile["cases"]

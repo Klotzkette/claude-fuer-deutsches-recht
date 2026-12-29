@@ -145,6 +145,33 @@ class Beitraege(unittest.TestCase):
             with self.assertRaises(ValueError):
                 edition.vor_beitraegen(ROOT, name, data, "fremdes-plugin")
 
+    def test_pruefprofil_bindet_aktuelle_und_fruehere_fassung(self):
+        plugin = "bauwirtschaft-anfaenger"
+        folder = ROOT / "bauwirtschaft-rundum" / plugin
+        profile = json.loads((ROOT / "quality/evals" / f"{plugin}.json").read_bytes())
+        path = folder / f"{plugin}-werkstatt.md"
+        expected = profile["workshop_review"]["sha256"]
+        self.assertNotEqual(edition.digest(path.read_bytes()), expected)
+        self.assertEqual(edition.prompt_review_digest(ROOT, path, plugin), expected)
+        with self.assertRaises(ValueError):
+            edition.prompt_review_digest(ROOT, path, "bauwirtschaft-fortgeschrittene")
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work)
+            proof = Path(edition.BEITRAEGE_PIN["path"])
+            (root / proof).parent.mkdir(parents=True)
+            (root / proof).write_bytes((ROOT / proof).read_bytes())
+            copy = root / path.relative_to(ROOT)
+            copy.parent.mkdir(parents=True)
+            data = path.read_bytes()
+            copy.write_bytes(data)
+            self.assertEqual(edition.prompt_review_digest(root, copy, plugin), expected)
+            for damaged in (data + b"x", data.replace(b"Gegenprobe", b"Probe", 1)):
+                copy.write_bytes(damaged)
+                with self.assertRaises(ValueError):
+                    edition.prompt_review_digest(root, copy, plugin)
+        mini = folder / f"{plugin}-schnellstart.md"
+        self.assertEqual(edition.prompt_review_digest(ROOT, mini, plugin), edition.digest(mini.read_bytes()))
+
     def test_zahlungsziel_und_bfh_fristen(self):
         text = (ROOT / "vertragsrecht/skills/vertragspruefung/FACHINHALT.md").read_text()
         for phrase in ("§ 308 Nr. 1a und 1b", "mehr als 30 Tage", "mehr als 15 Tagen",

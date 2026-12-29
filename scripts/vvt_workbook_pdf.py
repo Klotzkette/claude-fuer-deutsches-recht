@@ -15,10 +15,15 @@ def render(path):
     font_dir = Path('/System/Library/Fonts/Supplemental')
     regular, bold = font_dir/'Times New Roman.ttf', font_dir/'Times New Roman Bold.ttf'
     label = 'Times New Roman'
-    if not regular.exists():
-        font_dir=Path('/usr/share/fonts/truetype/liberation2')
-        regular,bold=font_dir/'LiberationSerif-Regular.ttf',font_dir/'LiberationSerif-Bold.ttf'
-        label='Liberation Serif als Ersatz für Times New Roman'
+    if not (regular.is_file() and bold.is_file()):
+        for directory in ('liberation2', 'liberation'):
+            font_dir = Path('/usr/share/fonts/truetype') / directory
+            regular, bold = font_dir/'LiberationSerif-Regular.ttf', font_dir/'LiberationSerif-Bold.ttf'
+            if regular.is_file() and bold.is_file():
+                break
+        else:
+            raise FileNotFoundError('Times New Roman oder Liberation Serif in Normal- und Fettschrift erforderlich')
+        label = 'Liberation Serif als Ersatz für Times New Roman'
     pdfmetrics.registerFont(TTFont('VVT-Regular',str(regular)))
     pdfmetrics.registerFont(TTFont('VVT-Bold',str(bold)))
     pdfmetrics.registerFontFamily('VVT-Regular',normal='VVT-Regular',bold='VVT-Bold',italic='VVT-Regular',boldItalic='VVT-Bold')

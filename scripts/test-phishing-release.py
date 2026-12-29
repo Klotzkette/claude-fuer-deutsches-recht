@@ -4,6 +4,7 @@ import argparse, hashlib, importlib.util, json, re, subprocess, sys, tempfile, u
 from pathlib import Path
 from pypdf import PdfReader
 from release_routing import scoped_asset_url, validate_plugin_version
+from werkstatt_edition import prompt_review_digest
 ROOT=Path(__file__).resolve().parents[1]
 def module(name):
     spec=importlib.util.spec_from_file_location(name,ROOT/'scripts'/f'{name}.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
@@ -69,7 +70,8 @@ def check(dist=None):
         profile=json.loads((ROOT/'quality/evals'/f'{name}.json').read_text())
         for kind,key in (('schnellstart','mini_review'),('werkstatt','workshop_review')):
             path=ROOT/name/f'{name}-{kind}.md'
-            if path.exists():assert profile[key]['sha256']==hashlib.sha256(path.read_bytes()).hexdigest(),str(path)
+            if path.exists():
+                assert profile[key]['sha256'] == prompt_review_digest(ROOT, path, name), str(path)
     for path in build.prompts():
         if path.name.endswith(('-schnellstart.md','-hauptproblem.md')):
             data=path.read_bytes();assert len(data.replace(b'\r\n',b'\n').replace(b'\n',b'\r\n'))<=7500,path.name

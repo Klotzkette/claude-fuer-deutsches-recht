@@ -7,6 +7,7 @@ on:
       - 'scripts/test-insolvenz-components-checkout.py'
       - 'insolvenzsachbearbeitung/**'
       - 'insolvenzforderungen-checker/**'
+      - 'scripts/test-insolvenzforderungen-checker.py'
       - 'testakten/insolvenzsachbearbeitung-*/**'
       - 'scripts/*insolvenzsachbearbeitung*'
       - 'scripts/data/insolvenzsachbearbeitung-*.json'

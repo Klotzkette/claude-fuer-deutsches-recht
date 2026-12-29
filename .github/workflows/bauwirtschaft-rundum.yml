@@ -14,6 +14,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/test-bauwirtschaft-rundum.py'
       - 'bauwirtschaft-rundum/**'
       - 'testakten/bau-rundum-*/**'
       - '.github/workflows/bauwirtschaft-rundum.yml'

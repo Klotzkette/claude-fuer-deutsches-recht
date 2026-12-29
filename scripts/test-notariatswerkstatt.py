@@ -14,6 +14,7 @@ import zipfile
 from docx import Document
 from pypdf import PdfReader
 from main_skill_revisions import historical_bytes
+from werkstatt_edition import prompt_review_digest
 from testakte_disclaimer import NOTICE_BYTES, pdf_content_errors
 from testakte_einzelpdf_common import expected_arcnames
 from testakte_grundakte import FOLDER, selection
@@ -108,7 +109,7 @@ class NotariatswerkstattTests(unittest.TestCase):
             self.assertEqual(item['method'], 'desk_review')
         for kind, field in [('schnellstart', 'mini_review'), ('werkstatt', 'workshop_review')]:
             path = PLUGIN / f'notariat-alltag-{kind}.md'
-            self.assertEqual(profile[field]['sha256'], hashlib.sha256(path.read_bytes()).hexdigest())
+            self.assertEqual(profile[field]['sha256'], prompt_review_digest(ROOT, path, 'notariat-alltag'))
 
     def test_seven_native_cases_are_covered_by_separate_evaluation_requests(self):
         profile = json.loads((ROOT / 'quality/evals/notariat-alltag.json').read_text(encoding='utf-8'))

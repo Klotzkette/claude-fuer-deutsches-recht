@@ -29,6 +29,7 @@ from pypdf import PdfReader
 import yaml
 
 from quality_lab import validate_profile
+from werkstatt_edition import prompt_review_digest
 
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = "ki-verordnung-transparenzpruefer"
@@ -66,6 +67,10 @@ VISUAL_FIELDS = (
 )
 VISUAL_SKILLS = {"rollen-und-anwendungsdatum", "transparenzfreigabe-dokumentieren"}
 REVIEW_EMPHASIS = {
+    "README.md": (
+        "Hauptskill", "Arbeitsauftrag für KI Verordnung Transparenzprüfer",
+        "Beispiel für ein konkretes Ziel",
+    ),
     f"{SLUG}-werkstatt.md": VISUAL_FIELDS,
     "references/arbeitsoberflaeche-und-visualisierung.md": VISUAL_FIELDS,
     "references/hauptworkflow-und-rechtsprechung.md": (
@@ -182,6 +187,9 @@ class TransparenzRegression(unittest.TestCase):
         path = "references/testanker.md"
         self.assertEqual(editorial_style_errors(path, "**Sachverhalt:** Text."), [])
         for relative, text in (
+            ("README.md", "**Neuer Auftrag**"),
+            ("README.md", "**Hauptskill*"),
+            ("skills/beispiel/SKILL.md", "**Hauptskill**"),
             ("skills/beispiel/SKILL.md", "**Sachverhalt:** Text."),
             ("skills/deepfake-und-kunst/SKILL.md", "**Datengrundlage:** Text."),
             ("references/arbeitsoberflaeche-und-visualisierung.md", "**Datengrundlage: Text."),
@@ -196,7 +204,8 @@ class TransparenzRegression(unittest.TestCase):
         self.assertEqual(PROFILE["prompt_editorial_review"]["method"], "desk_review")
         self.assertEqual(PROFILE["prompt_workflow_review"]["method"], "desk_review")
         for kind, key in (("werkstatt", "workshop_review"), ("schnellstart", "mini_review")):
-            self.assertEqual(PROFILE[key]["sha256"], digest(PLUGIN / f"{SLUG}-{kind}.md"))
+            path = PLUGIN / f"{SLUG}-{kind}.md"
+            self.assertEqual(PROFILE[key]["sha256"], prompt_review_digest(ROOT, path, SLUG))
 
     def test_workflow_coverage(self):
         cases = {c["id"]: c for c in PROFILE["cases"]}
@@ -280,7 +289,7 @@ class TransparenzRegression(unittest.TestCase):
                     text = path.read_text()
                     self.assertIn("131215", text)
                     self.assertIn("154", text)
-                    self.assertEqual(profile[key]["sha256"], digest(path))
+                    self.assertEqual(profile[key]["sha256"], prompt_review_digest(ROOT, path, slug))
                     if kind == "schnellstart":
                         self.assertLessEqual(len(path.read_bytes()), 7500)
                 official = [s for s in profile["sources"] if s["url"].endswith("/131215")]

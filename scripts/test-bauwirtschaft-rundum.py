@@ -5,7 +5,6 @@ import csv
 from decimal import Decimal
 from email import policy
 from email.parser import BytesParser
-import hashlib
 import io
 import json
 from pathlib import Path
@@ -20,6 +19,7 @@ from pypdf import PdfReader
 from openpyxl import load_workbook
 from prompt_profiles import validate_files, hand_curated
 from quality_lab import validate_profile
+from werkstatt_edition import prompt_review_digest
 from release_routing import validate_plugin_version
 from testakte_einzelpdf_common import document_arcname_pairs
 from testakte_zip_common import original_zip_preserves_directories, safe_archive_name, working_dump_archive_pairs
@@ -117,9 +117,9 @@ class SeminarSuite(unittest.TestCase):
             profile = json.loads((ROOT / "quality/evals" / f"{name}.json").read_text())
             validate_profile(profile, name, directory, ROOT)
             for kind, key in (("werkstatt", "workshop_review"), ("schnellstart", "mini_review")):
-                data = (directory / f"{name}-{kind}.md").read_bytes()
-                self.assertEqual(hashlib.sha256(data).hexdigest(), profile[key]["sha256"])
-                self.assertNotIn("§", data.decode())
+                path = directory / f"{name}-{kind}.md"
+                self.assertEqual(prompt_review_digest(ROOT, path, name), profile[key]["sha256"])
+                self.assertNotIn("§", path.read_text(encoding="utf-8"))
             self.assertLessEqual(len((directory / f"{name}-schnellstart.md").read_bytes()), 7500)
 
     def test_navigation_follows_the_two_seminar_levels(self):

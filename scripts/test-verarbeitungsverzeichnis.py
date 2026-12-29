@@ -24,6 +24,7 @@ from testakte_zip_common import source_zip_includes_gesamt_pdf, working_dump_arc
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_DE, NOTICE_EN
 from release_routing import case_asset_url, plugin_asset_url, validate_plugin_version
 from main_skill_revisions import historical_bytes
+from werkstatt_edition import prompt_review_digest
 from vvt_workbook_pdf import render as render_workbook
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -75,7 +76,8 @@ class VVTComponentTests(unittest.TestCase):
             path=PLUGIN/f'{NAME}-{kind}.md'
             self.assertEqual(path.read_bytes(),path.with_suffix('.txt').read_bytes())
             if kind!='werkstatt':self.assertLessEqual(path.stat().st_size,7500)
-            self.assertEqual(profile[key]['prompt_sha256' if kind=='hauptproblem' else 'sha256'],sha(path))
+            expected = profile[key]['prompt_sha256' if kind=='hauptproblem' else 'sha256']
+            self.assertEqual(expected, prompt_review_digest(ROOT, path, NAME))
         expected = profile['focus_review']['skill_sha256']
         self.assertEqual(expected, hashlib.sha256(historical_bytes(ROOT, PLUGIN/'skills/verarbeitungsverzeichnis-steuern/SKILL.md', expected, plugin=NAME)).hexdigest())
 
