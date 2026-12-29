@@ -200,14 +200,31 @@ def read_pdf(item):
 
     def furniture(c, _):
         c.saveState()
+        # DIN-5008 Falz- und Lochmarken am linken Blattrand
+        c.setStrokeColor(colors.HexColor("#C2C9CE"))
+        c.setLineWidth(0.4)
+        if c.getPageNumber() == 1:
+            c.line(14, A4[1] - 297.6, 25, A4[1] - 297.6)
+            c.line(14, A4[1] - 595.3, 25, A4[1] - 595.3)
+        c.line(14, A4[1] - 420.9, 31, A4[1] - 420.9)
+        # Kopfleiste mit Absenderkennung und Dokumentgattung
+        c.setStrokeColor(colors.HexColor(accent))
+        c.setLineWidth(0.9)
+        c.line(51, 784, 543, 784)
         c.setFillColor(colors.HexColor(accent))
-        c.rect(51, 790, 62, 3, fill=1, stroke=0)
-        c.setFont("Helvetica", 9)
-        c.drawRightString(543, 788, kind_label)
-        c.setStrokeColor(colors.HexColor("#ced4d6"))
-        c.line(51, 45, 543, 45)
-        c.setFont("Helvetica", 8)
-        c.drawRightString(543, 30, f"Blatt {c.getPageNumber()}")
+        c.setFont("Times-Bold", 9.5)
+        c.drawString(51, 790, item["von"][:64])
+        c.setFillColor(colors.HexColor("#525B62"))
+        c.setFont("Times-Roman", 8.5)
+        c.drawRightString(543, 790, kind_label)
+        # Strukturierte Fusszeile
+        c.setStrokeColor(colors.HexColor(accent))
+        c.setLineWidth(0.6)
+        c.line(51, 46, 543, 46)
+        c.setFont("Times-Roman", 8)
+        c.setFillColor(colors.HexColor("#525B62"))
+        c.drawString(51, 33, f"{item['von'][:58]} · {item.get('datum', '')}".strip(" ·"))
+        c.drawRightString(543, 33, f"Seite {c.getPageNumber()}")
         c.restoreState()
 
     story = [

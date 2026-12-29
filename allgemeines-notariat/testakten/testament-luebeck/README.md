@@ -8,7 +8,7 @@ Die verwitwete Buchbinderin Almut Krogmann lebt mit ihrem Partner Ben Cordes in 
 
 Führen Sie ein persönliches erbrechtliches Beratungsgespräch mit Almut Krogmann und bereiten Sie einen öffentlichen Testamentsentwurf nur so weit vor, wie ihre frühere Verfügung, ihr eigener Wille und ihre Vermögensverhältnisse es tragen.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

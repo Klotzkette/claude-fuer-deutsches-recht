@@ -8,7 +8,7 @@ Jannik Osterloh, Lagerist in Kassel, hat einen gebrauchten Kombi beim Autohaus K
 
 Sie sind Carla Nientiedt, Referendarin im Dezernat von Richterin am Amtsgericht Dr. Vollrath. Bereiten Sie die Entscheidung über den Antrag vor: Votum mit offenem Rechenweg, Beschlussentwurf und, falls vor der Entscheidung noch etwas zu veranlassen ist, die Verfügung dazu. Prüfen Sie gesondert, was der Gegner erfahren darf.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

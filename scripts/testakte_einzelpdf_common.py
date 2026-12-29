@@ -14,7 +14,12 @@ from collections import Counter
 from pathlib import Path
 
 from testakte_file_filter import include_in_working_dump
-from testakte_zip_common import flat_archive_pairs, preserves_directories, structured_archive_pairs
+from testakte_zip_common import (
+    flat_archive_pairs,
+    organize_intake,
+    preserves_directories,
+    structured_archive_pairs,
+)
 
 GAEB_XML_EXTS = {"x83", "x84"}
 
@@ -97,7 +102,8 @@ def document_arcname_pairs(testakte_dir: Path) -> list[tuple[Path, str]]:
         if name in collisions and ext_of(p) != "pdf":
             name = _qualified_arcname(p, testakte_dir)
         desired.append((p, Path(name)))
-    return structured_archive_pairs(desired) if preserves_directories(testakte_dir) else flat_archive_pairs(desired)
+    pairs = structured_archive_pairs(desired) if preserves_directories(testakte_dir) else flat_archive_pairs(desired)
+    return organize_intake(testakte_dir, desired, pairs)
 
 
 def expected_arcnames(testakte_dir: Path) -> list[str]:

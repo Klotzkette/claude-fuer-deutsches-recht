@@ -8,7 +8,7 @@ Yusuf Arend möchte seine Schulden außergerichtlich bereinigen. Eine Beratungss
 
 Prüfen Sie Beratungshilfe für den Einigungsversuch und die Zumutbarkeit der Schuldnerberatung. Entwerfen Sie einen Antrag und ein kurzes Schreiben zur Sicherung der Vergleichsoption.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

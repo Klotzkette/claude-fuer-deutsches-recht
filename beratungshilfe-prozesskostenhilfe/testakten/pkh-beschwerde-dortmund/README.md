@@ -8,7 +8,7 @@ Ilka Brandhorst, 58, früher Altenpflegehelferin, klagt vor dem Sozialgericht au
 
 Prüfen Sie für Rechtsanwalt Wehmeier, ob gegen die Ablehnung ein Rechtsbehelf gegeben ist, welche Frist läuft und worauf er zu stützen ist. Entwerfen Sie ihn. Angaben zu Einkommen und Vermögen gehören nicht in den Schriftsatz, den die Gegenseite erhält.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

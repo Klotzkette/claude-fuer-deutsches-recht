@@ -13,7 +13,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-from testakte_disclaimer import NOTICE_FILENAME, notice_text_errors, pdf_content_errors
+from testakte_disclaimer import NOTICE_BYTES, NOTICE_FILENAME, pdf_content_errors
 from testakte_zip_common import (
     editable_working_forms,
     original_zip_preserves_directories,
@@ -40,7 +40,7 @@ def expected_entries(testakte_dir: Path, *, include_forms: bool = False) -> list
         include_gesamt_pdf=source_zip_includes_gesamt_pdf(testakte_dir),
     )
     if include_forms:
-        entries.extend(name for _, name in editable_working_forms(testakte_dir))
+        entries.extend(name for _, name in editable_working_forms(testakte_dir, central_release=True))
     return entries
 
 
@@ -71,8 +71,8 @@ def zip_entries(zip_path: Path, *, require_notice: bool, allow_directories: bool
                     fail(f"{zip_path}: {NOTICE_FILENAME} fehlt oder ist nicht eindeutig")
                 if names[0] != NOTICE_FILENAME:
                     fail(f"{zip_path}: {NOTICE_FILENAME} muss der erste ZIP-Eintrag sein")
-                for problem in notice_text_errors(archive.read(NOTICE_FILENAME)):
-                    fail(f"{zip_path}: {problem}")
+                if archive.read(NOTICE_FILENAME) != NOTICE_BYTES:
+                    fail(f"{zip_path}: {NOTICE_FILENAME} weicht vom zweisprachigen Hinweis ab")
             if len({name.casefold() for name in names}) != len(names):
                 fail(f"{zip_path}: Dateinamen kollidieren ohne Beachtung der Grossschreibung")
             return sorted(names)
@@ -130,7 +130,7 @@ def main() -> None:
         actual = zip_entries(
             dist / f"testakte-{testakte_dir.name}.zip",
             require_notice=True,
-            allow_directories=original_zip_preserves_directories(testakte_dir) or bool(editable_working_forms(testakte_dir)),
+            allow_directories=original_zip_preserves_directories(testakte_dir) or bool(editable_working_forms(testakte_dir, central_release=True)),
         )
         assert_same(f"testakte-{testakte_dir.name}.zip", entries, actual)
     if empty_dirs:

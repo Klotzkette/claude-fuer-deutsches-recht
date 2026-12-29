@@ -8,7 +8,7 @@ Die Kanzlei von Rechtsanwältin Dr. Hanna Loibl hat Ronja Achleitner nach der Tr
 
 Prüfen Sie für Rechtsanwältin Dr. Loibl, wie viele Angelegenheiten vorliegen und ob sich ein Rechtsbehelf gegen die Festsetzung lohnt. Entwerfen Sie ihn mit Begründung und nennen Sie offen, wo die Rechtsprechung uneinheitlich ist.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

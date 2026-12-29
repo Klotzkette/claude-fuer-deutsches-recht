@@ -78,6 +78,20 @@ Jede Akte ist getrennt als lesbares Gesamt-PDF, ZIP mit Originaldateien und ZIP 
 
 Pflegegrad prüfen, die Versorgung finanzieren und den nächsten Antrag oder Rechtsbehelf ausarbeiten. Dieses eigenständige Paket konzentriert sich auf Pflegeversicherung nach dem SGB XI.
 
+### Pflege zu Hause, im Heim und im ambulanten Dienst
+
+Beginnen Sie im Ordner `Grundakte/` mit den ersten Belegen. Fordern Sie fehlende Nachweise an, bevor Sie die `Nachreichungen/` öffnen. Überarbeiten Sie anschließend die Entwürfe im Ordner `Vorlagen/`.
+
+> Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
+>
+> This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
+
+| Fall | Auftrag | Download |
+| --- | --- | --- |
+| [Münster – Heimkosten und Ersatzpflege](../testakten/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster/) | Prüfen Sie Einzugstag, Leistungszuschlag, Zusatzentgelt und Ersatzpflegebudget. Klären Sie anhand der Nachreichungen, wann die häusliche Pflege endete. | [Gesamt-PDF](../testakten/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster/gesamt-pdf/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster_gesamt.pdf) · [Akten-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/pflegerecht-lebensakten-v1.1.0/testakte-sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster.zip) · [Einzel-PDF-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/pflegerecht-lebensakten-v1.1.0/testakte-sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster-einzelpdfs.zip) |
+| [Kassel – Pflegegrad und Badumbau](../testakten/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel/) | Rechnen Sie die Entscheidungsfrist nach. Ordnen Sie die Hilfen bei Diabetes den Begutachtungsmodulen zu und prüfen Sie Badumbau, Vermieterzustimmung und Beitragsabschlag. | [Gesamt-PDF](../testakten/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel/gesamt-pdf/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel_gesamt.pdf) · [Akten-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/pflegerecht-lebensakten-v1.1.0/testakte-sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel.zip) · [Einzel-PDF-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/pflegerecht-lebensakten-v1.1.0/testakte-sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel-einzelpdfs.zip) |
+| [Hannover – Pflegedienst Sonnenschein](../testakten/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover/) | Trennen Sie die Anhörung zur Vergütungskürzung und die Corona-Aufrechnung vom Schichtkonflikt und vom Haftpflichtfall. Sichern Sie zuerst die Fristen. | [Gesamt-PDF](../testakten/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover/gesamt-pdf/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover_gesamt.pdf) · [Akten-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/pflegerecht-lebensakten-v1.1.0/testakte-anwaltschaft-cowork-pflegedienst-sonnenschein-hannover.zip) · [Einzel-PDF-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/pflegerecht-lebensakten-v1.1.0/testakte-anwaltschaft-cowork-pflegedienst-sonnenschein-hannover-einzelpdfs.zip) |
+
 ### Fünf Arbeitsakten mit Grundakte
 
 In Trier und Wittenberge stehen Pflegegrad, Nachtversorgung und die Finanzierung eines barrierefreien Zugangs im Mittelpunkt. Die drei ergänzenden Akten zeigen die Schnittstellen zu Hilfsmitteln der Krankenkasse, weiteren Sozialleistungen und der gesetzlichen Unfallversicherung. Öffnen Sie für den eigenen Entwurf zuerst `Grundakte`. In der Vollakte finden Sie anschließend die Verfahrensstücke und die vertieften Gutachten.

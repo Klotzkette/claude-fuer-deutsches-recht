@@ -54,7 +54,7 @@ def add_testakte(zipf: zipfile.ZipFile, testakte_dir: Path, *, include_forms: bo
         include_gesamt_pdf=source_zip_includes_gesamt_pdf(testakte_dir),
     )
     if include_forms:
-        pairs.extend(editable_working_forms(testakte_dir))
+        pairs.extend(editable_working_forms(testakte_dir, central_release=True))
     for path, arcname in pairs:
         write_file(zipf, path, arcname)
         count += 1

@@ -8,7 +8,7 @@ Der Verein Hafenklang hat beim Kulturwochenende einen Raum weniger bespielt als 
 
 Eröffnen Sie den anwaltlichen Prüfvorgang für den Verein. Halten Sie die Reichweite der Beauftragung, die Vertretung und die vorsorglich zu sichernde Frist auseinander. Überarbeiten Sie den Fristenvermerk nach Eingang der nachgereichten Post.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

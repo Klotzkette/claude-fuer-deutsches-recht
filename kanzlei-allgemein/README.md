@@ -83,6 +83,20 @@ Das Plugin deckt: edles Cowork-Kommandocenter, Nachtblau/Silber/Orange-Look, Ein
 
 Es ist **nicht** auf Großkanzleien beschränkt. Der Name meint den großen Kanzlei-Workflow: vom ersten Eingang bis zum versandfertigen Ergebnis.
 
+### Cowork am Montagmorgen
+
+Öffnen Sie in Cowork zunächst nur `Grundakte/`. Erstellen Sie für Hannover eine Fristenliste und getrennte Aufträge für die drei Konflikte. Ergänzen Sie Ihre Einschätzung mit den `Nachreichungen/` und passen Sie die Schreiben aus `Vorlagen/` an. Mit Münster und Kassel können Sie denselben Ablauf aus Sicht der Versicherten erproben.
+
+> Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
+>
+> This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.
+
+| Fall | Auftrag | Download |
+| --- | --- | --- |
+| [Hannover – Pflegedienst Sonnenschein](../testakten/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover/) | Trennen Sie die Anhörung zur Vergütungskürzung und die Corona-Aufrechnung vom Schichtkonflikt und vom Haftpflichtfall. Sichern Sie zuerst die Fristen. | [Gesamt-PDF](../testakten/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover/gesamt-pdf/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover_gesamt.pdf) · [Akten-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/pflegerecht-lebensakten-v1.1.0/testakte-anwaltschaft-cowork-pflegedienst-sonnenschein-hannover.zip) · [Einzel-PDF-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/pflegerecht-lebensakten-v1.1.0/testakte-anwaltschaft-cowork-pflegedienst-sonnenschein-hannover-einzelpdfs.zip) |
+| [Münster – Heimkosten und Ersatzpflege](../testakten/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster/) | Prüfen Sie Einzugstag, Leistungszuschlag, Zusatzentgelt und Ersatzpflegebudget. Klären Sie anhand der Nachreichungen, wann die häusliche Pflege endete. | [Gesamt-PDF](../testakten/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster/gesamt-pdf/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster_gesamt.pdf) · [Akten-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/pflegerecht-lebensakten-v1.1.0/testakte-sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster.zip) · [Einzel-PDF-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/pflegerecht-lebensakten-v1.1.0/testakte-sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster-einzelpdfs.zip) |
+| [Kassel – Pflegegrad und Badumbau](../testakten/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel/) | Rechnen Sie die Entscheidungsfrist nach. Ordnen Sie die Hilfen bei Diabetes den Begutachtungsmodulen zu und prüfen Sie Badumbau, Vermieterzustimmung und Beitragsabschlag. | [Gesamt-PDF](../testakten/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel/gesamt-pdf/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel_gesamt.pdf) · [Akten-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/pflegerecht-lebensakten-v1.1.0/testakte-sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel.zip) · [Einzel-PDF-ZIP](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/download/pflegerecht-lebensakten-v1.1.0/testakte-sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel-einzelpdfs.zip) |
+
 ## Installation
 
 1. ZIP herunterladen.

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kanzlei Fristenbuch//DE
+BEGIN:VEVENT
+UID:8de6478ec9b5850df3c3@fristenkalender.example
+DTSTAMP:20260914T080000Z
+DTSTART;VALUE=DATE:20260916
+SUMMARY:EILFRISTEN Sonnenschein GmbH: 16.09. Abwehr Anerkenntnis Seidel + S
+ ofortmeldung BHV · 25.09. Anhörung SGB XI
+DESCRIPTION:1) Sofort/14.09.2026: Unverzügliche Schadenanzeige an Betriebs
+ haftpflicht (Wochenfrist Paragraf 104 VVG ab 10.09.2026!) + Stopp Kündigu
+ ng ohne Rechts-/BR-Prüfung. 2) 16.09./18.09.2026: Gegnerfrist Dr. Kleinsc
+ hmidt (kein Anerkenntnis abgeben!). 3) 25.09.2026: Stellungnahmefrist ARGE
+  Pflegekassen Niedersachsen zu Paragraf 115 Abs. 3 SGB XI + Widerspruch ge
+ gen aufrechnungsweisen Einbehalt von 9.420 EUR Corona-Erstattung März 202
+ 1.
+END:VEVENT
+END:VCALENDAR

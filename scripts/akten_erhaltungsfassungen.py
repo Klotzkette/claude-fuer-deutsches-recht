@@ -10,6 +10,8 @@ from pathlib import Path
 import modefuchs_erhaltungsfassungen as modefuchs
 from readme_editions_500 import before_platform500
 
+LEBENSAKTEN = Path("quality/plugin-consolidation/2026-12-29-lebensakten")
+LEBENSAKTEN_SHA256 = "e5eaafdddcd14a136370fca355046eacf7f3e75a36001be26d5d663ecfcd7640"
 FREIGABE = Path("quality/plugin-consolidation/2026-12-29-freigabe")
 FREIGABE_SHA256 = "edc61552640860952eb9c6b610673ffd3d45e3f66e025cd61e715de76af577c1"
 FORMULARE = Path("quality/plugin-consolidation/2026-12-22-formulare")
@@ -185,8 +187,24 @@ def formatvorlagenbeleg(root, name):
     return None
 
 
+def lebensaktenbeleg(root, name):
+    """Bewahrt die Briefköpfe und beide katalogisierten Einstiege vor der Ausgabe 1.1."""
+    if name not in {"testakten/README.md", "pflegerecht-sgb-xi/README.md"} and not (
+            name.startswith("testakten/") and name.endswith(".docx")):
+        return None
+    ort = root / LEBENSAKTEN
+    if ort.is_dir():
+        nachweis = geprueft(ort / "bestand.json", LEBENSAKTEN_SHA256)
+        if name in nachweis["dateien"]:
+            return nachweis
+    return None
+
+
 def vor_formatvorlagen(root, name, data):
     """Vor dem Zitierleitfaden zuerst die jüngere Vorlagenausgabe zurückführen."""
+    bestand = lebensaktenbeleg(root, name)
+    if bestand:
+        data = formular_vorfassung(root / LEBENSAKTEN, bestand, name, data)
     nachweis = freigabebeleg(root, name)
     if nachweis:
         data = formular_vorfassung(root / FREIGABE, nachweis, name, data)

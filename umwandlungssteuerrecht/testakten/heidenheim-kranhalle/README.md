@@ -8,7 +8,7 @@ Bei Brenztal Hubtechnik reparieren zwölf Menschen industrielle Greifer. In der 
 
 Erstellen Sie für Ida Benning eine nachvollziehbare Entscheidungsvorlage für die Besprechung vor der Beurkundung. Trennen Sie die Fassungen mit und ohne Hallenübertragung, ordnen Sie die Bankauflagen ein und entwerfen Sie die noch benötigten Anfragen und den passenden Antrag als Arbeitsfassung.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

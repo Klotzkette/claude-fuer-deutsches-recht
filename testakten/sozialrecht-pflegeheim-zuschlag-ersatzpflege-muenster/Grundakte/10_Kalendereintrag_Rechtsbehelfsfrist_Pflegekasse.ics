@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kanzlei Fristenbuch//DE
+BEGIN:VEVENT
+UID:53561bdd31c1baaade5d@fristenkalender.example
+DTSTAMP:20260907T080000Z
+DTSTART;VALUE=DATE:20261005
+SUMMARY:SICHERHEITSTERMIN Bescheid WPK-43-2026-88412 (Brinkhoff ./. Westfä
+ lische Pflegekasse)
+DESCRIPTION:Interner Sicherheitstermin 05.10.2026 nach gemeldetem Zugang am
+  04.09.2026. Postaufgabe belegen und Monatsfrist nach Paragraf 84 SGG prü
+ fen. Bei einfachem Inlandsbrief gilt grundsätzlich die Viertagesregel nac
+ h Paragraf 37 Abs. 2 SGB X. Bis 12.09.2026 Lastschrift St. Mauritz wegen T
+ eilmonat und Zusatzleistung prüfen.
+END:VEVENT
+END:VCALENDAR

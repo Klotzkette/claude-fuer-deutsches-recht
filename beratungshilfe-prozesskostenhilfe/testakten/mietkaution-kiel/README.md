@@ -8,7 +8,7 @@ Mira Damm wartet seit dem Auszug auf ihre Mietkaution. Die Hausverwaltung hält 
 
 Prüfen Sie Beratungshilfe für die außergerichtliche Rückforderung. Formulieren Sie den Antrag und einen Entwurf an die Hausverwaltung. Legen Sie die offenen Belege zur Bedürftigkeit und zur Kaution getrennt offen.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

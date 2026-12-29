@@ -8,7 +8,7 @@ Im Verein Lichtspiel an der Saale e. V. soll die Kinotechnikerin Yara Born den V
 
 Bereiten Sie die notarielle Besprechung und die gegebenenfalls mögliche Registeranmeldung vor. Ordnen Sie Satzungsstände, Wahl und Annahme jedem Amt zu. Formulieren Sie die Rückfrage an den Verein so, dass er die fehlenden Originale gezielt suchen und über das Förderprojekt rechtzeitig disponieren kann.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

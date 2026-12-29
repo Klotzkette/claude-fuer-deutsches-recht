@@ -1,0 +1,1656 @@
+{
+  "ausgangscommit": "d0e8404a598fadeddde8475c2754b92019c20980",
+  "dateien": {
+    "pflegerecht-sgb-xi/README.md": {
+      "vorher": "f4db7c9d0252c728f67eeeb00e82b6020ba09f1b1489d3e9eead742c86ec809c",
+      "nachher": "f5adf837a056f5c54aa963a04dae4cda73e53bd79012696c6b18a43a1aae4205",
+      "teile": [
+        [
+          "archiv",
+          0,
+          27611
+        ]
+      ]
+    },
+    "testakten/README.md": {
+      "vorher": "5285c7d9637eeaa53d212a092e17926ef5594dff688e51472b6ea3e5c3d4059e",
+      "nachher": "29187d5beef5ba9fc5bfd5dc73be8087e77aea3178284d47eb36501a9e90955b",
+      "teile": [
+        [
+          "archiv",
+          27611,
+          642500
+        ]
+      ]
+    },
+    "testakten/agb-tierbedarf-pfotenproviant-nuernberg/01_Vertriebsbesprechung.docx": {
+      "vorher": "f240f8005a40445633a83e1af6abcef355be94dc07962692ac4bad0fa0bca543",
+      "nachher": "b1c81ca1aed76019deed526a5d28dc68a0cec08ecbd8513650ea116224085760",
+      "teile": [
+        [
+          "archiv",
+          670111,
+          37960
+        ]
+      ]
+    },
+    "testakten/agb-webshop-funkwerk-berlin/01_Geschaeftsmodell.docx": {
+      "vorher": "226f0b25ab838a6da198c122e5e48629ed511cfc8cfd68af045148f42a64ea7c",
+      "nachher": "d653360a11bc5140f702f4ba8559801b450833266348c94b1a4514787feb6248",
+      "teile": [
+        [
+          "archiv",
+          708071,
+          38073
+        ]
+      ]
+    },
+    "testakten/akha-fiktives-verletzungsrisiko/kommunikation-und-deckung/03_Anspruch_Rhabarber.docx": {
+      "vorher": "927dd24cba5d2f6f589da9da4a6b57e7437b5096e4dcc126892fa966230ce236",
+      "nachher": "82c80940a05833ef965d29a8fb8a900b2494b0e309d4735e5776772a6cdd454b",
+      "teile": [
+        [
+          "archiv",
+          746144,
+          38394
+        ]
+      ]
+    },
+    "testakten/akha-fiktives-verletzungsrisiko/kommunikation-und-deckung/04_Versicherer_an_Stadt.docx": {
+      "vorher": "c08ece56d8ac051b3b24e46891fb679fc4ef2ba0e19a760c2f69fbc4b1c4574d",
+      "nachher": "a89d330e5aa2412b593a9394e4b12b692f38b43c60d831fd81a7a82153fcfe06",
+      "teile": [
+        [
+          "archiv",
+          784538,
+          38469
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-abwasseranlage/briefvorlagen/15_Unternehmerbrief.docx": {
+      "vorher": "9bdfbba6ccd752bc8863cfeffb6ace08b37203b4e0eaa0bfb1ead69d1a8bc7d7",
+      "nachher": "4e6b53d5290cde7e06240ee8bb30cdb9292c0c631bb6c7d24c53af93f6af028b",
+      "teile": [
+        [
+          "archiv",
+          823007,
+          38413
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-abwasseranlage/kommunikation-und-deckung/02_Tiefbauer_an_Versicherer.docx": {
+      "vorher": "408d37376c3ea5e3c4ead6759256849c6e6986d890876be6704d913aceca5bdf",
+      "nachher": "0084aae089df22f4db208f9e359e289e5c7594ee406c1262e9563de21816b56e",
+      "teile": [
+        [
+          "archiv",
+          861420,
+          38581
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-antragsbearbeitung/briefvorlagen/14_Reduzierte_Forderung.docx": {
+      "vorher": "33a548fa61359f134bdded998c708bcfa383f4d04ecb0559a430145ed1c49135",
+      "nachher": "8ae8bcc5cf6f0461a89aaa2c76093c799271604b2efe65c87ac620cf3e492a7a",
+      "teile": [
+        [
+          "archiv",
+          900001,
+          38389
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-baugenehmigung/briefvorlagen/14_Neuberechnung.docx": {
+      "vorher": "bd7c19765bbc2e5fec3329e1acc087cc55748f315fb43a22d38a084e637a910b",
+      "nachher": "7294cd5986788c1b601d18d0201af1bc15e3db2eefdc8d15cf6d60878424cd23",
+      "teile": [
+        [
+          "archiv",
+          938390,
+          38651
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-baugenehmigung/kommunikation-und-deckung/02_Versicherer_Adebayo.docx": {
+      "vorher": "74394918514c07c3262cce7ba5c727efff4e12d7a083e920529cf3bff63da0f1",
+      "nachher": "ed169ddff0e22d1e241232bb5aa8cfc4afe7c2d6935f3db5aa449fba12884ff1",
+      "teile": [
+        [
+          "archiv",
+          977041,
+          38615
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-baumpflege/kommunikation-und-deckung/02_Versicherer_Pruefauftrag.docx": {
+      "vorher": "b3a27c4937728521e6965a6954d2f694e37f9b4aa5057e5a6b2bd79d3ae79aa8",
+      "nachher": "1eb7c85e507e3569df236368c751dad8426e324d7eb791dd7a72b8761c634ceb",
+      "teile": [
+        [
+          "archiv",
+          1015656,
+          38643
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-betriebsfahrzeug/briefvorlagen/05_Antwort_Stadtbetriebe.docx": {
+      "vorher": "cdd6ef1fd7488bff718d8e2287cbbdf3c47dc45f92a9275810ebeb940a7b217e",
+      "nachher": "822a767df1f299994095a815c59214136adde24c8e7706daa27427807cbae295",
+      "teile": [
+        [
+          "archiv",
+          1054299,
+          38233
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-betriebsfahrzeug/kommunikation-und-deckung/01_Stadtbetriebe_Sachstand.docx": {
+      "vorher": "688df389c608b25f35fe63e8c2baf4a06c44f92194111ebe6980894962b20dac",
+      "nachher": "e8ae9fe60ddffbd23d1c3d131c00f4158a3b27728481185cbf0c4da436fe0e6c",
+      "teile": [
+        [
+          "archiv",
+          1092532,
+          38406
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-feuerwehreinsatz/kommunikation-und-deckung/06_Landkreis_Auskunft.docx": {
+      "vorher": "0d7edcc256b0f285b037295580e35880378e364fbf7abf4aa4c68b10933d2cc9",
+      "nachher": "88298ef5da4930fce275b32f21c990d8070a792cadd16a84bd4783df4fc61cd3",
+      "teile": [
+        [
+          "archiv",
+          1130938,
+          38471
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-geburtsschaden/kommunikation-und-deckung/01_Klinik_Abschlussbrief.docx": {
+      "vorher": "739a86b72b6442ddb7c8abddd108c3960cba71213e012d23ca882767d280a0c5",
+      "nachher": "f971d7daa75a2f776719ec7d8d02c30cc4e37ada8aa9ee007784115600ffda36",
+      "teile": [
+        [
+          "archiv",
+          1169409,
+          38337
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-geburtsschaden/kommunikation-und-deckung/02_Erstversicherer_Schichtenbrief.docx": {
+      "vorher": "a882b606d9d004716a6b63efe48bcb096dd9479877fe63c4b1a9a916d2aae6a3",
+      "nachher": "6f9f5d4a202b9d4a064b63ba7ff644717fdf875161f2d97c0a24dc1062914bf4",
+      "teile": [
+        [
+          "archiv",
+          1207746,
+          38298
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-glatteis/briefvorlagen/14_Anspruchsschreiben.docx": {
+      "vorher": "82a64317de1659dc62c71e14cc8743ff6c497e286ac799d177abd5e0c49fe8fd",
+      "nachher": "e5458503381d1fa4eb1c19972cc94dd1eb7e5b1d95e250563c29d748fb977bdb",
+      "teile": [
+        [
+          "archiv",
+          1246044,
+          38511
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-glatteis/kommunikation-und-deckung/02_Versicherer_Deckungsantwort.docx": {
+      "vorher": "7140c2c1807a3d6db541d1b2c6cccbe946d6bc577e7d8826bf43ede64b28a921",
+      "nachher": "14bca4a1d0d44146b45dfaa7367dba86912686f6c82fd70570b5e1ed94bf6f14",
+      "teile": [
+        [
+          "archiv",
+          1284555,
+          38574
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-kitaplatz/kommunikation-und-deckung/14_Landkreis_Stellungnahme.docx": {
+      "vorher": "95fdea8a8851162a5e0020adb14d5aa01b731da399cd8a7298b0ed0c244241df",
+      "nachher": "48b8f1bccf4077185672185584de2223940802611021a4ac36e7433b4aff8680",
+      "teile": [
+        [
+          "archiv",
+          1323129,
+          38498
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-kitaplatz/kommunikation-und-deckung/15_Versicherer_an_Landkreis.docx": {
+      "vorher": "e5e52a13b1a4f01c40f871c11ae28257fa66dd5e5b49ea7a0ed725bcfbca8f2d",
+      "nachher": "04b932a83582406d4b637c78623efea09a9469394bc9da7b767b032c90e979ef",
+      "teile": [
+        [
+          "archiv",
+          1361627,
+          38589
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-kreisstrassenbaum/kommunikation-und-deckung/09_Landkreis_Antwort.docx": {
+      "vorher": "7eec78b56c4fe14790b69adadd3d7ec8d8572bb292562c5c3e2dfc6e9bef5525",
+      "nachher": "d8692e1d3fd903bb074332e0e50b6229eb96fe24f309639df96941f6ea7a7ce5",
+      "teile": [
+        [
+          "archiv",
+          1400216,
+          38324
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-kreisstrassenbaum/kommunikation-und-deckung/10_Versicherer_Reservebrief.docx": {
+      "vorher": "c8b3f8185afc72095b68344ebadcb9a4e90ec6ba299dc4c6da530d239eadb0d9",
+      "nachher": "791c6d46bb1dcf1d44dd9f4c6cc2c27fc79435e15a7fb317257e93134be0ed52",
+      "teile": [
+        [
+          "archiv",
+          1438540,
+          38415
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-kreisstrassenbaum/kommunikation-und-deckung/12_Rueckversicherer_Antwort.docx": {
+      "vorher": "aad5cdc9d8bfd09b83ffa2a006f8712ca9d565f2813b67683c007187cc62d49f",
+      "nachher": "908b89df9a873df822fa9168c870245b17bd6ca2333081578515abbf41a8405f",
+      "teile": [
+        [
+          "archiv",
+          1476955,
+          38393
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-kreisstrassenbaum/kommunikation-und-deckung/13_Anspruchsschreiben.docx": {
+      "vorher": "b99d4ab2cffd033160d86be0d24997ec2332019090e11e82dc7c460b74ef8d09",
+      "nachher": "af2b86f8053f4c513a6b17936cb4ad011837b144d3b10aceb105b0e86d5e8a99",
+      "teile": [
+        [
+          "archiv",
+          1515348,
+          38415
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-rohrbruch/briefvorlagen/05_Antwort_Versorgung.docx": {
+      "vorher": "11b8772cf63cd8f5c10ff5ed736acaf1f8aad6a596b5ab9007c0d7da87bbd80d",
+      "nachher": "880710a61c7ba35a6271296f9b849571562d8b3c9273a9b71f7a3f46dd8e8b94",
+      "teile": [
+        [
+          "archiv",
+          1553763,
+          38115
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-rohrbruch/kommunikation-und-deckung/01_Versorger_Anmeldung.docx": {
+      "vorher": "991262dcd789fb01a634cadf345479b48fb9f08eba1a5781f41971d4a6a79f7a",
+      "nachher": "0a5cb1b0cdc7da12715330cab7b52166eb34f1dfd2d294f00b699db2132d1ac2",
+      "teile": [
+        [
+          "archiv",
+          1591878,
+          38367
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-rohrbruch/kommunikation-und-deckung/02_Versicherer_Vertragsstand.docx": {
+      "vorher": "ae785688fe170d476c11f40283e2e83adbbf78dba4bbd141787a7df2f76781e2",
+      "nachher": "8a2fe4f253afe59f535585102287645ce55b86b14fa1ed136e98be3cf3faf50c",
+      "teile": [
+        [
+          "archiv",
+          1630245,
+          38398
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-schlagloch/kommunikation-und-deckung/02_Versicherer_Pruefantwort.docx": {
+      "vorher": "ae507641293ad077384bb64749884a5774e81727350b14ebc9a9271d39e57a95",
+      "nachher": "c34c365dfffc627eae1ec2d220fd653be34b7716a256fe946baa62e6e3296c29",
+      "teile": [
+        [
+          "archiv",
+          1668643,
+          38670
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-schwimmbad/briefvorlagen/05_Antwort.docx": {
+      "vorher": "c32f91d95e7c0da01f989fca052ab75cd7c1546569096b709333ba7f5fe7720f",
+      "nachher": "e2ae0f13f443cd4b6e549407ddb6fd924ddc102f36a5ff2b56fda80e5ec3860f",
+      "teile": [
+        [
+          "archiv",
+          1707313,
+          38285
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-schwimmbad/kommunikation-und-deckung/01_Betreiberin_Schadenanzeige.docx": {
+      "vorher": "c8a24b9b3e0d3d16ad4009b10a7ee83c178f0a9c5ac5ff0eb192c2c605304a79",
+      "nachher": "5bcf3d1bfb567fc252eb7aeb51aa09db257ce93825350c177d33838552ddd9e6",
+      "teile": [
+        [
+          "archiv",
+          1745598,
+          38550
+        ]
+      ]
+    },
+    "testakten/akha-wuerzburg-schwimmbad/kommunikation-und-deckung/02_Versicherer_Bestaetigung.docx": {
+      "vorher": "bc83f1f35039b53614cc21cbaeae68e7d9615b138fe9279ddc278ff70c8be5dc",
+      "nachher": "923a7cb249a46dd4f33c38652670718959d1d9beb0e9da7fb48dc122af39b4ef",
+      "teile": [
+        [
+          "archiv",
+          1784148,
+          38552
+        ]
+      ]
+    },
+    "testakten/anwaltschaft-arbeitsrecht-vertrieb-mainz/08_gespraech_seifert_18-09.docx": {
+      "vorher": "898e798a4390ca301b8a114a2a27902464a7347d968ffe4c7654011b079d4a32",
+      "nachher": "05eb76698e142b5ebc4f0f5476d26efc148c3ee6413989f838a2049c962256a3",
+      "teile": [
+        [
+          "archiv",
+          1822700,
+          37486
+        ]
+      ]
+    },
+    "testakten/anwaltschaft-arbeitsrecht-vertrieb-mainz/26_personalgespraech_kraemer_engel.docx": {
+      "vorher": "f3af978622267da1d34446a2130defa7ddaa6ea75acba14fc360303a6fa1d263",
+      "nachher": "0556de39c66fc03f02a3dcaa6313d10ec252c84d6f1c834b36238f6da9f29851",
+      "teile": [
+        [
+          "archiv",
+          1860186,
+          37847
+        ]
+      ]
+    },
+    "testakten/anwaltschaft-lieferstreit-kaffeeroesterei-leipzig/11_maengelanzeige_20-08-2026.docx": {
+      "vorher": "d99a0794d63bfe3a1f1eb31396d6bb3646a34371e2d2dce54e60900eb966224c",
+      "nachher": "98aaa7dd2d54e626d9896381632c4c623a1c12d44f70e3e08540a447288dc136",
+      "teile": [
+        [
+          "archiv",
+          1898033,
+          37358
+        ]
+      ]
+    },
+    "testakten/arzthaftung-geburtsschaden-meinhardt-evangelisches-klinikum/docx/klinikkorrespondenz_wendelborg_an_kanzlei.docx": {
+      "vorher": "f0c34c5b8e3b63075d00945299d1b86612165dcd21d0ab8620ec2c90afb3249e",
+      "nachher": "e416b5e29c7e4110a38f05a1d8b2fcb712f3a216b1dde10a92d7300fac2b4362",
+      "teile": [
+        [
+          "archiv",
+          1935391,
+          39310
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-baumanagement-werkhalle-warendorf/01_Projektauftrag_Werkhalle.docx": {
+      "vorher": "0c51a856f8984f9a9754413c49d0c66c4e3b16e29e43a380222ba1661232c92e",
+      "nachher": "c1c00d13cd1d9b84c282027a1cf9a34d8b5efb2f8a7754e65ccd6a1c4188e47e",
+      "teile": [
+        [
+          "archiv",
+          1974701,
+          37843
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-baumanagement-werkhalle-warendorf/03_Hallenbauvertrag.docx": {
+      "vorher": "b7e8d39d3c7897cd959d80b1d2493a8ef7de546efd7f076412f5b2d6a34512a1",
+      "nachher": "f264adcf7d15f9c71359e42a0552a25228a608f216aae6025fdab65733a71721",
+      "teile": [
+        [
+          "archiv",
+          2012544,
+          38066
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-baumanagement-werkhalle-warendorf/27_Logistik_Baufolge.docx": {
+      "vorher": "a36c9899065f035da50019768b82ab5c5df4a9616d4dc5c7c94b4a21810e75a7",
+      "nachher": "cda516add76b7ee66db0e8ebddf93e638362cad40cd2ed975f120dab92e16f4c",
+      "teile": [
+        [
+          "archiv",
+          2050610,
+          37692
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-baumanagement-werkhalle-warendorf/32_Rueckfrage_Lieferkette.docx": {
+      "vorher": "9a7fe2925cee9952a6854123c8402cbbcde9a64beb8b59efd1467d77393d3a37",
+      "nachher": "ec1b19a82938c2bee471212afde54c2a578b29fd7c96076c7d7293e3af4dc755",
+      "teile": [
+        [
+          "archiv",
+          2088302,
+          38051
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-baumanagement-werkhalle-warendorf/36_Freigabevermerk_Vorbereitung.docx": {
+      "vorher": "fbc0bb0f765c00056b6deb30e6cd60b7ab7e7fe3b014dd965fa715dabd026eb6",
+      "nachher": "34c6416d3e30abd8985cb8b93f197ea58ae24cd6291b307f977f8594e96f0078",
+      "teile": [
+        [
+          "archiv",
+          2126353,
+          38082
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-baumanagement-werkhalle-warendorf/37_Rechnungseingang_Zahlungslauf.docx": {
+      "vorher": "b58aa1dc82cb2b3571d669e8a3c4f836b43d256f44a1c5487cb6c608699aa78f",
+      "nachher": "87ab5d7e8f90c2c3d10ad1b3e4870299804c9abc4fffb42256c31c007ff0024b",
+      "teile": [
+        [
+          "archiv",
+          2164435,
+          37885
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-baumanagement-werkhalle-warendorf/40_Maschinenbauer_Versuchsfenster.docx": {
+      "vorher": "4583e811fd981959602f5961bf906f4583ede4ee56db237008c7f5a44499127e",
+      "nachher": "8fe0086763efec61faf9e5eab520e90b857e35c785c3fc2630e16554e2b8a6ac",
+      "teile": [
+        [
+          "archiv",
+          2202320,
+          38177
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-buchhaltung-bauunternehmen-bad-salzuflen/01_Uebergabe_Buchhaltung.docx": {
+      "vorher": "1144ef81d109d2b58b92e04637b93f680d1041516ef1169e6437328f16f1074d",
+      "nachher": "2c1ccd0f771e85b7cb02b587052a9bca0decfbe7b54f0ab06ad5b0c2b57cd7e0",
+      "teile": [
+        [
+          "archiv",
+          2240497,
+          37870
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-buchhaltung-bauunternehmen-bad-salzuflen/03_Subunternehmervertrag.docx": {
+      "vorher": "91a9997c5e73521182af0da754e0697cb46f3314610911d02494607a78ae8f4f",
+      "nachher": "847b772dd6b0ab0471529c728cbff6f86355db3ac5ca31e46be6617e8f0266b0",
+      "teile": [
+        [
+          "archiv",
+          2278367,
+          37932
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-buchhaltung-bauunternehmen-bad-salzuflen/26_Zahlungslauf_Freigabe.docx": {
+      "vorher": "af6f6643105c032a5a0fb1ee6cda1b2bb22c52c5a92cafcb35cc987ce6ef0e52",
+      "nachher": "c07aaef5f2f1b27827327e803bf37733f9eb82302fdb8eedd52b1f5baa0f50cc",
+      "teile": [
+        [
+          "archiv",
+          2316299,
+          37528
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-buchhaltung-bauunternehmen-bad-salzuflen/54_Uebergabe_Ergaenzungsstapel.docx": {
+      "vorher": "cb185a8e4c42cdb44c48e0f464a8b142e335d117264aba4abf26bf6eeaf6397d",
+      "nachher": "e534ec9bfd0bdf616873b923f2a1db6d48521b42af9917eaa8988564c88bd525",
+      "teile": [
+        [
+          "archiv",
+          2353827,
+          38169
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-buchhaltung-bauunternehmen-bad-salzuflen/58_Uebergabe_Detailnachweise.docx": {
+      "vorher": "8c9c07792cf2230c58471dc03dfb17f639a13935833da0bde861e385c12644a9",
+      "nachher": "a0213f7190cdf8ed24d33b02c11dfe0d8e05db33da74d7a0140587ba6560f95b",
+      "teile": [
+        [
+          "archiv",
+          2391996,
+          38072
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-buchhaltung-bauunternehmen-bad-salzuflen/61_Planpruefung_Eingangstreppe.docx": {
+      "vorher": "f5d12cae0d87053ac89556d6935e27be56ffe959febc194300c57b06152512e1",
+      "nachher": "942b69de854c9f3cbe8f6eb564bf79169af28cccb63eb1121e0964009847d5a7",
+      "teile": [
+        [
+          "archiv",
+          2430068,
+          38017
+        ]
+      ]
+    },
+    "testakten/bauwirtschaft-buchhaltung-bauunternehmen-bad-salzuflen/70_Zahlungsbesprechung_Freitag.docx": {
+      "vorher": "118ba90cd7d95c38172de7ec5f0002649fe0f5062d6fe6684784f374ec13b7ee",
+      "nachher": "9fe39658c72ae21599997fe5b77f050d78caa6264723ee878b1f00ee6682c023",
+      "teile": [
+        [
+          "archiv",
+          2468085,
+          38072
+        ]
+      ]
+    },
+    "testakten/beamtenrecht-befoerderungskaskade-landesamt-weserbruecke/20_zwischennachricht_vg_weserbruecke.docx": {
+      "vorher": "7f53b475475655f7a62e6d379b91394524a540dd3d2ef6a6b075a2d4754c9248",
+      "nachher": "44ad4623e16905ba83eb1a53058f1b88b387262740c39c5a164530aa45a5e599",
+      "teile": [
+        [
+          "archiv",
+          2506157,
+          39234
+        ]
+      ]
+    },
+    "testakten/beamtenrecht-schulleitung-hannover-konkurrentenstreit/20_zwischennachricht_vg_hannover.docx": {
+      "vorher": "6db9a9c69d1475f41fb7ce0d928a4e2dc065ceaf552a464840ba61ca75df8d06",
+      "nachher": "23549d4ed80fb49f6b247df171671cc827e40e22da46701a0a643c4eef6e6151",
+      "teile": [
+        [
+          "archiv",
+          2545391,
+          39123
+        ]
+      ]
+    },
+    "testakten/befristungskontrollklage-vogt-stadtwerke/ladung_guetetermin_arbg_berlin.docx": {
+      "vorher": "ee46b801c54423db5ff8c463d4078367814a36446edceed4a6fa9b21063a7a7d",
+      "nachher": "ea203a11c87668a590d43de0c02846684106939402a8a6b168a67a6a4da79dca",
+      "teile": [
+        [
+          "archiv",
+          2584514,
+          39110
+        ]
+      ]
+    },
+    "testakten/datenschutz-auskunft-art-15-verstreute-datenbestaende-karlsruhe/01_auskunftsverlangen_anwaltsschreiben_2026-03-06.docx": {
+      "vorher": "78ce636ba6fbbbec4ca7c9e1f8d4b11dbdce4285aafeb9d7191d5900547b80fb",
+      "nachher": "e165de1dd0a3876d2dbc9beb5af80b9b6e171e9bf14431b406ffb7d26f9c1c3b",
+      "teile": [
+        [
+          "archiv",
+          2623624,
+          39351
+        ]
+      ]
+    },
+    "testakten/datenschutz-auskunft-art-15-verstreute-datenbestaende-karlsruhe/02_interner_suchauftrag_2026-03-12.docx": {
+      "vorher": "958684c2f2e0d06f93bbbab99d8d849992242f28033b461aac88f4f5d708a3bf",
+      "nachher": "3496ab2aec5a4489b40761f08970c09b7abd03c05bf774d00c8a8c26997c86f8",
+      "teile": [
+        [
+          "archiv",
+          2662975,
+          38995
+        ]
+      ]
+    },
+    "testakten/datenschutz-auskunft-art-15-verstreute-datenbestaende-karlsruhe/06_backup_vermerk_bandarchiv.docx": {
+      "vorher": "9626ffc1456032bd291333262ee98947f2f218b7223fcc3458010e19371523df",
+      "nachher": "86a91f8cf12b1f7347fd19c67ca1b12edcbdd7d18c3caad548248921c3a658d1",
+      "teile": [
+        [
+          "archiv",
+          2701970,
+          38944
+        ]
+      ]
+    },
+    "testakten/datenschutz-auskunft-art-15-verstreute-datenbestaende-karlsruhe/08_dsb_stellungnahme_2026-03-25.docx": {
+      "vorher": "0690159bb502202a5aa02d5a9a389659174b6227806430e2c847f27a9762e324",
+      "nachher": "0a0035ada0d404b1360f5d1eaef4191e085bc1f36284eb18152ee2067f96841b",
+      "teile": [
+        [
+          "archiv",
+          2740914,
+          39393
+        ]
+      ]
+    },
+    "testakten/datenschutz-auskunft-art-15-verstreute-datenbestaende-karlsruhe/09_auskunftsschreiben_mit_anlagenverzeichnis_2026-04-08.docx": {
+      "vorher": "2f5e2ea9c5b07fa44bdbd8c5bd323b203588506191627200c62e6cb94a13b591",
+      "nachher": "6e9c4fe491660cf27505abee5861643fb8fa989e5277c6a014c97dad8054f51c",
+      "teile": [
+        [
+          "archiv",
+          2780307,
+          39320
+        ]
+      ]
+    },
+    "testakten/datenschutz-auskunft-art-15-verstreute-datenbestaende-karlsruhe/10_nachforderung_anwalt_2026-04-20.docx": {
+      "vorher": "3555ca582f9ba2835580fd42a865328312679a7ceceba629b2ce6ce719dd0385",
+      "nachher": "8bc33d05d4a8be014e76759a585cff873ff44d48ceb59be52e850d7b7d90b85a",
+      "teile": [
+        [
+          "archiv",
+          2819627,
+          39092
+        ]
+      ]
+    },
+    "testakten/datenschutz-auskunft-art-15-verstreute-datenbestaende-karlsruhe/11_ablehnung_rechte_dritter_2026-04-30.docx": {
+      "vorher": "fca31650f8f4405cf92798f00aacbf20088f0321af8826cf5c3966e08b4216ed",
+      "nachher": "79282c4c31fa306fe56517899d8fdeb87d7c0c2e8a23e8ddd5ff36eeda8ac163",
+      "teile": [
+        [
+          "archiv",
+          2858719,
+          38937
+        ]
+      ]
+    },
+    "testakten/datenschutz-auskunft-art-15-verstreute-datenbestaende-karlsruhe/12_beschwerde_lfdi_bw_2026-05-11.docx": {
+      "vorher": "7f0c67614d4f8b6d3f3e95ec032d363c3b4b5c1544811de1ae3c484d1bc9b610",
+      "nachher": "864b9c32a3b5b7f6326b8df3e3cbd3c5e5f87793ae7e778ec64f39ac0f978e97",
+      "teile": [
+        [
+          "archiv",
+          2897656,
+          39135
+        ]
+      ]
+    },
+    "testakten/datenschutz-auskunft-art-15-verstreute-datenbestaende-karlsruhe/14_klageentwurf_auskunft_art82_2026-06-30.docx": {
+      "vorher": "262d04d2c9d44c27ab78f937e5141ad7e5c46195d406f5480998d6d84fa09293",
+      "nachher": "a0865d4fc04297eeb72ecfd26eefaea87fec0542c21b82ee223de47af0dbf056",
+      "teile": [
+        [
+          "archiv",
+          2936791,
+          39825
+        ]
+      ]
+    },
+    "testakten/datenschutz-beschaeftigte-videoueberwachung-kuendigung-gelsenkirchen/01_inventurdifferenz_bericht_2026-02-10.docx": {
+      "vorher": "4079ea5cfbbdd9e55511692c919390bd4f8130c8383652f08f79dba42762c262",
+      "nachher": "7fc17d5b90a76522d931b65be7fb212347022d4a914401ab4881274611b15147",
+      "teile": [
+        [
+          "archiv",
+          2976616,
+          38989
+        ]
+      ]
+    },
+    "testakten/datenschutz-beschaeftigte-videoueberwachung-kuendigung-gelsenkirchen/03_detektei_angebot_und_auftrag_2026-02.docx": {
+      "vorher": "7971a834384295f698b83b0ffc89ad0f3b943163b12fd23a5cd4e31e16333ac7",
+      "nachher": "c9aa988ff46744325987de9c7e68ce1f9890d907a62f6fb40de3d66f348f9528",
+      "teile": [
+        [
+          "archiv",
+          3015605,
+          39037
+        ]
+      ]
+    },
+    "testakten/datenschutz-beschaeftigte-videoueberwachung-kuendigung-gelsenkirchen/04_standbild_beschreibungsvermerk_2026-04-22.docx": {
+      "vorher": "7b233ce09c9a88f62b1f86b0270f606b1a1a38a96ece93f7cff8bf9ab8305ce6",
+      "nachher": "6b06ee9426aaa2565cbbfdccb45cd5f6ff1e61c9b6e6fd1b787594ace16c52d8",
+      "teile": [
+        [
+          "archiv",
+          3054642,
+          38837
+        ]
+      ]
+    },
+    "testakten/datenschutz-beschaeftigte-videoueberwachung-kuendigung-gelsenkirchen/07_anhoerung_mitarbeiter_2026-04-24.docx": {
+      "vorher": "abcb409e85ea6945ec4b786171d881784950018a108cfd9ff7e811aebd7ca1c8",
+      "nachher": "295e6d70d6011825546c77e8e5e2b815ac9c80015fb34e89c5d2ab84d1630ee9",
+      "teile": [
+        [
+          "archiv",
+          3093479,
+          38859
+        ]
+      ]
+    },
+    "testakten/datenschutz-beschaeftigte-videoueberwachung-kuendigung-gelsenkirchen/13_arbeitgeber_stellungnahme_ldi_2026-06-08.docx": {
+      "vorher": "706dac4d6ec13d5dcae49f08fa5414f10ebb39cfe2e015a85f26e7c12f933de2",
+      "nachher": "d0124d97071e296ec39aa18858a8322c548aef02cddc3eb1c7b338e0c4cfa8cd",
+      "teile": [
+        [
+          "archiv",
+          3132338,
+          39124
+        ]
+      ]
+    },
+    "testakten/datenschutz-beschaeftigte-videoueberwachung-kuendigung-gelsenkirchen/15_gueteverhandlung_protokoll_2026-07-01.docx": {
+      "vorher": "4e6ce042ea22e33b3c531051a89829c1fd6153159bf04ee6c19949b848de32d0",
+      "nachher": "7c38564b8a8b2a01c38948659609309f56eee21aa8487804aba177f67c8ba597",
+      "teile": [
+        [
+          "archiv",
+          3171462,
+          39066
+        ]
+      ]
+    },
+    "testakten/datenschutz-datenpanne-72-stunden-meldung-ransomware-osnabrueck/01_incident_report_forensik_2026-06-22.docx": {
+      "vorher": "913701792c6400c41b8f9a089be0887d4d4558fefcabe499b00ad05ee9135c77",
+      "nachher": "ccf4a34d57244a6d6770cb08ca2b02fecc853882b82c43881787e1f210d6ca18",
+      "teile": [
+        [
+          "archiv",
+          3210528,
+          41096
+        ]
+      ]
+    },
+    "testakten/datenschutz-datenpanne-72-stunden-meldung-ransomware-osnabrueck/05_meldung_art33_lfd_niedersachsen_2026-06-17.docx": {
+      "vorher": "07c4acb4f8bed216e428a20e5cf026c07a04a1ce5b0b8f6dbecff0e880b62835",
+      "nachher": "6d66b693e0fe48b0db0d622fc7b2f29bcfde5983ed2805b0c409c30242b8a41b",
+      "teile": [
+        [
+          "archiv",
+          3251624,
+          39455
+        ]
+      ]
+    },
+    "testakten/datenschutz-datenpanne-72-stunden-meldung-ransomware-osnabrueck/06_nachmeldung_art33_2026-06-24.docx": {
+      "vorher": "19b191ddb6751261c5f292bb9e4198382bc68daa8e56f6c0c0f1ad22bb174ba2",
+      "nachher": "4a3a986a6315e161cda558335553cb0ea35955b165cdd827b6cdeeb2808151f7",
+      "teile": [
+        [
+          "archiv",
+          3291079,
+          39164
+        ]
+      ]
+    },
+    "testakten/datenschutz-datenpanne-72-stunden-meldung-ransomware-osnabrueck/08_stellungnahme_unternehmen_2026-07-02.docx": {
+      "vorher": "71809bc2a1c02fa144757e9133b0dab308690886e346125ecec23ed8e909ad03",
+      "nachher": "efb3a60d8d7d95ef885272e2b5847ed4158c95cbba6ad60dbab9ed177a467179",
+      "teile": [
+        [
+          "archiv",
+          3330243,
+          39327
+        ]
+      ]
+    },
+    "testakten/datenschutz-datenpanne-72-stunden-meldung-ransomware-osnabrueck/09_betroffenenbenachrichtigung_entwurf.docx": {
+      "vorher": "f761eb06180be3e6158cffcaf8c984e7927cf4677f3662eb75442825f5c5bf0d",
+      "nachher": "70d6028d97a26f2ad01b8d89a79641b31c006ef32a7c58096a8ce7cef9065554",
+      "teile": [
+        [
+          "archiv",
+          3369570,
+          38990
+        ]
+      ]
+    },
+    "testakten/dd-corporate-silberfalke/00_kommandocenter/engagement_letter.docx": {
+      "vorher": "f99dc2722eef431045782aa55fd884ce845be5de2b07ade88fafdf671168e193",
+      "nachher": "f41da23ac57e2798dccd43bbf25014b5600c64f2b201a480ab54355960040c67",
+      "teile": [
+        [
+          "archiv",
+          3408560,
+          40519
+        ]
+      ]
+    },
+    "testakten/erbrecht-vertragserbe-schenkungen-erbvertrag-oldenburg/05_lg_oldenburg_urteil_2026-03-12.docx": {
+      "vorher": "f443c30317ba55965b53f24a0cd6debda0bf5b634c8f300471f00ddf099c040c",
+      "nachher": "c6fd5f8ab4934877c5299598870dfa470e9c1d55a9161a442335a265d2a6a96a",
+      "teile": [
+        [
+          "archiv",
+          3449079,
+          41168
+        ]
+      ]
+    },
+    "testakten/erbrecht-vertragserbe-schenkungen-erbvertrag-oldenburg/10_olg_hinweisverfuegung_2026-07-16.docx": {
+      "vorher": "16ab940a57523c0953ba1568117aeddfbefa1744d502eccefd31c7cc8a0e7543",
+      "nachher": "d8d5c677f536e5040b4c58a7c22662115619ef8685456fae5be47ad639c5d2eb",
+      "teile": [
+        [
+          "archiv",
+          3490247,
+          39219
+        ]
+      ]
+    },
+    "testakten/erbstreit-krypto-multisig-edelmann-stuttgart/docx/erbscheinsantrag_lg_stuttgart_entwurf.docx": {
+      "vorher": "fe53fcc49daade8000cfb0567bbdaa6dc7ac6c681fbfc8d0e8a6e03585a70873",
+      "nachher": "a590f13573941f61bf6fdb326ee110d2dcaa100fb16150c8b3d1512a75b41d8a",
+      "teile": [
+        [
+          "archiv",
+          3529466,
+          10327
+        ]
+      ]
+    },
+    "testakten/erbstreit-krypto-multisig-edelmann-stuttgart/docx/klageschrift_pflichtteilsergaenzung_henrike_constantin.docx": {
+      "vorher": "b522cbea95b229f88d1b824888597a9cf4f1a343e9b0eee8c8813a19e52032a0",
+      "nachher": "7e8ad8db8a5d0d77f9b5717060ac2601a8117ef2951af4f1abcb18ad8f20f003",
+      "teile": [
+        [
+          "archiv",
+          3539793,
+          10861
+        ]
+      ]
+    },
+    "testakten/familienrecht-sorge-umgang-gewaltschutz-essen/12_amtsgericht_zwischennachricht_2026-07-08.docx": {
+      "vorher": "c578fde4d091b14dfc0e9eb4c1abe52a4416b112328139e9963fc347ca21d9f8",
+      "nachher": "dd09a763af15f3450e6a6566c5bced1b3c2be11dd5391e0a19c708f55ae04a1d",
+      "teile": [
+        [
+          "archiv",
+          3550654,
+          39112
+        ]
+      ]
+    },
+    "testakten/forschungszulage-sensorik-startup-taunus/docx/bsfz_stellungnahme_entwurf.docx": {
+      "vorher": "e7dc18d3f63b2abcf31aaf3154b1dd76605afce88494d16207f70c8d8ce3d67e",
+      "nachher": "630ef7d0864a5fd13c41aaa94028cb98ca1eecea8473796b6ca58d142c7d1d1c",
+      "teile": [
+        [
+          "archiv",
+          3589766,
+          39113
+        ]
+      ]
+    },
+    "testakten/forschungszulage-sensorik-startup-taunus/docx/einspruch_finanzamt_entwurf.docx": {
+      "vorher": "21e98d1fb00506aa93081c8f1f6986afa80b1a2188234adc0a24a5ab0a199452",
+      "nachher": "3c33e40b5301bdffbe8938534fea39fd693a78ad5b90e407e968b5dc908cbe36",
+      "teile": [
+        [
+          "archiv",
+          3628879,
+          38685
+        ]
+      ]
+    },
+    "testakten/forschungszulage-sensorik-startup-taunus/docx/gf_vorlage_banktermin.docx": {
+      "vorher": "174915fe1aea81c3e6bce9908e223d3f7d873c5b13be931fb14b93bc118b4ab4",
+      "nachher": "bca9cfae8b94d3de998ccf544a11ba58eb3eef0b3fccf7337009c869512acdcd",
+      "teile": [
+        [
+          "archiv",
+          3667564,
+          38514
+        ]
+      ]
+    },
+    "testakten/geschaeftsfuehrerhaftung-15b-inso-zahlungen-nach-insolvenzreife-hannover/20_beweisbeschluss_lg_hannover.docx": {
+      "vorher": "f54dd61201e7804bb8614298f39a15efb5460a5b4a6b1690c3378227451fc374",
+      "nachher": "97bbf15d712dcc4182b21eb02a657503315523bf801942548a77deeed87af409",
+      "teile": [
+        [
+          "archiv",
+          3706078,
+          38556
+        ]
+      ]
+    },
+    "testakten/geschaeftsfuehrerhaftung-15b-inso-zahlungen-nach-insolvenzreife-hannover/24_teilanerkenntnisurteil_und_vergleich.docx": {
+      "vorher": "e17bf9cee26ceea16372644ef2f62fc4ee0bd31bc90666ea4b4a10d94644c326",
+      "nachher": "8dc6f597144749e8c5d1bb5eb48fe6dc615725fc12271e7ab381ffda93b955ee",
+      "teile": [
+        [
+          "archiv",
+          3744634,
+          38503
+        ]
+      ]
+    },
+    "testakten/gesellschafterstreit-klageerwiderung-berlin/07_Einladung_K4.docx": {
+      "vorher": "2d9af8860fd1aaf831d45b35d8f122dd9e2cb05a54c6a91d2393579f9d34de30",
+      "nachher": "bb1e2b4d4cfa614a31416ceb9a0bd511b486a9b73ae8f62bd492e635c69aaf4e",
+      "teile": [
+        [
+          "archiv",
+          3783137,
+          38240
+        ]
+      ]
+    },
+    "testakten/gesellschafterstreit-klageerwiderung-berlin/12_Beanstandung_K8.docx": {
+      "vorher": "4f44761e7826949eaaaf51c25aadbccb5df704b99141811842afc58ec8781881",
+      "nachher": "eac8d1a71e1e2991ed8e97261486c41a2b0b46a2b28c53458d9d0cf76aa1d944",
+      "teile": [
+        [
+          "archiv",
+          3821377,
+          38077
+        ]
+      ]
+    },
+    "testakten/gesellschafterstreit-klageerwiderung-berlin/14_Wareneingang_Lindenhof.docx": {
+      "vorher": "036f9e8fb6d3912bab8dc9476fafa3443a418c996c6cc84e9ef8cbefd1d5408a",
+      "nachher": "4139748217e39e89384a06b1b6ad24cf23a2f676ebab74bf11b977fc6a79fb46",
+      "teile": [
+        [
+          "archiv",
+          3859454,
+          37938
+        ]
+      ]
+    },
+    "testakten/grundbuchamt-kopiererbrief/11_gericht_nachfrage.docx": {
+      "vorher": "98706595db885303014f21ed5407dc07ae2c169bff99387269e43dc9ed5d920e",
+      "nachher": "d6876b06f3144ce09bbec075f728e7c18728dde966d84ef8df7a52fc68a59b5a",
+      "teile": [
+        [
+          "archiv",
+          3897392,
+          37941
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/01_Eroeffnungsbeschluss_01-07-2026.docx": {
+      "vorher": "685ece63566a6ef1699cc5e13ae05db1eee83b5f93b4b04a3eced395f986ff8f",
+      "nachher": "e73ac462b15f7e15b9ce3039a92d4a497c92e5d15409828d13fccdf7372673a0",
+      "teile": [
+        [
+          "archiv",
+          3935333,
+          39449
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/02_Fortfuehrungsbericht_28-08-2026.docx": {
+      "vorher": "d00decb5ff20aed6e25433427fde706248e6aa0e8773a7b4828dcf32ce358386",
+      "nachher": "1c40de5880998d8e79fb31d1ec80d0f89641eb1d9ba4a8cccae840b807b0593a",
+      "teile": [
+        [
+          "archiv",
+          3974782,
+          39531
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/03_Glaeubigeranschreiben_03-07-2026.docx": {
+      "vorher": "c7395a644f91730fab135b18a54eca2d6905bca790ec7818fbe9187d8a6634e4",
+      "nachher": "6a7bc4e3c842a97166969c045a15741826db62121b5b2a00ae361c8c62f8c2e9",
+      "teile": [
+        [
+          "archiv",
+          4014313,
+          39208
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/05_Anmeldung_Mehl_15-07-2026.docx": {
+      "vorher": "e5ea3f41bc7a62f4b5a630ebed848910b2f35e20c0da0a445d0f85fbec9c42ef",
+      "nachher": "b764afa29f75604ee4a088aa69e3a72aaf0253c823a2eca0aecc70633479253d",
+      "teile": [
+        [
+          "archiv",
+          4053521,
+          39302
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/06_Rechnung_Mehl_AM-260511.docx": {
+      "vorher": "52e995b6e405d57cae4bb56ab4218ecd18a018145e3d7547833c4e7a8a35e485",
+      "nachher": "743cda0f54aa58ab5f24712cd8f71d1851ba1e8d03cefcc545a4d734e85d4441",
+      "teile": [
+        [
+          "archiv",
+          4092823,
+          39190
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/07_Lieferschein_Mehl_11-05-2026.docx": {
+      "vorher": "ac34a50884a65b736a90dae194a0495f814e1db042e111c805159937f7e25b21",
+      "nachher": "bb0bf6ef48143bdb3f9e4cd13b236339542b05708d6e1d4aa3afe8cd5af827e5",
+      "teile": [
+        [
+          "archiv",
+          4132013,
+          39031
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/08_Anmeldung_Pistazien_17-07-2026.docx": {
+      "vorher": "282dda8e1009596a075720e7a1b7f3abbde8278c0d781fc8980bcc679ae39ba6",
+      "nachher": "c5e54632656dc027a7deaaa93d3dff8bc0bde662e411d11dc71d6d9187158f14",
+      "teile": [
+        [
+          "archiv",
+          4171044,
+          39299
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/09_Rechnung_Pistazien_KP-260602.docx": {
+      "vorher": "dd7d7330809dd88dafe594e272c619eb82bceecd83d899d01e2eaeaf287f089b",
+      "nachher": "99c55e013778633c1f766999a1b064618e53f42bffcdff284b922c5cb5060e46",
+      "teile": [
+        [
+          "archiv",
+          4210343,
+          39238
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/10_Gutschrift_KP-G-260612.docx": {
+      "vorher": "31b203fc921dd8c22ffb665122e77453feefab26dac5f78ca880d965ebb3ecc6",
+      "nachher": "a25086205432c5fa0a4eee5826ce710b7f175891ea6482423baa342c1acc74ec",
+      "teile": [
+        [
+          "archiv",
+          4249581,
+          39243
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/12_Anmeldung_Vermieter_20-07-2026.docx": {
+      "vorher": "969c9083b59850aa3dcfb9681aeaa19ca24fed474b84b4e55c4c57fd08eae706",
+      "nachher": "e364fb2cae63215dd8b84bdb1425e35f0ed01d00f452f37097b2d1ef5675a094",
+      "teile": [
+        [
+          "archiv",
+          4288824,
+          39296
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/13_Gewerbemietvertrag_15-02-2024.docx": {
+      "vorher": "c64b2f9526652f9b31769dc6295c27e478d618c15aadb1c4cf49acfa2e165a72",
+      "nachher": "77ca85c1156494b696cfe665010da9edd6462ee278346e28ae8da09bdd071083",
+      "teile": [
+        [
+          "archiv",
+          4328120,
+          39401
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/15_Anmeldung_Ofendienst_22-07-2026.docx": {
+      "vorher": "39ed6cde91f5e9664a7bc751bf6de9a8843181321dfa590afe7270bd05c9cc2f",
+      "nachher": "407b08ebc97939cc685d1d2ef2173fb2503f69e2c356703ae946b36f8b5833b4",
+      "teile": [
+        [
+          "archiv",
+          4367521,
+          39326
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/16_Reparaturauftrag_OD-260529.docx": {
+      "vorher": "0126416be333dc4c18f2f55a8f2c7a55fdd4aaf3589b4d87c6b583e2de1073b2",
+      "nachher": "510d3148a30a9dcb1015ef9b5c2cf97b33280e8591b335371ac85e4d601dd88e",
+      "teile": [
+        [
+          "archiv",
+          4406847,
+          38998
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/17_Rechnung_Ofendienst_OD-260601.docx": {
+      "vorher": "adb92b169972dd2f1bfaf349c52df81932ab0766c367b48d356aa6e614194bd6",
+      "nachher": "47decb8f41059b061efc7531d2e9d73cda9e99f18bae0e7f11a0260beaf88576",
+      "teile": [
+        [
+          "archiv",
+          4445845,
+          39159
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/18_Anmeldung_Webstudio_12-08-2026.docx": {
+      "vorher": "5e61bbd1670b1f551b3d9c2dabcbcde645bb9c7bc23e6a90dbeb932f82e4d13a",
+      "nachher": "23d2f96dac6cab69175d4798b29b0f0cd83513e1beca902204a7fca3d1e0b622",
+      "teile": [
+        [
+          "archiv",
+          4485004,
+          39297
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/19_Webauftrag_FF-260406.docx": {
+      "vorher": "a925b968d02e00e585ee1e4d0d055d4c72fe0a57f78ee07ed1b0cbd42d245734",
+      "nachher": "79c156becbb2f8fcdbd554b4dc689d1b678f8e156a8e714105a93755da23fc7e",
+      "teile": [
+        [
+          "archiv",
+          4524301,
+          39195
+        ]
+      ]
+    },
+    "testakten/insolvenzforderungen-pistazienbrezeln-muenchen/20_Rechnung_Webstudio_FF-260520.docx": {
+      "vorher": "c300dbe68c7ffd0bf3c9e639fdfcee9e453169497b3bb68621e01be9edf07d7f",
+      "nachher": "a94f6762770f3d843456d901dd1a5e6af58c73529513965a44fee3947f30ab41",
+      "teile": [
+        [
+          "archiv",
+          4563496,
+          39199
+        ]
+      ]
+    },
+    "testakten/kanzlei-management-falkenried-partnerkreis-q2-2026/01-management-briefing.docx": {
+      "vorher": "35e9e01bbe5d5b0611847b86aec05aa64a53f996b7a44c1d5bf64d672b40a603",
+      "nachher": "d8b3f446b0cc3355b25380ea93f6f2e30b0e8f35308d5ef59f73ad68bfe80fe5",
+      "teile": [
+        [
+          "archiv",
+          4602695,
+          39118
+        ]
+      ]
+    },
+    "testakten/kanzlei-management-falkenried-partnerkreis-q2-2026/05-partnerklausur-vorlage.docx": {
+      "vorher": "85213a1bfb86be12ac698591c3004dddf11c022d258a3356bb5bcdd23955b4e6",
+      "nachher": "74d081f6b557bf9c56fc4d53b25b1a84d2f42ea59ebdd3dac29202eda2f585b8",
+      "teile": [
+        [
+          "archiv",
+          4641813,
+          38600
+        ]
+      ]
+    },
+    "testakten/kaufrecht-wallbox-firmware-lastmanagement-essen/06_servicebericht_technik.docx": {
+      "vorher": "8f1809153c3bccd8781782a60f85c95949d5f307abf8beef72e991ffdbf35c3e",
+      "nachher": "414fba250ff5b15955b9bc8d5c70c63b71d0e69aaeace5e4b98ffa5c7a85c1b1",
+      "teile": [
+        [
+          "archiv",
+          4680413,
+          40018
+        ]
+      ]
+    },
+    "testakten/kommunale-haftpflicht-personenschaden/briefvorlagen/04_Anspruchsschreiben_Kuemmel.docx": {
+      "vorher": "30550b0ec4f550c3f10bc474644ac62e0d5737a987f68755b17d9084dead6645",
+      "nachher": "54b5e2b31f5381e769dbcdcc8161db7759f411a5b27fc27db09f6b260e64c7a6",
+      "teile": [
+        [
+          "archiv",
+          4720431,
+          38327
+        ]
+      ]
+    },
+    "testakten/kommunale-haftpflicht-personenschaden/kommunikation-und-deckung/03_Versicherer_Deckungsantwort.docx": {
+      "vorher": "1ea69126f576ac06841d88e24fd2d2b47d3477fafd604d4b6d681632558dbb61",
+      "nachher": "6af390ca55fb7ace506bd80670db9d3350315c6b3d4599e8689741f2af737f4e",
+      "teile": [
+        [
+          "archiv",
+          4758758,
+          38443
+        ]
+      ]
+    },
+    "testakten/kuendigungsschutzklage-weber-techlogix/betriebsrat_anhoerung_entwurf_roh.docx": {
+      "vorher": "d27f50b8b8b9a9ba135b3404f173928d0133c23400d47894945d9affc8a2b928",
+      "nachher": "c69d369e4234ca236c604b80200837b06540c28ff7b8da129c8bed2d27697928",
+      "teile": [
+        [
+          "archiv",
+          4797201,
+          39208
+        ]
+      ]
+    },
+    "testakten/kuendigungsschutzklage-weber-techlogix/kuendigungsschreiben_techlogix_30-04-2026.docx": {
+      "vorher": "7ba094e06cc545f4943172a76b3052be8bc1ce6b33ef612c5eb34259817311b4",
+      "nachher": "304a3730c77788820d06a54008b606eebf2cf618c606f0044da9c73953ea11b9",
+      "teile": [
+        [
+          "archiv",
+          4836409,
+          39011
+        ]
+      ]
+    },
+    "testakten/kuendigungsschutzklage-weber-techlogix/vergleichsprotokoll_18-06-2026.docx": {
+      "vorher": "a37d678a9479e5ab6847f2adb0d12b86218951a0c9d4df21d1f10050253da2dd",
+      "nachher": "e977c66e75f0ff89c4c87c9e270f8bafae281093bdd16a8c3fe32af3805aab8d",
+      "teile": [
+        [
+          "archiv",
+          4875420,
+          39285
+        ]
+      ]
+    },
+    "testakten/kuendigungsschutzklage-weber-techlogix/zwischenzeugnis_weber_31-08-2026.docx": {
+      "vorher": "ab632804f4388ec377b001238383b4856220be6845bf4864e58d8431cf53e182",
+      "nachher": "8210b8b3cf2c87440a861f0f50747c1a95f39ea886ce8e04c4b8c80de90249b7",
+      "teile": [
+        [
+          "archiv",
+          4914705,
+          39515
+        ]
+      ]
+    },
+    "testakten/leasingrecht-maschinenfleet-restwert-insolvenz/27-nachforderung-leasingnehmer-insolvenzmasse.docx": {
+      "vorher": "1823b60262eae0b39c1fe0fc8ac0f476b107cbf14020eb0cae6932755337ce98",
+      "nachher": "12af14ee980b8017a36d7ed7a4654074ca6f8eb25fa31ccb4fb53275c5c91867",
+      "teile": [
+        [
+          "archiv",
+          4954220,
+          38555
+        ]
+      ]
+    },
+    "testakten/luftrecht-airline-insolvenz-flugzeugpfand-flughafen/11-insolvenzeroeffnungsbeschluss-airline.docx": {
+      "vorher": "649bf16f8813cca9f8cab6f936194a55895b2b7c1df00528984acb8581f18de1",
+      "nachher": "4bca7b9a5e048166dd043e890466bb15b08a5386aa01ea5fba7c17403ec8025f",
+      "teile": [
+        [
+          "archiv",
+          4992775,
+          38441
+        ]
+      ]
+    },
+    "testakten/luftrecht-airline-insolvenz-flugzeugpfand-flughafen/16-flughafenentgeltordnung-auszug.docx": {
+      "vorher": "45566316cc8b7a31ebaf39c513626ada9740c974e1b53d62b249efb375764e9c",
+      "nachher": "031b5f375ceb2e3107a884e047610bb80e72e2919f94fd898cee86ba0ae0b456",
+      "teile": [
+        [
+          "archiv",
+          5031216,
+          38456
+        ]
+      ]
+    },
+    "testakten/lumen-studios-insolvenz-strafverfahren/11_Jahresabschluss_2022_2023.docx": {
+      "vorher": "3f1439bd27cc7718e2c50d825b046c16066e2e62c126af397fddbf6263672921",
+      "nachher": "41b36487fa58c9275ec86953651d0aa42b77c20858ce31fc941edc3741e21d15",
+      "teile": [
+        [
+          "archiv",
+          5069672,
+          38682
+        ]
+      ]
+    },
+    "testakten/lumen-studios-insolvenz-strafverfahren/15_Mahnbescheide_drei_Glaeubiger.docx": {
+      "vorher": "9dd0397e888afef65056f6be2918ea9df51914f4250832b2c49bc1a369ffcfff",
+      "nachher": "b33457a1797576698b8868a1d48829a8398ec5b8ccd94be3c476f4be1d4f1691",
+      "teile": [
+        [
+          "archiv",
+          5108354,
+          38439
+        ]
+      ]
+    },
+    "testakten/lumen-studios-insolvenz-strafverfahren/18_Protokoll_Gesellschafterversammlung_03-2024.docx": {
+      "vorher": "ed2e717ea11289233e2eeef6f47aab836cd0f2ee5f66785bd74bcc1138594722",
+      "nachher": "21334effe2d4d1b01974fb0faa62027bbf105f7fe61d696a9397ce6042c0ad2c",
+      "teile": [
+        [
+          "archiv",
+          5146793,
+          38598
+        ]
+      ]
+    },
+    "testakten/lumen-studios-insolvenz-strafverfahren/22_Zeugenvernehmung_Buchhalterin.docx": {
+      "vorher": "db65099a87ec9bd9c6049041ab7e753b58acdf4e1bbdc3918f22c7dc5d6b7274",
+      "nachher": "7e13b42e5d2d5de48f40c6379e66ebc67807e6aea2784efefa0642331d2da6d2",
+      "teile": [
+        [
+          "archiv",
+          5185391,
+          38520
+        ]
+      ]
+    },
+    "testakten/lumen-studios-insolvenz-strafverfahren/23_Zeugenvernehmung_Steuerberater.docx": {
+      "vorher": "35d1014c69ded5cf6da5445add3255374e734bba70ee88b3c7b3c019e45dd414",
+      "nachher": "83f9a247a64b46176643eff9e200c19e9ffb0ace03cc2be9e587289503420037",
+      "teile": [
+        [
+          "archiv",
+          5223911,
+          38466
+        ]
+      ]
+    },
+    "testakten/lumen-studios-insolvenz-strafverfahren/28_Hauptverhandlungsprotokoll.docx": {
+      "vorher": "9e6a8122b112e3c99f6533a1029eb7d08fcd0076fde74d37a44c5d9d7b9ca793",
+      "nachher": "ce330339ef232aaf21ddb2cd4ce14716916790158e11696c649dd4cae5bcf3f6",
+      "teile": [
+        [
+          "archiv",
+          5262377,
+          38622
+        ]
+      ]
+    },
+    "testakten/ordnungswidrigkeitenrecht-bussgeldmix-gewerbe-datenschutz-tier/10_anhoerung_bussgeldstelle_fahrzeug_2026-08-20.docx": {
+      "vorher": "e92726120f6e4832e81a6a1a703c4044f4f41292b8342576fe3c4a8906ac91d3",
+      "nachher": "75c65c32698f07b36acec937eb0f369e756421f85eb4d251a2bd9f25b818955c",
+      "teile": [
+        [
+          "archiv",
+          5300999,
+          39459
+        ]
+      ]
+    },
+    "testakten/rentenrecht-versorgungswerk-befreiung-angestellt-freiburg/12_drv_anhoerung_2026-01-12.docx": {
+      "vorher": "22c9692a92126aa735e46ec34810505dfb0e7d82cb5ecb571e78b318d0ff2431",
+      "nachher": "b3ab85eeb5805bb1f08f1f9284a4bd87221697f4bf063138582cfb4416c02721",
+      "teile": [
+        [
+          "archiv",
+          5340458,
+          39630
+        ]
+      ]
+    },
+    "testakten/rentenrecht-versorgungswerk-befreiung-angestellt-freiburg/15_organigramm_und_planfreigabe.docx": {
+      "vorher": "64951e137ff6b18539bcccf04a2d9bd4c58e90c07086a6701196c3fe79eed2c8",
+      "nachher": "46e2c7e9161893ccf0973bfea8457a1bd2aaec5bd957e9a5427042db0d810ae5",
+      "teile": [
+        [
+          "archiv",
+          5380088,
+          39303
+        ]
+      ]
+    },
+    "testakten/sachverstaendigengutachten-ki-vorwurf-lg-regensburg-sieglinger/20_zwischenverfuegung_kammer_12_02_2026.docx": {
+      "vorher": "a144a0224f7dde91b833252d0c149145df1186dd67cccf9b282d5e77f905c058",
+      "nachher": "c7126ff0c54e0f1f517087d4750738f864ae8c5093ca7ff96f3b9e8400f6db85",
+      "teile": [
+        [
+          "archiv",
+          5419391,
+          39279
+        ]
+      ]
+    },
+    "testakten/sanierungsgewinn-solvente-liquidation-strassburger-handelshof-2026/22_zwischennachricht_finanzamt_verbindliche_auskunft_2026-06-18.docx": {
+      "vorher": "76c39c1407d8668569b2c2a13457fd22a65b9b9701e1b78e6b69fb5f5eb372f3",
+      "nachher": "46e20d2506b0318e13c4f37fb639821d0d457b45c8ecea7e3c909484ff33ad2f",
+      "teile": [
+        [
+          "archiv",
+          5458670,
+          39343
+        ]
+      ]
+    },
+    "testakten/schwerbehindertenrecht-autismus-adhs-arbeitsleben-wuppertal/10_versorgungsaerztliche_stellungnahme_09062026.docx": {
+      "vorher": "e4ead6b82bf47b8e12be2ab1cb87d54b26b4ed8281f94cf8505c8260b04fd804",
+      "nachher": "55c21ac79d2e841a5f0658a9f407eaaa659ea4555598330b4f039f80e84bebbb",
+      "teile": [
+        [
+          "archiv",
+          5498013,
+          39351
+        ]
+      ]
+    },
+    "testakten/schwerbehindertenrecht-autismus-adhs-arbeitsleben-wuppertal/11_nervenaerztlicher_befundbericht_reinsch.docx": {
+      "vorher": "9df77a093d744dcc4caa5cc4b50762f64204e63e7b85cb03d8971e55c5085c5b",
+      "nachher": "56259bb2990788acd613599956bf54095c4d34704a47915305aa4fb67f21dd13",
+      "teile": [
+        [
+          "archiv",
+          5537364,
+          38101
+        ]
+      ]
+    },
+    "testakten/schwerbehindertenrecht-krebs-rezidiv-heilungsbewaehrung-rostock/10_versorgungsaerztliche_stellungnahme.docx": {
+      "vorher": "531205550da3118d5b9434a778c08d07654b754286f8b14c7995a569ddfcfc6d",
+      "nachher": "4a5ffd144db6c62d6fa90b618e5b4abf35967137c4cdb94da70ffb6c1a92f29d",
+      "teile": [
+        [
+          "archiv",
+          5575465,
+          39108
+        ]
+      ]
+    },
+    "testakten/schwerbehindertenrecht-parkinson-merkzeichen-g-arnsberg/10_versorgungsaerztliche_stellungnahme.docx": {
+      "vorher": "7525d0ba8916de947f53613688917cfe14e5d96393c4df9149977283977a4388",
+      "nachher": "a664ca4cd61b1db603df37e99b3f42b0e7af7a3f6aac7bb9bf8c7c67f8427bc3",
+      "teile": [
+        [
+          "archiv",
+          5614573,
+          39043
+        ]
+      ]
+    },
+    "testakten/schwerbehindertenrecht-parkinson-merkzeichen-g-arnsberg/11_neurologische_stellungnahme_on_off.docx": {
+      "vorher": "f2ca65277c05883716fcce69f4f5dbd8cba875ea147f976d2fee8e6df3e4d9dd",
+      "nachher": "3dfbc4312712d7a8051bb0e0835972ec7f48bafe642098ef8d156481b68c72e3",
+      "teile": [
+        [
+          "archiv",
+          5653616,
+          37770
+        ]
+      ]
+    },
+    "testakten/statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/16_drv_anhoerung_fragenkatalog.docx": {
+      "vorher": "9a0e08816c93d5f0a7036b050be054c4b6b7a7c2cfe14ca68e60c08940652fa5",
+      "nachher": "22096ddf0d3a4ee26ce74e4f9673211a92d87040dc236282dede3d4e47c25177",
+      "teile": [
+        [
+          "archiv",
+          5691386,
+          40053
+        ]
+      ]
+    },
+    "testakten/statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/17_drv_bescheid_statusfeststellung.docx": {
+      "vorher": "bf30301b52ed7b2f52712dc58087cf4a8018a39354844ad069aa879129a2446e",
+      "nachher": "e597ababa59b2825627d59b6e199ef7740f7f4ba084638cabcdbd56abe11388a",
+      "teile": [
+        [
+          "archiv",
+          5731439,
+          39507
+        ]
+      ]
+    },
+    "testakten/statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/20_widerspruchsbescheid_drv.docx": {
+      "vorher": "872f15edfe8a3a778a10351798530edadd114bf5414b556ad4d534b432a068e5",
+      "nachher": "e3df3aae8da3aefbbc27a1a5d3c3a55ed7a4c06424784b1b07462f2f0ea24d47",
+      "teile": [
+        [
+          "archiv",
+          5770946,
+          39500
+        ]
+      ]
+    },
+    "testakten/statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/22_klageerwiderung_drv.docx": {
+      "vorher": "fe0f4be12ef1cea2731b88a44cfaface523df63ecf52710aaa229ab5df0374a2",
+      "nachher": "161d807074db1f7ecc27801acb00a64e1ddcf914e84dd730a0d3294cf267143f",
+      "teile": [
+        [
+          "archiv",
+          5810446,
+          39503
+        ]
+      ]
+    },
+    "testakten/statusfeststellung-gmbh-geschaeftsfuehrer-minderheit-erlangen/25_betriebspruefungsbericht.docx": {
+      "vorher": "522bce7cd1da732322dbf6430b22137d669146d125c8b7765bb4427465c6c686",
+      "nachher": "4ea82b8cf7c69fd5ccdf1db2cf531384237683853854252b02023346075185ef",
+      "teile": [
+        [
+          "archiv",
+          5849949,
+          39095
+        ]
+      ]
+    },
+    "testakten/strafrecht-verkehrsunfall-alleinrennen-berlin/14_zwischennachricht_ag_tiergarten_terminierung_2026-07-10.docx": {
+      "vorher": "7471bc95443921f636c6347c3844f5c69ef3fca07a8fbb812cfff9125399da3e",
+      "nachher": "45d8a643c07a5057124a9ea0530c90be4424c78cfa68371f96d80a2ec19e000d",
+      "teile": [
+        [
+          "archiv",
+          5889044,
+          39118
+        ]
+      ]
+    },
+    "testakten/transparenzregister-kranichhof/04_gmbh_satzung_auszug.docx": {
+      "vorher": "2097f5db736689c64949a00e6cd2407b838d2ff1c83ff629c5f5ad238953c692",
+      "nachher": "618a0f7504adac5af18a3153734e8ab7a9fc0f2f3e23af85d605aade12f6e721",
+      "teile": [
+        [
+          "archiv",
+          5928162,
+          37868
+        ]
+      ]
+    },
+    "testakten/transparenzregister-stifterglueck/06_gmbh_stamm.docx": {
+      "vorher": "068b6f3ec98c95f26b6467561ac4c416a23dca6d6e22aec2ec4a72d314bad257",
+      "nachher": "060e9820fc3ee151cc8a51cded37f79fa34f9d913ba4da8418ee962e8c05b30a",
+      "teile": [
+        [
+          "archiv",
+          5966030,
+          37871
+        ]
+      ]
+    },
+    "testakten/urheberrecht-musik-ki-songstreit-auerbach/16-sachverstaendigengutachten-musikvergleich-vorlaeufig.docx": {
+      "vorher": "4b81eee094526efec4a5bc4649d69c9bc832522c4c4069f94568647a39fa9d6a",
+      "nachher": "36343c3d3fe4a6c3a908bdba0894c1571c820561f030967a4b64efafc9e2d564",
+      "teile": [
+        [
+          "archiv",
+          6003901,
+          39222
+        ]
+      ]
+    },
+    "testakten/urheberrecht-musik-ki-songstreit-auerbach/17-ecmr-fingerprint-bericht-streamdeck.docx": {
+      "vorher": "3923ce6fa91a8b88a25968de23596e5c9fbef7a1c758d3a21944a81b64598c96",
+      "nachher": "bbcd00c360f0aa3e4ed660bc1b5feb6ffd477da645064f3a1e85553e326309b6",
+      "teile": [
+        [
+          "archiv",
+          6043123,
+          38529
+        ]
+      ]
+    },
+    "testakten/urheberrecht-musik-ki-songstreit-auerbach/18-gema-werkanmeldung-entwurf-mit-vorbehalt.docx": {
+      "vorher": "8e9192e56a0a32509e3f3700bb9abbf07a73ada4b26cdd5086b9d5bb700e7763",
+      "nachher": "68eaaaeedb6eaf09bf87dd164b34fcd7a8db86de42e4d4a8a8db047dceae956f",
+      "teile": [
+        [
+          "archiv",
+          6081652,
+          38186
+        ]
+      ]
+    },
+    "testakten/venture-capital-geber-nebelstern-portfolio-berlin/05-bridge-climate-portfolio.docx": {
+      "vorher": "e999ae2d8d2ed305b44438dd9da07c464f145fa68d08aa86005dee501a8ee074",
+      "nachher": "bdb2f196b3856984f3a888e3605319d28ff87a12bb611073bda2ade726a38ac5",
+      "teile": [
+        [
+          "archiv",
+          6119838,
+          38535
+        ]
+      ]
+    },
+    "testakten/verkehrsowi-rotlicht-tempo/17_zwischennachricht_ag_koeln.docx": {
+      "vorher": "47d963cf5e0856e977f80fe89e8f562a885ba605c9beab094aeb2ac0e14c16fd",
+      "nachher": "7d3c0fae29efa12ae2b2fcbe5c9cd5408c22e4990f4e3a19980e91091eb76e76",
+      "teile": [
+        [
+          "archiv",
+          6158373,
+          39142
+        ]
+      ]
+    },
+    "testakten/versausgleich-haerte-bgh-schaefer-nuernberg/docx/AG_Nuernberg_Fuerth_Beschluss_28_02_2022.docx": {
+      "vorher": "ad8f7eec25e75137a2f25be156bee6022179b131544ede39469a94b1645d0147",
+      "nachher": "61da0073725cb7007b2916ac01abc242d9e1f9abbb153329011a4d84db118e69",
+      "teile": [
+        [
+          "archiv",
+          6197515,
+          40766
+        ]
+      ]
+    },
+    "testakten/versausgleich-haerte-bgh-schaefer-nuernberg/docx/Beschwerdebegruendung_Vorndran_22_05_2022.docx": {
+      "vorher": "704220ea383b8b9460ac637ca193a9c59999e0bcb229bbd3963aa6e20364ee4f",
+      "nachher": "92d2d1ed5cbd68efecf8f6a45cf9a4f69afa863193b56161a9ae5f4a56d81b21",
+      "teile": [
+        [
+          "archiv",
+          6238281,
+          40178
+        ]
+      ]
+    },
+    "testakten/versausgleich-haerte-bgh-schaefer-nuernberg/docx/OLG_Nuernberg_Beschluss_14_11_2022.docx": {
+      "vorher": "fd1391909111af93836f8260cdff787fcc49d7f6b5d7662cbdd1f7b8ab8ae050",
+      "nachher": "c281dea9c15412ded09e61914971b481f60b91bf8bbc763cd752257f5798ca06",
+      "teile": [
+        [
+          "archiv",
+          6278459,
+          41108
+        ]
+      ]
+    },
+    "testakten/versausgleich-haerte-bgh-schaefer-nuernberg/docx/Sitzungsprotokoll_OLG_18_10_2022.docx": {
+      "vorher": "cb07a4e0808f2c380fe23a2c55d2d43c04ff5d02a66c8eae3df0a9f0d6c6ce5e",
+      "nachher": "adc09d244a891ff471090051ee15f69cbd058a777b2ebe3567ae48ea6cbf1f7e",
+      "teile": [
+        [
+          "archiv",
+          6319567,
+          40134
+        ]
+      ]
+    }
+  },
+  "archiv_sha256": "f586997215598f6cce4a5c6037bf3d556bdffb1e7156f1a943f10ca9f2238cd3"
+}

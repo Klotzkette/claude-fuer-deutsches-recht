@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kanzlei Fristenbuch//DE
+BEGIN:VEVENT
+UID:ded5714d1ed9487dff03@fristenkalender.example
+DTSTAMP:20260728T080000Z
+DTSTART;VALUE=DATE:20260827
+SUMMARY:SICHERHEITSTERMIN Bescheid BKK-NH-2026-55190 (Werner Lindemann ./.
+  BKK Pflegekasse Nordhessen)
+DESCRIPTION:Interner Sicherheitstermin 27.08.2026 nach gemeldetem Zugang am
+  27.07.2026. Postaufgabe klären. Viertagesregel nach Paragraf 37 Abs. 2 S
+ GB X und Monatsfrist nach Paragraf 84 SGG prüfen. Das Angebot Röhling gi
+ lt bis 30.09.2026.
+END:VEVENT
+END:VCALENDAR
