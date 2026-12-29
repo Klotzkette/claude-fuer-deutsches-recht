@@ -1096,6 +1096,8 @@ def assemble_case_bundle(case_spec: dict, testakten_root: Path, dist_root: Path)
 
 {case_spec['fortsetzung']}
 """
+    from aktenarbeit_einstiege import mit_verweisen
+    readme_md = mit_verweisen(readme_md, f"testakten/{slug}/README.md", [slug])
     (case_dir / "README.md").write_text(readme_md, encoding="utf-8")
 
     return {

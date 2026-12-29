@@ -723,6 +723,13 @@ def historical_bytes(root, path, expected, *, plugin=None):
     if digest(prior) == expected:
         return prior
     relative = path.relative_to(root)
+    if (len(relative.parts) == 5 and relative.parts[1] == "testakten"
+            and relative.parts[3] in {"downloads", "gesamt-pdf"}
+            and (not plugin or plugin == relative.parts[0])):
+        from akten_erhaltungsfassungen import vor_akteneingang
+        prior = vor_akteneingang(root, relative.as_posix(), live, expected)
+        if digest(prior) == expected:
+            return prior
     if (len(relative.parts) == 4 and relative.parts[0] == "gerichtsplugins"
             and relative.parts[2:] == ("testakte", "README.md")
             and (not plugin or plugin == relative.parts[1])):

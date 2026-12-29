@@ -1,5 +1,9 @@
 # Pflegekasse Kassel: Verzögerungspauschale nach 56 Arbeitstagen bis zum Bescheiddatum, Pflegegrad-Begutachtung bei Diabetes, Badumbau und Kinder-Beitragsabschlag
 
+<!-- BEGIN Aktenarbeit -->
+[Arbeitsvermerk und Korrespondenz zu diesem Fall](../../docs/downloads/aktenarbeit/faelle-q-s.md#fall-sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel)
+<!-- END Aktenarbeit -->
+
 <!-- reserved-example-contacts -->
 
 <!-- BEGIN gesamt-pdf-section (autogen) -->

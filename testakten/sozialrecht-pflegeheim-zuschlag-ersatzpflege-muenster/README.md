@@ -1,5 +1,9 @@
 # Pflegekasse Münster: Heimkostenzuschlag nach Einzug, Nachbarschafts-Ersatzpflege und Rentenbeiträge der Pflegeperson
 
+<!-- BEGIN Aktenarbeit -->
+[Arbeitsvermerk und Korrespondenz zu diesem Fall](../../docs/downloads/aktenarbeit/faelle-q-s.md#fall-sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster)
+<!-- END Aktenarbeit -->
+
 <!-- reserved-example-contacts -->
 
 <!-- BEGIN gesamt-pdf-section (autogen) -->

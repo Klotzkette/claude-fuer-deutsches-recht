@@ -10,6 +10,8 @@ from pathlib import Path
 import modefuchs_erhaltungsfassungen as modefuchs
 from readme_editions_500 import before_platform500
 
+AKTENEINGANG = Path("quality/plugin-consolidation/2026-12-29-akteneingang")
+AKTENEINGANG_SHA256 = "399e27089d39858f8d10d8222c2a36fc53fdd79959bb6ac6f0cd72406a7c7fc1"
 LEBENSAKTEN = Path("quality/plugin-consolidation/2026-12-29-lebensakten")
 LEBENSAKTEN_SHA256 = "e5eaafdddcd14a136370fca355046eacf7f3e75a36001be26d5d663ecfcd7640"
 FREIGABE = Path("quality/plugin-consolidation/2026-12-29-freigabe")
@@ -185,6 +187,18 @@ def formatvorlagenbeleg(root, name):
     if ort.is_dir():
         return geprueft(ort / "bestand.json", FORMATVORLAGEN_SHA256)["dateien"].get(name)
     return None
+
+
+def vor_akteneingang(root, name, data, expected):
+    """Prüft die aktive Aktenausgabe vor Rückgabe der früheren, fachlich geprüften Datei."""
+    ort = root / AKTENEINGANG
+    if not ort.is_dir():
+        return data
+    bestand = geprueft(ort / "bestand.json", AKTENEINGANG_SHA256)
+    beleg = bestand["dateien"].get(name)
+    if not beleg or beleg["vorher"] != expected:
+        return data
+    return formular_vorfassung(ort, bestand, name, data)
 
 
 def lebensaktenbeleg(root, name):

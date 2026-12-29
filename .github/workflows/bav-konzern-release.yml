@@ -7,6 +7,8 @@ on:
       - 'testakten/bav-*/**'
       - 'scripts/*bav*'
       - 'scripts/build-testakte-gesamt-pdf.py'
+      - 'scripts/build-testakten-einzelpdf-zips.py'
+      - 'scripts/testakte_einzelpdf_common.py'
       - '.claude-plugin/marketplace.json'
       - 'scripts/build-skill-quality-release.py'
       - 'scripts/validate-release-zips.py'

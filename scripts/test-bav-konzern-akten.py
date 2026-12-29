@@ -25,7 +25,7 @@ import pdfplumber
 
 from bav_konzern_verify import (
     verify_inventory, INVENTORY, PARTNERAKTEN_ADDITIONS, sha, vor_formatvorlagen,
-    vor_scheidungsdrama, checked_file,
+    vor_lebensakten, vor_scheidungsdrama, checked_file,
 )
 from testakte_file_filter import include_in_working_dump
 from testakte_grundakte import check_intake_member
@@ -266,7 +266,18 @@ def mutation_regression(root):
             addition = PARTNERAKTEN_ADDITIONS.get(name)
             path = copy / name
             current = path.read_bytes()
-            predecessor = vor_formatvorlagen(name, current)
+            earlier = vor_lebensakten(name, current)
+            if name in {"scripts/build-testakten-einzelpdf-zips.py", "scripts/testakte_einzelpdf_common.py"}:
+                assert earlier != current
+                assert vor_lebensakten("anderer/pfad.py", current) == current
+                marker = b"case_prints" if b"case_prints" in current else b"organize_intake"
+                assert marker in current and marker not in earlier
+                path.write_bytes(current.replace(marker, b"andere_fassung", 1))
+                rejected()
+                path.write_bytes(earlier)
+                assert sha(checked_file(copy, generator, generator=True)) == generator["sha256"]
+                path.write_bytes(current)
+            predecessor = vor_formatvorlagen(name, earlier)
             if name == "scripts/build-testakte-gesamt-pdf.py" and b"formatvorlagen-paradebeispiele" in current:
                 assert predecessor != current
                 assert vor_formatvorlagen("anderer/pfad.py", current) == current

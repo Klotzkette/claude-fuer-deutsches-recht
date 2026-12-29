@@ -4811,6 +4811,44 @@
       ]
     },
     {
+      "id": "anwaltschaft-cowork-pflegedienst-sonnenschein-hannover",
+      "titel": "Cowork-Mandatsaufnahme Hannover: Pflegedienst Sonnenschein zwischen SGB-XI-Kürzungsanhörung, Überlastungsanzeige im Nachtdienst und Rollstuhl-Haftpflichtfall",
+      "quelle": "testakten/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover/README.md",
+      "fallpfad": "testakten/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "a22330cd7d494148b5e2f39138f79c6efe0f8187cb1e3d7c711b7c5160ac45db"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "d026782ed89e30598e0adb15f1d6b51533d839aaf45dc2390d435d3517224363"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "73176d5887fe46e502811d2004ff3d8fdb55afcae246145e8245b78283b35779"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "e8317a6c630f98430cc25cbf4dfa613c2e9a158181d6c787e23d3fb94b2c988a"
+        }
+      ],
+      "fundstellen": [
+        "testakten/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover/Grundakte/01_Eilmail_Geschaeftsfuehrung_Hartwig_Montagmorgen_Ordner.eml",
+        "testakten/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover/Grundakte/02_Anhoerung_Landesverbaende_Pflegekassen_Paragraf_115_SGB_XI.pdf",
+        "testakten/anwaltschaft-cowork-pflegedienst-sonnenschein-hannover/Grundakte/03_Ueberlastungsanzeige_und_Arbeitsvertrag_Tarek_Al_Mansoor.docx"
+      ]
+    },
+    {
       "id": "anwaltschaft-dienstleister-datenzugang-dortmund",
       "titel": "Datenzugang beim Wechsel des Shopdienstleisters in Dortmund",
       "quelle": "testakten/anwaltschaft-dienstleister-datenzugang-dortmund/README.md",
@@ -23579,6 +23617,44 @@
       ]
     },
     {
+      "id": "sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel",
+      "titel": "Pflegekasse Kassel: Verzögerungspauschale nach 56 Arbeitstagen bis zum Bescheiddatum, Pflegegrad-Begutachtung bei Diabetes, Badumbau und Kinder-Beitragsabschlag",
+      "quelle": "testakten/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel/README.md",
+      "fallpfad": "testakten/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "aa1e0ec508eafcc722500ee476725589468e266c42155aa163711ce06987d895"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "716594dca1569f3b7233b0d54ca0c70de8fae5cfe64bd2cbc4fda94027a9963b"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "c5da66a9813c0e5b6dca53f9c6370ef3c7fe6067a4c1e0e112828243eba81d59"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "42d28ca8b751262284560dc16b4461c0fb6eca2f10970e42d12b8b20c820d773"
+        }
+      ],
+      "fundstellen": [
+        "testakten/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel/Grundakte/01_Mandantenmail_Claudia_Lindemann_Vogt_Unterlagen.eml",
+        "testakten/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel/Grundakte/02_Ablehnungsbescheid_Pflegekasse_Nordhessen_24_07_2026.pdf",
+        "testakten/sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel/Grundakte/03_Gutachten_Medizinischer_Dienst_Hessen_09_07_2026.pdf"
+      ]
+    },
+    {
       "id": "sozialrecht-elektrorollstuhl-koerner-oldenburg",
       "titel": "Akte: Hilfsmittelstreit Elektrorollstuhl Heinz Körner gegen Weser-Ems Gesundheitskasse",
       "quelle": "testakten/sozialrecht-elektrorollstuhl-koerner-oldenburg/README.md",
@@ -23732,6 +23808,44 @@
         "scripts/data/grundakten-lebenswelt/r-z.json#/sozialrecht-pflegegrad-demenz-nachtwache-trier/unterlagen/0",
         "testakten/sozialrecht-pflegegrad-demenz-nachtwache-trier/eml/2026-06-24_mandatsanfrage_birk.eml",
         "testakten/sozialrecht-pflegegrad-demenz-nachtwache-trier/11_uebergabebuch_pflegedienst_2026-06-24.docx"
+      ]
+    },
+    {
+      "id": "sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster",
+      "titel": "Pflegekasse Münster: Heimkostenzuschlag nach Einzug, Nachbarschafts-Ersatzpflege und Rentenbeiträge der Pflegeperson",
+      "quelle": "testakten/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster/README.md",
+      "fallpfad": "testakten/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster",
+      "familie": "E-Mail",
+      "dateien": [
+        {
+          "pfad": "docs/downloads/aktenarbeit/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster/korrespondenz.docx",
+          "typ": "korrespondenz",
+          "format": "docx",
+          "sha256": "92ba500f64cd0380025b88c19c2d762a58a779ccc24fc82b1ee4d45f22091894"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster/korrespondenz.pdf",
+          "typ": "korrespondenz",
+          "format": "pdf",
+          "sha256": "cd58831658ca78ca1458d480a177ce9968b3f7c8edcb76ec130091b56bb13b5d"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster/arbeitsvermerk.docx",
+          "typ": "arbeitsvermerk",
+          "format": "docx",
+          "sha256": "988ff40d3ad45b9fdf88a1254bb65b9d24f7a809bb2918f070fd6200aebb04cd"
+        },
+        {
+          "pfad": "docs/downloads/aktenarbeit/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster/arbeitsvermerk.pdf",
+          "typ": "arbeitsvermerk",
+          "format": "pdf",
+          "sha256": "38863c623337e772ffd915476b6267f939c227067404c2186e564648aa3e7d3f"
+        }
+      ],
+      "fundstellen": [
+        "testakten/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster/Grundakte/01_Mandantenmail_Markus_Brinkhoff_Unterlagenpaket.eml",
+        "testakten/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster/Grundakte/02_Leistungsbescheid_Westfaelische_Pflegekasse_02_09_2026.pdf",
+        "testakten/sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster/Grundakte/03_Heimrechnung_St_Mauritz_August_September_2026.pdf"
       ]
     },
     {

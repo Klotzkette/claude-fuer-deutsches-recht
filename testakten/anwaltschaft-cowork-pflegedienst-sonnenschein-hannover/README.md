@@ -1,5 +1,9 @@
 # Cowork-Mandatsaufnahme Hannover: Pflegedienst Sonnenschein zwischen SGB-XI-Kürzungsanhörung, Überlastungsanzeige im Nachtdienst und Rollstuhl-Haftpflichtfall
 
+<!-- BEGIN Aktenarbeit -->
+[Arbeitsvermerk und Korrespondenz zu diesem Fall](../../docs/downloads/aktenarbeit/faelle-a-b.md#fall-anwaltschaft-cowork-pflegedienst-sonnenschein-hannover)
+<!-- END Aktenarbeit -->
+
 <!-- reserved-example-contacts -->
 
 <!-- BEGIN gesamt-pdf-section (autogen) -->
