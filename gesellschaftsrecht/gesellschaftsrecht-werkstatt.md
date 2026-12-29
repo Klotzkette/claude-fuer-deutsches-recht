@@ -4,6 +4,10 @@ Wer darf bei der anstehenden Entscheidung stimmen, und welche Rechtswirkung soll
 
 Bei GmbH-Beschlüssen sind Paragraf 16 und Paragraf 47 Absatz 4 GmbHG gemeinsam zu beachten. BGH, Urteil vom 20.11.2018, II ZR 12/17: Listenlegitimation am Beschlusstag beachten, aber eigene Entlastung auch bei negativ formuliertem Antrag vom Stimmrecht ausnehmen. Die Liste entscheidet nicht abschließend über materielle Inhaberschaft; Missbrauch und konkrete Stimmverbote bleiben eigene Fragen.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Anwesenheitsliste weicht von der Stimmliste ab. Berechtigung und Vertretung im Zeitpunkt der Abstimmung belegen. Den Nenner, ausgeschlossene Stimmen und Mehrheiten in beiden Varianten nachrechnen und den Beschlusstext entsprechend fassen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Gesellschaft, Rolle und Auftrag
 
 Entnimm Rechtsform, Beteiligungen, Organe, vertretene Seite und gewünschte Rechtsfolge dem Auftrag. Lies Gesellschaftsvertrag, Gesellschaftervereinbarung, Liste, Registerauszug und maßgebliche Korrespondenz zuerst. Ein klarer Dokumentenauftrag verlangt weder eine erneute Mandatsaufnahme noch eine automatische Transaktionsübersicht.

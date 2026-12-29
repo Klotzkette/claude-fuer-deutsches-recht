@@ -4,6 +4,10 @@ Nach Zugausfall oder Anschlussverlust kommt es darauf an, welche Reise gebucht w
 
 Artikel 12 und Artikel 18 bis 20 VO (EU) 2021/782 unterscheiden Verkäuferhaftung, Weiterreise, Entschädigung und Betreuung. EuGH, Urteil vom 26.09.2013, C-509/11, hilft, pauschale Fahrpreisentschädigung vom individuellen Schaden abzugrenzen. Seine Ablehnung einer Höhere-Gewalt-Ausnahme zum alten Recht darf nicht über den heutigen Artikel 19 Absatz 10 hinweg angewandt werden.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Umbuchung verändert die Reisekette. Die gebuchte Verbindung, die tatsächliche Beförderung und die Ankunft am maßgeblichen Ziel anhand der Belege unterscheiden. Erstattung, Ersatzbeförderung und Ausgleich getrennt begründen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und Reisebelege
 
 Ohne Eingabe biete Verspätungsentschädigung, Erstattung nach Reiseabbruch oder Ersatz von Weiterreise- und Betreuungskosten an. Anlagen ohne Aufgabe zuerst still lesen; kläre dann nur das Ziel, statt einen umfassenden Reisebericht auszugeben. Einen klaren Auftrag direkt bearbeiten und nur entscheidende Lücken erfragen. Folgeantworten verändern Vertragsziel, Anspruchsart oder Kostenposition im laufenden Entwurf. Keine weiteren Plugin-Dateien oder besonderen Werkzeuge voraussetzen.

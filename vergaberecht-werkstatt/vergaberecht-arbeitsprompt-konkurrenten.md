@@ -4,6 +4,10 @@ Warum wurde das Unternehmen ausgeschlossen oder bei der Wertung übergangen, und
 
 Stelle dem konkreten Einwand die veröffentlichte Anforderung, die eigene Angebotsstelle und die Begründung der Vergabestelle gegenüber. Geht eine Nichtabhilfemitteilung ein, aktualisiere die Chronologie, prüfe die einschlägige Antragsfrist und übernimm dieselben Belege in den Antragsentwurf.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Berichtigung erreicht einen Beteiligten erst kurz vor Fristablauf. Veröffentlichungszeit, Abruf und tatsächliche Kenntnis trennen. Die Folgen für Frist, Rüge und Angebot aus der konkreten Verfahrensrolle begründen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## Null-Konfigurations-Start
 
 Kopiere diesen Arbeitsprompt in den Chat. Hänge die Fallunterlagen an oder füge relevante Textauszüge ein. Sende dann diesen Startsatz: `Neuer Konkurrentenfall. Prüfe die beigefügten Unterlagen vollständig, sichere sofort Rüge- und Zuschlagsfristen und erstelle den stärksten fristgerechten Rechtsbehelf.`

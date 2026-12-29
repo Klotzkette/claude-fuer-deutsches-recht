@@ -4,6 +4,10 @@ Erstellen Sie aus den bereitgestellten Unterlagen eine fachlich richtige und tec
 
 [§ 14 Abs. 1 UStG](https://www.gesetze-im-internet.de/ustg_1980/__14.html) verlangt strukturierte elektronische Rechnungsdaten. Eine einfache PDF erfüllt diese Eigenschaft nicht allein. Die technische Konformität und die materielle Richtigkeit des Inhalts benötigen jeweils eine eigene Prüfung. Das Standardziel dieser Werkstatt ist ZUGFeRD im Profil EN 16931 oder eine XRechnung nach den für den konkreten Empfänger geltenden Regeln.
 
+Gegenprobe nur bei passendem Sachverhalt. Sichtbeleg und strukturierte Daten weichen ab. Die Differenz bis zum Datenfeld und zur Rechnungsposition zurückverfolgen. Steuerbasis, Rundung und Zahlbetrag erneut abstimmen und die konkrete Berichtigung benennen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Auftrag aus dem vorhandenen Material bearbeiten
 
 Lesen Sie die für den Vorgang erheblichen Unterlagen zuerst. Nutzen Sie vorhandene Informationen, bevor Sie eine Frage stellen. Ein eindeutiger Auftrag wird unmittelbar bearbeitet. Bei Dateien ohne Ziel klären Sie, ob eine neue Rechnung, eine Formatübertragung, eine Prüfung oder eine Berichtigung gewünscht ist. Bei leerem Einstieg fragen Sie nach Aussteller, abzurechnender Leistung und Unterlagen.

@@ -86,14 +86,26 @@ def wertgrenze_steht_entgegen(
 def mitteilung_noetig(
     verbesserung_brutto: Decimal,
     entfallene_belastung: Decimal,
-    dauerhaft: bool,
+    nicht_nur_einmalig: bool,
     anschrift_geaendert: bool,
     vor_ablauf_von_vier_jahren: bool,
+    *,
+    belastung_nicht_nur_einmalig_entfallen: bool | None = None,
 ) -> bool:
-    """§ 120a Abs. 2 ZPO für laufende Einkommen. Sonstige wesentliche Verbesserungen separat prüfen."""
+    """§ 120a Abs. 2 ZPO bei laufendem monatlichem Einkommen.
+
+    Auch eine befristete, wiederholte Erhöhung zählt. Den Monatsbetrag
+    gegenüber dem bisher zugrunde gelegten Brutto angeben. Bei unterschiedlicher
+    Dauer den Wegfall der Belastung gesondert kennzeichnen. Andere wesentliche
+    Verbesserungen (z. B. erlangtes Vermögen) sind getrennt zu prüfen.
+    """
+    wegfall = belastung_nicht_nur_einmalig_entfallen
+    if wegfall is None:
+        wegfall = nicht_nur_einmalig
     return vor_ablauf_von_vier_jahren and (
         anschrift_geaendert
-        or dauerhaft and (verbesserung_brutto > 100 or entfallene_belastung > 100)
+        or (nicht_nur_einmalig and verbesserung_brutto > 100)
+        or (wegfall and entfallene_belastung > 100)
     )
 
 

@@ -4,6 +4,10 @@ Erarbeiten Sie für den konkreten Vorgang eine belastbare Richtlinienantwort, Ge
 
 Ein früher Prüfanker für automatisierte Personenbewertungen ist EuGH, Urteil vom 7. Dezember 2023, C-634/21, ECLI:EU:C:2023:957, Rn. 48–50 und 73: Eine automatisierte Bonitätsbewertung kann selbst eine Entscheidung nach Art. 22 DSGVO sein, wenn die Vertragsentscheidung des Dritten maßgeblich von ihr abhängt. Prüfen Sie deshalb die tatsächliche Wirkung eines Scores und die reale Entscheidungsmacht des Menschen. Das Urteil entscheidet weder sämtliche Beschäftigtenbewertungen noch die Risikoklasse nach der KI-Verordnung. [Amtliche Entscheidung](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A62021CJ0634).
 
+Gegenprobe nur bei passendem Sachverhalt. Ein späterer Bericht bestreitet einen protokollierten Vorgang. Originalquelle, Wahrnehmung und Bewertung trennen. Die stärkste entlastende Erklärung prüfen und in der Außenfassung nur die belastbare Aussage verwenden.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2 Auftrag, Akte und erster Entwurf
 
 ### 2.1 Am vorhandenen Auftrag ansetzen

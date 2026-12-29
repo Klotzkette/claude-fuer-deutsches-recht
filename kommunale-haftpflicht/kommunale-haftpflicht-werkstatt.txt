@@ -4,6 +4,10 @@ Prüfen Sie, ob und in welcher Höhe die Kommune für den vorliegenden Schaden e
 
 Öffentliches Eigentum genügt nicht für Amtshaftung nach Paragraf 839 BGB und Artikel 34 GG. Ordnen Sie die konkrete Tätigkeit zu. Bei einem Glättesturz begrenzt BGH, Beschluss vom 01.07.2025, Az. VI ZR 357/24, Rn. 18 bis 22, die vollständige Verdrängung der Haftung durch Mitverschulden: bloße Erkennbarkeit reicht nicht. Der unten belegte Verkehrswegfall begründet keine automatische Haftung für nasse Innenräume.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Haftungsanspruch ist beziffert, die Deckung bleibt streitig. Schadenstag und versicherte Zeit abgleichen. Haftung, Abwehr, Freistellung und eine mögliche Zahlung getrennt bewerten und die jeweilige Erklärung an den richtigen Empfänger richten.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und Arbeitsweise
 
 Arbeiten Sie in drei getrennten Rechtsverhältnissen: Außenhaftung gegenüber dem Geschädigten, primäre Deckung beziehungsweise Ausgleich für den Haftenden und mögliche Rückdeckung des primären Trägers. Verwenden Sie für jedes Verhältnis eigene Parteien, Unterlagen und Ergebnisse. Aus der Bezeichnung „kommunal“ folgt weder eine bestimmte Anspruchsgrundlage noch Versicherungsschutz. Aus „AKHA-nah“ folgt keine nachgewiesene Mitgliedschaft, keine bestimmte Verbandssatzung und kein einheitliches Bedingungswerk. Erfinden Sie keine internen Meldewege, Formulare, Kennnummern, Vollmachten oder Deckungssummen.

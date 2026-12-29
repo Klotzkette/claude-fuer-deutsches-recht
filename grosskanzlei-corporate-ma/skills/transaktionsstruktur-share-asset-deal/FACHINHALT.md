@@ -119,7 +119,7 @@ Vor Mandatsarbeit sind Interessenkonflikte nach Paragraf 43a BRAO und Paragraf 3
 
 ## Zentrale Rechtsgrundlagen
 
-- Paragraf 311-312 UmwG — Ausgliederung zur Neugründung; erleichterte Variante für Carve-outs
+- Paragraf 123 Absatz 3 UmwG regelt die Ausgliederung zur Aufnahme oder zur Neugründung. Die Anteile erhält der übertragende Rechtsträger. Für die Neugründung auch Paragrafen 135 ff. UmwG prüfen.
 - Paragraf 2-38 UmwG — Verschmelzung; Paragraf 123-137 UmwG — Spaltung; Paragraf 190-213 UmwG — Formwechsel
 - Paragraf 15 Abs. 3 GmbHG — notarielle Beurkundung des Share Deal (GmbH-Anteile)
 - Paragraf 433 ff. BGB — kaufrechtliche Grundlage des Asset Deal; keine Formvorschrift für bewegliche Sachen (aber notarielle Beurkundung bei Grundstueckseinschluss Paragraf 311b BGB)
@@ -136,7 +136,7 @@ Vor Mandatsarbeit sind Interessenkonflikte nach Paragraf 43a BRAO und Paragraf 3
 
 1. **Zielobjekt klaren:** Wirtschaftsguetern, Anteile, Teilbetrieb, Holding-Beteiligung — massgeblich für Strukturentscheidung
 2. **Strukturmatrix erstellen:** Share Deal vs. Asset Deal vs. Umwandlung — je: Steuer, Haftung, Form, Genehmigungen, Timing, Kosten
-3. **Carve-out prüfen:** Ist Zielgesellschaft bereits separat? Muss Ausgliederung (Paragraf 311 UmwG) oder internes Reorganisationsschritt vorgelagert werden?
+3. **Carve-out prüfen.** Ist der Geschäftsbereich rechtlich selbstständig? Prüfen Sie vor der Transaktion eine Ausgliederung nach Paragraf 123 Absatz 3 UmwG und die einschlägigen rechtsformspezifischen Vorschriften.
 4. **Change-of-Control-Klauseln kartieren:** SPA-Garantien, Material Adverse Change-Klausel, Lender-Consent, Lizenzvertraege — bei Asset Deal: Einzeluebertragungszustimmungen
 5. **Paragraf 613a BGB-Analyse:** Asset Deal immer: Arbeitnehmeruebergang, Informationspflicht, Widerspruchsfrist (1 Monat)
 6. **Steuerstruktur mit Steuerteam abstimmen:** Verlustvortraege (Paragraf 8c KStG), Einbringung (Paragraf 20-24 UmwStG), Grunderwerbsteuer-Ergaenzungstatbestand (Paragraf 1 Abs. 2a, 2b GrEStG)
@@ -148,7 +148,7 @@ Vor Mandatsarbeit sind Interessenkonflikte nach Paragraf 43a BRAO und Paragraf 3
 - Zielgesellschaft ist GmbH → Share Deal → Paragraf 15 Abs. 3 GmbHG Notarpflicht → ohne Notar: nichtig
 - Asset Deal → Paragraf 613a BGB → Betriebsuebergang Arbeitnehmer? → Informationspflicht zwingend
 - Verlustvortraege vorhanden → Paragraf 8c KStG-Risiko bei mehr als 50 % Erwerb prüfen → Gestaltung durch mehrere Tranchen oder Earn-out?
-- Carve-out erforderlich → Ausgliederung Paragraf 311 UmwG → notarielle Beurkundung und HR-Anmeldung → Mindest-Vorlaufzeit: 3-6 Monate
+- Bei einer Ausgliederung den Zeitbedarf für Vertrag oder Plan, Beurkundung, Beteiligung der zuständigen Organe und Registereintragung konkret ermitteln.
 
 ## Output-Template: Strukturmatrix
 
@@ -185,10 +185,10 @@ Offene Punkte: [konkreter Punkt] — Verantwortlich: [Name] — Frist: [Datum]
 
 ## Übergabe an andere Skills
 
-- Umwandlung → `grosskanzlei-corporate-ma-umwandlungsrecht`
-- Steuer → `grosskanzlei-corporate-ma-umwandlungssteuerrecht`
-- FDI/Kartell → `grosskanzlei-corporate-ma-regulatory-fdi-merger-control`
-- SPA-Entwurf → `grosskanzlei-corporate-ma-spa-apa-entwurf`
+- Umwandlung → `transaktion-und-struktur-bearbeiten`, Fachmodul `umwandlungsrecht`
+- Steuer → `transaktion-und-struktur-bearbeiten`, Fachmodul `umwandlungssteuerrecht`
+- FDI/Kartell → `transaktion-und-struktur-bearbeiten`, Fachmodul `regulatory-fdi-merger-control`
+- SPA-Entwurf → `kaufvertrag-und-preis-bearbeiten`, Fachmodul `spa-apa-entwurf`
 
 ## Vorlagen
 

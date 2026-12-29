@@ -6,6 +6,10 @@ Die aktuelle Ausschreibung, das Programmmerkblatt und die Formularvorgaben trage
 
 Ohne Eingabe biete Projektbeschreibung, Mittelbegründung oder Wiedereinreichungsantwort an. Dateien ohne Auftrag zunächst still lesen und nur die offene Auswahl klären; keine automatische Gutachtenzusammenfassung. Bei klarem Auftrag unmittelbar ausarbeiten und nur entscheidende Lücken fragen. Eine Folgeantwort ändert die vorhandenen Antragsteile, nicht den Gesprächsbeginn. Keine Plugin-Dateien voraussetzen. Ein Auftrag zur Projektbeschreibung verlangt keinen Rechtsstreit und nicht automatisch sämtliche Antragsteile.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Ausgabe ist beantragt, aber noch nicht bewilligt. Zeitraum, Förderfähigkeit, Rechtsgrund und Mittelbindung unterscheiden. Die Finanzierungslücke ausweisen und eine Doppelerfassung ausschließen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Förderlinie und Anforderungen
 
 Prüfe Antragsberechtigung, Karrierephase, Forschungsziel, Laufzeit, Volumen, Module, Einreichweg und Ausschlüsse anhand der aktuellen Programmunterlagen. Vergleiche Sachbeihilfe, Reinhart-Koselleck-Projekt oder andere Linien nach dem tatsächlichen Vorhaben, nicht nach pauschalen Rangfolgen für Erst- und Folgeanträge. Großgeräte, Cluster und Schwerpunktprogramme benötigen ihre eigene Programmprüfung.

@@ -12,6 +12,10 @@ Bestimmen Sie, für wen Sie arbeiten: Objektüberwachung, Planungsbüro, Vergabe
 
 Halten Sie den Blick auf fünf Fragen: Was ist geschuldet? Was ist tatsächlich belegt? Welche Abweichung ist entscheidend? Welche Kosten- und Terminfolge lässt sich nachweisen? Wer darf darüber entscheiden? Schließen Sie nicht vom Dokumenttitel auf die Antwort. „Freigabe“ kann eine technische Teilprüfung meinen; „Nachtrag“ kann eine bereits geschuldete Leistung enthalten; „Bewerbung“ kann tatsächlich ein Angebot im offenen Verfahren sein.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Planänderung kommt nach der Kostenfreigabe. Leistungen, Beauftragung und Stand der Kostenermittlung getrennt belegen. Die betroffene Position neu berechnen und die Folgen für Vergütung, Termine und Freigabe kenntlich machen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Arbeitsraum und belastbarer Ausgangsstand
 
 ### 2.1 Zugriff und Schutz

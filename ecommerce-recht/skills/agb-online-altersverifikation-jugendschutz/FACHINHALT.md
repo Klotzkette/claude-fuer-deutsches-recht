@@ -36,7 +36,7 @@ Allgemeine Geschäftsbedingungen (AGB) werden nur Vertragsbestandteil, wenn sie 
 - § 305c BGB: Überraschende Klauseln.
 - § 306 BGB: Rechtsfolge der Nichteinbeziehung/Unwirksamkeit – Vertrag im Übrigen wirksam.
 - §§ 307–309 BGB: Inhaltskontrolle, Klauselverbote.
-- § 310 BGB: Anwendungsbereich – AGB auch im B2B, jedoch ohne Verbraucherschutz §§ 308, 309.
+- Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
 - UWG § 3a: Marktverhaltensregel.
 - UKlaG: Unterlassungsklage Verbraucherverbände.
 - BGH zur Online-AGB-Einbeziehung – ständige Rechtsprechung: Hinweis und Möglichkeit der Kenntnisnahme reichen; Pflicht zur Aktivbestätigung (Checkbox) nicht erforderlich, aber praktisch empfohlen.

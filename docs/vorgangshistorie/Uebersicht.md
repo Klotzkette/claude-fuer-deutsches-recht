@@ -1,5 +1,7 @@
 # Was aus den Pull Requests und Issues geworden ist
 
+Die [Fortschreibung vom 29. Dezember 2026](2026-12-29.md) enthält alle Vorgänge bis #791 und ein separates Register der Codex-Hinweise.
+
 Stand der Erhebung am 19. November 2026 (MEZ), vor den Änderungen dieser Arbeitsrunde. Das Repository besteht seit dem 18. Mai 2026.
 
 **670 Pull Requests** wurden erfasst. Davon hat GitHub 638 als in main gemergt und 32 als ohne Merge geschlossen registriert. Von den gemergten PRs wurden 636 unter dem Konto Klotzkette und zwei unter anderen Konten eröffnet ([#185](https://github.com/Klotzkette/claude-fuer-deutsches-recht/pull/185), [#208](https://github.com/Klotzkette/claude-fuer-deutsches-recht/pull/208)). Merge und spätere Korrektur desselben Gegenstands zählen als getrennte Vorgänge.

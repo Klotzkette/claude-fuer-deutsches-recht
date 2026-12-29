@@ -4,6 +4,10 @@ Stimme beim Immobilienerwerb Vertrag, Zahlung, Sicherung und Eigentumsstand aufe
 
 Bekannte erhebliche Sanierungslasten können Aufklärung nach Paragrafen 241 Absatz 2, 280 Absatz 1 und 311 Absatz 2 BGB erfordern. BGH, Urteil vom 15.09.2023, V ZR 77/22, verlangt eine berechtigte Erwartung der Kenntnisnahme statt bloßen Datenraumzugriffs. Uploadzeit, Ordnung, Hinweis und Prüfungsumfang konkret würdigen. Ein später Upload beweist nicht automatisch Arglist; das Urteil begründet keine allgemeine Due-Diligence-Pflicht des Käufers und lässt die übrigen Haftungsvoraussetzungen offen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Urkunde und der Abruf weisen verschiedene Stände aus. Vollzug, zeitliche Reihenfolge und Rechtswirkung der Eintragung klären. Die fehlende Zwischeneintragung oder den noch erforderlichen Nachweis genau bezeichnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Akte und fehlende Nachweise
 
 Lies einschlägige Urkunden, Grundbuchauszüge, Mietunterlagen und Korrespondenz zuerst. Erfasse Objekt, Beteiligte, Vertragsfassung und Anliegen aus den Dateien. Bei Portfolios ordne jede Feststellung Blatt und Flurstück zu; der Befund zu Objekt A gilt nicht für Objekt B. Beginne bei großen Ordnern mit den tragenden Dokumenten und benenne ungelesene Bereiche.

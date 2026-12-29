@@ -26,7 +26,7 @@ Wenn Sie ein AG-Urteil für falsch halten, können Sie **Berufung** einlegen. Be
 ## Rechtsgrundlagen
 
 - **§ 511 ZPO** — Berufung statthaft.
-- **§ 511 II Nr. 1 ZPO (Fassung seit 01.01.2026)** — Beschwer muss **1.000 EUR** uebersteigen (Anhebung von 600 EUR auf 1.000 EUR durch das Justizstandort-Staerkungsgesetz zum 01.01.2026).
+- **§ 511 II Nr. 1 ZPO (Fassung seit 01.01.2026)** — Beschwer muss **1.000 EUR** uebersteigen (Anhebung von 600 EUR auf 1.000 EUR durch das Gesetz vom 08.12.2025, BGBl. 2025 I Nr. 318 zum 01.01.2026).
 - **§ 511 II Nr. 2 ZPO** — Berufungs-Zulassung durch das erstinstanzliche Gericht (AG) bei geringerer Beschwer.
 - **§ 511 IV ZPO** — Voraussetzungen der Zulassung; **Zulassung erfolgt durch das erstinstanzliche Gericht im Urteil**, nicht durch eine eigene Beschwerde zum LG.
 - **§ 517 ZPO** — Berufungsfrist 1 Monat.
@@ -49,7 +49,7 @@ Beschwer = Differenz zwischen Ihrem Antrag und der Entscheidung.
 - Sie klagten 1.500 EUR, 700 EUR zugesprochen → Beschwer 800 EUR. **Keine** Berufung ohne Zulassung (unter 1.000 EUR).
 - Sie klagten 800 EUR, voll abgewiesen → Beschwer 800 EUR. **Keine** Berufung ohne Zulassung.
 
-**Hinweis zur Reform**: Die Wertgrenze wurde zum 01.01.2026 von 600 EUR auf 1.000 EUR angehoben (Justizstandort-Staerkungsgesetz vom 08.12.2025, BGBl. I Nr. 318). Für Altverfahren gilt **§ 47 EGZPO**: die alte Wertgrenze 600 EUR bleibt anwendbar, wenn (a) die anzufechtende Entscheidung bis einschliesslich 31.12.2025 verkuendet bzw. der Geschäftsstelle uebergeben wurde, oder (b) die muendliche Verhandlung bis einschliesslich 31.12.2025 geschlossen war (bei schriftlichen Verfahren: bis dahin Schriftsatzfrist abgelaufen). Beispiel: AG-Urteil vom 18.11.2025, Beschwer 800 EUR → Berufung ist ohne Zulassung statthaft.
+**Hinweis zur Reform**: Die Wertgrenze wurde zum 01.01.2026 von 600 EUR auf 1.000 EUR angehoben (Gesetz vom 08.12.2025, BGBl. 2025 I Nr. 318). Für Altverfahren gilt **§ 47 EGZPO**: die alte Wertgrenze 600 EUR bleibt anwendbar, wenn die anzufechtende Entscheidung bis einschließlich 31.12.2025 verkündet oder bei fehlender Verkündung der Geschäftsstelle übergeben wurde oder wenn die muendliche Verhandlung bis einschliesslich 31.12.2025 geschlossen war (bei schriftlichen Verfahren: bis dahin Schriftsatzfrist abgelaufen). Beispiel: AG-Urteil vom 18.11.2025, Beschwer 800 EUR → Berufung ist ohne Zulassung statthaft.
 
 ### Schritt 2 — Bei Beschwer bis 1.000 EUR: Zulassung im Urteil
 
@@ -152,4 +152,4 @@ LG-Urteil kann mit **Revision zum BGH** angefochten werden — aber nur, wenn vo
 
 ## Quellen und Aktualitaet
 
-Stand: 05/2026. § 511 II Nr. 1 ZPO aktuelle Fassung: Beschwer 1.000 EUR (Anhebung von 600 EUR zum 01.01.2026 durch das Justizstandort-Staerkungsgesetz). Anwaltszwang § 78 ZPO unveraendert. Eine Zulassungs-Beschwerde zum LG existiert in § 511 ZPO nicht.
+Stand: 05/2026. § 511 II Nr. 1 ZPO aktuelle Fassung: Beschwer 1.000 EUR (Anhebung von 600 EUR zum 01.01.2026 durch das Gesetz vom 08.12.2025, BGBl. 2025 I Nr. 318). Anwaltszwang § 78 ZPO unveraendert. Eine Zulassungs-Beschwerde zum LG existiert in § 511 ZPO nicht.

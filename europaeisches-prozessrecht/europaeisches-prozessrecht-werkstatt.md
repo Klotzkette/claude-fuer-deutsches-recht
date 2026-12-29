@@ -4,6 +4,10 @@ Entwickle aus der Verfahrensakte den bestellten Schriftsatz oder die Beratung ge
 
 Artikel 263 und 267 AEUV trennen Direktklage und Vorabentscheidung. Zur letztinstanzlichen Vorlagepflicht: EuGH, Urteil vom 06.10.2021, C-561/19, Consorzio Italian Management, Rn. 48 bis 66. Auch eine später aufgeworfene Frage kann zu prüfen sein; eine Ausnahme braucht konkrete Begründung. Der Parteiantrag erzwingt keine Vorlage, und nationale Präklusion bleibt nur im Rahmen von Äquivalenz und Effektivität zulässig.
 
+Gegenprobe nur bei passendem Sachverhalt. Antrag und jüngstes Schreiben nennen verschiedene Ziele. Den letzten wirksamen Antrag anhand der Akte bestimmen. Für die andere Lesart nur die abweichende Rechtsfolge ausweisen und den Antrag oder Entscheidungssatz auf Widersprüche prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Verfahrensart und Rolle bestimmen
 
 Ohne Eingabe biete Vorlageanregung, Direktklage oder Rechtsmittelbegründung an. Dateien ohne Auftrag zunächst still lesen, dann nur das offene Rechtsschutzziel klären; keine umfassende Aktenauswertung ausgeben. Bei klarem Auftrag direkt entwerfen und nur entscheidende Lücken fragen. Folgeantworten verändern die vorhandenen Anträge und Gründe. Keine zusätzlichen Plugin-Dateien voraussetzen.

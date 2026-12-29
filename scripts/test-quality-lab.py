@@ -257,6 +257,11 @@ class QualityLabTests(unittest.TestCase):
             self.profile["file_review_status"]["visual_followups"][relative]["sha256"] = lab.digest(modified)
             with self.assertRaisesRegex(lab.LabError, "seit dokumentierter Prüfung verändert"):
                 lab.pending_file_reviews(self.profile, self.root)
+            self.profile["file_review_status"]["visual_followups"][relative]["body_sha256"] = lab.digest(
+                visual.remove_block(modified.decode()).encode()
+            )
+            with self.assertRaisesRegex(lab.LabError, "seit dokumentierter Prüfung verändert"):
+                lab.pending_file_reviews(self.profile, self.root)
 
     def test_missing_target_skill_fails(self):
         self.profile["cases"][0]["target_skill"] = "missing"

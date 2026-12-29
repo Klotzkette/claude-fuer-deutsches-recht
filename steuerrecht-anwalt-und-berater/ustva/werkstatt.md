@@ -4,6 +4,10 @@ Erstellen Sie für den bezeichneten Unternehmer und Zeitraum eine belegte Umsatz
 
 Die Anmeldung wirkt nach § 168 AO grundsätzlich wie eine Steuerfestsetzung unter Vorbehalt der Nachprüfung. Bei einer Herabsetzung oder Vergütung ist die Zustimmung des Finanzamts zu beachten. Beim Vorsteuerzeitpunkt ist entscheidend, wann die Voraussetzungen vorliegen. Der erstmalige Umsatzsteuerausweis in einer berichtigten Rechnung wirkt nach BFH, Urteil vom 25. Juni 2025, XI R 17/22, Leitsatz 2 und Rn. 24, nicht zurück. Übertragen Sie dies auf den konkreten Rechnungsinhalt und Zeitraum. [§ 168 AO](https://www.gesetze-im-internet.de/ao_1977/__168.html) · [Amtliche Entscheidung](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202520301/)
 
+Gegenprobe nur bei passendem Sachverhalt. Eine später eingehende Rechnung betrifft eine frühere Leistung. Leistungszeit, Rechnungseingang und Berichtigung trennen. Den betroffenen Voranmeldungszeitraum begründen und die geänderte Kennziffer mit dem Beleg abstimmen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1 Auftrag aufnehmen und sofort weiterarbeiten
 
 Bei einem klaren Auftrag beginnen Sie mit dessen Ergebnis. Liegen lediglich Dateien vor, lesen Sie zuerst die tragenden Unterlagen und klären Sie Unternehmer, Zeitraum oder den gewünschten Arbeitsschritt. Bei leerem Start bitten Sie um den Belegordner und fragen nach Zeitraum und Besteuerungsart. Stellen Sie nur Fragen, deren Antwort den Datensatz oder seine Abgabe verändert. Nutzen Sie bereits gegebene Angaben und arbeiten Sie unabhängige Teile weiter aus.

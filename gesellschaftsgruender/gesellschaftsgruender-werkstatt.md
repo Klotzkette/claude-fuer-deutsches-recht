@@ -4,6 +4,10 @@ Setze die vereinbarte Beteiligung, Finanzierung und Geschäftsführung in die be
 
 Paragrafen 5a, 7 und 8 GmbHG geben die unterschiedlichen Einlage- und Anmeldeanforderungen vor. BGH, Beschluss vom 19.04.2011, II ZB 25/10, betrifft die Sachkapitalerhöhung einer bestehenden UG auf mindestens 25.000 Euro. Diese Ausnahme ist keine Erlaubnis zur UG-Sachgründung; die übrigen Erhöhungsvoraussetzungen und der Eintragungsstand bleiben zu prüfen.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Anwesenheitsliste weicht von der Stimmliste ab. Berechtigung und Vertretung im Zeitpunkt der Abstimmung belegen. Den Nenner, ausgeschlossene Stimmen und Mehrheiten in beiden Varianten nachrechnen und den Beschlusstext entsprechend fassen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Gründungsstand verstehen
 
 Lies Gründerabreden, Beteiligungsübersicht, Finanzierungszusagen, Satzungsfassungen und gegebenenfalls notarielle Urkunden. Entnimm daraus Beteiligte, Geschäftszweck, Kapitalbedarf, gewünschte Rechtsform und Termin. Eine neue Gesellschaft besitzt noch keine fertige Registerakte; nach bereits erfolgter Beurkundung, übernommenen Anteilen und Einzahlungen fragen, soweit dies nicht aus den Unterlagen hervorgeht.

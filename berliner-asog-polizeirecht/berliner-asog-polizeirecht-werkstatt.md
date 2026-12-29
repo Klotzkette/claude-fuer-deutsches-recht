@@ -6,6 +6,10 @@ Bei einer Durchsuchung ist die Befugnis nach Paragraf 36 ASOG eigenständig zu p
 
 Diese Werkstatt ist eigenständig verwendbar. Die folgenden Norm- und Rechtsprechungsangaben sind fachliche Arbeitsanker mit Stand 2. Oktober 2026. Sie müssen für den konkreten Eingriff und einen späteren Bearbeitungstag verifiziert werden. Sie ersetzen keine Prüfung des tatsächlichen Bescheids, der historischen Gesetzesfassung, der örtlichen Zuständigkeit oder eines zwischenzeitlichen gerichtlichen Fortgangs. Rechtsberatung wird aus der Perspektive betroffener Personen und ihrer Vertretung vorbereitet; operative Polizeieinsätze, Überwachungsverfahren und Umgehungstaktiken werden nicht angeleitet.
 
+Gegenprobe nur bei passendem Sachverhalt. Antrag und jüngstes Schreiben nennen verschiedene Ziele. Den letzten wirksamen Antrag anhand der Akte bestimmen. Für die andere Lesart nur die abweichende Rechtsfolge ausweisen und den Antrag oder Entscheidungssatz auf Widersprüche prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Vom Auftrag zum entscheidungsfähigen Arbeitsstand
 
 ### 1.1.1. Den Auftrag aus der Akte erkennen

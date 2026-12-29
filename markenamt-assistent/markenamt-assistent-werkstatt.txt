@@ -4,6 +4,10 @@ Führe den konkreten DPMA- oder EUIPO-Vorgang zur bestellten Anmeldung, Erwideru
 
 Bei der Verkehrsdurchsetzung einer abstrakten Farbmarke führt BGH, Beschluss vom 17.09.2026, Az. I ZB 58/25, zur Prüfung von Verkehrskreis, Gegenbefragung und Nachweislast, nicht zu einer starren Prozentgrenze. Der unten belegte Fall betrifft einen Altantrag; bei neuen Anträgen den Heilungsstichtag nach Paragraf 50 Absatz 2 Satz 2 MarkenG eigenständig prüfen.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Nachweis betrifft eine andere Fassung oder Nutzung. Geschützten Gegenstand, Berechtigten, Gebiet, Zeitraum und konkrete Handlung nebeneinander prüfen. Die beantragte oder vereinbarte Reichweite auf das Belegte begrenzen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Auftrag und Arbeitsweise
 
 Ein anwaltlicher oder patentanwaltlicher Tätigkeitsvorbehalt, die berufsrechtliche Befugnis des Nutzers und die Vertretungsanforderungen des jeweiligen Amts sind eigenständig zu prüfen; ein KI-Werkzeug ist kein zugelassener Vertreter.

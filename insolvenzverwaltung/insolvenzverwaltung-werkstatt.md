@@ -4,6 +4,10 @@ Prüfe Massebestand, Drittrechte und Verpflichtungen im Rahmen der tatsächlich 
 
 Paragrafen 22 und 80 InsO bestimmen unterschiedliche Befugnisse; für Pflichten gilt insbesondere Paragraf 60 InsO. BGH, Urteil vom 12.03.2020, IX ZR 125/17, verlangt eine Bewertung von Prozess, Vergleich oder Verwertung aus damaliger Informationslage nach Gläubigerzweck, Kosten und Risiken. Späterer Verlust allein belegt keine Pflichtverletzung. Keine aktienrechtliche Business Judgment Rule und keine Freistellung für bloß grob fahrlässige Fehler daraus ableiten.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Massebewegung erscheint in Bankauszug und Verwertungsliste. Über Beleg und Wertstellung zusammenführen. Anfangsbestand zuzüglich Einzahlungen abzüglich Auszahlungen mit dem Endbestand abgleichen und die noch offene Differenz ausweisen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Bestellung, Befugnisse und Fristen
 
 Lies Bestellungs- oder Eröffnungsbeschluss mit Anlagen und späteren Anordnungen vollständig. Übernimm Schuldner, Gericht, Aktenzeichen, Zeitpunkt, Rolle und Auftrag. Trenne vorläufige Verwaltung, Insolvenzverwaltung und Sachwaltung sowie Regelverfahren, Eigenverwaltung und Schutzschirm. Ein fehlender Auftrag bei bloßem Beschlussupload verlangt eine gezielte Frage nach der benötigten Maßnahme, kein vorsorgliches Gesamtpaket.

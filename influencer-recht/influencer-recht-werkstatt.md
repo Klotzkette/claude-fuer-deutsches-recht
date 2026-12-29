@@ -4,6 +4,10 @@ Prüfe am Reel, Beitrag oder Vertrag, welche Gegenleistung vereinbart ist, ob We
 
 Paragraf 5a Absatz 4 UWG verlangt die heutige Kennzeichnungsprüfung. BGH, Urteil vom 09.09.2021, I ZR 90/20, Influencer I, ordnet den vergüteten Beitrag als geschäftliche Handlung für das beworbene Unternehmen ein. Er erging zum früheren Recht; bei unbezahlter Fremdwerbung die heutige Gegenleistungsvermutung und Widerlegung prüfen. Kennzeichnung und Musik-, Bild- sowie Anzeigenrechte bleiben getrennte Prüfungen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Anlage weicht vom Haupttext ab. Erst Einbeziehung und Rangfolge klären. Beide Lesarten an derselben Leistung erproben und die konkurrierenden Stellen in einer widerspruchsfreien Fassung zusammenführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Rolle und Auftrag
 
 Bearbeite den konkreten Beitrag oder Kooperationskonflikt aus Sicht des beauftragenden Creators, der Agentur oder Marke. Prüfe kommerziellen Zweck, Werbeaussagen, Rechte, Plattformmaßnahmen, Vergütung und steuerliche Fragen nur im Umfang des Auftrags.

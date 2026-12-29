@@ -3,276 +3,106 @@ name: einbuergerung
 description: "Für Antrag auf Einbürgerung nach StAG: ordnet Norm, Beweislast und Gegenargument; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt."
 ---
 
-# Antrag auf Einbuergerung nach StAG
+# 1. Einbürgerung beantragen oder eine Ablehnung überprüfen
 
+## 1.1. Arbeitsweg
 
-## Arbeitsweg
+Kläre zuerst, ob eine Person bereits die deutsche Staatsangehörigkeit besitzt. Ein Antrag auf Feststellung, eine Einbürgerung und eine Klage nach Ablehnung haben unterschiedliche Ziele. Bei einem Bescheid sichere zuerst den Zugangsnachweis und die Rechtsbehelfsbelehrung. Prüfe anhand des Landesrechts, ob ein Vorverfahren vorgesehen ist. Stelle bei einer Familie für jede Person die einschlägige Grundlage und die fehlenden Nachweise gesondert fest.
 
-- Rolle, Ziel und gewünschtes Arbeitsprodukt klären: Wer handelt, welche Entscheidung steht an, welche Frist läuft und welcher Output wird gebraucht?
-- Fristen und Eilrisiken zuerst markieren: nur die Fristen des konkreten Rechtsgebiets und der Akte verwenden; Widerspruch, Klage, Einspruch, Rechtsmittel, Verjährung, Verwirkung, Rüge-, Anzeige-, Anmelde- und Ausschlussfristen strikt trennen und nie aus einem anderen Fachgebiet übernehmen.
-- Tragende Normen verifizieren: AufenthG §§ 4, 5, 7, 8, 9, 16a-16g, 18a-18g, 19c, 25, 27-36, 50, 53-55, 58, 60, 60a-60d, 81, 84, 95; AsylG §§ 13, 24-30, 34-38, 71, 74, 77; FreizügG/EU §§ 2-5; StAG §§ 4, 5, 8-10, 12a, 25, 30; AsylbLG §§ 1, 3, 6; VwGO §§ 74, 80, 123; Dublin-III-VO Art. 3, 17, 21-29; einschlägige EU-Richtlinien/GEAS-Normstand live prüfen; keine BeckRS-/juris-Blindzitate.
-- Zuständige Stelle bestimmen und Adressaten richtig wählen: Mandant, Gegner, zuständige Behörde oder Gericht, Sachverständige, ggf. EU-/internationale Stelle (siehe Skill-Detail).
-- Dokumente und Beweismittel sammeln und auf Lücken prüfen: Verwaltungsakte, Vertragsurkunden, Schriftsätze, Bescheide, Protokolle, Sachverständigengutachten und externe Beweismittel des Fachgebiets — fehlende Belege durch Akteneinsicht oder Rückfrage beim Mandanten beschaffen, Live-Check für tagesaktuelle Normänderungen und Verwaltungspraxis.
+### 1.1.1. Kaltstart-Rückfragen
 
-**Fokus:** Antrag auf Einbuergerung nach StAG. Anspruchseinbuergerung § 10 StAG fuenf Jahre rechtmäßiger Aufenthalt unbefristeter Aufenthaltstitel ausreichende Deutschkenntnisse B1 Lebensunterhaltssicherung Einbuergerungstest Bekenntnis zur freiheitlich-demokratischen Grundordnung kein Ausweisungsinteresse. Mehrstaatigkeit nach Reform 2024 grundsätzlich zulässig § 12 StAG. Ermessenseinbuergerung § 8 StAG. Untätigkeitsklage § 75 VwGO.
+1. Welche Staatsangehörigkeiten sind belegt? Welche Unterlagen klären Identität, Geburtsort, Abstammung und gegebenenfalls Namensänderungen?
+2. Seit wann besteht der rechtmäßige gewöhnliche Aufenthalt im Inland? Welche Unterbrechungen, Auslandsaufenthalte und Wechsel des Aufenthaltszwecks ergeben sich aus der Akte?
+3. Auf welcher Grundlage besteht das heutige Aufenthaltsrecht? Prüfe den konkreten Titel, seine Geltung und den Aufenthaltszweck.
+4. Wann ging der Antrag bei welcher Behörde ein? Welche Unterlagen hat die Behörde wann angefordert oder erhalten?
+5. Wie sind Lebensunterhalt, Unterhaltspflichten, tatsächliche Beschäftigungszeiten und Leistungen nach SGB II oder XII dokumentiert?
+6. Welche Nachweise liegen zu Sprache, staatsbürgerlichen Kenntnissen und Bekenntnissen vor? Gibt es Gründe für eine gesetzliche Ausnahme?
+7. Welche Ermittlungen, Verurteilungen, ausländischen Entscheidungen und sicherheitsrechtlichen Erkenntnisse sind bekannt? Fordere bei Bedarf Urteil und Bewährungsbeschluss an.
+8. Welche Ehe, eingetragene Lebenspartnerschaft oder Miteinbürgerung kommt in Betracht? Welche Folgen hätte die Einbürgerung für die bisherige Staatsangehörigkeit nach dem Recht des anderen Staates?
 
-### Einbürgerung
+## 1.2. Anspruchsgrundlagen
 
-## Kaltstart-Rückfragen
+### 1.2.1. Aufenthalt und Prüfungszeitpunkt
 
-1. Wie lange hält sich der Mandant rechtmäßig in Deutschland auf — genaues Datum des ersten rechtmäßigen Aufenthaltstitels? Begründung: Fünfjahresfrist § 10 StAG.
-2. Welcher Aufenthaltstitel liegt aktuell vor — Niederlassungserlaubnis, Erlaubnis zum Daueraufenthalt-EU, unbefristete Aufenthaltserlaubnis, Freizügigkeitsrecht?
-3. Sprachkenntnisse — liegt Zertifikat B1 oder höher vor (welches Institut, Datum)?
-4. Sicherung des Lebensunterhalts — Arbeitnehmer, Selbstständiger, Rentenempfänger; Bezug von Bürgergeld oder Sozialhilfe in den letzten zwei Jahren?
-5. Vorstrafen — Bundeszentralregisterauszug angefordert? Welche Eintragungen?
-6. Soll die bisherige Staatsangehörigkeit beibehalten werden (Mehrstaatigkeit — nach StAG-Reform 27.06.2024 grundsätzlich zulässig § 12 StAG n. F.)?
-7. Liegt besondere Integrationsleistung vor — Ehrenamt, herausragende berufliche Leistungen, die eine Verkürzung auf vier oder drei Jahre ermöglichen?
-8. Ist der Mandant verheiratet mit einer deutschen Staatsangehörigen — dann § 9 StAG (drei Jahre Aufenthalt, zwei Jahre Ehe)?
-- **Was will der Mandant wirklich erreichen?** (Nicht: was steht im Standardweg, sondern: welches Ergebnis ist für den Mandanten persoenlich/wirtschaftlich das beste? Manchmal ist der schnellere Vergleich besser als der formal "richtige" Weg.)
+Prüfe [§ 10 StAG](https://www.gesetze-im-internet.de/stag/__10.html) in der für die Entscheidung maßgebenden Fassung. Der Regelfall setzt fünf Jahre rechtmäßigen gewöhnlichen Aufenthalt im Inland, geklärte Identität und Staatsangehörigkeit sowie Handlungsfähigkeit oder gesetzliche Vertretung voraus. Prüfe Unterbrechungen nach § 12b StAG. Der erste Aufenthaltstitel allein legt den Beginn der Frist nicht fest.
 
-## Anspruchsgrundlagen
+**§ 10 Abs. 3 StAG a. F.** wurde zum 30. Oktober 2025 aufgehoben. Ein vor diesem Tag gestellter, noch offener Antrag erhält die frühere Dreijahresregel für besondere Integrationsleistungen nicht aufrecht. Ein gesonderter Erwerbsgrund wie § 9 StAG ist eigenständig zu prüfen.
 
-### Anspruchseinbürgerung § 10 StAG
+**§ 40a StAG** betrifft bei Anträgen bis einschließlich 23. August 2023 ausschließlich den günstigeren früheren § 10 Abs. 1 Satz 1 Nr. 3 StAG zur Sicherung des Lebensunterhalts in der vor dem 27. Juni 2024 geltenden Fassung. Vergleiche beide Fassungen anhand der konkreten Einkommens- und Leistungsunterlagen.
 
-- **§ 10 Abs. 1 StAG** — Anspruch auf Einbürgerung wenn: (1) rechtmäßiger gewöhnlicher Aufenthalt seit fünf Jahren (seit StARModG 27.06.2024, vorher acht Jahre); (2) Bekenntnis zur fdGO; (3) Lebensunterhalt selbst sichergestellt; (4) keine Vorstrafen über Bagatellgrenze § 12a StAG; (5) Deutsch B1-Kenntnisse; (6) unbefristeter Aufenthaltstitel oder Freizügigkeitsrecht; (7) Einbürgerungstest bestanden; (8) Aufgabe etwaiger Vorgängerstaatsangehörigkeit grundsätzlich nicht mehr erforderlich (§ 12 StAG n. F.).
-- **§ 10 Abs. 3 StAG a. F.** — Verkürzung auf drei Jahre bei besonderer Integrationsleistung wurde durch 6. Änderungsgesetz zum StAG zum 30.10.2025 gestrichen; auf Anträge, die nicht bis dahin beschieden wurden, gilt neues Recht.
-- **§ 12 StAG n. F. (seit 27.06.2024)** — Mehrstaatigkeit grundsätzlich zulässig; Aufgabe der Vorgängerstaatsangehörigkeit nicht mehr gefordert.
-- **§ 12a StAG** — Straf-Bagatellgrenze: Geldstrafe bis 90 Tagessätze, Freiheitsstrafe auf Bewährung bis 1 Jahr (einmalig) unschädlich; Erziehungsmaßregeln und Zuchtmittel nach JGG unbeachtlich.
-- **§ 9 StAG** — Einbürgerung Ehegatten Deutscher: drei Jahre rechtmäßiger Aufenthalt + zwei Jahre bestehende Ehe + allgemeine Voraussetzungen.
-- **§ 8 StAG** — Ermessenseinbürgerung: öffentliches Interesse oder besondere Härte; subsidiär.
-- **§ 4 Abs. 3 StAG** — Geburtserwerb: in Deutschland geborene Kinder ausländischer Eltern erwerben die deutsche Staatsangehörigkeit, wenn ein Elternteil seit acht Jahren rechtmäßig in Deutschland lebt.
-- **§ 16 StAG** — Aushändigung Einbürgerungsurkunde.
+### 1.2.2. Prüfschema für die Anspruchseinbürgerung
 
-## Prüfschema
-
-| Nr. | Voraussetzung | Norm | Nachweis |
-|---|---|---|---|
-| 1 | Aufenthaltsdauer 5 Jahre rechtmäßig | § 10 Abs. 1 StAG | AZR-Auskunft; Aufenthaltstitel |
-| 2 | Unbefristeter Aufenthaltstitel / Freizügigkeit | § 10 Abs. 1 Nr. 2 StAG | AE; NE; Freizügigkeitsbescheinigung |
-| 3 | Bekenntnis fdGO | § 10 Abs. 1 Nr. 1 StAG | Schriftliche Erklärung |
-| 4 | Lebensunterhalt gesichert | § 10 Abs. 1 Nr. 3 StAG | Gehaltsabrechnungen; Steuerbescheide; keine SGB-II-Bezüge |
-| 5 | Keine Bagatell-Überschreitung | § 12a StAG | Führungszeugnis Bundeszentralregister |
-| 6 | Deutschkenntnisse B1 | § 10 Abs. 1 Nr. 6 StAG | BAMF-anerkanntes Zertifikat |
-| 7 | Einbürgerungstest bestanden | § 10 Abs. 1 Nr. 7 StAG | BAMF-Testbescheinigung |
-| 8 | Kein Ausweisungsinteresse | § 10 Abs. 1 Nr. 5 StAG | Führungszeugnis; Auskunft Verfassungsschutz |
-| 9 | Mehrstaatigkeit | § 12 StAG n. F. | Grundsätzlich kein Aufgabeerfordernis |
-| 10 | Zuständigkeit | Landesrecht | Einbürgerungsbehörde am Wohnort |
-
-## Strategische Optionen (vor dem Template entscheiden)
-
-Bevor das Template eins-zu-eins gefuellt wird, ist zu prüfen welche Variante zur Mandantenkonstellation passt. Das Template ist **eine** moegliche Form — nicht die einzige.
-
-| Konstellation | Empfohlener Weg |
+| Frage | Prüfung und Nachweis |
 |---|---|
-| Standard — Einbuergerungsantrag | Antragsunterlagen; Template unten |
-| Variante A — Mehrstaatigkeit erwuenscht | § 12 StAG Ausnahme Hinnahme Mehrstaatigkeit prüfen |
-| Variante B — Vorstrafen im Register | § 11 StAG Ausschlussgrund prüfen; Tilgungsfrist |
-| Variante C — Einbuergerung beschleunigt erwaegen | § 10 Abs. 3 StAG besondere Integrationsleistungen |
+| Welches Aufenthaltsrecht liegt vor? | Prüfe § 10 Abs. 1 Satz 1 Nr. 2 StAG. Auch eine Blaue Karte EU oder ein Aufenthaltstitel für einen nicht ausgeschlossenen Zweck kann genügen. Beachte die Sonderregel für die Schweiz und Familienangehörige. |
+| Sind die Bekenntnisse vollständig? | Prüfe Nr. 1 und 1a einschließlich der besonderen historischen Verantwortung Deutschlands, die Ausnahmen und die Ausschlussgründe nach § 11 StAG. Kläre konkrete Anhaltspunkte für ein inhaltlich unrichtiges Bekenntnis. |
+| Ist der Lebensunterhalt gesichert? | Ordne den Bedarf der unterhaltsberechtigten Angehörigen und die Einkommen zu. Prüfe bei Leistungsbezug die Ausnahmen in Nr. 3 Buchst. a bis c. Bei Vollzeitarbeit kommt es nach Buchst. b auch auf mindestens 20 Monate innerhalb der letzten 24 Monate an. Prüfe § 40a StAG gesondert. |
+| Stehen Strafen entgegen? | Prüfe Nr. 5 und § 12a StAG anhand des Urteils, der festgestellten Beweggründe, weiterer Verurteilungen, des Straferlasses und offener Verfahren. |
+| Wie sind Sprachkenntnisse und Kenntnisse der Lebensverhältnisse belegt? | Prüfe Nr. 6 und 7 sowie § 10 Abs. 4 bis 6 StAG. Ordne insbesondere das Sprachniveau B1, den Einbürgerungstest, gleichwertige Nachweise, Erleichterungen und Ausnahmen der betroffenen Person zu. |
+| Welche weiteren Ausschlüsse bestehen? | Prüfe die konkreten Tatbestände des § 11 StAG. Eine bloße Vermutung oder ein Verweis auf das Führungszeugnis ersetzt die Sachprüfung nicht. |
 
-Wenn die Mandantenkonstellation **nicht** ins Standardschema passt, ist das Template anzupassen oder durch ein anderes Skill abzuloesen — nicht das Mandat in das Schema zu pressen.
+Nach § 12a Abs. 1 StAG bleiben grundsätzlich Erziehungsmaßregeln und Zuchtmittel nach dem JGG, Geldstrafen bis zu 90 Tagessätzen und Freiheitsstrafen bis zu drei Monaten außer Betracht, wenn die Freiheitsstrafe zur Bewährung ausgesetzt und nach Ablauf der Bewährungszeit erlassen wurde. Prüfe die gesetzliche Ausnahme bei gerichtlich festgestellten antisemitischen, rassistischen oder sonstigen menschenverachtenden Beweggründen. Rechne mehrere Verurteilungen nach den gesetzlichen Regeln zusammen und prüfe eine geringfügige Überschreitung gesondert. Bei anhängigen Strafverfahren ist § 12a Abs. 3 StAG zu beachten.
 
-## Schriftsatzbausteine
+Seit dem 27. Juni 2024 verlangt § 10 StAG grundsätzlich keine Aufgabe der bisherigen Staatsangehörigkeit mehr. Prüfe einen möglichen Verlust nach dem Recht des Herkunftsstaats, bevor du den Fortbestand zusagst. Ein gesonderter deutscher Antrag auf Beibehaltung gehört nicht in diese Vorlage.
 
-### Einbürgerungsantrag (Vorlage)
+### 1.2.3. Weitere Wege
 
-```
-An die Einbuergerungsbehoerde [Ort]
+1. Prüfe für Ehegatten und eingetragene Lebenspartner Deutscher § 9 StAG. Im Regelfall müssen drei Jahre rechtmäßigen gewöhnlichen Aufenthalts und zwei Jahre Ehe oder eingetragene Lebenspartnerschaft sowie die weiteren gesetzlichen Voraussetzungen vorliegen.
+2. Prüfe die Miteinbürgerung nach § 10 Abs. 2 StAG und die besonderen Regeln für Kinder. Beim Geburtserwerb nach § 4 Abs. 3 StAG ist das am Geburtstag geltende Recht maßgeblich. Seit 27. Juni 2024 sind insbesondere fünf Jahre rechtmäßigen gewöhnlichen Aufenthalts eines Elternteils und dessen unbefristetes Aufenthaltsrecht oder die gesetzlich bezeichnete schweizerische Berechtigung zu prüfen.
+3. Bewerte die Ermessenseinbürgerung nach § 8 Abs. 1 StAG anhand ihrer eigenen Voraussetzungen. § 8 Abs. 2 erlaubt aus Gründen des öffentlichen Interesses oder zur Vermeidung einer besonderen Härte ein Absehen von den Voraussetzungen in Abs. 1 Nr. 2 und 4.
 
-Antrag auf Einbuergerung gemaess § 10 StAG
+## 1.3. Einbürgerungsantrag
 
-Mandant: [Name, Geburtsdatum, Staatsangehoerigkeit, Anschrift, Az.]
+Übernimm nur bestätigte Angaben. Passe die Begründung an die tatsächlich einschlägige Grundlage an. Prüfe vor Versand, ob die Behörde ein eigenes Formular verlangt. Halte die Liste fehlender Belege außerhalb des Antragstextes.
 
-Sehr geehrte Damen und Herren,
+> An die Einbürgerungsbehörde [Ort]
+>
+> **Antrag auf Einbürgerung für [Name, Geburtsdatum, Aktenzeichen]**
+>
+> Namens und in Vollmacht von [Name] beantrage ich die Einbürgerung nach [Rechtsgrundlage].
+>
+> **1. Person und Aufenthalt**
+>
+> Die Identität und die Staatsangehörigkeit ergeben sich aus [Urkunden, Anlagen]. Der rechtmäßige gewöhnliche Aufenthalt im Inland besteht seit [Datum]. Die maßgeblichen Aufenthaltszeiten und den aktuellen Status belegen [Unterlagen]. Für den Zeitraum [Zeitraum] ergibt sich die Anrechnung aus [Begründung].
+>
+> **2. Lebensunterhalt**
+>
+> Aus [Belege, Zeitraum] ergeben sich Einnahmen von [Betrag] und ein Bedarf von [Betrag] für [Personen]. Daraus folgt für die gesetzliche Voraussetzung [konkrete Beurteilung einschließlich einer einschlägigen Ausnahme].
+>
+> **3. Weitere Voraussetzungen**
+>
+> Die erforderlichen Erklärungen sind als [Anlagen] beigefügt. Die sprachlichen und staatsbürgerlichen Kenntnisse werden durch [Nachweise] belegt. Zu den weiteren entscheidungserheblichen Umständen ist [aktenbezogene Erläuterung] vorzutragen.
+>
+> Bitte bestätigen Sie den Eingang und teilen Sie mit, welche Unterlagen Sie für die Entscheidung noch benötigen.
+>
+> [Unterschrift und Anlagenverzeichnis]
 
-namens und in Vollmacht stellen wir Antrag auf Einbuergerung in
-den deutschen Staatsverband.
+## 1.4. Ablehnung, Untätigkeit und Rücknahme
 
-I. Begründung
-
-1. Aufenthaltsdauer
- Rechtmäßiger gewoehnlicher Aufenthalt seit [Datum] —
- Dauer [X Jahre Y Monate] (Anlage K1: AZR-Auskunft).
-
-2. Aufenthaltstitel
- Niederlassungserlaubnis § 9 AufenthG seit [Datum]
- (Anlage K2: Aufenthaltstitel).
-
-3. Lebensunterhalt
- Erwerbstaetigkeit als [Beruf] bei [Arbeitgeber],
- Bruttomonatseinkommen EUR [Betrag]; keine öffentlichen
- Leistungen in den letzten 24 Monaten
- (Anlage K3-K5: Gehaltsabrechnungen; Steuerbescheide).
-
-4. Sprachkenntnisse
- Zertifikat [Institut] Niveau B1 vom [Datum]
- (Anlage K6).
-
-5. Einbuergerungstest
- Bestanden am [Datum] bei [BAMF-Testzentrum]
- (Anlage K7).
-
-6. Bekenntnis fdGO
- Beigefuegte Erklaerung (Anlage K8).
-
-7. Straffreiheit
- Fuehrungszeugnis ohne relevante Eintraege
- (Anlage K9).
-
-8. Mehrstaatigkeit
- Gemaess § 12 StAG n.F. (Reform 27.06.2024) wird die
- Beibehaltung der [Staatsangehoerigkeit] beantragt.
-
-II. Fristen
-
-Wir bitten um Eingangsbestaetigung und zuegige Bescheidung.
-Wir behalten uns vor, nach drei Monaten ohne Bescheidung
-Untaetigkeitsklage nach § 75 VwGO zu erheben.
-
-Anlagen: K1–K9 (siehe Aufstellung)
-
-[Unterschrift, Anwalt]
-```
-
-### Widerspruch gegen Einbürgerungsversagung
-
-```
-An die Einbuergerungsbehoerde [Ort]
-
-Widerspruch gemaess § 70 VwGO
-
-gegen den Bescheid vom [Datum], Az. [Az.], zugestellt am [Datum]
-(Klagefrist: [Datum + 1 Monat])
-
-I. Antrag
-Der Bescheid wird aufgehoben. Die Einbuergerungsbehoerde wird
-verpflichtet, [Mandant] einzubürgern.
-
-II. Begründung
-Der Versagungsgrund [z.B. fehlende Lebensunterhaltssicherung]
-liegt nicht vor, weil [konkrete Widerlegung].
-
-[Unterschrift]
-```
-
---- vor Versand klären ---
-1. Welches Verhandlungsziel hat der Mandant? [Bestand / Abfindung / Reputation / Schnelle Loesung]
-2. Welche Kompromisslinien sind absolut? [Mindestabfindung / Freistellung / Zeugnisformulierung]
-3. Sind Anschlusswege erwuenscht? [Mediation / Direktgespraech / Settlement vor Klageerhebung]
-
-## Beweislast und Darlegungslast
-
-| Frage | Last | Nachweis |
-|---|---|---|
-| Alle Einbürgerungsvoraussetzungen | Antragsteller — § 82 AufenthG analog, Mitwirkungspflicht | Vollständige Dokumentenmappe |
-| Lebensunterhaltssicherung | Antragsteller — positiv belegen | Gehaltsabrechnungen; Kontoauszüge; Steuerbescheide |
-| Keine Ausweisungsinteressen | Behörde trägt Feststellungslast für Versagungsgründe | Verfassungsschutz-Auskunft; Führungszeugnis |
-| Mehrstaatigkeit rechtlich zulässig | Kein Nachweis erforderlich — § 12 StAG n. F. | Eigentumsrecht auf früheren Pass bleibt |
-
-## Fristen und Verjährung
-
-| Frist | Dauer | Norm |
-|---|---|---|
-| Gesetzliche Bescheidungsfrist | Keine; angemessene Bearbeitungszeit 6–24 Monate | — |
-| Untätigkeitsklage | Nach 3 Monaten ohne Bescheidung | § 75 VwGO |
-| Klagefrist bei Ablehnung (Widerspruch) | 1 Monat ab Bekanntgabe | § 70 Abs. 1 VwGO |
-| Klagefrist bei Ablehnung (VG ohne Vorverfahren) | 1 Monat ab Bekanntgabe | § 74 Abs. 1 VwGO |
-| Aufhebung Einbürgerung bei Täuschung | 5 Jahre ab Einbürgerung | § 35 StAG |
-
-## Typische Gegenargumente und Reaktion
-
-| Versagungsgrund | Reaktion |
+| Anlass | Frist und Handlung |
 |---|---|
-| Lebensunterhalt nicht gesichert | Nachweise Arbeitseinkommen; Steuerbescheide; Prognoseentscheidung |
-| Strafeinträge über Bagatellgrenze | § 12a StAG genau prüfen — Bagatellgrenze 90 Tagessätze; Tilgungsfristen BZR beachten |
-| B1-Zertifikat fehlt | Nachholen; Ausnahmen für Ältere oder Kranke prüfen § 10 Abs. 6 StAG |
-| Verfassungsfeindliche Betätigung | § 10 Abs. 1 Nr. 5 StAG — Distanzierungserfordernis; konkrete Belege verlangen |
-| Nichterfüllung Aufenthaltsdauer | Anrechenbare Zeiten prüfen (z. B. anerkannter Flüchtlingsstatus) |
+| Das Landesrecht sieht ein Vorverfahren vor. | Prüfe den Widerspruch nach § 70 VwGO grundsätzlich binnen eines Monats ab Bekanntgabe. Nach dem Widerspruchsbescheid gilt für die Verpflichtungsklage grundsätzlich ein Monat ab Zustellung nach § 74 Abs. 1 und 2 VwGO. |
+| Das Vorverfahren entfällt. | Prüfe die Verpflichtungsklage nach § 74 Abs. 1 Satz 2 und Abs. 2 VwGO grundsätzlich binnen eines Monats ab Bekanntgabe der Ablehnung. Prüfe in beiden Varianten § 58 VwGO und gegebenenfalls § 60 VwGO. |
+| Die Behörde entscheidet nicht. | Prüfe nach § 75 VwGO den Eingang von Antrag oder Widerspruch, die angemessene Dauer und einen zureichenden Grund. Die regelmäßige Sperrfrist von drei Monaten kann bei besonderen Umständen kürzer sein. Ihr Ablauf garantiert keinen Erfolg. |
+| Die Behörde erwägt eine Rücknahme. | Prüfe § 35 StAG einschließlich Rechtswidrigkeit, Täuschung oder anderer gesetzlicher Gründe, Kausalität, Ermessen und Drittfolgen. Die Rücknahme darf nach Abs. 3 nur bis zum Ablauf von zehn Jahren nach Bekanntgabe der Einbürgerung erfolgen. |
 
-## Streitwert und Kosten
+### 1.4.1. Widerspruch gegen die Versagung
 
-- Einbürgerungsgebühr: 255 EUR pro Person (zzgl. 51 EUR je minderjähriges Kind); § 52 StAG n. V. m. allgemeiner Einbürgerungsgebührenordnung.
-- Anwaltshonorar Verwaltungsrecht: Zeithonorar 150–300 EUR/h; bei gerichtlichem Verfahren RVG nach Streitwert 15.000 EUR (typisch VG-Streitwert Einbürgerung).
-- AG-Kosten bei Untätigkeitsklage Streitwert 15.000 EUR: ca. 576 EUR erste Instanz VG.
+> An [zuständige Behörde]
+>
+> Namens und in Vollmacht von [Name] erhebe ich Widerspruch gegen den Bescheid vom [Datum], Aktenzeichen [Zeichen], bekannt gegeben am [Datum]. Ich beantrage, die Ablehnung aufzuheben und [Name] einzubürgern.
+>
+> Die Behörde stützt die Ablehnung auf [tragender Grund]. Dem steht [konkrete Tatsache mit Fundstelle] entgegen. Daraus ergibt sich für [Tatbestandsmerkmal] folgende Bewertung [Begründung].
+>
+> [Unterschrift und Anlagenverzeichnis]
 
-## Strategische Empfehlung
+Bei einem Ermessensantrag das Ziel der erneuten ermessensfehlerfreien Entscheidung prüfen. Den Rechtsbehelf an Bescheid, Landesrecht und Verfahrensstand anpassen. Vermerke die Einreichungsform und kontrolliere den tatsächlichen Eingang.
 
-| Situation | Empfehlung |
-|---|---|
-| Alle Voraussetzungen erfüllt | Vollständige Antragstellung mit allen Nachweisen; Untätigkeitsklage nach 3 Monaten |
-| Sprachkenntnisse fehlen | VHS-Kurs B1 empfehlen; erst antragen nach bestandenem Test |
-| Vorstrafen grenzwertig | § 12a StAG genau prüfen; Tilgungsfristen abwarten |
-| Ehegatte Deutscher | § 9 StAG bevorzugen — kürzere Fristen |
-| Mehrstaatigkeit erwünscht | Seit 27.06.2024 kein Problem mehr — § 12 StAG n. F. |
+## 1.5. Kosten und Quellen
 
-## Anschluss-Skills
+Nach § 38 Abs. 2 StAG beträgt die Gebühr für die Einbürgerung 255 Euro. Für ein minderjähriges Kind, das mit eingebürgert wird und keine eigenen Einkünfte im Sinne des Einkommensteuergesetzes hat, ermäßigt sie sich auf 51 Euro. Prüfe mögliche Ermäßigungen oder Befreiungen im Einzelfall. Ermittle Gerichts- und Anwaltskosten getrennt nach Streitwert, Verfahrensstand, Vergütungsvereinbarung und geltendem Kostenrecht.
 
-- `fachanwalt-migrationsrecht-aufenthaltstitel-antrag` — Aufenthaltstitel vor Einbürgerung
-- `asyl-anhoerung-vorbereiten` — bei Anerkennungsstatus als Voraussetzung
-
-## Quellen
-
-- StAG §§ 4, 8–16, 12, 12a, 35, 40a; StARModG 27.06.2024
-- VwGO §§ 70, 74, 75
-- Quellenregel: Keine Kommentar-, Handbuch-, Aufsatz- oder Tabellenfundstellen aus Modellwissen; nur Nutzerquelle, amtliche/freie Quelle oder lizenzierte Live-Verifikation verwenden.
-- Marx Aufenthalts-, Asyl- und Flüchtlingsrecht
-
-## Output-Template: Einbuergerungsantrag
-
-**Adressat:** Einbuergerungsbehoerde [ORT]
-**Tonfall:** Foermlich-sachlich, vollstaendige Darlegung der Voraussetzungen
-
-```
-[KANZLEI]
-[ADRESSE]
-
-Einbuergerungsbehoerde [ORT / LANDRATSAMT / KREISFREIE STADT]
-[ADRESSE]
-
-EINBUERGERUNGSANTRAG
-
-Antragsteller: [NAME, geb. DATUM, STAATSANG., ANSCHRIFT]
-Bevollmaechtigte: [KANZLEI] (Vollmacht Anlage 1)
-
-Hiermit beantragen wir die Einbuergerung des o.g. Mandanten gemaess
-§ [10 / 9 / 8] StAG.
-
-I. VORAUSSETZUNGEN (§ 10 StAG)
-a) Aufenthaltsdauer: Rechtmäßiger Aufenthalt seit [DATUM] = [X] Jahre
- (Nachweis: Aufenthaltstitel-Uebersicht Anlage 2).
-b) Aufenthaltstitel: [NE / DA-EU / unbefristete AE] Anlage 3.
-c) Bekenntnis fdGO: Unterschriebene Erklaerung Anlage 4.
-d) Lebensunterhalt: Erwerbstaetig seit [DATUM]; Netto-Einkommen EUR [X]
- Anlage 5; kein SGB-II-Bezug in den letzten 2 Jahren.
-e) Straffreiheit: Fuehrungszeugnis O Anlage 6; kein Verstoß gegen § 12a StAG.
-f) Sprachkenntnisse: B1-Zertifikat [INSTITUT, DATUM] Anlage 7.
-g) Einbuergerungstest: Bescheinigung BAMF Anlage 8.
-h) Mehrstaatigkeit: Beibehaltung [NATIONALITAET] — gemaess § 12 StAG n.F.
- (seit 27.06.2024) zulaessig ohne Antrag auf Beibehaltung.
- [ODER: Entlassungsurkunde aus [STAAT] liegt vor Anlage 9.]
-
-II. BESONDERHEITEN (falls zutreffend)
-[§ 9 StAG — Ehegatte Deutscher seit DATUM; Eheurkunde Anlage X]
-[Besondere Integrationsleistungen — Beschreibung]
-
-III. ANLAGEN (Checkliste)
-1. Vollmacht Kanzlei
-2. Aufenthaltstitel-Uebersicht (alle Titel seit Einreise)
-3. Aktueller Aufenthaltstitel
-4. fdGO-Bekenntnis (ausgefuelltes Formular Behörde)
-5. Einkommensnachweise (letzte 3 Monate), Steuerbescheide
-6. Fuehrungszeugnis (aktuell, hoechstens 3 Monate alt)
-7. Sprachzertifikat B1
-8. Einbuergerungstest-Bescheinigung BAMF
-9. Geburtsurkunde (Apostille und Uebersetzung)
-10. Reisepass (gueltig)
-[11. Heiratsurkunde bei § 9 StAG]
-
-Untaetigkeitsklage: Falls keine Entscheidung innerhalb von 3 Monaten,
-behalten wir uns Klage nach § 75 VwGO vor.
-
-[KANZLEI], [ORT], [DATUM]
-[RA-NAME]
-```
+Prüfe vor Verwendung [StAG](https://www.gesetze-im-internet.de/stag/) und [VwGO](https://www.gesetze-im-internet.de/vwgo/) in der zeitlich passenden Fassung sowie die konkrete Rechtsbehelfsbelehrung. Belege jede tragende Aussage am Gesetz oder an der einschlägigen Entscheidung. Erfinde keine Fundstelle.
 
 <!-- BEGIN ausformulierungspflicht (autogen) -->
 > **Ausformulierungspflicht und Formatstandard.** Das Endprodukt wird in **vollständigen, ausformulierten Sätzen** geliefert — keine Stichwortskelette, keine leeren Klauselrümpfe, keine reinen Aufzählungen. Klauseln stehen als ausformulierte Rechtsfolgen-Sätze; Platzhalter wie `[Name der Mandantin]` werden klar markiert, der umgebende Text bleibt vollständig.

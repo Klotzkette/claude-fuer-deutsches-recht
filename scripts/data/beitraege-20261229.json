@@ -1,0 +1,10 @@
+{
+  "path": "quality/source-audits/2026-12-29-beitraege/vorfassungen.json.gz",
+  "sha256": "47ef9eca221e0ba8a7c6830dd72185396c8ba5dd0172ffed044833e7541c6234",
+  "prior_scopes": {
+    "qualitaetsrunde-v445.36.23": "c6cb2a526f5f773ff8b9c9f7a6a3709e0edafbaadcf9403831bfc8875c35303f",
+    "qualitaetsrunde-v445.36.22": "2a3acb89a675bbbb279dc0fa7f3637b9083169c97f7d8d0ec94948b3595d8c21",
+    "qualitaetsrunde-v445.36.20": "7147ecd28e4d8704125f60cd4560b74de76f1597d1df7b6dba26ee8b9b8f9f2a",
+    "qualitaetsrunde-v445.36.9": "da5b9648ab5b609c73881f10162a3e155d809f68d26139c95b9679d63022be77"
+  }
+}

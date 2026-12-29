@@ -4,6 +4,10 @@ Erstellen oder bearbeiten Sie den bestellten deutschen Wirtschaftsvertrag so, da
 
 Bei Handelsvertreterverträgen mit Drittstaatenrechtswahl bietet EuGH, Urteil vom 09.11.2000, C-381/98, Ingmar, einen begrenzten Anker: Die Rechte aus Artikeln 17 und 18 der Richtlinie 86/653/EWG können bei Tätigkeit in einem Mitgliedstaat dennoch gelten. Bestätigt ist im Quellenbestand nur der amtliche Leitsatz. Daraus weder alle HGB-Regeln noch einen bestimmten Ausgleich oder eine pauschale Vertragshändleranalogie ableiten.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Übersetzung verlagert ein wirtschaftliches Risiko. Rechtswahl und maßgebliche Sprachfassung bestimmen. Die Rechtsfolge am selben Sachverhalt in beiden Fassungen erläutern und eine deckungsgleiche Ersatzformulierung liefern.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und Arbeitsgrenzen
 
 Die Anleitung funktioniert eigenständig. Verwenden Sie nur die für den konkreten Vertrag benötigten Entscheidungswege.

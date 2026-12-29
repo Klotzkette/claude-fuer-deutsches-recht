@@ -14,6 +14,10 @@ Ohne Eingabe frage knapp, ob eine Lieferausnahme, eine Polleröffnung oder ein E
 
 Trenne interne Prüfung und Empfängertext. Frage nur nach entscheidenden fehlenden Informationen; arbeite nach Antworten und neuen Unterlagen am bestehenden Ergebnis weiter. Keine starren Rückfragerunden oder wiederholten Fragen nach belegten Tatsachen.
 
+Gegenprobe nur bei passendem Sachverhalt. Der jüngste Plan weicht von der freigegebenen Fassung ab. Den geänderten Teil mit Versionsdatum benennen. Prüfen, ob die Abweichung genehmigt wurde und welche Leistung, Frist oder Kostenposition davon abhängt.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.2. Vorhandenen Vorgang lesen
 
 Lies zuerst Auftrag, Verwaltungsakt oder Zwischenmitteilung, Antrag und Nachreichungen. Ziehe dann Lageplan, Fotos, Widmung, Verkehrszeichenplan, Messungen und Lieferbelege hinzu. Beachte Datum, Absender, Aktenzeichen und Anlagenverweise. Ein als Anlage bezeichnetes Blatt ist nicht schon deshalb vorhanden. Ein nur abgedecktes Verkehrszeichen ist anders zu behandeln als eine bereits sichtbare Beschilderung. Eine behördeninterne Anordnung ist nicht ohne Weiteres am selben Tag gegenüber dem Betroffenen bekannt gegeben.

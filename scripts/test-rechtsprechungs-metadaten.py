@@ -11,7 +11,7 @@ import tempfile
 import unittest
 
 from insolvenzpraxis_paket import PLUGIN, SCHEME_TAG
-from werkstatt_edition import ANKER_PIN, CASELAW_PIN, GVG_PIN, HAERTE_PIN, URTEILE_PIN, preserved_in_release, proof, restore_reviewed
+from werkstatt_edition import ANKER_PIN, CASELAW_PIN, GVG_PIN, HAERTE_PIN, URTEILE_PIN, preserved_in_release, proof, restore_reviewed, vor_beitraegen
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -93,7 +93,7 @@ class Fundstellen(unittest.TestCase):
         self.assertEqual(len(evidence['files']), 104)
         changed = set()
         for name, row in evidence['files'].items():
-            data = (ROOT / name).read_bytes()
+            data = vor_beitraegen(ROOT, name, (ROOT / name).read_bytes(), row['plugin'])
             # Die 316 Verwendungen vergleichen die beiden historischen Ausgaben.
             for stage in (hardship, jurisdiction, corrections['files']):
                 if name in stage:
@@ -153,7 +153,7 @@ class Fundstellen(unittest.TestCase):
                 path = Path(name)
                 plugin = (path.parts[1] if path.parts[0] == "gerichtsplugins" else
                           path.stem if path.parts[:2] == ("testakten", "megaprompts") else path.parts[0])
-                data = (ROOT / name).read_bytes()
+                data = vor_beitraegen(ROOT, name, (ROOT / name).read_bytes(), plugin)
                 before = restore_reviewed(name, data, row, plugin)
                 self.assertNotEqual(before, data)
                 with self.assertRaises(ValueError):

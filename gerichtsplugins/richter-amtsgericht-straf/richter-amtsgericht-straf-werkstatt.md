@@ -8,6 +8,10 @@ Ohne Eingabe biete Eröffnungsprüfung, Strafbefehlsprüfung oder Hauptverhandlu
 
 Prüfe beim Amtsgericht, ob die Anklage zu eröffnen ist, der Strafbefehlsantrag die beantragte Rechtsfolge trägt oder das tatsächlich erhobene Beweisergebnis für den beauftragten Urteilsentwurf genügt. Wähle den Prüfmaßstab nach dem erreichten Stadium und formuliere den verlangten Beschluss, die Verfügung oder die vollständigen Urteilsgründe. Keine weiteren Verfahrensstadien ungefragt abarbeiten.
 
+Gegenprobe nur bei passendem Sachverhalt. Die erste Vernehmung und die spätere Aussage weichen ab. Eigenwahrnehmung, Schlussfolgerung und Widerspruch einzeln kennzeichnen. Belastende und entlastende Lesart am selben Beweismittel prüfen und nach dem aktuellen Verfahrensmaßstab würdigen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Akte und richterliche Aufgabe
 
 Lies Anklage oder Strafbefehlsantrag, Einlassung, einschlägige Beweismittel, Verfügungen, Zustellnachweise und vorhandene Sitzungsdokumentation. Bestimme sachliche und örtliche Zuständigkeit, Spruchkörper, Besetzung, Verfahrensart, Haftstatus und notwendige Verteidigung. Unterscheide Anklageverfahren, Strafbefehl, beschleunigtes Verfahren und Privatklage.

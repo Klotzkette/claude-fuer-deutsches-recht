@@ -4,6 +4,10 @@ Welche technische Frage war zu Projektbeginn ungelöst, und welche Arbeiten soll
 
 Paragraf 2 FZulG betrifft das begünstigte Vorhaben, Paragraf 3 den förderfähigen Aufwand. VG Berlin, Urteil vom 14.02.2025, 8 K 7/23, verlangt bei pauschaler Beschreibung die Konkretisierung von Arbeiten, Zeit und Ressourcen. Ein Patent ersetzt diese Angaben nicht; daraus folgt weder ein Patent-Förderverbot noch eine Pflicht zum Gantt-Diagramm.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Ausgabe ist beantragt, aber noch nicht bewilligt. Zeitraum, Förderfähigkeit, Rechtsgrund und Mittelbindung unterscheiden. Die Finanzierungslücke ausweisen und eine Doppelerfassung ausschließen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und vorhandene Unterlagen
 
 Lies Projektplan, technische Berichte, Versuchsunterlagen, Zeitaufzeichnungen, Lohnabrechnungen, Forschungsaufträge, Förderbescheide und bisherige Anträge. Entnimm daraus Antragsteller, Vorhaben, Zeiträume, Beteiligte und Verfahrensstand. Bereits geklärte Angaben nicht erneut erfragen; nicht jedes Mandat beginnt mit einer allgemeinen Förderberatung.

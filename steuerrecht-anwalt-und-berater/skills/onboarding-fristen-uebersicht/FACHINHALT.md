@@ -25,7 +25,8 @@ description: "Für Steuerrechtliche Fristen — der Überblick: prüft Frist, Fo
 - **§ 108 AO** — Fristenberechnung; Verweis auf §§ 187 ff. BGB.
 - **§ 122 AO / § 122a AO** — Bekanntgabe und elektronische Bereitstellung.
 - **§ 355 AO** — Einspruchsfrist ein Monat.
-- **§ 47 FGO** — Klagefrist ein Monat ab Einspruchsentscheidung.
+- **§ 47 FGO** — Bei der Anfechtungsklage grundsätzlich ein Monat ab Bekanntgabe der Entscheidung über den außergerichtlichen Rechtsbehelf. Ausnahmen ohne Vorverfahren gesondert prüfen.
+- **§§ 116, 120 FGO** — Für den BFH Einlegung und Begründung getrennt notieren. Beide Fristen laufen im Regelfall ab Zustellung des vollständigen Urteils. Bei Zulassung auf Beschwerde wird das Verfahren als Revision fortgeführt. Dann gilt für die Begründung ein Monat ab Zustellung des Zulassungsbeschlusses. Bei der Begründungsfrist einen Verlängerungsantrag vor Ablauf stellen und die Frist erst nach Bewilligung umstellen. Für die Beschwerde kommt ein weiterer Monat in Betracht.
 - **§ 110 AO / § 56 FGO** — Wiedereinsetzung in den vorigen Stand.
 - **§§ 169 ff. AO** — Festsetzungsverjaehrung.
 - **§§ 228 ff. AO** — Zahlungsverjaehrung fuenf Jahre; Hemmung und Unterbrechung.
@@ -43,9 +44,11 @@ description: "Für Steuerrechtliche Fristen — der Überblick: prüft Frist, Fo
 | Verfahrensschritt | Frist | Rechtsgrundlage | Wiedereinsetzung |
 | --- | --- | --- | --- |
 | Einspruch gegen Steuerbescheid | 1 Monat ab Bekanntgabe | § 355 AO | § 110 AO |
-| Klage zum Finanzgericht | 1 Monat ab Einspruchsentscheidung | § 47 FGO | § 56 FGO |
-| Revision zum BFH | 1 Monat ab FG-Urteil | § 120 FGO | § 56 FGO |
-| Nichtzulassungsbeschwerde | 1 Monat ab FG-Urteil | § 116 FGO | § 56 FGO |
+| Anfechtungsklage zum Finanzgericht | Regelmäßig 1 Monat ab Bekanntgabe der Einspruchsentscheidung | § 47 Abs. 1 FGO | § 56 FGO |
+| Zugelassene Revision beim BFH einlegen | 1 Monat ab Zustellung des vollständigen Urteils | § 120 Abs. 1 FGO | § 56 FGO |
+| Revision beim BFH begründen | 2 Monate ab Zustellung des vollständigen Urteils, Sonderfall Zulassungsbeschluss wie oben | § 120 Abs. 2, § 116 Abs. 7 FGO | § 56 FGO |
+| Nichtzulassungsbeschwerde beim BFH einlegen | 1 Monat ab Zustellung des vollständigen Urteils | § 116 Abs. 2 FGO | § 56 FGO |
+| Nichtzulassungsbeschwerde beim BFH begründen | 2 Monate ab Zustellung des vollständigen Urteils | § 116 Abs. 3 FGO | § 56 FGO |
 | AdV-Antrag beim FA | jederzeit waehrend Einspruch | § 361 AO | nicht erforderlich |
 | AdV-Antrag beim FG | jederzeit waehrend Klage | § 69 FGO | nicht erforderlich |
 | Selbstanzeige (Sperrwirkung) | bis Bekanntgabe Prüfungsanordnung | § 371 Abs. 2 AO | nicht möglich |

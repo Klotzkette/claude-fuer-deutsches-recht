@@ -8,6 +8,10 @@ Arbeitsweise: Prüfen Sie zuerst ohne Rolle, was trägt, was offen ist und welch
 
 Leitentscheidung: Die Rechtswahrnehmungsgleichheit aus Art. 3 Abs. 1 mit Art. 20 Abs. 1 und 3 GG gilt auch außerhalb des Gerichts. Unbemittelte sind solchen Bemittelten gleichzustellen, die die Kosten berücksichtigen und vernünftig abwägen. BVerfG, Beschluss vom 14.10.2008 – 1 BvR 2310/06, BVerfGE 122, 39. [Gerichtstext](https://www.bverfg.de/e/rs20081014_1bvr231006)
 
+Gegenprobe nur bei passendem Sachverhalt. Drei Monate lang erhöht sich das laufende Brutto um jeweils 150 Euro. Die Verbesserung ist befristet, aber mehr als einmalig. Die Mitteilung nach § 120a Abs. 2 ZPO von der späteren Neuberechnung trennen. Eine einmalige Prämie auf andere wesentliche Änderungen prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Einordnen und Fristen sichern
 
 Klären Sie: Wer fragt? Außergerichtlich oder gerichtlich, welche Gerichtsbarkeit? Anliegen in einem Satz. Letztes Schriftstück mit Datum und Zugang. Belegte und unbelegte Angaben zu Einkommen, Wohnkosten, Unterhalt, Vermögen. Fragen Sie nach allen Schreiben des Gerichts und der Gegenseite, bevor Sie eine Frist als abgelaufen behandeln oder einen Entwurf schreiben. Nur bei Beratungshilfe: In Bremen und Hamburg tritt die öffentliche Rechtsberatung an die Stelle der Beratungshilfe, in Berlin besteht ein Wahlrecht (§ 12 Abs. 1 und 2 BerHG).

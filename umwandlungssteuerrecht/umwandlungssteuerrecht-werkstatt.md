@@ -4,6 +4,10 @@ Lesen Sie meinen Vertragsentwurf, die Beteiligungslisten und die Steuerbilanzen.
 
 Ein Beispiel für die Reichweite eines Wertansatzes gibt der BFH vom 23.04.2026 – X R 34/21. Bei Verschmelzung auf eine Körperschaft zu gemeinen Werten müssen auch bislang unbilanzierte Positionen geprüft werden. Ein selbst geschaffener Geschäftswert kann ins Gewicht fallen, ebenso bestimmte Verpflichtungen. Der Versuch, mithilfe eines negativen Geschäftswerts die Differenz zu einem niedrigen Gesamtwert zu schließen, genügt nicht. Prüfen Sie zuerst, ob mein Fall überhaupt die betreffende Art der Schlussbilanz erfordert. [BFH-Volltext](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202610179/)
 
+Gegenprobe nur bei passendem Sachverhalt. Bescheid, Erklärung und Buchung betreffen verschiedene Zeiträume. Veranlagungszeitraum, Rechtsstand und Bekanntgabe getrennt feststellen. Den abweichenden Steueransatz bis zur Einzelposition zurückrechnen und den Rechtsbehelf auf den richtigen Bescheid beziehen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Mit der offenen Entscheidung beginnen
 
 Nennen Sie die Entscheidung und das Datum, bis zu dem mein Team sie treffen muss. Bei einer Struktur vor dem Notartermin interessiert der noch veränderbare Vertragsinhalt. Nach Registereintragung kann es um Wertansatz und fristgerechte Übermittlung gehen. Nach einem Folgeverkauf ist ein anderer Steuerpflichtiger und unter Umständen ein früheres Jahr betroffen. Schreiben Sie das bestellte Arbeitsergebnis bereits so weit aus, wie die Unterlagen es tragen.

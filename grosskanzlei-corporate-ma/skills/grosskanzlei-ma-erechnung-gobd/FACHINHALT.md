@@ -55,7 +55,7 @@ Arbeite mit diesen Variablen: `deal_name`, `rolle`, `deal_phase`, `target`, `geg
 - BRAO Paragraf 43a, BORA Paragraf 3 und BRAO Paragraf 49b für Verschwiegenheit, Konflikt und Honorar.
 - GwG Paragraf 10 ff. für Mandatsannahme und wirtschaftlich Berechtigte.
 - DSGVO Art. 5, 6, 25 und 32 für Datenminimierung, Rollen und Sicherheit.
-- BGB Paragraf 611a, 675 und 280 für Dienstvertrags-/Haftungsrahmen.
+- Für laufende anwaltliche Beratung ist regelmäßig ein entgeltlicher Geschäftsbesorgungsvertrag mit dienstvertraglichem Inhalt nach Paragrafen 675 Absatz 1 und 611 BGB zu prüfen. Bei vereinbartem Einzelerfolg die Vertragsart gesondert bestimmen. Einen möglichen Schadensersatzanspruch nach Paragraf 280 BGB anhand der konkreten Pflichtverletzung prüfen.
 
 **3. Organ- und Zuständigkeitsprüfung.** Nur wenn der konkrete Arbeitsschritt eine Organentscheidung vorbereitet, Zuständigkeit, Zustimmungsvorbehalte, Interessenkonflikte, Informationsgrundlage und Dokumentation prüfen. Der fachlich passende Haftungs- oder Board-Paper-Skill liefert die dafür einschlägige Rechtsprechung; ARAG/Garmenbeck ist kein Universalanker.
 

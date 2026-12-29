@@ -62,6 +62,18 @@ class LaufTests(unittest.TestCase):
         code, _, err = run('product', '--akte', self.akte, '--id', 'klage', '--pfad', '01_Bearbeitung/Klage_v04.docx', '--skill', 's', '--zustand', 'freigegeben')
         self.assertEqual(code, 2); self.assertIn('geprüfte Fassung', err)
 
+    def test_erneutes_oeffnen_erhaelt_die_produktbindung(self):
+        self.assertEqual(run('product', '--akte', self.akte, '--id', 'klage', '--pfad',
+                             '01_Bearbeitung/Klage_v04.docx', '--skill', 'schriftsaetze-entwerfen')[0], 0)
+        args = ('gate', '--akte', self.akte, '--gate', 'G3', '--aktion', 'oeffnen')
+        self.assertEqual(run(*args, '--bezug', 'klage')[0], 0)
+        before = self.state()['gates']['G3']
+        self.assertEqual(run(*args)[0], 0)
+        self.assertEqual(run(*args, '--bezug', 'freier Text')[0], 2)
+        after = self.state()['gates']['G3']
+        for field in ('product_id', 'product_sha256', 'reference', 'skill'):
+            self.assertEqual(after[field], before[field])
+
     def test_gate_needs_named_person(self):
         run('gate', '--akte', self.akte, '--gate', 'G3', '--aktion', 'oeffnen', '--bezug', 'Klage_v04.docx')
         for who in ('KI', 'Agent Smith', 'System', 'automatisch', 'Claude'):

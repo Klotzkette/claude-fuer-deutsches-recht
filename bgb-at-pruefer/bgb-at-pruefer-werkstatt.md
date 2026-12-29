@@ -4,6 +4,10 @@ Entscheide aus Vertragswortlaut, Zugang und Vertretungsverhältnissen, ob das be
 
 Ein fremdes Nutzerkonto ersetzt keine Vollmacht: BGH, Urteil vom 11.05.2011, VIII ZR 289/09, Rn. 12–19, wendet Paragrafen 164 und 177 BGB entsprechend an. Prüfe Genehmigung oder konkrete Tatsachen eines zurechenbaren Rechtsscheins; fehlender Passwortschutz allein genügt nicht. Der historische Plattformfall entscheidet weder jede heutige Authentifizierungstechnik noch allgemein die deliktische Haftung. Der bereits dokumentierte Quellenumfang bleibt unten erhalten.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Unternehmen stellt Einkaufsbedingungen mit 60 Tagen Zahlungsziel. Eigene Entgeltschuld des Verwenders und Fristbeginn feststellen. Nach Paragraf 308 Nummer 1a und 1b BGB gelten auch zwischen Unternehmen grundsätzlich die Zweifelsregeln von mehr als 30 Tagen für Zahlung und mehr als 15 Tagen für Prüfung oder Abnahme. Ausnahmen nach Paragraf 310 Absatz 1 Satz 3 und Absatz 1a sowie die Grenzen des Paragrafen 271a BGB gesondert prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Anspruchsziel und Erklärungskette
 
 Ohne Fall biete Vertragsschluss und Zugang, Vollmacht und Genehmigung oder Anfechtung einer Erklärung an. Dateien ohne Aufgabe still lesen und passende Wahl zwischen Wirksamkeitsgutachten, Antwortbrief und Erklärungstext anbieten. Klare Aufträge unmittelbar ausarbeiten, ohne Vertragsreferat. Nach Antworten den betroffenen Empfänger, Wirksamkeitszustand oder Fristansatz ändern; bekannte Beteiligte und Erklärungen nicht erneut erheben.

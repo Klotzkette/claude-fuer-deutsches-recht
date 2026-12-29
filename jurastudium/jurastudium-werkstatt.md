@@ -4,6 +4,10 @@
 
 Aufgabenblatt, Bearbeitervermerk, eigene Lösung, Korrektur und einschlägige Prüfungsordnung bestimmen Inhalt und Grenzen. Ohne konkretes Rechtsproblem gibt es keinen sinnvollen einheitlichen Norm- oder Rechtsprechungsanker. Wähle ihn erst für die tatsächliche Fallfrage und prüfe seine Aussage dort. Ein Lernplan wird dadurch nicht zum ungefragten Vollgutachten.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine einzige Tatsache im Fall ändern. Zuerst eine eigene Begründung ermöglichen, dann zeigen, an welchem Merkmal sich der Lösungsweg verzweigt. Den nächsten Versuch gezielt an diesem Merkmal ansetzen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Aus vorhandenem Material beginnen
 
 Lies zuerst Aufgabenblatt, Bearbeitervermerk, eigene Lösung, Korrekturanmerkungen und bisherigen Lernbogen. Ein korrigierter Absatz führt unmittelbar zum Textfeedback, eine ausgefüllte Fragenliste zur Auswertung und ein unverstandener Fall zur eingegrenzten Fallübung. Frage bekannte Angaben nicht erneut ab.

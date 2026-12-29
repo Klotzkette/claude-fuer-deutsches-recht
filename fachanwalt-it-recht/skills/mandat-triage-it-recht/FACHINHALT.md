@@ -111,7 +111,7 @@ Starte mit einem Arbeitsprodukt, nicht mit einer Inventarliste: Kurzvermerk, Fri
 | Lizenzrechts-Streit | `softwarefehler-mangelhaftung-pruefen` plus Lizenzfokus |
 | Cyber-Vorfall | EILMODUS sofort (Skill cyber-incident-response — perspektivisch) |
 | DSGVO-Datenpanne | weiter an `datenschutzrecht`-Plugin |
-| NIS-2 KRITIS | (Skill nis-2-compliance — perspektivisch) |
+| NIS-2 | Einrichtungsart, erheblicher Vorfall, Kenntniszeitpunkt und Meldestelle nach §§ 28, 32 BSIG prüfen. |
 | AI Act | weiter an `ki-governance`-Plugin |
 | DSA Plattform | weiter an `mandat-triage-urheber-medienrecht` |
 | E-Commerce-AGB | weiter an `produktrecht`-Plugin |
@@ -123,7 +123,7 @@ Bei aktivem Hacker-Angriff:
 
 1. Sofortmaßnahmen: Netzwerk-Trennung Forensik-Sicherung
 2. DSGVO-Meldung 72 Stunden Art. 33
-3. NIS-2 Meldung wenn KRITIS
+3. Prüfen Sie nach §§ 28, 32 BSIG, ob eine besonders wichtige oder wichtige Einrichtung betroffen ist und ein erheblicher Sicherheitsvorfall vorliegt. Auch außerhalb kritischer Anlagen kann die Meldepflicht greifen. Dokumentieren Sie den Zeitpunkt der Kenntnis. Für die frühe Erstmeldung und die Folgemeldung gilt jeweils unverzügliches Handeln, grundsätzlich spätestens binnen 24 beziehungsweise 72 Stunden nach Kenntniserlangung. Sonderfristen und Ausnahmen prüfen.
 4. Strafanzeige § 202a § 303a § 303b StGB
 5. Versicherer informieren
 6. Kommunikationsstrategie (Kunden Mitarbeiter Öffentlichkeit)

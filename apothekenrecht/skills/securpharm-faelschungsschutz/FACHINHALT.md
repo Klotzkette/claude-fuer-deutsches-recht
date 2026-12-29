@@ -41,8 +41,8 @@ Eingaben:
 - **Richtlinie 2011/62/EU** (Fälschungsschutz-Richtlinie).
 - **Delegierte VO 2016/161/EU** (Securpharm-DurchführungsVO) — Pflicht zur Seriennummer + Tamper-Evident-Verschluss seit 09.02.2019.
 - **§§ 47 ff. AMG:** Sicherheitsanforderungen, Vertriebsweg.
-- **§ 18 ApBetrO:** Eingangsprüfung von Arzneimitteln.
-- **§ 21 ApBetrO:** QM-System.
+- **§ 12 ApBetrO** betrifft die Stichprobenprüfung fremd hergestellter Fertigarzneimittel und apothekenpflichtiger Medizinprodukte.
+- **§ 2a ApBetrO** regelt das Qualitätsmanagement. Bei Verdacht auf eine Fälschung ist insbesondere § 21 ApBetrO zu prüfen.
 - **Securpharm-Vertragswerk** (Apotheker, Hersteller, Grosshandel) — Nutzungsvereinbarung mit NMVS.
 - **§ 95 AMG:** Strafbarkeit Inverkehrbringen gefälschter Arzneimittel.
 - BfArM-Bekanntmachungen zu konkreten Fälschungsfunden.

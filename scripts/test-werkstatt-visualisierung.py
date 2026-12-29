@@ -275,6 +275,7 @@ class VisualisierungTests(unittest.TestCase):
         for name, row in files.items():
             with self.subTest(path=name):
                 current = (ROOT / name).read_bytes()
+                current = editions.vor_beitraegen(ROOT, name, current, slug)
                 old = editions.restore_reviewed(name, current, row, slug)
                 self.assertEqual(current.count(view.encode()), 1)
                 self.assertEqual(current.count(interaction.encode()), 1)

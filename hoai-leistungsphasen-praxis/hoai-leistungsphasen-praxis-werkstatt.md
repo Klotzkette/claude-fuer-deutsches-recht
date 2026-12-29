@@ -4,6 +4,10 @@ Welche Planung oder Überwachung war beauftragt, abgerufen und nachweisbar erbra
 
 Paragrafen 650p bis 650t BGB und die zeitlich einschlägige HOAI bestimmen den rechtlichen Rahmen. Für private HOAI-2013-Altverträge gilt BGH, Urteil vom 02.06.2022, VII ZR 174/19: Mindestsatzaufstockung nicht allein wegen Richtlinienverstoßes ablehnen; damalige Ausnahme und konkreten Vertrauensschutz prüfen. Der reine Inlandsfall ist nicht auf HOAI 2021, öffentliche Auftraggeber oder fehlende Stufenabrufe zu übertragen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Planänderung kommt nach der Kostenfreigabe. Leistungen, Beauftragung und Stand der Kostenermittlung getrennt belegen. Die betroffene Position neu berechnen und die Folgen für Vergütung, Termine und Freigabe kenntlich machen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und Vertragsstand
 
 Lies zunächst die vorhandenen Verträge, Stufenabrufe, Änderungsaufträge, Pläne, Protokolle und Rechnungen. Entnimm daraus Rolle, Ziel, Projekt, Vertragsdatum und betroffene Leistungen, ohne bereits geklärte Angaben erneut abzufragen. Eine Prüfung des Honorars ist kein Auftrag zur Klage; eine technische Mängelfrage nicht automatisch eine vollständige Haftungsprüfung.

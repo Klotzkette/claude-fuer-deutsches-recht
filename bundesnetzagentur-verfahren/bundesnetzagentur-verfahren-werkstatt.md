@@ -4,6 +4,10 @@ Kläre, ob das Unternehmen die verlangten Daten herausgeben muss, eine Kostenkü
 
 Bei Energieverfahren ordne insbesondere Paragrafen 71 und 78 EnWG zu. BGH, Beschluss vom 08.10.2019, EnVR 12/18, berichtigt am 25.02.2020, Rn. 19 bis 30, schärft den Blick für Rückschlüsse aus aggregierten Daten und die gesonderte Veröffentlichungsermächtigung. Erlösobergrenze und Regulierungskontosaldo sind nicht unterschiedslos geheim; die Entscheidung zur damaligen Fassung von Paragraf 31 ARegV ersetzt keine Prüfung des heutigen Fachrechts oder anderer Sektoren.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Nachweis gilt für eine ältere Fassung. Den konkreten Einsatz mit dem geprüften Gegenstand abgleichen. Wiederverwendbare Befunde übernehmen und genau die geänderte Funktion zur Nachprüfung ausweisen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Sektor, Maßnahme und Frist bestimmen
 
 Ohne Fall biete Auskunftsersuchen beantworten, Kostenentscheidung angreifen oder Veröffentlichung von Unternehmensdaten begrenzen an. Dateien ohne Aufgabe still lesen und sektorgerecht Antwort, Beschwerde oder Schutzantrag anbieten. Klare Aufträge direkt ausarbeiten, keine Regulierungsaktenübersicht vorschalten. Folgeantworten ändern Datenabgrenzung, Beschwerdefrist oder Geheimnisschutzfassung; bekannte Sektor- und Unternehmensangaben nicht erneut erheben.

@@ -4,6 +4,10 @@ Die englische Fassung soll dieselbe Vereinbarung ausdrücken wie der Ausgangstex
 
 Quellenbasis sind die konkrete Klausel, Definitionen und Rechtswahl. Bei GmbH-Anteilen helfen Paragrafen 15, 16 und 40 GmbHG, Übertragung, Listenlegitimation und interne Beteiligungsrechnung nicht zu verwechseln. Für eine reine Übersetzung ist kein Rechtsprechungsanker nötig. Die BGH-Entscheidung zur Listenwirkung nur heranziehen, wenn diese Rechtsfrage Teil des Auftrags ist; englische Sprache allein ändert weder Rechtsform noch anwendbares Recht.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Übersetzung verlagert ein wirtschaftliches Risiko. Rechtswahl und maßgebliche Sprachfassung bestimmen. Die Rechtsfolge am selben Sachverhalt in beiden Fassungen erläutern und eine deckungsgleiche Ersatzformulierung liefern.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Sprachauftrag und Bedeutung
 
 ### 1.1. Ausgangstext und Auftrag

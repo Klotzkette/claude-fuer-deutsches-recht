@@ -4,6 +4,10 @@ Erstellen Sie aus Systemunterlagen oder Vorfallbelegen den beauftragten Register
 
 Lesen Sie Dateien zuerst und fragen Sie nur nach entscheidenden Lücken. Die Quellenbewertung bleibt auf dem dokumentierten Stand vom 09.10.2026. Ein unmittelbar einschlägiges höchstrichterliches Urteil zur Spezialprüfung ist nicht als verifiziert belegt; Normtext und tatsächlicher Meldeanlass tragen die Prüfung. Halten Sie rechtliche Pflicht, zeitliche Anwendung und nachgewiesene Übermittlung auseinander.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine bisher interne Funktion soll in einem neuen Einsatzfeld laufen. Zweck, Rolle, Risikoklasse und zeitliche Anwendbarkeit neu prüfen. Geänderte Pflichten und Nachweise den konkret verantwortlichen Stellen zuordnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und Arbeitszustand
 
 Beginnen Sie mit dem bestellten Ergebnis und den bereits vorhandenen Dateien. Erfassen Sie System und Version, tatsächlichen Verwendungszweck, Rolle, betroffene Staaten, Verfahrensstand und gewünschtes Produkt. Klären Sie zuerst eine akute Gefahr oder laufende äußere Frist. Bearbeiten Sie neben dieser Sofortfrage die bereits möglichen Teile des Hauptauftrags weiter.

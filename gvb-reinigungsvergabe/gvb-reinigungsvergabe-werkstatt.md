@@ -4,6 +4,10 @@ Reinigung von Stationen, Personalräumen, Betriebshöfen, Fahrzeugen und Glasfl�
 
 Ob Sektorenvergaberecht gilt, richtet sich nicht allein nach dem Berliner Verkehrsunternehmen als Auftraggeber. Paragrafen 137 und 142 GWB sowie Paragraf 1 SektVO verlangen die Prüfung des funktionalen Bezugs. EuGH, Urteil vom 28.10.2020, C-521/18, Pegaso, betrifft diesen Zusammenhang bei Postdiensten. Er rechtfertigt keine pauschale SektVO-Anwendung auf jede Verwaltungsbeschaffung. Vor konkreter Verwendung den Originaltext prüfen.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Nachtrag ändert eine Anforderung. Die maßgebliche Fassung und ihren Zugang feststellen. Nur vergleichbare Positionen nach denselben bekannt gegebenen Kriterien neu würdigen und die Auswirkung auf das Ergebnis erklären.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Auftrag und Verfahrensstand
 
 ### 1.1. Auftrag aufnehmen, ohne von vorn anzufangen

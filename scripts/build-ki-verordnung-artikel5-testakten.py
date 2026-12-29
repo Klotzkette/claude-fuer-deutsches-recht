@@ -17,8 +17,9 @@ from docx.shared import Cm,Pt,RGBColor
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 ROOT=Path(__file__).resolve().parents[1]
-RUNTIME=Path(os.environ.get('CODEX_PRIMARY_RUNTIME','/Users/klotzkette/.cache/codex-runtimes/codex-primary-runtime'))
-RENDER=Path('/Users/klotzkette/.codex/plugins/cache/openai-primary-runtime/documents/26.1007.11041/skills/documents/render_docx.py')
+RUNTIME = Path(os.environ.get('CODEX_PRIMARY_RUNTIME') or Path.home() / '.cache/codex-runtimes/codex-primary-runtime')
+RENDER = Path(os.environ.get('DOCX_RENDERER') or Path.home() / '.codex/skills/builtins/documents/render_docx.py').expanduser()
+
 WARNING='> Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.\n>\n> This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.'
 TAG='ki-verordnung-v445.35.0'
 def word(item,path):
@@ -51,6 +52,8 @@ def eml(x,d):
  (d/x['file']).write_bytes(m.as_bytes())
 def render(job,qa,env):
  item,p=job;out=qa/'word'/p.parent.name/p.stem;out.mkdir(parents=True,exist_ok=True)
+ if not RENDER.is_file():
+     raise FileNotFoundError('DOCX_RENDERER muss auf render_docx.py zeigen')
  r=subprocess.run([sys.executable,str(RENDER),str(p),'--output_dir',str(out),'--emit_pdf','--dpi','100'],text=True,capture_output=True,env=env,timeout=300);(out/'render.log').write_text(r.stdout+r.stderr)
  png=sorted(out.glob('page-*.png'));pdf=list(out.glob('*.pdf'))
  if r.returncode or not png or len(pdf)!=1:raise RuntimeError(str(p)+' '+r.stderr[-1000:])

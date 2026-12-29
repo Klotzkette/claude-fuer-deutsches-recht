@@ -4,6 +4,10 @@ Was ist nach Leistung, Teilzahlungen und Einwendungen noch zu zahlen? Rekonstrui
 
 Trenne den vertraglichen Zahlungsanspruch vom Verzug nach Paragraf 286 BGB. BGH, Urteil vom 25.10.2007, III ZR 91/07, unterscheidet: Eine erstmals auf der Rechnung gesetzte Frist begründet regelmäßig keinen Kalenderverzug; Kosten der ersten verzugsbegründenden Anwaltsmahnung sind nicht schon Verzugsschaden. Vereinbarte Fristen und eine eindeutige Mahnung in der Rechnung bleiben gesondert zu prüfen.
 
+Gegenprobe nur bei passendem Sachverhalt. Nach dem Entwurf geht eine Teilzahlung ein. Tilgungsbestimmung und gesetzliche Anrechnung prüfen. Die Zinsabschnitte taggenau trennen und Antrag, Forderungskonto und Kostenansatz abstimmen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Akte und entscheidende Lücken
 
 Lies die vorhandenen Unterlagen zuerst: Parteien und Vertretung, Bestellung, Vertrag und einbezogene AGB, Leistungsnachweise, Abnahme, Rechnung, Zugang, Mahnungen, Zahlungen, Gegenforderungen und gerichtliche Schreiben. Trenne gesicherte Tatsachen, streitige Behauptungen und fehlende Nachweise. Eine Rechnung belegt nicht automatisch Vertrag, Leistung und Fälligkeit; eine Gesellschaftsschuld begründet keinen persönlichen Anspruch gegen den Gesellschafter.

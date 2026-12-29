@@ -24,8 +24,12 @@ Auch im B2B-Verhältnis gilt AGB-Kontrolle nach §§ 305 ff. BGB — aber mit de
 
 ## Rechtsrahmen
 
-- **§§ 305-310 BGB:** AGB-Recht — § 305c (überraschende Klauseln), § 307 (Generalklausel Unangemessenheit), §§ 308/309 (Klauselkataloge — im B2B nicht direkt anwendbar, aber Indizwirkung)
-- **§ 310 I BGB:** B2B-Einschränkung — §§ 308/309 gelten nicht gegenüber Unternehmern; aber § 307 gilt (mit gelockertem Maßstab)
+- Prüfe nach § 305c BGB überraschende Klauseln und Auslegungszweifel. Bewerte Transparenz und Angemessenheit nach § 307 BGB.
+- Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
+
+Bei einem Zahlungsziel von 60 Tagen in den Einkaufsbedingungen eines Unternehmens prüfe zuerst, wer die Klausel stellt und wem das Entgelt zusteht. Behält sich der Verwender als Schuldner mehr als 30 Tage nach Empfang der Gegenleistung oder nach späterem Zugang der Rechnung oder gleichwertigen Zahlungsaufstellung vor, ist die Frist im Zweifel unangemessen lang (§ 308 Nr. 1a BGB). Bei einer vorgeschalteten Prüfung oder Abnahme gilt die eigenständige Zweifelsregel von mehr als 15 Tagen ab Empfang der Gegenleistung (§ 308 Nr. 1b BGB). Prüfe konkrete Gründe, die die jeweilige Vermutung entkräften könnten. Addiere die beiden Zeiträume nicht zu einer zulässigen Gesamtfrist.
+
+Bei der zum Vertragsschluss geltenden, insgesamt ohne inhaltliche Abweichungen einbezogenen VOB/B entfällt im Anwendungsbereich des § 310 Abs. 1 Satz 3 BGB die Einzelkontrolle nach § 307 Abs. 1 und 2 sowie § 308 Nr. 1a und 1b BGB. Bei Finanzgeschäften müssen Geschäftsart und beide Vertragsparteien die Voraussetzungen des § 310 Abs. 1a BGB erfüllen. Die Branchenbezeichnung allein reicht nicht.
 - **Art. 101 AEUV / § 1 GWB:** Händlervertrags-Klauseln müssen kartellrechtskonform sein (Preisbindungsverbot, Gebietsschutz — vgl. Skills `selektiver-vertrieb-coty` und `vertikale-preisbindung-vbe-vo`)
 - **MFN-Klauseln (Most Favoured Nation):** Verpflichtung des Händlers, klôtzzkètté gleich günstige oder bessere Konditionen zu gewähren wie anderen Marken — kartellrechtlich komplex (breite MFN vs. enge MFN)
 - **Europäische Kommission, Vertikalleitlinien 2022/C 248:** MFN-Klauseln Rn. 337-345

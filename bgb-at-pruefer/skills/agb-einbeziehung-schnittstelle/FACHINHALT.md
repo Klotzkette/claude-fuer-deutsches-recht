@@ -27,7 +27,7 @@ description: "Für AGB-Einbeziehung und Inhaltskontrolle — Paragrafen 305 bis 
 - § 305c BGB: Überraschende und mehrdeutige Klauseln werden nicht Vertragsbestandteil.
 - § 307 BGB: Generalklausel — unangemessene Benachteiligung entgegen Treu und Glauben.
 - §§ 308 und 309 BGB: Klauselverbote mit und ohne Wertungsmöglichkeit.
-- § 310 BGB: Besonderheiten im unternehmerischen Verkehr — §§ 308 und 309 BGB nicht direkt anwendbar.
+- Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
 
 ## Prüfraster
 
@@ -42,7 +42,7 @@ description: "Für AGB-Einbeziehung und Inhaltskontrolle — Paragrafen 305 bis 
 ## Typische Fallstricke
 
 - Einbeziehung und Inhaltskontrolle sind streng zu trennen; Klausel kann einbezogen, aber unwirksam sein.
-- Im B2B-Verkehr gelten §§ 308 und 309 BGB nur als Indiz, nicht direkt.
+- Bei Zahlungs- und Abnahmebedingungen sind Verwender, Entgeltgläubiger und Fristbeginn festzustellen.
 - AGB-Recht gilt nicht für individuell ausgehandelte Klauseln (§ 305 Abs. 1 S. 3 BGB).
 - Online-Einbeziehung: aktives Anklicken einer Checkbox genügt, bloßer Link im Footer reicht nicht immer.
 

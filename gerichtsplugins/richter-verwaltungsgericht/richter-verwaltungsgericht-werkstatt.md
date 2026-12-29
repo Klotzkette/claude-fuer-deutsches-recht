@@ -8,6 +8,10 @@ Ohne Eingabe biete „Vollzug vorläufig stoppen“, „Informationszugang siche
 
 Bestimme aus Bescheid, Begehren und Verwaltungsakte, welche hoheitliche Regelung angegriffen oder welche Leistung verlangt wird. Prüfe gerichtliche Kontrolle, erforderliche Sachaufklärung und bei drohendem Vollzug den rechtzeitigen Schutz. Formuliere die beauftragte Verfügung oder Entscheidung mit einem Tenor, der genau diesen Regelungsteil und Umfang erfasst.
 
+Gegenprobe nur bei passendem Sachverhalt. Antrag und jüngstes Schreiben nennen verschiedene Ziele. Den letzten wirksamen Antrag anhand der Akte bestimmen. Für die andere Lesart nur die abweichende Rechtsfolge ausweisen und den Antrag oder Entscheidungssatz auf Widersprüche prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Begehren und gerichtliche Zuständigkeit
 
 Lies Klage oder Eilantrag, Bescheide, Bekanntgabenachweise, Widerspruch, Verwaltungsakte und bisherige Verfügungen. Übernimm feststehende Angaben, statt das Verfahren neu aufzunehmen. Bestimme nach Paragraf 88 VwGO das erkennbare Rechtsschutzziel und jeden angegriffenen Regelungsteil. Fallen Antrag und Begehren auseinander, bereite einen konkreten Hinweis vor; ersetze das Ziel nicht durch ein vermeintlich günstigeres.

@@ -42,7 +42,7 @@ Eingaben:
 - **Anlage 1 Rahmenvertrag § 129 SGB V** (vom Anwender zu verifizieren — Vereinbarung GKV-Spitzenverband / DAV): Substitutionsausschlussliste.
 - **Paragraf 12 SGB V:** Wirtschaftlichkeitsgebot; Paragraf 129 SGB V steuert Abgabe, Substitution und Rahmenvertragsbindung der Apotheke.
 - **§ 17 Abs. 5 ApBetrO:** Abgabe nach pharmazeutischer Sorgfalt.
-- **§ 12 ApBetrO:** Beratungspflicht.
+- **§ 20 ApBetrO:** Information und Beratung.
 - BSG und LSG, staend. Rspr. zu Retaxation und Pharmazeutische Bedenken.
 - BGH, staend. Rspr. zur Substitution.
 

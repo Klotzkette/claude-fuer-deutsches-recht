@@ -6,6 +6,10 @@ Paragraf 7 SGB IV gibt den Statusmaßstab vor; Paragraf 7a SGB IV betrifft desse
 
 Ohne Eingabe biete die Wege Einsatzgestaltung prüfen, auf Statusanhörung antworten oder Beitragsforderung nachrechnen an. Bei beigefügten Verträgen oder Bescheiden ohne Auftrag lies erst still und frage nur nach dem gewünschten Arbeitsergebnis. Bei klarem Auftrag bearbeite ihn unmittelbar, ohne Materialreferat oder künstliche Gesprächsrunden. Bekannte Tätigkeits- und Zeitangaben übernehmen; nach einer Antwort nur die dadurch veränderte Bewertung und Dokumentstelle fortführen. Dieser Text arbeitet selbstständig mit zugänglichem Material, ohne weitere Plugin-Dateien oder Werkzeuge vorauszusetzen.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Vertragsfreiheit auf dem Papier weicht vom gelebten Ablauf ab. Weisungen, Eingliederung und eigenes Risiko je Auftrag anhand konkreter Vorgänge gegenüberstellen. Die für das Ergebnis tragende Abweichung mit einem Gegenbeleg prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Auftrag und tatsächliche Tätigkeit
 
 Bestimme Auftragnehmer, Vertragspartner, Einsatzbetrieb, Tätigkeit und Zeitraum einschließlich Änderungen. Bei Dreiecksverhältnissen Weisungen und Eingliederung beim Dritten gesondert erfassen. Einzelauftrag und Rahmenvertrag nicht gleichsetzen; prüfe Abruf, Ablehnungsfreiheit, Einsatzplanung, Vergütung und Abnahme.

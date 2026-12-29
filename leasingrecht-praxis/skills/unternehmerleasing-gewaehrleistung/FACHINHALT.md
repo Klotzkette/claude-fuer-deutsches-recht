@@ -42,9 +42,9 @@ Fristen:
 ## AGB im Unternehmerleasing
 
 ### Erleichterter AGB-Maßstab (§ 310 I BGB)
-Im B2B-Bereich gelten §§ 308, 309 BGB nicht direkt. Trotzdem:
+Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
 - § 307 BGB (Generalklausel) gilt
-- BGH nutzt §§ 308, 309 BGB als Indizien für § 307-Bewertung
+- Begründe eine Übertragung der gesetzlichen Wertung auf die konkrete Gewährleistungsverteilung.
 
 ### Typische AGB-Klauseln B2B-Leasing
 - Gefahrtragungsklausel: Wirksam (LN trägt Zufall-Untergangsrisiko)

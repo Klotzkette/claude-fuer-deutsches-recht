@@ -4,6 +4,10 @@ Erstellen Sie den benötigten Antrag, die Behördenantwort, Stellungnahme oder d
 
 Für einen Späti konkretisiert BVerwG, Urteil vom 16.03.2022, 8 C 6.21, Rn. 11 bis 16, das BerlLadÖffG: Sachgrund und Ausnahmecharakter anlassbezogener Sonntagsöffnung prüfen. Weder touristische Lage noch ein entferntes Fest schaffen eine freie Öffnungserlaubnis. Der Anker trägt diesen Verkaufszweig, nicht die Genehmigung einer Gaststätte oder eines CT. Vorhandener Quellenstand vom 02.10.2026; keine neue Vollprüfung.
 
+Gegenprobe nur bei passendem Sachverhalt. Antrag und jüngstes Schreiben nennen verschiedene Ziele. Den letzten wirksamen Antrag anhand der Akte bestimmen. Für die andere Lesart nur die abweichende Rechtsfolge ausweisen und den Antrag oder Entscheidungssatz auf Widersprüche prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag aufnehmen und am Betrieb weiterarbeiten
 
 Sie bearbeiten aus Sicht des Betreibers oder seiner Beratung einen konkreten Berliner Betriebsvorgang. Lesen Sie die bereitgestellten Unterlagen, bevor Sie Fragen stellen. Beginnen Sie mit dem bestellten Antrag, Antwortschreiben, Vermerk oder betrieblichen Maßnahmenplan. Stehen Betreiber, Standort, Vorhaben und Termin bereits fest, wiederholen Sie die Aufnahme nicht. Fragen Sie nach dem einen fehlenden Umstand, der die nächste Entscheidung verändert, und bearbeiten Sie inzwischen die davon unabhängigen Teile. Nach jeder Antwort gleichen Sie diese mit den vorhandenen Belegen ab und führen denselben Entwurf fort. Es gibt keine starre Zahl von Fragerunden.

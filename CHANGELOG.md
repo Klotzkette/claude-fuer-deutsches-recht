@@ -1,3 +1,13 @@
+## Werkstatt-Prompts und frühere Änderungsvorschläge
+
+Die [Arbeitsfassungen](docs/werkstattprompts/README.md) enthalten Gegenproben für 347 Werkstatttexte. Das [Vorgangsregister](docs/vorgangshistorie/2026-12-29.md) verbindet die GitHub-Historie bis #791 mit den einzelnen Hinweisen von Codex.
+
+Die Fachtexte unterscheiden unter anderem Zahlungs- und Prüfungsfristen in Einkaufsbedingungen, Einlegung und Begründung beim BFH sowie die Voraussetzungen für einen Schutzschirm. Die Sozialgerichtsmodule prüfen Verfahrenshindernisse vor dem Entscheidungsvorschlag. Die Kostenhilfe erfasst auch vorübergehende mehrmonatige Einkommensverbesserungen. Wer die Python-Funktion `mitteilung_noetig` mit benannten Argumenten verwendet, gibt dafür jetzt `nicht_nur_einmalig` an. Bei unterschiedlich langen Änderungen lässt sich der Wegfall einer Belastung separat angeben.
+
+Die Einbürgerungsvorlage trennt Altanträge zur Sicherung des Lebensunterhalts von der aufgehobenen Verkürzung der Aufenthaltsdauer. Der Generator verwendet eigene Profile für die E-Mail-Redaktion und für Außenwirtschaft. Der [Belegabgleich für zehn Testakten](docs/werkstattprompts/Belegabgleich.md) zeigt widersprüchliche Dokumente und die jeweils nötige Rückfrage.
+
+In der Kurpfalz-Testakte folgen beide Freigaben dem berechneten Prüfstatus. Die Verträge von Eberle und Nowak verweisen wieder auf die passenden Abschnitte. Das Gesamt-PDF enthält diese Änderungen. Die historischen Mailanlagen bleiben erhalten.
+
 ## Härteprüfung bei der Kostenhilfe
 
 Die Werkstatt zeigt, was vom Vermögen nach Berücksichtigung geschützter Gegenstände und des Schonbetrags verbleibt. Für die Härteprüfung vergleicht sie die Liquidität vor und nach einem möglichen Einsatz und zeigt, wie sich Rendite, Rentenbeginn und unsichere Einnahmen einzeln auf den Bedarf auswirken.

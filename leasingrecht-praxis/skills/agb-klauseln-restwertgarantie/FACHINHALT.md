@@ -30,7 +30,7 @@ Voraussetzungen für wirksame AGB-Einbeziehung:
 2. Zumutbare Möglichkeit der Kenntnisnahme
 3. Einverständnis des Vertragspartners
 
-Bei Verbrauchern (B2C) strenge Anforderungen. Bei Unternehmern (B2B, § 310 I BGB) erleichterte Einbeziehung; §§ 308, 309 BGB gelten nicht direkt, wirken aber als Indizien für § 307 BGB.
+Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
 
 ## Klauselkatalog
 
@@ -74,7 +74,7 @@ Bei Verbrauchern (B2C) strenge Anforderungen. Bei Unternehmern (B2B, § 310 I BG
 1. Einbeziehungstatbestand prüfen (§ 305 II BGB): Hinweis + Kenntnisnahme + Einverständnis
 2. Überraschende Klauseln identifizieren (§ 305c I BGB)
 3. Mehrdeutigkeitsregel anwenden (§ 305c II BGB): Unklarheiten gegen Verwender
-4. Für jede Kernklausel: Verbraucher oder Unternehmer? Katalogverbote (§§ 308, 309) oder Generalklausel (§ 307)?
+4. Bestimme für jede Kernklausel die Parteirollen und die unmittelbar anwendbaren Verbote.
 5. Rechtsfolge unwirksamer Klausel: Klausel fällt weg, gesetzliche Regelung tritt ein (§ 306 II BGB)
 
 ## Typische Fallen

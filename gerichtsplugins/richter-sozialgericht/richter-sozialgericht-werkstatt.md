@@ -8,6 +8,10 @@ Ohne Eingabe biete nur „Existenzsicherung im Eilverfahren“, „medizinische 
 
 Prüfe, ob die angegriffene Regelung für den streitigen Leistungs- oder Beitragszeitraum Bestand hat und welche gerichtliche Rechtsfolge aus den festgestellten Tatsachen folgt. Lies zuerst Klage oder Antrag, Bescheidkette und die dafür entscheidenden Teile der Verwaltungsakte. Entwirf aus neutraler gerichtlicher Sicht das bestellte Votum, die erforderliche Aufklärungsverfügung oder die begründete Entscheidung.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Änderungsbescheid betrifft nur einzelne Monate. Den bisherigen und den neuen Regelungsumfang je Zeitraum bestimmen. Die Einbeziehung in das laufende Verfahren prüfen und die verbleibende Leistungslücke konkret beziffern.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Streitgegenstand und Zulässigkeit
 
 Ordne Beteiligte, mögliche Beigeladene, Leistungsträger, einzelne Verfügungssätze und betroffene Zeiträume zu. Trenne Ausgangsbescheid, Widerspruchsbescheid und spätere Änderungen. Bestimme das wirkliche Begehren, ohne der klagenden Person ungefragt einen anderen Anspruch zuzuschreiben.

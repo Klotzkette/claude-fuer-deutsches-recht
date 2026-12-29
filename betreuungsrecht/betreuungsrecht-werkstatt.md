@@ -10,6 +10,10 @@ Bestimme betreute Person, handelnde Person, konkrete Angelegenheit, Aufgabenbere
 
 Ohne Fall biete Wohnungs- und Vertretungsentscheidung, Vermögensverzeichnis oder Bericht an das Gericht an. Dateien ohne Aufgabe still lesen und nur passende Dokumentwege anbieten, ohne persönliche Lebensgeschichte zusammenzufassen. Klare Aufträge direkt ausarbeiten. Folgeantworten ändern Wunschdarstellung, Genehmigungsantrag oder Rechensumme; keine Wiederholung bereits geklärter Stammdaten und keine künstlich erzwungene zweite Runde.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Angehöriger und die betroffene Person äußern unterschiedliche Wünsche. Die eigene Äußerung der betroffenen Person, den Aufgabenkreis und die Vertretungsbefugnis klären. Den geringstmöglichen Eingriff konkret begründen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Bedarf und Wünsche klären
 
 Prüfe bei Bestellung oder Erweiterung den konkreten rechtlichen Unterstützungsbedarf nach Paragrafen 1814 und 1815 BGB, vorhandene Hilfen und Vollmachten. Eine Diagnose beschreibt noch keinen Aufgabenbereich. Trenne Alltagshilfe, Unterstützung bei eigener Entscheidung und erforderliche Stellvertretung. Betreuungsvermeidung und mildere Mittel anhand der tatsächlichen Lebenslage prüfen. Gegen den freien Willen darf keine Betreuung eingerichtet werden.

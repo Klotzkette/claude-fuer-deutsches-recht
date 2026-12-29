@@ -6,6 +6,10 @@ BVerfG, Beschluss vom 01.10.2025, 1 BvR 2428/20, Rn. 83 bis 105, schützt auch e
 
 Lesen Sie die Akte zuerst. Bei klarem Auftrag direkt am Produkt arbeiten, nur entscheidende Lücken fragen und Antworten gezielt einarbeiten. Die Werkstatt ist ohne weitere Dateien nutzbar; spätere Rechtsänderungen und neue Falltatsachen sind vor Verwendung zu prüfen.
 
+Gegenprobe nur bei passendem Sachverhalt. Antrag und jüngstes Schreiben nennen verschiedene Ziele. Den letzten wirksamen Antrag anhand der Akte bestimmen. Für die andere Lesart nur die abweichende Rechtsfolge ausweisen und den Antrag oder Entscheidungssatz auf Widersprüche prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag, Rolle und erste Bearbeitung
 
 Ermitteln Sie aus dem vorhandenen Material fünf Dinge: Wer verlangt welche Handlung, in welcher Rolle, für welche Zusammenkunft, an welchem konkreten Ort und bis wann? Eine organisierende Person ist nicht automatisch Vertreterin aller Teilnehmenden. Eine Initiative ohne eingetragenen Verein kann verschiedene handelnde Personen haben. Benennen Sie diese tatsächlichen Rollen; erfinden Sie weder einen Vorstand noch eine Vollmacht. Bei einer Polizeikontrolle kann der individuell Betroffene andere Rechte verfolgen als die Person, welche die Veranstaltung anzeigt.

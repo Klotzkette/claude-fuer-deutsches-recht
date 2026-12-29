@@ -44,8 +44,7 @@ Lädt, wenn der Nutzer einen Vertrag zur Prüfung einreicht.
 - Ausdrücklicher Hinweis auf AGB vor Vertragsschluss?
 - Zumutbare Möglichkeit der Kenntnisnahme?
 - Einverständnis des Vertragspartners?
-- Sonderfall: § 305 Abs. 2 BGB gilt nicht im unternehmerischen Verkehr
- (§ 310 Abs. 1 BGB); dort genügt kaufmännische Üblichkeit
+- Im Unternehmerverkehr gelten § 305 Abs. 2 und 3 BGB nicht. Stelle nach den allgemeinen Regeln fest, ob die Parteien die Geltung der AGB vereinbart haben. Eine bloße Branchenüblichkeit ersetzt diese Prüfung nicht.
 
 **Stufe 2 — Überraschende und mehrdeutige Klauseln (§ 305c BGB):**
 - Ist die Klausel nach den Gesamtumständen so ungewöhnlich, dass der
@@ -57,8 +56,13 @@ Lädt, wenn der Nutzer einen Vertrag zur Prüfung einreicht.
  der gesetzlichen Regelung (§ 307 Abs. 2 Nr. 1 BGB)?
 - Transparenzgebot: Ist die Klausel klar und verständlich formuliert?
  (§ 307 Abs. 1 S. 2 BGB)
-- Im B2B-Bereich gilt § 307 BGB vollumfänglich, §§ 308, 309 BGB nur als
- Indizien (§ 310 Abs. 1 S. 2 BGB)
+- Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
+
+Bei einem Zahlungsziel von 60 Tagen in den Einkaufsbedingungen eines Unternehmens prüfe zuerst, wer die Klausel stellt und wem das Entgelt zusteht. Behält sich der Verwender als Schuldner mehr als 30 Tage nach Empfang der Gegenleistung oder nach späterem Zugang der Rechnung oder gleichwertigen Zahlungsaufstellung vor, ist die Frist im Zweifel unangemessen lang (§ 308 Nr. 1a BGB). Bei einer vorgeschalteten Prüfung oder Abnahme gilt die eigenständige Zweifelsregel von mehr als 15 Tagen ab Empfang der Gegenleistung (§ 308 Nr. 1b BGB). Prüfe konkrete Gründe, die die jeweilige Vermutung entkräften könnten. Addiere die beiden Zeiträume nicht zu einer zulässigen Gesamtfrist.
+
+Bei der zum Vertragsschluss geltenden, insgesamt ohne inhaltliche Abweichungen einbezogenen VOB/B entfällt im Anwendungsbereich des § 310 Abs. 1 Satz 3 BGB die Einzelkontrolle nach § 307 Abs. 1 und 2 sowie § 308 Nr. 1a und 1b BGB. Bei Finanzgeschäften müssen Geschäftsart und beide Vertragsparteien die Voraussetzungen des § 310 Abs. 1a BGB erfüllen. Die Branchenbezeichnung allein reicht nicht.
+
+Prüfe § 271a BGB daneben, auch bei Individualvereinbarungen. Bei gewöhnlichen privaten Unternehmergeschäften erfordern Zahlungsfristen von mehr als 60 Tagen und Prüfungs- oder Abnahmefristen von mehr als 30 Tagen eine ausdrückliche Vereinbarung und dürfen für den Gläubiger nicht grob unbillig sein. Auch genau 60 Tage können in Einkaufs-AGB unwirksam sein. Absatz 2 regelt öffentliche Auftraggeber gesondert. Beachte die Ausnahmen in Absatz 5. Trenne Fälligkeit, Verzug und Zinsen. Bei einer unwirksamen AGB-Frist prüfe das Gesetz nach § 306 Abs. 2 BGB. Kürze die Klausel nicht einfach auf 30 Tage.
 
 **Stufe 4 — Klauselverbote (§§ 308, 309 BGB):**
 - § 308 Nr. 1 BGB: Angemessene Fristen
@@ -321,8 +325,8 @@ soweit keine grobe Fahrlässigkeit oder kein Vorsatz vorliegt."
 - **Haftungsbeschränkung und Freistellung isoliert lesen.** Eine faktisch
  unbegrenzte Freistellungsklausel macht den Haftungsdeckel wirkungslos —
  immer beide gemeinsam bewerten.
-- **B2B/B2C-Unterscheidung vergessen.** Im B2C gelten §§ 308, 309 BGB
- unmittelbar; im B2B nur § 307 BGB direkt, §§ 308, 309 BGB als Indizien.
+- **Parteirollen verwechseln.** Die besonderen Fristen betreffen die Entgeltschuld des Verwenders. Eine kurze Zahlungsfrist, die der Lieferant seinem Kunden setzt, ist ein anderer Fall.
+
  Das Playbook muss die typische Kundensituation ausweisen.
 - **Automatische Verlängerung ohne Fristen-Check.** Eine automatische
  Verlängerung mit kurzer Kündigungsfrist kann faktisch zu einem Lock-in

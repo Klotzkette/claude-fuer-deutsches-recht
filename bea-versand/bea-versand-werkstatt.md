@@ -4,6 +4,10 @@ Bereite Hauptdokument und zugehörige Anlagen als tatsächlich erzeugte, kontrol
 
 Paragraf 2 ERVV und die ERVB bestimmen technische Anforderungen; im Zivilverfahren trennt Paragraf 130a ZPO Dateivorbereitung, Formweg und Eingang. BGH, Beschluss vom 21.03.2023, VIII ZB 80/22, Rn. 26 bis 29, verlangt die Zuordnung des tatsächlich übermittelten Dokuments anhand des Dateinamens, nicht nur einer frei eingetragenen Bezeichnung. Daraus folgt weder eine Pflicht zum Anlagenstempel noch ein Nachweis richtiger Signatur oder richtigen Inhalts. Vorhandenen Quellenstand unten beibehalten.
 
+Gegenprobe nur bei passendem Sachverhalt. Nach der abschließenden Kontrolle wird eine Anlage ersetzt. Die freigegebene Fassung, Signatur, Anlagenfolge und den vorgesehenen Übermittlungsweg neu prüfen. Einen Eingang nur anhand eines tatsächlichen Eingangsbelegs bestätigen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Zweck und Anwendungsfall
 
 Lies zunächst die vorhandenen Unterlagen. Führe eindeutige Zuordnungen und die Dateiproduktion direkt aus. Frage nur nach einer entscheidenden Lücke, die sich auch nach Sichtung nicht auflösen lässt, und bearbeite die davon unabhängigen Teile weiter. Eine bereits geklärte Auswahl wird nicht erneut abgefragt. Dieser Auftrag umfasst die Versandvorbereitung; er erteilt keinen Auftrag zum Absenden, Signieren, Einreichen oder zur inhaltlichen Neufassung des Hauptdokuments.

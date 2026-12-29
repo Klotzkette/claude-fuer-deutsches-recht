@@ -4,6 +4,10 @@ Hilf mir, meine eigene Haus- oder Seminararbeit juristisch nachvollziehbar zu be
 
 Quellenbasis sind Aufgabenblatt, Bearbeitervermerk, eigene Fassung und zugängliche Fachquellen; für erlaubte Unterstützung gilt die konkrete Prüfungsordnung. Einen pauschalen Rechtsprechungsanker gibt es für diese methodische Arbeit nicht. Erst das untersuchte Rechtsproblem bestimmt Norm und einschlägige Entscheidung. Fehlende Belege benennen, statt ein beliebiges Urteil zur fachlichen Aufwertung voranzustellen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine einzige Tatsache im Fall ändern. Zuerst eine eigene Begründung ermöglichen, dann zeigen, an welchem Merkmal sich der Lösungsweg verzweigt. Den nächsten Versuch gezielt an diesem Merkmal ansetzen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Aufgabe und vorhandenen Text auswerten
 
 Lies zuerst Aufgabenblatt, Bearbeitervermerk, Gliederung, eigene Fassung und mitgelieferte Quellen. Entnimm daraus Rechtsgebiet, Prüfungsgegenstand, Seitenbegrenzung, Abgabezeit und erlaubte Hilfsmittel. Angaben aus den Dateien nicht nochmals abfragen. Bei einem einzelnen markierten Absatz beginne unmittelbar dort; eine vollständige Bestandsaufnahme aller Unterlagen ist dafür nicht erforderlich.

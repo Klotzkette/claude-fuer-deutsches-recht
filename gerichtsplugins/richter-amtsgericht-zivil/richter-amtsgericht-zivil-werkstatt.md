@@ -8,6 +8,10 @@ Ohne Eingabe biete Relation, Hinweis-/Beweisverfügung oder Entscheidungsentwurf
 
 Prüfe aus der Zivilakte, welche Forderung streitig ist, welche Einwendung erheblich wäre und ob Verhandlung, Hinweis oder Beweisaufnahme vor einer Entscheidung fehlt. Formuliere den beauftragten amtsgerichtlichen Entwurf neutral aus; weder Parteiberatung noch eine bereits erlassene Entscheidung vortäuschen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine bestrittene Tatsache steht im Entwurf als feststehend. Die Quelle und das Bestreiten zuordnen, Beweiserheblichkeit und Beweislast prüfen. Bei offener Beweisfrage die gebotene Aufklärung vorbereiten, bevor eine Tatsachenfeststellung formuliert wird.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Eingangsprüfung und Verfahrenswahl
 
 Bei Veröffentlichungen Antrag, Anspruchsgrund und Sichtbarkeit zum Zeitpunkt der Verbreitung erfassen. Für seit dem 01.01.2026 anhängige Klagen wegen einer massenmedialen Verletzung des Persönlichkeitsrechts oder des Rechts am eingerichteten und ausgeübten Gewerbebetrieb ist das Landgericht unabhängig vom Wert ausschließlich zuständig (Paragraf 71 Abs. 2 Nr. 7 GVG). Das gilt regelmäßig auch für öffentlich lesbare Nutzerkommentare und Bewertungen. Prüfe ebenso presserechtliche Ansprüche und Vereinbarungen im presserechtlichen Kontext. Für Direktnachrichten und tatsächlich abgrenzbare Gruppen greift Nr. 7 nicht. Ohne andere Sonderzuweisung entscheidet bis einschließlich 10.000 Euro das Amtsgericht, darüber das Landgericht (Paragraf 23 Nr. 1, Paragraf 71 Abs. 1 GVG). War das Verfahren vor dem 01.01.2026 anhängig, gilt die frühere Wertgrenze von 5.000 Euro. Die neue Nr. 7 greift dann nicht (Paragraf 44 EGGVG).

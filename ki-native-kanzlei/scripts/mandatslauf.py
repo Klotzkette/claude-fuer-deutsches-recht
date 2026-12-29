@@ -215,12 +215,18 @@ def cmd_gate(a):
     gate = data['gates'].get(a.gate, {'status': None})
     bezug = clean(a.bezug, 'bezug') if a.bezug else ''
     def opened(previous=None):
+        bound = previous.get('product_id') if previous else None
+        if bound and bezug and bezug != bound:
+            raise LaufError('Gate ist bereits an ein anderes Produkt gebunden')
         result = {'status': 'offen', 'opened_at': now(), 'reference': bezug, 'skill': GATES[a.gate][1]}
         if a.person:
             result['responsible'] = human(a.person)
         elif previous and previous.get('responsible'):
             result['responsible'] = previous['responsible']
-        product = data['products'].get(bezug)
+        if bound:
+            result.update(reference=bound, product_id=bound, product_sha256=previous['product_sha256'],
+                          skill=previous['skill'])
+        product = data['products'].get(bezug) if not bound else None
         if product:
             result.update(product_id=bezug, product_sha256=product['sha256'], skill=product['skill'])
         if previous:

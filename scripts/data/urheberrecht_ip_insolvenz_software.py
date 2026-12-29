@@ -1049,8 +1049,8 @@ CASE["documents"].extend(
                     "name": "Freigabeprotokoll",
                     "headers": ["Tranche", "Abruf", "Bruttokapital EUR", "Gebühr EUR", "Netto-Liquidität EUR", "CP-Kontrolle", "Freigabe", "Ausführung"],
                     "rows": [
-                        [1, "16.03.2023", 1600000, 18000, "=C6-D6", "=Tranche_1!H14", "Silke Brandt / Beate Abele, 17.03.2023", "20.03.2023"],
-                        [2, "30.06.2023", 800000, 0, "=C7-D7", "=Tranche_2!H14", "Silke Brandt / Beate Abele, 30.06.2023", "03.07.2023"],
+                        [1, "16.03.2023", 1600000, 18000, "=C6-D6", "=Tranche_1!H15", "Silke Brandt / Beate Abele, 17.03.2023", "20.03.2023"],
+                        [2, "30.06.2023", 800000, 0, "=C7-D7", "=Tranche_2!H15", "Silke Brandt / Beate Abele, 30.06.2023", "03.07.2023"],
                         ["Kontrolle", "", "=SUM(C6:C7)", "=SUM(D6:D7)", "=SUM(E6:E7)", "", "Bruttokapital = Netto-Liquidität + Gebühr", "=IF(C8=E8+D8,\"OK\",\"FEHLER\")"],
                     ],
                 },
@@ -1681,7 +1681,7 @@ CASE["documents"].extend(
                 "Nebentätigkeiten sind spätestens zwei Wochen vor Aufnahme in Textform mit Auftraggeber, Gegenstand und regelmäßigem Zeitumfang anzuzeigen. Eine Zustimmung ist nicht erforderlich, sofern keine Konkurrenztätigkeit, kein Einsatz vertraulicher Informationen, keine Nutzung betrieblicher Systeme und keine Beeinträchtigung der Arbeitsleistung vorliegen. Die Arbeitgeberin kann eine Tätigkeit aus einem konkret benannten betrieblichen Grund untersagen oder mit Auflagen versehen."
             ),
             preexisting_clause=(
-                "Der Arbeitnehmer bezeichnet in Anlage E-1 das vor dem Arbeitsverhältnis öffentlich entwickelte Projekt FormKit helpers, Repository-Stand 8f21d91 vom 30. Juni 2020. FormKit helpers bleibt Vorbestand des Arbeitnehmers und ist unter der MIT-Lizenz veröffentlicht. Eine Verwendung in FiscusPilot richtet sich nach dem in Anlage E-1 wiedergegebenen Lizenztext; darüber hinaus werden keine ausschließlichen Rechte am Vorbestand eingeräumt. Individuell für die Arbeitgeberin geschaffene Adapter und Oberflächen fallen unter Abschnitt 8 dieses Vertrags."
+                "Der Arbeitnehmer bezeichnet in Anlage E-1 das vor dem Arbeitsverhältnis öffentlich entwickelte Projekt FormKit helpers, Repository-Stand 8f21d91 vom 30. Juni 2020. FormKit helpers bleibt Vorbestand des Arbeitnehmers und ist unter der MIT-Lizenz veröffentlicht. Eine Verwendung in FiscusPilot richtet sich nach dem in Anlage E-1 wiedergegebenen Lizenztext; darüber hinaus werden keine ausschließlichen Rechte am Vorbestand eingeräumt. Individuell für die Arbeitgeberin geschaffene Adapter und Oberflächen fallen unter Abschnitt 9 dieses Vertrags."
             ),
             oss_clause=(
                 "Komponenten mit MIT-, BSD- oder Apache-2.0-Lizenz dürfen ohne Einzelfreigabe verwendet werden, wenn sie auf der jeweils aktuellen Allowlist stehen und mit Version, Quelle und Lizenztext im NOTICE-Verzeichnis dokumentiert werden. Andere Lizenzen, insbesondere GPL-, AGPL-, LGPL-, MPL- oder quelloffene Lizenzen mit zusätzlichen Nutzungsbeschränkungen, bedürfen vor dem ersten Commit einer Freigabe durch Engineering und Legal."
@@ -1729,7 +1729,7 @@ CASE["documents"].extend(
             probation="Die ersten sechs Monate gelten als Probezeit; die Kündigungsfrist beträgt in dieser Zeit zwei Wochen.",
             notice="Im Anschluss an die Probezeit gilt eine Frist von drei Monaten zum Monatsende. Gesetzlich längere Fristen zugunsten des Arbeitnehmers bleiben unberührt und gelten auch für dessen Eigenkündigung.",
             ip_clause=(
-                "An Arbeitsergebnissen, die der Arbeitnehmer aufgrund einer dokumentierten Aufgabe für Datenimporte, Schnittstellen oder FiscusPilot-Module erstellt, erhält die Arbeitgeberin ausschließliche, weltweite und zeitlich unbeschränkte Nutzungsrechte für Vervielfältigung, Bearbeitung, Verbindung, Verbreitung, Bereitstellung als Dienst, Unterlizenzierung und Übertragung zusammen mit dem jeweiligen Produkt. Nicht erfasst sind allgemein einsetzbare Methoden, abstrakte Datenmodelle und Werkzeuge, die der Arbeitnehmer außerhalb konkreter Aufgaben ohne Unternehmensdaten entwickelt; sobald solche Bestandteile in ein betriebliches Repository übernommen werden sollen, ist Abschnitt 9 anzuwenden."
+                "An Arbeitsergebnissen, die der Arbeitnehmer aufgrund einer dokumentierten Aufgabe für Datenimporte, Schnittstellen oder FiscusPilot-Module erstellt, erhält die Arbeitgeberin ausschließliche, weltweite und zeitlich unbeschränkte Nutzungsrechte für Vervielfältigung, Bearbeitung, Verbindung, Verbreitung, Bereitstellung als Dienst, Unterlizenzierung und Übertragung zusammen mit dem jeweiligen Produkt. Nicht erfasst sind allgemein einsetzbare Methoden, abstrakte Datenmodelle und Werkzeuge, die der Arbeitnehmer außerhalb konkreter Aufgaben ohne Unternehmensdaten entwickelt; sobald solche Bestandteile in ein betriebliches Repository übernommen werden sollen, ist Abschnitt 10 anzuwenden."
             ),
             side_activity_clause=(
                 "Die bereits mitgeteilte selbständige Beratung unter der Bezeichnung LedgerLens Analytics ist bis zu sechs Stunden pro Woche gestattet. Sie darf weder für Steuerkanzleien oder Softwareanbieter aus dem Kunden- und Wettbewerberkreis der Arbeitgeberin erbracht werden noch Quellcode, Datenmodelle oder Arbeitsmittel der Arbeitgeberin nutzen. Der Arbeitnehmer übermittelt quartalsweise eine Liste der Auftraggeber und zeigt wesentliche Änderungen vorab an; andere Nebentätigkeiten bedürfen der Zustimmung in Textform."

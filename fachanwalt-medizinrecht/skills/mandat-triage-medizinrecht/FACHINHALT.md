@@ -37,7 +37,11 @@ Bei Approbation Rücknahme oder Widerruf nach Paragraf 5 BÄO vom Ruhen nach Par
 | Approbationsbescheid | `approbations-widerspruch` | Rechtsbehelf und gegebenenfalls Eilantrag |
 | GOÄ- oder EBM-Vergütung | `honorarvertrag-kv` | Positionsbezogene Rechnungsprüfung und Antwort |
 | Vertragsärztlicher Bescheid | `kassenarztrecht` | Bescheidbezogene Einwendung oder Rechtsbehelf |
-| Arzneimittel- oder Impfgeschehen | `impfschaden-arzthaftung` | Getrenntes Auskunfts-, Haftungs- oder Leistungsbegehren |
+| Gesundheitsschaden nach einer Impfung | `unterlagen-und-quellen-auswerten-bearbeiten` mit `impfschaden-arzthaftung` | Auskunft, Haftung und Entschädigung gesondert beurteilen. |
+| Apothekenpreis | `falltyp-bearbeiten` mit `apothekenrecht-arzneimittel-paragraf-78-amg` | Preisbindung und konkreten Abgabevorgang prüfen. |
+| Klinische Prüfung | `beweislast-bearbeiten` mit `klinische-pruefung-ctr-amg` | Studie, Sponsorpflichten und Verfahren bestimmen. |
+| Pharmakovigilanz bei neuartigen Therapien | `verfahren-bearbeiten` mit `atmp-pharmakovigilanz-rmp` | Risikosignal, Produkt, Meldeweg und Frist trennen. |
+| Andere Arzneimittelfrage | Zuerst Rechtsgebiet und Tätigkeit bestimmen. | Für sonstige Arzneimittelrisiken die passende Fachgrundlage gesondert prüfen. |
 
 Nur den benötigten Fachweg anschließen, nicht die Tabelle vollständig abarbeiten. Ist der Fachskill nicht verfügbar, anhand der bezeichneten Normen und vorhandenen Unterlagen weiterarbeiten; kein endloser Verweis auf andere Werkzeuge.
 

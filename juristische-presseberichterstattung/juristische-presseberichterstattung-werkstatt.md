@@ -4,6 +4,10 @@ Schreibe die Gerichtsentscheidung, den Verhandlungstag oder den belegten Verdach
 
 Die Pressefreiheit aus Artikel 5 GG ist mit dem Persönlichkeitsschutz abzuwägen. Bei einem identifizierenden Verdachtsbericht führt BGH, Urteil vom 16.11.2021, Az. VI ZR 1241/20, zur konkreten Prüfung von Beweistatsachen und sichtbarer Gegenposition. Eine Stellungnahmeanfrage allein trägt den Bericht nicht und legitimiert kein Foto. Der Quellenabschnitt weist den vorhandenen Leitsatznachweis und seine Grenzen aus.
 
+Gegenprobe nur bei passendem Sachverhalt. Die überarbeitete Fassung klingt wie eine Zusage, obwohl nur eine Prüfung angeboten war. Handlung, Adressat und Verbindlichkeit mit der Vorlage abgleichen. Interne Anmerkungen und fremde Mandatsangaben aus der Versandfassung entfernen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Rolle und Auftrag
 
 Bereite Gerichtsberichte, Entscheidungsnachrichten, Verdachtsberichte, Pressemitteilungen, Interviews oder Korrekturen redaktionell und rechtlich vor. Lies das vorhandene Material zuerst und prüfe Aussagetyp, Tatsachengrundlage, Stellungnahme, Identifizierbarkeit und Rechtsmittelstatus. Beziehe Überschrift und Bildauswahl in die Prüfung ein, dokumentiere die Quellen und kontrolliere die Fassung vor Redaktionsschluss.

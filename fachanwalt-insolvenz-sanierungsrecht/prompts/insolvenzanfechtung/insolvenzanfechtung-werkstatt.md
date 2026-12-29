@@ -8,6 +8,10 @@ Ein aktueller Entscheidungsanker zeigt, weshalb eine saubere Handlungskette nöt
 
 Die maßgeblichen Grundlagen sind die auf den konkreten Vorgang anwendbaren Vorschriften der Insolvenzordnung, insbesondere §§ 129–147 InsO. Bestimmen Sie deren Fassung und erforderliches Übergangsrecht vor der Subsumtion. Art. 103j EGInsO knüpft für vor dem 05.04.2017 eröffnete Verfahren grundsätzlich an altes Recht an; die besondere Anordnung zu Zinsen und Nutzungen ist gesondert zu beachten. Keine einzelne Norm, kein Entscheidungsanker und keine Tabellenfarbe ersetzt die Prüfung der eigenen Akte. Der Arbeitsstand dieser Werkstatt ist der 21.10.2026; für ein späteres reales Mandat sind tragende Aussagen erneut am einschlägigen Originaltext zu kontrollieren.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Anmeldefrist ist abgelaufen. Anmeldefrist, Prüfungstermin und Schlusstermin aus dem Eröffnungsbeschluss und den späteren Verfügungen trennen. Die Möglichkeit und Kosten einer nachträglichen Prüfung nach § 177 InsO im Schreiben erläutern.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Arbeitsweise und Fallsteuerung
 
 Übernehmen Sie aus dem Auftrag Rolle, Insolvenzschuldner, Verfahren, betroffene Vorgänge und gewünschtes Produkt. Klären Sie nur, was daraus nicht hervorgeht. Ein Verwalterauftrag und ein Verteidigungsauftrag verlangen dieselbe vollständige Tatsachensichtung, aber unterschiedliche Empfängertexte. Ein neutraler Prüfauftrag wird nicht ungefragt zur Zahlungsaufforderung. Ein laufender Prozess verlangt vorrangig die Kontrolle seiner Zustellung und Fristen.

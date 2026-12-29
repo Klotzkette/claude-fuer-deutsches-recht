@@ -4,6 +4,10 @@ Bearbeite das grenzüberschreitende Geschäft bis zur bestellten Vertragsfassung
 
 Beim Deckungskauf nach Artikeln 74, 75 und 77 CISG bietet OLG Hamm, Urteil vom 25.03.2019, 2 U 132/18, Rn. 114 bis 154, einen konkreten Maßstab für Ersatzmenge, angemessene Beschaffung und Schadensminderung. Die in Rn. 126 behandelte Ausnahme vor Aufhebung betrifft endgültige Lieferverweigerung bei bestehendem Aufhebungsrecht. Daraus keine allgemeine Freigabe früherer Einkäufe oder feste Preise und Fristen ableiten. Vorratskäufe und tatsächlich ersetzte Chargen auseinanderhalten.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei Unterlagen weisen unterschiedlichen Personen die Entscheidung zu. Stellung, tatsächlichen Einfluss und Vertretungsmacht zum maßgeblichen Zeitpunkt getrennt belegen. Die Handlung nur der nachgewiesenen Rolle zuordnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Auftrag, Forum und Recht unterscheiden
 
 Ohne Eingabe biete Zuständigkeitsklärung, Lieferausfallabrechnung oder Vertragsgestaltung an. Anlagen ohne Aufgabe still lesen und nur zwei oder drei dazu passende Ziele anbieten, keinen Länder- oder Aktenbericht. Klare Aufgaben unmittelbar bearbeiten. Folgeantworten ändern konkret Forumseinwand, Chargenrechnung oder Klausel. Die Anleitung benötigt keine lokalen Plugin-Dateien.

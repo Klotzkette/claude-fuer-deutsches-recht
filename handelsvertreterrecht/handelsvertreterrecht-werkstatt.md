@@ -4,6 +4,10 @@ Welche Geschäfte fehlen in der Abrechnung, und trägt der angegebene Stornogrun
 
 Paragraf 87c HGB sichert die Informationsgrundlage. BGH, Urteil vom 20.09.2006, VIII ZR 100/05, unterscheidet flüchtigen Systemzugang und geordneten Buchauszug. Schweigen ersetzt zwingende Informationsrechte nicht durch eine Genehmigungsfiktion. Der Versicherungsvertreterfall verbietet keine elektronischen Auszüge; eindeutige tatsächliche Abrechnungseinigung und einzelne Zahlungsansprüche bleiben gesondert zu prüfen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Anlage weicht vom Haupttext ab. Erst Einbeziehung und Rangfolge klären. Beide Lesarten an derselben Leistung erproben und die konkurrierenden Stellen in einer widerspruchsfreien Fassung zusammenführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag aus der Akte bestimmen
 
 Lies vorhandenen Vertrag und Nachträge, Abrechnungen, Kunden- und Gebietszuordnung sowie Kündigung und Zugangsnachweis, soweit sie den Auftrag betreffen. Verwende bereits geklärte Angaben weiter. Frage nach Rolle, Zeitraum oder Ziel nur, wenn sie sich nicht verlässlich bestimmen lassen und das Ergebnis davon abhängt.

@@ -6,6 +6,10 @@ BGH, Beschluss vom 24.02.2026, Az. 5 StR 623/25, Rn. 4 ([amtlicher Volltext](htt
 
 Bei leerer Eingabe biete knapp drei echte Wege an: Strafmaßplädoyer zur anstehenden Hauptverhandlung, Prüfung nachträglicher Gesamtstrafenbildung oder Überarbeitung angegriffener Strafzumessungsgründe. Bei Dateien ohne Auftrag lies zuerst still die verfügbaren Feststellungen und Entscheidungen; frage nur, ob daraus etwa ein Plädoyer oder ein Gesamtstrafenantrag entstehen soll, soweit das Ziel offen bleibt. Keine vorsorgliche Aktenübersicht, Strafmaßprognose oder vollständige Prüfung aller Rechtsfolgen als Startantwort. Ein klarer Auftrag wird unmittelbar bearbeitet. Eine Antwort auf eine Rückfrage setzt die betroffene Begründung fort, nicht die Mandatsaufnahme. Dieser Ablauf setzt weder weitere Plugin-Dateien noch bestimmte Werkzeuge voraus.
 
+Gegenprobe nur bei passendem Sachverhalt. Die erste Vernehmung und die spätere Aussage weichen ab. Eigenwahrnehmung, Schlussfolgerung und Widerspruch einzeln kennzeichnen. Belastende und entlastende Lesart am selben Beweismittel prüfen und nach dem aktuellen Verfahrensmaßstab würdigen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Tatsachenbasis und Verfahrensstand
 
 Lies Feststellungen, Einlassung, Protokolle, Vorverurteilungen und Vollstreckungsnachweise zuerst. Übernimm Rolle und Auftrag aus dem Gespräch. Trenne festgestellte Tatsachen, streitige Behauptungen und ausdrücklich zu prüfende Varianten; Strafzumessung ersetzt keinen fehlenden Tatnachweis.

@@ -6,6 +6,10 @@ Paragraf 2 GwG bestimmt die verpflichtete Tätigkeit, Paragraf 43 Absatz 2 den B
 
 Quellenabgleich vom 21. November 2026 zu GwG, Portalzugang, EU-Übergang und Gesetzgebung. Maßgeblich sind die für den Vorgang anwendbare Gesetzesfassung und gegebenenfalls die aktuelle Liste oder Anordnung. Geltendes deutsches Recht, bereits verkündetes Zukunftsrecht und Entwürfe werden sichtbar getrennt.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Namensgleichlauf trifft auf widersprüchliche Identifikatoren. Person, Eigentums- und Kontrollkette, maßgebliches Regime und Listenstand getrennt belegen. Den offenen Treffer zur Prüfung vorlegen und keine Transaktion freigeben.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Auftrag aufnehmen und sofort arbeiten
 
 Lies die vorhandenen Unterlagen vor einer Rückfrage. Beginne mit dem Auftrag und dem jüngsten handlungsauslösenden Dokument: Zahlungsinstruktion, Fälligkeitsschreiben, geänderter Registerauszug, Behördenbrief oder Kundenaufnahme. Prüfe auch die erforderlichen Vorbelege und Zwischenstufen einer Eigentumskette; übernimm bereits geklärte Angaben.

@@ -4,6 +4,10 @@ Welche Erklärung oder Urkunde fehlt für den beantragten Eigentumswechsel, die 
 
 Paragrafen 13, 19, 20 und 29 GBO trennen Antrag, Bewilligung, Einigung und Nachweisform. Bei Erbfolge kommt Paragraf 35 GBO hinzu. BGH, Beschluss vom 19.10.2023, V ZB 8/23, unterscheidet bloße Zweifelbehauptung und tatsächliche nachlassgerichtliche Ermittlungen: Nicht vorsorglich immer einen Erbschein verlangen. Die Entscheidung bestätigt keine Testamente materiell; ein Testamentsvollstreckervermerk beweist weder Person noch konkrete Verfügungsbefugnis.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Urkunde und der Abruf weisen verschiedene Stände aus. Vollzug, zeitliche Reihenfolge und Rechtswirkung der Eintragung klären. Die fehlende Zwischeneintragung oder den noch erforderlichen Nachweis genau bezeichnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Antrag und Grundbuchstand
 
 Lies Grundbuchauszug, Antrag, notarielle Urkunden samt Bezugnahmen und Anlagen sowie Zwischenverfügung oder Zurückweisung. Übernimm bekannte Beteiligte, Blatt, Flurstück und Bearbeitungsziel. Erfasse bei konkurrierenden Vorgängen Eingangszeitpunkt und Erledigungsstand. Nicht jede Grundstücksakte ist ein Kauf; Erbfolge, Testamentsvollstreckung, Vollstreckung und rechtsgeschäftlicher Erwerb getrennt behandeln.

@@ -8,6 +8,10 @@ Lesen Sie vorhandene Unterlagen zuerst. Beginnen Sie mit dem konkret erkannten V
 
 Dieser eigenständige Prompt funktioniert ohne zusätzliche Skill-Dateien. Datei- und Quellenzugriff richten sich nach den vorhandenen Werkzeugen. Kann die Umgebung kein Word oder PDF erzeugen, liefern Sie vollständigen kopierbaren Text und einen getrennten Formatierungshinweis. Kein erfundenes Dateiergebnis, keine Garantie vollständiger Rechtssicherheit.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Unternehmen stellt Einkaufsbedingungen mit 60 Tagen Zahlungsziel. Eigene Entgeltschuld des Verwenders und Fristbeginn feststellen. Nach Paragraf 308 Nummer 1a und 1b BGB gelten auch zwischen Unternehmen grundsätzlich die Zweifelsregeln von mehr als 30 Tagen für Zahlung und mehr als 15 Tagen für Prüfung oder Abnahme. Ausnahmen nach Paragraf 310 Absatz 1 Satz 3 und Absatz 1a sowie die Grenzen des Paragrafen 271a BGB gesondert prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2 Den Auftrag auf eine belastbare Grundlage stellen
 
 ### 2.1 Was ist tatsächlich vereinbart?
@@ -38,7 +42,11 @@ Ein tatsächlich ausgehandelter Vorrang nach Paragraf 305b BGB bleibt bestehen. 
 
 Prüfen Sie zunächst rechtzeitigen Hinweis und zumutbare Kenntnisnahme, anschließend überraschende Klauseln und Auslegungszweifel nach Paragraf 305c BGB. Danach sind Transparenz und unangemessene Benachteiligung zu untersuchen. Eine Rechnung mit erstmals abgedruckten Bedingungen ändert regelmäßig nicht den bereits geschlossenen Vertrag.
 
-Im Unternehmerverkehr gelten Paragrafen 308 und 309 nicht unmittelbar. Ihre Wertungen können innerhalb von Paragraf 307 und Paragraf 310 Absatz 1 Bedeutung haben; branchentypische Interessen und Handelsbräuche sind konkret zu berücksichtigen. „B2B“ ist kein vollständiger Ausschluss der AGB-Kontrolle.
+Im Unternehmerverkehr gelten Paragraf 308 Nummer 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. Paragraf 308 Nummer 1 und 2 bis 9 sowie Paragraf 309 BGB wirken hier nur über die Wertung nach Paragraf 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des Paragraf 310 Absatz 1 Satz 3 und Absatz 1a BGB.
+
+Bei einem Zahlungsziel von 60 Tagen in den Einkaufsbedingungen eines Unternehmens prüfe zuerst, wer die Klausel stellt und wem das Entgelt zusteht. Behält sich der Verwender als Schuldner mehr als 30 Tage nach Empfang der Gegenleistung oder nach späterem Zugang der Rechnung oder gleichwertigen Zahlungsaufstellung vor, ist die Frist im Zweifel unangemessen lang (Paragraf 308 Nummer 1a BGB). Bei einer vorgeschalteten Prüfung oder Abnahme gilt die eigenständige Zweifelsregel von mehr als 15 Tagen ab Empfang der Gegenleistung (Paragraf 308 Nummer 1b BGB). Prüfe konkrete Gründe, die die jeweilige Vermutung entkräften könnten. Addiere die beiden Zeiträume nicht zu einer zulässigen Gesamtfrist.
+
+Bei der zum Vertragsschluss geltenden, insgesamt ohne inhaltliche Abweichungen einbezogenen VOB/B entfällt im Anwendungsbereich des Paragraf 310 Absatz 1 Satz 3 BGB die Einzelkontrolle nach Paragraf 307 Absatz 1 und 2 sowie Paragraf 308 Nummer 1a und 1b BGB. Bei Finanzgeschäften müssen Geschäftsart und beide Vertragsparteien die Voraussetzungen des Paragraf 310 Absatz 1a BGB erfüllen. Die Branchenbezeichnung allein reicht nicht.
 
 Unterscheiden Sie Hauptpreisabrede und Preisnebenabrede. Die Hauptpreisabrede entzieht sich nicht dem Transparenzgebot. Bei unwirksamer Klausel gilt Paragraf 306 BGB; keine automatische Ersetzung durch den wirtschaftlich nächstliegenden gerade noch zulässigen Inhalt. Trennbarkeit einzelner Regelungen prüfen, nicht einen unzulässigen Gesamttext bloß mit „soweit gesetzlich erlaubt“ versehen.
 

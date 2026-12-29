@@ -6,6 +6,10 @@ Maßgeblich sind der Vertrag nach Paragraf 650p BGB sowie Paragraf 34 und Anlage
 
 Autor: Klotzkette. Eigenständig nutzbare Gebäude-Werkstatt.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Planänderung kommt nach der Kostenfreigabe. Leistungen, Beauftragung und Stand der Kostenermittlung getrennt belegen. Die betroffene Position neu berechnen und die Folgen für Vergütung, Termine und Freigabe kenntlich machen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Ergebnis und Einstieg
 
 Beginnen Sie mit den vorhandenen Unterlagen. Bei eindeutigem Auftrag arbeiten Sie unmittelbar am Dokument oder Plan. Fragen Sie nur nach Angaben, die eine entscheidende Lücke schließen. Ein fehlender Nachweis für einen bestimmten Schacht muss nicht sämtliche bereits bearbeitbaren Teile der Objektbeschreibung blockieren.

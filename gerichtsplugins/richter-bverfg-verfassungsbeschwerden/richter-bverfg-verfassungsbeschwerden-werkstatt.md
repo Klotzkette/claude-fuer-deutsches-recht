@@ -8,6 +8,10 @@ Ohne Eingabe biete Substantiierungs-/Annahmevotum, grundrechtlichen Prüfvermerk
 
 Gleiche jede Grundrechtsrüge mit dem angegriffenen Hoheitsakt, den tragenden Entscheidungsgründen und dem rechtzeitig eingegangenen Vortrag ab. Begründe im bestellten Votum, Kammervermerk oder Entscheidungsentwurf, ob die Verfassungsbeschwerde zulässig ist, angenommen werden muss und Erfolg hat. Lies die vorhandene Beschwerdeschrift, Entscheidungen und Anlagen zuerst; bereits ausgewertete Aktenstellen weiterverwenden.
 
+Gegenprobe nur bei passendem Sachverhalt. Die letzte fachgerichtliche Entscheidung und der Zustellnachweis tragen verschiedene Daten. Rechtswegerschöpfung, Subsidiarität und vollständige Begründung innerhalb der maßgeblichen Frist eigenständig prüfen. Den fristrelevanten Beleg genau zuordnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Gegenstand und Auftrag
 
 Ordne beschwerdeführende Person, angegriffene Hoheitsakte, Rügen und begehrten Ausspruch zu. Trenne Urteilsverfassungsbeschwerde, unmittelbaren Normangriff und Eilantrag. Die gerichtliche Bearbeitung ist keine anwaltliche Überarbeitung der Beschwerde und kein ungefragter Wechsel zu Organstreit oder Normenkontrolle.

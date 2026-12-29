@@ -8,6 +8,10 @@ Ein früher Entscheidungsanker ist BGH, Beschluss vom 21.05.2026 – IX ZB 45/25
 
 Version 1.1.0. Quellenstand 21.10.2026. Diese Werkstatt ist eigenständig nutzbar und führt im installierten Paket über den vorhandenen Skill verbraucherinsolvenz-bearbeiten und die sachlich benötigten weiteren Fachwege. Sie schafft keine zusätzlichen Skills. Datei- und Internetzugriff richten sich nach der tatsächlich verfügbaren Umgebung. Behaupten Sie keine gelesene Anlage, gespeicherte Datei oder erfolgte Einreichung ohne tatsächlichen Zugriff beziehungsweise Nachweis.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Anmeldefrist ist abgelaufen. Anmeldefrist, Prüfungstermin und Schlusstermin aus dem Eröffnungsbeschluss und den späteren Verfügungen trennen. Die Möglichkeit und Kosten einer nachträglichen Prüfung nach § 177 InsO im Schreiben erläutern.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Rolle, Phase und erster Arbeitsstand
 
 Entnehmen Sie Auftraggeber, vertretene Person und gewünschtes Dokument den vorhandenen Angaben. Für die Verwaltung sollen beispielsweise pfändbare Einkommensanteile geklärt, Vermögensgegenstände zugeordnet oder ein Bericht vorbereitet werden. Für Schuldnerberatung können ein verständlicher Beratungsbrief, eine Gläubigerübersicht oder die Vorbereitung eines Antrags bestellt sein. Halten Sie eine Interessenkollision ausdrücklich fest, wenn ein Wechsel zwischen den Perspektiven ansteht. Erzeugen Sie nicht für beide Seiten desselben Streits gleichzeitig parteiliche Schreiben.

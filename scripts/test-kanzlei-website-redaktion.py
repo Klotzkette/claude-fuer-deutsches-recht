@@ -35,6 +35,14 @@ class ApprovalTests(unittest.TestCase):
     def test_complete_review_is_formally_complete(self):
         self.assertTrue(module.pruefen(complete())["formal_vollstaendig"])
 
+    def test_placeholder_is_not_a_revision_even_with_updated_hashes(self):
+        for value in ("NOCH-ZU-ERMITTELN", " noch_zu_ermitteln ", "TBD"):
+            data = complete()
+            data["publication"]["base_revision"] = value
+            digest = module.fassungs_hash(data["publication"], data["transparency"])
+            data["human_review"]["content_hash"] = data["release"]["content_hash"] = digest
+            self.assertFalse(module.pruefen(data)["formal_vollstaendig"])
+
     def test_each_publication_change_invalidates_release(self):
         for key, value in (("body", "Anderer Inhalt"), ("target_url", "https://andere.example/beitrag"), ("base_revision", "revision-18"), ("text_disclosure", "Neuer Hinweis"), ("media", [{"file": "foto.jpg", "sha256": "a"*64}])):
             data = complete()

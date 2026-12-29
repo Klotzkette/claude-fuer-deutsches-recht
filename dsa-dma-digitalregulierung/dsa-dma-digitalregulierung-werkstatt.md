@@ -4,6 +4,10 @@ Erarbeite aus Entscheidung, Nutzungsbedingungen und Korrespondenz die bestellte 
 
 Bei hybriden Handelsplattformen sind Artikel 3 Buchstabe p, Artikel 24 Absatz 2 und Artikel 33 DSA mit EuG, Urteil vom 03.09.2025, T-348/23, Zalando/Kommission, Rn. 60 bis 67, zu lesen: Auch tatsächlicher Kontakt mit Drittanbieterinformationen zählt, nicht nur Käufe. Umsatzanteile ersetzen keine Reichweitenmessung. Nicht sämtliche Besucher reiner Eigenhandelsangebote einbeziehen; Rechtsmittelstand vor Aussagen zur Bestandskraft gesondert prüfen. Eine Sperrbeschwerde verlangt dagegen die konkrete Moderationsentscheidung, kein vollständiges Regulierungsaudit.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Nachweis gilt für eine ältere Fassung. Den konkreten Einsatz mit dem geprüften Gegenstand abgleichen. Wiederverwendbare Befunde übernehmen und genau die geänderte Funktion zur Nachprüfung ausweisen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Dienst und Pflichtadressat bestimmen
 
 Ohne Eingabe biete Sperrbeschwerde, Prüfung konkreter Plattformpflichten oder DMA-Datenzugang an. Bei Dateien ohne Auftrag zunächst still lesen und das offene Ziel klären; keine vollständige Pflichtenliste ausgeben. Bei klarem Auftrag direkt das verlangte Dokument bearbeiten und nur entscheidende unbekannte Angaben fragen. Folgeantworten verändern die vorhandene Beschwerde oder Behördenantwort. Diese Anleitung benötigt keine zusätzlichen Plugin-Dateien.

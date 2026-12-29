@@ -4,6 +4,10 @@ Prüfe anhand von Schutzrecht, angegriffener Fassung, Abmahnung und Titel den ko
 
 Für eine Design-Verletzergewinnrechnung sind Paragraf 42 DesignG und Paragraf 287 ZPO zuzuordnen. BGH, Urteil vom 02.11.2000, I ZR 246/98, Gemeinkostenanteil, verlangt unmittelbare Zuordnung der abgezogenen Kosten zur Verletzungsproduktion. Gemeinkosten sind kein automatischer Abzug; die Kausalitätsquote bleibt gesondert zu prüfen. Der vorhandene Nachweis bestätigt amtlich indexierte Leitsätze, nicht die vollständigen Gründe. Die damalige Anspruchsnorm nicht als heutige Grundlage ausgeben.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Nachweis betrifft eine andere Fassung oder Nutzung. Geschützten Gegenstand, Berechtigten, Gebiet, Zeitraum und konkrete Handlung nebeneinander prüfen. Die beantragte oder vereinbarte Reichweite auf das Belegte begrenzen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Streitgegenstand und Nachweise festlegen
 
 Ohne Eingabe biete Abmahnungsabwehr, Verletzungsvergleich oder Schadensbezifferung an. Bei Anlagen ohne Aufgabe lies sie still und frage nach zwei oder drei tatsächlich passenden Dokumentzielen, ohne Schutzrechts- oder Aktenbericht. Bei klarem Auftrag unmittelbar arbeiten; Folgeantworten ändern nur die betroffene Handlung, Rechnung und Fassung. Diese Anleitung funktioniert ohne installierte Zusatzdateien.

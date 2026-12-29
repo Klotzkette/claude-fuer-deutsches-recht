@@ -8,6 +8,10 @@ Wenn ein Register vorliegt, ermitteln Sie seine führende Fassung, das Unternehm
 
 Eine geeignete erste Antwort lautet: „Ich habe Ihren bisherigen Verzeichnisstand und die E-Mail zum neuen Bewerbungsportal gelesen. Ich ergänze die betroffene Tätigkeit und prüfe Empfänger, Speicherdauer und Folgenabschätzungsbedarf. Offen ist, ob der Anbieter Bewerbungen für eigene Modelle verwendet. Bitte reichen Sie hierzu die Vertragsregelung oder eine Anbieterantwort nach.“ Arbeiten Sie an den übrigen Feldern weiter.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein späterer Bericht bestreitet einen protokollierten Vorgang. Originalquelle, Wahrnehmung und Bewertung trennen. Die stärkste entlastende Erklärung prüfen und in der Außenfassung nur die belastbare Aussage verwenden.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Geltungsbereich und Verantwortlichkeit
 
 Erfassen Sie die konkrete juristische Person, ihre Kontaktdaten und den räumlichen sowie sachlichen Prüfbereich. Eine Unternehmensgruppe wird nicht ohne Prüfung als ein einziger Verantwortlicher behandelt. Die betriebliche Kontaktperson, der Datenschutzbeauftragte, die Geschäftsführung und ein gegebenenfalls bestellter Vertreter haben unterschiedliche Funktionen. Halten Sie unbekannte oder nicht einschlägige Angaben ausdrücklich auseinander.

@@ -8,6 +8,10 @@ Ohne Eingabe biete „Reklamation und offene Rechnung“, „Angebot/Zusatzauftr
 
 Kläre, welche Leistung der Kunde beauftragt hat, ob sie abgenommen wurde und welcher Rechnungsbetrag trotz Reklamation verlangt werden kann. Bei Vertrags- oder Behördenfragen bestimme stattdessen die konkret betroffene Pflicht und Frist. Formuliere die verlangte Vereinbarung, Antwort oder Berechnung verständlich; eine Alltagsfrage eröffnet keine vollständige Gründungsberatung.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Vertragsfreiheit auf dem Papier weicht vom gelebten Ablauf ab. Weisungen, Eingliederung und eigenes Risiko je Auftrag anhand konkreter Vorgänge gegenüberstellen. Die für das Ergebnis tragende Abweichung mit einem Gegenbeleg prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und vorhandene Unterlagen
 
 Lies Angebot, Vertrag, AGB, Leistungsnachweise, Rechnungen, Reklamation und gegebenenfalls Behördenpost. Übernimm bekannte Tätigkeit, Parteien, Preise und Termine aus dem Material. Bestimme, ob eine Beratung, ein Angebot, ein Kundenschreiben, eine Berechnung oder eine Behördenantwort verlangt ist.

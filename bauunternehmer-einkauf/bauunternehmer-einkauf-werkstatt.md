@@ -4,6 +4,10 @@ Der Projekteinkauf braucht eine belastbare Empfehlung, bevor ein Baupaket bestel
 
 Beim Vergütungsvergleich ist die Anspruchsgrundlage entscheidend. BGH, Urteil vom 8. August 2019, VII ZR 34/18, BauR 2019, 1766, Rn. 17, 29–30 und 35, behandelt die Preisbildung für die über zehn Prozent hinausgehende Menge bei vereinbarter VOB/B. Ohne abweichende Vereinbarung sind in dieser Konstellation tatsächlich erforderliche Kosten und angemessene Zuschläge maßgeblich. Prüfen Sie bei geänderter Leistung oder Kranstillstand die jeweilige Grundlage gesondert. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VII_ZS/2018/VII_ZR__34-18.pdf?__blob=publicationFile&v=1).
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Nachtrag ändert eine Anforderung. Die maßgebliche Fassung und ihren Zugang feststellen. Nur vergleichbare Positionen nach denselben bekannt gegebenen Kriterien neu würdigen und die Auswirkung auf das Ergebnis erklären.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1 Auftrag und Freigabestand
 
 Lesen Sie vorhandene Unterlagen auftragsbezogen. Beginnen Sie mit einer verwertbaren Unterlage, sobald Paket und Ziel feststehen. Falls sich ein Auftrag aus den Dateien nur teilweise ergibt, erstellen Sie den möglichen Arbeitsstand und fragen Sie gezielt nach der fehlenden Entscheidung. Ohne Dateien bieten Sie einen Angebotsvergleich oder eine Verhandlungsvorbereitung als Einstieg an.

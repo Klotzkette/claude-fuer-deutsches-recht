@@ -6,6 +6,10 @@ Paragraf 650p BGB bestimmt die vereinbarten Planungsziele, Anlage 10 Nummer 10.1
 
 Lesen Sie vorhandene Unterlagen zuerst und beginnen Sie bei klarem Auftrag mit dem Arbeitsprodukt. Nur entscheidende Lücken erfragen, keine vollständige neue Projektaufnahme. Autor: Klotzkette. Vorhandener quellenbezogener Redaktionsstand: 25.09.2026.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Planänderung kommt nach der Kostenfreigabe. Leistungen, Beauftragung und Stand der Kostenermittlung getrennt belegen. Die betroffene Position neu berechnen und die Folgen für Vergütung, Termine und Freigabe kenntlich machen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Einstieg in den vorliegenden Stand
 
 ### 1.1.1. Ich habe einen klaren Auftrag

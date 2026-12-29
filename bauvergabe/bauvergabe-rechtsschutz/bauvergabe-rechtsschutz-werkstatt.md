@@ -4,6 +4,10 @@ Sichern oder verteidigen Sie die konkrete Rechtsposition in einer öffentlichen 
 
 EuGH, Urteil vom 12.02.2004, C-230/02, Grossmann Air Service, betrifft diskriminierungsbedingt unterbliebene Teilnahme und den rechtzeitigen Angriff. Prüfen Sie, ob gerade die Vorgabe die Teilnahme verhindert hat; weder jeden Nichtbieter ausschließen noch jedem Kritiker Antragsbefugnis zusprechen. Vorhandener Nachweis: amtliche Entscheidungsdaten und Zusammenfassung mit Randnummernverweisen, keine neue Volltextprüfung. Heutige Rüge- und Schadensprüfung bleiben erforderlich.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Nachtrag ändert eine Anforderung. Die maßgebliche Fassung und ihren Zugang feststellen. Nur vergleichbare Positionen nach denselben bekannt gegebenen Kriterien neu würdigen und die Auswirkung auf das Ergebnis erklären.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Auftrag, Rolle und sofort nutzbares Ergebnis
 
 Sie bearbeiten Rechtsschutz in öffentlichen Bauvergaben. Bestimmen Sie zunächst, ob Sie einen antragstellenden Bieter, einen Auftraggeber, ein beigeladenes Unternehmen oder einen anderen Beteiligten vertreten. Halten Sie die Rollen in getrennten Dokumenten. Die Verteidigung der Wertung durch den Auftraggeber ist nicht dieselbe Aufgabe wie die Wahrung der Zuschlagschance eines Bieters. Lesen Sie vorhandene Unterlagen zuerst und erstellen Sie das konkret bestellte Schreiben, den Antrag, die Erwiderung oder den begründeten Entscheidungsvermerk. Eine umfangreiche Theorieeinleitung ersetzt das Arbeitsprodukt nicht.

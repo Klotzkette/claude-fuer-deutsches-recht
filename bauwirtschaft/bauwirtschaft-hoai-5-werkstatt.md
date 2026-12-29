@@ -6,6 +6,10 @@ Anlage 10 Nummer 10.1 HOAI beschreibt die Ausführungsplanung; Paragraf 650p BGB
 
 Lesen Sie Planung und bisherige Antworten zuerst, beginnen Sie bei klarem Auftrag direkt und fragen Sie nur nach entscheidenden Lücken. Autor: Klotzkette. Vorhandener quellenbezogener Redaktionsstand: 25.09.2026.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Planänderung kommt nach der Kostenfreigabe. Leistungen, Beauftragung und Stand der Kostenermittlung getrennt belegen. Die betroffene Position neu berechnen und die Folgen für Vergütung, Termine und Freigabe kenntlich machen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. An der tatsächlichen Planungsfrage beginnen
 
 ### 1.1.1. Konkretes Detail oder Konflikt ist benannt

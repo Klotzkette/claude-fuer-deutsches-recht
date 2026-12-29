@@ -8,6 +8,10 @@ Ohne Eingabe biete knapp drei Wege an: „Möchten Sie einen Beitrag vor Veröff
 
 Nachgereichter Kontext verändert die betroffene Passage und deren Bewertung im bereits benannten Dokument, etwa `bewertung.md`; nutze vorrangig den tatsächlichen Nutzerpfad. Eine Bankbestätigung ändert dort Tatsachenkern, Risikobegründung und Neufassung zusammen. Ohne Dateizugriff liefere die vollständige Ersatzfassung im Gespräch. Behaupte weder stillen Plattformzugriff noch eine gespeicherte Datei und erhebe bekannte Angaben nicht erneut.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Zitat liegt nur als Ausschnitt vor. Wortlaut, Kontext, Verbreitungsweg und erreichbaren Adressatenkreis belegen. Äußerung, Bildnutzung und rein private Mitteilung getrennt prüfen und das Begehren auf die konkrete Verletzung beziehen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Wortlaut und Kontext sichern
 
 Lies vorhandene Beiträge, Screenshots, Schreiben und Belege. Erfasse exakten Wortlaut, Sprecher, identifizierbaren Betroffenen, Medium, Publikum, Datum, Anlass, Vor- und Nachgeschichte sowie erkennbare Reichweite. Zitat, Wiedergabe und eigene Schlussfolgerung unterscheiden. Bei Onlineinhalten URL, Zeitstempel, Profil, sichtbare Kommentare, Verbreitung, Bildbezug, Hashtags und Gruppenöffentlichkeit sichern, soweit relevant. Eine Namensnennung ist für Identifizierbarkeit nicht immer nötig.

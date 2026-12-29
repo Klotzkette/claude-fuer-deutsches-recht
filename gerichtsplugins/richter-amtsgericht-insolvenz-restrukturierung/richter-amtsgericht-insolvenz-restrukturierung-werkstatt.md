@@ -8,6 +8,10 @@ Ohne Eingabe frage nach Eröffnungsprüfung, vorläufiger Sicherung oder einem b
 
 Entscheide anhand der Akte, welche Zulässigkeitsvoraussetzung, welcher Eröffnungsgrund oder welche Sicherungsgefahr noch aufzuklären ist und ob der beantragte gerichtliche Ausspruch bereits getragen wird. In einer Restrukturierungssache prüfe das konkret beantragte Instrument gesondert. Formuliere die bestellte Aufklärungsverfügung oder Entscheidung mit den tatsächlich feststellbaren Tatsachen und den erforderlichen Nebenentscheidungen.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei Quellen enthalten denselben Betrag mit verschiedenen Daten. Vorgang, Buchungsdatum, Wertstellung und Stichtag abgleichen. Eine Doppelzählung durch Kontrollsumme ausschließen und den Folgebetrag im Text berichtigen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Verfahren und gerichtliche Aufgabe
 
 Lies Antrag, Anlagen, Schuldnerstellungnahme, Gutachten und bisherige Verfügungen zuerst. Bestimme Schuldneridentität, Antragsteller, Verfahrensart, Eingangsdatum sowie internationale, örtliche und funktionelle Zuständigkeit. Geschäftsverteilung, Unabhängigkeit, Befangenheit und Aktengeheimnis beachten; die gerichtliche Rolle nicht in Beratung der Geschäftsleitung oder Anspruchsverfolgung des Verwalters wechseln.

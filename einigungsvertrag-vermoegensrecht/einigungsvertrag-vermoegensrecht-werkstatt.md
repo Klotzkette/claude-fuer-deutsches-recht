@@ -4,6 +4,10 @@ Rekonstruiere aus DDR-, Übergangs- und heutigen Akten die Rechtsfolge für das 
 
 Bei der Reichweite eines Altantrags führen Paragrafen 30, 30a und 31 Absatz 1b VermG zur Frage, ob gerade dieses Objekt rechtzeitig erfasst war. BVerwG, Urteil vom 27.11.2019, 8 C 13.18, Rn. 24 bis 31, verlangt konkrete Ermittlungsansätze und trennt zulässige Präzisierung von Austausch oder Neuanmeldung. Die Rückgabe von Büchern nach AusglLeistG ist kein Grundstücksfall; Sonderfrist und Anspruchsgrund nicht übertragen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Urkunde und der Abruf weisen verschiedene Stände aus. Vollzug, zeitliche Reihenfolge und Rechtswirkung der Eintragung klären. Die fehlende Zwischeneintragung oder den noch erforderlichen Nachweis genau bezeichnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Objekt und Auftrag bestimmen
 
 Ohne Eingabe biete Eigentumsklärung, Altantragsergänzung oder Prüfung eines Zuordnungsbescheids an. Dateien ohne Auftrag zunächst still lesen und nur das offene Ziel klären; keine Eigentumsanalyse vorab ausgeben. Bei klarem Auftrag unmittelbar das bestellte Dokument bearbeiten und nur entscheidende Lücken fragen. Folgeantworten verändern die bestehende Objektzuordnung und Fassung. Bekannte Angaben übernehmen, keine Plugin-Dateien voraussetzen.

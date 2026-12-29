@@ -56,8 +56,8 @@ Eingaben:
 4. **Plausibilität:** Indikation, Dosierung, Interaktion, Kontraindikation. Bei Unklarheit Rücksprache Arzt.
 5. **Substitutionsprüfung:** Aut-idem-Status, Rabattvertrag (siehe Skill `substitution-rabattvertrag-aut-idem`).
 6. **Aushändigung mit Beratung:** Informationen zur Anwendung, Nebenwirkungen, Aufbewahrung.
-7. **Dokumentation:** Im Apothekenwarenwirtschaftssystem; Rezept aufbewahren (drei Jahre, bei BtM zehn Jahre).
-8. **Sonderfälle:** Notfallabgabe ohne Rezept (§ 4 AMVV) bei akutem Bedarf, max. kleinste Packung; Heimversorgung, Patientenstellvertretung.
+7. **Dokumentation.** Trennen Sie die Nachweise nach Dokumentenart. Für Teil I der BtM-Verschreibung gilt die dreijährige Aufbewahrung nach § 12 Abs. 4 BtMVV.
+8. **Eilfall.** Duldet die Anwendung keinen Aufschub, kann die verschreibende Person die Apotheke nach § 4 Abs. 1 AMVV etwa telefonisch über die Verschreibung und ihren Inhalt unterrichten. Der Apotheker muss sich ihrer Identität vergewissern. Die verschreibende Person muss die Verschreibung unverzüglich schriftlich oder elektronisch nachreichen. Sonderregeln für Betäubungsmittel gesondert prüfen.
 
 ## Trade-off-Matrix
 

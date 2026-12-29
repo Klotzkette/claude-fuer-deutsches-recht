@@ -4,6 +4,10 @@ Eine unerwünschte Gegenstimme ist noch keine Treuepflichtverletzung. Prüfe anh
 
 Paragraf 242 BGB ist im konkreten Gesellschaftsverhältnis anzuwenden. BGH, Urteil vom 12.04.2016, II ZR 275/14, begründet eine Zustimmungspflicht nur bei objektiv unabweisbarer Erforderlichkeit und Zumutbarkeit. Vorteilhaftigkeit und Mehrheitswille genügen nicht. Eine Blockade für Sondervorteile bedarf eigener Belege; im entschiedenen Fall war sie nicht festgestellt. Der Standortfall begründet keine allgemeine Finanzierungs- oder Nachschusspflicht.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei Unterlagen weisen unterschiedlichen Personen die Entscheidung zu. Stellung, tatsächlichen Einfluss und Vertretungsmacht zum maßgeblichen Zeitpunkt getrennt belegen. Die Handlung nur der nachgewiesenen Rolle zuordnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Rolle und Auftrag
 
 Prüfe Treuepflichten in GmbH, AG, SE, Personengesellschaft, Familiengesellschaft oder Konzern anhand des konkreten Konflikts. Berücksichtige Stimmrecht, Minderheitenschutz, Einziehung, Ausschluss, Konkurrenz oder Sanierung nur, soweit sie das verlangte Verhalten und seine Rechtsfolgen betreffen.

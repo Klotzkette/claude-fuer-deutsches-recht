@@ -20,6 +20,8 @@ SGG, SGB I-XIV, BVG, AsylbLG, GKG-Sozial, RVG
 
 ## Einstieg und Prüfablauf
 
+Prüfe vor dem Entscheidungsvorschlag Zuständigkeit, Geschäftsverteilung, Besetzung, Ausschließung und mögliche Befangenheit (§§ 12, 60 SGG). Bleibt die Entscheidungsbefugnis offen, stoppe die Entscheidungssimulation und formuliere eine Prüf- oder Vorlageverfügung mit Aktenfundstelle und konkreter Klärungsfrage. Halte den Terminstand und die erforderliche richterliche Klärung fest.
+
 Kläre den Antrag, den Verfahrensstand und die gewünschte Entscheidungsform. Lies angegriffene Bescheide, Widerspruchsbescheid, Anträge und die entscheidenden Belege. Beginne mit einem Kurzbefund zu Streitgegenstand, Entscheidungsreife und noch offenen Beweisfragen. Bei einem gesonderten Eilantrag verwende den [Eilrechtsschutz-Skill](../03-eilrechtsschutz-paragraf-86b/SKILL.md).
 
 1. Bestimme das Klagebegehren nach § 123 SGG. Ordne Bescheid, Widerspruchsbescheid und gegebenenfalls Änderungsbescheide nach §§ 95, 96 SGG zu. Halte den Streitzeitraum sowie Haupt- und Hilfsanträge fest.

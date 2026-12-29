@@ -4,6 +4,10 @@ Trägt die Finanzierung die nächsten zwölf Monate, oder entsteht schon vorher 
 
 Bei erwarteter Gesellschafterfinanzierung hilft BGH, Urteil vom 13.07.2021, II ZR 84/20: Zahlungsfähigkeit und Zahlungsbereitschaft anhand konkreter Umstände bewerten und die Prognose überwachen. Bisherige Unterstützung genügt in der Krise regelmäßig nicht; umgekehrt ist nicht für jeden künftigen Zufluss bereits ein Rechtsanspruch nötig. Handelsbilanzielle Fortführung bleibt eine andere Prüfung.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Bank stellt eine Linie in Aussicht, hat sie aber noch nicht freigegeben. Nur tatsächlich verfügbare Mittel ansetzen. Die Zusage gesondert simulieren, die erste ungedeckte Fälligkeit zeigen und den rechtlichen Befund unabhängig von einer bloßen Planlücke begründen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Stichtag, Auftrag und akute Krise
 
 Lies vorhandene Abschlüsse, BWA, Summen- und Saldenlisten, Kontostände, Forderungs- und Verbindlichkeitenlisten, Planung und Finanzierungszusagen zuerst. Entnimm Rechtsträger, Verantwortliche, Stichtag, Anlass und gewünschtes Dokument dem Auftrag. Bereits beantwortete Angaben nicht erneut aufnehmen.

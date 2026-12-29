@@ -286,7 +286,7 @@
       ]
     },
     "kurpfalz-taxware-software-ip-insolvenz": {
-      "combined_pdf_sha256": "4f084c2b1ec60ee54bbfe604acfd1e97ddf35f8e28c122b74b5b817ba951ce6e",
+      "combined_pdf_sha256": "7af03170b2721915b8df18285991363fc31acd87ec8e95c1afd7bacaf2ae9836",
       "documents": [
         {
           "artifact_sha256": "1cb9c7e9e0f814699f5eaceb4ab93a765875b4b5723cbd0ba07091f3290e8bb9",
@@ -349,9 +349,9 @@
           "spec_sha256": "a411ac7bf1f0a1a54ded0885b31bb365dd9eb05fded5cb62f7ffa4b971cc5d14"
         },
         {
-          "artifact_sha256": "0a911e15d8430f5becc5ccef0a1ad577fcc60a18a1b91be840025edd048cdfde",
+          "artifact_sha256": "d546372fe42125b4ab5f863e4a13beac45931100a90dc2398259753eb210407d",
           "path": "03_Personal_Rechtekette/02_Arbeitsvertrag_Jonas_Eberle.docx",
-          "spec_sha256": "a792e92c3b0967d76fa4830890cea168134bc112e37e952eace87f6b54d8fd75"
+          "spec_sha256": "3bbadd3885b3cb10ad9b078f6e67f117dac9c4fca661b1b3a386d29df8806e01"
         },
         {
           "artifact_sha256": "baabb1938ca73f62b612c42032a6dc9ef70501e231fc505a1257310e93f62a8f",
@@ -359,9 +359,9 @@
           "spec_sha256": "c431674f780373d50379fd065a4cb5f5accbe20c107ff3d2006c9b1962a6f058"
         },
         {
-          "artifact_sha256": "6fd08fdaca717d768891c3d73598b54c781391b1616e2c472171a421ee916c72",
+          "artifact_sha256": "94224b2aa7ceeffb113bfd3b0aa73eee4e1e6375ca527128b18ad17ceec7d9b7",
           "path": "03_Personal_Rechtekette/04_Arbeitsvertrag_Marek_Nowak.docx",
-          "spec_sha256": "ed5dc085cd5b1427b84430dd1cf4d4578c7a2d0577bba72fbef481bc3f757e8c"
+          "spec_sha256": "acc76fda49d0dd3470ab35ccd259d8ba8a634d12a02968b3fa65109e72adc57c"
         },
         {
           "artifact_sha256": "cc95e3dc4271c4c4c9e6fd7ade6a88ccc4a719bc5aca593042439f84ac99200a",
@@ -484,9 +484,9 @@
           "spec_sha256": "f533af8c40155a9ccbeb030eec22f995d1c84f91edf24c8797d8a0a824cee8bb"
         },
         {
-          "artifact_sha256": "9aa8a3ecc95277431d2c9a2051dc3149554b1956733310f438d13bb18264dd90",
+          "artifact_sha256": "cde599384ab9d1c35b2a957c6e2d08487a2e0de5eb50115a983b49184925c973",
           "path": "05_Finanzierung_Sicherheiten/12_Anlage_1_Auszahlungsvoraussetzungen.xlsx",
-          "spec_sha256": "3b51483c882b3657d096d46e7e88240ed8f873d1c1696fa361654c0b33ca014a"
+          "spec_sha256": "0157caba78d4a9e9d6dcf63d17365895d58906eb2438a7a2235edf035de85dc8"
         },
         {
           "artifact_sha256": "7347e85fc8fdaceca68d42285d9a31d6b8e53f9b766339465ecd00116f866665",

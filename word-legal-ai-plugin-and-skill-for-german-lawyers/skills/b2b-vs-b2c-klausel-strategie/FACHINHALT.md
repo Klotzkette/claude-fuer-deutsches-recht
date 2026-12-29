@@ -30,7 +30,7 @@ Strategisches Drafting in zwei Vertragswelten. B2C unter strengem Verbrauchersch
 - **Verbraucher (§ 13 BGB):** Natürliche Person, die ein Rechtsgeschäft zu Zwecken außerhalb ihrer gewerblichen oder selbständigen beruflichen Tätigkeit abschließt.
 - **Unternehmer (§ 14 BGB):** Natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die in Ausübung ihrer gewerblichen oder selbständigen beruflichen Tätigkeit handelt.
 - **B2C-Welt:** § 305 II BGB Einbeziehung, §§ 308 und 309 BGB direkt anwendbar, § 307 BGB inkl. Transparenzgebot.
-- **B2B-Welt:** § 310 I BGB. §§ 308 und 309 BGB direkt nicht anwendbar; jedoch §§ 305c, 307 BGB direkt anwendbar. BGH wertet die §§ 308 und 309 BGB als Indizien für die Unangemessenheit nach § 307 BGB; konkrete Fundstelle vom Nutzer zu verifizieren.
+- Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
 - **Handelsbräuche:** § 310 I 2 BGB verlangt Berücksichtigung der im Handelsverkehr geltenden Gewohnheiten und Gebräuche.
 - **Praxisfolge:** Klauseln, die in B2C eindeutig verboten sind, sind in B2B oft ebenfalls unwirksam, jedoch nicht reflexartig. Eine inhaltliche Begründung bleibt notwendig.
 - **Strategieentscheidung:** Ein gemeinsames Klauselwerk vereinfacht die Pflege, birgt aber das Risiko, dass die strengere Verbraucherwertung das Geschäftskundenwerk durchschlägt (Worst-Case-Übernahme). Getrennte AGB-Sätze sind aufwendiger, aber sauberer.
@@ -40,7 +40,7 @@ Strategisches Drafting in zwei Vertragswelten. B2C unter strengem Verbrauchersch
 1. Kundenstruktur und Kanäle ermitteln. Wer wird tatsächlich Vertragspartner?
 2. Konfliktklauseln identifizieren: Haftung, Mängelrechte (insbesondere Verjährung, Rüge), Vertragsdauer und Verlängerung, Preisanpassung, Vertragsstrafe, Aufrechnung, Zurückbehaltung, Gerichtsstand.
 3. Pro Klausel B2C-Bewertung: § 308 / § 309 BGB direkt prüfen.
-4. Pro Klausel B2B-Bewertung: § 307 BGB unter Berücksichtigung der Ausstrahlung der § 308 / § 309 BGB-Wertung und der Handelsbräuche.
+4. Prüfe die Zahlungs- und Abnahmefristen gesondert und vergleiche die restliche Risikoverteilung mit dem gesetzlichen Leitbild.
 5. Entscheidung: einheitliche Klausel, mit B2B-Variante (Switch) oder vollständige Trennung.
 6. Bei Switch-Logik: technisch zuverlässig prüfen (Vertragstyp-Erkennung im Checkout) und transparent dokumentieren.
 7. Bei getrennten AGB: Versionen mit klarer Bezeichnung (B2C-AGB, B2B-AGB), keine Vermischung im Vertragsschluss.
@@ -50,7 +50,7 @@ Strategisches Drafting in zwei Vertragswelten. B2C unter strengem Verbrauchersch
 
 ## Typische Drafting-Fehler
 
-- "Gegenüber Unternehmern gilt §§ 308 / 309 BGB nicht": missverstandene Pauschalformel. Die Ausstrahlungswirkung wird ignoriert.
+- Ein pauschaler Ausschluss sämtlicher Klauselverbote gegenüber Unternehmern übersieht die beiden Fristentatbestände.
 - Haftungsklausel aus B2C-AGB unverändert in B2B übernommen: doppelte Schutzwertung, mögliche Unwirksamkeit.
 - Trennung nur formal: Verbraucher wird in B2B-Strecke gedrängt, indem ihm eine "Unternehmereigenschaft" abverlangt wird; die tatsächliche Eigenschaft entscheidet.
 - Verlängerungsklausel mit zwölf Monaten Laufzeit in B2C: § 309 Nr. 9 BGB.

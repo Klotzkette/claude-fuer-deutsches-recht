@@ -32,9 +32,9 @@ Vorrang für die Bearbeitung: Alle nachfolgenden Mandanten-, Triage- und Versand
 | §§ 6–8 GeschGehG | Zivilrechtliche Ansprüche: Unterlassung, Beseitigung, Vernichtung, Auskunft, Schadensersatz (drei Methoden) |
 | §§ 9–14 GeschGehG | Prozessuale Sondervorschriften: Geheimhaltungsanordnung, beschränkter Personenkreis, Geheimnisklage |
 | § 16 GeschGehG | Geheimhaltungsanordnung durch Gericht; Personenkreisbeschränkung |
-| § 23 GeschGehG | Strafbarkeit Geheimnisverrat: bis 3 Jahre Freiheitsstrafe; bei Wirtschaftsspionage bis 5 Jahre |
+| § 23 GeschGehG | Prüfe Tathandlung, subjektive Merkmale, Qualifikation und Strafantrag für jede Person gesondert. |
 | § 6 HinSchG | Verhältnis HinSchG zu anderen Vorschriften: GeschGehG-Schweigegebot tritt zurück |
-| §§ 32, 36 HinSchG | Offenlegung als Ultima Ratio; Repressalienverbot mit Beweislastumkehr |
+| §§ 2, 32, 33 und 36 HinSchG | Prüfe Anwendungsbereich, Meldeweg oder Offenlegung, Schutzvoraussetzungen und mögliche Repressalien getrennt. |
 | § 40 HinSchG | Bußgeld bei Repressalie gegen Hinweisgeber bis EUR 50.000 |
 | § 203 StGB | Verletzung von Privatgeheimnissen; Berufsgeheimnisträger inkl. Rechtsanwälte |
 | §§ 43a BRAO, 2 BORA | Anwaltliche Verschwiegenheitspflicht |
@@ -80,7 +80,7 @@ Vorrang für die Bearbeitung: Alle nachfolgenden Mandanten-, Triage- und Versand
 | 5 | Vernichtung / Rückruf / Herausgabe | § 7 GeschGehG | Verhältnismäßigkeit prüfen |
 | 6 | Auskunft und Rechnungslegung | § 8 GeschGehG | Vorbereitung Schadensersatz |
 | 7 | Schadensersatz: Methode wählen | § 10 GeschGehG | Konkreter Schaden / Verletzergewinn / fiktive Lizenzgebühr |
-| 8 | Strafanzeige | § 23 GeschGehG | Freiheitsstrafe bis 5 Jahre bei Wirtschaftsspionage |
+| 8 | Strafanzeige und Strafantrag | § 23 GeschGehG | Ordne den Strafrahmen dem konkreten Absatz zu und prüfe das Antragserfordernis nach Absatz 8. |
 | 9 | Einstweilige Verfügung | §§ 935, 940 ZPO | Dringlichkeit binnen 1 Monat ab Kenntnis |
 
 ## Kollisionsfeld: GeschGehG vs. Urheberrecht
@@ -98,12 +98,12 @@ Vorrang für die Bearbeitung: Alle nachfolgenden Mandanten-, Triage- und Versand
 
 | Prüfschritt | Inhalt | Norm |
 |------------|--------|------|
-| 1 | Verstößt der Hinweis-Gegenstand gegen Strafrecht / OWi / EU-Recht? | § 2 HinSchG |
-| 2 | Whistleblower-Privileg greift ein | § 5 Nr. 2 GeschGehG |
+| 1 | Fällt der konkrete Verstoß unter den Katalog des § 2 HinSchG? Bei Bußgeldtatbeständen den Schutzzweck der Vorschrift prüfen. | § 2 HinSchG |
+| 2 | Dient die Handlung der Aufdeckung einer rechtswidrigen Handlung oder eines Fehlverhaltens und ist sie geeignet, das allgemeine öffentliche Interesse zu schützen? | § 5 Nr. 2 GeschGehG |
 | 3 | Interne oder externe Meldestelle (gleichberechtigt) | § 7 HinSchG |
-| 4 | Öffentliche Offenlegung nur als Ultima Ratio | § 32 HinSchG |
+| 4 | Prüfe nach externer Meldung Frist, Rückmeldung und Folgemaßnahmen. Prüfe bei unmittelbarer Offenlegung die besonderen Gründe nach Abs. 1 Nr. 2 und in beiden Fällen die weiteren Schutzvoraussetzungen. | §§ 32, 33 HinSchG |
 | 5 | Repressalienverbot; Beweislastumkehr | § 36 HinSchG |
-| 6 | Schadensersatz bei vorsätzlich falscher Meldung | § 38 HinSchG |
+| 6 | Prüfe die Haftung für vorsätzlich oder grob fahrlässig falsche Informationen. | § 38 HinSchG |
 
 ## Strategische Optionen (vor dem Template entscheiden)
 
@@ -191,9 +191,8 @@ GeschGehG streng vertraulich zu behandeln und Dritten nicht ohne vorherige
 schriftliche Zustimmung der offenbarenden Partei zugänglich zu machen.
 
 (2) Diese Vereinbarung berührt nicht die Rechte nach dem Hinweisgeberschutzgesetz
-(HinSchG). Meldungen über Rechtsverstöße an interne, externe oder — in den
-Grenzen des § 32 HinSchG — öffentliche Meldestellen stellen keine Verletzung
-dieser Vereinbarung dar.
+(HinSchG). Geschützte interne und externe Meldungen sowie gesetzlich geschützte
+Offenlegungen nach §§ 32 und 33 HinSchG verletzen diese Vereinbarung nicht.
 
 (3) Erlaubt bleiben die in § 3 GeschGehG bezeichneten Handlungen, insbesondere
 die eigenständige Entwicklung und das Reverse Engineering nach § 3 Abs. 1 Nr. 2
@@ -255,8 +254,10 @@ je Verstoß zu zahlen, unbeschadet weitergehender Schadensersatzansprüche.
 3. Fiktive Lizenzgebühr: branchenübliche Lizenzrate auf den relevanten Umsatz (typisch 3–10 %).
 
 **Strafbarkeit § 23 GeschGehG:**
-- Abs. 1 (Erlangung): Freiheitsstrafe bis 3 Jahre oder Geldstrafe.
-- Abs. 4 (Wirtschaftsspionage / Auslandsbezug): Freiheitsstrafe bis 5 Jahre.
+- Abs. 1 und 2 sehen Freiheitsstrafe bis zu drei Jahren oder Geldstrafe vor. Abs. 2 betrifft die Nutzung oder Offenlegung nach Erlangung durch eine fremde Handlung nach Abs. 1 Nr. 2 oder 3.
+- Abs. 3 betrifft anvertraute geheime Vorlagen oder Vorschriften technischer Art. Es drohen bis zu zwei Jahre Freiheitsstrafe oder Geldstrafe.
+- Abs. 4 sieht bei den dort bestimmten gewerbsmäßigen Handlungen oder den genau bezeichneten Auslandsfällen bis zu fünf Jahre Freiheitsstrafe oder Geldstrafe vor. Ein Auslandsbezug allein genügt nicht.
+- Prüfe jeweils die subjektiven Voraussetzungen und bei Abs. 8 den Strafantrag oder das besondere öffentliche Interesse.
 
 ## Strategische Empfehlung
 

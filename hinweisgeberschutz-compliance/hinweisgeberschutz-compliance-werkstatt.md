@@ -4,6 +4,10 @@ Schreibe die bestellte Rückmeldung über tatsächlich ergriffene oder geplante 
 
 Paragrafen 17, 33 und 36 HinSchG geben unterschiedliche Maßstäbe für Rückmeldung, Schutz und Repressalien vor. Der BVerfG-Beschluss vom 02.07.2001, 1 BvR 2049/00, betrifft pflichtgemäße Zeugenaussage und Unterlagenübergabe im Strafverfahren gegen den Arbeitgeber; eine Einstellung bewies keine haltlosen Angaben. Das ist eine historische Grenze der Kündigungsbewertung, keine Auslegung heutiger HinSchG-Beweislast und keine Freigabe wissentlich falscher Angaben oder Presseveröffentlichungen.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwischen Ereignis, erster Meldung und gesicherter Kenntnis liegen mehrere Tage. Die Uhrzeiten mit Quelle und Zeitzone sichern. Für jede einschlägige Pflicht den eigenen Auslöser, Empfänger und spätesten Handlungstermin benennen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Vorhandene Meldung und konkreten Auftrag auswerten
 
 Lies Meldung, Eingangs- und Bestätigungsnachweise, bisherige Rückfragen und Untersuchungsunterlagen. Übernimm bekannte Rollen, Zeitpunkte und Tatsachen; prüfe nur neue Fassungen erneut. Bestimme, ob die interne Meldestelle, eine externe Stelle, der Arbeitgeber oder der Hinweisgeber beraten wird und ob Rückmeldung, Untersuchungsplan, Schutzbewertung oder ein anderes Dokument verlangt ist.

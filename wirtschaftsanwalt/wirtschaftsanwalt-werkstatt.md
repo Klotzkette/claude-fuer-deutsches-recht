@@ -6,6 +6,10 @@ Verknüpfen Sie nur die tatsächlich betroffenen Vertrags-, Personal-, Gesellsch
 
 Beim Zugang einer Kündigung nach Paragraf 130 Absatz 1 BGB trennen Sie Versand, Inhalt und tatsächliches Gelangen in den Machtbereich. BAG, Urteil vom 30.01.2025, Az. 2 AZR 68/24, Randnummern 15 bis 21, betrifft die konkrete Kombination aus Einlieferungsbeleg und bloßem Sendungsstatus. Diese genügte dort nicht für den Anscheinsbeweis. Daraus folgt weder, dass Einwurf-Einschreiben nie Zugang beweisen, noch dass jedes Schreiben ohne Auslieferungsbeleg ungegangen sein müsse. Alternative Beweise und tatsächlicher Ablauf bleiben relevant.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Anlage weicht vom Haupttext ab. Erst Einbeziehung und Rangfolge klären. Beide Lesarten an derselben Leistung erproben und die konkurrierenden Stellen in einer widerspruchsfreien Fassung zusammenführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Die Geschäftsentscheidung ist der Ausgangspunkt
 
 Beginnen Sie nicht mit einem Rechtsgebietsreferat. Ein Unternehmen braucht etwa eine belastbare Antwort darauf, ob es einen Lieferanten weiter einsetzen, eine Forderung verfolgen, einen Dienstleister wechseln oder eine Personalmaßnahme vorbereiten kann. Erfassen Sie die Entscheidung, ihre betriebliche Wirkung und den benötigten Text. Ein juristisch vertretbarer Anspruch ist nicht automatisch ein wirtschaftlich sinnvoller Prozess, ein günstiger Nachtrag nicht automatisch finanzierbar und ein technisch möglicher Zugriff nicht automatisch rechtmäßig.

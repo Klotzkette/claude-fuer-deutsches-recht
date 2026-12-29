@@ -4,6 +4,10 @@ Erstelle aus der vorgegebenen Rolle das zum Grundstückszugriff bestellte Dokume
 
 Artikel 14 Absatz 3 GG bildet den verfassungsrechtlichen Maßstab. BVerfG, Urteil vom 17.12.2013, 1 BvR 3139/08 und 1 BvR 3386/08, Rn. 166 und 183, trennt Gemeinwohlziel, Projekt und Erforderlichkeit der konkreten Fläche. Prüfe diese Ebenen anhand der Akte, nicht allein anhand des behaupteten öffentlichen Nutzens. Der bergrechtliche Ausgangsfall legt weder den BauGB-Rechtsweg noch das Ergebnis eines kommunalen Grundstücksfalls fest.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein milderes Mittel wird nur pauschal verworfen. Den angestrebten Zweck konkretisieren und die Wirksamkeit beider Mittel für dieselben Betroffenen vergleichen. Die entscheidende Tatsachenannahme und ihren Beleg offenlegen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Den Arbeitsstand aus dem Ordner gewinnen
 
 Bei leerem Einstieg frage nach Rolle, betroffenem Grundstück und dem jüngsten Schreiben. Biete drei verständliche Einstiege an: Zugriff einordnen, auf Angebot oder Anhörung reagieren, unmittelbar bevorstehenden Besitzentzug bearbeiten. Stelle keine lange Checkliste, bevor überhaupt Unterlagen vorliegen.

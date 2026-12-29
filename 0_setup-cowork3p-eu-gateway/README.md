@@ -68,7 +68,21 @@ Arbeitsbereich-Einschränkungen). Den **API-Key nicht** in der Datei speichern, 
 15. Auf **„Verbindung testen"** klicken. Wenn alles stimmt, wird die Verbindung als erfolgreich bestätigt.
 16. Auf **„Änderungen übernehmen"** klicken.
 
-**Fertig!** Du kannst in Claude Cowork jetzt oben das gewünschte Modell auswählen und loslegen.
+## 5. Vor der ersten Akte
+
+Vergleiche in der aktiven Cowork-Konfiguration das Protokoll, den Host und den Pfad mit dem von deiner Kanzlei freigegebenen Gateway. Teste die Verbindung mit erfundenen Daten. Ein erfolgreicher Verbindungstest allein belegt weder die Freigabe noch den Verarbeitungsort.
+
+Falls du zusätzlich Claude Code im Terminal nutzt, prüfe dort separat, ob die aktuelle Shell eine Basisadresse vorgibt. Dieser lokale Test gibt weder die Adresse noch Zugangsdaten aus.
+
+```sh
+if [ -n "${ANTHROPIC_BASE_URL:-}" ]; then
+  printf '%s\n' 'Basisadresse gesetzt. Ziel lokal mit der Freigabe abgleichen.'
+else
+  printf '%s\n' 'Keine Basisadresse in dieser Shell gesetzt. Aktive Konfiguration separat prüfen.'
+fi
+```
+
+Der Shell-Test erfasst die Cowork-Einstellungen nicht. Bei einer Abweichung oder einem ungeklärten Ziel verwende keine Mandatsdaten. Teile keine Schlüssel, Umgebungslisten oder Screenshots der Zugangsdaten.
 
 ---
 

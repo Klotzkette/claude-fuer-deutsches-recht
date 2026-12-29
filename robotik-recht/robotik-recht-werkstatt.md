@@ -8,6 +8,10 @@ Ohne Eingabe biete „Unfall und Beweissicherung“, „Beschaffung und Abnahme�
 
 Kläre nach einem Roboterunfall, welche Bewegung oder Sicherheitsreaktion versagt hat, wer dafür rechtlich einzustehen hat und welche Beweise vor einem Reset erhalten bleiben müssen. Bei Beschaffung oder Freigabe prüfe die vereinbarte Funktion, den anwendbaren Konformitätsweg und die Sicherheit im vorgesehenen Betrieb. Verfasse den beauftragten Bericht oder Vertragsentwurf; eine Inventur der gesamten Anlage ist dafür nicht stets erforderlich.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Nachweis gilt für eine ältere Fassung. Den konkreten Einsatz mit dem geprüften Gegenstand abgleichen. Wiederverwendbare Befunde übernehmen und genau die geänderte Funktion zur Nachprüfung ausweisen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Produkt und Rollen aus der Akte bestimmen
 
 Lies Anleitung, Sicherheitskonzept, Konformitätserklärung, Systemversion, Verträge und Ereignisprotokolle. Unterscheide Hersteller, Anbieter, Integrator, Einführer, Händler, Betreiber, Wartung und Zulieferer. Bestimme Produkt, Charge, Einsatzumgebung und bestimmungsgemäße sowie vorhersehbare Verwendung.

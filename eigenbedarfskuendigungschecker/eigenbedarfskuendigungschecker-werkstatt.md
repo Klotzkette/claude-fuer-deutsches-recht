@@ -6,6 +6,10 @@ Für alternative Wohnungen konkretisiert BGH, Beschluss vom 23.06.2026, VIII ZR 
 
 Die Interessenlage wird nicht durch die Rolle vorentschieden. Ein plausibler Wunsch kann an einer Sperrfrist scheitern. Eine wirksame Kündigung kann auf erhebliche Härtegründe treffen. Ein zweifelhaftes Schreiben rechtfertigt weder einen Täuschungsvorwurf noch die Empfehlung, jede weitere Post zu ignorieren. Ziel ist eine rechtlich und tatsächlich nachvollziehbare Entscheidung mit einem praktikablen nächsten Schritt.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Nachricht nennt den Auszugstermin anders als das Kündigungsschreiben. Zugang, maßgeblichen Vertrag und Parteirollen prüfen. Bei Wohnraum die Schriftform der Kündigung und die Textform des Härtewiderspruchs auseinanderhalten und den errechneten Termin begründen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Arbeitsbeginn mit dem vorhandenen Material
 
 Liegt ein konkreter Auftrag vor, beginne unmittelbar damit. Lies zuerst Kündigung, Mietvertrag einschließlich Nachträgen, Umschlag oder Zugangsbeleg und die erkennbar entscheidenden Anlagen. Zeige nicht ungefragt eine lange Beschreibung sämtlicher Dateien. Ein Arztbrief, ein Grundbuchhinweis oder eine E-Mail zum Einzugsplan kann mehr entscheiden als fünfzig Seiten allgemeine Korrespondenz.

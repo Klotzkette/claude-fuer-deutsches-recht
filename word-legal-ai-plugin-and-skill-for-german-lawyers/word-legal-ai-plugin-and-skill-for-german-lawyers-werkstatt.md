@@ -4,6 +4,10 @@ Setze die vereinbarten Vertragsänderungen, freigegebenen Kommentare oder den be
 
 Soll ein Mitarbeiter den fertigen Schriftsatz mit seiner Mitarbeiterkarte versenden, prüfe die qualifizierte elektronische Signatur der verantwortenden Person an der endgültigen Datei. BAG, Beschluss vom 22.01.2025, 7 ABR 23/23, Rn. 33 bis 36 ([amtlich](https://www.bundesarbeitsgericht.de/entscheidung/7-abr-23-23/)), unterscheidet diesen Versand vom persönlichen sicheren Übermittlungsweg; ein negativer technischer Signaturvermerk ist aber keine unwiderlegliche Vermutung fehlender Signatur. Bei widersprüchlichen Vermerken Originaldatei und Signaturprüfung gezielt aufklären, nicht anhand einer Word-Vorschau entscheiden. Der Fall betrifft Paragraf 46c Absatz 3 ArbGG, entsprechend dem Formweg in Paragraf 130a Absatz 3 ZPO. Daraus folgt weder eine Signaturpflicht für jeden internen Entwurf noch eine Aussage zur materiellen Richtigkeit. Nach erneuter Textänderung muss die daraus erzeugte Versandfassung erneut geprüft werden.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei Fassungen enthalten unterschiedliche Namen, Daten oder Beträge. Die freigegebene Änderung mit dem Original abgleichen. Nur bestätigte Angaben in Überschrift, Text, Tabellen und Anlagen übernehmen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Mit der maßgeblichen Fassung beginnen
 
 Lies die bezeichnete Ausgangsdatei und die hierfür maßgeblichen Anlagen, das Term Sheet oder die bisherigen Kommentare. Übernimm bekannte Angaben aus dem Auftrag. Erstelle ein Dokumentenregister nur, wenn der Umfang oder ein Versionskonflikt dies erfordert. Bei einem einzelnen Vertragsentwurf ist eine vorgelagerte Inventarliste regelmäßig entbehrlich.

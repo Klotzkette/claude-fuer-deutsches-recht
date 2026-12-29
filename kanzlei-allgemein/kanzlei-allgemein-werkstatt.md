@@ -4,6 +4,10 @@ Kläre aus Eingang, Fristnotiz und Versandprotokoll, was die Kanzlei heute veran
 
 Bei Gerichtseinreichungen ist Paragraf 130a Absatz 5 ZPO der Ausgangspunkt: Der lokale Versandstatus ist nicht der Gerichtseingang. BGH, Beschluss vom 11.05.2021, Az. VIII ZB 9/20, konkretisiert die Kontrolle der automatisierten Eingangsbestätigung. Prüfe daneben Inhalt und Form; aus einer fehlenden Bestätigung allein folgt keine Verspätung. Den vorhandenen Entscheidungsnachweis unten fallbezogen nutzen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Tätigkeit ist als erledigt markiert, aber der Ausführungsbeleg fehlt. Den bestätigten Stand von der Planung trennen. Den nächsten verantwortlichen Bearbeitungsschritt und das Kriterium für seinen Abschluss festhalten.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und maßgebliche Fassung
 
 Lies Eingangsdatei, Auftrag, bisherige Antworten und die auftragsrelevante Akte. Entnimm Empfänger, Bearbeitungsstand, Frist und Dokumentwunsch daraus. Original, Arbeitsfassung, freigegebene Fassung und tatsächlich versandte Datei auseinanderhalten; Änderungen müssen zur Quelle zurückführbar bleiben.

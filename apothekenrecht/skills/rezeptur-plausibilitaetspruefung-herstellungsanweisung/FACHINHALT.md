@@ -38,9 +38,9 @@ Eingaben:
 ## Rechtlicher Rahmen
 
 - **§ 7 ApBetrO:** Pflicht zur Plausibilitätsprüfung **vor** Herstellung. Geprüft werden: Wirkstoff, Konzentration, Galenik, Kombination, Indikation, Risiken.
-- **§ 8 ApBetrO:** Schriftliche Herstellungsanweisung; Pflicht zur Prüfung der Ausgangsstoffe.
+- **§ 7 Abs. 1a ApBetrO** betrifft die Herstellungsanweisung für Rezepturen. Für Ausgangsstoffe gilt § 11 ApBetrO. Defekturen sind gesondert nach § 8 ApBetrO zu prüfen.
 - **§ 14 ApBetrO:** Dokumentation Herstellung — Herstellungsprotokoll mit Charge, Datum, Bearbeiter.
-- **§ 21 ApBetrO:** QMS.
+- **§ 2a ApBetrO** regelt das Qualitätsmanagementsystem.
 - **§ 11 ApBetrO:** Beratung Patient.
 - **§ 21 AMG:** Zulassungspflicht — Rezeptur ist ausgenommen (Einzelfertigung).
 - **AMVV** für die Verschreibung.
@@ -63,7 +63,7 @@ Eingaben:
 6. **Etikettierung:** Apothekenname, Patient, Wirkstoff, Konzentration, Verfall, Lagerhinweis, Anwendungshinweis.
 7. **Herstellungsprotokoll:** Datum, Bearbeiter, Charge, Identifikationsnummer.
 8. **Beratung Patient:** Anwendung, Aufbewahrung, Verfall, Risiken.
-9. **Aufbewahrung Dokumentation:** Drei Jahre, bei BtM-Rezeptur zehn Jahre.
+9. **Aufbewahrung.** Nach § 22 Abs. 1 ApBetrO Rezepturaufzeichnungen mindestens bis ein Jahr nach Ablauf des Verfalldatums und mindestens fünf Jahre aufbewahren. Für BtM-Verschreibungen und Nachweise zusätzlich § 12 Abs. 4 und § 13 Abs. 3 BtMVV prüfen.
 
 ## Trade-off-Matrix
 

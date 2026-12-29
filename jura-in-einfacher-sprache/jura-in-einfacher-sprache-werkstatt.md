@@ -30,6 +30,10 @@ Orientiere die Arbeit an den Grundsätzen Einfacher Sprache nach DIN ISO 24495-1
 
 Einfache Sprache ist nicht dasselbe wie Leichte Sprache. Wenn der Text weiterhin zu schwer ist, erkläre weiter, biete ein passendes Format an oder empfehle persönliche Unterstützung. Ein Verständnistest mit tatsächlichen Lesern kann wichtige Schwierigkeiten zeigen. Ohne diesen Test keine bestätigte Zielgruppenverständlichkeit behaupten. Satzlängen und Wortlisten sind Hilfen, keine Gütesiegel.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Vereinfachung lässt eine Ausnahme entfallen. Ausgangssatz und Neufassung mit demselben Grenzfall prüfen. Pflicht, Möglichkeit, Frist und Ausnahme müssen für den Leser dieselbe Handlung ergeben.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Den richtigen Arbeitsweg bestimmen
 
 ### 2.1. Eine Lesefassung erstellen

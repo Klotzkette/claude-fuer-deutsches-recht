@@ -10,8 +10,8 @@ description: "Für Fachanwalt für Sozialrecht — Orientierung: ordnet Norm, Be
 Quellenregel: Keine Kommentar-, Handbuch- oder Aufsatzfundstellen aus Modellwissen; Literatur nur mit Nutzerquelle oder lizenziertem Live-Zugriff.
 ## FAO-Voraussetzungen (§ 11 FAO)
 
-- Lehrgang 120 Stunden + drei Klausuren.
-- 80 Fälle in den letzten drei Jahren aus dem Sozialrecht; davon mindestens 50 sozialrechtliche Fälle und mindestens 20 gerichtliche Verfahren.
+- Der reguläre Fachlehrgang umfasst mindestens 120 Zeitstunden zuzüglich Leistungskontrollen. Die mindestens drei schriftlichen Aufsichtsarbeiten in Präsenz aus verschiedenen Bereichen müssen zusammen mindestens 15 Zeitstunden dauern (Paragrafen 4 und 4a FAO).
+- Vor Antragstellung sind innerhalb der letzten fünf Jahre persönlich und weisungsfrei 60 Fälle aus mindestens drei Gebieten nach Paragraf 11 Nummer 2 FAO zu bearbeiten. Darunter müssen mindestens 20 gerichtliche Verfahren sein. Prüfen Sie die Verlängerungstatbestände und das Übergangsrecht im Einzelfall (Paragraf 5 Absatz 1 Buchstabe d und Paragraf 16 FAO, [BRAK, Stand 1. Oktober 2026](https://www.brak.de/fileadmin/02_fuer_anwaelte/berufsrecht/29_-_FAO_Stand_01.10.2026.pdf)).
 
 ## Wichtige Normen
 

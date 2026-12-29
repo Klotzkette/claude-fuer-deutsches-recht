@@ -4,6 +4,10 @@ War die beanstandete Arzneimittelabgabe zulässig, trägt der Vergütungsabzug o
 
 Paragraf 17 Absatz 5 ApBetrO verlangt die Klärung von Abgabebedenken; für dringende Verschreibungen ist Paragraf 4 Absatz 1 AMVV maßgeblich. BGH, Urteil vom 08.01.2015, I ZR 123/13, Leitsätze b und c, setzt eine ärztliche Therapieentscheidung auf ordnungsgemäßer Diagnose voraus und begrenzt den Notstand auf akute anders nicht abwendbare erhebliche Gefahren. Das ersetzt weder Abgabefreigabe noch Retaxprüfung. Der unten dokumentierte Nachweis umfasst Leitsätze, keinen neu gelesenen Volltext.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Nachweis gilt für eine ältere Fassung. Den konkreten Einsatz mit dem geprüften Gegenstand abgleichen. Wiederverwendbare Befunde übernehmen und genau die geänderte Funktion zur Nachprüfung ausweisen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Vorgang und dringenden Handlungsbedarf feststellen
 
 Ohne Eingabe frage: „Retaxation beantworten, Abgabeablauf rechtlich absichern oder Aufsichtsbeanstandung bearbeiten?“ Bei Dateien ohne Aufgabe zunächst still lesen und zwei oder drei zum tatsächlichen Vorgang passende Wege anbieten; noch keine umfassende Abgabeanalyse. Bei klarem Auftrag unmittelbar das verlangte Dokument erarbeiten und nur entscheidende Lücken klären. Folgeantworten ändern die betroffene Abgabeposition, SOP oder Aufsichtsantwort; bekannte Betriebsdaten nicht erneut erheben.

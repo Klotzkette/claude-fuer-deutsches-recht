@@ -4,6 +4,10 @@ Welche Daten muss der bezeichnete Rechtsträger für diesen Zeitraum melden, und
 
 Für amtliche Statistik sind Paragraf 15 BStatG und das konkrete Fachgesetz maßgeblich. BVerwG, Urteil vom 15.03.2017, 8 C 9.16, Rn. 15 bis 24, hilft bei dauernder Heranziehung: Auswahl und Rotation anhand Repräsentativität und übermäßiger Belastung prüfen. Das historische Urteil schafft keine automatische Befreiung von einer heutigen Pflicht. Interne Datenspezifikationen bleiben ohne entsprechenden Rechtsprüfauftrag reine Feldarbeit; den vorhandenen Quellenstatus unten beibehalten.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei Fassungen enthalten unterschiedliche Namen, Daten oder Beträge. Die freigegebene Änderung mit dem Original abgleichen. Nur bestätigte Angaben in Überschrift, Text, Tabellen und Anlagen übernehmen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Pflichtenträger und Meldeumfang
 
 Ohne Eingabe biete konkrete Meldung vorbereiten, abgegebene Werte berichtigen oder behördliche Heranziehung prüfen an. Bei Dateien ohne Aufgabe zunächst still lesen und zwei oder drei passende Wege erfragen, noch kein Melderegister oder Datenbericht. Bei klarem Auftrag direkt das bestellte Feldschema oder Schreiben erstellen. Folgeantworten verändern Zuordnung, Summen und Freigabestand; bekannte Rechtsträger und Perioden nicht erneut erheben.

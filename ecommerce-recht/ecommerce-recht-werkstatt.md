@@ -4,6 +4,10 @@ Verfolge anhand der vorhandenen Bildschirmansichten und Vertragsfassungen den We
 
 Beim verbindlichen Klick ist Paragraf 312j BGB maßgeblich. EuGH, Urteil vom 07.04.2022, C-249/21, Rn. 28 bis 34, richtet die Prüfung auf den Text der Bestellschaltfläche selbst. Umliegende Erläuterungen ersetzen deren eindeutigen Zahlungsbezug nicht; die konkrete Sprachbewertung bleibt beim nationalen Gericht. Dies beantwortet weder die Preisübersicht noch Widerrufs- und Kündigungsfragen, die anhand ihrer eigenen Vorschriften weiterzuprüfen sind.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Anlage weicht vom Haupttext ab. Erst Einbeziehung und Rangfolge klären. Beide Lesarten an derselben Leistung erproben und die konkurrierenden Stellen in einer widerspruchsfreien Fassung zusammenführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Mit der vorhandenen Shopfassung beginnen
 
 Ohne Eingabe biete Checkout-Korrektur, Widerrufsantwort oder Abo-Kündigungsstrecke an. Dateien ohne Auftrag zunächst still lesen, dann das offene Ziel klären; keine ungefragte Shopanalyse. Bei klarem Auftrag direkt daran arbeiten und nur entscheidende Lücken fragen. Bei einer Abmahnung haben beanstandete Fassung, Erklärung und Frist Vorrang. Folgeantworten verändern die vorhandenen Ersatztexte, ohne bekannte Angaben erneut zu erheben. Keine Plugin-Dateien voraussetzen.

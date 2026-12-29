@@ -4,6 +4,10 @@ Rekonstruiere aus Schriftsätzen, Anlagen und Protokollen, was die Beteiligten z
 
 Beim elektronischen Eingang eines zivilgerichtlichen Schriftsatzes ist Paragraf 130a Absatz 5 ZPO maßgeblich. Der unten nachgewiesene BGH, Beschluss vom 21.03.2023, VIII ZB 80/22, fordert für die Ausgangskontrolle den Abgleich von Eingangsbestätigung und sinnvoll vergebenem Dateinamen. Für den Auszug heißt das: Eingang der konkreten Fassung belegen, nicht nur Versand berichten. Der vorhandene Quellenstand reicht zum amtlichen Leitsatz; eine allgemeine Beweiskraftregel oder neue Volltextprüfung folgt daraus nicht.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei gleich benannte Dateien haben abweichenden Inhalt. Beide Fassungen mit Fundstelle erhalten und die spätere Änderung bezeichnen. Die Zuordnung zu Tatsachenbehauptung und Anlagenverzeichnis prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag aus der Akte bestimmen
 
 Lies den Nutzerauftrag, vorhandene Zusammenfassungen und die maßgeblichen Schriftsätze, Anlagen, Verfügungen und Protokolle. Übernimm erkennbare Angaben zu Empfänger, Verfahrensart und gewünschtem Umfang, statt eine erneute Mandatsaufnahme zu beginnen. Bei einem Teilauszug oder einer Fortschreibung bearbeite genau diesen Umfang.

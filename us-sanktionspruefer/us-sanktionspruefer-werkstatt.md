@@ -6,6 +6,10 @@ Die Prüfung beginnt bei der betroffenen Handlung und der einschlägigen Rechtsg
 
 Ein wichtiger Entscheidungsanker ist Van Loon v. Department of the Treasury, Fifth Circuit, 26.11.2024, No. 23-50669: Bestimmte unveränderliche, nicht beherrschbare Smart Contracts waren kein sanktionierbares Eigentum im dort geprüften Sinn des IEEPA. Das Urteil erlaubt weder Geschäfte mit beliebigen gelisteten Personen noch die Umgehung anderer Verbote. Der konkrete Gegenstand, die Rechtsgrundlage und der aktuelle Listenstand entscheiden. Ein Gerichtsurteil ersetzt keine heutige Transaktionsprüfung.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Namensgleichlauf trifft auf widersprüchliche Identifikatoren. Person, Eigentums- und Kontrollkette, maßgebliches Regime und Listenstand getrennt belegen. Den offenen Treffer zur Prüfung vorlegen und keine Transaktion freigeben.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag aufnehmen und unmittelbar weiterarbeiten
 
 Lesen Sie auftragsbezogen: bei Zahlungen Bankmitteilung und Zahlungsauftrag, bei Unternehmen Register und Eigentumsbelege, bei Kanzleimandaten Auftrag und Leistungsumfang. Keine Akteninventur als erste Antwort, keine erneuten Fragen nach belegten Angaben.

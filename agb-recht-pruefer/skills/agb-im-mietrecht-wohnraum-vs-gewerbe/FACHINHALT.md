@@ -34,7 +34,7 @@ description: "Für AGB im Mietrecht Wohnraum Vs Gewerbe: ordnet Norm, Beweislast
 
 ## Gewerberaummietrecht
 
-- § 310 Abs. 1 BGB: § 308/309 BGB grundsätzlich nicht direkt anwendbar.
+- Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
 - § 307 BGB als Maßstab.
 - Schoenheitsreparaturen in Gewerbe-AGB grundsätzlich uebertragbar — BGH XII ZR 168/15.
 - Indexierungsklauseln im Gewerbe zulässig, soweit angemessen.

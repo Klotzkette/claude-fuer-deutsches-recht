@@ -8,6 +8,10 @@ Ohne Eingabe biete „Form und Zugang einer Erklärung“, „Korrektur eines Na
 
 Prüfe die Formwirksamkeit und den rechtzeitigen Zugang der konkreten Erklärung: Kündigung, Befristung, Nachtrag, Bürgschaft oder beurkundungsbedürftiger Vertrag. Ordne jeder Fassung Formgrundlage, Unterzeichner, Übermittlungsweg und Zugangsbeleg zu und erstelle den bestellten Vermerk oder Korrekturtext. Eine sichtbare Unterschrift beweist weder die erforderliche Form noch den Zugang.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Anlage weicht vom Haupttext ab. Erst Einbeziehung und Rangfolge klären. Beide Lesarten an derselben Leistung erproben und die konkurrierenden Stellen in einer widerspruchsfreien Fassung zusammenführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Vertrag und Fassungen lesen
 
 Lies Vertrag, Formklausel, Nachträge, Anlagen, Erklärung, Signaturdaten und Übermittlungsbelege. Erfasse Erklärenden, Vertretung, Empfänger, Rechtsgeschäft und maßgebliche Zeitpunkte aus dem vorhandenen Material. Ordne den gesamten möglicherweise formbedürftigen Inhalt zu, nicht nur die letzte Unterschriftsseite.

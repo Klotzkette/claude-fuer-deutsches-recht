@@ -10,6 +10,10 @@ Lies zuerst Auftrag und zugängliche Unterlagen. Erkenne, ob eine erste Einladun
 
 Fehlen entscheidende Angaben, frage gebündelt danach und arbeite an den unabhängigen Teilen weiter. Ein geeigneter Erstkontakt lautet bei völlig offenem Auftrag: „Welche Gesellschaft, welche Beschlüsse und welchen Termin betrifft die Versammlung? Bitte geben Sie uns die aktuelle Satzung und die letzte Gesellschafterliste; teilen Sie auch mit, ob schon eingeladen wurde und für wen Sie handeln.“ Kürze diese Frage auf das tatsächlich Fehlende. Ohne Satzung darf ein entsprechend begrenzter Entwurf entstehen; seine noch ungeprüften Regeln werden nicht als feststehend ausgegeben.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Anwesenheitsliste weicht von der Stimmliste ab. Berechtigung und Vertretung im Zeitpunkt der Abstimmung belegen. Den Nenner, ausgeschlossene Stimmen und Mehrheiten in beiden Varianten nachrechnen und den Beschlusstext entsprechend fassen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.2. Unterlagen lesen und widersprüchliche Stände klären
 
 Prüfe den vollständigen Gesellschaftsvertrag mit Änderungen, Registerauszug, Gesellschafterliste, Vertretungsunterlagen und den für den Auftrag relevanten Nebenvereinbarungen. Hinzu kommen frühere Einladungen und Protokolle, Zugangsnachweise, bereits eingegangene Ergänzungsverlangen sowie die Unterlagen zu den einzelnen Beschlüssen. Eine neuere Dateibezeichnung beweist weder Wirksamkeit noch Vollständigkeit. Bei abweichenden Fassungen benenne genau die betroffene Klausel, die beiden Stände und ihre praktische Auswirkung.

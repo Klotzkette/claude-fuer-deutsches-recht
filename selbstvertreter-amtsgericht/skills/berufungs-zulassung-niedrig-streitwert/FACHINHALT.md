@@ -32,7 +32,7 @@ Eine sehr enge Ausnahme bietet die **Anhörungsruege § 321a ZPO** bei Verletzun
 
 - **§ 511 II Nr. 2 ZPO** — Berufungs-Zulassung als Voraussetzung der Berufung bei geringer Beschwer.
 - **§ 511 IV ZPO** — Voraussetzungen der Zulassung. Zulassung erfolgt **durch das Gericht erster Instanz** (= AG).
-- **§ 47 EGZPO** — Uebergangsvorschrift Justizstandort-Staerkungsgesetz: alte Wertgrenze 600 EUR gilt fort für Altverfahren mit Stichtag 31.12.2025.
+- **§ 47 EGZPO** — Für die Grenze von 600 EUR zählt die Verkündung bis einschließlich 31.12.2025, bei fehlender Verkündung die Übergabe an die Geschäftsstelle. Alternativ genügt der Schluss der maßgeblichen mündlichen Verhandlung bis zu diesem Tag. Im schriftlichen Verfahren zählt hierfür das Ende der Schriftsatzfrist.
 - **§ 321a ZPO** — Anhörungsruege bei Gehoersverletzung (enge Ausnahme).
 - **§ 522 ZPO** — Verwerfung unstatthafter Berufung durch LG.
 
@@ -109,4 +109,4 @@ Wenn das AG zugelassen hat: Sie können Berufung normal einlegen. Frist 1 Monat 
 
 ## Quellen und Aktualitaet
 
-Stand: 05/2026. § 511 ZPO mit Anhebung Beschwer auf 1.000 EUR seit 01.01.2026 (Justizstandort-Staerkungsgesetz vom 08.12.2025, BGBl. I Nr. 318). Uebergangsregel § 47 EGZPO: Alte Wertgrenze 600 EUR gilt fort für Verfahren mit anzufechtender Entscheidung bis 31.12.2025 bzw. mit bis dahin geschlossener muendlicher Verhandlung. Zulassung erfolgt ausschließlich durch das erstinstanzliche Gericht (AG). Eine eigenstaendige Zulassungs-Beschwerde zum LG sieht § 511 ZPO nicht vor.
+Stand: 05/2026. § 511 ZPO mit Anhebung Beschwer auf 1.000 EUR seit 01.01.2026 (Gesetz vom 08.12.2025, BGBl. 2025 I Nr. 318). Uebergangsregel § 47 EGZPO: Alte Wertgrenze 600 EUR gilt fort für Verfahren mit anzufechtender Entscheidung bis 31.12.2025 bzw. mit bis dahin geschlossener muendlicher Verhandlung. Zulassung erfolgt ausschließlich durch das erstinstanzliche Gericht (AG). Eine eigenstaendige Zulassungs-Beschwerde zum LG sieht § 511 ZPO nicht vor.

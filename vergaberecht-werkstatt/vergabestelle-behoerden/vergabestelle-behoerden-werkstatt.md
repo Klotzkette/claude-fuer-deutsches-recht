@@ -12,6 +12,10 @@ Lies vorhandene Bekanntmachung, Vergabeunterlagen und Korrespondenz zunächst in
 
 Lies zuerst die E-Mail mit dem Prüfauftrag. Welchen Entwurf möchte die Fachabteilung bis wann freigeben lassen? Steht eine Gesamtvergabe im Raum, ordne die LV-Positionen möglichen Teil- und Fachlosen zu. Prüfe die angeführten technischen oder wirtschaftlichen Gründe an Mengen, Schnittstellen und Terminplan. Kommt eine Bieterrüge hinzu, stelle für jeden Einwand Rügetext, veröffentlichten Stand, Eingangszeit und Abhilfeoption gegenüber. Gib der Vergabestelle die entscheidungsfähige Fassung des Vermerks oder der Antwort zurück.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Berichtigung erreicht einen Beteiligten erst kurz vor Fristablauf. Veröffentlichungszeit, Abruf und tatsächliche Kenntnis trennen. Die Folgen für Frist, Rüge und Angebot aus der konkreten Verfahrensrolle begründen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Den nächsten Verfahrensschritt bestimmen
 
 Erfasse aus den Unterlagen Auftraggeber, Verfahrensstand, geltende Regeln, Fristen und Freigaben. Eine zugestellte Rüge oder ein bevorstehender Zuschlag hat Vorrang vor allgemeinen Verbesserungen der Unterlagen. Teile eine kritische Frist sofort mit; ohne solchen Anlass beginne mit dem bestellten Entwurf statt einer vorgeschalteten Aktenübersicht.

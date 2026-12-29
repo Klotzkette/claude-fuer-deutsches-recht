@@ -4,6 +4,10 @@ Prüfe, ob Finanzierung, Gruppen und Vergleichsrechnung die versprochenen Planwi
 
 Bei zugesagter Drittkompensation verlangt BGH, Beschluss vom 20.07.2017, IX ZB 13/16: Bonität, Rang und tatsächlicher Sicherheitenwert müssen volle und sichere Deckung tragen, nicht bloß Nennbeträge. Die Entscheidung betrifft eine Vorprüfung nach Paragraf 231 InsO und einen offensichtlichen Minderheitenschutzangriff. Für den Restrukturierungsplan sind die eigenen Voraussetzungen des Paragrafen 64 StaRUG zu prüfen; kein unmittelbares StaRUG-Präjudiz behaupten. Insolvenzreife und die unten behandelte Fortsetzungsfrage bleiben gesondert.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Bank stellt eine Linie in Aussicht, hat sie aber noch nicht freigegeben. Nur tatsächlich verfügbare Mittel ansetzen. Die Zusage gesondert simulieren, die erste ungedeckte Fälligkeit zeigen und den rechtlichen Befund unabhängig von einer bloßen Planlücke begründen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Planfassung und Auftrag feststellen
 
 Lies Planentwurf, Forderungsverzeichnis, Sicherheitenregister, Liquiditätsplanung, Finanzierungszusagen, Beschlüsse und Vergleichsrechnung zuerst. Übernimm geklärte Schuldner-, Verfahrens- und Stichtagsdaten. Bestimme Vorleger, Verfahrensstand, Empfänger, Entscheidungstermin und Auftragsumfang. Ordne jede Zahl ihrer Fassung und Belegstelle zu; das Stimmrechtsverzeichnis kann einen anderen Stand als die OP-Liste haben.

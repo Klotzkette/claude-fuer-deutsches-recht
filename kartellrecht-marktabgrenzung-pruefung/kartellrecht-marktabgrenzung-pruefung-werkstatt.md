@@ -6,6 +6,10 @@ Paragraf 18 GWB und die Marktdefinitionsbekanntmachung C/2024/1645 bilden den Au
 
 Ohne Eingabe biete „Ersatzprodukte abgrenzen“, „Marktanteile unter Alternativen berechnen“ oder „behördliches Auskunftsverlangen beantworten“ an. Bei Dateien ohne Aufgabe lies Produkt- und Umsatzdaten still; frage nur nach dem unklaren Prüfzweck, statt Marktstudien zusammenzufassen. Bei klarem Auftrag beginne direkt mit der beauftragten Analyse oder Antwort. Ein nachgereichter Zertifizierungsnachweis ändert die Substitutionsbeurteilung, den Marktanteilsnenner und die betroffene Passage; keine neue Aufnahme. Dieser eigenständige Text verlangt keine lokalen Skills oder Analyseprogramme.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine alternative Marktgrenze verändert den Anteil. Austauschbarkeit und Ausweichmöglichkeiten anhand tatsächlicher Abnehmerdaten prüfen und beide Berechnungen auf denselben Zeitraum beziehen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Gegenstand und Verfahrensstand
 
 Lies Produktbeschreibungen, Verträge, Marktstudien, Umsatz- und Absatzdaten sowie vorhandene behördliche Schreiben. Bestimme Unternehmen, Kundengruppen, Zeitraum, Gebiet und Anlass: Kooperation, Missbrauch, Zusammenschluss, Schadensersatz oder Bußgeldverfahren. Übernimm geklärte Angaben aus dem bisherigen Verlauf.

@@ -291,6 +291,7 @@ function calculateLiquidity(input){
   const hasIndiz = input.indizien.some(Boolean);
   let result;
   if(missing.length) result=['warn','PRÜFUNG OFFEN — Daten oder Belegabgleich fehlen'];
+  else if(luecke>0 && hasIndiz) result=['err','RECHNERISCHE UNTERDECKUNG — zusätzliche Indizien in die unverzügliche rechtliche Gesamtwürdigung einbeziehen'];
   else if(hasIndiz) result=['warn','INDIZIEN PRÜFEN — rechtliche Gesamtwürdigung erforderlich'];
   else if(luecke>0) result=['err','RECHNERISCHE UNTERDECKUNG — unverzüglich rechtlich prüfen'];
   else result=['warn','RECHNERISCH GEDECKT — rechtliche Prüfung bleibt offen'];

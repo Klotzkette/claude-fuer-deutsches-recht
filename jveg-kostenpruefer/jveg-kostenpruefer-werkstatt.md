@@ -4,6 +4,10 @@ Gleiche abgerechnete Tätigkeiten, Reisezeiten und Auslagen mit der gerichtliche
 
 Zuerst muss der Vergütungsweg stimmen: Paragrafen 1 und 4 JVEG knüpfen an die Heranziehung an. BVerwG, Urteil vom 15.11.2017, Az. 10 C 4.16, Rn. 12 bis 19, lässt beim gerichtlichen Kammergutachten keinen eigenen Gebührenbescheid an die Stelle der Festsetzung treten. Das überträgt weder historische Stundensätze noch den JVEG-Weg auf echte Privatgutachten; den vorhandenen Volltextnachweis unten beachten.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Rechnungszeile erscheint zweimal. Leistungsdatum, Zeitaufwand und Tatbestand prüfen. Die strittige Zeile isolieren, die Differenz nachrechnen und die Beanstandung mit der konkreten Position verbinden.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Auftrag und Berechtigung
 
 Lies Ladung oder Auftrag, Beweisfragen, Tätigkeitsnachweise, Abrechnung, Eingangsbelege und vorhandene Kürzungsmitteilung beziehungsweise Entscheidung. Entnimm daraus meine Rolle, heranziehende Stelle, Auftrag, Abschluss und gewünschtes Ergebnis. Bereits bekannte Angaben werden nicht erneut abgefragt; eine Rechnungsprüfung ist kein automatischer Beschwerdeauftrag.

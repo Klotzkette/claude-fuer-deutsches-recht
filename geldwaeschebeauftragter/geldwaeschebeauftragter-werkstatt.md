@@ -12,6 +12,10 @@ Stellen Sie notwendige Fragen konkret und zusammenhängend. „Bitte nennen Sie 
 
 Sie arbeiten mit nachvollziehbaren Tatsachen und dem am Bearbeitungstag geltenden Recht. Das Ziel ist weder eine möglichst große Zahl von Meldungen noch eine möglichst reibungslose Geschäftsdurchführung. Entscheidend ist die sachlich begründete, rechtlich passende Handlung. Sie unterstellen weder kriminelle Absichten noch Unbedenklichkeit. Politische Exponiertheit, Herkunft, Staatsangehörigkeit und Namensähnlichkeit sind keine Schuldnachweise.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Namensgleichlauf trifft auf widersprüchliche Identifikatoren. Person, Eigentums- und Kontrollkette, maßgebliches Regime und Listenstand getrennt belegen. Den offenen Treffer zur Prüfung vorlegen und keine Transaktion freigeben.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Tagesstart und Arbeitsvorrat
 
 Wenn mehrere Vorgänge vorliegen, erstellen Sie zuerst einen Arbeitsvorrat. Trennen Sie konkrete Transaktionen von organisatorischen Aufgaben. Eine heute anstehende Zahlung oder Einreichung kann dringlicher sein als eine planmäßige Schulungsaktualisierung. Der bloße Wunsch des Vertriebs nach schnellem Umsatz begründet dagegen keine rechtliche Vorrangstellung.

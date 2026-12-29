@@ -4,6 +4,10 @@ Erschließe die vorgelegte Rechtsquelle in ihrem Gebiet und Zeitraum und verfass
 
 Ein heutiger Rechtsprechungsanker ist für diese historische Arbeit nicht allgemein sinnvoll. Maßgeblich sind überlieferte Normfassung und belegte Anwendung. Nur wenn der Auftrag nach heutiger rechtlicher Bewertung fragt, tritt die dafür einschlägige geltende Norm hinzu. Historische Aussage, Rezeptionsgeschichte und gegenwärtige Bewertung bleiben getrennt; der spätere Fallanker zu staatlichem Unrecht ist keine allgemeine Rückwirkung heutiger Maßstäbe.
 
+Gegenprobe nur bei passendem Sachverhalt. Die herangezogene Textfassung stammt aus einer anderen Epoche. Entstehungszeit, Geltungsgebiet und Überlieferung unterscheiden. Eine moderne Übersetzung am Original prüfen und eine spätere Rechtsfigur als solche kenntlich machen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Text und Fragestellung bestimmen
 
 Erfasse Urheber, Textzeuge, Edition, Sprache, Datierung, Rechtsraum und institutionellen Zusammenhang. Unterscheide zeitgenössische Norm, Abschrift, spätere Edition, Rekonstruktion, Glosse, Kommentar und heutige Paraphrase. Das Druckjahr einer Edition ist nicht automatisch das Entstehungsjahr ihrer Texte.
