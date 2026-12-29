@@ -40,8 +40,8 @@ Beispiele für milderes Mittel:
 
 Wenn das mildere Mittel die Last auf Dritte verlagert, ist die
 Drittbelastung in die Erforderlichkeitspruefung einzustellen.
-BVerfGE 81, 70 (Drogenfreigabe) (Drogenfreigabe): Liberalisierungsmodelle
-verschoeben Risiken auf Konsumenten und Dritte.
+BVerfGE 90, 145 (Cannabis-Beschluss): Eine kontrollierte Freigabe ist kein gleich geeignetes,
+milderes Mittel, soweit sie Gesundheits- und Schutzrisiken für Dritte (insb. Jugendschutz) erhoeht.
 
 ## Einschaetzungspraerogative
 
@@ -51,9 +51,9 @@ ist, ist das Mittel nicht erforderlich.
 
 ## Beispiele
 
-- BVerfGE 7, 377 (Apotheken-Urteil) Apotheken-Urteil: subjektive Voraussetzung
+- BVerfGE 7, 377 (Apotheken-Urteil): subjektive Voraussetzung
   ist Mildermittel zur objektiven Voraussetzung; bei objektiver Voraussetzung
   hoechste Anforderungen.
-- BVerfGE 120, 224 (Geschwister-Inzest) (Geschwister-Inzest): Strafnorm war
+- BVerfGE 120, 224 (Geschwister-Inzest): Strafnorm war
   nach Mehrheit erforderlich, abweichende Meinung Hassemer verneinte
   dies.

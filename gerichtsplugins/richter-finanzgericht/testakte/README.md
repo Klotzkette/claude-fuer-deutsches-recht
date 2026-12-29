@@ -42,7 +42,7 @@ Diese Akte zeigt didaktisch die finanzgerichtliche Schätzungsrelation mit Amtse
 - Verfahrensrecht: Paragraf 33 FGO, Paragraf 40 FGO, Paragrafen 44, 47 FGO, Paragraf 62 FGO, Paragraf 65 FGO, Paragraf 76 FGO, Paragraf 96 FGO, Paragrafen 135, 136 FGO, Paragraf 115 FGO.
 - Abgabenrecht: Paragraf 88 AO, Paragraf 90 AO, Paragrafen 145 bis 147 AO, Paragraf 158 AO, Paragraf 162 AO, Paragraf 363 AO.
 - Materielles Recht: Paragrafen 4, 5, 15 EStG (Gewinnermittlung, Einkünfte aus Gewerbebetrieb).
-- Orientierungs-Aktenzeichen: BFH, Urteil vom 25.03.2015 - X R 20/13 (Anforderungen an die Schätzung dem Grunde und der Höhe nach); BFH, Urteil vom 12.07.2017 - X B 16/17 (Grenzen des Zeitreihenvergleichs). Siehe [pflichtanker.md](pflichtanker.md).
+- Orientierungs-Aktenzeichen: BFH, Urteil vom 25.03.2015 - X R 20/13, BFHE 250, 1 (Anforderungen an die Schätzung dem Grunde und der Höhe nach sowie enge Grenzen des Zeitreihenvergleichs); BFH, Beschluss vom 12.07.2017 - X B 16/17, BFHE 257, 523 (Aufzeichnungspflichten bei EÜR/offener Ladenkasse und mathematisch-statistische Schätzungsmethoden). Siehe [pflichtanker.md](pflichtanker.md).
 
 ## Hinweis zur Live-Verifikation
 

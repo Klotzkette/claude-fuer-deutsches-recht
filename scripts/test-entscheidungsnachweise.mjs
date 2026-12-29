@@ -11,6 +11,17 @@ const name = 'allgemeines-notariat/allgemeines-notariat-werkstatt.md';
 const current = readFileSync(join(root, name));
 const { plugin, after_sha256: expected } = records.citations[name];
 
+test('Kostenhilfe behält die geprüfte Fassung vor der Ankerkorrektur', () => {
+  const file = 'beratungshilfe-prozesskostenhilfe/beratungshilfe-prozesskostenhilfe-werkstatt.md';
+  const data = readFileSync(join(root, file));
+  const row = records.anker[file];
+  for (const sha of [row.before_sha256, row.after_sha256]) {
+    assert.equal(reviewedWorkshop(records, file, row.plugin, data, sha), true);
+    const broken = { ...records, anker: { [file]: { ...row, reverse: [] } } };
+    assert.equal(reviewedWorkshop(broken, file, row.plugin, data, sha), false);
+  }
+});
+
 test('Linkkorrektur und frühere Werkstatt bleiben unabhängig nachweisbar', () => {
   for (const hash of [records.followup[name].after_sha256, expected, records.citations[name].before_sha256, records.previous[name].before_sha256]) {
     assert.equal(reviewedWorkshop(records, name, plugin, current, hash), true);

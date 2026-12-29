@@ -66,7 +66,7 @@ Prüfungsdichte: schwaecher als bei Paragraph 8 AGG. Sachlicher Grund reicht abe
 - EuGH Rs. C-83/14 Chez — mittelbare ethnische Diskriminierung
 - BAG vom 22.05.2014 — 8 AZR 662/13 — wesentliche berufliche Anforderung
 - BAG vom 19.12.2019 — 8 AZR 2/19 — Angemessenheitspruefung Paragraph 10 AGG
-- BVerfGE 152, 152 — Recht auf Vergessen II und Anwendung des Unionsgrundrechtsschutzes
+- BVerfGE 152, 216 — Recht auf Vergessen II (unmittelbare Prüfung am Maßstab der EU-Grundrechtecharta bei vollharmonisiertem Unionsrecht; vgl. BVerfGE 152, 152 — Recht auf Vergessen I)
 
 ## Fallstricke
 

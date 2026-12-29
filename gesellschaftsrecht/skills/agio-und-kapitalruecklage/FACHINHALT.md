@@ -76,7 +76,7 @@ Praktisch besonders relevant bei der Etablierung von Holding-Strukturen, in dene
 
 Paragraf 3 Abs. 2 GmbHG gilt sachlich nicht nur bei Gründung sondern dauerhaft (Strukturnorm). Gleichwohl ist die Aufnahme in den aktualisierten Satzungstext bei der Kapitalerhöhung differenziert zu beurteilen.
 
-**Parallele zur Sachkapitalerhöhung:** Obwohl Paragraf 5 Abs. 4 GmbHG bei der Gründung die Festsetzung des Sacheinlagegegenstandes als Wirksamkeitsvoraussetzung verlangt ist nach allgemeiner Meinung bei der Sachkapitalerhöhung die Aufnahme in den Kapitalerhöhungsbeschluss und die Übernahmeerklärung ausreichend. Eine Wiedergabe im aktualisierten Satzungswortlaut ist nicht erforderlich weil der Kapitalerhöhungsbeschluss selbst satzungsändernde Wirkung entfaltet. Vgl. BGH BGHZ 80, 129.
+**Parallele zur Sachkapitalerhöhung:** Obwohl Paragraf 5 Abs. 4 GmbHG bei der Gründung die Festsetzung des Sacheinlagegegenstandes als Wirksamkeitsvoraussetzung verlangt ist nach allgemeiner Meinung bei der Sachkapitalerhöhung die Aufnahme in den Kapitalerhöhungsbeschluss und die Übernahmeerklärung ausreichend. Eine Wiedergabe im aktualisierten Satzungswortlaut über die Stammkapital- und Geschäftsanteilsziffer hinaus wird überwiegend nicht verlangt, sofern Sacheinlagegegenstand, Einbringender und Anrechnungsbetrag gemäß § 56 Abs. 1 GmbHG im Kapitalerhöhungsbeschluss und in der Übernahmeerklärung festgesetzt und zum Handelsregister angemeldet sind.
 
 **Fall 1 — Agio bis Eintragung fällig und geleistet:** Eine Aufnahme in den Satzungstext wäre rechtshistorische Reminiszenz ohne normativen Mehrwert. Die Nebenleistungspflicht ist erloschen — kein Regelungsgegenstand mehr für die Satzung. Keine Aufnahme in den Satzungstext erforderlich.
 

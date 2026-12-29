@@ -40,7 +40,7 @@ Das NS-Regime (1933-1945) pervertierte das Recht zur Verfolgung politischer Gegn
 - **Blutschutzgesetz 1935 (RGBl. I 1935, 1146)**: Verbot Ehe und Geschlechtsverkehr zwischen Juden und Nichtjuden
 - **Ermächtigungsgesetz 1933 (RGBl. I 1933, 141)**: Grundlage der NS-Gesetzgebung
 - **Radbruch-Formel, SJZ 1946, 105**: Aufarbeitung NS-Unrecht als gesetzliches Unrecht
-- **BVerfGE 23, 98** (1968): Verfassungsmaessigkeit der 11. Verordnung zum RBG
+- **BVerfGE 23, 98** (Ausbürgerungs-Beschluss 1968): Nichtigkeit ex tunc der 11. Verordnung zum Reichsbürgergesetz vom 25.11.1941 wegen unerträglichen Widerspruchs zur Gerechtigkeit (Radbruchsche Formel)
 
 ## Akteure und Institutionen
 

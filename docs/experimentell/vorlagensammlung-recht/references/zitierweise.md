@@ -24,9 +24,9 @@ Schema:
 
 Beispiele:
 
-- BGH, Urteil vom 12.06.2024 — IV ZR 341/22, NJW 2024, 2371, Rn. 18.
+- BGH, Urteil vom 12.06.2024 — IV ZR 341/22, NJW 2024, 2395, Rn. 18.
 - BAG, Urteil vom 16.01.2018 — 7 AZR 312/16, BAGE 161, 261, Rn. 27.
-- BVerfG, Beschluss vom 07.02.2023 — 2 BvR 1057/22, NVwZ 2023, 412.
+- BVerfG, Beschluss der 1. Kammer des Zweiten Senats vom 07.02.2023 — 2 BvR 1057/22, Rn. 24 (ECLI:DE:BVerfG:2023:rk20230207.2bvr105722).
 
 Hinweise:
 
@@ -47,7 +47,7 @@ Schema:
 
 Beispiele:
 
-- Schaub, in: MüKo BGB, 9. Aufl. 2024, § 611a, Rn. 134.
+- Spinner, in: MüKo BGB, 9. Aufl. 2023, § 611a, Rn. <…>.
 - Greger, in: Zöller, ZPO, 35. Aufl. 2024, § 253, Rn. 13.
 
 ### Lehrbücher / Monografien

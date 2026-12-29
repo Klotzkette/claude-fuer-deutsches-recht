@@ -14,6 +14,7 @@ FAMILY_PIN = json.loads((Path(__file__).parent / "data/familienrecht-kurs-vorfas
 KOSTENHILFE_PIN = json.loads((Path(__file__).parent / "data/kostenhilfe-20261225.json").read_bytes())
 CASELAW_PIN = json.loads((Path(__file__).parent / "data/rechtsprechung-20261226.json").read_bytes())
 URTEILE_PIN = json.loads((Path(__file__).parent / "data/urteile-20261228.json").read_bytes())
+ANKER_PIN = json.loads((Path(__file__).parent / "data/anker-korrektur-20261229.json").read_bytes())
 FOLLOWUP_PIN = json.loads((Path(__file__).parent / "data/nachpruefung-entscheidungen.json").read_bytes())
 CITATION_PIN = json.loads((Path(__file__).parent / "data/entscheidungsnachweise-20261217.json").read_bytes())
 FAMILY_PLUGIN = "fachanwalt-familienrecht"
@@ -32,7 +33,7 @@ def is_workshop(name):
                 and path.name != "README.md"))
 
 
-@lru_cache(maxsize=7)
+@lru_cache(maxsize=8)
 def _load(path, size, mtime, ctime, expected):
     data = gzip.decompress(path.read_bytes())
     if digest(data) != expected:
@@ -111,7 +112,7 @@ def followup_rows(root):
                 or prior["after_sha256"] != row["before_sha256"]):
             raise ValueError(f"{name}: Kostenhilfe-Fassungen passen nicht zusammen")
         rows[name] = dict(row, prior=prior)
-    for pin in (CASELAW_PIN, URTEILE_PIN):
+    for pin in (CASELAW_PIN, URTEILE_PIN, ANKER_PIN):
         for name, row in proof(root, pin).get("files", {}).items():
             prior = rows.get(name)
             if prior is not None:
@@ -122,11 +123,11 @@ def followup_rows(root):
     return rows
 
 
-def before_followup(root, name, content, *, plugin=None):
+def before_followup(root, name, content, *, plugin=None, expected=None):
     """Nur die konkrete Ausgabe zurückführen. Ältere Prüfketten liefern bereits Zwischenstände."""
     row = followup_rows(root).get(name)
     if row is not None and digest(content) == row["after_sha256"]:
-        return restore_reviewed(name, content, row, plugin)
+        return restore_reviewed(name, content, row, plugin, expected=expected)
     return content
 
 
@@ -160,7 +161,7 @@ def previous(root, name, content, *, plugin=None):
     return restore_reviewed(name, content, row, plugin)
 
 
-def restore_reviewed(name, content, row, plugin):
+def restore_reviewed(name, content, row, plugin, *, expected=None):
     if plugin is not None and plugin != row["plugin"]:
         raise ValueError(f"{name}: Werkstatttext gehört zu anderem Plugin")
     if digest(content) != row["after_sha256"]:
@@ -177,7 +178,9 @@ def restore_reviewed(name, content, row, plugin):
     if digest(original) != row["before_sha256"]:
         raise ValueError(f"{name}: Vorfassung des Werkstatttexts nicht bytegleich rekonstruierbar")
     if "prior" in row:
-        return restore_reviewed(name, original, row["prior"], plugin)
+        # Auch für ein Prüfprofil mit Zwischenstand die ganze Kette validieren.
+        earliest = restore_reviewed(name, original, row["prior"], plugin, expected=expected)
+        return original if row["before_sha256"] == expected else earliest
     return original
 
 

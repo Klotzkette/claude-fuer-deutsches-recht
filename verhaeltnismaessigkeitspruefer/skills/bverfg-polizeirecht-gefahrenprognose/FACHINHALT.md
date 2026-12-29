@@ -14,7 +14,7 @@ Eine Maßnahme der Polizei, Sicherheitsbehörde oder Nachrichtendienstkontrolle 
 - BVerfG, Urteil vom 15.02.2006, 1 BvR 357/05, BVerfGE 115, 118.
 - BVerfG, Urteil vom 27.02.2008, 1 BvR 370/07 und 1 BvR 595/07, BVerfGE 120, 274.
 - BVerfG, Urteil vom 20.04.2016, 1 BvR 966/09 und 1 BvR 1140/09, BVerfGE 141, 220.
-- BVerfG, Beschluss vom 27.05.2020, 1 BvR 1873/13 und 1 BvR 2618/13, BVerfGE 154, 152.
+- BVerfG, Beschluss vom 27.05.2020, 1 BvR 1873/13 und 1 BvR 2618/13, BVerfGE 155, 119.
 - BVerfG, Beschluss vom 19.11.2021, 1 BvR 781/21 u. a., BVerfGE 159, 223.
 
 ## Prüfpfad
@@ -59,7 +59,7 @@ Aus der BKA-Gesetz-Entscheidung (BVerfGE 141, 220) folgen sieben Sicherungen, di
 | Vorratsdatenspeicherung | BVerfGE 125, 260 (2010); EuGH C-203/15 (Tele2) | Streubreite + Anlasslosigkeit problematisch; höchste Sicherungen |
 | Automatisierte Kennzeichenerfassung | BVerfGE 150, 244 (2018) | Verhältnismäßigkeit auch bei Streifenmaßnahmen |
 | Heimliche Datenerhebung BKA | BVerfGE 141, 220 (2016) | Sieben-Punkte-Sicherungs-Kanon (siehe oben) |
-| Bestandsdatenauskunft | BVerfGE 154, 152 (2020) | Verfassungskonforme Anpassung TKG, BKAG, BPolG |
+| Bestandsdatenauskunft II | BVerfGE 155, 119 (2020) | Rechtsgrundlagen für Übermittlung und Abruf getrennt prüfen (Doppeltürmodell) |
 | Anti-Terror-Datei | BVerfGE 133, 277 (2013) | Bestimmtheit der Datenkategorien, Vernetzung |
 | Versammlungsbeschränkung | BVerfGE 69, 315 (Brokdorf, 1985) | Auflage vor Verbot; konkrete Gefahr nötig |
 

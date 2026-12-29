@@ -17,7 +17,7 @@ Wer kann sich auf das Grundrecht berufen?
 | Deutschen-Grundrechte | nur Deutsche iSv Art 116 I GG | Art 8, Art 9 I, Art 11, Art 12 GG |
 | Juristische Personen | nur soweit das Grundrecht wesensmaessig anwendbar ist | Art 19 III GG |
 | EU-juristische Personen | wie inlaendische juristische Personen, soweit Anwendungsbereich der Unionsfreiheiten | BVerfGE 129, 78 (Cassina) |
-| Ausländische juristische Personen ausserhalb EU | grundsätzlich kein Grundrechtsschutz, nur über Art 2 I GG und Justizgrundrechte | BVerfGE 21, 207 |
+| Ausländische juristische Personen ausserhalb EU | kein materieller Grundrechtsschutz (Art. 19 Abs. 3 GG, auch nicht Art. 2 Abs. 1 GG); geschuetzt sind nur Prozessgrundrechte (Art. 101 Abs. 1 Satz 2, Art. 103 Abs. 1 GG) | BVerfGE 21, 207; BVerfGE 129, 78 |
 
 ## Sachliche Schutzbereichsdimension
 
@@ -54,6 +54,6 @@ Wenn der Schutzbereich nicht eroeffnet ist, gibt es weder Eingriff noch Rechtfer
 - BVerfGE 21, 207 (Ausländer-Grundrechtsschutz)
 - BVerfGE 65, 1 (Volkszaehlung, informationelle Selbstbestimmung)
 - BVerfGE 90, 241 (Auschwitzluege, Meinungsfreiheit)
-- BVerfGE 105, 252 (Glykol-Warnung, faktischer Eingriff)
+- BVerfGE 105, 252 (Glykol-Warnung, Abgrenzung zwischen Marktfolgen und Grundrechtsbeeinträchtigung)
 - BVerfGE 120, 274 (Online-Durchsuchung, Computer-Grundrecht)
 - BVerfGE 129, 78 (Cassina, EU-juristische Personen)

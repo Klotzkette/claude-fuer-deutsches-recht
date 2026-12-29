@@ -35,7 +35,7 @@ English: Start with the `Grundakte` folder in the original-format ZIP. It contai
 - Instanzenzug: VG Saarlouis 2 K 188/26 (Eil-Beschluss, Bestätigungsklage, Ablehnung) → OVG Saarland 1 B 14/26 (Beschwerde, zurückgewiesen) → BVerfG 1 BvR 188/26 (Verfassungsbeschwerde + Eilantrag § 32 BVerfGG).
 - Kanzlei: Roosendaal Schwingenstein Partner, Saarbrücken; federführend RA Dr. Roosendaal-Eichmüller, AZ MR-2026-VB-0312; wissenschaftliche Kooperation Prof. Dr. Birkenhain (Universität des Saarlandes).
 - Kernfragen: Schutzbereich Art. 8 I GG (friedliche Versammlung, Dauercamp als Versammlung?), Gesetzesvorbehalt Art. 8 II GG (SaarlVersG, Bestimmtheitsgrundsatz), Bannmeile und Funktionsfähigkeit des Parlaments (Art. 38 GG i.V.m. § 16 SaarlVersG), Verhältnismäßigkeit der Totaluntersagung.
-- Leitentscheidungen: BVerfGE 69, 315 (Brüsen); BVerfGE 87, 399 (Sitzblockade I); BVerfGE 92, 1 (Sitzblockade II); BVerfG 1 BvR 388/05 (Heiligendamm); BVerfG 1 BvR 1690/15 (Anti-AKW).
+- Leitentscheidungen: BVerfGE 69, 315 (Brokdorf); BVerfGE 73, 206 (Sitzblockade I); BVerfGE 87, 399 (Versammlungsauflösung / Eilrechtsschutz); BVerfGE 92, 1 (Sitzblockade II); BVerfG, Beschl. v. 06.06.2007 – 1 BvR 1423/07 (Heiligendamm); BVerfG, Urt. v. 22.02.2011 – 1 BvR 699/06, BVerfGE 128, 226 (Fraport).
 - Parallelverfahren: Ermittlungsverfahren StA Saarbrücken 188 Js 4711/26 gegen 4 Initiative-Mitglieder wegen § 21 VersG nach erstem Camp-Versuch 15.03.2026.
 - Stichtag dieser Akte: April 2026.
 

@@ -38,7 +38,7 @@ Das moderne Umweltrecht ist ein Kind der zweiten Haelfte des 20. Jh. Zwar gab es
 2. BImSchG: War es ausreichend für den Klimaschutz?
 3. GG-Klimaurteil BVerfGE 157, 30 (2021): Art. 2 GG und Klimaschutzpflicht
 4. EU-Emissionshandel (ETS) und deutsches Umweltrecht: Verhältnis?
-5. Atomkraft und Ausstieg: BVerfGE 118, 79 zum Atommoratorium
+5. Atomkraft und Ausstieg: BVerfGE 143, 246 zum beschleunigten Atomausstieg nach 2011 (13. AtG-Novelle und Art. 14 GG)
 
 ## Methodik
 

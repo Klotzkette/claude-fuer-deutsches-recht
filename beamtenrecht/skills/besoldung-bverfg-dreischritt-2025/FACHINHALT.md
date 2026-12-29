@@ -29,11 +29,11 @@ Dieser Skill wird genutzt, wenn Besoldung, Familienzuschlag, Nachzahlung, Richte
 
 Art. 33 Abs. 5 GG schützt das Alimentationsprinzip. Der Dienstherr muss Beamte, Richter und Versorgungsempfänger so alimentieren, dass Amt, Verantwortung, Lebensstellung und Familienlasten realistisch getragen werden können. Nach der verfassungsgerichtlichen Linie seit 2015 darf der Besoldungsgesetzgeber zwar typisieren, er muss aber nachvollziehbar rechnen und darf die Mindestbesoldung nicht unter eine verfassungsrechtliche Untergrenze drücken.
 
-Der Skill nutzt drei Ebenen:
+Maßgeblich ist der Dreischritt nach [BVerfG, Beschluss vom 17.09.2025 – 2 BvL 20/17 u.a.](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2025/09/ls20250917_2bvl002017.html) zur Berliner A-Besoldung (Leitsätze 5, 7 und 8).
 
-1. **Mindestbesoldung / Prekaritätsabstand:** Der Abstand zur sozialrechtlich geprägten Mindestsicherung darf nicht nur symbolisch sein. Die Prüfung fragt nach Regelbedarf, Unterkunft, Heizkosten, Kranken-/Pflegeversicherung und familientypischen Mehrbedarfen.
-2. **Relative Parameter:** Entwicklung von Tariflöhnen im öffentlichen Dienst, Nominallohnindex, Verbraucherpreisindex, Abstände innerhalb der Besoldungsordnung und Vergleich mit anderen Dienstherren.
-3. **Gesamtwürdigung:** Die Parameter sind Indizien. Am Ende muss die Gesamtalimentation das Amt tragen; der Gesetzgeber muss begründen, warum sein Besoldungssystem plausibel ist.
+1. **Mindestalimentation vorab prüfen**, wenn dafür Anlass besteht. Vergleiche die Jahresnettobesoldung für das jeweilige Jahr und den maßgeblichen Haushalt mit der Prekaritätsschwelle von **80 % des Median-Äquivalenzeinkommens**. Schon ihre Unterschreitung verletzt das Alimentationsprinzip. Prüfe die Folgen für höher besoldete Ämter im systeminternen Vergleich.
+2. **Fortschreibung in zwei Stufen prüfen.** Vergleiche zunächst den Besoldungsindex mit Tariflohnindex, Nominallohnindex und Verbraucherpreisindex (festes Basisjahr 1996). Ein Zurückbleiben um mindestens 5 % je Vergleichsgröße ist ein Indiz. Vierter Parameter ist der systeminterne Besoldungsvergleich einschließlich des Ämterabstandsgebots. Würdige danach alle Indizien und weiteren Umstände zusammen. Ab zwei erfüllten Parametern wird eine Unterbesoldung vermutet, bei keinem eine amtsangemessene Besoldung. Ein Treffer verlangt eine besonders eingehende Würdigung. Beide Vermutungen sind widerlegbar.
+3. **Verfassungsrechtliche Rechtfertigung prüfen**, wenn die Vorabprüfung oder die Fortschreibungsprüfung einen Verstoß ergibt. Nur ausnahmsweise können kollidierende Verfassungsgüter eine Abweichung rechtfertigen. Haushaltsengpässe allein genügen nicht.
 
 ## Arbeitsprogramm
 

@@ -159,7 +159,7 @@ In Klausur oder Schriftsatz die Streitstellen-Erkenntnis zeigen — nicht jede a
 |---|---|
 | **Ergaenzungsschicht** | Charta/EMRK als Mindest, deutsches GG kann mehr |
 | **Solange-Logik** | Identitaetsvorbehalt, BVerfGE 73, 339 (Solange II) |
-| **Folgerung** | Solange-II-Linie + Honeywell + BVerfGE 152, 152 (Recht auf Vergessen II); im Anwendungsbereich Unionsrecht: GRCh als unmittelbarer Maßstab |
+| **Folgerung** | Solange-II-Linie + Honeywell (BVerfGE 126, 286) + BVerfGE 152, 216 (Recht auf Vergessen II; ergaenzend BVerfGE 152, 152 – Recht auf Vergessen I); bei vollharmonisiertem Unionsrecht: GRCh als unmittelbarer Maßstab |
 
 ## 20. Verhältnismäßigkeit als globales Strukturprinzip
 

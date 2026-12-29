@@ -139,7 +139,7 @@ eigenbedarf-weg-konflikt-strassburger-koeln-suedstadt/
 - BGH, Urt. v. 06.10.2004, VIII ZR 355/03 (Mietminderungsquote)
 - BGH, Urt. v. 11.12.2013, VIII ZR 235/12 — NJW 2014, 539 (Kündigung bei Mängeln)
 - OLG Köln, Urt. v. 28.11.2017, 22 U 14/17 (Minderungsquote Schimmel)
-- OLG München, Urt. v. 27.01.2011, 32 Wx 102/10 (WEG, Alternativenprüfung)
+- BGH, Urt. v. 14.06.2019, V ZR 254/17 — BGHZ 222, 187 = NJW 2019, 3780 (WEG, Beurteilungsspielraum und Alternativenabwägung bei Instandsetzungsmaßnahmen)
 
 Quellen abrufbar unter: [dejure.org](https://dejure.org) | [openjur.de](https://openjur.de) | [bundesgerichtshof.de](https://www.bundesgerichtshof.de)
 

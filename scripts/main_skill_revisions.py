@@ -719,7 +719,7 @@ def historical_bytes(root, path, expected, *, plugin=None):
     # Ein Prüfprofil kann sich auf die unmittelbar vor der Nachprüfung
     # veröffentlichte Fassung beziehen, auch wenn davor weitere Editionen liegen.
     from werkstatt_edition import before_followup
-    prior = before_followup(root, path.relative_to(root).as_posix(), live, plugin=plugin)
+    prior = before_followup(root, path.relative_to(root).as_posix(), live, plugin=plugin, expected=expected)
     if digest(prior) == expected:
         return prior
     relative = path.relative_to(root)

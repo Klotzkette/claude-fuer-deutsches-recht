@@ -97,8 +97,8 @@ Erwägungsgründe stehen am Anfang jedes Unionsrechtsakts und lassen den Willen 
 
 Rechtsprechung live prüfen: Keine Entscheidung aus Modellwissen zitieren; vor Ausgabe über amtliche oder frei zugängliche Quelle mit Gericht, Entscheidungsform, Datum, Aktenzeichen und tragender Aussage verifizieren.
 
-- **Grenze am Wortlaut.** Eine Auslegung *contra legem* ist unzulässig.
-- **Keine horizontale Direktwirkung von Richtlinien** zwischen Privaten (EuGH, Marshall, 152/84). Wer sich gegen einen Privaten auf eine Richtlinie beruft, argumentiert über die richtlinienkonforme Auslegung des nationalen Umsetzungsrechts — und die endet am Wortlaut.
+- **Wortlautgrenze der Auslegung und richtlinienkonforme Rechtsfortbildung.** Eine richtlinienkonforme *Auslegung* im engeren Sinne endet am möglichen Wortlaut; unzulässig ist eine Rechtsfindung *contra legem* gegen den klar erkennbaren Willen des nationalen Gesetzgebers. Jenseits des Wortlauts kommt jedoch nach nationaler Methodenlehre eine **richtlinienkonforme Rechtsfortbildung** (Analogie oder teleologische Reduktion) in Betracht, wenn der Gesetzgeber die Richtlinie korrekt umsetzen wollte und deshalb eine planwidrige (verdeckte) Regelungslücke vorliegt (BGH, Urteil vom 26.11.2008 – VIII ZR 200/05, BGHZ 179, 27, Rn. 21 ff. – *Quelle*; BGH, Urteil vom 21.12.2011 – VIII ZR 70/08, BGHZ 192, 148, Rn. 30 ff. – *Bodenfliesen*).
+- **Keine horizontale Direktwirkung von Richtlinien** zwischen Privaten (EuGH, Urteil vom 26.02.1986 – Rs. 152/84 – *Marshall*). Wer sich gegen einen Privaten auf eine Richtlinie beruft, muss daher über die richtlinienkonforme Auslegung oder — bei planwidriger Umsetzungslücke — über die richtlinienkonforme Rechtsfortbildung des nationalen Rechts argumentieren.
 - **Verordnungen** gelten unmittelbar (Art. 288 Abs. 2 AEUV); ihre Auslegung ist primär autonome Auslegung des Unionsrechts.
 
 ### Verhältnis zur historischen Auslegung des nationalen Rechts

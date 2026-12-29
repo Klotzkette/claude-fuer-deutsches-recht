@@ -38,7 +38,7 @@ Das Vereinsrecht hat im deutschen Recht eine politisch brisante Geschichte. Das 
 2. BGB-Vereinsrecht und politische Kontrolle: Wieviel Kontrolle ist zulassig?
 3. GG Art. 21 und Parteienprivileg: Schutzt es Parteien zu sehr?
 4. PartG und Parteienfinanzierung: Geldquellen und Transparenz
-5. Parteienverbot Art. 21 Abs. 2 GG: Wann ist es zulassig? (NPD-Verfahren BVerfGE 144, 197)
+5. Parteienverbot Art. 21 Abs. 2 GG und Finanzierungsausschluss Art. 21 Abs. 3 GG: Wann greift das Potentialitätskriterium? (NPD-II-Urteil BVerfGE 144, 20; Finanzierungsausschluss Die Heimat BVerfGE 168, 193)
 
 ## Methodik
 

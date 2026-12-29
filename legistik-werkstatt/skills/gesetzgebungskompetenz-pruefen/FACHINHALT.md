@@ -29,7 +29,7 @@ Bei sechs Materien (Jagdwesen, Naturschutz, Bodenverteilung, Raumordnung, Wasser
 
 ## Prüfstation 4 - Annexkompetenz, Kompetenz kraft Sachzusammenhangs
 
-BVerfGE 3 / 407 (Baurecht): Bund darf in einer Materie Bestimmungen treffen, die nicht ausdruecklich zu seinen Kompetenzen zaehlen, wenn das für den Vollzug der ihm zugewiesenen Materie erforderlich ist. Annexkompetenzen sind eng auszulegen.
+BVerfGE 3, 407 (Baurechtsgutachten): Bund darf in einer Materie Bestimmungen treffen, die nicht ausdruecklich zu seinen Kompetenzen zaehlen, wenn das für den Vollzug der ihm zugewiesenen Materie erforderlich ist. Annexkompetenzen sind eng auszulegen.
 
 ## Prüfstation 5 - Sperrwirkung
 

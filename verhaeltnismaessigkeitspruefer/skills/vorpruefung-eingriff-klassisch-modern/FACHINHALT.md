@@ -24,10 +24,10 @@ Jede dem Staat zurechenbare Beeintraechtigung. Entwickelt vom BVerfG vor allem f
 
 | Konstellation | BVerfG mit Schlagwort | Folge |
 | --- | --- | --- |
-| Staatliches Informationshandeln | BVerfGE 105, 252 (Glykol-Warnung) | Faktischer Eingriff in Art 12 GG, Rechtfertigungsbeduerftig |
+| Staatliches Informationshandeln | BVerfGE 105, 252 (Glykol-Warnung) | Bei rechtmäßigem, sachlichem und richtigem Informationshandeln ohne Marktverzerrung blieb Art. 12 Abs. 1 GG im konkreten Fall unberührt. |
 | Staatliche Warnung vor Sekte | BVerfGE 105, 279 (Osho-Beschluss) | Faktischer Eingriff in Art 4 GG |
-| Mittelbare Diskriminierung durch Foerderbedingungen | BVerfGE 7, 99 (Sender Freies Berlin) | Eingriff in Art 5 I 2 GG |
-| Beeintraechtigung durch private Akteure auf staatliche Anstiftung | BVerfGE 90, 286 (Somalia-Einsatz) | Zurechnung als staatlicher Eingriff |
+| Staatliche Presse-Subventionierung / Postzeitungsdienst | BVerfGE 80, 124 (Postzeitungsdienst) | Leistungsstaatliche Ausgestaltung und Neutralitaetspflicht bei Art. 5 Abs. 1 Satz 2 GG |
+| Mittelbar-faktische Drittsteuerung (z.B. staatliche Warnung mit Marktfolgen durch Private) | BVerfGE 105, 252 (Glykol); BVerfGE 116, 202 (Tariftreueerklaerung) | Zurechnung zum Staat über Finalitaet bzw. funktionales Äquivalent |
 | Sozialrechtliche Sanktion | BVerfGE 152, 68 (Hartz-IV-Sanktionen) | Eingriff in Art 1 I iVm Art 20 I GG, da Existenzminimum betroffen |
 
 ## Pruefraster für den Eingriffsschritt
@@ -46,10 +46,10 @@ Die Eingriffsschwere bestimmt mit, wie streng später Erforderlichkeit und Angem
 
 ## Quellen mit Schlagwort
 
-- BVerfGE 7, 99 (Sender Freies Berlin, mittelbarer Eingriff in Art 5 I 2 GG)
+- BVerfGE 80, 124 (Postzeitungsdienst, staatliche Pressefoerderung und Art. 5 Abs. 1 Satz 2 GG)
 - BVerfGE 7, 198 (Lueth-Urteil, Drittwirkung)
 - BVerfGE 89, 214 (Buergschaft, Privatautonomie und grundrechtliche Schutzpflicht)
-- BVerfGE 90, 286 (Somalia-Einsatz, Auslandseinsaetze der Bundeswehr)
-- BVerfGE 105, 252 (Glykol-Warnung, Informationshandeln als Eingriff)
+- BVerfGE 116, 202 (Tariftreueerklaerung, mittelbar-faktische Grundrechtsbeeintraechtigung)
+- BVerfGE 105, 252 (Glykol-Warnung, Grenzen staatlichen Informationshandelns)
 - BVerfGE 105, 279 (Osho-Beschluss, staatliche Sektenwarnung)
 - BVerfGE 152, 68 (Hartz-IV-Sanktionen, Existenzminimum)

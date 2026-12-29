@@ -41,9 +41,9 @@ Online-Durchsuchung darf nur unter strengen Voraussetzungen:
 
 - Erstes neues "Quasi-Grundrecht" der modernen Rechtsprechung.
 - Vorbild für spaetere Entscheidungen zur digitalen Lebensspur:
-  - BVerfGE 125, 260 (Vorratsdatenspeicherung) Vorratsdatenspeicherung.
-  - BVerfGE 141, 220 (BKAG-Urteil) BKAG-Urteil.
-  - BVerfGE 154, 152 (Bestandsdatenauskunft II) Bestandsdatenauskunft II.
+  - BVerfGE 125, 260 (Vorratsdatenspeicherung).
+  - BVerfGE 141, 220 (BKAG-Urteil).
+  - BVerfGE 155, 119 (Bestandsdatenauskunft II).
 
 ## Klausurelevanz
 

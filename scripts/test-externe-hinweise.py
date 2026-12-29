@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Konkrete Rückfallbeispiele und zulässige Altjahre der Eigenprüfung."""
 import importlib.util
+import runpy
 import sys
 import unittest
 from pathlib import Path
@@ -13,6 +14,33 @@ spec.loader.exec_module(law)
 
 
 class RechtsstandRegressionen(unittest.TestCase):
+    def test_sammlungsseiten_in_beschreibungen(self):
+        for root in (law.REPO, law.REPO / 'vergaberecht-werkstatt'):
+            fix = runpy.run_path(str(root / 'scripts/fix-comma-numbers-in-descriptions.py'))['fix_text']
+            for name in ('BGHZ', 'BGHSt', 'BVerfGE', 'BVerwGE', 'BAGE', 'BSGE', 'BFHE'):
+                with self.subTest(root=root.name, name=name):
+                    source = f'{name} 42, 17 Rn. 5'
+                    result = fix(source)
+                    self.assertEqual(result, f'{name} 42 S. 17 Rn. 5')
+                    self.assertEqual(fix(result), result)
+
+    def test_rechtsprechungsanker_einschliesslich_vorfilter(self):
+        def gesperrt(text):
+            return any(any(h in text.casefold() for h in hints)
+                       and law.actionable_sentinel_match(rule, text, 'beispiel.md')
+                       for rule, hints in zip(law.SENTINELS, law.SENTINEL_HINTS, strict=True))
+
+        for name in ('BVerfGE', 'BGHZ', 'BGHSt', 'BVerwGE', 'BAGE', 'BSGE', 'BFHE'):
+            with self.subTest(name=name):
+                self.assertTrue(gesperrt(f'{name} Band 42 Rn 17'))
+                self.assertTrue(gesperrt(f'{name} 42 Rn. 17'))
+                self.assertFalse(gesperrt(f'{name} 42, 17 Rn. 5'))
+                self.assertFalse(gesperrt(f'{name} 42 S. 17'))
+        for text in (*law.FEHLANKER, 'BVerfG' + ' E 7, 377', 'BVerfGE' + ' 7 / 377'):
+            with self.subTest(text=text):
+                self.assertTrue(gesperrt(text))
+        self.assertFalse(gesperrt('BFH, Beschluss vom 12.07.2017 - X B 16/17'))
+
     def test_fehler_und_zulaessige_abgrenzung(self):
         examples = (
             ('Geschenke an Nichtarbeitnehmer',

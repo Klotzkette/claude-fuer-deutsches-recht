@@ -2041,6 +2041,34 @@ SENTINEL_HINTS += (
     ("uhg",),
 )
 
+# Eine Sammlungsfundstelle beginnt mit Band und Seite. Eine zusätzliche
+# Randnummer nach der Anfangsseite bleibt zulässig.
+SENTINELS += (
+    Sentinel(
+        "Randnummer anstelle der Anfangsseite einer Entscheidungssammlung",
+        re.compile(r"\b(?:BVerfGE|BGHZ|BGHSt|BVerwGE|BAGE|BSGE|BFHE)\s+(?:Band\s+)?\d+\s+Rn\.?\s+\d+"),
+    ),
+    Sentinel("getrenntes Sammlungskürzel BVerfGE", re.compile(r"\bBVerfG\s+E\s+\d+")),
+    Sentinel("Schrägstrich zwischen BVerfGE-Band und Seite", re.compile(r"\bBVerfGE\s+\d+\s*/\s*\d+")),
+)
+SENTINEL_HINTS += (
+    ("bverfge", "bghz", "bghst", "bverwge", "bage", "bsge", "bfhe"),
+    ("bverfg",),
+    ("bverfge",),
+)
+
+FEHLANKER = (
+    "III ZR 168 aus 23",
+    "1 StR 169/70",
+    "32 Wx 102/10",
+    "IV ZR 341/22, NJW 2024, 2371",
+    "BFH, Urteil vom 12.07.2017 - X B 16/17",
+    "BSG, BFG, BVerwG",
+)
+SENTINELS += tuple(Sentinel(f"fehlerhafter Rechtsprechungsanker {text}", re.compile(re.escape(text)))
+                   for text in FEHLANKER)
+SENTINEL_HINTS += tuple((text.casefold(),) for text in FEHLANKER)
+
 if len(SENTINEL_HINTS) != len(SENTINELS):
     raise RuntimeError("SENTINEL_HINTS und SENTINELS sind nicht synchron")
 

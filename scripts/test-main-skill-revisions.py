@@ -22,6 +22,20 @@ def put(root, path, data):
 
 
 class WerkstattRevisionTests(unittest.TestCase):
+    def test_kostenhilfe_zwischenstand_erfordert_vollstaendige_kette(self):
+        root = Path(__file__).resolve().parents[1]
+        plugin = "beratungshilfe-prozesskostenhilfe"
+        name = f"{plugin}/references/quellen.md"
+        row = workshop.followup_rows(root)[name]
+        expected = workshop.proof(root, workshop.KOSTENHILFE_PIN)["files"][name]["after_sha256"]
+        data = (root / name).read_bytes()
+        published = rev.historical_bytes(root, root / name, expected, plugin=plugin)
+        self.assertEqual(workshop.digest(published), expected)
+        self.assertNotEqual(data, published)
+        broken = dict(row, prior=dict(row["prior"], reverse=[]))
+        with self.assertRaises(ValueError):
+            workshop.restore_reviewed(name, data, broken, plugin, expected=expected)
+
     def test_decision_link_revisions_are_bound_to_actual_bytes(self):
         root = Path(__file__).resolve().parents[1]
         rows = workshop.citation_rows(root)
