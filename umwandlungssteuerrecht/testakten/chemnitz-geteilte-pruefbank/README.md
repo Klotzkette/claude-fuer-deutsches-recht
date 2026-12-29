@@ -8,7 +8,7 @@ Die Spinnbogen Messtechnik GmbH betreibt ein Kalibrierlabor und verkauft eigene 
 
 Entwerfen Sie für die Gesellschafterin einen Besprechungsvermerk zur Abspaltung. Ordnen Sie zuerst den Stand des Vorhabens, dann die Teilbetriebe, die prüfbedürftigen Vermögenspositionen und den möglichen späteren Verkauf ein. Zeigen Sie in Euro, worauf sich eine Wertschwelle beziehen würde.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

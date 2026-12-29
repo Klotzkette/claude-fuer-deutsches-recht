@@ -176,7 +176,7 @@ class UnterlagenTest(unittest.TestCase):
             for source, name in working_dump_archive_pairs(CASE, include_gesamt_pdf=source_zip_includes_gesamt_pdf(CASE)):
                 self.assertEqual(archive.read(name), source.read_bytes(), name)
         singles.assert_same(single_path.name, ["README.txt", *singles.expected_arcnames(CASE)],
-                            singles.zip_entries(single_path, expected_suffix=".pdf"))
+                            singles.zip_entries(single_path, expected_suffix=".pdf", allow_directories=original_zip_preserves_directories(CASE)))
         with zipfile.ZipFile(DIST / "betreuungsrecht.zip") as z:
             slug = "unterlagen-auswerten-abrechnung-anschreiben"
             subject = fachinhalt_path(PLUGIN / "skills" / slug / "SKILL.md")
@@ -194,7 +194,7 @@ class UnterlagenTest(unittest.TestCase):
             with zipfile.ZipFile(DIST / f"testakte-{SLUG}{suffix}.zip") as z:
                 self.assertEqual(z.namelist()[0], "README.txt")
                 self.assertTrue(z.read("README.txt").startswith(NOTICE_BYTES))
-                allow_directories = suffix == "" and original_zip_preserves_directories(CASE)
+                allow_directories = original_zip_preserves_directories(CASE)
                 self.assertTrue(all(safe_archive_name(n, allow_directories=allow_directories) for n in z.namelist()))
                 self.assertFalse(any(n.endswith(".md") for n in z.namelist()))
         sums = (DIST / "checksums-sha256.txt").read_text().splitlines()

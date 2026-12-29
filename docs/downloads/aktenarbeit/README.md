@@ -4,11 +4,11 @@
 
 | Fallkennung | Akten |
 | --- | ---: |
-| [Fallkennungen A–B](faelle-a-b.md) | 146 |
+| [Fallkennungen A–B](faelle-a-b.md) | 147 |
 | [Fallkennungen C–F](faelle-c-f.md) | 125 |
 | [Fallkennungen G–K](faelle-g-k.md) | 178 |
 | [Fallkennungen L–P](faelle-l-p.md) | 99 |
-| [Fallkennungen Q–S](faelle-q-s.md) | 131 |
+| [Fallkennungen Q–S](faelle-q-s.md) | 133 |
 | [Fallkennungen T–Z](faelle-t-z.md) | 73 |
 
 ## Mit den Schriftstücken arbeiten

@@ -185,7 +185,10 @@ class AgbTests(unittest.TestCase):
                             self.assertTrue(expected)
                             self.assertEqual({name for name in names if "/" in name}, expected)
                         else:
-                            self.assertTrue(all("/" not in name for name in names))
+                            intake = selection()["central"][case["slug"]]
+                            expected = {f"{FOLDER}/{Path(name).stem}.pdf" for name in intake}
+                            self.assertTrue(expected)
+                            self.assertEqual({name for name in names if "/" in name}, expected)
                         self.assertFalse(any(name.lower().endswith(".md") for name in names))
                         notice = archive.read("README.txt").decode()
                         from testakte_disclaimer import NOTICE_TEXT

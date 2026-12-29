@@ -36,7 +36,7 @@ def inspect_case(case, dist, *, suite, prefix):
     native, printset = [members(p.read_bytes()) for p in paths[:2]]
     notice = native.pop(NOTICE_FILENAME)
     check(
-        notice.startswith(NOTICE_BYTES)
+        notice == NOTICE_BYTES
         and printset.pop(NOTICE_FILENAME) == NOTICE_BYTES,
         slug + " ZIP-Hinweise",
     )
@@ -58,7 +58,7 @@ def inspect_case(case, dist, *, suite, prefix):
         key = f"{d['ordner']}/{stem}.{ext}"
         names.append(key)
         b = native[key]
-        printed = PdfReader(io.BytesIO(printset[d["ordner"] + "__" + stem + ".pdf"]))
+        printed = PdfReader(io.BytesIO(printset[d["ordner"] + "/" + stem + ".pdf"]))
         text = normalize(" ".join(p.extract_text() for p in printed.pages))
         check(
             NOTICE_DE not in text and normalize(d["titel"]) in text,

@@ -8,7 +8,7 @@ Ein Sohn möchte für seine Mutter eine weitere Ausfertigung einer Vollmacht aus
 
 Erfassen Sie den Eingang zur bestehenden Verwahrung. Bereiten Sie die persönliche Entscheidung über Antrag, Berechtigung, Form und Empfänger vor. Bearbeiten Sie später die Erklärung der Mutter im selben Vorgang.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

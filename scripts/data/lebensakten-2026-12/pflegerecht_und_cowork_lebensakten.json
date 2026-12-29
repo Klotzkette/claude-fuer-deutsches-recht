@@ -1,0 +1,2844 @@
+[
+  {
+    "slug": "sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster",
+    "titel": "Pflegekasse Münster: Heimkostenzuschlag nach Einzug, Nachbarschafts-Ersatzpflege und Rentenbeiträge der Pflegeperson",
+    "rechtsgebiet": "Sozialrecht / Pflegerecht SGB XI",
+    "release_tag": "pflegerecht-lebensakten-v1.1.0",
+    "kurzbeschreibung": "Die 86-jährige Hildegard Brinkhoff (Pflegegrad 3 seit März 2024) zog nach häuslicher Versorgung und einer vorangegangenen Kurzzeitpflege im August 2026 vollstationär in das Seniorenstift St. Mauritz in Münster ein. Ihr Sohn Markus Brinkhoff übermittelt einen gewachsenen Ordner mit Bescheiden, Heimrechnungen, Kontoauszügen, abfotografierter Küchenquittung der Nachbarin und widersprüchlichen Familienchats: Streitig sind die Höhe des Leistungszuschlags nach Paragraf 43c SGB XI unter Berücksichtigung eines früheren Aufenthalts ohne Pflegesatzvereinbarung, die taggenaue Teilmonatsabrechnung für August 2026 nach Paragraf 87a SGB XI, die Erstattung von 580,00 EUR Nachbarschafts-Ersatzpflege über den gemeinsamen Jahresbetrag nach Paragraf 42a SGB XI sowie die vorzeitige Einstellung der Rentenversicherungsbeiträge für den pflegenden Sohn nach Paragraf 44 SGB XI.",
+    "auftrag": "Sichten Sie zunächst ausschließlich den Ordner Grundakte/ (wahlweise im Multi-Format-ZIP oder in der Einzel-PDF-Sammlung). Klären Sie das exakte Einzugsdatum anhand der widersprüchlichen Angaben, prüfen Sie Heimzuschlag, Teilmonatsrechnung und Ersatzpflegebudget rechnerisch nach, sichern Sie die Rechtsbehelfsfrist und entwerfen Sie getrennte Schreiben an die Pflegekasse und die Einrichtung. Prüfen Sie nach Eingang der Nachreichungen die Rentenbeiträge während der Kurzzeitpflege anhand des damaligen Rückkehrplans.",
+    "fortsetzung": "Im Ordner Nachreichungen/ folgen das Schreiben der Pflegekasse zur rückwirkenden Einstellung der Rentenversicherungsbeiträge zum 31.07.2026, die Klarstellungsmail zur Zulassung des Gästehauses und zur fehlenden Pflegesatzvereinbarung sowie das unterzeichnete Zimmerübergabeprotokoll vom 14.08.2026. Unter Vorlagen/ liegen drei bearbeitbare Kanzleivorlagen in vier Dateien (.xlsx, .docx, .odt) zur direkten Weiterarbeit bereit.",
+    "items": [
+      {
+        "id": "ms_02",
+        "folder": "Grundakte",
+        "stem": "02_Leistungsbescheid_Westfaelische_Pflegekasse_02_09_2026",
+        "kind": "pdf_doc",
+        "house_role": "kasse",
+        "sender_name": "Westfälische Pflegekasse · Körperschaft des öffentlichen Rechts",
+        "sender_sub": "Fachzentrum Stationäre Pflege und Geldleistungen · Standort Münster",
+        "sender_contact_lines": [
+          "Kardinal-von-Galen-Ring 84 · 48149 Münster",
+          "Telefon: 0251 98740-210 · Telefax: 0251 98740-299",
+          "E-Mail: leistungsservice@westfalen-pflegekasse.example",
+          "IK-Nummer: 183514922 · Sprechzeiten Mo–Fr 08:00–16:00 Uhr"
+        ],
+        "recipient_lines": [
+          "Herrn Markus Brinkhoff",
+          "— als Bevollmächtigtem für Frau Hildegard Brinkhoff —",
+          "Gievenbecker Reihe 41",
+          "48161 Münster"
+        ],
+        "meta_pairs": [
+          [
+            "Versichertennummer",
+            "B-441098273"
+          ],
+          [
+            "Unser Zeichen",
+            "WPK-43-2026-88412"
+          ],
+          [
+            "Sachbearbeitung",
+            "Frau Hülsbusch"
+          ],
+          [
+            "Pflegegrad",
+            "Pflegegrad 3 (seit 01.03.2024)"
+          ]
+        ],
+        "footer_cols": [
+          "Westfälische Pflegekasse KdöR\nKardinal-von-Galen-Ring 84\n48149 Münster",
+          "Vorstand: Dr. H. Korte (Vors.)\nAufsicht: MAGS Nordrhein-Westfalen\nGerichtsstand: Münster",
+          "Bankverbindung Beitrags-/Leistungskonto\nSparkasse Münsterland Ost\nIBAN DE41 4005 0150 0000 3184 90"
+        ],
+        "datum": "2026-09-02",
+        "aktenzeichen": "WPK-43-2026-88412",
+        "titel": "Leistungen der vollstationären Pflege ab August 2026 sowie Antrag auf Erstattung von Verhinderungspflege vom 19.08.2026",
+        "bezug_zeile": "Versicherte: Frau Hildegard Brinkhoff, geb. am 12.11.1939 · Aufnahme im Seniorenstift St. Mauritz gGmbH",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sehr geehrter Herr Brinkhoff,\n\nauf die Veränderungsanzeige des Seniorenstifts St. Mauritz gGmbH vom 17.08.2026 sowie Ihren Erstattungsantrag vom 19.08.2026 entscheiden wir über die Leistungen der sozialen Pflegeversicherung für Ihre Mutter, Frau Hildegard Brinkhoff, wie folgt:"
+          },
+          {
+            "type": "h",
+            "text": "1. Bewilligung vollstationärer Pflegeleistungen und Leistungszuschlag"
+          },
+          {
+            "type": "p",
+            "text": "Ab dem Einzug in das Seniorenstift St. Mauritz gGmbH gewähren wir für Pflegegrad 3 den gesetzlichen Pauschalleistungsbetrag nach Paragraf 43 Abs. 2 Satz 2 SGB XI in Höhe von monatlich 1.319,00 EUR unmittelbar an die Pflegeeinrichtung. Zusätzlich übernehmen wir nach Paragraf 43c Satz 1 SGB XI einen Leistungszuschlag in Höhe von 15 Prozent des von der Versicherten zu zahlenden pflegebedingten Eigenanteils einschließlich der Ausbildungsumlage."
+          },
+          {
+            "type": "p",
+            "text": "Ihrem Hinweis im Begleitschreiben, wegen des Pflegegeldbezugs seit März 2024 sowie wegen des sechswöchigen Aufenthalts im privaten Gästehaus Waldfrieden im Herbst 2025 müsse sofort ein Zuschlag von 30 Prozent oder 50 Prozent gewährt werden, können wir nicht folgen. Zeiten des ambulanten Pflegegeldbezugs nach Paragraf 37 SGB XI sind keine Monate mit Bezug von Leistungen der vollstationären Pflege im Sinne des Paragraf 43c SGB XI. Ebenso wenig kann der sechswöchige Aufenthalt im Haus Waldfrieden vom 01.10.2025 bis zum 11.11.2025 angerechnet werden, weil diese Einrichtung über keinen Versorgungsvertrag und keine Pflegesatzvereinbarung nach dem Achten Kapitel des SGB XI verfügte und lediglich im Rahmen einer befristeten Kostenerstattung nach Paragraf 91 SGB XI abgerechnet wurde. Für die Stufenzählung zählen ausschließlich Kalendermonate in zugelassenen Vertragseinrichtungen; August 2026 ist daher Ihr erster Bezugsmonat."
+          },
+          {
+            "type": "h",
+            "text": "2. Ablehnung der Erstattung für Nachbarschafts-Ersatzpflege im Mai und Juni 2026"
+          },
+          {
+            "type": "p",
+            "text": "Die von Ihnen mit Quittung vom 28.06.2026 geltend gemachten Aufwendungen für die stunden- und tageweise Ersatzpflege durch Frau Renate Kalthoff im Zeitraum Mai bis Juni 2026 in Höhe von 580,00 EUR lehnen wir ab. Zwar ist Frau Kalthoff mit der Versicherten weder bis zum zweiten Grade verwandt noch verschwägert. Jedoch wurden für den anschließenden Kurzzeitpflegeaufenthalt vom 25.07.2026 bis zum 12.08.2026 bereits Kassenleistungen in Höhe von 2.470,00 EUR abgerechnet. Da hierfür Mittel aus dem Verhinderungspflegebudget in die Kurzzeitpflege umgeschichtet werden mussten und der Einzelhöchstbetrag der Verhinderungspflege von 1.685,00 EUR durch diese Übertragung gesperrt ist, verbleibt für nachträglich eingereichte Privatquittungen im Kalenderjahr 2026 kein erstattungsfähiger Restbetrag mehr."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Leistungsposition",
+              "Zeitraum",
+              "Beantragt / Heimansatz",
+              "Entscheidung der Kasse"
+            ],
+            "col_widths_mm": [
+              52,
+              32,
+              38,
+              43
+            ],
+            "rows": [
+              [
+                "Vollstationärer Pauschbetrag PG 3",
+                "ab 08/2026",
+                "1.319,00 EUR mtl.",
+                "Bewilligt (Direktzahlung)"
+              ],
+              [
+                "Zuschlag Paragraf 43c SGB XI",
+                "ab 08/2026",
+                "30 % laut Antrag",
+                "Bewilligt mit 15 % (1. Jahr)"
+              ],
+              [
+                "Kurzzeitpflege St. Mauritz",
+                "25.07.–12.08.2026",
+                "2.470,00 EUR",
+                "Bereits abgerechnet"
+              ],
+              [
+                "Ersatzpflege Renate Kalthoff",
+                "05/2026–06/2026",
+                "580,00 EUR",
+                "Abgelehnt (Budget gesperrt)"
+              ]
+            ]
+          },
+          {
+            "type": "box",
+            "title": "Rechtsbehelfsbelehrung",
+            "text": "Gegen diesen Bescheid kann innerhalb eines Monats nach Bekanntgabe schriftlich, in elektronischer Form nach Paragraf 36a Abs. 2 SGB I oder zur Niederschrift bei der Westfälischen Pflegekasse, Kardinal-von-Galen-Ring 84, 48149 Münster, Rechtsbehelf eingelegt werden."
+          }
+        ],
+        "closing": "Mit freundlichen Grüßen\nIm Auftrag\n\ngez. Sonja Hülsbusch\nTeamleitung Stationäre Leistungen"
+      },
+      {
+        "id": "ms_03",
+        "folder": "Grundakte",
+        "stem": "03_Heimrechnung_St_Mauritz_August_September_2026",
+        "kind": "pdf_doc",
+        "house_role": "heim",
+        "sender_name": "Seniorenstift St. Mauritz gGmbH",
+        "sender_sub": "Vollstationäre Pflege · Kurzzeitpflege · Demenzwohnbereich",
+        "sender_contact_lines": [
+          "Mauritz-Lindenweg 19 · 48145 Münster",
+          "Bewohnerverwaltung: Frau K. Böckmann",
+          "Telefon: 0251 39088-14 · E-Mail: verwaltung@st-mauritz-stift.example",
+          "Steuer-Nr. 337/5912/0841 · IK 510531847"
+        ],
+        "recipient_lines": [
+          "Frau Hildegard Brinkhoff",
+          "z. Hd. Herrn Markus Brinkhoff",
+          "Gievenbecker Reihe 41",
+          "48161 Münster"
+        ],
+        "meta_pairs": [
+          [
+            "Rechnungs-Nr.",
+            "SM-2026-09114"
+          ],
+          [
+            "Bewohner-Konto",
+            "BW-10482 (Wohnbereich 2, Zi. 214)"
+          ],
+          [
+            "Pflegegrad",
+            "Pflegegrad 3"
+          ],
+          [
+            "Fälligkeit",
+            "15.09.2026 (SEPA-Lastschrift)"
+          ]
+        ],
+        "footer_cols": [
+          "Seniorenstift St. Mauritz gGmbH\nMauritz-Lindenweg 19 · 48145 Münster\nHRB 14892 AG Münster",
+          "Geschäftsführung: Dipl.-Kfm. B. Lensing\nPflegedienstleitung: M. Haverkamp\nTräger: Mauritz-Stiftung",
+          "Darlehnskasse Münster eG\nIBAN DE76 4006 0265 0012 9084 00\nBIC GENODEM1DKM"
+        ],
+        "datum": "2026-09-04",
+        "aktenzeichen": "SM-2026-09114",
+        "titel": "Sammelrechnung vollstationäre Pflege August 2026 (Nachberechnung) und September 2026",
+        "bezug_zeile": "Vertragsbeginn laut Reservierung: August 2026 · Zuschlagssatz laut Kassenmitteilung: 15,00 Prozent",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sehr geehrter Herr Brinkhoff,\n\nnach Vorliegen der Leistungsmitteilung der Westfälischen Pflegekasse vom 02.09.2026 rechnen wir den Eigenanteil für den Aufnahmemonat August 2026 sowie die laufende Monatsleistung für September 2026 ab. Gemäß unserer Hauspraxis setzen wir bei untermonatigem Übergang aus der Kurzzeitpflege für Unterkunft, Verpflegung und gesondert berechenbare Investitionskosten im Aufnahmemonat die volle Monatspauschale auf Basis von 30,42 Berechnungstagen an, da das Zimmer 214 durchgehend für Ihre Mutter freigehalten bzw. genutzt wurde."
+          },
+          {
+            "type": "h",
+            "text": "1. Abrechnung Teilmonat August 2026 (berechnet ab 13.08.2026 = 19 Pflegetage, U&V/Invest pauschal voll)"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Vergütungsbestandteil",
+              "Tagessatz EUR",
+              "Faktor / Tage",
+              "Betrag EUR"
+            ],
+            "col_widths_mm": [
+              73,
+              30,
+              32,
+              30
+            ],
+            "rows": [
+              [
+                "Pflegebedingte Aufwendungen PG 3",
+                "96,40",
+                "19 Tage",
+                "1.831,60"
+              ],
+              [
+                "Ausbildungsumlage NRW",
+                "4,85",
+                "19 Tage",
+                "92,15"
+              ],
+              [
+                "Abzüglich Pauschbetrag Pflegekasse Paragraf 43 SGB XI (voll)",
+                "—",
+                "Monatspauschale",
+                "-1.319,00"
+              ],
+              [
+                "Zwischensumme pflegebedingter Eigenanteil August",
+                "—",
+                "—",
+                "604,75"
+              ],
+              [
+                "Abzüglich 15 % Leistungszuschlag Paragraf 43c SGB XI",
+                "—",
+                "15,00 %",
+                "-90,71"
+              ],
+              [
+                "Unterkunft (Monatspauschale 30,42 Tage ungekürzt)",
+                "19,20",
+                "30,42 Tage",
+                "584,06"
+              ],
+              [
+                "Verpflegung (Monatspauschale 30,42 Tage ungekürzt)",
+                "13,50",
+                "30,42 Tage",
+                "410,67"
+              ],
+              [
+                "Investitionskosten nach Paragraf 82 Abs. 3 SGB XI (ungekürzt)",
+                "21,80",
+                "30,42 Tage",
+                "663,16"
+              ],
+              [
+                "Zusatzleistung Komfort-Wäscheservice (ungefragt aktiviert)",
+                "—",
+                "Pauschale",
+                "49,00"
+              ],
+              [
+                "Zahlbetrag Eigenanteil August 2026",
+                "—",
+                "—",
+                "2.220,93"
+              ]
+            ]
+          },
+          {
+            "type": "h",
+            "text": "2. Reguläre Monatsabrechnung September 2026 (30,42 Berechnungstage)"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Vergütungsbestandteil",
+              "Tagessatz EUR",
+              "Faktor / Tage",
+              "Betrag EUR"
+            ],
+            "col_widths_mm": [
+              73,
+              30,
+              32,
+              30
+            ],
+            "rows": [
+              [
+                "Pflegebedingte Aufwendungen PG 3",
+                "96,40",
+                "30,42 Tage",
+                "2.932,49"
+              ],
+              [
+                "Ausbildungsumlage NRW",
+                "4,85",
+                "30,42 Tage",
+                "147,54"
+              ],
+              [
+                "Abzüglich Pauschbetrag Pflegekasse Paragraf 43 SGB XI",
+                "—",
+                "Monat",
+                "-1.319,00"
+              ],
+              [
+                "Einrichtungseinheitlicher Eigenanteil (EEE)",
+                "—",
+                "—",
+                "1.761,03"
+              ],
+              [
+                "Abzüglich 15 % Leistungszuschlag Paragraf 43c SGB XI",
+                "—",
+                "15,00 %",
+                "-264,15"
+              ],
+              [
+                "Unterkunft (19,20 EUR x 30,42)",
+                "19,20",
+                "30,42 Tage",
+                "584,06"
+              ],
+              [
+                "Verpflegung (13,50 EUR x 30,42)",
+                "13,50",
+                "30,42 Tage",
+                "410,67"
+              ],
+              [
+                "Investitionskosten (21,80 EUR x 30,42)",
+                "21,80",
+                "30,42 Tage",
+                "663,16"
+              ],
+              [
+                "Zusatzleistung Komfort-Wäscheservice",
+                "—",
+                "Pauschale",
+                "49,00"
+              ],
+              [
+                "Zahlbetrag Eigenanteil September 2026",
+                "—",
+                "—",
+                "3.203,77"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Der Gesamtbetrag für August und September 2026 in Höhe von 5.424,70 EUR wird unter Verrechnung Ihrer Abschlagszahlung vom 20.08.2026 (1.800,00 EUR) mit einem Restbetrag von 3.624,70 EUR am 15.09.2026 im SEPA-Lastschriftverfahren eingezogen. Bitte beachten Sie, dass für den 13.08.2026 bereits die Schlüssel- und Namensschildanlage erfolgte und dieser Tag daher als erster vollstationärer Berechnungstag geführt wird."
+          }
+        ],
+        "closing": "Freundliche Grüße\nSeniorenstift St. Mauritz gGmbH\n\ngez. Kerstin Böckmann · Bewohnerabrechnung"
+      },
+      {
+        "id": "ms_01",
+        "folder": "Grundakte",
+        "stem": "01_Mandantenmail_Markus_Brinkhoff_Unterlagenpaket",
+        "kind": "eml",
+        "attach_id": "ms_03",
+        "from_name": "Markus Brinkhoff",
+        "from_addr": "m.brinkhoff@bauplanung-ms.example",
+        "to_name": "Rechtsanwaltskanzlei",
+        "to_addr": "kontakt@sozialrecht-muensterland.example",
+        "datum": "2026-09-08",
+        "uhrzeit": "21:14",
+        "titel": "WG: Abrechnung St. Mauritz + Bescheid Westfälische Pflegekasse / Mutter Hildegard Brinkhoff",
+        "paragraphs": [
+          "Sehr geehrte Damen und Herren,",
+          "wie heute Nachmittag kurz mit Ihrem Sekretariat besprochen, schicke ich Ihnen hier abends von zu Hause aus die gesammelten Dateien zu meiner Mutter Hildegard Brinkhoff (86, Pflegegrad 3). Die Vollmacht bringe ich morgen früh im Original vorbei. Im Anhang dieser Mail hängt schon mal die aktuelle Heimrechnung vom 04.09.2026; die übrigen PDFs, meine eigene Excel-Aufstellung, den CSV-Kontoauszug und zwei Handyfotos habe ich mit in den Upload-Ordner gepackt.",
+          "Uns wächst das finanziell gerade über den Kopf: Die Pflegekasse zahlt beim Heimzuschlag nur 15 Prozent statt wenigstens 30 Prozent, obwohl meine Mutter schon seit März 2024 Pflegegrad 3 hat und im Oktober/November 2025 nach ihrem ersten Sturz schon mal sechs Wochen voll rund um die Uhr im Gästehaus Waldfrieden in Telgte untergebracht war (damals hatten wir eine Kostenerstattungszusage über Paragraf 91 SGB XI, weil in ganz Münster kurzfristig kein Pflegeheimplatz frei war). Außerdem lehnt die Kasse einfach die 580 Euro für unsere Nachbarin Frau Kalthoff aus Mai und Juni 2026 ab, obwohl uns bei der Pflegeberatung im Frühjahr ausdrücklich gesagt wurde, seit Mitte 2025 gebe es einen einheitlichen Jahresbetrag von über 3.500 Euro für Verhinderungs- und Kurzzeitpflege zusammen!",
+          "Beim Heim stimmt meines Erachtens der August hinten und vorne nicht: Bis zum 12.08.2026 lief dort im selben Haus (anderes Zimmer im Erdgeschoss) die Kurzzeitpflege, am 13.08. war meine Mutter noch einen Tag kurz bei meiner Schwester, weil Zimmer 214 noch gestrichen wurde, und eingezogen ist sie erst am Freitag, den 14.08.2026 mittags — trotzdem rechnet St. Mauritz ab 13.08. ab und kassiert Unterkunft, Essen und Investitionskosten sogar für den kompletten Monat August voll! Den Wäscheservice für 49 Euro monatlich haben wir im Vertrag extra durchgestrichen bzw. gar nicht angekreuzt.",
+          "Können Sie bitte prüfen, was wir sofort gegenüber der Pflegekasse und gegenüber dem Heim angreifen müssen, und mir sagen, welche Belege Ihnen noch fehlen?",
+          "Mit freundlichen Grüßen\nMarkus Brinkhoff\nGievenbecker Reihe 41, 48161 Münster\nMobil: 0171 4489210",
+          "--- Ursprüngliche Nachricht ---\nVon: Bewohnerabrechnung St. Mauritz <verwaltung@st-mauritz-stift.example>\nGesendet: 04.09.2026 14:22\nAn: Markus Brinkhoff <m.brinkhoff@bauplanung-ms.example>\nBetreff: Rechnung SM-2026-09114 August/September 2026 Frau Hildegard Brinkhoff\n\nSehr geehrter Herr Brinkhoff, anbei erhalten Sie die Sammelrechnung SM-2026-09114. Der Restbetrag von 3.624,70 EUR wird zum 15.09.2026 abgebucht."
+        ]
+      },
+      {
+        "id": "ms_04",
+        "folder": "Grundakte",
+        "stem": "04_Heimvertrag_Seniorenstift_St_Mauritz_Auszug",
+        "kind": "docx_doc",
+        "house_role": "heim",
+        "sender_name": "Seniorenstift St. Mauritz gGmbH",
+        "sender_sub": "Wohn- und Betreuungsvertrag nach WBVG und Achtem Kapitel SGB XI",
+        "sender_contact_lines": [
+          "Mauritz-Lindenweg 19 · 48145 Münster",
+          "Vertragsnummer: WBVG-2026-214-HB",
+          "Ausfertigung für Bewohnerin / Bevollmächtigten"
+        ],
+        "recipient_lines": [
+          "Vertragspartnerin: Frau Hildegard Brinkhoff",
+          "vertreten durch Herrn Markus Brinkhoff (Vorsorgevollmacht vom 18.05.2021)"
+        ],
+        "meta_pairs": [
+          [
+            "Wohnbereich",
+            "WB 2 · Einzelzimmer 214 (23,4 qm)"
+          ],
+          [
+            "Vertragsunterzeichnung",
+            "12.08.2026"
+          ]
+        ],
+        "footer_cols": [
+          "Seniorenstift St. Mauritz gGmbH · Wohn- und Betreuungsvertrag WBVG-2026-214-HB"
+        ],
+        "datum": "2026-08-12",
+        "aktenzeichen": "WBVG-2026-214-HB",
+        "titel": "Wohn- und Betreuungsvertrag (Auszug Paragrafen 1, 4, 6 und 9 — Überlassung, Entgelte, Teilmonate, Zusatzleistungen)",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "1. Vertragsgegenstand und Beginn der Überlassung"
+          },
+          {
+            "type": "p",
+            "text": "1.1 Die Einrichtung überlässt Frau Hildegard Brinkhoff ab dem tatsächlichen Einzugstermin — voraussichtlich dem 14.08.2026 nach Abschluss der Malerarbeiten, spätestens jedoch mit Übergabe des Zimmerschlüssels gegen Übergabeprotokoll — das Einzelzimmer Nr. 214 im Wohnbereich 2 zur vollstationären Dauerpflege.\n1.2 Der vorangegangene Kurzzeitpflegevertrag für das Gästezimmer E-04 endet regulär mit Ablauf des 12.08.2026."
+          },
+          {
+            "type": "h",
+            "text": "2. Vereinbarte Entgeltsätze gemäß Pflegesatzvereinbarung ab 01.01.2026"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Entgeltbestandteil",
+              "Rechtsgrundlage",
+              "Tagessatz EUR",
+              "Monatsfaktor"
+            ],
+            "rows": [
+              [
+                "Pflegebedingte Aufwendungen Pflegegrad 3",
+                "Paragraf 84 SGB XI",
+                "96,40 EUR",
+                "30,42 Tage"
+              ],
+              [
+                "Ausbildungsumlage Land NRW",
+                "Paragraf 28 PflBG",
+                "4,85 EUR",
+                "30,42 Tage"
+              ],
+              [
+                "Unterkunft",
+                "Paragraf 87 SGB XI",
+                "19,20 EUR",
+                "30,42 Tage"
+              ],
+              [
+                "Verpflegung",
+                "Paragraf 87 SGB XI",
+                "13,50 EUR",
+                "30,42 Tage"
+              ],
+              [
+                "Gesondert berechenbare Investitionskosten",
+                "Paragraf 82 Abs. 3 SGB XI",
+                "21,80 EUR",
+                "30,42 Tage"
+              ]
+            ]
+          },
+          {
+            "type": "h",
+            "text": "3. Berechnung bei Einzug, Auszug und Abwesenheit"
+          },
+          {
+            "type": "p",
+            "text": "3.1 Gemäß Paragraf 87a Abs. 1 Satz 1 und 2 SGB XI werden die Gesamtheimentgelte (Pflegevergütung, Entgelte für Unterkunft und Verpflegung sowie gesondert berechenbare Investitionskosten) vom Tag der tatsächlichen Aufnahme der Bewohnerin in die vollstationäre Einrichtung an taggenau berechnet. Abweichende Pauschalabreden zu Lasten der Bewohnerin sind gemäß Paragraf 16 WBVG unwirksam.\n3.2 Der volle monatliche Leistungsbetrag der Pflegekasse nach Paragraf 43 SGB XI ist im Aufnahmemonat vollständig auf die pflegebedingten Aufwendungen anzurechnen."
+          },
+          {
+            "type": "h",
+            "text": "4. Wahl- und Zusatzleistungen nach Paragraf 88 SGB XI"
+          },
+          {
+            "type": "p",
+            "text": "4.1 Zusatzleistungen bedürfen einer gesonderten schriftlichen Vereinbarung vor Leistungsbeginn.\n4.2 Auswahlfeld Komfort-Wäscheservice (Namensetikettierung und Chemischreinigung, 49,00 EUR/Monat): NEIN — handschriftlich gestrichen, Vermerk: „Wäsche wird durch Tochter Sabine Wiemann gewaschen“."
+          }
+        ],
+        "closing": "Münster, den 12.08.2026\n\ngez. B. Lensing (Einrichtungsleitung)          gez. Markus Brinkhoff (Bevollmächtigter)"
+      },
+      {
+        "id": "ms_05",
+        "folder": "Grundakte",
+        "stem": "05_Foto_Barquittung_Nachbarschaftspflege_Kalthoff",
+        "kind": "photo_note_png",
+        "datum": "2026-06-28",
+        "titel": "Smartphone-Foto: Handgeschriebene Quittung Renate Kalthoff über Ersatzpflege Mai/Juni 2026",
+        "note_header": "Quittung Nachbarschaftshilfe / Ersatzpflege für Hildegard Brinkhoff",
+        "lines": [
+          "Zeitraum: 08.05.–10.05.2026 (Wochenend-Fortbildung Markus, 3 Tage)",
+          "und 14.06., 19.06., 21.06., 26.06.2026 (jeweils 4,5 bis 5 Std. wegen Arzt/Baustelle)",
+          "Hilfe: Waschen, Anziehen, Mittagessen wärmen, Toilettengang, Aufsicht",
+          "~Zusammen 32 Stunden x 20 Euro = 640,00 Euro~",
+          "Korrigiert nach Stundenzettel: 29 Stunden x 20,00 EUR = 580,00 EUR",
+          "Betrag von 580,00 Euro heute in bar dankend erhalten.",
+          "Ich bin mit Fam. Brinkhoff weder verwandt noch verschwägert.",
+          "Münster, 28.06.2026   Renate Kalthoff, Gievenbecker Reihe 39"
+        ],
+        "footer_stamp": "Bar bezahlt\n28.06.2026 · M.B."
+      },
+      {
+        "id": "ms_06",
+        "folder": "Grundakte",
+        "stem": "06_WhatsApp_Familienchat_Einzug_und_Pflegekasse",
+        "kind": "chat_png",
+        "app": "WhatsApp",
+        "chat_title": "Familie Brinkhoff — Mama Pflege",
+        "chat_subtitle": "Sabine, Markus, Renate Kalthoff",
+        "datum": "2026-08-14",
+        "titel": "WhatsApp-Verlauf Familie Brinkhoff zum Zimmerbezug August 2026 und zur Ersatzpflege",
+        "messages": [
+          [
+            "Sabine Wiemann",
+            "12.08. 17:40",
+            "Markus, ich hole Mama heute Abend aus dem Kurzzeitpflege-Zimmer E-04 zu mir nach Roxel. Frau Böckmann rief an, im Zimmer 214 riecht die Wandfarbe noch total stark, vor Freitagmittag kann Mama da nicht schlafen.",
+            false
+          ],
+          [
+            "Markus Brinkhoff",
+            "13.08. 11:15",
+            "War gerade kurz an der Pforte St. Mauritz, hab schon mal das Namensschild abgegeben. Die wollten mir den Schlüssel für 214 schon aufdrücken, hab aber gesagt: Übergabe erst morgen wenn der Maler raus ist!",
+            true
+          ],
+          [
+            "Sabine Wiemann",
+            "14.08. 13:20",
+            "So, wir sind jetzt drin in Zimmer 214! Übergabeprotokoll hat Schwester Miriam mit mir um 13:10 Uhr unterschrieben, Koffer stehen, Mama isst gerade Suppe.",
+            false
+          ],
+          [
+            "Renate Kalthoff",
+            "03.09. 18:05",
+            "Hallo Markus, brauchst du von mir noch mal eine Aufstellung wegen den 580 Euro aus Mai/Juni? Auf dem Küchenzettel hatte ich mich erst verrechnet (640 durchgestrichen), aber die 29 Stunden stimmen ganz genau.",
+            false
+          ],
+          [
+            "Markus Brinkhoff",
+            "03.09. 18:19",
+            "Danke dir Renate! Die Kasse behauptet im Bescheid von gestern allen Ernstes, der Topf sei leer, weil im Juli 2.470 Euro Kurzzeitpflege liefen. Ich geb das jetzt zum Anwalt.",
+            true
+          ]
+        ]
+      },
+      {
+        "id": "ms_07",
+        "separate_sheet_pages": true,
+        "folder": "Grundakte",
+        "stem": "07_Aufstellung_Pflegekosten_und_Auslagen_Brinkhoff",
+        "kind": "xlsx",
+        "house_role": "unternehmen",
+        "von": "Markus Brinkhoff (Mandantenaufstellung)",
+        "an": "Kanzleiakte Hildegard Brinkhoff",
+        "datum": "2026-09-07",
+        "titel": "Mandanten-Arbeitsmappe: Stationäre Vorzeiten, Jahresbudget 2026 und Rechnungsprüfung St. Mauritz",
+        "sheets": [
+          {
+            "name": "Jahresbudget_42a_und_Heim",
+            "title": "Übersicht Pflegeleistungen und offene Posten 2025/2026 (Aufstellung Markus Brinkhoff)",
+            "subtitle": "Gelb markiert = Positionen, bei denen Kasse oder Pflegeheim m.E. falsch gerechnet haben",
+            "headers": [
+              "Zeitraum",
+              "Vorgang / Einrichtung",
+              "Art der Leistung",
+              "Betrag EUR",
+              "Kommentar Markus Brinkhoff"
+            ],
+            "highlight_rows": [
+              2,
+              3,
+              5,
+              6
+            ],
+            "rows": [
+              [
+                "01.03.2024–24.07.2026",
+                "Häusliche Pflege Gievenbeck",
+                "Pflegegeld PG 3 ambulant",
+                599.0,
+                "Seit 01/2025 599 EUR mtl.; ich habe 22 Std./Woche gepflegt"
+              ],
+              [
+                "01.10.2025–11.11.2025",
+                "Gästehaus Waldfrieden Telgte",
+                "Versorgungsvertrag und Pflegesatzvereinbarung getrennt prüfen",
+                3180.0,
+                "Kasse hat damals anteilig erstattet — zählt das für Paragraf 43c?!"
+              ],
+              [
+                "08.05.2026–26.06.2026",
+                "Nachbarin Renate Kalthoff",
+                "Ersatzpflege 29 Std. à 20 EUR",
+                580.0,
+                "Kasse lehnt ab, obwohl Jahresbudget 3.539 EUR noch gar nicht voll ist!"
+              ],
+              [
+                "25.07.2026–12.08.2026",
+                "Seniorenstift St. Mauritz Zi. E-04",
+                "Kurzzeitpflege 19 Tage (Kassenanteil)",
+                2470.0,
+                "3.539 minus 2.470 = 1.069 EUR Restbudget müssten doch frei sein!"
+              ],
+              [
+                "13.08.2026–13.08.2026",
+                "Zwischenübernachtung bei Tochter Sabine",
+                "Privat überbrückt wegen Malerarbeiten",
+                0.0,
+                "Zimmer 214 war am 13.08. noch gar nicht bezugsfertig"
+              ],
+              [
+                "14.08.2026–31.08.2026",
+                "Seniorenstift St. Mauritz Zi. 214",
+                "Heimrechnung August Eigenanteil",
+                2220.93,
+                "Heim rechnet 19 statt 18 Tage UND U&V + Invest voll (30,42 Tage) + 49 EUR Wäsche!"
+              ],
+              [
+                "01.09.2026–30.09.2026",
+                "Seniorenstift St. Mauritz Zi. 214",
+                "Heimrechnung September Eigenanteil",
+                3203.77,
+                "Wieder 49 EUR Wäsche drin + nur 15 % Zuschlag abgezogen"
+              ]
+            ]
+          },
+          {
+            "name": "Meine_Pflegezeiten_DRV",
+            "title": "Wöchentlicher Pflegeumfang Markus Brinkhoff vor Heimeinzug",
+            "subtitle": "Erwerbstätigkeit seit 01.04.2024 von 40 auf 28 Wochenstunden reduziert",
+            "headers": [
+              "Wochentage",
+              "Tätigkeiten bei Mutter Hildegard",
+              "Stunden/Woche",
+              "Nachweis / Zeugen"
+            ],
+            "highlight_rows": [
+              4
+            ],
+            "rows": [
+              [
+                "Mo, Mi, Fr morgens + abends",
+                "Körperpflege, Kompressionsstrümpfe, Mahlzeiten, Tablettenstellen",
+                12.5,
+                "Pflegeprotokoll & Hausarzt Dr. Kemper"
+              ],
+              [
+                "Dienstag & Donnerstag abends",
+                "Abendversorgung, Einkauf, Begleitung zu Fachärzten",
+                5.5,
+                "Arbeitgeberbescheinigung 28-Std.-Woche"
+              ],
+              [
+                "Wochenende (Sa oder So)",
+                "Grundpflege, Bad, Wäschewechsel, Spaziergang mit Rollator",
+                4.5,
+                "Schwester Sabine Wiemann / Nachbarin Kalthoff"
+              ],
+              [
+                "25.07.2026–12.08.2026",
+                "Kurzzeitpflege St. Mauritz — tägliche Besuche & Wäsche, Wiederaufnahme geplant",
+                22.5,
+                "DRV-Beiträge liefen bisher über Westfälische Pflegekasse!"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ms_08",
+        "folder": "Grundakte",
+        "stem": "08_Umsatzexport_Girokonto_Pflegeabbuchungen_2026",
+        "kind": "csv",
+        "house_role": "unternehmen",
+        "von": "Sparkasse Münsterland Ost · Online-Banking CSV-Export",
+        "an": "Konto DE19 4005 0150 0034 1182 09 (Hildegard Brinkhoff, Vollmacht Markus Brinkhoff)",
+        "datum": "2026-09-08",
+        "titel": "Umsatzexport Girokonto Hildegard Brinkhoff (Zeitraum 25.06.2026 bis 08.09.2026)",
+        "hinweis": "Unveränderter CSV-Export aus dem Online-Banking (Trennzeichen Semikolon).",
+        "headers": [
+          "Buchungstag",
+          "Auftraggeber/Empfänger",
+          "Verwendungszweck",
+          "Betrag EUR",
+          "Saldo EUR"
+        ],
+        "rows": [
+          [
+            "28.06.2026",
+            "GA NR. 0412 GIEVENBECK",
+            "Barabhebung Auslage Nachbarschaftshilfe Kalthoff",
+            "-600,00",
+            "8.412,35"
+          ],
+          [
+            "01.07.2026",
+            "WESTFAELISCHE PFLEGEKASSE",
+            "Pflegegeld PG 3 Juli 2026 Vers.-Nr. B-441098273",
+            "599,00",
+            "9.011,35"
+          ],
+          [
+            "30.07.2026",
+            "WESTFAELISCHE PFLEGEKASSE",
+            "Pflegegeld PG 3 August anteilig / Verrechnungsvorbehalt",
+            "299,50",
+            "9.310,85"
+          ],
+          [
+            "18.08.2026",
+            "SENIORENSTIFT ST. MAURITZ",
+            "Eigenanteil U&V + Invest Kurzzeitpflege 25.07.-12.08.2026",
+            "-1.045,00",
+            "8.265,85"
+          ],
+          [
+            "20.08.2026",
+            "SENIORENSTIFT ST. MAURITZ",
+            "Abschlagszahlung vollstationär August 2026 BW-10482",
+            "-1.800,00",
+            "6.465,85"
+          ],
+          [
+            "07.09.2026",
+            "ANKÜNDIGUNG SEPA-LASTSCHRIFT",
+            "Vormerkung St. Mauritz Rg SM-2026-09114 zum 15.09.2026: -3.624,70 EUR",
+            "0,00",
+            "6.465,85"
+          ]
+        ]
+      },
+      {
+        "id": "ms_09",
+        "folder": "Grundakte",
+        "stem": "09_Telefonnotiz_Sekretariat_Mandatsannahme_Brinkhoff",
+        "kind": "txt",
+        "von": "Sekretariat (Frau L. Möller)",
+        "an": "Dezernat Sozial- und Pflegerecht",
+        "datum": "2026-09-08",
+        "titel": "Telefonvermerk Mandatsannahme Markus Brinkhoff (Mutter Hildegard Brinkhoff)",
+        "lines": [
+          "Datum/Uhrzeit: Dienstag, 08.09.2026, 16:42 Uhr — Anrufer: Herr Markus Brinkhoff (Tel. 0171 4489210)",
+          "Betrifft: Pflegekasse Münster (Westfälische Pflegekasse, Az. WPK-43-2026-88412) sowie Seniorenstift St. Mauritz gGmbH.",
+          "",
+          "1. Schilderung am Telefon (etwas aufgelöst, spricht sehr schnell):",
+          "Bescheid der Pflegekasse vom 02.09.2026 lag laut Herrn Brinkhoff am Freitag, den 04.09.2026 im Briefkasten. Rechtsbehelfsfrist läuft also Anfang Oktober ab — bitte exakt prüfen!",
+          "Zugleich will das Pflegeheim St. Mauritz schon übernächste Woche Dienstag (15.09.2026!) per SEPA-Lastschrift weitere 3.624,70 EUR vom Konto der Mutter einziehen.",
+          "",
+          "2. Auffälligkeiten / offene Rückfragen für das Erstgespräch:",
+          "- Herr Brinkhoff war sich am Telefon zunächst unsicher, ob seine Mutter am 13.08. oder am 14.08.2026 ins Dauerpflegezimmer 214 gezogen ist („Schlüssel wollte die Verwaltung schon donnerstags rausgeben, geschlafen hat sie da erst ab Freitag“). Gibt es ein schriftliches Übergabeprotokoll?",
+          "- Zum früheren Aufenthalt im Gästehaus Waldfrieden (Herbst 2025): War das eine zugelassene Pflegeeinrichtung mit Versorgungsvertrag oder ein reines Privathaus? Lag bei Zulassung eine Pflegesatzvereinbarung oder eine Kostenerstattung nach Paragraf 91 SGB XI vor? Bescheid von 2025 bitte nachfordern!",
+          "- Gestern sei außerdem noch ein zweiter Brief der Pflegekasse wegen seiner eigenen Rentenbeiträge als Pflegeperson gekommen, den er heute Abend noch nicht eingescannt hatte — reicht er morgen oder übermorgen nach.",
+          "",
+          "3. Vereinbart: Upload der bisherigen Unterlagen heute Abend, Originalvollmacht morgen früh am Empfang."
+        ]
+      },
+      {
+        "id": "ms_10",
+        "folder": "Grundakte",
+        "stem": "10_Kalendereintrag_Rechtsbehelfsfrist_Pflegekasse",
+        "kind": "ics",
+        "von": "Kanzlei-Fristenbuch",
+        "an": "Dezernat Sozial- und Pflegerecht",
+        "datum": "2026-10-05",
+        "titel": "Fristnotiz Bescheid Westfälische Pflegekasse vom 02.09.2026 (Zugang 04.09.2026)",
+        "summary": "SICHERHEITSTERMIN Bescheid WPK-43-2026-88412 (Brinkhoff ./. Westfälische Pflegekasse)",
+        "description": "Interner Sicherheitstermin 05.10.2026 nach gemeldetem Zugang am 04.09.2026. Postaufgabe belegen und Monatsfrist nach Paragraf 84 SGG prüfen. Bei einfachem Inlandsbrief gilt grundsätzlich die Viertagesregel nach Paragraf 37 Abs. 2 SGB X. Bis 12.09.2026 Lastschrift St. Mauritz wegen Teilmonat und Zusatzleistung prüfen.",
+        "erstellt": "20260907"
+      },
+      {
+        "id": "ms_11",
+        "folder": "Nachreichungen",
+        "stem": "11_Mitteilung_Pflegekasse_Einstellung_Rentenbeitraege_Pflegeperson",
+        "kind": "pdf_doc",
+        "house_role": "kasse",
+        "sender_name": "Westfälische Pflegekasse · Körperschaft des öffentlichen Rechts",
+        "sender_sub": "Team Soziale Sicherung der Pflegepersonen (Paragraf 44 SGB XI)",
+        "sender_contact_lines": [
+          "Kardinal-von-Galen-Ring 84 · 48149 Münster",
+          "Telefon: 0251 98740-415 · E-Mail: pflegepersonen@westfalen-pflegekasse.example"
+        ],
+        "recipient_lines": [
+          "Herrn Markus Brinkhoff",
+          "Gievenbecker Reihe 41",
+          "48161 Münster"
+        ],
+        "meta_pairs": [
+          [
+            "Ihre RV-Nummer",
+            "65 180472 B 019"
+          ],
+          [
+            "Unser Zeichen",
+            "WPK-44-2026-31094"
+          ],
+          [
+            "Pflegebedürftige",
+            "Frau Hildegard Brinkhoff (PG 3)"
+          ]
+        ],
+        "footer_cols": [
+          "Westfälische Pflegekasse KdöR · Soziale Sicherung nicht erwerbsmäßiger Pflegepersonen"
+        ],
+        "datum": "2026-09-04",
+        "aktenzeichen": "WPK-44-2026-31094",
+        "titel": "Beendigung der Rentenversicherungspflicht als Pflegeperson rückwirkend zum 24.07.2026",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sehr geehrter Herr Brinkhoff,\n\nbislang haben wir für Ihre nicht erwerbsmäßige Pflegetätigkeit für Frau Hildegard Brinkhoff (Pflegegrad 3, wöchentlicher Pflegeumfang mindestens 10 Stunden an regelmäßig mindestens zwei Tagen bei einer Erwerbstätigkeit von 28 Wochenstunden) Pflichtbeiträge zur Deutschen Rentenversicherung Westfalen nach Paragraf 44 Abs. 1 SGB XI entrichtet."
+          },
+          {
+            "type": "p",
+            "text": "Durch die Aufnahme Ihrer Mutter in die Kurzzeitpflege am 25.07.2026 und den anschließenden nahtlosen Übergang in die vollstationäre Dauerpflege ist die häusliche Pflegetätigkeit dauerhaft entfallen. Wir stellen die Beitragszahlung an die Deutsche Rentenversicherung Westfalen daher rückwirkend mit Ablauf des 24.07.2026 ein und melden den Zeitraum ab dem 25.07.2026 bei der Rentenversicherung ab. Nach unserer Auffassung endete die häusliche Pflege im Sinne der Paragrafen 19 und 44 Abs. 1 SGB XI bereits zu Beginn der Kurzzeitpflege, weil Ihre Mutter anschließend nicht mehr nach Hause zurückgekehrt ist."
+          },
+          {
+            "type": "box",
+            "title": "Rechtsbehelfsbelehrung",
+            "text": "Gegen diesen Bescheid kann innerhalb eines Monats nach Bekanntgabe schriftlich oder zur Niederschrift bei der Westfälischen Pflegekasse, Kardinal-von-Galen-Ring 84, 48149 Münster, Rechtsbehelf eingelegt werden."
+          }
+        ],
+        "closing": "Mit freundlichen Grüßen\nIm Auftrag\n\ngez. T. Averbeck · Sachbearbeitung Pflegepersonen"
+      },
+      {
+        "id": "ms_13",
+        "folder": "Nachreichungen",
+        "stem": "13_Uebergabeprotokoll_Zimmerbezug_St_Mauritz_14_08_2026",
+        "kind": "docx_doc",
+        "house_role": "heim",
+        "sender_name": "Seniorenstift St. Mauritz gGmbH",
+        "sender_sub": "Hauswirtschaft und Wohnbereichsleitung · Wohnbereich 2",
+        "sender_contact_lines": [
+          "Mauritz-Lindenweg 19 · 48145 Münster",
+          "Dokument-Nr.: ZP-2026-214"
+        ],
+        "recipient_lines": [
+          "Zur Bewohnerakte Frau Hildegard Brinkhoff · Kopie an Bevollmächtigten"
+        ],
+        "meta_pairs": [
+          [
+            "Zimmer",
+            "214 (Einzelzimmer)"
+          ],
+          [
+            "Tag der Übergabe",
+            "14.08.2026, 13:10 Uhr"
+          ]
+        ],
+        "footer_cols": [
+          "Seniorenstift St. Mauritz gGmbH · Übergabeprotokoll Zimmer 214"
+        ],
+        "datum": "2026-08-14",
+        "aktenzeichen": "ZP-2026-214",
+        "titel": "Zimmerübergabe- und Aufnahmeprotokoll Vollstationäre Pflege (Zimmer 214)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "1. Feststellung zum Bezugstermin: Das Zimmer 214 im Wohnbereich 2 befand sich am 12.08.2026 und 13.08.2026 wegen vollständiger Neutapezierung und Anstricharbeiten nach Vormieterwechsel in der Instandsetzung und war aus arbeitsschutz- und pflegefachlicher Sicht vor dem 14.08.2026, 12:00 Uhr nicht bewohnbar."
+          },
+          {
+            "type": "p",
+            "text": "2. Schlüsselübergabe und tatsächliche Aufnahme: Die Aushändigung der zwei Zimmerschlüssel (Transponder Nr. 214-A und 214-B) sowie die tatsächliche pflegerische Aufnahme von Frau Hildegard Brinkhoff in die vollstationäre Dauerpflege erfolgten am Freitag, den 14.08.2026 um 13:10 Uhr im Beisein ihrer Tochter Frau Sabine Wiemann. Die erste Mahlzeit (Mittagessen) und die erste Pflegedokumentation auf WB 2 wurden am 14.08.2026 erfasst."
+          }
+        ],
+        "closing": "Münster, 14.08.2026, 13:10 Uhr\ngez. Miriam Schulte (Wohnbereichsleitung WB 2) · gez. Sabine Wiemann"
+      },
+      {
+        "id": "ms_12",
+        "folder": "Nachreichungen",
+        "stem": "12_Nachreichungsmail_Kurzzeitpflege_Vorzeiten_und_Rentenbescheid",
+        "kind": "eml",
+        "attach_id": "ms_11",
+        "from_name": "Markus Brinkhoff",
+        "from_addr": "m.brinkhoff@bauplanung-ms.example",
+        "to_name": "Rechtsanwaltskanzlei",
+        "to_addr": "kontakt@sozialrecht-muensterland.example",
+        "datum": "2026-09-10",
+        "uhrzeit": "08:36",
+        "titel": "Nachreichung zu Mutter Brinkhoff: Bescheid Rentenbeiträge + Klärung Gästehaus Waldfrieden 2025",
+        "paragraphs": [
+          "Guten Morgen zusammen,",
+          "anbei schicke ich Ihnen wie versprochen noch den zweiten Bescheid der Westfälischen Pflegekasse vom 04.09.2026 (Zugang am 07.09.2026), mit dem sie meine Rentenversicherungsbeiträge schon rückwirkend zum 24.07.2026 streichen. Dabei stand am 25.07.2026 beim Beginn der Kurzzeitpflege noch überhaupt nicht fest, dass Mama dauerhaft ins Pflegeheim muss — der Dauerpflegeplatz in Zimmer 214 wurde uns erst am 10.08.2026 überraschend angeboten, als dort jemand verstarb!",
+          "Außerdem habe ich gestern Abend den alten Ordner von Herbst 2025 durchgesehen: Das Gästehaus Waldfrieden in Telgte (01.10.2025 bis 11.11.2025) war laut Bescheid nach Paragraf 72 SGB XI zugelassen, hatte aber KEINE Pflegesatzvereinbarung. Die Pflegekasse hat uns für Oktober und November die pflegebedingten Aufwendungen anteilig nach Paragraf 91 Absatz 2 SGB XI erstattet. Meine Schwester Sabine hat außerdem das unterschriebene Zimmerübergabeprotokoll vom 14.08.2026 (13:10 Uhr) abfotografiert bzw. als Word-Kopie von der Wohnbereichsleitung bekommen — liegt jetzt ebenfalls im Ordner.",
+          "Bitte geben Sie mir kurz Bescheid, wie hoch der korrekte Zahlbetrag an St. Mauritz für August und September ist, damit ich der Bank rechtzeitig vor dem 15.09.2026 Weisung erteilen bzw. mit der Heimverwaltung sprechen kann.",
+          "Beste Grüße\nMarkus Brinkhoff"
+        ]
+      },
+      {
+        "id": "ms_14",
+        "separate_sheet_pages": true,
+        "folder": "Vorlagen",
+        "stem": "14_Arbeitstabelle_Heimkosten_Teilmonat_und_Jahresbudget",
+        "kind": "xlsx",
+        "house_role": "kanzlei",
+        "von": "Kanzlei-Formatvorlage Pflegerecht SGB XI (Stand 2026)",
+        "an": "Bearbeitbare Arbeitskopie für die Aktenbearbeitung",
+        "datum": "2026-09-10",
+        "titel": "Kanzlei-Formatvorlage: Nachberechnung Heimkosten (Paragrafen 43, 43c, 87a SGB XI) und Jahresbetrag (Paragraf 42a SGB XI)",
+        "sheets": [
+          {
+            "name": "Teilmonat_und_43c",
+            "title": "Berechnungsblatt Vollstationärer Eigenanteil, Teilmonat und Zuschlag nach Paragraf 43c SGB XI",
+            "subtitle": "Unausgefüllte Kanzlei-Formatvorlage zur fallbezogenen Befüllung",
+            "headers": [
+              "Prüfposition",
+              "Rechtsgrundlage",
+              "Abrechnung Heim / Kasse",
+              "Soll-Wert Kanzlei",
+              "Differenz EUR / Anmerkung"
+            ],
+            "rows": [
+              [
+                "Aufnahmetag laut Übergabeprotokoll",
+                "Paragraf 87a Abs. 1 Satz 1 SGB XI",
+                "Eintrag offen",
+                "Eintrag offen",
+                "Taggenaue Zählung bis Monatsende"
+              ],
+              [
+                "Pflegebedingte Aufwendungen + Umlage",
+                "Paragraf 84 SGB XI / PflBG",
+                0.0,
+                0.0,
+                "Tagessatz x tatsächliche Pflegetage"
+              ],
+              [
+                "Anrechnung Pauschbetrag Pflegekasse",
+                "Paragraf 43 Abs. 2 SGB XI",
+                0.0,
+                0.0,
+                "Voller Monatsbetrag im Aufnahmemonat"
+              ],
+              [
+                "Leistungszuschlag (15 / 30 / 50 / 75 %)",
+                "Paragraf 43c SGB XI",
+                0.0,
+                0.0,
+                "Bezugsmonate in zugelassenen Einrichtungen prüfen"
+              ],
+              [
+                "Unterkunft, Verpflegung, Investitionskosten",
+                "Paragraf 87a Abs. 1 Satz 2 SGB XI",
+                0.0,
+                0.0,
+                "Keine ungekürzte 30,42-Tage-Pauschale im Teilmonat"
+              ],
+              [
+                "Zusatzleistungen",
+                "Paragraf 88 SGB XI / WBVG",
+                0.0,
+                0.0,
+                "Nur bei wirksamer schriftlicher Zusatzvereinbarung"
+              ]
+            ]
+          },
+          {
+            "name": "Gemeinsamer_Jahresbetrag_42a",
+            "title": "Kontrollblatt Gemeinsamer Jahresbetrag Ersatz- und Kurzzeitpflege (Paragraf 42a SGB XI)",
+            "subtitle": "Gesetzlicher Gesamthöchstbetrag ab 01.07.2025 / 2026: 3.539,00 EUR je Kalenderjahr",
+            "headers": [
+              "Position",
+              "Zeitraum",
+              "Verwandtschaft / Status",
+              "Betrag EUR",
+              "Verbleibendes Budget EUR"
+            ],
+            "rows": [
+              [
+                "Gesetzlicher Jahresbetrag Paragraf 42a SGB XI",
+                "Kalenderjahr 2026",
+                "Gesamtbudget",
+                3539.0,
+                3539.0
+              ],
+              [
+                "Bereits verbrauchte Kurzzeitpflege",
+                "Eintrag offen",
+                "Zugelassene Einrichtung",
+                0.0,
+                3539.0
+              ],
+              [
+                "Bereits verbrauchte Ersatzpflege",
+                "Eintrag offen",
+                "Nicht bis 2. Grad verwandt/verschwägert",
+                0.0,
+                3539.0
+              ],
+              [
+                "Erstattungsfähiger Restanspruch",
+                "Frist: Ablauf Folgejahr",
+                "Nachweis durch Quittung/Zahlungsbeleg",
+                0.0,
+                0.0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ms_15",
+        "folder": "Vorlagen",
+        "stem": "15_Formblatt_Rechtsbehelf_und_Leistungskorrektur_SGB_XI",
+        "kind": "docx_doc",
+        "house_role": "kanzlei",
+        "sender_name": "Kanzlei-Formatvorlage Sozial- und Pflegerecht",
+        "sender_sub": "Bearbeitbares Schriftsatzmuster · Times New Roman 11 pt · Dezimalgliederung",
+        "sender_contact_lines": [
+          "Kanzleianschrift eintragen",
+          "Aktenzeichen: ____________",
+          "Bearbeitung: ____________"
+        ],
+        "recipient_lines": [
+          "An die zuständige Pflegekasse",
+          "Leistungs- und Rechtsbehelfsstelle",
+          "Anschrift eintragen"
+        ],
+        "meta_pairs": [
+          [
+            "Versicherte Person",
+            "________________________"
+          ],
+          [
+            "Bescheid vom",
+            "________________________"
+          ]
+        ],
+        "footer_cols": [
+          "Kanzlei-Formatvorlage Pflegerecht SGB XI · Schriftsatzmuster Rechtsbehelf"
+        ],
+        "datum": "2026-09-10",
+        "aktenzeichen": "Az. eintragen",
+        "titel": "Rechtsbehelf gegen Leistungsbescheid sowie Antrag auf Neuberechnung und Akteneinsicht nach Paragraf 25 SGB X",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "1. Formeller Rechtsbehelf und Vertretungsanzeige"
+          },
+          {
+            "type": "p",
+            "text": "Namens und in Vollmacht der vorbezeichneten versicherten Person legen wir gegen den oben genannten Bescheid fristgerecht Rechtsbehelf ein. Ordnungsgemäße schriftliche Vollmacht wird beigefügt. Zugleich beantragen wir vollständige Einsicht in die Verwaltungs- und Leistungsakte gemäß Paragraf 25 SGB X einschließlich sämtlicher Abrechnungsvermerke und gespeicherter Vorversicherungszeiten."
+          },
+          {
+            "type": "h",
+            "text": "2. Anträge in der Sache"
+          },
+          {
+            "type": "p",
+            "text": "2.1 Den angefochtenen Bescheid insoweit aufzuheben bzw. abzuändern, als weitergehende Ansprüche abgelehnt wurden.\n2.2 Die beantragten Leistungen nach dem Elften Buch Sozialgesetzbuch unter Beachtung der nachfolgenden Berechnungs- und Belegpunkte neu festzusetzen und auszuzahlen."
+          },
+          {
+            "type": "h",
+            "text": "3. Sachverhalt und Beleglage"
+          },
+          {
+            "type": "p",
+            "text": "Sachverhaltsdarstellung mit chronologischen Eckdaten, tatsächlichem Aufnahmetag, vorliegenden Quittungen, Vertragsunterlagen und Kontobelegen hier fallbezogen ausformulieren: ________________________________________________________________________"
+          },
+          {
+            "type": "h",
+            "text": "4. Rechtliche Würdigung"
+          },
+          {
+            "type": "p",
+            "text": "4.1 Einordnung des Leistungszuschlags nach Paragraf 43c SGB XI unter Trennung von Zulassung, Pflegesatzvereinbarung und Vorbezug nach Paragraf 91 Abs. 2 SGB XI.\n4.2 Abrechnung von Ersatz- und Kurzzeitpflege über den gemeinsamen Jahresbetrag nach Paragraf 42a SGB XI (3.539,00 EUR) ohne überholte Einzelbudgetsperre.\n4.3 Rentenbeiträge nach Paragraf 44 Abs. 1 SGB XI während der Kurzzeitpflege anhand der damaligen Rückkehrplanung prüfen. Die Unfallversicherung nach Absatz 2a ist davon zu trennen."
+          }
+        ],
+        "closing": "Mit freundlichen Grüßen\n\n____________________________________\nRechtsanwältin / Rechtsanwalt"
+      },
+      {
+        "id": "ms_16",
+        "folder": "Vorlagen",
+        "stem": "16_Formblatt_Heimentgeltbeanstandung_und_SEPA_Begrenzung",
+        "kind": "docx_doc",
+        "also_odt": true,
+        "house_role": "kanzlei",
+        "sender_name": "Kanzlei-Formatvorlage Heimvertragsrecht WBVG / SGB XI",
+        "sender_sub": "Bearbeitbare Vorlage als DOCX und ODT · Times New Roman 11 pt",
+        "sender_contact_lines": [
+          "Kanzleianschrift eintragen",
+          "Aktenzeichen: ____________"
+        ],
+        "recipient_lines": [
+          "An die Trägerin der Pflegeeinrichtung",
+          "Bewohnerabrechnung / Geschäftsführung",
+          "Anschrift eintragen"
+        ],
+        "meta_pairs": [
+          [
+            "Bewohnerin / Bewohner",
+            "________________________"
+          ],
+          [
+            "Rechnungs-Nr.",
+            "________________________"
+          ]
+        ],
+        "footer_cols": [
+          "Kanzlei-Formatvorlage WBVG / Paragraf 87a SGB XI"
+        ],
+        "datum": "2026-09-10",
+        "aktenzeichen": "Az. eintragen",
+        "titel": "Beanstandung der Heimentgeltabrechnung nach Paragraf 87a SGB XI und Paragraf 88 SGB XI sowie Teilwiderruf der Lastschriftermächtigung",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "1. Taggenaue Teilmonatsberechnung ab tatsächlichem Einzug"
+          },
+          {
+            "type": "p",
+            "text": "Nach Paragraf 87a Abs. 1 Satz 1 und 2 SGB XI sind sowohl die pflegebedingten Aufwendungen als auch die Entgelte für Unterkunft, Verpflegung und gesondert berechenbare Investitionskosten erst ab dem Tag der tatsächlichen Aufnahme taggenau zu berechnen. Eine volle Monatspauschale im Aufnahmemonat ist gemäß Paragraf 16 WBVG unwirksam. Tatsächlicher Aufnahmetag laut Protokoll: ________________."
+          },
+          {
+            "type": "h",
+            "text": "2. Zurückweisung nicht vereinbarter Zusatzleistungen"
+          },
+          {
+            "type": "p",
+            "text": "Zusatzleistungen nach Paragraf 88 SGB XI setzen eine ausdrückliche vorherige schriftliche Vereinbarung voraus. Die ohne Auftrag berechnete Position ________________________ ist vollständig gutschreiben zu lassen. Die SEPA-Lastschriftgenehmigung wird vorsorglich auf den unstreitigen Teilbetrag von ________________ EUR begrenzt."
+          }
+        ],
+        "closing": "Mit freundlichen Grüßen\n\n____________________________________\nRechtsanwältin / Rechtsanwalt"
+      }
+    ]
+  },
+  {
+    "slug": "sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel",
+    "titel": "Pflegekasse Kassel: Verzögerungspauschale nach 56 Arbeitstagen bis zum Bescheiddatum, Pflegegrad-Begutachtung bei Diabetes, Badumbau und Kinder-Beitragsabschlag",
+    "rechtsgebiet": "Sozialrecht / Pflegerecht SGB XI",
+    "release_tag": "pflegerecht-lebensakten-v1.1.0",
+    "kurzbeschreibung": "Der 79-jährige Werner Lindemann (insulinpflichtiger Typ-2-Diabetes mit ausgeprägter Polyneuropathie, nächtliche Desorientierung und zwei Badstürze in seiner Kasseler Mietwohnung) beantragte am 04.05.2026 die Höherstufung in Pflegegrad 3 sowie einen Zuschuss für den bodengleichen Duschumbau. Erst am 24.07.2026 lehnte die Pflegekasse Nordhessen sowohl Pflegegrad 3 (MD-Ergebnis: 45,0 Punkte wegen vermeintlichen Doppelzählungsverbots zwischen Modul 4 und Modul 5), die 70-EUR-Verzögerungspauschale nach Paragraf 18c Abs. 5 SGB XI als auch den Badumbau ab. Gleichzeitig zeigen die Gehaltsabrechnungen seiner pflegenden Tochter Claudia Lindemann-Vogt (drei Kinder: 14, 17 und 22 Jahre) zu hohe Pflegeversicherungsbeiträge ohne Kinderabschlag nach Paragraf 55 Abs. 3 SGB XI.",
+    "auftrag": "Werten Sie zunächst ausschließlich den Ordner Grundakte/ aus. Prüfen Sie die Frist- und Anspruchsvoraussetzungen der Verzögerungspauschale nach Paragraf 18c Abs. 5 SGB XI (einschließlich des Irrtums der Familie zur Genehmigungsfiktion), arbeiten Sie die konkreten Begutachtungsrügen in Modul 2/3, Modul 4 und Modul 5 heraus, bereinigen Sie den Handwerker-Kostenvoranschlag für Paragraf 40 Abs. 4 SGB XI und prüfen Sie den Beitragsabschlag.",
+    "fortsetzung": "Unter Nachreichungen/ treten das bedingte Zustimmungsschreiben der Wohnungsbaugesellschaft Kassel nach Paragraf 554 BGB, der Sendebericht vom 04.05.2026 samt Geburtsdaten der drei Kinder sowie das Fristenblatt hinzu. Unter Vorlagen/ liegen passende bearbeitbare Kanzlei-Formatvorlagen (.xlsx, .docx, .odt) bereit.",
+    "items": [
+      {
+        "id": "ks_02",
+        "folder": "Grundakte",
+        "stem": "02_Ablehnungsbescheid_Pflegekasse_Nordhessen_24_07_2026",
+        "kind": "pdf_doc",
+        "house_role": "kasse",
+        "sender_name": "BKK Pflegekasse Nordhessen · Körperschaft des öffentlichen Rechts",
+        "sender_sub": "Leistungsabteilung Ambulante Pflege und Wohnumfeld",
+        "sender_contact_lines": [
+          "Wilhelmshöher Allee 162 · 34119 Kassel",
+          "Telefon: 0561 70944-0 · Telefax: 0561 70944-89",
+          "E-Mail: pflegeleistung@bkk-nordhessen.example",
+          "IK-Nummer: 105438219"
+        ],
+        "recipient_lines": [
+          "Herrn Werner Lindemann",
+          "z. Hd. Frau Claudia Lindemann-Vogt",
+          "Kunoldstraße 28",
+          "34131 Kassel"
+        ],
+        "meta_pairs": [
+          [
+            "Versichertennummer",
+            "L-719204518"
+          ],
+          [
+            "Unser Zeichen",
+            "BKK-NH-2026-55190"
+          ],
+          [
+            "Ihr Antrag vom",
+            "04.05.2026"
+          ],
+          [
+            "Bisheriger Pflegegrad",
+            "Pflegegrad 2"
+          ]
+        ],
+        "footer_cols": [
+          "BKK Pflegekasse Nordhessen KdöR\nWilhelmshöher Allee 162\n34119 Kassel",
+          "Verwaltungsratsvorsitz: M. Grebe\nVorstand: A. Schminke\nAufsicht: HMSI Wiesbaden",
+          "Kasseler Sparkasse\nIBAN DE28 5205 0353 0001 4409 12\nBIC HELADEF1KAS"
+        ],
+        "datum": "2026-07-24",
+        "aktenzeichen": "BKK-NH-2026-55190",
+        "titel": "Antrag auf Höherstufung in Pflegegrad 3, Wohnumfeldverbesserung (Badumbau) und Verzögerungspauschale",
+        "bezug_zeile": "Begutachtung durch den Medizinischen Dienst Hessen am 09.07.2026 (Gutachten-Nr. MD-HE-2026-77812)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sehr geehrter Herr Lindemann, sehr geehrte Frau Lindemann-Vogt,\n\nüber Ihre Anträge vom 04.05.2026 sowie Ihr Erinnerungsschreiben vom 01.07.2026 entscheiden wir nach Auswertung des sozialmedizinischen Gutachtens vom 09.07.2026 wie folgt:"
+          },
+          {
+            "type": "h",
+            "text": "1. Verbleib bei Pflegegrad 2 (45,0 gewichtete Gesamtpunkte)"
+          },
+          {
+            "type": "p",
+            "text": "Der Antrag auf Zuerkennung des Pflegegrades 3 wird abgelehnt. Der Medizinische Dienst Hessen hat beim Hausbesuch am 09.07.2026 insgesamt 45,0 gewichtete Punkte ermittelt. Für Pflegegrad 3 ist gemäß Paragraf 15 Abs. 3 SGB XI ein Schwellenwert von mindestens 47,5 gewichteten Punkten erforderlich. Soweit Sie nächtliche Begleitung und tägliche Hilfe beim Anziehen von Kompressionsstrümpfen sowie bei der Insulingabe geltend machen, hat der Gutachter zutreffend darauf hingewiesen, dass diabetische Folgeverrichtungen nicht doppelt in Modul 4 und Modul 5 gewertet werden dürfen."
+          },
+          {
+            "type": "h",
+            "text": "2. Ablehnung einer Verzögerungspauschale nach Paragraf 18c Abs. 5 SGB XI"
+          },
+          {
+            "type": "p",
+            "text": "Ihr Verlangen auf Zahlung von 70,00 EUR je begonnener Verzögerungswoche nach Ablauf von 25 Arbeitstagen lehnen wir ab. Zum einen handelte es sich um einen Höherstufungsantrag bei bereits laufendem Bezug von Leistungen nach Pflegegrad 2 und nicht um einen unversorgten Erstantrag. Zum anderen beruhte die spätere Begutachtung auf regionalen Kapazitätsengpässen beim Medizinischen Dienst Hessen im Frühsommer 2026, die die Pflegekasse nicht zu vertreten hat. Eine automatische Bewilligung des Pflegegrades 3 tritt durch den Zeitablauf ohnehin nicht ein."
+          },
+          {
+            "type": "h",
+            "text": "3. Ablehnung des Zuschusses zum bodengleichen Duschumbau (Paragraf 40 Abs. 4 SGB XI)"
+          },
+          {
+            "type": "p",
+            "text": "Den beantragten Zuschuss zum Umbau der vorhandenen Badewanne in eine bodengleiche Dusche gemäß Kostenvoranschlag der Röhling Haustechnik GmbH über 5.290,00 EUR lehnen wir ab. Nach wirtschaftlicher Prüfung ist die häusliche Pflege bereits durch ein kostengünstiges Pflegehilfsmittel bzw. Hilfsmittel in Gestalt eines drehbaren Badewannensitzes (Anschaffungspreis ca. 189,00 EUR) sicherzustellen. Überdies liegt bislang keine vorbehaltlose Eigentümerzustimmung des Vermieters vor und das Angebot enthält mit einem Design-Handtuchheizkörper nicht förderfähige Modernisierungskosten."
+          },
+          {
+            "type": "box",
+            "title": "Rechtsbehelfsbelehrung",
+            "text": "Gegen diesen Bescheid kann innerhalb eines Monats nach Bekanntgabe schriftlich, elektronisch nach Paragraf 36a Abs. 2 SGB I oder zur Niederschrift bei der BKK Pflegekasse Nordhessen, Wilhelmshöher Allee 162, 34119 Kassel, Rechtsbehelf eingelegt werden."
+          }
+        ],
+        "closing": "Mit freundlichen Grüßen\nIm Auftrag\n\ngez. R. Diefenbach · Leistungszentrum Kassel"
+      },
+      {
+        "id": "ks_03",
+        "folder": "Grundakte",
+        "stem": "03_Gutachten_Medizinischer_Dienst_Hessen_09_07_2026",
+        "kind": "pdf_doc",
+        "house_role": "md",
+        "sender_name": "Medizinischer Dienst Hessen · Körperschaft des öffentlichen Rechts",
+        "sender_sub": "Beratungs- und Begutachtungszentrum Kassel · Pflegebegutachtung nach Paragraf 18a SGB XI",
+        "sender_contact_lines": [
+          "Kurt-Schumacher-Straße 2 · 34117 Kassel",
+          "Gutachten-Nr.: MD-HE-2026-77812",
+          "Gutachter: B. Schönherr (Pflegefachkraft)"
+        ],
+        "recipient_lines": [
+          "Auftraggeberin: BKK Pflegekasse Nordhessen",
+          "Versicherter: Herr Werner Lindemann, geb. 03.02.1947, Kunoldstraße 28, 34131 Kassel"
+        ],
+        "meta_pairs": [
+          [
+            "Auftragseingang MD",
+            "08.05.2026"
+          ],
+          [
+            "Hausbesuch",
+            "Donnerstag, 09.07.2026, 10:15–10:38 Uhr"
+          ],
+          [
+            "Anwesend",
+            "Versicherter, Tochter C. Lindemann-Vogt"
+          ]
+        ],
+        "footer_cols": [
+          "Medizinischer Dienst Hessen KdöR · BBZ Kassel · Gutachten MD-HE-2026-77812"
+        ],
+        "datum": "2026-07-14",
+        "aktenzeichen": "MD-HE-2026-77812",
+        "titel": "Sozialmedizinisches Gutachten zur Feststellung der Pflegebedürftigkeit gemäß Paragrafen 14, 15 SGB XI",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "1. Pflegerelevante Diagnosen und Befundlage beim Hausbesuch"
+          },
+          {
+            "type": "p",
+            "text": "Insulinpflichtiger Diabetes mellitus Typ 2 mit sensomotorischer diabetischer Polyneuropathie beider Füße und Hände (Taubheitsgefühl, Feinmotorikstörung), Zustand nach zwei häuslichen Stürzen im Badezimmer (März und April 2026, Prellmarken rechte Hüfte), arterielle Hypertonie sowie beginnende vaskuläre kognitive Störung mit abendlicher und nächtlicher Unruhe. Beim Hausbesuch am Vormittag sitzt der Versicherte bereits angekleidet am Esstisch, antwortet freundlich und kann kurze Strecken in der Ebene am Wohnungsrollator selbstständig zurücklegen. Der Badewannenrand weist eine Einstiegshöhe von 58 cm auf; beim demonstrierten Anheben des rechten Beins zeigt sich deutliche Standunsicherheit."
+          },
+          {
+            "type": "h",
+            "text": "2. Modulbewertung und gewichtete Punkte"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Modul",
+              "Einzelpunkte",
+              "Gewichtung / Regel",
+              "Gewichtete Punkte",
+              "Kurzbegründung Gutachter"
+            ],
+            "col_widths_mm": [
+              38,
+              22,
+              28,
+              25,
+              52
+            ],
+            "rows": [
+              [
+                "Modul 1: Mobilität",
+                "5",
+                "10 %",
+                "5,00",
+                "Treppensteigen unselbstständig; Positionswechsel überwiegend selbstständig"
+              ],
+              [
+                "Modul 2: Kognitive/komm. Fähigkeiten",
+                "6",
+                "Höchstwert M2/M3",
+                "0,00",
+                "Zeitliche Orientierung vormittags nur teilweise gemindert"
+              ],
+              [
+                "Modul 3: Verhaltensweisen/psych. Probl.",
+                "3",
+                "15 % (M2 > M3 -> 7,5)",
+                "7,50",
+                "Nächtliche Unruhe laut Tochter 1–2x wöchentlich ('selten/gelegentlich')"
+              ],
+              [
+                "Modul 4: Selbstversorgung",
+                "16",
+                "40 %",
+                "20,00",
+                "Teilhilfe beim Waschen Unterkörper; An-/Auskleiden Strümpfe nicht gewertet wg. Modul 5"
+              ],
+              [
+                "Modul 5: Krankheitsbedingte Anforderungen",
+                "2",
+                "20 %",
+                "10,00",
+                "Insulingabe 2x tgl. + Medikamentengabe; Fußpflege/Strümpfe gestrichen (Doppelzählung)"
+              ],
+              [
+                "Modul 6: Gestaltung Alltagsleben",
+                "3",
+                "15 %",
+                "2,50",
+                "Tagesstrukturierung durch Tochter erforderlich"
+              ],
+              [
+                "Gesamtpunktwert",
+                "—",
+                "Summe",
+                "45,00",
+                "Pflegegrad 2 bestätigt (Schwellenwert PG 3: 47,5 Punkte)"
+              ]
+            ]
+          },
+          {
+            "type": "h",
+            "text": "3. Stellungnahme zu Hilfsmitteln und Wohnumfeld"
+          },
+          {
+            "type": "p",
+            "text": "Aus gutachterlicher Sicht besteht beim Einstieg über den hohen Wannenrand akute Sturzgefahr wegen der aufgehobenen Tiefensensibilität beider Füße. Vorrangig vor baulichen Maßnahmen wird die Erprobung eines drehbaren Badewannensitzes empfohlen."
+          }
+        ],
+        "closing": "Kassel, den 14.07.2026\ngez. B. Schönherr · Pflegegutachter MD Hessen"
+      },
+      {
+        "id": "ks_04",
+        "folder": "Grundakte",
+        "stem": "04_Kostenvoranschlag_Roehling_Haustechnik_Badumbau",
+        "kind": "pdf_doc",
+        "house_role": "handwerk",
+        "sender_name": "Röhling Haustechnik & Barrierefrei-Sanitär GmbH",
+        "sender_sub": "Innungsmeisterbetrieb Sanitär · Heizung · Barrierefreie Badlösungen",
+        "sender_contact_lines": [
+          "Sandershäuser Straße 71 · 34123 Kassel",
+          "Telefon: 0561 52189-0 · E-Mail: angebot@roehling-sanitaer.example",
+          "Handwerksrolle HWK Kassel Nr. 44109 · USt-IdNr. DE219480113"
+        ],
+        "recipient_lines": [
+          "Herrn Werner Lindemann",
+          "Kunoldstraße 28",
+          "34131 Kassel"
+        ],
+        "meta_pairs": [
+          [
+            "Angebots-Nr.",
+            "ANG-2026-0418"
+          ],
+          [
+            "Aufmaß vor Ort",
+            "29.04.2026"
+          ],
+          [
+            "Bindefrist",
+            "30.09.2026"
+          ]
+        ],
+        "footer_cols": [
+          "Röhling Haustechnik GmbH · Sandershäuser Straße 71 · 34123 Kassel · HRB 11904 AG Kassel"
+        ],
+        "datum": "2026-05-02",
+        "aktenzeichen": "ANG-2026-0418",
+        "titel": "Kostenvoranschlag: Rückbau Stahleinbauwanne und Einbau bodengleicher Duschplatz (rutschhemmend R11)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sehr geehrter Herr Lindemann,\n\ngemäß unserem Vor-Ort-Aufmaß vom 29.04.2026 im Badezimmer (1,72 m x 2,15 m) ist die Montage eines drehbaren Badewannensitzes oder Badewannenlifters technisch und funktional nicht verkehrssicher möglich, da zwischen Wannenrand und Waschbecken lediglich 44 cm Bewegungsfläche verbleiben und ein Umsetzen der Beine über den 58 cm hohen Wannenrand zwingend im engen Standbereich erfolgen müsste. Wir bieten Ihnen daher den Teilumbau Wanne-zur-Dusche wie folgt an:"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Pos.",
+              "Leistungsbeschreibung",
+              "Netto EUR",
+              "Brutto (19 %) EUR"
+            ],
+            "col_widths_mm": [
+              16,
+              89,
+              28,
+              32
+            ],
+            "rows": [
+              [
+                "1",
+                "Demontage und Entsorgung der Stahlbadewanne inkl. Wannenträger",
+                "390,00",
+                "464,10"
+              ],
+              [
+                "2",
+                "Bodengleiches Duschboard 120 x 90 cm inkl. flachem Bodenablauf und Abdichtung DIN 18534",
+                "1.480,00",
+                "1.761,20"
+              ],
+              [
+                "3",
+                "Rutschhemmende Bodenfliesen Bewertungsgruppe R11/B im Dusch- und Einstiegsbereich",
+                "790,00",
+                "940,10"
+              ],
+              [
+                "4",
+                "Einhand-Thermostatarmatur mit Verbrühschutz, Stützklappgriff und Einhängeduschsitz",
+                "640,00",
+                "761,60"
+              ],
+              [
+                "5",
+                "Spritzschutzvorhang auf Deckenlaufschiene (rollator- und pflegekraftgerecht)",
+                "260,00",
+                "309,40"
+              ],
+              [
+                "6",
+                "Sanitär- und Fliesenanpassungsarbeiten an Bestandswand (11 Facharbeiterstunden)",
+                "314,00",
+                "373,66"
+              ],
+              [
+                "7",
+                "Optionaler Wunschposten: Design-Handtuchheizkörper Chrom 1600x500 mm inkl. Anschluss",
+                "571,38",
+                "679,94"
+              ],
+              [
+                "Summe",
+                "Gesamtangebotssumme inklusive gesetzlicher Umsatzsteuer",
+                "4.445,38",
+                "5.290,00"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Hinweis für die Pflegekasse: Ohne die optionale Komfortposition 7 (Design-Handtuchheizkörper 679,94 EUR brutto) belaufen sich die rein pflegebedingten Umbaukosten der Positionen 1 bis 6 auf exakt 4.610,06 EUR brutto."
+          }
+        ],
+        "closing": "Mit freundlichen Grüßen\nRöhling Haustechnik GmbH · gez. Dipl.-Ing. (FH) Karsten Röhling"
+      },
+      {
+        "id": "ks_05",
+        "folder": "Grundakte",
+        "stem": "05_Befundbericht_Hausarztpraxis_Dr_Kornelius_Kassel",
+        "kind": "docx_doc",
+        "house_role": "arzt",
+        "sender_name": "Praxis Dr. med. Henrik Kornelius",
+        "sender_sub": "Facharzt für Innere Medizin und Diabetologie (DDG) · Hausärztliche Versorgung",
+        "sender_contact_lines": [
+          "Teichstraße 14 · 34130 Kassel",
+          "Telefon: 0561 61290 · BSNR 461120900"
+        ],
+        "recipient_lines": [
+          "Zur Vorlage bei der Pflegekasse / im Rechtsbehelfsverfahren",
+          "für Herrn Werner Lindemann, geb. 03.02.1947"
+        ],
+        "meta_pairs": [
+          [
+            "Patienten-ID",
+            "KL-1947-0203"
+          ],
+          [
+            "Letzte Hausbesuche",
+            "22.04.2026 und 18.06.2026"
+          ]
+        ],
+        "footer_cols": [
+          "Praxis Dr. med. H. Kornelius · Teichstraße 14 · 34130 Kassel"
+        ],
+        "datum": "2026-07-28",
+        "aktenzeichen": "KL-1947-0203",
+        "titel": "Ärztlicher Befund- und Verlaufsbericht zu Alltagsfunktionen, Diabetestherapie und nächtlicher Sturzgefahr",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "1. Funktionelle Auswirkungen der Polyneuropathie und Kognitionsstörung"
+          },
+          {
+            "type": "p",
+            "text": "Bei Herrn Werner Lindemann besteht eine seit Jahren progrediente sensomotorische diabetische Polyneuropathie mit vollständig erloschenem Vibrationsempfinden an beiden Knöcheln sowie ausgeprägter Feinmotorik- und Greifkraftminderung beider Hände. Aufgrund dieser Funktionsausfälle kann Herr Lindemann weder die ärztlich verordneten medizinischen Kompressionsstrümpfe der Klasse II (beidseits bei chronisch-venöser Insuffizienz) selbst an- oder ausziehen noch das tägliche Ankleiden des Unterkörpers (Socken, Hose, geschlossenes Schuhwerk im Sitzen) ohne personelle Hilfe bewältigen. Hierbei handelt es sich um zwei zeitlich und inhaltlich getrennte Verrichtungen: einerseits die reguläre Straßen- und Hauskleidung (Modul 4), andererseits die medizinische Kompressionstherapie, kapilläre Blutzuckermessung (3x täglich) und Pen-Injektion von Insulin glargin / Insulin aspart (2–3x täglich), bei der der Patient wegen Seh- und Feinmotorikstörung regelmäßig Einheiten verwechselt hat (Modul 5)."
+          },
+          {
+            "type": "h",
+            "text": "2. Nächtlicher Hilfebedarf und Ungeeignetheit eines Badewannensitzes"
+          },
+          {
+            "type": "p",
+            "text": "Ausweislich der hausärztlichen Verlaufskontrollen und zweier dokumentierter Badezimmerstürze am 19.03.2026 (02:40 Uhr) und 16.04.2026 (04:10 Uhr) tritt fast allnächtlich (5 bis 6 Nächte pro Woche) Harndrang in Verbindung mit orthostatischem Schwindel und nächtlicher örtlicher Desorientierung auf. Ein bloßer drehbarer Badewannensitz ist kontraindiziert, weil Herr Lindemann beim seitlichen Übersetzen ohne Tiefensensibilität der Füße wegrutscht."
+          }
+        ],
+        "closing": "Kassel, den 28.07.2026\nDr. med. Henrik Kornelius · Facharzt für Innere Medizin / Diabetologe DDG"
+      },
+      {
+        "id": "ks_01",
+        "folder": "Grundakte",
+        "stem": "01_Mandantenmail_Claudia_Lindemann_Vogt_Unterlagen",
+        "kind": "eml",
+        "attach_id": "ks_02",
+        "from_name": "Claudia Lindemann-Vogt",
+        "from_addr": "c.lindemann-vogt@nordhessen-mail.example",
+        "to_name": "Kanzlei Sozialrecht Kassel",
+        "to_addr": "kanzlei@recht-wilhelmshoehe.example",
+        "datum": "2026-08-03",
+        "uhrzeit": "19:48",
+        "titel": "Ablehnungsbescheid BKK Pflegekasse Nordhessen (Vater Werner Lindemann) + Frage zu meinen PV-Beiträgen",
+        "paragraphs": [
+          "Sehr geehrte Damen und Herren,",
+          "anbei übersende ich Ihnen den Ablehnungsbescheid der BKK Pflegekasse Nordhessen vom 24.07.2026 (eingegangen bei uns am 27.07.2026) zu meinem Vater Werner Lindemann; alle weiteren Dateien — das MD-Gutachten, den Kostenvoranschlag von Röhling Sanitär, den neuen Bericht von Hausarzt Dr. Kornelius, unser Pflegetagebuch in Excel, ein Foto meines Nachtzettels, unseren Signal-Chat und meinen Lohnabrechnungs-CSV-Auszug — habe ich in den freigegebenen Ordner gelegt.",
+          "Wir verstehen die Welt nicht mehr: Wir haben den Antrag am Montag, den 04.05.2026 nachweislich gestellt. Über zehn Wochen lang passierte trotz Nachfrage fast nichts, weder lag Papa im Krankenhaus noch haben wir irgendeinen Termin abgesagt! Jetzt fehlen im Gutachten gerade einmal 2,5 Punkte zu Pflegegrad 3, weil der Gutachter (der ganze 23 Minuten vormittags da war!) die Kompressionsstrümpfe und das Unterkörper-Ankleiden wegen angeblicher Doppelzählung mit dem Insulinspritzen gestrichen hat und aus fünf unruhigen Nächten pro Woche einfach '1 bis 2 Mal wöchentlich' gemacht hat. Und die 70 Euro pro Woche wegen Fristüberschreitung verweigert die Kasse auch komplett!",
+          "Zum Badumbau: Den Handtuchheizkörper (Pos. 7 im Angebot Röhling) hatte mein Bruder beim Aufmaß als Wunsch gefragt, den zahlen wir selbstverständlich privat, falls die Kasse ihn nicht übernimmt — aber die Kasse lehnt ja gleich den kompletten Duschumbau ab und verweist auf einen Wannensitz für 189 Euro!",
+          "Noch eine zweite Sache in eigener Angelegenheit, weil ich ebenfalls bei derselben BKK versichert bin: Ich habe drei leibliche Kinder — Leonie (22, studiert), Jonas (17) und Maja (14). Als ich letzte Woche meine Lohnabrechnungen 2026 als CSV exportiert habe, fiel mir auf, dass mein Arbeitgeber mir bei der Pflegeversicherung immer denselben Satz wie einer Kollegin mit nur einem Kind abzieht (1,80 % Arbeitnehmeranteil statt Kinderabschlag für Kind 2 und 3!). Kann ich das rückwirkend ab Januar 2025 oder 2026 zurückholen?",
+          "Mit freundlichen Grüßen\nClaudia Lindemann-Vogt\nKunoldstraße 28, 34131 Kassel · Tel. 0160 9182734"
+        ]
+      },
+      {
+        "id": "ks_06",
+        "folder": "Grundakte",
+        "stem": "06_Signal_Chat_Geschwister_Gutachterbesuch_und_Sturz",
+        "kind": "chat_png",
+        "app": "Signal",
+        "chat_title": "Papa Pflege & Badumbau",
+        "chat_subtitle": "Signal-Gruppe · Claudia & Stefan Lindemann",
+        "datum": "2026-07-09",
+        "titel": "Signal-Chatverlauf der Geschwister zum Gutachterbesuch am 09.07.2026 und zur Fristüberschreitung",
+        "messages": [
+          [
+            "Claudia Lindemann-Vogt",
+            "09.07. 10:44",
+            "Stefan, der Herr Schönherr vom MD ist nach exakt 23 Minuten schon wieder weg! Papa wollte sich natürlich keine Blöße geben und meinte lächelnd 'Tagsüber geht alles noch prima', obwohl ich ihm heute früh um 7 Uhr Socken, Hose UND Kompressionsstrümpfe anziehen musste!",
+            true
+          ],
+          [
+            "Stefan Lindemann",
+            "09.07. 10:51",
+            "Nicht dein Ernst... Hast du ihm deinen Zettel mit den Nächten gezeigt? Letzte Woche stand Papa doch viermal nachts um halb drei im Flur und hat das Bad nicht gefunden.",
+            false
+          ],
+          [
+            "Claudia Lindemann-Vogt",
+            "09.07. 10:56",
+            "Hab ich! Er hat nur kurz draufgeschaut und gemeint, Diabetes-Sachen dürfe er eh nicht doppelt zählen. Aber weißt du was: Eine Bekannte aus dem Büro meinte, nach 25 Arbeitstagen gelte Pflegegrad 3 sowieso automatisch als genehmigt plus 70 Euro pro Woche Strafe!",
+            true
+          ],
+          [
+            "Stefan Lindemann",
+            "27.07. 18:12",
+            "Gerade dein Foto vom Ablehnungsbescheid gesehen. Weder Pflegegrad 3 noch 70 Euro noch Dusche?! Und die Wohnungsbau Kassel hat heute angerufen, ihr Schreiben zum Badumbau geht diese Woche raus.",
+            false
+          ]
+        ]
+      },
+      {
+        "id": "ks_07",
+        "folder": "Grundakte",
+        "stem": "07_Foto_Handnotiz_Naechtliche_Einsaetze_Juni_Juli",
+        "kind": "photo_note_png",
+        "datum": "2026-07-08",
+        "titel": "Smartphone-Foto: Handgeführte Strichliste nächtlicher Hilfeeinsätze bei Werner Lindemann (01.–08.07.2026)",
+        "note_header": "Nacht-Notizen Papa (Küche / Kühlschrankzettel vor MD-Besuch)",
+        "lines": [
+          "Mi 01.07.: 01:50 Uhr gerufen, Schwindel, zum WC geführt + Vorlage gewechselt",
+          "Do 02.07.: 03:15 Uhr im dunklen Flur Richtung Wohnungstür -> zurück ins Bett begleitet",
+          "~Fr 03.07.: durchgeschlafen~  Korrektur: 04:25 Uhr Unterzucker 58 mg/dl, Traubenzucker + Saft!",
+          "Sa 04.07.: 02:10 Uhr + 04:50 Uhr jeweils Toilettengang gestützt (Beine taub)",
+          "Mo 06.07.: 01:35 Uhr Schlafanzughose nass, komplett umgezogen + Bett bezogen",
+          "Di 07.07.: 03:05 Uhr zum WC geführt, alleine Aufstehen an Bettkante unmöglich",
+          "Mi 08.07.: 02:40 Uhr unruhig, hat nach verstorbener Mutter gerufen, 25 Min. beruhigt"
+        ],
+        "footer_stamp": "6 von 8 Nächten!\nClaudia L.-V."
+      },
+      {
+        "id": "ks_08",
+        "separate_sheet_pages": true,
+        "folder": "Grundakte",
+        "stem": "08_Pflegetagebuch_und_Fristenchronologie_Lindemann",
+        "kind": "xlsx",
+        "house_role": "unternehmen",
+        "von": "Claudia Lindemann-Vogt (Mandantenmappe)",
+        "an": "Kanzleiakte Werner Lindemann",
+        "datum": "2026-08-02",
+        "titel": "Mandanten-Arbeitsmappe: Fristenlauf seit 04.05.2026 und täglicher Hilfebedarf Werner Lindemann",
+        "sheets": [
+          {
+            "name": "Fristenlauf_Paragraf_18c",
+            "title": "Chronologie Höherstufungsantrag bis Bescheid (Prüfung 25 Arbeitstage)",
+            "subtitle": "In Hessen lagen zwischen 04.05.2026 und 24.07.2026 die Feiertage 14.05. (Chr. Himmelfahrt), 25.05. (Pfingstmontag) und 04.06. (Fronleichnam)",
+            "headers": [
+              "Datum",
+              "Ereignis",
+              "Arbeitstage (Mo–Fr ohne Feiertage HE)",
+              "Verzögerungsgrund beim Versicherten?",
+              "Bemerkung"
+            ],
+            "highlight_rows": [
+              3,
+              5
+            ],
+            "rows": [
+              [
+                "04.05.2026",
+                "Antragseingang Höherstufung PG 3 + Badumbau bei BKK Nordhessen",
+                "Tag 0",
+                "Nein",
+                "Eingangsbestätigung Kundenportal liegt vor"
+              ],
+              [
+                "08.05.2026",
+                "Weiterleitung Gutachtenauftrag an MD Hessen laut Gutachtenkopf",
+                "4 Arbeitstage",
+                "Nein",
+                "Pünktlich weitergeleitet"
+              ],
+              [
+                "11.06.2026",
+                "Ablauf von 25 Arbeitstagen (unter Abzug 14.05., 25.05., 04.06.)",
+                "25 Arbeitstage",
+                "Nein — kein Klinikaufenthalt, keine Absage!",
+                "Ab 12.06.2026 laufen Verzögerungswochen!"
+              ],
+              [
+                "01.07.2026",
+                "Schriftliche Sachstandserinnerung durch Tochter Claudia",
+                "39 Arbeitstage",
+                "Nein",
+                "Erst danach kam Terminankündigung"
+              ],
+              [
+                "09.07.2026",
+                "Hausbesuch MD Hessen (23 Minuten)",
+                "45 Arbeitstage",
+                "Nein",
+                "Weiterhin kein Bescheid"
+              ],
+              [
+                "24.07.2026",
+                "Datum Ablehnungsbescheid (Zugang 27.07.2026)",
+                "56 Arbeitstage",
+                "Nein",
+                "Mehr als 6 begonnene Verzögerungswochen zwischen 12.06. und 24.07.!"
+              ]
+            ]
+          },
+          {
+            "name": "Alltagshilfen_Modulabgleich",
+            "title": "Tatsächlicher Hilfebedarf Werner Lindemann gegenüber MD-Gutachten",
+            "subtitle": "Gegenüberstellung der im Gutachten unterbewerteten Kriterien",
+            "headers": [
+              "Modul / Kriterium",
+              "Tatsächliche Häufigkeit",
+              "Wertung im MD-Gutachten",
+              "Beleg / Zeuge"
+            ],
+            "highlight_rows": [
+              1,
+              2,
+              3
+            ],
+            "rows": [
+              [
+                "Modul 3.8 Nächtliche Unruhe / Umherirren",
+                "5–6x pro Woche (fast jede Nacht)",
+                "1–2x wöchentlich (3 Punkte statt höher)",
+                "Handnotiz 01.–08.07., Sohn Stefan, Dr. Kornelius"
+              ],
+              [
+                "Modul 4.2/4.4 Ankleiden Unterkörper & Toilettengang nachts",
+                "Täglich morgens/abends + 5–6 Nächte WC-Begleitung",
+                "Ankleiden Strümpfe pauschal gestrichen",
+                "Dr. Kornelius: Straßenkleidung != Kompressionsstrumpf"
+              ],
+              [
+                "Modul 5.1/5.2/5.4 Medikation, Injektion, Kompression Kl. II",
+                "Täglich 3x BZ + 2–3x Insulin + 2x Kompression an/aus",
+                "Kompression wegen angeblicher Doppelzählung gestrichen",
+                "Begutachtungs-Richtlinien: getrennte Verrichtungen zählen in M4 UND M5!"
+              ],
+              [
+                "Modul 1.4/1.5 Treppensteigen / Badtransfer",
+                "Unselbstständig, 2 Stürze am Wannenrand",
+                "Badewannensitz empfohlen trotz 44 cm Restbreite",
+                "Aufmaß Sanitär Röhling vom 29.04.2026"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ks_09",
+        "folder": "Grundakte",
+        "stem": "09_Lohnabrechnung_Export_Claudia_Lindemann_Vogt_2026",
+        "kind": "csv",
+        "house_role": "unternehmen",
+        "von": "Herkules Logistik Kassel GmbH · Lohnbüro-Portalexport",
+        "an": "Arbeitnehmerin Claudia Lindemann-Vogt (Pers.-Nr. 00419, BKK Nordhessen)",
+        "datum": "2026-07-31",
+        "titel": "CSV-Auszug Entgeltabrechnungen Januar bis Juli 2026 — Pflegeversicherungsbeitrag Arbeitnehmeranteil",
+        "hinweis": "Systemexport Lohnportal (Semikolon-getrennt). Gespeicherte Kinderzahl im Lohnstamm: 1 Kind (Kinder 2 und 3 nicht hinterlegt).",
+        "headers": [
+          "Abrechnungsmonat",
+          "SV-pflichtiges Brutto EUR",
+          "Hinterlegte Kinder U25 im Lohnstamm",
+          "Berechneter AN-Satz PV %",
+          "Abgezogener AN-Beitrag PV EUR"
+        ],
+        "rows": [
+          [
+            "2026-01",
+            "3.600,00",
+            "1 (nur Leonie geb. 14.09.2003 erfasst)",
+            "1,80",
+            "64,80"
+          ],
+          [
+            "2026-02",
+            "3.600,00",
+            "1 (Jonas geb. 2009 & Maja geb. 2012 fehlen)",
+            "1,80",
+            "64,80"
+          ],
+          [
+            "2026-03",
+            "3.600,00",
+            "1",
+            "1,80",
+            "64,80"
+          ],
+          [
+            "2026-04",
+            "3.600,00",
+            "1",
+            "1,80",
+            "64,80"
+          ],
+          [
+            "2026-05",
+            "3.600,00",
+            "1",
+            "1,80",
+            "64,80"
+          ],
+          [
+            "2026-06",
+            "3.850,00",
+            "1 (inkl. Urlaubsgeldanteil)",
+            "1,80",
+            "69,30"
+          ],
+          [
+            "2026-07",
+            "3.600,00",
+            "1",
+            "1,80",
+            "64,80"
+          ]
+        ]
+      },
+      {
+        "id": "ks_10",
+        "folder": "Grundakte",
+        "stem": "10_Telefonvermerk_Sekretariat_Erstkontakt_Kassel",
+        "kind": "txt",
+        "von": "Sekretariat (Herr J. Becker)",
+        "an": "Dezernat Sozialrecht",
+        "datum": "2026-08-03",
+        "titel": "Telefonnotiz Mandatsanfrage Claudia Lindemann-Vogt / Werner Lindemann (Kassel)",
+        "lines": [
+          "Anruf am Montag, 03.08.2026, 14:18 Uhr — Anruferin: Frau Claudia Lindemann-Vogt (0160 9182734).",
+          "Vollmacht für ihren Vater Werner Lindemann (79, Kunoldstraße 28, 34131 Kassel) liegt ihr schriftlich vor und wird mitgebracht.",
+          "",
+          "Wichtige Punkte aus dem Telefonat:",
+          "1. Bescheid der BKK Pflegekasse Nordhessen datiert vom 24.07.2026, lag am Montag, 27.07.2026 im Briefkasten. Bitte den 27.08.2026 vorsorglich vormerken und die Postaufgabe klären.",
+          "2. Frau Lindemann-Vogt fragte sofort, ob die Pflegekasse wegen Überschreitung der 25-Arbeitstage-Frist jetzt 'automatisch Pflegegrad 3 bewilligen muss'. Ich habe angekündigt, dass das anwaltlich genau nach Paragraf 18c SGB XI eingeordnet wird.",
+          "3. Zum Badumbau: Vater wohnt seit 22 Jahren zur Miete bei der Wohnungsbaugesellschaft Kassel mbH. Das Zustimmungsschreiben des Vermieters soll laut telefonischer Auskunft der Hausverwaltung in den nächsten Tagen eintreffen.",
+          "4. Eigene Beitragsfrage der Tochter: Alle drei Kinder sind leibliche Kinder, jüngste Kinder Jonas (geb. 11.03.2009) und Maja (geb. 29.08.2012) leben im Haushalt, Tochter Leonie (geb. 14.09.2003, also 22 Jahre alt) studiert in Göttingen. Geburtsurkunden liegen bisher weder dem Arbeitgeber noch der BKK für Kinder 2 und 3 vor."
+        ],
+        "meta_pairs": [
+          [
+            "Objekt",
+            "Kunoldstraße 28, 1. OG links"
+          ],
+          [
+            "Bearbeiter",
+            "Dipl.-Ing. P. Wagner"
+          ]
+        ]
+      },
+      {
+        "id": "ks_11",
+        "folder": "Nachreichungen",
+        "stem": "11_Schreiben_Wohnungsbau_Kassel_Bedingte_Umbauzustimmung",
+        "kind": "pdf_doc",
+        "house_role": "unternehmen",
+        "sender_name": "Wohnungsbaugesellschaft Wilhelmshöhe mbH",
+        "sender_sub": "Technisches Bestandsmanagement · Mieterservice Barrierefreiheit",
+        "sender_contact_lines": [
+          "Goethestraße 54 · 34119 Kassel",
+          "Mietvertrags-Nr.: MV-34131-0882"
+        ],
+        "recipient_lines": [
+          "Herrn Werner Lindemann",
+          "Kunoldstraße 28",
+          "34131 Kassel"
+        ],
+        "meta_pairs": [
+          [
+            "Objekt",
+            "Kunoldstraße 28, 1. OG links"
+          ],
+          [
+            "Bearbeiter",
+            "Ing. P. Wagner"
+          ]
+        ],
+        "footer_cols": [
+          "Wohnungsbaugesellschaft Wilhelmshöhe mbH · Goethestraße 54 · 34119 Kassel"
+        ],
+        "datum": "2026-08-05",
+        "aktenzeichen": "MV-34131-0882",
+        "titel": "Zustimmung zur baulichen Veränderung nach Paragraf 554 Abs. 1 BGB (Umbau Badewanne zu bodengleicher Dusche)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sehr geehrter Herr Lindemann,\n\nwir erteilen Ihnen hiermit gemäß Paragraf 554 Abs. 1 BGB die vermieterseitige Zustimmung zum Rückbau der vorhandenen Stahlbadewanne und zum fachgerechten Einbau einer bodengleichen Dusche durch den eingetragenen Sanitärfachbetrieb Röhling Haustechnik GmbH gemäß Angebot ANG-2026-0418 (Positionen 1 bis 6)."
+          },
+          {
+            "type": "p",
+            "text": "Da bodengleiche Duschen bei Neuvermietung im Objektbestand nachgefragt werden, verzichten wir ausdrücklich auf eine zusätzliche Rückbausicherheit nach Paragraf 554 Abs. 1 Satz 3 BGB, sofern uns nach Fertigstellung der Dichtigkeits- und Fachunternehmernachweis nach DIN 18534 vorgelegt wird. Mit freundlichen Grüßen, Wohnungsbaugesellschaft Wilhelmshöhe mbH."
+          }
+        ],
+        "closing": "Kassel, den 05.08.2026\ngez. P. Wagner · Technisches Bestandsmanagement"
+      },
+      {
+        "id": "ks_12",
+        "folder": "Nachreichungen",
+        "stem": "12_Nachreichungsmail_Portalbestaetigung_und_Kinderdaten",
+        "kind": "eml",
+        "attach_id": "ks_11",
+        "from_name": "Claudia Lindemann-Vogt",
+        "from_addr": "c.lindemann-vogt@nordhessen-mail.example",
+        "to_name": "Kanzlei Sozialrecht Kassel",
+        "to_addr": "kanzlei@recht-wilhelmshoehe.example",
+        "datum": "2026-08-06",
+        "uhrzeit": "17:25",
+        "titel": "Nachreichung Lindemann: Vermieterzustimmung ist da! + Eingangs-ID vom 04.05.2026 + Geburtsdaten Kinder",
+        "paragraphs": [
+          "Guten Tag,",
+          "anbei sende ich Ihnen das heute eingegangene Zustimmungsschreiben der Wohnungsbaugesellschaft Wilhelmshöhe mbH vom 05.08.2026 — erfreulicherweise verzichten sie sogar auf jede Rückbaukaution, sodass dieses Ablehnungsargument der Pflegekasse komplett wegfällt!",
+          "Außerdem habe ich aus dem Online-Postfach der BKK Nordhessen die elektronische Eingangsbestätigung für den Höherstufungs- und Wohnumfeldantrag herausgesucht: Übermittelt am Montag, 04.05.2026 um 09:12 Uhr, Vorgangs-ID PORTAL-20260504-091244. Zwischen dem 04.05.2026 und dem 24.07.2026 befand sich mein Vater an keinem einzigen Tag in voll- oder teilstationärer Behandlung.",
+          "Für meine eigene Beitragsrückerstattung nach Paragraf 55 Abs. 3 SGB XI bringe ich die drei Geburtsurkunden morgen vorbei (Leonie Vogt, geb. 14.09.2003; Jonas Vogt, geb. 11.03.2009; Maja Vogt, geb. 29.08.2012; mein Bruttogehalt lag auch im gesamten Jahr 2025 schon konstant bei 3.550,00 EUR monatlich ohne erfassten Abschlag für Kind 2 und 3).",
+          "Herzliche Grüße\nClaudia Lindemann-Vogt"
+        ]
+      },
+      {
+        "id": "ks_13",
+        "folder": "Nachreichungen",
+        "stem": "13_Kalenderblatt_Fristablauf_Pflegekasse_Kassel",
+        "kind": "ics",
+        "von": "Kanzlei-Fristenbuch",
+        "an": "Dezernat Sozialrecht",
+        "datum": "2026-08-27",
+        "titel": "Fristnotiz Bescheid BKK Pflegekasse Nordhessen vom 24.07.2026 (Zugang 27.07.2026)",
+        "summary": "SICHERHEITSTERMIN Bescheid BKK-NH-2026-55190 (Werner Lindemann ./. BKK Pflegekasse Nordhessen)",
+        "description": "Interner Sicherheitstermin 27.08.2026 nach gemeldetem Zugang am 27.07.2026. Postaufgabe klären. Viertagesregel nach Paragraf 37 Abs. 2 SGB X und Monatsfrist nach Paragraf 84 SGG prüfen. Das Angebot Röhling gilt bis 30.09.2026.",
+        "erstellt": "20260728"
+      },
+      {
+        "id": "ks_14",
+        "folder": "Vorlagen",
+        "stem": "14_Arbeitstabelle_Module_Verzoegerungspauschale_und_Beitragsabschlag",
+        "kind": "xlsx",
+        "house_role": "kanzlei",
+        "von": "Kanzlei-Formatvorlage Pflegerecht SGB XI (Stand 2026)",
+        "an": "Bearbeitbare Arbeitskopie für die Aktenbearbeitung",
+        "datum": "2026-08-06",
+        "titel": "Kanzlei-Formatvorlage: Modulgegenprüfung (Paragraf 15 SGB XI), Verzögerungspauschale (Paragraf 18c SGB XI) und Kinderabschlag (Paragraf 55 SGB XI)",
+        "sheets": [
+          {
+            "name": "Modulpruefung_und_18c",
+            "title": "Kontrollblatt Begutachtungsmodule, 25-Arbeitstage-Frist und Wohnumfeldzuschuss",
+            "subtitle": "Unausgefüllte Kanzlei-Formatvorlage zur fallbezogenen Befüllung",
+            "headers": [
+              "Prüfbereich",
+              "Gesetzlicher Maßstab",
+              "Ist-Feststellung Bescheid",
+              "Belegter Korrekturwert",
+              "Ergebnis / Antrag"
+            ],
+            "rows": [
+              [
+                "Höchstwertregel Modul 2 / Modul 3",
+                "Paragraf 15 SGB XI (15 %)",
+                "Eintrag offen",
+                "Eintrag offen",
+                "Nächtliche Häufigkeit mit Protokoll abgleichen"
+              ],
+              [
+                "Abgrenzung Modul 4 vs. Modul 5",
+                "Kein pauschales Doppelzählungsverbot",
+                "Eintrag offen",
+                "Eintrag offen",
+                "Alltagskleidung (M4) strikt von Kompression/Insulin (M5) trennen"
+              ],
+              [
+                "Verzögerungspauschale 70 EUR/Woche",
+                "Paragraf 18c Abs. 5 SGB XI (> 25 Arbeitstage)",
+                "0,00 EUR",
+                "Eintrag offen",
+                "Keine Genehmigungsfiktion, aber Geldpauschale je begonnener Woche"
+              ],
+              [
+                "Wohnumfeldverbesserung Badumbau",
+                "Paragraf 40 Abs. 4 SGB XI (bis 4.180,00 EUR)",
+                "0,00 EUR",
+                "Eintrag offen",
+                "Förderfähige Positionen um Komfortwunsch bereinigen"
+              ]
+            ]
+          },
+          {
+            "name": "Kinderabschlag_Paragraf_55",
+            "title": "Nachberechnung Beitragsabschlag ab 2. Kind unter 25 Jahren (Paragraf 55 Abs. 3 SGB XI)",
+            "subtitle": "Abschlag je weiterem berücksichtigungsfähigem Kind unter 25 Jahren: 0,25 Beitragssatzpunkte",
+            "headers": [
+              "Zeitraum",
+              "SV-Brutto Summe EUR",
+              "Kinder U25 gesamt",
+              "Fehlender Abschlag (%-Punkte)",
+              "Erstattungsbetrag EUR"
+            ],
+            "rows": [
+              [
+                "Kalenderjahr 2025",
+                0.0,
+                "Eintrag offen",
+                "0,50 %-Punkte bei 3 Kindern U25",
+                0.0
+              ],
+              [
+                "Januar bis Juli 2026",
+                0.0,
+                "Eintrag offen",
+                "0,50 %-Punkte bei 3 Kindern U25",
+                0.0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ks_15",
+        "folder": "Vorlagen",
+        "stem": "15_Formblatt_Begruendungsschreiben_Pflegegrad_Wohnumfeld_und_18c",
+        "kind": "docx_doc",
+        "house_role": "kanzlei",
+        "sender_name": "Kanzlei-Formatvorlage Sozial- und Pflegerecht",
+        "sender_sub": "Bearbeitbares Schriftsatzmuster · Times New Roman 11 pt · Dezimalgliederung",
+        "sender_contact_lines": [
+          "Kanzleianschrift eintragen",
+          "Aktenzeichen: ____________"
+        ],
+        "recipient_lines": [
+          "An die zuständige Pflegekasse",
+          "Rechtsbehelfsstelle",
+          "Anschrift eintragen"
+        ],
+        "meta_pairs": [
+          [
+            "Versicherter",
+            "________________________"
+          ],
+          [
+            "Bescheid vom",
+            "________________________"
+          ]
+        ],
+        "footer_cols": [
+          "Kanzlei-Formatvorlage Pflegerecht SGB XI · Pflegegrad / Wohnumfeld / Paragraf 18c"
+        ],
+        "datum": "2026-08-06",
+        "aktenzeichen": "Az. eintragen",
+        "titel": "Rechtsbehelf wegen Feststellung des Pflegegrades 3, Zuschuss zur Wohnumfeldverbesserung nach Paragraf 40 Abs. 4 SGB XI und Verzögerungspauschale nach Paragraf 18c Abs. 5 SGB XI",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "1. Anträge"
+          },
+          {
+            "type": "p",
+            "text": "1.1 Unter Abänderung des angefochtenen Bescheids ab Antragstellung Pflegegrad 3 gemäß Paragraf 15 Abs. 3 SGB XI festzustellen.\n1.2 Für den barrierefreien Umbau der Badewanne zur bodengleichen Dusche den gesetzlichen Höchstzuschuss nach Paragraf 40 Abs. 4 SGB XI in Höhe von 4.180,00 EUR zu bewilligen.\n1.3 Wegen Überschreitung der Begutachtungs- und Bescheidfrist von 25 Arbeitstagen die gesetzliche Verzögerungspauschale von 70,00 EUR je begonnener Woche nach Paragraf 18c Abs. 5 SGB XI auszuzahlen."
+          },
+          {
+            "type": "h",
+            "text": "2. Kriterienbezogene Einwendungen gegen das Gutachten"
+          },
+          {
+            "type": "p",
+            "text": "Einzelne Module (Modul 3 nächtliche Unruhe, Modul 4 Alltagskleidung und nächtlicher Toilettengang, Modul 5 medizinische Kompression und Insulintherapie) anhand von Hausarztbefund und Pflegeprotokoll ausformulieren: ________________________________________________________________________"
+          }
+        ],
+        "closing": "Mit freundlichen Grüßen\n\n____________________________________\nRechtsanwältin / Rechtsanwalt"
+      },
+      {
+        "id": "ks_16",
+        "folder": "Vorlagen",
+        "stem": "16_Formblatt_Nachweis_Elterneigenschaft_und_Beitragserstattung",
+        "kind": "docx_doc",
+        "also_odt": true,
+        "house_role": "kanzlei",
+        "sender_name": "Kanzlei-Formatvorlage Beitragsrecht SGB XI / SGB IV",
+        "sender_sub": "Bearbeitbare Vorlage als DOCX und ODT · Times New Roman 11 pt",
+        "sender_contact_lines": [
+          "Kanzleianschrift eintragen",
+          "Aktenzeichen: ____________"
+        ],
+        "recipient_lines": [
+          "An Arbeitgeber / Einzugsstelle (Pflegekasse)",
+          "Anschrift eintragen"
+        ],
+        "meta_pairs": [
+          [
+            "Mitglied / Beschäftigte",
+            "________________________"
+          ],
+          [
+            "Versicherten-Nr.",
+            "________________________"
+          ]
+        ],
+        "footer_cols": [
+          "Kanzlei-Formatvorlage Paragraf 55 Abs. 3 SGB XI · Paragraf 26 SGB IV"
+        ],
+        "datum": "2026-08-06",
+        "aktenzeichen": "Az. eintragen",
+        "titel": "Nachweis berücksichtigungsfähiger Kinder nach Paragraf 55 Abs. 3 SGB XI und Antrag auf Erstattung zu Unrecht entrichteter Pflegeversicherungsbeiträge nach Paragraf 26 Abs. 2 SGB IV",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "1. Vorlage der Geburtsnachweise für Kinder unter 25 Jahren"
+          },
+          {
+            "type": "p",
+            "text": "Unter Vorlage der beigefügten Geburtsurkunden zeigen wir die Elterneigenschaft sowie die Anzahl der das 25. Lebensjahr noch nicht vollendeten Kinder an. Für jedes weitere Kind ab dem zweiten Kind reduziert sich der Beitragsanteil um 0,25 Beitragssatzpunkte bis zum Ablauf des Monats, in dem das jeweilige Kind das 25. Lebensjahr vollendet."
+          },
+          {
+            "type": "h",
+            "text": "2. Korrektur der laufenden Entgeltabrechnung und Rückerstattung"
+          },
+          {
+            "type": "p",
+            "text": "Wir bitten um Umstellung des Beitragsabzugs ab der nächsten Gehaltsabrechnung sowie um Erstattung bzw. Verrechnung der überzahlten Arbeitnehmerbeiträge in Höhe von ________________ EUR auf das bekannte Gehaltskonto."
+          }
+        ],
+        "closing": "Mit freundlichen Grüßen\n\n____________________________________\nUnterschrift / Rechtsanwältin / Rechtsanwalt"
+      }
+    ]
+  },
+  {
+    "slug": "anwaltschaft-cowork-pflegedienst-sonnenschein-hannover",
+    "titel": "Cowork-Mandatsaufnahme Hannover: Pflegedienst Sonnenschein zwischen SGB-XI-Kürzungsanhörung, Überlastungsanzeige im Nachtdienst und Rollstuhl-Haftpflichtfall",
+    "rechtsgebiet": "Anwaltschaft / Cowork-Mandatsaufnahme · Pflegerecht SGB XI · Arbeitsrecht · Versicherungsrecht",
+    "release_tag": "pflegerecht-lebensakten-v1.1.0",
+    "kurzbeschreibung": "Am Montagmorgen lädt Kerstin Hartwig, Geschäftsführerin der Pflegedienst Sonnenschein Ambulant GmbH in Hannover-Linden (38 Beschäftigte), einen ungeordneten Notfallordner auf den Kanzleiserver hoch: Gleichzeitig drohen (1) eine Vergütungskürzung und Sammelrechnungsaufrechnung der Landesverbände der Pflegekassen nach Paragraf 115 Abs. 3 SGB XI im Anschluss an eine MD-Qualitätsprüfung, (2) ein eskalierter Schichtkonflikt um Pflegefachkraft Tarek Al-Mansoor nach schriftlicher Überlastungsanzeige, WhatsApp-Warnung und verweigertem Doppeldienst unter 11 Stunden Ruhezeit sowie (3) eine Zahlungsaufforderung über 3.240,00 EUR samt vorbereitetem Schuldanerkenntnis nach einem Rollstuhlvorfall bei Patientin Irmgard Seidel.",
+    "auftrag": "Sichten Sie in Cowork oder Ihrer Kanzleiumgebung zunächst ausschließlich den Ordner Grundakte/ (wahlweise als Multi-Format-Arbeitsordner oder als Einzel-PDF-Sammlung). Ordnen Sie die drei Teilkomplexe nach Sofortfristen und Haftungsfallen (insbesondere Abstimmung mit der Betriebshaftpflicht und Grenzen eines Anerkenntnisverbots nach Paragraf 105 VVG, Maßregelungsverbot und Ruhezeitverstoß vor Ausspruch einer Kündigung sowie Anhörungs- und Aufrechnungseinwände nach SGB XI) und erstellen Sie das Mandanten-Sofortpaket samt gezielter Rückfragenliste. Unterscheiden Sie die geplante von der tatsächlichen Ruhezeit. Prüfen Sie für eine Klage des Einrichtungsträgers das Kostenrisiko nach Paragraf 197a SGG.",
+    "fortsetzung": "Unter Nachreichungen/ folgen der Auszug aus dem MD-Qualitätsprüfungsbericht, die Rückmeldung der Geschäftsführerin zum bestehenden fünfköpfigen Betriebsrat sowie der Versicherungsschein der Nordstern Betriebshaftpflicht. Unter Vorlagen/ liegen drei bearbeitbare Kanzleivorlagen in vier Dateien (.xlsx, .docx, .odt) bereit.",
+    "items": [
+      {
+        "id": "hn_02",
+        "folder": "Grundakte",
+        "stem": "02_Anhoerung_Landesverbaende_Pflegekassen_Paragraf_115_SGB_XI",
+        "kind": "pdf_doc",
+        "house_role": "behoerde",
+        "sender_name": "Arbeitsgemeinschaft der Landesverbände der Pflegekassen in Niedersachsen",
+        "sender_sub": "Federführung Vertrags- und Qualitätsprüfungsverfahren Ambulante Pflege",
+        "sender_contact_lines": [
+          "Hildesheimer Straße 202 · 30519 Hannover",
+          "Geschäftszeichen: ARGE-NDS-115-2026-4091",
+          "Telefon: 0511 87092-330 · E-Mail: vertragswesen@pflegekassen-nds.example"
+        ],
+        "recipient_lines": [
+          "Pflegedienst Sonnenschein Ambulant GmbH",
+          "Geschäftsführung Frau Kerstin Hartwig",
+          "Falkenstraße 29",
+          "30449 Hannover"
+        ],
+        "meta_pairs": [
+          [
+            "IK-Nummer Einrichtung",
+            "460319824"
+          ],
+          [
+            "Qualitätsprüfung vom",
+            "18.08.2026 (Tour Süd)"
+          ],
+          [
+            "Stellungnahmefrist",
+            "25.09.2026"
+          ]
+        ],
+        "footer_cols": [
+          "ARGE Landesverbände der Pflegekassen Niedersachsen · Hildesheimer Straße 202 · 30519 Hannover"
+        ],
+        "datum": "2026-09-09",
+        "aktenzeichen": "ARGE-NDS-115-2026-4091",
+        "titel": "Anhörung gemäß Paragraf 24 SGB X zur beabsichtigten Vergütungskürzung nach Paragraf 115 Abs. 3 SGB XI sowie Verrechnungsmitteilung",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sehr geehrte Frau Hartwig,\n\nbei der am 18.08.2026 durch den Medizinischen Dienst Niedersachsen durchgeführten Qualitätsprüfung nach Paragraf 114 SGB XI wurden in Ihrem Tourenbereich Hannover-Süd Abweichungen von den vertraglichen Qualitäts- und Personalvorgaben nach Paragraf 72, Paragraf 89 und Paragraf 112 SGB XI festgestellt. Insbesondere wiesen an vier Prüftagen im August 2026 sechs abgerechnete Leistungskomplexe LK 12 (Große Grundpflege mit Mobilisation) keine Gegenzeichnung der verantwortlichen Pflegefachkraft auf; zudem wurden an zwei Wochenenden Anleitungseinsätze durch Pflegehelfer ohne dokumentierte Fachkraftsupervision erbracht."
+          },
+          {
+            "type": "h",
+            "text": "1. Beabsichtigte Vergütungskürzung für August und September 2026"
+          },
+          {
+            "type": "p",
+            "text": "Wir beabsichtigen daher, die SGB-XI-Pflegesachleistungsvergütung für den Tourenbereich Süd für die Abrechnungsmonate August und September 2026 gemäß Paragraf 115 Abs. 3 Satz 1 SGB XI pauschal um 20 Prozent — vorläufig beziffert auf 14.860,00 EUR — zu kürzen. Sie erhalten Gelegenheit zur schriftlichen Stellungnahme bis zum 25.09.2026."
+          },
+          {
+            "type": "h",
+            "text": "2. Sofortiger Einbehalt wegen überzahlter Corona-Sonderleistungen aus März 2021"
+          },
+          {
+            "type": "p",
+            "text": "Unabhängig hiervon verrechnen wir einen Rückforderungsbetrag in Höhe von 9.420,00 EUR aus überzahlten pandemiebedingten Mehraufwands- und Mindereinnahmenerstattungen nach Paragraf 150 SGB XI a.F. für den Monat März 2021 unmittelbar durch Abzug von Ihrer eingereichten SGB-XI-Sammelrechnung August 2026, ohne dass es hierfür eines gesonderten Rückforderungsbescheids bedürfte. Auf eine etwaige Verjährung können Sie sich im laufenden Vertragsverhältnis nicht berufen."
+          }
+        ],
+        "closing": "Mit freundlichen Grüßen\nFür die Landesverbände der Pflegekassen in Niedersachsen\ngez. Dr. M. Brümmer"
+      },
+      {
+        "id": "hn_03",
+        "folder": "Grundakte",
+        "stem": "03_Ueberlastungsanzeige_und_Arbeitsvertrag_Tarek_Al_Mansoor",
+        "kind": "docx_doc",
+        "house_role": "unternehmen",
+        "sender_name": "Pflegedienst Sonnenschein Ambulant GmbH · Personalakte",
+        "sender_sub": "Personal-Nr. 1018 · Examinierter Altenpfleger / Pflegefachmann Tarek Al-Mansoor",
+        "sender_contact_lines": [
+          "Falkenstraße 29 · 30449 Hannover",
+          "Eintrittsdatum: 01.04.2021 · Vollzeit 38,5 Std./Woche"
+        ],
+        "recipient_lines": [
+          "An die Geschäftsführung Frau Kerstin Hartwig und Pflegedienstleitung Frau S. Kröger"
+        ],
+        "meta_pairs": [
+          [
+            "Eingang im Büro",
+            "Freitag, 11.09.2026, 22:35 Uhr"
+          ],
+          [
+            "Bruttomonatsgehalt",
+            "4.180,00 EUR zzgl. Zuschläge"
+          ]
+        ],
+        "footer_cols": [
+          "Personalakte Nr. 1018 · Tarek Al-Mansoor · Pflegedienst Sonnenschein Ambulant GmbH"
+        ],
+        "datum": "2026-09-11",
+        "aktenzeichen": "PA-1018-2026",
+        "titel": "Schriftliche Gefährdungs- und Überlastungsanzeige gemäß Paragrafen 15, 16 ArbSchG sowie Arbeitsvertragsauszug",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "1. Auszug Arbeitsvertrag vom 18.03.2021 (Paragrafen 2, 4 und 14)"
+          },
+          {
+            "type": "p",
+            "text": "Der Arbeitnehmer Tarek Al-Mansoor ist seit dem 01.04.2021 unbefristet als examinierte Pflegefachkraft im ambulanten Tourendienst mit einer regelmäßigen wöchentlichen Arbeitszeit von 38,5 Stunden beschäftigt. Die Lage der Arbeitszeit richtet sich nach dem mit dem Betriebsrat abgestimmten Dienstplan unter Einhaltung der gesetzlichen Ruhezeiten nach dem Arbeitszeitgesetz. Bisherige Abmahnungen in der Personalakte: Keine."
+          },
+          {
+            "type": "h",
+            "text": "2. Überlastungsanzeige des Arbeitnehmers vom 11.09.2026, 22:30 Uhr"
+          },
+          {
+            "type": "p",
+            "text": "Sehr geehrte Frau Hartwig, sehr geehrte Frau Kröger,\n\nhiermit zeige ich pflichtgemäß eine akute Überlastungs- und Patientengefährdungssituation auf der Tour Hannover-Süd an. Aufgrund zweier Krankmeldungen habe ich seit Dienstagabend vier überlange Spätdienste bis jeweils nach 22:15 Uhr geleistet. Für morgen Samstag (Spätdienst Ende planmäßig 22:30 Uhr, faktisch regelmäßig 22:50 Uhr) und unmittelbar anschließend Sonntagmorgen (Frühdienst Beginn 06:00 Uhr mit Medikamenten- und Insulintour bei 17 Pflegebedürftigen) wurde ich heute kurzfristig ohne Einhaltung der gesetzlichen Mindestruhezeit eingetragen.\n\nZwischen Dienstende Samstag 22:45 Uhr und Dienstbeginn Sonntag 06:00 Uhr liegen lediglich 7 Stunden und 15 Minuten und damit selbst unter Berücksichtigung der Verkürzungsmöglichkeit nach Paragraf 5 Abs. 2 ArbZG deutlich weniger als die zwingenden 10 Stunden Ruhezeit! Ich werde den Samstag-Spätdienst ordnungsgemäß zu Ende fahren, teile aber schon jetzt mit, dass ich den Sonntag-Frühdienst frühestens nach Ablauf von 10 Stunden Ruhezeit um 08:45 Uhr antreten kann. Bitte disponieren Sie für die Früh-Insulingaben zwischen 06:00 und 08:45 Uhr umgehend den Hintergrunddienst."
+          }
+        ],
+        "closing": "Hannover, 11.09.2026, 22:30 Uhr\ngez. Tarek Al-Mansoor · Pflegefachmann"
+      },
+      {
+        "id": "hn_04",
+        "folder": "Grundakte",
+        "stem": "04_Anspruchsschreiben_Angehoeriger_Seidel_Rollstuhlvorfall",
+        "kind": "pdf_doc",
+        "house_role": "unternehmen",
+        "sender_name": "Dr.-Ing. Holger Kleinschmidt",
+        "sender_sub": "Privatanschrift · Schwiegersohn und Bevollmächtigter von Frau Irmgard Seidel",
+        "sender_contact_lines": [
+          "Blumenauer Straße 11 · 30449 Hannover",
+          "Telefon: 0511 449812 · E-Mail: h.kleinschmidt@hannover-post.example"
+        ],
+        "recipient_lines": [
+          "Pflegedienst Sonnenschein Ambulant GmbH",
+          "Frau Kerstin Hartwig — persönlich —",
+          "Falkenstraße 29",
+          "30449 Hannover"
+        ],
+        "meta_pairs": [
+          [
+            "Vorfalltag",
+            "Donnerstag, 10.09.2026, gegen 08:15 Uhr"
+          ],
+          [
+            "Zahlungsfrist",
+            "18.09.2026"
+          ]
+        ],
+        "footer_cols": [
+          "Privatkorrespondenz Dr.-Ing. H. Kleinschmidt · Blumenauer Straße 11 · 30449 Hannover"
+        ],
+        "datum": "2026-09-11",
+        "aktenzeichen": "Seidel-10-09-2026",
+        "titel": "Schadensersatz- und Schmerzensgeldforderung nach Sturz aus dem Pflegerollstuhl am 10.09.2026 sowie Schuldanerkenntnis",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sehr geehrte Frau Hartwig,\n\nbeim gestrigen Morgeneinsatz am 10.09.2026 setzte Ihre Mitarbeiterin Frau Janakowski meine 82-jährige Schwiegermutter, Frau Irmgard Seidel, im Flur in den Wohnungsrollstuhl um, ohne zuvor die rechte Schwenkfußstütze hörbar einrasten zu lassen. Beim Anschieben klappte die Fußstütze weg; meine Schwiegermutter rutschte nach vorn auf den Fliesenboden, erlitt ein großes Hämatom am rechten Schienbein und Unterarm (Notaufnahme Siloah, kein Knochenbruch) und ihre Gleitsichtbrille zerbrach vollständig."
+          },
+          {
+            "type": "p",
+            "text": "Zur Vermeidung einer sofortigen Klage und einer Meldung an die Heimaufsicht bzw. Pflegekasse fordern wir Sie auf, bis spätestens Freitag, den 18.09.2026, den Optiker-Ersatzbetrag für die Gleitsichtbrille in Höhe von 740,00 EUR sowie ein angemessenes Schmerzensgeld von 2.500,00 EUR — insgesamt 3.240,00 EUR — auf das Konto von Frau Seidel zu überweisen und die untenstehende Verantwortungserklärung („Hiermit erkennt die Pflegedienst Sonnenschein Ambulant GmbH ihre volle Haftung dem Grunde und der Höhe nach verbindlich an“) bis Mittwoch, 16.09.2026 unterschrieben zurückzusenden."
+          }
+        ],
+        "closing": "Mit nachdrücklichen Grüßen\ngez. Dr.-Ing. Holger Kleinschmidt"
+      },
+      {
+        "id": "hn_01",
+        "folder": "Grundakte",
+        "stem": "01_Eilmail_Geschaeftsfuehrung_Hartwig_Montagmorgen_Ordner",
+        "kind": "eml",
+        "attach_id": "hn_02",
+        "from_name": "Kerstin Hartwig (GF Sonnenschein Ambulant)",
+        "from_addr": "k.hartwig@sonnenschein-pflege.example",
+        "to_name": "Wirtschafts- und Medizinrechtskanzlei Hannover",
+        "to_addr": "mandate@kanzlei-leineaue.example",
+        "cc_name": "Sabrina Kröger (PDL)",
+        "cc_addr": "s.kroeger@sonnenschein-pflege.example",
+        "datum": "2026-09-14",
+        "uhrzeit": "07:52",
+        "titel": "DRINGEND Montagmorgen: Kassen-Kürzung 24.280 EUR + fristlose Kündigung Al-Mansoor + Unfall Seidel!",
+        "paragraphs": [
+          "Guten Morgen in die Kanzlei,",
+          "ich lade Ihnen gerade unseren kompletten 'Brennende-Themen-Ordner' vom Wochenende hoch (Anhörung der Pflegekassen hängt zusätzlich direkt an dieser Mail). Ich brauche heute Vormittag dringend eine klare Marschroute, weil ich sonst heute Mittag Fehler mache:",
+          "1. Pflegekassen / MD-Prüfung (ARGE-NDS-115-2026-4091): Die wollen uns für Tour Süd pauschal 20 % (14.860 EUR!) kürzen, nur weil unsere frühere stellvertretende PDL im August vor ihrem Ausscheiden sechs elektronische Handzeichen im Tourenbuch vergessen hat — die Leistungen wurden aber alle beim Patienten erbracht (sieht man im CSV-Stechuhrexport per NFC-Chip in den Wohnungen!). Noch schlimmer: Gleichzeitig ziehen die uns einfach 9.420 EUR alte Corona-Erstattung aus März 2021 (!) ohne Bescheid von unserer August-Sammelrechnung ab, sodass mir Ende der Woche Liquidität für die Löhne fehlt!",
+          "2. Tarek Al-Mansoor: Unser Fachpfleger hat am Freitagabend eine 'Überlastungsanzeige' hingelegt, im WhatsApp-Gruppenchat die ganze Schicht nervös gemacht und ist gestern am Sonntagmorgen tatsächlich erst um 08:45 Uhr statt um 06:00 Uhr zum Dienst erschienen (unsere PDL Frau Kröger musste um 05:45 Uhr selbst rausfahren!). Ich will dem heute noch die fristlose, hilfsweise ordentliche Kündigung einwerfen, damit hier keine Meuterei einreißt!",
+          "3. Sturz Frau Seidel: Ihr Schwiegersohn Dr. Kleinschmidt setzt uns die Pistole auf die Brust (3.240 EUR bis Freitag + Haftungsanerkenntnis bis übermorgen, sonst Meldung an die Pflegekasse — das wäre mitten in der Paragraf-115-Anhörung eine Katastrophe!). Ich würde ihm am liebsten heute 1.500 EUR aus der Firmenkasse überweisen und den Zettel unterschreiben, damit Ruhe ist, und mir das Geld später von unserer Betriebshaftpflicht Nordstern wiederholen. Geht das?!",
+          "Bitte rufen Sie mich an, sobald Sie den Ordner gesichtet haben!\nKerstin Hartwig · Geschäftsführerin Pflegedienst Sonnenschein Ambulant GmbH · 0511 92041-10"
+        ]
+      },
+      {
+        "id": "hn_05",
+        "folder": "Grundakte",
+        "stem": "05_WhatsApp_Schichtgruppe_Tour_Sued_Wochenende",
+        "kind": "chat_png",
+        "app": "WhatsApp",
+        "chat_title": "Sonnenschein Tour Süd — Dienst",
+        "chat_subtitle": "Sabrina PDL, Tarek, Jana, Kerstin GF (+7)",
+        "datum": "2026-09-12",
+        "titel": "WhatsApp-Gruppenchat Tour Süd vom 11./12.09.2026 zur Ruhezeitunterschreitung und zum Rollstuhl-Defekt",
+        "messages": [
+          [
+            "Tarek Al-Mansoor",
+            "11.09. 22:34",
+            "Hallo Sabrina, ich bin gerade erst von der letzten Spättour zurück. Hab dir und Frau Hartwig meine Überlastungsanzeige aufs Fax/Mail gelegt: Sa Ende 22:45 Uhr und So Start 06:00 Uhr sind nur 7 Std. Ruhezeit! Ich spritze nach 5 Stunden Schlaf keine 17 Insulinpatienten blind. Ab 08:45 Uhr übernehme ich sofort!",
+            false
+          ],
+          [
+            "Sabrina Kröger (PDL)",
+            "11.09. 22:49",
+            "Tarek das ist Arbeitsverweigerung!! Der Plan hängt seit heute Mittag aus, sonst ist keiner da! Wenn du Sonntag um 6 nicht auf dem Hof stehst, hat das Konsequenzen!",
+            false
+          ],
+          [
+            "Jana Janakowski",
+            "12.09. 07:18",
+            "Kurze Info noch zu Donnerstag bei Frau Seidel: Die rechte Raste an IHREM eigenen Kassen-Rollstuhl klemmt übrigens schon seit Wochen, der Sanitätshaus-Aufkleber war abgerissen. Mir tut das mega leid, hab gestern gleich eine Skizze gemacht.",
+            false
+          ],
+          [
+            "Kerstin Hartwig (GF)",
+            "12.09. 09:05",
+            "Bitte hier NICHTS mehr zu Frau Seidel in die Gruppe schreiben!! Und Tarek: Wir sprechen uns Montagmorgen im Büro!",
+            true
+          ]
+        ]
+      },
+      {
+        "id": "hn_06",
+        "folder": "Grundakte",
+        "stem": "06_Foto_Handskizze_Unfallhergang_und_Optikerbeleg_Seidel",
+        "kind": "photo_note_png",
+        "datum": "2026-09-10",
+        "titel": "Smartphone-Foto: Einsatznotiz Pflegekraft Jana Janakowski vom 10.09.2026 zum Rollstuhlvorfall Seidel",
+        "note_header": "Gedächtnisprotokoll Einsatz Fr. Irmgard Seidel — Do 10.09.2026",
+        "lines": [
+          "~Uhrzeit ca. 07:45 Uhr~  Korrektur laut NFC-Handy: 08:12 Uhr Ankunft Wohnung",
+          "Eigentum Rollstuhl: Privater Kassenrollstuhl von Fr. Seidel (Sanitätshaus Medico 2022)",
+          "Rechte Fußstütze ließ sich schwer schwenken, Federbolzen hakte schon am Dienstag!",
+          "Beim Vorrollen über Teppichkante im Flur klappte Fußstütze seitlich weg.",
+          "Fr. Seidel glitt langsam aus Sitz nach vorn auf Knie/Unterarm (ich hab sie noch gehalten!).",
+          "Alte Lesebrille (NICHT die neue Gleitsichtbrille vom Wohnzimmertisch!) lag in ihrer",
+          "Schürzentasche und hatte danach gebrochenen Bügel. Rettungswagen zur Kontrolle gerufen.",
+          "Hannover, 10.09.2026   Jana Janakowski (Pflegeassistentin)"
+        ],
+        "footer_stamp": "Eingang PDL\n10.09.2026"
+      },
+      {
+        "id": "hn_07",
+        "separate_sheet_pages": true,
+        "folder": "Grundakte",
+        "stem": "07_Touren_und_Stundenauswertung_August_September_Rohdaten",
+        "kind": "xlsx",
+        "house_role": "unternehmen",
+        "von": "Pflegedienst Sonnenschein Ambulant GmbH · Verwaltung",
+        "an": "Geschäftsführung / Rechtsberatung",
+        "datum": "2026-09-13",
+        "titel": "Interne Arbeitsmappe: Dienstplan/Ruhezeiten Tarek Al-Mansoor und beanstandete SGB-XI-Positionen Tour Süd",
+        "sheets": [
+          {
+            "name": "Schichten_Al_Mansoor",
+            "title": "Ist-Arbeitszeiten und Ruhezeiten Tarek Al-Mansoor (08.09.–13.09.2026)",
+            "subtitle": "Gelb hinterlegt = Unter 10 Stunden. Regelruhezeit 11 Stunden, Verkürzung und Ausgleich nach Paragraf 5 ArbZG gesondert prüfen.",
+            "headers": [
+              "Datum",
+              "Schichtart",
+              "Dienstbeginn",
+              "Dienstende (NFC-Logout)",
+              "Ruhezeit bis Folgeschicht",
+              "Bemerkung PDL"
+            ],
+            "highlight_rows": [
+              5
+            ],
+            "rows": [
+              [
+                "Di 08.09.2026",
+                "Spätdienst Tour Süd",
+                "14:00",
+                "22:18",
+                "15 Std. 42 Min.",
+                "Eingesprungen für erkrankten Kollegen"
+              ],
+              [
+                "Mi 09.09.2026",
+                "Spätdienst Tour Süd",
+                "14:00",
+                "22:24",
+                "15 Std. 36 Min.",
+                "Regulär + 2 Zusatzpatienten"
+              ],
+              [
+                "Do 10.09.2026",
+                "Spätdienst Tour Süd",
+                "14:00",
+                "22:31",
+                "15 Std. 29 Min.",
+                "Regulär"
+              ],
+              [
+                "Fr 11.09.2026",
+                "Spätdienst Tour Süd",
+                "14:00",
+                "22:35",
+                "15 Std. 25 Min.",
+                "Abgabe Überlastungsanzeige 22:35 Uhr"
+              ],
+              [
+                "Sa 12.09.2026",
+                "Spätdienst Tour Süd",
+                "14:00",
+                "22:47",
+                "NUR 7 Std. 13 Min. bis So 06:00!",
+                "Planung PDL vom 11.09. mittags ohne BR-Zustimmung!"
+              ],
+              [
+                "So 13.09.2026",
+                "Frühdienst Tour Süd",
+                "08:45 (Plan: 06:00)",
+                "14:30",
+                "—",
+                "PDL fuhr 06:00–08:45 selbst; ab 08:45 übernahm Al-Mansoor"
+              ]
+            ]
+          },
+          {
+            "name": "Beanstandung_MD_Tour_Sued",
+            "title": "Abgleich der 6 beanstandeten LK-12-Einsätze im August 2026",
+            "subtitle": "Gesamtumsatz SGB XI Tour Süd August + September 2026 = 74.300,00 EUR (20 % pauschal wären 14.860,00 EUR!)",
+            "headers": [
+              "Einsatzdatum",
+              "Versicherten-Chiffre",
+              "Abgerechneter Komplex",
+              "Einzelwert EUR",
+              "Durchführende Kraft / Nachweis"
+            ],
+            "highlight_rows": [
+              1,
+              6
+            ],
+            "rows": [
+              [
+                "04.08.2026",
+                "Pat. S-104",
+                "LK 12 Große Grundpflege",
+                38.9,
+                "Tarek Al-Mansoor (examinierte Fachkraft!) — NFC-Check-in 07:42–08:19 Uhr"
+              ],
+              [
+                "04.08.2026",
+                "Pat. S-119",
+                "LK 12 Große Grundpflege",
+                38.9,
+                "Tarek Al-Mansoor (Fachkraft) — nur PDL-Wochenvisum im System fehlte"
+              ],
+              [
+                "08.08.2026",
+                "Pat. S-104",
+                "LK 12 Große Grundpflege",
+                38.9,
+                "M. Kaczmarek (examinierte Fachkraft) — Handzeichen auf Papierbogen vorhanden!"
+              ],
+              [
+                "09.08.2026",
+                "Pat. S-127",
+                "LK 12 Große Grundpflege",
+                38.9,
+                "M. Kaczmarek (Fachkraft) — NFC-Zeitstempel + Angehörigenparaphe"
+              ],
+              [
+                "15.08.2026",
+                "Pat. S-104",
+                "LK 12 Große Grundpflege",
+                38.9,
+                "J. Janakowski mit dokumentierter Übergabe durch PDL am 14.08.2026"
+              ],
+              [
+                "16.08.2026",
+                "Pat. S-112",
+                "LK 12 Große Grundpflege",
+                38.9,
+                "Summe der 6 Einzelpositionen = 233,40 EUR gegenüber 14.860,00 EUR Pauschalkürzung!"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hn_08",
+        "folder": "Grundakte",
+        "stem": "08_Zeiterfassung_NFC_Export_Tour_Sued_August_2026",
+        "kind": "csv",
+        "house_role": "unternehmen",
+        "von": "CareMobile NFC-Tourenserver · Systemexport",
+        "an": "Pflegedienst Sonnenschein Ambulant GmbH",
+        "datum": "2026-09-12",
+        "titel": "NFC-Wohnungstransponder-Protokoll zu den sechs vom MD geprüften LK-12-Einsätzen (August 2026)",
+        "hinweis": "Unveränderter Rohdatenexport aus dem mobilen Erfassungssystem CareMobile (Semikolon-CSV).",
+        "headers": [
+          "Datum",
+          "Transponder_ID_Wohnung",
+          "Mitarbeiterkürzel",
+          "Qualifikation",
+          "CheckIn_Uhrzeit",
+          "CheckOut_Uhrzeit",
+          "Leistungskomplex"
+        ],
+        "rows": [
+          [
+            "2026-08-04",
+            "NFC-H-30449-104",
+            "TAM (Al-Mansoor)",
+            "Pflegefachmann exam.",
+            "07:42:11",
+            "08:19:04",
+            "LK 12 Große Grundpflege"
+          ],
+          [
+            "2026-08-04",
+            "NFC-H-30449-119",
+            "TAM (Al-Mansoor)",
+            "Pflegefachmann exam.",
+            "08:31:49",
+            "09:08:22",
+            "LK 12 Große Grundpflege"
+          ],
+          [
+            "2026-08-08",
+            "NFC-H-30449-104",
+            "MKA (Kaczmarek)",
+            "Altenpflegerin exam.",
+            "07:55:03",
+            "08:33:17",
+            "LK 12 Große Grundpflege"
+          ],
+          [
+            "2026-08-09",
+            "NFC-H-30449-127",
+            "MKA (Kaczmarek)",
+            "Altenpflegerin exam.",
+            "09:14:28",
+            "09:51:40",
+            "LK 12 Große Grundpflege"
+          ],
+          [
+            "2026-08-15",
+            "NFC-H-30449-104",
+            "JJA (Janakowski)",
+            "Pflegeassistentin",
+            "08:04:12",
+            "08:44:55",
+            "LK 12 Große Grundpflege"
+          ],
+          [
+            "2026-08-16",
+            "NFC-H-30449-112",
+            "TAM (Al-Mansoor)",
+            "Pflegefachmann exam.",
+            "07:38:50",
+            "08:16:09",
+            "LK 12 Große Grundpflege"
+          ]
+        ]
+      },
+      {
+        "id": "hn_09",
+        "folder": "Grundakte",
+        "stem": "09_Telefonnotiz_Empfang_Kanzlei_Mandatsaufnahme_Sonnenschein",
+        "kind": "txt",
+        "von": "Empfang / Sekretariat (Frau D. Köhler)",
+        "an": "Praxisgruppe Gesundheitswesen, Arbeitsrecht & Versicherungsrecht (Cowork-Team)",
+        "datum": "2026-09-14",
+        "titel": "Eilige Telefonnotiz Montag 08:05 Uhr — Neumandat Pflegedienst Sonnenschein Ambulant GmbH",
+        "lines": [
+          "Datum/Zeit: Montag, 14.09.2026, 08:05 Uhr — Anruferin: Geschäftsführerin Frau Kerstin Hartwig (0511 92041-10, Mobil 0172 5110944).",
+          "Kollisionsprüfung im Kanzleisystem durchgeführt: Keine Vorbefassung für Herrn Tarek Al-Mansoor, Familie Irmgard Seidel / Dr. Kleinschmidt oder beteiligte Pflegekassen.",
+          "",
+          "Sofortwarnung aus dem Telefonat:",
+          "- Frau Hartwig saß buchstäblich schon mit gezücktem Stift vor dem Forderungsschreiben des Schwiegersohns Dr. Kleinschmidt (Frist für unterschriebenes Schuldanerkenntnis: Mittwoch, 16.09.2026!). Ich habe sie dringend gebeten, bis zum Rückruf der Anwältin / des Anwalts heute Vormittag KEINERLEI Unterschrift oder Zahlung zu leisten und auch Herrn Al-Mansoor um 10:00 Uhr noch kein Kündigungsschreiben auszuhändigen!",
+          "- Offene Sachfragen, die sie gerade noch im Büro klärt:",
+          "  1) Gibt es im Betrieb einen gewählten Betriebsrat? (Bei 38 Beschäftigten erwähnte der Arbeitsvertrag auf Seite 1 einen Betriebsrat — Frau Hartwig schaut nach und mailt gleich die Betriebshaftpflicht-Police.)",
+          "  2) Wann genau wurde die Corona-Erstattung März 2021 nach Paragraf 150 SGB XI ausgezahlt und gab es jemals einen Festsetzungs- oder Rückforderungsbescheid der Pflegekasse?",
+          "  3) Wurde der Vorfall Seidel schon der Nordstern Betriebshaftpflichtversicherung gemeldet? Antwort am Telefon: 'Nein, noch gar nicht, ich wollte ja keine Prämienerhöhung riskieren!'"
+        ]
+      },
+      {
+        "id": "hn_10",
+        "folder": "Grundakte",
+        "stem": "10_Fristenkalender_Anhoerung_und_Schadenmeldung",
+        "kind": "ics",
+        "von": "Kanzlei-Fristenbuch",
+        "an": "Cowork-Mandatsteam Sonnenschein Ambulant GmbH",
+        "datum": "2026-09-16",
+        "titel": "Gestaffelte Eilfristen Pflegedienst Sonnenschein Ambulant GmbH (16.09. / 18.09. / 25.09.2026)",
+        "summary": "EILFRISTEN Sonnenschein GmbH: 16.09. Abwehr Anerkenntnis Seidel + Sofortmeldung BHV · 25.09. Anhörung SGB XI",
+        "description": "1) Sofort/14.09.2026: Unverzügliche Schadenanzeige an Betriebshaftpflicht (Wochenfrist Paragraf 104 VVG ab 10.09.2026!) + Stopp Kündigung ohne Rechts-/BR-Prüfung. 2) 16.09./18.09.2026: Gegnerfrist Dr. Kleinschmidt (kein Anerkenntnis abgeben!). 3) 25.09.2026: Stellungnahmefrist ARGE Pflegekassen Niedersachsen zu Paragraf 115 Abs. 3 SGB XI + Widerspruch gegen aufrechnungsweisen Einbehalt von 9.420 EUR Corona-Erstattung März 2021.",
+        "erstellt": "20260914"
+      },
+      {
+        "id": "hn_11",
+        "folder": "Nachreichungen",
+        "stem": "11_Pruefbericht_Auszug_Medizinischer_Dienst_Niedersachsen",
+        "kind": "pdf_doc",
+        "house_role": "md",
+        "sender_name": "Medizinischer Dienst Niedersachsen · Körperschaft des öffentlichen Rechts",
+        "sender_sub": "Geschäftsbereich Qualitätsprüfung Ambulante Pflegeeinrichtungen nach Paragraf 114 SGB XI",
+        "sender_contact_lines": [
+          "Hildesheimer Straße 265 · 30519 Hannover",
+          "Prüf-ID: MD-NI-QP-2026-1184"
+        ],
+        "recipient_lines": [
+          "Pflegedienst Sonnenschein Ambulant GmbH",
+          "Falkenstraße 29, 30449 Hannover"
+        ],
+        "meta_pairs": [
+          [
+            "Prüftag",
+            "18.08.2026"
+          ],
+          [
+            "Stichprobe",
+            "8 versorgte Personen (darunter 3 aus Tour Süd)"
+          ]
+        ],
+        "footer_cols": [
+          "Medizinischer Dienst Niedersachsen KdöR · Auszug Qualitätsprüfungsbericht MD-NI-QP-2026-1184"
+        ],
+        "datum": "2026-08-28",
+        "aktenzeichen": "MD-NI-QP-2026-1184",
+        "titel": "Qualitätsprüfungsbericht nach Paragraf 114a SGB XI (Auszug Ergebnisübersicht Pflegezustand und Abrechnungsprüfung)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "1. Qualitätsbereich 1 bis 3 (Pflegerische Leistungen, ärztlich verordnete Leistungen, Dienstleistung und Organisation): Bei sämtlichen acht in die Stichprobe einbezogenen Pflegebedürftigen befand sich der Pflege- und Ernährungszustand in gutem, fachgerecht versorgtem Zustand; Dekubitalulzera, Exsikkosezeichen oder Medikationsfehler wurden in keinem einzigen Fall festgestellt."
+          },
+          {
+            "type": "p",
+            "text": "2. Abrechnungsprüfung nach Paragraf 114 Abs. 2 SGB XI: Im elektronischen Leistungsnachweis der Tour Süd fehlte bei sechs Einzelpositionen LK 12 im Zeitraum 04.08.–16.08.2026 die digitale Wochenfreigabe der stellvertretenden Pflegedienstleitung. Ob die Einsätze durch examinierte Pflegefachkräfte tatsächlich vor Ort erbracht wurden, konnte am Prüftag wegen eines gesperrten Administratorzugangs zum NFC-Server noch nicht abschließend abgeglichen werden."
+          }
+        ],
+        "closing": "Hannover, den 28.08.2026\ngez. Prüfteam Ambulant Region Hannover · MD Niedersachsen"
+      },
+      {
+        "id": "hn_13",
+        "folder": "Nachreichungen",
+        "stem": "13_Versicherungsschein_Auszug_Nordstern_Betriebshaftpflicht",
+        "kind": "docx_doc",
+        "house_role": "kasse",
+        "sender_name": "Nordstern Allgemeine Versicherung AG",
+        "sender_sub": "Firmenkunden Heilwesen und Sozialwirtschaft · Schaden- und Vertragsabteilung",
+        "sender_contact_lines": [
+          "Georgsplatz 9 · 30159 Hannover",
+          "Versicherungsschein-Nr.: BHV-884120-SON"
+        ],
+        "recipient_lines": [
+          "Versicherungsnehmerin: Pflegedienst Sonnenschein Ambulant GmbH",
+          "Falkenstraße 29, 30449 Hannover"
+        ],
+        "meta_pairs": [
+          [
+            "Deckungssumme Personen-/Sachschäden",
+            "5.000.000,00 EUR pauschal"
+          ],
+          [
+            "Selbstbehalt Sachschäden",
+            "150,00 EUR je Versicherungsfall"
+          ]
+        ],
+        "footer_cols": [
+          "Nordstern Allgemeine Versicherung AG · Police BHV-884120-SON"
+        ],
+        "datum": "2026-01-02",
+        "aktenzeichen": "BHV-884120-SON",
+        "titel": "Betriebshaftpflicht-Police Ambulante Pflege (Auszug Deckungsumfang, Regulierungsvollmacht und Obliegenheiten)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "1.1 Versichert ist die gesetzliche Haftpflicht privatrechtlichen Inhalts der Versicherungsnehmerin sowie sämtlicher angestellter Pflegefach- und Pflegehilfskräfte aus der ambulanten pflegerischen Versorgung einschließlich Personen- und Sachschäden beim Umsetzen und Führen von Krankenfahrstühlen."
+          },
+          {
+            "type": "p",
+            "text": "2.1 Obliegenheiten im Versicherungsfall (Ziffer 25 AHB / Paragrafen 28, 104 VVG): Jeder Versicherungsfall ist dem Versicherer innerhalb einer Woche ab Kenntnis in Textform anzuzeigen. Die Versicherungsnehmerin ist verpflichtet, dem Versicherer die Führung der Verhandlungen und die Abwehr unberechtigter oder überhöhter Ansprüche (Rechtsschutzfunktion nach Paragraf 100 VVG) zu überlassen. Stimmen Sie Erklärungen und Zahlungen vorab mit uns ab. Ein Anerkenntnis oder eine Zahlung ohne Zustimmung führt für sich allein nach Paragraf 105 VVG nicht zur Leistungsfreiheit. Die Folgen anderer Obliegenheitsverletzungen richten sich nach Paragraf 28 VVG."
+          }
+        ],
+        "closing": "Hannover, Nachtrag zum Versicherungsjahr 2026\nNordstern Allgemeine Versicherung AG"
+      },
+      {
+        "id": "hn_12",
+        "folder": "Nachreichungen",
+        "stem": "12_Nachreichungsmail_Betriebshaftpflicht_BR_und_Corona_2021",
+        "kind": "eml",
+        "attach_id": "hn_11",
+        "from_name": "Kerstin Hartwig (GF Sonnenschein Ambulant)",
+        "from_addr": "k.hartwig@sonnenschein-pflege.example",
+        "to_name": "Wirtschafts- und Medizinrechtskanzlei Hannover",
+        "to_addr": "mandate@kanzlei-leineaue.example",
+        "datum": "2026-09-14",
+        "uhrzeit": "10:18",
+        "titel": "AW: Rückfragen geklärt: Betriebsrat existiert, Corona-Zahlung war April 2021, Police + MD-Bericht anbei!",
+        "paragraphs": [
+          "Vielen Dank für die schnelle telefonische Erstwarnung — ich habe weder bei Herrn Al-Mansoor noch gegenüber Herrn Dr. Kleinschmidt irgendetwas unterschrieben oder abgeschickt!",
+          "Hier die Antworten auf Ihre drei Rückfragen samt MD-Prüfbericht (im Anhang dieser Mail) und unserer Nordstern-Betriebshaftpflichtpolice im Ordner:",
+          "1. Betriebsrat: Ja, wir haben seit Mai 2024 einen dreiköpfigen — seit Personalzuwachs 2025 fünfköpfigen — Betriebsrat (Vorsitzende: Frau Maren Kaczmarek). Der geänderte Wochenend-Dienstplan vom 11.09.2026 war dem Betriebsrat wegen der Eile NICHT nach Paragraf 87 Abs. 1 Nr. 2 BetrVG vorgelegt worden, und eine Anhörung nach Paragraf 102 BetrVG fand natürlich auch noch nicht statt.",
+          "2. Corona-Erstattung März 2021 (9.420,00 EUR): Die Auszahlung erfolgte am 19.04.2021 durch die zuständige Pflegekasse ohne Nachprüfungsverfahren; danach kam über fünf Jahre lang bis zum jetzigen Schreiben vom 09.09.2026 kein einziger Bescheid und keine Anhörung!",
+          "3. Rollstuhl Frau Seidel: Bitte bereiten Sie uns sofort die fristwahrende Schadenanzeige an die Nordstern Versicherung sowie ein höfliches, aber striktes Abwehr-/Weiterleitungsschreiben an Herrn Dr. Kleinschmidt vor.",
+          "Beste Grüße\nKerstin Hartwig"
+        ]
+      },
+      {
+        "id": "hn_14",
+        "folder": "Vorlagen",
+        "stem": "14_Mandats_Triage_und_Fristenblatt_Cowork",
+        "kind": "xlsx",
+        "house_role": "kanzlei",
+        "von": "Kanzlei-Formatvorlage Cowork / Kanzlei-Allgemein (Stand 2026)",
+        "an": "Bearbeitbare Arbeitskopie für mehrspurige Unternehmensmandate",
+        "datum": "2026-09-14",
+        "titel": "Kanzlei-Formatvorlage: Mehrspurige Mandatsaufnahme, Fristensicherung und Sofortmaßnahmen (Cowork-Triage)",
+        "sheets": [
+          {
+            "name": "Teilkomplexe_und_Fristen",
+            "title": "Mehrspurige Mandatstriage bei parallelen Behörden-, Arbeitsrechts- und Haftpflichtvorgängen",
+            "subtitle": "Unausgefüllte Kanzlei-Formatvorlage zur fallbezogenen Befüllung",
+            "headers": [
+              "Teilkomplex",
+              "Rechtsgebiet / Normanker",
+              "Kritische Frist",
+              "Sofort-Stopp / Haftungsfalle",
+              "Nächstes Dokument"
+            ],
+            "rows": [
+              [
+                "Teilakte A: Pflegekassen-Anhörung & Aufrechnung",
+                "Paragrafen 114, 115 SGB XI / Verjährung / VA-Befugnis",
+                "Eintrag offen",
+                "Gegenforderung, Gegenseitigkeit und Aufrechnungsbefugnis prüfen",
+                "Stellungnahme + Zahlungsaufforderung"
+              ],
+              [
+                "Teilakte B: Arbeitskonflikt Schicht / Überlastung",
+                "Paragraf 5 ArbZG / Paragraf 612a BGB / Paragraf 87, 102 BetrVG",
+                "Laufender Dienstbetrieb",
+                "Keine unwirksame Kündigung bei Ruhezeitverstoß / fehlender BR-Mitbestimmung",
+                "Mandantenrat + Dienstplanregelung"
+              ],
+              [
+                "Teilakte C: Patientensturz & Schadenforderung",
+                "Paragraf 280 BGB / Paragrafen 28, 100, 104 VVG",
+                "Wochenfrist Schadenanzeige",
+                "Keinesfalls eigenes Schuldanerkenntnis oder Vorauszahlung leisten!",
+                "Schadenanzeige BHV + Zwischenbescheid"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hn_15",
+        "folder": "Vorlagen",
+        "stem": "15_Formblatt_Stellungnahme_Paragraf_115_SGB_XI_und_Aufrechnungsruege",
+        "kind": "docx_doc",
+        "house_role": "kanzlei",
+        "sender_name": "Kanzlei-Formatvorlage Sozial- und Leistungserbringerrecht SGB XI",
+        "sender_sub": "Bearbeitbares Schriftsatzmuster · Times New Roman 11 pt · Dezimalgliederung",
+        "sender_contact_lines": [
+          "Kanzleianschrift eintragen",
+          "Aktenzeichen: ____________"
+        ],
+        "recipient_lines": [
+          "An die Arbeitsgemeinschaft der Landesverbände der Pflegekassen",
+          "Anschrift eintragen"
+        ],
+        "meta_pairs": [
+          [
+            "Pflegeeinrichtung / IK",
+            "________________________"
+          ],
+          [
+            "Geschäftszeichen",
+            "________________________"
+          ]
+        ],
+        "footer_cols": [
+          "Kanzlei-Formatvorlage Paragraf 115 SGB XI · Leistungserbringerrecht"
+        ],
+        "datum": "2026-09-14",
+        "aktenzeichen": "Az. eintragen",
+        "titel": "Stellungnahme zur Vergütungskürzung nach Paragraf 115 Abs. 3 SGB XI und Einwendungen gegen die Verrechnung",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "1. Nachweis der tatsächlichen fachgerechten Leistungserbringung und Unverhältnismäßigkeit"
+          },
+          {
+            "type": "p",
+            "text": "Eine Vergütungskürzung nach Paragraf 115 Abs. 3 SGB XI setzt eine Verletzung gesetzlicher oder vertraglicher Verpflichtungen voraus und unterliegt dem Grundsatz der Verhältnismäßigkeit. Bloße formale Signaturrückstände bei nachweislich durch examinierte Fachkräfte vor Ort erbrachten Leistungen rechtfertigen keine pauschale 20-Prozent-Kürzung des gesamten Tourenumsatzes. Wir bitten um eine positions- und zeitbezogene Berechnung und um Verhandlungen zur Höhe. Kommt keine Einigung zustande, entscheidet auf Antrag einer Vertragspartei die Schiedsstelle. Einzelnachweis anhand der NFC-Protokolle und Handzeichenbögen: ____________________________________"
+          },
+          {
+            "type": "h",
+            "text": "2. Gegenforderung aus März 2021 und Zahlungsaufforderung"
+          },
+          {
+            "type": "p",
+            "text": "Bitte zahlen Sie die fälligen Rechnungen vollständig aus. Wir bestreiten die Gegenforderung und bitten um Nachweise zu Gläubiger, Rechtsgrund, Höhe, Fälligkeit und frühestem Aufrechnungszeitpunkt. Wir erheben vorsorglich die Einrede der Verjährung. Eine Aufrechnungslage vor Ablauf der Verjährungsfrist ist bislang nicht belegt."
+          }
+        ],
+        "closing": "Mit freundlichen Grüßen\n\n____________________________________\nRechtsanwältin / Rechtsanwalt"
+      },
+      {
+        "id": "hn_16",
+        "folder": "Vorlagen",
+        "stem": "16_Formblatt_Schadenanzeige_Betriebshaftpflicht_und_Abwehrschreiben",
+        "kind": "docx_doc",
+        "also_odt": true,
+        "house_role": "kanzlei",
+        "sender_name": "Kanzlei-Formatvorlage Versicherungs- und Haftungsrecht",
+        "sender_sub": "Bearbeitbare Vorlage als DOCX und ODT · Times New Roman 11 pt",
+        "sender_contact_lines": [
+          "Kanzleianschrift eintragen",
+          "Aktenzeichen: ____________"
+        ],
+        "recipient_lines": [
+          "An die Betriebshaftpflichtversicherung — Schadenabteilung —",
+          "Anschrift eintragen"
+        ],
+        "meta_pairs": [
+          [
+            "Versicherungsschein-Nr.",
+            "________________________"
+          ],
+          [
+            "Schadentag",
+            "________________________"
+          ]
+        ],
+        "footer_cols": [
+          "Kanzlei-Formatvorlage Paragrafen 100, 104 VVG · Schadenanzeige Heilwesen"
+        ],
+        "datum": "2026-09-14",
+        "aktenzeichen": "Az. eintragen",
+        "titel": "Fristwahrende Schadenanzeige nach Paragraf 104 VVG und Bitte um Deckungs- sowie Abwehrschutz nach Paragraf 100 VVG",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "1. Unverzügliche Anzeige des Sachverhalts ohne eigenes Anerkenntnis"
+          },
+          {
+            "type": "p",
+            "text": "Namens der Versicherungsnehmerin zeigen wir fristgerecht innerhalb der Wochenfrist des Paragraf 104 Abs. 1 Satz 1 VVG den umseitig geschilderten Vorfall an. Es wurde gegenüber der Anspruchstellerseite weder ein Haftungsanerkenntnis abgegeben noch eine Zahlung geleistet."
+          },
+          {
+            "type": "h",
+            "text": "2. Sachverhalts- und Beweissicherungshinweise zur Schadenshöhe und Fremdursache"
+          },
+          {
+            "type": "p",
+            "text": "Hinweise zum technischen Zustand des patienteneigenen Hilfsmittels sowie zur tatsächlich betroffenen Sache (Altbrille vs. geltend gemachter Neuwert) hier eintragen: ________________________________________________________________________"
+          }
+        ],
+        "closing": "Mit freundlichen Grüßen\n\n____________________________________\nRechtsanwältin / Rechtsanwalt"
+      }
+    ]
+  }
+]

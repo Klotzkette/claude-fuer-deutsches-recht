@@ -8,7 +8,7 @@ Lale Behr brachte 2022 einen Teil ihrer privaten Anteile an einer Softwarefirma 
 
 Ordnen Sie Anteilstausch, Stimmrechte und Eigentumszeitpunkt ein. Erarbeiten Sie für die Verhandlung eine Betragsrechnung mit Jahresstufen, Beitragsnachweisen und belastbaren Annahmen. Welche Einbringung und wessen Steuererklärung muss bei einem Verkauf nochmals auf den Tisch?
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

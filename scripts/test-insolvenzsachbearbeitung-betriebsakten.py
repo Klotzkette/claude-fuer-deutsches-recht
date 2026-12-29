@@ -12,8 +12,8 @@ import xml.etree.ElementTree as ET
 import zipfile
 from pypdf import PdfReader
 from testakte_disclaimer import NOTICE_BYTES
-from testakte_zip_common import working_dump_flat_pairs, working_dump_archive_pairs, source_zip_includes_gesamt_pdf, original_zip_preserves_directories, preserves_directories
-from testakte_einzelpdf_common import expected_arcnames
+from testakte_zip_common import working_dump_flat_pairs, working_dump_archive_pairs, source_zip_includes_gesamt_pdf, original_zip_preserves_directories
+from testakte_einzelpdf_common import document_arcname_pairs
 ROOT=Path(__file__).resolve().parents[1]
 NS={'s':'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -34,7 +34,15 @@ def main():
   by_source={source.resolve():arc for source,arc in pairs}
   assert set(by_source)=={(d/name).resolve() for name in names}
   original_validator.assert_same(c['slug'],['README.txt', *(arc for _, arc in pairs)],original_validator.zip_entries(args.dist/f"testakte-{c['slug']}.zip",require_notice=True,allow_directories=args.current_checkout and original_zip_preserves_directories(d)))
-  pdf_validator.assert_same(c['slug'],['README.txt',*expected_arcnames(d)],pdf_validator.zip_entries(args.dist/f"testakte-{c['slug']}-einzelpdfs.zip",expected_suffix='.pdf',allow_directories=args.current_checkout and preserves_directories(d)))
+  # Historische Pakete behalten ihre flachen Pfade. Aktuelle PDF-Fassungen
+  # müssen dieselbe Zuordnung zur Grundakte wie ihre Originale aufweisen.
+  prints={source.resolve():name for source,name in document_arcname_pairs(d)}
+  assert set(prints)==set(by_source)
+  if args.current_checkout:
+   assert all(Path(prints[p]).parent==Path(name).parent for p,name in by_source.items())
+  else:
+   prints={p:p.stem+'.pdf' for p in by_source}
+  pdf_validator.assert_same(c['slug'],['README.txt',*prints.values()],pdf_validator.zip_entries(args.dist/f"testakte-{c['slug']}-einzelpdfs.zip",expected_suffix='.pdf',allow_directories=args.current_checkout and original_zip_preserves_directories(d)))
   attachment_count=0;xlsx_count=0
   with zipfile.ZipFile(args.dist/f"testakte-{c['slug']}.zip") as z:
    assert set(z.namelist())==set(by_source.values())|{'README.txt'} and z.testzip() is None
@@ -55,10 +63,10 @@ def main():
        assert abs(float(by[addr].find('s:v',NS).text)-value)<0.0001,(p,addr)
   page_count=0
   with zipfile.ZipFile(args.dist/f"testakte-{c['slug']}-einzelpdfs.zip") as z:
-   assert set(z.namelist())=={Path(n).stem+'.pdf' for n in names}|{'README.txt'}
+   assert set(z.namelist())==set(prints.values())|{'README.txt'}
    assert z.namelist()[0]=='README.txt' and z.read('README.txt').startswith(NOTICE_BYTES)
    for name in z.namelist():
-    assert '/' not in name
+    assert '/' not in (name.removeprefix('Grundakte/') if args.current_checkout else name)
     if name.endswith('.pdf'):
      r=PdfReader(io.BytesIO(z.read(name)));page_count+=len(r.pages)
      text='\n'.join(p.extract_text() or '' for p in r.pages)

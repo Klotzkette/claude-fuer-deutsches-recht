@@ -82,7 +82,8 @@ class ProjectDirectories(unittest.TestCase):
             self.assertEqual(len(V.zip_entries(original, require_notice=True, allow_directories=True)), 3)
             with redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
                 V.zip_entries(original, require_notice=True)
-            pdf, count = E.build_single(case, dist)
+            with patch('testakte_zip_common.selection', return_value={'central': {}}):
+                pdf, count = E.build_single(case, dist)
             self.assertEqual(count, 2)
             with zipfile.ZipFile(pdf) as archive:
                 self.assertEqual(set(archive.namelist()), {'README.txt', *(str(Path(p).with_suffix('.pdf')) for p in sources)})
@@ -124,11 +125,12 @@ class ProjectDirectories(unittest.TestCase):
                 target.write_text(content, encoding="utf-8")
             with patch("testakte_zip_common.selection", return_value={"central": {}}):
                 native, _ = W.build_single(case, root)
-            pdfs, _ = E.build_single(case, root)
+                pdfs, _ = E.build_single(case, root)
             with zipfile.ZipFile(native) as n, zipfile.ZipFile(pdfs) as p:
                 self.assertEqual(set(n.namelist()), {"README.txt", *sources})
                 self.assertEqual(set(p.namelist()), {"README.txt", *(str(Path(name).with_suffix(".pdf")) for name in sources)})
-            combined = E.G.PdfReader(merge_release_pdf(case, pdfs))
+            with patch("testakte_zip_common.selection", return_value={"central": {}}):
+                combined = E.G.PdfReader(merge_release_pdf(case, pdfs))
             self.assertEqual(len(combined.pages), len(sources))
             for page, content in zip(combined.pages, sources.values()):
                 self.assertIn(content, page.extract_text())
@@ -146,7 +148,7 @@ class ProjectDirectories(unittest.TestCase):
             with zipfile.ZipFile(archive) as result:
                 self.assertEqual(result.namelist(), ['README.txt', 'eingang__brief.txt'])
 
-    def test_intake_is_only_in_native_archive_and_contains_each_source_once(self):
+    def test_intake_is_in_both_archives_and_contains_each_source_once(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             case = root / 'probe'
@@ -165,7 +167,7 @@ class ProjectDirectories(unittest.TestCase):
                     self.assertEqual(archive.read('Grundakte/Eingang.txt'), (case / 'Eingang.txt').read_bytes())
                 singles, _ = E.build_single(case, root)
                 with zipfile.ZipFile(singles) as archive:
-                    self.assertEqual(set(archive.namelist()), {'README.txt', 'Eingang.pdf', 'Klageentwurf.pdf'})
+                    self.assertEqual(set(archive.namelist()), {'README.txt', 'Grundakte/Eingang.pdf', 'Klageentwurf.pdf'})
 
     def test_editable_forms_only_in_current_native_zip(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -212,7 +214,7 @@ class ProjectDirectories(unittest.TestCase):
                     self.assertCountEqual(archive.namelist(), native_names)
                 individual, _ = E.build_single(case, root)
                 with zipfile.ZipFile(individual) as archive:
-                    self.assertCountEqual(archive.namelist(), ['README.txt', 'Eingang.pdf'])
+                    self.assertCountEqual(archive.namelist(), ['README.txt', 'Grundakte/Eingang.pdf'])
 
     def test_intake_rejects_procedural_attachment_in_selected_email(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -267,6 +269,87 @@ class ProjectDirectories(unittest.TestCase):
             document.add_paragraph('Musterlösung und Erwartungshorizont')
             document.save(answer)
             self.assertFalse(include_in_working_dump(answer, case))
+
+
+class Lebensakten(unittest.TestCase):
+    PAGES = {
+        "sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster": 21,
+        "sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel": 20,
+        "anwaltschaft-cowork-pflegedienst-sonnenschein-hannover": 18,
+    }
+
+    def test_native_and_print_versions(self):
+        from email import policy
+        from email.parser import BytesParser
+        from pypdf import PdfReader
+        from testakte_einzelpdf_common import document_arcname_pairs
+        from testakte_zip_common import LEBENSAKTEN
+
+        self.assertEqual(set(self.PAGES), LEBENSAKTEN)
+        for slug, count in self.PAGES.items():
+            case = SCRIPTS.parent / "testakten" / slug
+            with self.subTest(slug=slug), tempfile.TemporaryDirectory() as dist:
+                native, _ = W.build_single(case, Path(dist), include_forms=True)
+                prints, _ = E.build_single(case, Path(dist))
+                combined = PdfReader(case / "gesamt-pdf" / f"{slug}_gesamt.pdf")
+                self.assertEqual(len(combined.pages), count)
+                with zipfile.ZipFile(native) as sources, zipfile.ZipFile(prints) as pdfs:
+                    pairs = document_arcname_pairs(case)
+                    self.assertEqual(len(pairs), 17)
+                    for bundle in sources, pdfs:
+                        names = bundle.namelist()
+                        self.assertEqual(names[0], "README.txt")
+                        self.assertEqual(bundle.read("README.txt"), NOTICE_BYTES)
+                        self.assertEqual(len(names), 18)
+                        self.assertEqual({Path(n).parent.name for n in names[1:]},
+                                         {"Grundakte", "Nachreichungen", "Vorlagen"})
+                    self.assertEqual({p.suffix for p, _ in pairs},
+                                     {".pdf", ".docx", ".odt", ".xlsx", ".csv", ".txt", ".eml", ".ics", ".png"})
+                    pages = []
+                    for original, printed in pairs:
+                        rel = original.relative_to(case)
+                        self.assertEqual(Path(printed).parent, rel.parent)
+                        self.assertEqual(sources.read(str(rel)), original.read_bytes())
+                        reader = PdfReader(io.BytesIO(pdfs.read(printed)))
+                        texts = [p.extract_text() for p in reader.pages]
+                        pages.extend(texts)
+                        if original.suffix in {".docx", ".odt", ".pdf"}:
+                            self.assertGreaterEqual(len("".join(texts).strip()), 600, original)
+                        if original.suffix == ".eml":
+                            mail = BytesParser(policy=policy.default).parsebytes(original.read_bytes())
+                            attachment, = mail.iter_attachments()
+                            self.assertEqual(attachment.get_payload(decode=True),
+                                             sources.read(str(rel.parent / attachment.get_filename())))
+                        if original.suffix == ".ics":
+                            self.assertTrue(all(len(line) <= 75 for line in original.read_bytes().splitlines()))
+                        if original.suffix == ".docx":
+                            doc = Document(original)
+                            self.assertEqual(doc.styles["Normal"].font.name, "Times New Roman")
+                            self.assertEqual(doc.styles["Normal"].font.size.pt, 11)
+                            self.assertEqual(len(doc.sections[0].first_page_header.tables[0].columns), 2)
+                    self.assertEqual(pages, [p.extract_text() for p in combined.pages])
+                    self.assertNotRegex("\n".join(pages),
+                                        r"(?i)§|Paragraph|Testakte|Übungsakte|Übungsfall|Musterlösung|"
+                                        r"Lösungsskizze|Platzhalter|\[\.\.\.\]|generated with AI")
+
+    def test_outdated_prints_cannot_be_released(self):
+        from lebenswelt_engine import case_prints
+        from testakte_einzelpdf_common import document_arcname_pairs
+
+        case = SCRIPTS.parent / "testakten" / next(iter(self.PAGES))
+        with self.assertRaisesRegex(ValueError, "Lesefassung und Originale"):
+            list(case_prints(case, document_arcname_pairs(case)[1:]))
+
+    def test_no_recipient_as_sender_or_duplicate_role(self):
+        from testakte_briefkopf import Absender, apply_briefkopf, detect_absender
+
+        self.assertIsNone(detect_absender(["An das Amtsgericht Kassel", "Pflegedienst Nord GmbH"]))
+        doc = Document()
+        apply_briefkopf(doc, Absender("Pflegedienst Nord GmbH", "pflegeeinrichtung"))
+        cells = doc.sections[0].first_page_header.tables[0].rows[0].cells
+        self.assertEqual(" ".join(c.text for c in cells).count("Pflegeeinrichtung"), 1)
+        for footer in doc.sections[0].footer, doc.sections[0].first_page_footer:
+            self.assertIn(" PAGE ", footer._element.xml)
 
 
 if __name__ == '__main__':

@@ -8,7 +8,7 @@ Swantje Feddersen arbeitet in einer Bäckerei und stockt auf; sie lebt mit ihrem
 
 Helfen Sie Frau Tammen. Welche Fristen laufen, was kann Frau Feddersen gegen den Beschluss des Amtsgerichts tun, und was kostet das? Schreiben Sie das Schriftstück, das Frau Feddersen diese Woche abgeben kann; die Juristin des Verbands sieht es vor der Abgabe durch.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

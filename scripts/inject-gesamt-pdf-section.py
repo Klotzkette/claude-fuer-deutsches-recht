@@ -70,6 +70,13 @@ def editable_template_rows(slug: str) -> str:
 
 
 def section_block(slug: str, pdf_rel: str | None, has_einzelpdf: bool = False) -> str:
+    from testakte_zip_common import LEBENSAKTEN
+    if slug in LEBENSAKTEN:
+        from lebenswelt_engine import download_section
+        from pypdf import PdfReader
+
+        pdf = TESTAKTEN_DIR / slug / "gesamt-pdf" / f"{slug}_gesamt.pdf"
+        return download_section(slug, len(PdfReader(pdf).pages))
     zip_url = case_asset_url(slug, root=REPO_ROOT, from_directory=TESTAKTEN_DIR / slug)
     einzel_url = case_asset_url(slug, "-einzelpdfs", root=REPO_ROOT, from_directory=TESTAKTEN_DIR / slug)
     einzel_row = (

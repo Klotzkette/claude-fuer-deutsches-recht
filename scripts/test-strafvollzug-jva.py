@@ -524,7 +524,7 @@ class JVAComponentTests(unittest.TestCase):
                                                original, require_notice=True,
                                                allow_directories=original_zip_preserves_directories(folder)))
             single_validator.assert_same(single.name, ["README.txt", *single_validator.expected_arcnames(folder)],
-                                         single_validator.zip_entries(single, expected_suffix=".pdf"))
+                                         single_validator.zip_entries(single, expected_suffix=".pdf", allow_directories=original_zip_preserves_directories(folder)))
             include_combined = source_zip_includes_gesamt_pdf(folder)
             combined_name = f"{case}_gesamt.pdf"
             combined_data = (DIST / combined_name).read_bytes()

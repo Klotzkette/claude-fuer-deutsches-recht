@@ -8,7 +8,7 @@ Die Kanzlei Westentor verlegt ihr Papierarchiv in ein anderes Stockwerk. Ein Tra
 
 Legen Sie eine interne Verwaltungsakte für den Archivumzug an. Trennen Sie die Entscheidungsunterlagen von geschützten Handakten. Bereiten Sie die interne Übergabe und die Antwort an den Dienstleister vor.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

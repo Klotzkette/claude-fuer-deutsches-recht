@@ -8,7 +8,7 @@ Vor einer Knieoperation möchte die ehemalige Kartenzeichnerin Ilse Rösler ihre
 
 Klären Sie Frau Röslers eigenen Auftrag und den für sie geeigneten Ablauf des Termins. Erarbeiten Sie mit ihr die gewünschte Reichweite der Vollmacht, das Verhältnis zur bestehenden Bankvollmacht sowie die noch offenen Grenzen und Voraussetzungen.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

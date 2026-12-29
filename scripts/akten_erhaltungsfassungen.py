@@ -10,6 +10,10 @@ from pathlib import Path
 import modefuchs_erhaltungsfassungen as modefuchs
 from readme_editions_500 import before_platform500
 
+AKTENEINGANG = Path("quality/plugin-consolidation/2026-12-29-akteneingang")
+AKTENEINGANG_SHA256 = "399e27089d39858f8d10d8222c2a36fc53fdd79959bb6ac6f0cd72406a7c7fc1"
+LEBENSAKTEN = Path("quality/plugin-consolidation/2026-12-29-lebensakten")
+LEBENSAKTEN_SHA256 = "38a8ef6ca4ef57bd550e324704e5d12255bb2a794b05cec60f8160a1e7381a07"
 FREIGABE = Path("quality/plugin-consolidation/2026-12-29-freigabe")
 FREIGABE_SHA256 = "edc61552640860952eb9c6b610673ffd3d45e3f66e025cd61e715de76af577c1"
 FORMULARE = Path("quality/plugin-consolidation/2026-12-22-formulare")
@@ -185,8 +189,36 @@ def formatvorlagenbeleg(root, name):
     return None
 
 
+def vor_akteneingang(root, name, data, expected):
+    """Prüft die aktive Aktenausgabe vor Rückgabe der früheren, fachlich geprüften Datei."""
+    ort = root / AKTENEINGANG
+    if not ort.is_dir():
+        return data
+    bestand = geprueft(ort / "bestand.json", AKTENEINGANG_SHA256)
+    beleg = bestand["dateien"].get(name)
+    if not beleg or beleg["vorher"] != expected:
+        return data
+    return formular_vorfassung(ort, bestand, name, data)
+
+
+def lebensaktenbeleg(root, name):
+    """Bewahrt die Briefköpfe und beide katalogisierten Einstiege vor der Ausgabe 1.1."""
+    if name not in {"testakten/README.md", "pflegerecht-sgb-xi/README.md"} and not (
+            name.startswith("testakten/") and name.endswith(".docx")):
+        return None
+    ort = root / LEBENSAKTEN
+    if ort.is_dir():
+        nachweis = geprueft(ort / "bestand.json", LEBENSAKTEN_SHA256)
+        if name in nachweis["dateien"]:
+            return nachweis
+    return None
+
+
 def vor_formatvorlagen(root, name, data):
     """Vor dem Zitierleitfaden zuerst die jüngere Vorlagenausgabe zurückführen."""
+    bestand = lebensaktenbeleg(root, name)
+    if bestand:
+        data = formular_vorfassung(root / LEBENSAKTEN, bestand, name, data)
     nachweis = freigabebeleg(root, name)
     if nachweis:
         data = formular_vorfassung(root / FREIGABE, nachweis, name, data)

@@ -214,11 +214,13 @@ def sources_and_exports():
         exported_pdf(aggregate,case+' Gesamt-PDF')
         for p in sources:exported_content(aggregate,p,case+' Gesamt-PDF / '+p.name)
         with zipfile.ZipFile(singles) as z:
-            expected={p.stem+'.pdf' for p in sources}|{'README.txt'}
-            check(set(z.namelist())==expected and len(z.namelist())==len(expected),case+' Einzel-PDF-ZIP vollständig, flach und ohne QA-Dateien')
+            printed = {p: Path(n).with_suffix(".pdf").as_posix() for p, n in original_pairs if p in sources}
+            check(set(printed) == set(sources), case+' PDF-Zuordnung vollständig')
+            expected=set(printed.values())|{'README.txt'}
+            check(set(z.namelist())==expected and len(z.namelist())==len(expected),case+' Einzel-PDF-ZIP vollständig, mit Grundakte und ohne QA-Dateien')
             check(not notice_text_errors(z.read('README.txt')),case+' Einzel-PDF-ZIP Hinweis nach zentralem Standard')
             for p in sources:
-                reader=PdfReader(io.BytesIO(z.read(p.stem+'.pdf')))
+                reader=PdfReader(io.BytesIO(z.read(printed[p])))
                 exported_pdf(reader,p.name)
                 exported_content(reader,p,p.name)
         if (ASSETS/combined.name).exists():

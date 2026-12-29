@@ -8,7 +8,7 @@ In der Werkstatt der Lichtwerft fehlen 6.426 Euro für eine Leuchtschrift. Buchh
 
 Legen Sie den anwaltlichen Eingang an. Schreiben Sie die Forderungen beider Projekte auseinander, bestimmen Sie den möglichen Auftraggeber der Kanzlei und setzen Sie eine Wiedervorlage für den offenen Buchungsbeleg. Die Geschäftsführerin hat zunächst nur eine Prüfung bestellt.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

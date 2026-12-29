@@ -14,6 +14,11 @@ from testakte_grundakte import FOLDER, PROCEEDING, check_intake_member, selectio
 
 
 MAX_ARCHIVE_NAME = 220
+LEBENSAKTEN = frozenset({
+    'sozialrecht-pflegeheim-zuschlag-ersatzpflege-muenster',
+    'sozialrecht-begutachtung-verzoegerung-wohnumfeld-kassel',
+    'anwaltschaft-cowork-pflegedienst-sonnenschein-hannover',
+})
 # Diese Fassung wurde ausdrücklich als vollständige Projektordner-Akte bestellt.
 # Bestehende Testakten behalten ihre flachen Archive.
 STRUCTURED_TESTAKTEN = frozenset({
@@ -38,6 +43,7 @@ STRUCTURED_TESTAKTEN = frozenset({
     'insolvenzreife-hubschrauber-prenzlau',
     'insolvenzreife-keramikfabrik-cottbus',
     'insolvenzreife-metallbau-berlin-zehlendorf',
+    *LEBENSAKTEN,
 })
 
 # Für diese Akten sind Lesefassung und native Arbeitsakte bewusst getrennte
@@ -58,6 +64,7 @@ SOURCE_ZIP_WITHOUT_GESAMT_PDF = frozenset({
     'filmrechte-sicherungsuebertragung-insolvenz-schwetzingen',
     'kurpfalz-taxware-software-ip-insolvenz',
     'markenrechte-sicherungsuebertragung-insolvenz-mannheim',
+    *LEBENSAKTEN,
 })
 
 
@@ -157,7 +164,7 @@ def flat_archive_pairs(
     return pairs
 
 
-def editable_working_forms(testakte_dir: Path) -> list[tuple[Path, str]]:
+def editable_working_forms(testakte_dir: Path, *, central_release: bool = False) -> list[tuple[Path, str]]:
     """Native Zusatzmaterialien neben der Grundakte; die Belegauswahl bleibt eigenständig."""
     folder = testakte_dir / "Arbeitsvorlagen"
     if not folder.exists():
@@ -165,11 +172,13 @@ def editable_working_forms(testakte_dir: Path) -> list[tuple[Path, str]]:
     if folder.is_symlink() or not folder.is_dir():
         raise ValueError(f"Ungültiger Vorlagenordner: {folder}")
     items = [(path, path.relative_to(testakte_dir)) for path in sorted(folder.iterdir())
-             if path.suffix.lower() in {".docx", ".xlsx"} and not path.name.startswith(("~$", "."))]
+             if path.suffix.lower() in {".docx", ".odt", ".xlsx"} and not path.name.startswith(("~$", "."))]
     if any(path.is_symlink() or not path.is_file() for path, _ in items):
         raise ValueError(f"Keine reguläre Vorlagendatei in {folder}")
     return structured_archive_pairs(
-        (path, relative) for path, relative in items
+        # Der Dateiname der veröffentlichten Vorlagenquelle bleibt im Bestand unverändert.
+        (path, relative.with_name(relative.name.removeprefix("pruefvermerk-")) if central_release else relative)
+        for path, relative in items
         if not contains_blocking_export_content(path, allow_template_fields=True)
     )
 
@@ -208,11 +217,17 @@ def working_dump_archive_pairs(testakte_dir: Path, *, include_gesamt_pdf: bool) 
     if testakte_dir.name == NEURALIS:
         # Die nummerierten Nachträge folgen der Grundakte auch in ZIP-Listenansicht.
         pairs.sort(key=lambda pair: (not pair[1].startswith("Grundakte/"), pair[1]))
+    return organize_intake(testakte_dir, items, pairs)
+
+
+def organize_intake(testakte_dir: Path, items: list[tuple[Path, Path]],
+                    pairs: list[tuple[Path, str]]) -> list[tuple[Path, str]]:
+    """Ordnet beide ZIP-Varianten nach den Originalquellen, auch bei Endungskollisionen."""
     intake = selection()["central"].get(testakte_dir.name)
     if intake is None:
         return pairs
 
-    all_sources = {relative.as_posix(): source for source, relative in items}
+    all_sources = {source.relative_to(testakte_dir).as_posix(): source for source, _ in items}
     if not intake or len(set(intake)) != len(intake) or set(intake) - all_sources.keys():
         raise ValueError(f"{testakte_dir.name}: Grundaktenauswahl leer, doppelt oder ohne Exportquelle")
     selected = {all_sources[name] for name in intake}

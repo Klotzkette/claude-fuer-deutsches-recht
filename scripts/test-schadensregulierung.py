@@ -109,7 +109,7 @@ class SchadensregulierungTests(unittest.TestCase):
                     self.assertEqual(archive.read("README.txt"), NOTICE_BYTES)
                     self.assertIsNone(archive.testzip())
                     if "einzelpdf" in filename:
-                        self.assertTrue(all(safe_archive_name(name, allow_directories=False) for name in names))
+                        self.assertTrue(all(safe_archive_name(name, allow_directories=True) for name in names))
                         self.assertEqual(set(names), expected | {"README.txt"})
                         for name in expected:
                             data = archive.read(name)
@@ -158,7 +158,7 @@ class SchadensregulierungTests(unittest.TestCase):
                     self.assertFalse(any(name.endswith(".md") for name in names))
                     self.assertEqual(archive.read("README.txt"), NOTICE_BYTES)
                     if "einzelpdf" in filename:
-                        self.assertTrue(all(safe_archive_name(name, allow_directories=False) for name in names))
+                        self.assertTrue(all(safe_archive_name(name, allow_directories=True) for name in names))
                         self.assertEqual(set(names), expected | {"README.txt"})
                         for name in expected:
                             self.assertEqual(pdf_content_errors(archive.read(name)), [], name)

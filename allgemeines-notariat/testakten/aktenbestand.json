@@ -4,9 +4,9 @@
     "aktenstuecke": 14,
     "seiten": 14,
     "sha256": {
-      "downloads/testakte-notariat-wohnung-stuttgart.zip": "9f632b1dbb4d939eea0db15980ef9f7355611b6b0a313ae84f6cc38bba4ef208",
-      "downloads/testakte-notariat-wohnung-stuttgart-einzelpdfs.zip": "ace8db7d3ebdd3d9339945ba85ce74a2b1159bc5167959c28dc2c55ac829a307",
-      "gesamt-pdf/testakte-notariat-wohnung-stuttgart_gesamt.pdf": "bca0bc847ad07887d824206a9cef62152bba60af3b11d76b170944bb15dfec2c"
+      "downloads/testakte-notariat-wohnung-stuttgart.zip": "f0bae3e618fcd372dd74a43cb2380d51194bfce9fa5a673dd4ea8b32e9bfe5a5",
+      "downloads/testakte-notariat-wohnung-stuttgart-einzelpdfs.zip": "5fac81cedd977c5316c03db7cfcc3423fd897c9819f816ea1e3bb929ac2ef83a",
+      "gesamt-pdf/testakte-notariat-wohnung-stuttgart_gesamt.pdf": "95fc6e22b984357298f657db566df08e0fed8874f055ce863a38f2c3649f84a5"
     }
   },
   "hofuebergabe-tuebingen": {
@@ -14,9 +14,9 @@
     "aktenstuecke": 14,
     "seiten": 14,
     "sha256": {
-      "downloads/testakte-notariat-hofuebergabe-tuebingen.zip": "fdcddcebf906399ff643296f7c16855f67a7b1a69638c23641bb49176021942e",
-      "downloads/testakte-notariat-hofuebergabe-tuebingen-einzelpdfs.zip": "eac5114e3f24be477454d0a94ae1c57381a2e50e526a868da39d059f73ae1659",
-      "gesamt-pdf/testakte-notariat-hofuebergabe-tuebingen_gesamt.pdf": "354f9a25fe5fffb59a7a3278c5beedfcfa03cb83592b06dee11dea03753633fe"
+      "downloads/testakte-notariat-hofuebergabe-tuebingen.zip": "0e398175c07f5d7c09ae7874938d37e30d0acb56194ceb516a3b7135f28bbcd8",
+      "downloads/testakte-notariat-hofuebergabe-tuebingen-einzelpdfs.zip": "a772aa06e781c2aa46ddce23d9154839b903a0a6730f2cf2521e540306c8a654",
+      "gesamt-pdf/testakte-notariat-hofuebergabe-tuebingen_gesamt.pdf": "7ebd8c986845e59a9ecfd6798aad1f10d96d0262b7368950ed596f3c516bcc4e"
     }
   },
   "testament-luebeck": {
@@ -24,9 +24,9 @@
     "aktenstuecke": 14,
     "seiten": 14,
     "sha256": {
-      "downloads/testakte-notariat-testament-luebeck.zip": "7b2a97940c857bca4bb96965b49be6d40abed181438b0633e7dc1707332e2355",
-      "downloads/testakte-notariat-testament-luebeck-einzelpdfs.zip": "4bb65fb35caf22f89679c55087a9d645bfad809f5ac98cd243fe4428fd3e8337",
-      "gesamt-pdf/testakte-notariat-testament-luebeck_gesamt.pdf": "e96390bbf1df6c1b5149e830c5ec397978f461a486d919e64f9feec284c0a29c"
+      "downloads/testakte-notariat-testament-luebeck.zip": "5749b890bd7f0c2233644179227376e95dc48c9bff42f3475cae9a63b0306237",
+      "downloads/testakte-notariat-testament-luebeck-einzelpdfs.zip": "be5339109e2e18f1e63a634d9556ddf62a93078612a4519fa837482c7e979a89",
+      "gesamt-pdf/testakte-notariat-testament-luebeck_gesamt.pdf": "55bf478fe97d991b9a6c4849faa1afe1e27129b25f6f5a8a0d011a7d7c05833e"
     }
   },
   "vorsorgevollmacht-bonn": {
@@ -34,9 +34,9 @@
     "aktenstuecke": 14,
     "seiten": 14,
     "sha256": {
-      "downloads/testakte-notariat-vorsorgevollmacht-bonn.zip": "4ab2e4989c41683b6e44a82552fd3023744f01467bda0d01aec2f67f580e0d87",
-      "downloads/testakte-notariat-vorsorgevollmacht-bonn-einzelpdfs.zip": "c20a1ac9cc881b58f25654af4f306553a879b00c876e7e7addec11d5b99b9fd6",
-      "gesamt-pdf/testakte-notariat-vorsorgevollmacht-bonn_gesamt.pdf": "620c3d2cb915b22f206c128a9dfc3915aa4434618eeb8c4c69f43c481fce0bc6"
+      "downloads/testakte-notariat-vorsorgevollmacht-bonn.zip": "2a9677b10ea279a3777494eebc377fef1eff65f6391d9b4e848c4b79a57ea5c2",
+      "downloads/testakte-notariat-vorsorgevollmacht-bonn-einzelpdfs.zip": "938edcb6901487cd60d854f15cb14abaa2930ff9a605b5fce5d1bbb2fc615ac4",
+      "gesamt-pdf/testakte-notariat-vorsorgevollmacht-bonn_gesamt.pdf": "d0ef9ed034bbe0ccc14413369f50d5f3cfc9c1ad41452ddd33bce03444d99a2b"
     }
   },
   "erbausschlagung-kassel": {
@@ -44,9 +44,9 @@
     "aktenstuecke": 14,
     "seiten": 14,
     "sha256": {
-      "downloads/testakte-notariat-erbausschlagung-kassel.zip": "716507e189a39cada48276470a0bf6cef8bc5b5524e8e567b9c2c70a76e83aed",
-      "downloads/testakte-notariat-erbausschlagung-kassel-einzelpdfs.zip": "a369366608573fba940de4b7c31c399ea316971cb6ff52d1d2ef49c7be14a4ff",
-      "gesamt-pdf/testakte-notariat-erbausschlagung-kassel_gesamt.pdf": "d6fb07673ce480a3cded24bdf219b0538c727796a0abae8f709e6b3200c03658"
+      "downloads/testakte-notariat-erbausschlagung-kassel.zip": "9884ce0e9e8c5921e79dba8cc2a12b4bf1e2fe883d73f947bdd0e36ef4b92e10",
+      "downloads/testakte-notariat-erbausschlagung-kassel-einzelpdfs.zip": "80491329f5d05f9e338e87458fa548329700e13a1ea358a718bf85ccef9d59b6",
+      "gesamt-pdf/testakte-notariat-erbausschlagung-kassel_gesamt.pdf": "a779a77ddbc9a2198478000328b48f1a56f5ee9d49e2281177e03f23cf951a26"
     }
   },
   "vereinsvorstand-jena": {
@@ -54,9 +54,9 @@
     "aktenstuecke": 13,
     "seiten": 13,
     "sha256": {
-      "downloads/testakte-notariat-vereinsvorstand-jena.zip": "67eb218547f6452bc9eab2eeed128a72ba588cc5ea01679f86338c4f934e961b",
-      "downloads/testakte-notariat-vereinsvorstand-jena-einzelpdfs.zip": "af27f27d372af3705b8360c49109448dbefd9cd7db245309cfbf6e924f4cdd9c",
-      "gesamt-pdf/testakte-notariat-vereinsvorstand-jena_gesamt.pdf": "83fd187983f628c7f0d4712059aa4bfb1e36de38f6f220bb7b2a4f6f31880722"
+      "downloads/testakte-notariat-vereinsvorstand-jena.zip": "58a2927a5489fd5850cf23a7250e4e0321cffe24b3a9f231dfbda9e82de4b544",
+      "downloads/testakte-notariat-vereinsvorstand-jena-einzelpdfs.zip": "d763138e10f2c90bcbb8e6ac5066c5b2057195d7363a944b8cab6ba19ee8672d",
+      "gesamt-pdf/testakte-notariat-vereinsvorstand-jena_gesamt.pdf": "256133b7be2fb7398a48164afb3343f34ecf695a00a775fb61c5e375c7e09937"
     }
   },
   "anteilskauf-osnabrueck": {
@@ -64,9 +64,9 @@
     "aktenstuecke": 15,
     "seiten": 15,
     "sha256": {
-      "downloads/testakte-notariat-anteilskauf-osnabrueck.zip": "fd0e6ea23672f1f24f3995e830e7ea8ef211189ce55278d1f9fea45d1fecac66",
-      "downloads/testakte-notariat-anteilskauf-osnabrueck-einzelpdfs.zip": "922aa700cd403a874fa7c6a5719c622b0d764c516c7d455bd99682cd81409926",
-      "gesamt-pdf/testakte-notariat-anteilskauf-osnabrueck_gesamt.pdf": "b11be68fa25982569ccf25b2354bf10856589f0a5ca7711042761a93e8de3a5d"
+      "downloads/testakte-notariat-anteilskauf-osnabrueck.zip": "5075139b2a0516b7151de48035ba090b81ae31f430c7d09596515c26808fd22e",
+      "downloads/testakte-notariat-anteilskauf-osnabrueck-einzelpdfs.zip": "b47c903e3d2105739e75adec212338080fb95daa46d670195b920f2e6255b031",
+      "gesamt-pdf/testakte-notariat-anteilskauf-osnabrueck_gesamt.pdf": "d846bef0691de968dc0303d9c966566119488534c62e83071c1493e7458d9e29"
     }
   }
 }

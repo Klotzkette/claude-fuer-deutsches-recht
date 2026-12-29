@@ -212,12 +212,12 @@ class ExportTests(unittest.TestCase):
                 with self.subTest(asset=path.name), zipfile.ZipFile(path) as archive:
                     names = archive.namelist()
                     self.assertEqual(len(names), len(set(names)))
-                    allow_directories = not pdf_mode and original_zip_preserves_directories(directory)
+                    allow_directories = original_zip_preserves_directories(directory)
                     self.assertTrue(all(name.isascii() and safe_archive_name(name, allow_directories=allow_directories)
                                         for name in names))
                     notice = archive.read("README.txt")
                     self.assertEqual(notice, NOTICE_BYTES)
-                    pairs = [(p, p.with_suffix(".pdf").name) for p in originals] if pdf_mode else original_pairs
+                    pairs = [(p, Path(n).with_suffix(".pdf").as_posix()) for p, n in original_pairs if p != total] if pdf_mode else original_pairs
                     expected = {"README.txt", *(name for _, name in pairs)}
                     self.assertEqual(set(names), expected)
                     for source, name in pairs:

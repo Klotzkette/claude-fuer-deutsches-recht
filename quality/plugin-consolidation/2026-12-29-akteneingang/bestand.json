@@ -1,0 +1,303 @@
+{
+  "ausgangscommit": "d0e8404a598fadeddde8475c2754b92019c20980",
+  "dateien": {
+    "beratungshilfe-prozesskostenhilfe/testakten/erinnerung-oldenburg/gesamt-pdf/testakte-kostenhilfe-erinnerung-oldenburg_gesamt.pdf": {
+      "vorher": "9ab95abab3d21d4e1d61cffd105398bf3cb9b44522754b09f3675dd7ff12af2d",
+      "nachher": "c1df671557e06175b40ca3423c7e6f8b8d8961d1ce2110e8ea75b47055b894e4",
+      "teile": [
+        [
+          "archiv",
+          0,
+          24182
+        ]
+      ]
+    },
+    "beratungshilfe-prozesskostenhilfe/testakten/pkh-beschwerde-dortmund/gesamt-pdf/testakte-kostenhilfe-pkh-beschwerde-dortmund_gesamt.pdf": {
+      "vorher": "b9f5324fb362afa8f9c78b405baf723b05a7b8d47bfb03b45996ff362034c297",
+      "nachher": "d24b9584e818d66fb6d90328a1154093ed26e0b1aac66d7fb17a474ac2f73e16",
+      "teile": [
+        [
+          "archiv",
+          24182,
+          24453
+        ]
+      ]
+    },
+    "beratungshilfe-prozesskostenhilfe/testakten/pkh-entscheidung-kassel/gesamt-pdf/testakte-kostenhilfe-pkh-entscheidung-kassel_gesamt.pdf": {
+      "vorher": "eb4a1c9f57e2ab7db070ee5ff1636212300284badbe2af39db2c8a476dac6a38",
+      "nachher": "9f127dcee96fc5a69645f387ada131c65cbaef8603a8c8ed818d431141523e54",
+      "teile": [
+        [
+          "archiv",
+          48635,
+          36819
+        ]
+      ]
+    },
+    "beratungshilfe-prozesskostenhilfe/testakten/verguetung-regensburg/gesamt-pdf/testakte-kostenhilfe-verguetung-regensburg_gesamt.pdf": {
+      "vorher": "0f167a812abe1d251ccc468e80046ca0743b3c0a03aa5c87d004faa820b09517",
+      "nachher": "253c38e822a567bfbbc3ac3b578eda91e7a61b12ceb2ee6776c0c8c61998d65a",
+      "teile": [
+        [
+          "archiv",
+          85454,
+          25758
+        ]
+      ]
+    },
+    "umwandlungssteuerrecht/testakten/chemnitz-geteilte-pruefbank/downloads/testakte-chemnitz-geteilte-pruefbank.zip": {
+      "vorher": "07eecbb74eb1ab9d1774e2151f0d6167495031d94e1fa15489ca53e903f1a082",
+      "nachher": "17c74d4730c2648eca7848c5bc75f6deca2c74c350bb490232a21369fd90abc6",
+      "teile": [
+        [
+          "archiv",
+          111212,
+          174822
+        ]
+      ]
+    },
+    "umwandlungssteuerrecht/testakten/chemnitz-geteilte-pruefbank/gesamt-pdf/testakte-chemnitz-geteilte-pruefbank_gesamt.pdf": {
+      "vorher": "a9f41be34d29e2134adef5c74b45ca47a6fcf0d69bb29bdc497a56d60ea9fb16",
+      "nachher": "786f0e2e00434fbecc073b21e96c2bc1404974e1cde5410dba4a79029f9710c4",
+      "teile": [
+        [
+          "archiv",
+          286034,
+          29152
+        ]
+      ]
+    },
+    "umwandlungssteuerrecht/testakten/heidenheim-kranhalle/downloads/testakte-heidenheim-kranhalle.zip": {
+      "vorher": "67bd06e4b9aeec5fb8777f0c7b26d14e36b78b4d16fa8a13efb1fcb840b05403",
+      "nachher": "d51981d330a28d59cd6dafc40e1e68dc9078aeeda94d292a1dad1d7dfce73fd2",
+      "teile": [
+        [
+          "archiv",
+          315186,
+          143131
+        ]
+      ]
+    },
+    "umwandlungssteuerrecht/testakten/heidenheim-kranhalle/gesamt-pdf/testakte-heidenheim-kranhalle_gesamt.pdf": {
+      "vorher": "4704b6b0a649afe91f8a5f7dfa5aee9521821d5d7fe81bb032d4f90ad13ea69b",
+      "nachher": "4dd11fa7536c990ca97453a34ab9b9bffc0ec7cd389313f9ec27d90d00750653",
+      "teile": [
+        [
+          "archiv",
+          458317,
+          27391
+        ]
+      ]
+    },
+    "umwandlungssteuerrecht/testakten/konstanz-stimmenpaket/downloads/testakte-konstanz-stimmenpaket.zip": {
+      "vorher": "509e27d7ff27733dd2a2bee4eabb1c7953127249f503c4eda105a9f7078e7009",
+      "nachher": "d6120226771c6cf77774a26111eab0839482ca930352993895213076e194c543",
+      "teile": [
+        [
+          "archiv",
+          485708,
+          176165
+        ]
+      ]
+    },
+    "umwandlungssteuerrecht/testakten/konstanz-stimmenpaket/gesamt-pdf/testakte-konstanz-stimmenpaket_gesamt.pdf": {
+      "vorher": "5b32816f8216e1dec8d12ba41e5becff0c7ed48aea5649acad6fe44bec4e54f5",
+      "nachher": "d99929720ed77d0d6adf6bdb65dc950552eb20880cd836056e0c5e9ee54210a2",
+      "teile": [
+        [
+          "archiv",
+          661873,
+          27213
+        ]
+      ]
+    },
+    "aktenanleger/testakten/aktenumzug-muenster/downloads/testakte-aktenumzug-muenster.zip": {
+      "vorher": "7f2b8467bc100457c66f089fde402bdfd60cd84e1a990f05e7414885edecb8f4",
+      "nachher": "3492a32a8a1a76b1211a12eb4a494c453a35de060e33082d4f7c0e4852821576",
+      "teile": [
+        [
+          "archiv",
+          689086,
+          169553
+        ]
+      ]
+    },
+    "aktenanleger/testakten/aktenumzug-muenster/gesamt-pdf/testakte-aktenumzug-muenster_gesamt.pdf": {
+      "vorher": "66f691a9d92948448041df34a46fe9369ba57324a88c7b16aea939294d7b0bfe",
+      "nachher": "d0588ce119c5288c391da6e99e10e660f027f1137b96e784009e3e4f51f55c9b",
+      "teile": [
+        [
+          "archiv",
+          858639,
+          20702
+        ]
+      ]
+    },
+    "aktenanleger/testakten/anerkenntnis-schleusenhof/downloads/testakte-anerkenntnis-schleusenhof.zip": {
+      "vorher": "10a86b56bb1e4ac9e4c8a61fbfca0f92b915be8733609fd8406a88c15aa6cb53",
+      "nachher": "d233d93f96396d5d3f7621fb77c1deb3cb19ff1264e33124e168ba9ea8450e51",
+      "teile": [
+        [
+          "archiv",
+          879341,
+          244332
+        ]
+      ]
+    },
+    "aktenanleger/testakten/anerkenntnis-schleusenhof/gesamt-pdf/testakte-anerkenntnis-schleusenhof_gesamt.pdf": {
+      "vorher": "f0a1cc98b9dba1eabd79d5b51114cc2f5df49c972d2f63124cad038aba002628",
+      "nachher": "1c4a98a4290bfc126c71ec600af92a3d5c0c5527d8ba58eeaf38c611254c4d30",
+      "teile": [
+        [
+          "archiv",
+          1123673,
+          21041
+        ]
+      ]
+    },
+    "aktenanleger/testakten/foerderakte-hafenklang/downloads/testakte-foerderakte-hafenklang.zip": {
+      "vorher": "6b36021e30804e400f3d63cd1c381ff9dbdef663ee19ec9bd28c5fb2b902f2cb",
+      "nachher": "182d800dceae6549403f04e56afae9c8e358015b84ca9116cee865ef8accde48",
+      "teile": [
+        [
+          "archiv",
+          1144714,
+          134663
+        ]
+      ]
+    },
+    "aktenanleger/testakten/foerderakte-hafenklang/gesamt-pdf/testakte-foerderakte-hafenklang_gesamt.pdf": {
+      "vorher": "1a5e6fc11e91bbe7741b5389f3cd5739fc7f7ee4a762be60a559f57bc5f2d837",
+      "nachher": "45ed238a14543f95916920e47f71c3c23bf09e020bb9829c9d42b393a3a5098a",
+      "teile": [
+        [
+          "archiv",
+          1279377,
+          21158
+        ]
+      ]
+    },
+    "aktenanleger/testakten/forderung-lichtwerft/downloads/testakte-forderung-lichtwerft.zip": {
+      "vorher": "1ac84f32c6b9eeae9b54b7a2d14edbbd0a24bc2249f2468f5a2e4c091e46a08d",
+      "nachher": "f3f0db86597250a88e8ecd072a23131e0dcb2ceede3629d81cf010a88bc96ff6",
+      "teile": [
+        [
+          "archiv",
+          1300535,
+          145697
+        ]
+      ]
+    },
+    "aktenanleger/testakten/forderung-lichtwerft/gesamt-pdf/testakte-forderung-lichtwerft_gesamt.pdf": {
+      "vorher": "02f7019156d6d5480c1f0144a2375cfa015f385197dee926839edc886efc78ab",
+      "nachher": "ee1d09cedbb2978497f77c6bbf011dc0eb830972f3354596de9884a6da3704d8",
+      "teile": [
+        [
+          "archiv",
+          1446232,
+          21292
+        ]
+      ]
+    },
+    "aktenanleger/testakten/vollmachtsausfertigung-regensburg/downloads/testakte-vollmachtsausfertigung-regensburg.zip": {
+      "vorher": "c7aafae32ac82ad0e45c3dfe3a2f1b84e70ce68790eaec45b23b766a122b9243",
+      "nachher": "4d945c4e58635b48bebee4c15a51ac38737caae4ca56af0c8c46d6096e7ea39a",
+      "teile": [
+        [
+          "archiv",
+          1467524,
+          141064
+        ]
+      ]
+    },
+    "aktenanleger/testakten/vollmachtsausfertigung-regensburg/gesamt-pdf/testakte-vollmachtsausfertigung-regensburg_gesamt.pdf": {
+      "vorher": "0f9a18e6445e84beda328e22737035f6bbcd3ddb64f7d1b66383271d697d8f8b",
+      "nachher": "8eac4e288706088424e3a47b0537ed086282b09ca8b7d8c3e8f1c245d8536f42",
+      "teile": [
+        [
+          "archiv",
+          1608588,
+          21240
+        ]
+      ]
+    },
+    "allgemeines-notariat/testakten/anteilskauf-osnabrueck/gesamt-pdf/testakte-notariat-anteilskauf-osnabrueck_gesamt.pdf": {
+      "vorher": "b11be68fa25982569ccf25b2354bf10856589f0a5ca7711042761a93e8de3a5d",
+      "nachher": "d846bef0691de968dc0303d9c966566119488534c62e83071c1493e7458d9e29",
+      "teile": [
+        [
+          "archiv",
+          1629828,
+          31996
+        ]
+      ]
+    },
+    "allgemeines-notariat/testakten/erbausschlagung-kassel/gesamt-pdf/testakte-notariat-erbausschlagung-kassel_gesamt.pdf": {
+      "vorher": "d6fb07673ce480a3cded24bdf219b0538c727796a0abae8f709e6b3200c03658",
+      "nachher": "a779a77ddbc9a2198478000328b48f1a56f5ee9d49e2281177e03f23cf951a26",
+      "teile": [
+        [
+          "archiv",
+          1661824,
+          29054
+        ]
+      ]
+    },
+    "allgemeines-notariat/testakten/hofuebergabe-tuebingen/gesamt-pdf/testakte-notariat-hofuebergabe-tuebingen_gesamt.pdf": {
+      "vorher": "354f9a25fe5fffb59a7a3278c5beedfcfa03cb83592b06dee11dea03753633fe",
+      "nachher": "7ebd8c986845e59a9ecfd6798aad1f10d96d0262b7368950ed596f3c516bcc4e",
+      "teile": [
+        [
+          "archiv",
+          1690878,
+          28411
+        ]
+      ]
+    },
+    "allgemeines-notariat/testakten/testament-luebeck/gesamt-pdf/testakte-notariat-testament-luebeck_gesamt.pdf": {
+      "vorher": "e96390bbf1df6c1b5149e830c5ec397978f461a486d919e64f9feec284c0a29c",
+      "nachher": "55bf478fe97d991b9a6c4849faa1afe1e27129b25f6f5a8a0d011a7d7c05833e",
+      "teile": [
+        [
+          "archiv",
+          1719289,
+          29253
+        ]
+      ]
+    },
+    "allgemeines-notariat/testakten/vereinsvorstand-jena/gesamt-pdf/testakte-notariat-vereinsvorstand-jena_gesamt.pdf": {
+      "vorher": "83fd187983f628c7f0d4712059aa4bfb1e36de38f6f220bb7b2a4f6f31880722",
+      "nachher": "256133b7be2fb7398a48164afb3343f34ecf695a00a775fb61c5e375c7e09937",
+      "teile": [
+        [
+          "archiv",
+          1748542,
+          27231
+        ]
+      ]
+    },
+    "allgemeines-notariat/testakten/vorsorgevollmacht-bonn/gesamt-pdf/testakte-notariat-vorsorgevollmacht-bonn_gesamt.pdf": {
+      "vorher": "620c3d2cb915b22f206c128a9dfc3915aa4434618eeb8c4c69f43c481fce0bc6",
+      "nachher": "d0ef9ed034bbe0ccc14413369f50d5f3cfc9c1ad41452ddd33bce03444d99a2b",
+      "teile": [
+        [
+          "archiv",
+          1775773,
+          29113
+        ]
+      ]
+    },
+    "allgemeines-notariat/testakten/wohnung-stuttgart/gesamt-pdf/testakte-notariat-wohnung-stuttgart_gesamt.pdf": {
+      "vorher": "bca0bc847ad07887d824206a9cef62152bba60af3b11d76b170944bb15dfec2c",
+      "nachher": "95fc6e22b984357298f657db566df08e0fed8874f055ce863a38f2c3649f84a5",
+      "teile": [
+        [
+          "archiv",
+          1804886,
+          28678
+        ]
+      ]
+    }
+  },
+  "archiv_sha256": "9254a90167842f2fb656cb318f73c04abddfe65e40a40f4993cd816c1c834c2c"
+}

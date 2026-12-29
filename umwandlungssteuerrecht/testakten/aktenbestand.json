@@ -4,9 +4,9 @@
     "aktenstuecke": 15,
     "seiten": 15,
     "sha256": {
-      "downloads/testakte-chemnitz-geteilte-pruefbank.zip": "07eecbb74eb1ab9d1774e2151f0d6167495031d94e1fa15489ca53e903f1a082",
-      "downloads/testakte-chemnitz-geteilte-pruefbank-einzelpdfs.zip": "01a3c08b5239ea1e5593de470884192cacb4d9fbbb5db4f6dccd96f04898cbe7",
-      "gesamt-pdf/testakte-chemnitz-geteilte-pruefbank_gesamt.pdf": "a9f41be34d29e2134adef5c74b45ca47a6fcf0d69bb29bdc497a56d60ea9fb16"
+      "downloads/testakte-chemnitz-geteilte-pruefbank.zip": "17c74d4730c2648eca7848c5bc75f6deca2c74c350bb490232a21369fd90abc6",
+      "downloads/testakte-chemnitz-geteilte-pruefbank-einzelpdfs.zip": "f15fb02f5fc38730ec11a5b6a5585736c7f2722f7a06dcf3f86a461b3603b29a",
+      "gesamt-pdf/testakte-chemnitz-geteilte-pruefbank_gesamt.pdf": "786f0e2e00434fbecc073b21e96c2bc1404974e1cde5410dba4a79029f9710c4"
     }
   },
   "heidenheim-kranhalle": {
@@ -14,9 +14,9 @@
     "aktenstuecke": 14,
     "seiten": 14,
     "sha256": {
-      "downloads/testakte-heidenheim-kranhalle.zip": "67bd06e4b9aeec5fb8777f0c7b26d14e36b78b4d16fa8a13efb1fcb840b05403",
-      "downloads/testakte-heidenheim-kranhalle-einzelpdfs.zip": "5925e6171ba8ca554e2c23399db752b3109c9abf4e58fdb92dc8353e82681d3d",
-      "gesamt-pdf/testakte-heidenheim-kranhalle_gesamt.pdf": "4704b6b0a649afe91f8a5f7dfa5aee9521821d5d7fe81bb032d4f90ad13ea69b"
+      "downloads/testakte-heidenheim-kranhalle.zip": "d51981d330a28d59cd6dafc40e1e68dc9078aeeda94d292a1dad1d7dfce73fd2",
+      "downloads/testakte-heidenheim-kranhalle-einzelpdfs.zip": "00ce1ec4afcdcd9ef976cad46563e17cfc8b45a500f134faa313a4e16bce2ef3",
+      "gesamt-pdf/testakte-heidenheim-kranhalle_gesamt.pdf": "4dd11fa7536c990ca97453a34ab9b9bffc0ec7cd389313f9ec27d90d00750653"
     }
   },
   "konstanz-stimmenpaket": {
@@ -24,9 +24,9 @@
     "aktenstuecke": 14,
     "seiten": 14,
     "sha256": {
-      "downloads/testakte-konstanz-stimmenpaket.zip": "509e27d7ff27733dd2a2bee4eabb1c7953127249f503c4eda105a9f7078e7009",
-      "downloads/testakte-konstanz-stimmenpaket-einzelpdfs.zip": "906b203792dba972c8e452d947c79990459fa06687eade0923b3af666b90403c",
-      "gesamt-pdf/testakte-konstanz-stimmenpaket_gesamt.pdf": "5b32816f8216e1dec8d12ba41e5becff0c7ed48aea5649acad6fe44bec4e54f5"
+      "downloads/testakte-konstanz-stimmenpaket.zip": "d6120226771c6cf77774a26111eab0839482ca930352993895213076e194c543",
+      "downloads/testakte-konstanz-stimmenpaket-einzelpdfs.zip": "62e0edc5cdd73583c6914865d835899a2a3baf13a8c96021398428f76d06bce4",
+      "gesamt-pdf/testakte-konstanz-stimmenpaket_gesamt.pdf": "d99929720ed77d0d6adf6bdb65dc950552eb20880cd836056e0c5e9ee54210a2"
     }
   }
 }

@@ -8,7 +8,7 @@ Am Schönbuchrand betreut Jette Reber die Obstwiesen ihres Vaters. Er will ihr H
 
 Bereiten Sie das Beratungsgespräch und einen belegten Überlassungsentwurf vor. Arbeiten Sie heraus, wem welche Flächen gehören, wer wo wohnen oder mitbenutzen möchte und wessen Zustimmung oder Mitwirkung noch einzuholen ist.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

@@ -8,7 +8,7 @@ Ein Hallenbetreiber und eine Schreinerei möchten eine ausgehandelte Ratenzahlun
 
 Bereiten Sie die Aufnahme auf der richtigen Amts- oder Mandatsseite vor. Schildern Sie der Urkundsperson, welche früheren Tätigkeiten feststehen und welche Aufklärung noch nötig ist. Verfassen Sie eine zulässige Antwort für die Anfragenden.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

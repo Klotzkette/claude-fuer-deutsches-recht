@@ -21,6 +21,26 @@ def put(root, path, data):
     return target
 
 
+class AkteneingangTests(unittest.TestCase):
+    def test_artifact_hashes_require_both_versions(self):
+        from akten_erhaltungsfassungen import AKTENEINGANG, AKTENEINGANG_SHA256, geprueft, vor_akteneingang
+        root = Path(__file__).resolve().parents[1]
+        rows = geprueft(root / AKTENEINGANG / "bestand.json", AKTENEINGANG_SHA256)["dateien"]
+        self.assertTrue(rows)
+        for name, row in rows.items():
+            plugin = name.split("/")[0]
+            with self.subTest(path=name):
+                current = (root / name).read_bytes()
+                expected = json.loads((root / "quality/evals" / f"{plugin}.json").read_bytes())["artifact_hashes"][name]
+                self.assertEqual(expected, row["vorher"])
+                self.assertEqual(rev.digest(current), row["nachher"])
+                prior = rev.historical_bytes(root, root / name, expected, plugin=plugin)
+                self.assertEqual(rev.digest(prior), expected)
+                with self.assertRaises(ValueError):
+                    vor_akteneingang(root, name, current + b"X", expected)
+                self.assertEqual(vor_akteneingang(root, "fremd/" + name, current, expected), current)
+
+
 class WerkstattRevisionTests(unittest.TestCase):
     def test_kostenhilfe_zwischenstand_erfordert_vollstaendige_kette(self):
         root = Path(__file__).resolve().parents[1]

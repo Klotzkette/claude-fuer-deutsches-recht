@@ -180,12 +180,12 @@ def main():
             assert p is not None,f"Paket fehlt: {filename}"
             with zipfile.ZipFile(p) as z:
                 names=z.namelist();assert len(set(names))==len(names)
-                allow_directories = not variant and original_zip_preserves_directories(B.CASE)
+                allow_directories = original_zip_preserves_directories(B.CASE)
                 assert all(safe_archive_name(name, allow_directories=allow_directories)
                            and not name.endswith(".md") for name in names)
                 assert z.read("README.txt").startswith(NOTICE_BYTES)
                 if variant:
-                    assert set(names)=={p.stem+".pdf" for p in all_original}|{"README.txt"}
+                    assert set(names)=={Path(n).with_suffix(".pdf").as_posix() for p,n in original_pairs if p in all_original}|{"README.txt"}
                 else:
                     assert set(names) == {"README.txt", *(name for _, name in original_pairs)}
                     for source, name in original_pairs:
@@ -197,7 +197,7 @@ def main():
                         assert "Diese Testakte wurde" not in text and "This test case file" not in text
                         if variant:
                             individual_pages+=len(pdf.pages)
-                            assert text.strip() or name.startswith(("22_","32_","42_")),name
+                            assert text.strip() or Path(name).name.startswith(("22_","32_","42_")),name
         candidates=[args.assets/(B.SLUG+"_gesamt.pdf"),args.assets/"gesamt-pdf"/(B.SLUG+"_gesamt.pdf"),B.CASE/"gesamt-pdf"/(B.SLUG+"_gesamt.pdf")]
         total=next((p for p in candidates if p.is_file()),None);assert total is not None,"Gesamt-PDF fehlt"
         reader=PdfReader(total);pdf_pages=len(reader.pages)

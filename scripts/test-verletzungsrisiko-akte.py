@@ -129,7 +129,7 @@ class Verletzungsrisiko(unittest.TestCase):
         with zipfile.ZipFile(path) as archive:
             names = archive.namelist()
             self.assertEqual(set(names), {arc for p,arc in document_arcname_pairs(CASE)} | {'README.txt'})
-            self.assertFalse(any('/' in n or '\\' in n for n in names))
+            self.assertTrue(all(safe_archive_name(n, allow_directories=original_zip_preserves_directories(CASE)) for n in names))
             self.assertTrue(archive.read('README.txt').startswith(NOTICE_BYTES))
             for name in names:
                 if name.endswith('.pdf'):

@@ -168,7 +168,7 @@ class Vertiefung(unittest.TestCase):
                     self.assertEqual(set(archive.namelist()), set(expected)|{'README.txt'})
                     self.assertEqual(len(archive.namelist()), len(expected)+1)
                     self.assertTrue(archive.read('README.txt').startswith(NOTICE_BYTES))
-                    self.assertTrue(all(safe_archive_name(n, allow_directories=not suffix and original_zip_preserves_directories(root)) for n in archive.namelist()))
+                    self.assertTrue(all(safe_archive_name(n, allow_directories=original_zip_preserves_directories(root)) for n in archive.namelist()))
                     self.assertIsNone(archive.testzip())
                     for arc, path in expected.items():
                         if not suffix or path.suffix == '.pdf': self.assertEqual(archive.read(arc), path.read_bytes())

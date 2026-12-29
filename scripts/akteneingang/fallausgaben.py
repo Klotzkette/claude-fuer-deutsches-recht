@@ -46,7 +46,7 @@ def case_material(spec):
     ):
         name = doc["ordner"] + "/" + stem
         native[name + "." + ext] = blob
-        prints[name.replace("/", "__") + ".pdf"] = printed
+        prints[name + ".pdf"] = printed
         reader = PdfReader(io.BytesIO(printed))
         combined.append(reader, outline_item=doc["titel"], import_outline=False)
         pages += len(reader.pages)
@@ -54,20 +54,8 @@ def case_material(spec):
     combined.add_metadata({"/Title": spec["titel"]})
     combined.write(out)
     combined.close()
-    start = (
-        NOTICE_BYTES
-        + (
-            "\n"
-            + spec["titel"]
-            + "\n\n"
-            + spec["einstieg"]
-            + "\n\n"
-            + spec["auftrag"]
-            + "\n\nÖffnen Sie zuerst den Ordner Grundakte. In der zweiten Runde kommen die Nachreichungen hinzu. Im Ordner Vorlagen liegen bearbeitbare Arbeitsblätter.\n"
-        ).encode()
-    )
     return (
-        archive({NOTICE_FILENAME: start, **native}),
+        archive({NOTICE_FILENAME: NOTICE_BYTES, **native}),
         archive({NOTICE_FILENAME: NOTICE_BYTES, **prints}),
         out.getvalue(),
         pages,
@@ -104,7 +92,7 @@ def case_files(spec, layout, write, previous, *, source, prefix, overview):
         "",
         spec["auftrag"],
         "",
-        "Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.",
+        "Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.",
         "",
         NOTICE_MARKDOWN,
         "",

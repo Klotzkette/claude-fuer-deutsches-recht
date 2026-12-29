@@ -288,32 +288,35 @@ def is_export_meta_file(path: Path, testakte_dir: Path) -> bool:
     if any(part in stem for part in META_NAME_PARTS):
         return True
     requested_template = (
-        path.suffix.lower() == '.docx'
-        and (
-            (testakte_dir.name == 'bauwirtschaft-hildesheim-lebensakte'
-             and relative.parts[0] == '12_Wordvorlagen')
-            or (testakte_dir.name in {
-                    'insolvenzreife-keramikfabrik-cottbus',
-                    'insolvenzreife-metallbau-berlin-zehlendorf',
-                    'insolvenzreife-hubschrauber-prenzlau',
-                } and relative.as_posix() in {
-                    '20_Vorlagen/01_Anfechtungsschreiben.docx',
-                    '20_Vorlagen/02_Anfechtungsklage.docx',
-                })
-            or (testakte_dir.name.startswith('si-kanzlei-')
-                and relative.as_posix() == '09_Fachlicher_Dokumententwurf.docx')
-            or (testakte_dir.name == 'gesellschaftervereinbarung-drohnenfriseur-berlin'
-                and relative.as_posix() == '02_Gesellschaftervereinbarung_Ausfuellfassung.docx')
-            or (testakte_dir.name == 'compliance-hameln-auskunft-mit-schwaerzungen'
-                and relative.as_posix() == '07_Vorlage_Auskunftsschreiben.docx')
-            or (testakte_dir.name == 'compliance-hameln-schokolade-charge-k17'
-                and relative.as_posix() in {
-                    'Grundakte/12_Vorlage_Erstentscheidung.docx',
-                    'Interne_Untersuchung/U09_Vorlage_Belegwuerdigung_und_Naechster_Schritt.docx',
-                    'Massnahmen_und_Auswertung/M11_Vorlage_Entscheidung_nach_Untersuchung.docx',
-                })
-            or (testakte_dir.name == 'compliance-hameln-geschenk-geschaeftsfuehrung'
-                and relative.as_posix() == '09_Vorlage_Entscheidungsvorlage.docx')
+        (relative.parts and relative.parts[0] == 'Vorlagen' and path.suffix.lower() in {'.docx', '.odt', '.xlsx'})
+        or (
+            path.suffix.lower() == '.docx'
+            and (
+                (testakte_dir.name == 'bauwirtschaft-hildesheim-lebensakte'
+                 and relative.parts[0] == '12_Wordvorlagen')
+                or (testakte_dir.name in {
+                        'insolvenzreife-keramikfabrik-cottbus',
+                        'insolvenzreife-metallbau-berlin-zehlendorf',
+                        'insolvenzreife-hubschrauber-prenzlau',
+                    } and relative.as_posix() in {
+                        '20_Vorlagen/01_Anfechtungsschreiben.docx',
+                        '20_Vorlagen/02_Anfechtungsklage.docx',
+                    })
+                or (testakte_dir.name.startswith('si-kanzlei-')
+                    and relative.as_posix() == '09_Fachlicher_Dokumententwurf.docx')
+                or (testakte_dir.name == 'gesellschaftervereinbarung-drohnenfriseur-berlin'
+                    and relative.as_posix() == '02_Gesellschaftervereinbarung_Ausfuellfassung.docx')
+                or (testakte_dir.name == 'compliance-hameln-auskunft-mit-schwaerzungen'
+                    and relative.as_posix() == '07_Vorlage_Auskunftsschreiben.docx')
+                or (testakte_dir.name == 'compliance-hameln-schokolade-charge-k17'
+                    and relative.as_posix() in {
+                        'Grundakte/12_Vorlage_Erstentscheidung.docx',
+                        'Interne_Untersuchung/U09_Vorlage_Belegwuerdigung_und_Naechster_Schritt.docx',
+                        'Massnahmen_und_Auswertung/M11_Vorlage_Entscheidung_nach_Untersuchung.docx',
+                    })
+                or (testakte_dir.name == 'compliance-hameln-geschenk-geschaeftsfuehrung'
+                    and relative.as_posix() == '09_Vorlage_Entscheidungsvorlage.docx')
+            )
         )
     )
     if contains_blocking_export_content(path, allow_template_fields=requested_template):

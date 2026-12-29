@@ -5,8 +5,8 @@ Anders als das Gesamt-PDF (alles in einem Dokument) liefert dieses ZIP jede
 Akte-Unterlage als separate, sauber gerenderte PDF-Datei. Original-PDFs und
 Office-Ausgaben werden bei Bedarf proportional auf A4 normalisiert; alle
 anderen Dokumente (TXT/EML/CSV/XLSX/DOCX/ODT und Bilder) werden in jeweils eine
-eigene PDF gerendert. Alle PDFs liegen unmittelbar auf der ZIP-Wurzelebene;
-ehemalige Pfadbestandteile stehen lesbar im Dateinamen.
+eigene PDF gerendert. Die Grundakte und registrierte Projektordner bleiben erhalten.
+TESTAKTEN_WORKERS setzt die Zahl paralleler, isolierter Office-Läufe.
 
 Aufruf:
   python3 scripts/build-testakten-einzelpdf-zips.py [dist]            # alle Testakten
@@ -19,7 +19,11 @@ Erzeugt:
 
 from __future__ import annotations
 
+from concurrent.futures import ProcessPoolExecutor
+from contextlib import nullcontext
+import os
 import importlib.util
+import tempfile
 import io
 import shutil
 import sys
@@ -202,6 +206,18 @@ def add_testakte(zipf: zipfile.ZipFile, testakte_dir: Path) -> int:
 def add_testakte_many(zipfiles: list[zipfile.ZipFile], testakte_dir: Path) -> int:
     """Rendert jede Quelle einmal und schreibt sie in mehrere Zielarchive."""
     count = 0
+    from testakte_zip_common import LEBENSAKTEN
+    if testakte_dir.name in LEBENSAKTEN:
+        from lebenswelt_engine import case_prints
+
+        pairs = document_arcname_pairs(testakte_dir)
+        for zipf in zipfiles:
+            write_pdf(zipf, NOTICE_FILENAME, NOTICE_BYTES)
+        for arcname, data in case_prints(testakte_dir, pairs):
+            for zipf in zipfiles:
+                write_pdf(zipf, arcname, data)
+            count += 1
+        return count
     if testakte_dir.name == "neuralis-medtech-erlangen-gestaltungsakte":
         from testakte_gestufte_lesefassung import checked_neuralis_prints
 
@@ -254,6 +270,10 @@ def _is_testakte_name(arg: str) -> bool:
     return "/" not in arg and "\\" not in arg and (TESTAKTEN / arg).is_dir()
 
 
+def build_job(job: tuple[Path, Path]) -> tuple[Path, int]:
+    return build_single(*job)
+
+
 def main() -> None:
     argv = sys.argv[1:]
     # Erstes Argument, das KEIN Testakten-Name ist, gilt als Ziel-Verzeichnis.
@@ -286,28 +306,25 @@ def main() -> None:
     all_out = dist / "alle-testakten-einzelpdfs.zip"
     all_tmp = all_out.with_name(f".{all_out.name}.tmp")
     try:
-        for d in dirs:
-            out = dist / f"testakte-{d.name}-einzelpdfs.zip"
-            tmp = out.with_name(f".{out.name}.tmp")
-            try:
-                with zipfile.ZipFile(
-                    tmp, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=1
-                ) as individual:
-                    count = add_testakte(individual, d)
-                if count == 0:
-                    tmp.unlink(missing_ok=True)
-                    out.unlink(missing_ok=True)
-                    skipped.append(d.name)
-                    continue
-                pending.append((tmp, out))
-            except Exception:
-                tmp.unlink(missing_ok=True)
-                raise
-            built.append(d)
-            total_pdfs += count
-            print(f"Baue {out.name}: {count} PDFs")
-        for tmp, out in pending:
-            tmp.replace(out)
+        # Erst nach erfolgreichem Satz aller Akten die alten Einzelarchive ersetzen.
+        with tempfile.TemporaryDirectory(dir=dist) as work:
+            jobs = ((d, Path(work)) for d in dirs)
+            workers = int(os.environ.get("TESTAKTEN_WORKERS", "1"))
+            with (nullcontext() if workers == 1 else ProcessPoolExecutor(max_workers=workers)) as pool:
+                results = pool.map(build_job, jobs) if pool else map(build_job, jobs)
+                for d, (tmp, count) in zip(dirs, results, strict=True):
+                    out = dist / tmp.name
+                    if count == 0:
+                        skipped.append(d.name)
+                        continue
+                    pending.append((tmp, out))
+                    built.append(d)
+                    total_pdfs += count
+                    print(f"Baue {out.name}: {count} PDFs", flush=True)
+            for tmp, out in pending:
+                tmp.replace(out)
+            for name in skipped:
+                (dist / f"testakte-{name}-einzelpdfs.zip").unlink(missing_ok=True)
         bundle_archives = [dist / f"testakte-{d.name}-einzelpdfs.zip" for d in all_dirs]
         missing_archives = [path.name for path in bundle_archives if not path.is_file()]
         if missing_archives:

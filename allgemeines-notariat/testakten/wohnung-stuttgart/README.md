@@ -8,7 +8,7 @@ Eva Sailer verkauft ihre seit Jahren selbst genutzte Wohnung an Maya und Leander
 
 Bereiten Sie für alle Parteien den Entwurf und den weiteren Ablauf vor. Klären Sie, was mitverkauft werden soll, welche Rechte gelöscht werden können und wer unter welchen Voraussetzungen Zahlungen und Schlüsselübergabe veranlassen darf.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

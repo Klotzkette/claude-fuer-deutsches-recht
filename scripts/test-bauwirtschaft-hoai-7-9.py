@@ -172,12 +172,12 @@ class Originals(unittest.TestCase):
                 path=ASSETS/f"testakte-{slug}{suffix}.zip";self.assertTrue(path.is_file(),str(path))
                 with zipfile.ZipFile(path) as z:
                     names=z.namelist();self.assertEqual(len(names),len(set(names)))
-                    allow_directories = originals and original_zip_preserves_directories(folder)
+                    allow_directories = original_zip_preserves_directories(folder)
                     self.assertTrue(all(safe_archive_name(n, allow_directories=allow_directories) for n in names))
                     self.assertFalse(any(n.endswith((".md",".yaml")) for n in names));notice=z.read("README.txt").decode("utf-8")
                     self.assertEqual(z.read("README.txt"),NOTICE_BYTES)
                     self.assertIn(NOTICE_DE,notice[:500]);self.assertIn(NOTICE_EN,notice[:500])
-                    pairs = original_pairs if originals else [(source, source.stem + ".pdf") for source in sources]
+                    pairs = original_pairs if originals else [(p, Path(n).with_suffix(".pdf").as_posix()) for p, n in original_pairs if p in sources]
                     self.assertEqual(set(names), {"README.txt", *(name for _, name in pairs)})
                     for source, name in pairs:
                         if originals:

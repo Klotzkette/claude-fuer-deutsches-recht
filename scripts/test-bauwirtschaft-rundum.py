@@ -149,7 +149,9 @@ class SeminarSuite(unittest.TestCase):
                     self.assertEqual(len(pdf_pairs), len(source))
                     self.assertTrue(all(safe_archive_name(n, allow_directories=original_zip_preserves_directories(folder))
                                         for _, n in pairs))
-                    self.assertTrue(all(safe_archive_name(n, allow_directories=False) for _, n in pdf_pairs))
+                    self.assertTrue(all(safe_archive_name(n, allow_directories=original_zip_preserves_directories(folder)) for _, n in pdf_pairs))
+                    self.assertEqual({p: Path(name).parent for p, name in pdf_pairs},
+                                     {p: Path(name).parent for p, name in pairs})
                     pdf = folder / "gesamt-pdf" / f"{folder.name}_gesamt.pdf"
                     self.assertGreaterEqual(len(PdfReader(pdf).pages), len(source))
                     text = "\n".join(p.extract_text() or "" for p in PdfReader(pdf).pages)

@@ -40,6 +40,56 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def vor_lebensakten(path: str, data: bytes) -> bytes:
+    """Rekonstruiert exakt die zwei PDF-Werkzeuge aus d0e8404a5 vor der Grundaktenausgabe."""
+    if (path == "scripts/build-testakten-einzelpdf-zips.py"
+            and sha(data) == "9fe87a109ef611648a2ccfadedf6a22149d1f0ef84e6a58962ee179f30ff9b02"):
+        # Die frühere Einleitung und die serielle Schleife wieder einsetzen.
+        # Die neuen Importe, der Fallzweig und die Parallelisierung entfallen.
+        lines = data.splitlines(keepends=True)
+        intro = b"""eigene PDF gerendert. Alle PDFs liegen unmittelbar auf der ZIP-Wurzelebene;
+ehemalige Pfadbestandteile stehen lesbar im Dateinamen.
+"""
+        batch = b"""        for d in dirs:
+            out = dist / f"testakte-{d.name}-einzelpdfs.zip"
+            tmp = out.with_name(f".{out.name}.tmp")
+            try:
+                with zipfile.ZipFile(
+                    tmp, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=1
+                ) as individual:
+                    count = add_testakte(individual, d)
+                if count == 0:
+                    tmp.unlink(missing_ok=True)
+                    out.unlink(missing_ok=True)
+                    skipped.append(d.name)
+                    continue
+                pending.append((tmp, out))
+            except Exception:
+                tmp.unlink(missing_ok=True)
+                raise
+            built.append(d)
+            total_pdfs += count
+            print(f"Baue {out.name}: {count} PDFs")
+        for tmp, out in pending:
+            tmp.replace(out)
+"""
+        previous = b"".join(lines[:7] + [intro] + lines[9:21] + lines[24:25] + lines[26:208]
+                            + lines[220:272] + lines[276:308] + [batch] + lines[327:])
+        expected = PARTNERAKTEN_ADDITIONS[path][0]
+    elif (path == "scripts/testakte_einzelpdf_common.py"
+          and sha(data) == "52b74c2aada9f97a6b146672d86ac0db7a9b6c89691d7d305352bc9d5fe844cd"):
+        lines = data.splitlines(keepends=True)
+        imports = b'from testakte_zip_common import flat_archive_pairs, preserves_directories, structured_archive_pairs\n'
+        mapping = b'    return structured_archive_pairs(desired) if preserves_directories(testakte_dir) else flat_archive_pairs(desired)\n'
+        previous = b"".join(lines[:16] + [imports] + lines[22:104] + [mapping] + lines[106:])
+        expected = "ffc6ffe64ae04ddf0e0d863e479ef0e3b780572da812553933b4ae7b4aadd1dc"
+    else:
+        return data
+    if sha(previous) != expected:
+        raise ValueError(f"Generator vor den Lebensakten nicht bytegleich rekonstruierbar: {path}")
+    return previous
+
+
 def vor_formatvorlagen(path: str, data: bytes) -> bytes:
     """Nur den zusätzlichen ODT-Zweig aus #790 vor der älteren Prüfung zurückführen."""
     if (path != "scripts/build-testakte-gesamt-pdf.py"
@@ -98,6 +148,7 @@ def checked_file(root, record, *, generator=False):
         raise ValueError(f"Reguläre Quelle fehlt: {path}")
     data = file.read_bytes()
     if generator and sha(data) != record["sha256"]:
+        data = vor_lebensakten(path.as_posix(), data)
         data = vor_formatvorlagen(path.as_posix(), data)
         data = vor_scheidungsdrama(path.as_posix(), data)
     digest = sha(data)

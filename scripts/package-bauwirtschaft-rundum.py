@@ -13,7 +13,7 @@ from pypdf import PdfReader
 from prompt_profiles import PROMPT_SUFFIXES
 from testakte_disclaimer import NOTICE_BYTES, NOTICE_FILENAME
 from testakte_einzelpdf_common import document_arcname_pairs
-from testakte_zip_common import working_dump_archive_pairs
+from testakte_zip_common import original_zip_preserves_directories, safe_archive_name, working_dump_archive_pairs
 from bau_rundum_excel import RELEASE, specifications
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -27,11 +27,12 @@ def module(stem):
     return result
 
 
-def check_flat(archive):
+def check_case(archive, folder=None):
     names = archive.namelist()
-    if len(names) != len(set(names)) or any("/" in name or "\\" in name for name in names):
-        raise ValueError("Das Aktenarchiv enthält Unterordner oder doppelte Dateinamen.")
-    if not names or names[0] != NOTICE_FILENAME or not archive.read(NOTICE_FILENAME).startswith(NOTICE_BYTES):
+    structured = folder is not None and original_zip_preserves_directories(folder)
+    if len(names) != len(set(names)) or any(not safe_archive_name(n, allow_directories=structured) for n in names):
+        raise ValueError("Das Aktenarchiv enthält unzulässige Pfade oder doppelte Dateinamen.")
+    if not names or names[0] != NOTICE_FILENAME or archive.read(NOTICE_FILENAME) != NOTICE_BYTES:
         raise ValueError("Der zweisprachige Hinweis muss zuerst in README.txt stehen.")
     if any(name.lower().endswith((".md", ".yaml", ".json")) for name in names):
         raise ValueError("Redaktionelle Begleitdateien gehören nicht in die Arbeitsakte.")
@@ -77,19 +78,19 @@ def build(destination):
             print(message, flush=True)
             separate, count = individual.build_single(folder, destination)
             native, _ = originals.build_single(folder, destination)
-            native_validator.assert_same(native.name, native_validator.expected_entries(folder), native_validator.zip_entries(native, require_notice=True))
-            pdf_validator.assert_same(separate.name, [NOTICE_FILENAME, *pdf_validator.expected_arcnames(folder)], pdf_validator.zip_entries(separate, expected_suffix=".pdf"))
+            native_validator.assert_same(native.name, native_validator.expected_entries(folder), native_validator.zip_entries(native, require_notice=True, allow_directories=original_zip_preserves_directories(folder)))
+            pdf_validator.assert_same(separate.name, [NOTICE_FILENAME, *pdf_validator.expected_arcnames(folder)], pdf_validator.zip_entries(separate, expected_suffix=".pdf", allow_directories=original_zip_preserves_directories(folder)))
             pairs = working_dump_archive_pairs(folder, include_gesamt_pdf=False)
             native_paths = [p for p, _ in pairs]
             if len(native_paths) < 10 or len({p.suffix.lower() for p in native_paths}) < 4:
                 raise ValueError(f"{folder.name}: Umfang oder Formatvielfalt reicht nicht aus.")
             with zipfile.ZipFile(native) as archive:
-                check_flat(archive)
+                check_case(archive, folder)
                 for path, arcname in pairs:
                     if archive.read(arcname) != path.read_bytes():
                         raise ValueError(f"Original nicht bytegleich: {path}")
             with zipfile.ZipFile(separate) as archive:
-                check_flat(archive)
+                check_case(archive, folder)
                 expected = document_arcname_pairs(folder)
                 if set(archive.namelist()) != {NOTICE_FILENAME, *(name for _, name in expected)}:
                     raise ValueError(f"{folder.name}: Einzel-PDF-Bestand stimmt nicht mit den Originalen überein.")
@@ -100,13 +101,13 @@ def build(destination):
             report["cases"].append({"slug": folder.name, "originals": len(native_paths), "individual_pdfs": len(expected), "overall_pages": len(PdfReader(pdf).pages), "formats": sorted({p.suffix.lower() for p in native_paths}), "native_files_byte_identical": True})
     excel_bundle = destination / "bauwirtschaft-excel-arbeitsmappen.zip"
     with zipfile.ZipFile(excel_bundle, "w", zipfile.ZIP_DEFLATED) as archive:
-        archive.writestr(NOTICE_FILENAME, NOTICE_BYTES + b"\n\nZehn Arbeitsmappen aus den Bauwirtschafts-Praxisakten.\n")
+        archive.writestr(NOTICE_FILENAME, NOTICE_BYTES)
         for spec in specifications():
             target = destination / f"{spec['slug']}.xlsx"
             shutil.copyfile(ROOT / "testakten" / spec["slug"] / spec["filename"], target)
             assets.append(target)
             originals.write_file(archive, target, target.name)
-        check_flat(archive)
+        check_case(archive)
     assets.append(excel_bundle)
     hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(assets)}
     report["assets"] = hashes

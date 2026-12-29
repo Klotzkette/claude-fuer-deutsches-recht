@@ -116,6 +116,29 @@ class PreservationTests(unittest.TestCase):
                 geaendert = self.write(name, (root / name).read_bytes() + b"X")
                 self.assertFalse(V["same_stored_blob"](geaendert, expected, root, name, None))
 
+    def test_lebensakten_briefkoepfe_erhalten_dokumenttext_und_vorfassung(self):
+        from xml.etree import ElementTree
+        from akten_erhaltungsfassungen import LEBENSAKTEN, LEBENSAKTEN_SHA256, geprueft, vor_formatvorlagen
+
+        def fließtext(data):
+            with zipfile.ZipFile(io.BytesIO(data)) as docx:
+                return list(ElementTree.fromstring(docx.read("word/document.xml")).itertext())
+
+        root = V["ROOT"]
+        beleg = geprueft(root / LEBENSAKTEN / "bestand.json", LEBENSAKTEN_SHA256)
+        self.assertIn("testakten/README.md", beleg["dateien"])
+        self.assertIn("pflegerecht-sgb-xi/README.md", beleg["dateien"])
+        self.assertTrue(any(name.endswith(".docx") for name in beleg["dateien"]))
+        for name in beleg["dateien"]:
+            with self.subTest(name=name):
+                current = (root / name).read_bytes()
+                earlier = vor_formatvorlagen(root, name, current)
+                self.assertNotEqual(current, earlier)
+                if name.endswith(".docx"):
+                    self.assertEqual(fließtext(earlier), fließtext(current))
+                with self.assertRaises(ValueError):
+                    vor_formatvorlagen(root, name, current + b"X")
+
     def test_kalenderkorrekturen_bewahren_maildatum_und_altstand(self):
         from email import policy
         from email.parser import BytesParser

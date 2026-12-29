@@ -8,7 +8,7 @@ Lina Mohr hat nach dem Tod ihrer Mutter für sich selbst ausgeschlagen. Für ihr
 
 Bereiten Sie die Erstberatung beider Eltern vor. Legen Sie für jede Person fest, ab welchem belegten Ereignis eine Frist in Betracht kommt. Welche Unterlagen, Erklärungen und gegebenenfalls gerichtlichen Schritte braucht die Familie, und welche Handlung duldet keinen Aufschub?
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

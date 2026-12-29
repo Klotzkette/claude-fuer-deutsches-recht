@@ -8,7 +8,7 @@ Die Betriebsleiterin Rika Hellmann möchte die Mehrheit an der Haseufer Feinlehr
 
 Klären Sie mit allen Beteiligten Anteilsgegenstand, Zustimmung, Kaufpreisweg, Wirksamkeit der Abtretung und den getrennten Wechsel der Geschäftsführung. Erstellen Sie einen verhandlungsfähigen Entwurf mit konkreten offenen Punkten sowie eine fallbezogene Vollzugsanweisung für die Gesellschafterliste.
 
-Öffnen Sie zuerst die Grundakte im Originalformat-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
+Öffnen Sie zuerst die Grundakte im Originalformat-ZIP oder im Einzel-PDF-ZIP. Die Nachreichungen und bearbeitbaren Vorlagen haben jeweils einen eigenen Ordner.
 
 > Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.
 >

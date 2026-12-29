@@ -39,7 +39,7 @@ class CasesTest(unittest.TestCase):
         self.assertIsNone(archive.testzip())
         names = archive.namelist()
         self.assertEqual(len(names), len({name.casefold() for name in names}))
-        self.assertTrue(all(safe_archive_name(name, allow_directories=not einzelpdfs and original_zip_preserves_directories(case_dir)) for name in names))
+        self.assertTrue(all(safe_archive_name(name, allow_directories=original_zip_preserves_directories(case_dir)) for name in names))
         self.assertEqual(set(names), {NOTICE_FILENAME, *(name for _, name in pairs)})
         self.assertEqual(archive.read(NOTICE_FILENAME), NOTICE_BYTES)
         for source, name in pairs:
