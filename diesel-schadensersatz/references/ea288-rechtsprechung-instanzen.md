@@ -44,7 +44,7 @@ Diese 15 Anker gehören zur Sammlung, auch wenn sie keine Instanzentscheidungen 
 
 ## Die 131 Entscheidungen
 
-Die [Einzelprüfung](../../quality/nachpruefung-entscheidungen/diesel.json) ordnet jeder Nummer die geprüften PDF-Seiten, den Befund und die Grenzen der Übertragung zu. Der [Prüfbericht](../../quality/nachpruefung-entscheidungen/Pruefbericht.md) erläutert das Vorgehen.
+Die [Einzelprüfung](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/a55f86401a41d3ce509f617c27858ecbf5b4b4a3/quality/nachpruefung-entscheidungen/diesel.json) ordnet jeder Nummer die geprüften PDF-Seiten, den Befund und die Grenzen der Übertragung zu. Der [Prüfbericht](https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/a55f86401a41d3ce509f617c27858ecbf5b4b4a3/quality/nachpruefung-entscheidungen/Pruefbericht.md) erläutert das Vorgehen.
 
 | # | Gericht | Datum | Az. | Modell | Norm | Technische Suchmerkmale | Betrag laut Sammlung (€) | Volltext | Podcast |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

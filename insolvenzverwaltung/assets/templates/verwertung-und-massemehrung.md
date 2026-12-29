@@ -4,7 +4,7 @@
 | --- | ---: | ---: | --- | --- | ---: | --- |
 | [Asset/Anspruch] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 
-## Entscheidungsnotiz
+## 1. Entscheidungsnotiz
 
 - Masseinteresse: [ ]
 - Gläubigernutzen: [ ]

@@ -8,7 +8,7 @@
 - Annahmen offengelegt: [ ]
 - Rückfragen statt Halluzinationen: [ ]
 
-## Stopper
+## 1. Stopper
 
 | Stopper | Grund | Lösung |
 | --- | --- | --- |

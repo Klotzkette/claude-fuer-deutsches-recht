@@ -1,6 +1,6 @@
 # Mandatsannahme und GwG-Start
 
-## Eingang
+## 1. Eingang
 
 - Eingangskanal:
 - Eingangsdatum:
@@ -10,7 +10,7 @@
 - gewünschter Start:
 - Eilsache:
 
-## Beteiligte
+## 2. Beteiligte
 
 - Mandant:
 - auftretende Person:
@@ -20,7 +20,7 @@
 - abweichender Zahler:
 - Rechtsschutzversicherung:
 
-## Mandatskern
+## 3. Mandatskern
 
 - Rechtsgebiet:
 - Gegenstand:
@@ -31,7 +31,7 @@
 - Immobilien-/Gesellschaftsbezug:
 - Fremdgeld oder Treuhand gewünscht:
 
-## Sofortentscheidung
+## 4. Sofortentscheidung
 
 - Konfliktcheck gestartet:
 - GwG-Anwendbarkeit offen:

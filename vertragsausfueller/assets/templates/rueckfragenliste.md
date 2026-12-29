@@ -1,15 +1,15 @@
 # Rückfragenliste
 
-## Parteien
+## 1. Parteien
 
-## Objekt und Nutzung
+## 2. Objekt und Nutzung
 
-## Geld und Sicherheiten
+## 3. Geld und Sicherheiten
 
-## Laufzeit und Kündigung
+## 4. Laufzeit und Kündigung
 
-## Sonderbedingungen
+## 5. Sonderbedingungen
 
-## Track Changes
+## 6. Track Changes
 
 Soll zusätzlich eine Track-Changes- oder Redline-Fassung erstellt werden? Ohne ausdrückliches Ja wird nur ein Clean-Entwurf vorbereitet.

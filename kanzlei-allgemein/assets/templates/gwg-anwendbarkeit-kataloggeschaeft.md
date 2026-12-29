@@ -1,6 +1,6 @@
 # GwG-Anwendbarkeit und Kataloggeschäft
 
-## Prüfung
+## 1. Prüfung
 
 - Akte:
 - Bearbeiter:
@@ -9,7 +9,7 @@
 - § 2 Abs. 1 Nr. 10 GwG geprüft:
 - Ergebnis: anwendbar / nicht anwendbar / unklar
 
-## Kataloggeschäft
+## 2. Kataloggeschäft
 
 | Frage | Ja/Nein/Unklar | Notiz | Quelle |
 | --- | --- | --- | --- |
@@ -22,7 +22,7 @@
 | Handeln im Namen und auf Rechnung des Mandanten bei Finanz- oder Immobilientransaktionen |  |  |  |
 | Steuer-, Immobilien-, Gesellschafts-, Treuhand- oder M&A-Bezug |  |  |  |
 
-## Entscheidung
+## 3. Entscheidung
 
 - GwG-Pflichten ausgelöst:
 - Begründung:

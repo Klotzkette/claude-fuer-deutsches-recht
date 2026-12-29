@@ -1,12 +1,12 @@
 # Kanzlei-Allgemein-Plugin
 
-## Kommandocenter
+## 1. Kommandocenter
 
 | Akte | Ampel | Frist | Nächste Aktion |
 | --- | --- | --- | --- |
 |  | GRÜN / GELB / ROT |  |  |
 
-## Heute
+## 2. Heute
 
 | Bereich | Status | Kurznotiz |
 | --- | --- | --- |
@@ -17,16 +17,16 @@
 | Rechnung / Buchhaltung |  |  |
 | HR / Kanzlei |  |  |
 
-## Jetzt
+## 3. Jetzt
 
 1. Sofortmaßnahme:
 2. Folgeschritt:
 3. Abschlusskontrolle:
 
-## Nicht tun ohne Freigabe
+## 4. Nicht tun ohne Freigabe
 
 - Handlung, Sperrgrund und erforderliche Freigabe:
 
-## Offen
+## 5. Offen
 
 - Offener Punkt, Verantwortlicher und Frist:

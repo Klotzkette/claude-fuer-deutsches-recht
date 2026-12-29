@@ -1,17 +1,17 @@
 # Baustein Gestaltender Teil
 
-## Betroffene Gruppe oder Klasse
+## 1. Betroffene Gruppe oder Klasse
 
-## Bisherige Rechtsstellung
+## 2. Bisherige Rechtsstellung
 
-## Neue Rechtsstellung
+## 3. Neue Rechtsstellung
 
-## Betrag, Quote, Fälligkeit oder Sicherheit
+## 4. Betrag, Quote, Fälligkeit oder Sicherheit
 
-## Bedingung
+## 5. Bedingung
 
-## Vollzugshandlung
+## 6. Vollzugshandlung
 
-## Vollstreckbarkeit und Bestimmtheit
+## 7. Vollstreckbarkeit und Bestimmtheit
 
-## Freigabe
+## 8. Freigabe

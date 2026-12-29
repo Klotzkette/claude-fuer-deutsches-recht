@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | beA / E-Mail / Brief / Fax / Messenger / Screenshot |  |  |  |  |  |  |  |  |
 
-## Tagespost um 11 Uhr
+## 1. Tagespost um 11 Uhr
 
 - Neue Eingänge:
 - beA-Nachrichtenjournal eingesehen:

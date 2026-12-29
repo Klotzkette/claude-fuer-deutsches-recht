@@ -11,7 +11,7 @@
 | Rechnung / Buchhaltung | GRÜN / GELB / ROT |  |  |  |
 | HR / Payroll | GRÜN / GELB / ROT |  |  |  |
 
-## Ergebnis
+## 1. Ergebnis
 
 - Gesamtstatus:
 - Nicht tun:

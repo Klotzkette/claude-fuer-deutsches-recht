@@ -4,7 +4,7 @@
 | --- | --- | ---: | ---: | --- | --- | --- |
 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 
-## Kommunikation
+## 1. Kommunikation
 
 - Arbeitnehmerinformation: [ ]
 - Betriebsrat: [ ]

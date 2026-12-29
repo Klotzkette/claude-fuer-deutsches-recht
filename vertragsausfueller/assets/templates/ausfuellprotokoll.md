@@ -3,8 +3,8 @@
 | Feld | Wert | Quelle | Eingesetzt in | Freigegeben |
 | --- | --- | --- | --- | --- |
 
-## Offene Punkte
+## 1. Offene Punkte
 
-## Annahmen
+## 2. Annahmen
 
-## Nicht übernommene Term-Sheet-Punkte
+## 3. Nicht übernommene Term-Sheet-Punkte

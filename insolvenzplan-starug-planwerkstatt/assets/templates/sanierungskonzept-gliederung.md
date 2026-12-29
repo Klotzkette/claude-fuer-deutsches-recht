@@ -1,25 +1,25 @@
 # Sanierungskonzept
 
-## Executive Summary
+## 1. Executive Summary
 
-## Ausgangslage und Krisenstadium
+## 2. Ausgangslage und Krisenstadium
 
-## Krisenursachen
+## 3. Krisenursachen
 
-## Leitbild des sanierten Unternehmens
+## 4. Leitbild des sanierten Unternehmens
 
-## Markt, Geschäftsmodell und Werttreiber
+## 5. Markt, Geschäftsmodell und Werttreiber
 
-## Maßnahmenprogramm
+## 6. Maßnahmenprogramm
 
-## Integrierte Planung
+## 7. Integrierte Planung
 
-## Finanzierung und Liquidität
+## 8. Finanzierung und Liquidität
 
-## Stakeholderbeiträge
+## 9. Stakeholderbeiträge
 
-## Rechtliche Umsetzung im Plan
+## 10. Rechtliche Umsetzung im Plan
 
-## Risiken, Sensitivitäten und Frühwarnindikatoren
+## 11. Risiken, Sensitivitäten und Frühwarnindikatoren
 
-## Freigabe und offene Punkte
+## 12. Freigabe und offene Punkte

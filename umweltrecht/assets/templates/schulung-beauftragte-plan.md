@@ -1,10 +1,14 @@
 # Schulungs- und Beauftragtenplan
 
-## Zweck
+## 1. Zweck
 
-Fortbildung und Audit für Umwelt-Compliance.
+Der Prüfauftrag umfasst folgende Punkte.
 
-## Eingaben
+- Fortbildung und Audit für Umwelt-Compliance.
+
+## 2. Eingaben
+
+Halten Sie fest, welche der folgenden Angaben belegt sind und welche noch fehlen.
 
 - Sachverhalt und Ziel
 - Beteiligte und Rollen
@@ -13,7 +17,7 @@ Fortbildung und Audit für Umwelt-Compliance.
 - Bundesland oder zuständige Behörde
 - gewünschtes Arbeitsprodukt
 
-## Arbeitsblatt
+## 3. Arbeitsblatt
 
 | Feld | Eintrag |
 | --- | --- |
@@ -27,23 +31,25 @@ Fortbildung und Audit für Umwelt-Compliance.
 | Risikoampel | |
 | Nächste Handlung | |
 
-## Prüfschritte
+## 4. Prüfschritte
 
-- Sachverhalt normalisieren
-- Rechtsrahmen und Zuständigkeit prüfen
-- Zahlen und Fristen nachrechnen
-- Risiken und Alternativen bewerten
-- Arbeitsprodukt entwerfen
-- Review-Hinweise ausgeben
+- Ordnen Sie die belegten Tatsachen chronologisch.
+- Prüfen Sie Rechtsgrundlage und Zuständigkeit.
+- Rechnen Sie Beträge und Fristen nach.
+- Bewerten Sie Risiken und Handlungsalternativen.
+- Erstellen Sie den beauftragten Entwurf.
+- Kennzeichnen Sie die Punkte, die noch geprüft werden müssen.
 
-## Ergebnis
+## 5. Ergebnis
+
+Legen Sie die folgenden Unterlagen zur Entscheidung vor.
 
 - Arbeitsfassung
 - Risikoampel
 - Anlagen- und Quellenliste
 - nächste Schritte
 
-## Qualitätstor
+## 6. Qualitätstor
 
 - Sind alle Zahlen, Fristen und Zuständigkeiten nachprüfbar?
 - Sind Annahmen und Simulationswerte gekennzeichnet?

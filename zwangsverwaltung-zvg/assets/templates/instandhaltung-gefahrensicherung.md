@@ -4,7 +4,7 @@
 | --- | --- | ---: | --- | --- | --- |
 | [ ] | [Notfall/Substanz/Komfort] | [ ] | [ ] | [ ] | [ ] |
 
-## Sofortmaßnahmen
+## 1. Sofortmaßnahmen
 
 - Absperrung: [ ]
 - Notdienst: [ ]

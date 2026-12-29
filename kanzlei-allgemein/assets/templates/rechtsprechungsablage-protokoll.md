@@ -1,6 +1,6 @@
 # Rechtsprechungsablage-Protokoll
 
-## Ablage
+## 1. Ablage
 
 - Akte:
 - Rechercheordner:
@@ -9,13 +9,13 @@
 - Freigabe durch:
 - Zeitpunkt:
 
-## Abgelegte Dateien
+## 2. Abgelegte Dateien
 
 | Datei | Quelle | URL | Abrufzeit | Hash / Version | Vertraulichkeit | Bemerkung |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |
 
-## Quellenstatus
+## 3. Quellenstatus
 
 - Amtliche Volltexte:
 - Ergänzende OpenJur-Fundstellen:
@@ -23,14 +23,14 @@
 - Nicht verfügbare Entscheidungen:
 - Gebührenpflichtige Anforderung nötig:
 
-## Weitergabe
+## 4. Weitergabe
 
 - An Schriftsatz-Turbo übergeben:
 - An Vertragsentwurf übergeben:
 - In Qualitätsgate berücksichtigt:
 - Monitoring vorgeschlagen:
 
-## Warnungen
+## 5. Warnungen
 
 - Keine Rechtskraft-/Aktualitätsgarantie:
 - Überholungsrisiko:

@@ -44,7 +44,7 @@ Namens und in Vollmacht meines Mandanten / meiner Mandantin fordere ich Sie auf,
 
 **vollständige Kopien der gesamten Patientenakte**
 
-für den Behandlungszeitraum vom [Datum] bis [Datum] zu übermitteln (§ 630g Abs. 1 und 2 BGB, Art. 15 Abs. 3 DSGVO).
+für den Behandlungszeitraum vom [Datum] bis [Datum] zu übermitteln (§ 630g Abs. 1 BGB, Art. 15 Abs. 3 DSGVO).
 
 Die Vollständigkeit umfasst insbesondere:
 
@@ -66,9 +66,9 @@ Die Vollständigkeit umfasst insbesondere:
 
 ### 2. Rechtsgrundlagen
 
-Der Anspruch folgt aus § 630g Abs. 1 BGB: Dem Patienten ist auf Verlangen **unverzüglich** Einsicht in die vollständige, ihn betreffende Patientenakte zu gewähren. Gründe, die der Einsichtnahme ganz oder teilweise entgegenstünden (erhebliche therapeutische Gründe oder erhebliche Rechte Dritter), sind nicht ersichtlich; sollten Sie sich auf solche Gründe berufen, sind Sie verpflichtet, die Ablehnung zu begründen (§ 630g Abs. 1 Satz 2 BGB).
+§ 630g Abs. 1 BGB gibt Anspruch auf unverzügliche Einsicht in die vollständige Behandlungsakte und auf Abschriften. Die erste Abschrift ist nach Satz 4 unentgeltlich. Soweit erhebliche therapeutische Gründe oder sonstige erhebliche Rechte Dritter entgegenstehen, begründen Sie bitte jede Einschränkung und gewähren Sie im Übrigen Zugang (§ 630g Abs. 2 BGB).
 
-Daneben besteht der datenschutzrechtliche Anspruch aus Art. 15 Abs. 1 und 3 DSGVO. Die **erste Kopie** der verarbeiteten personenbezogenen Daten — zu denen die gesamte Behandlungsdokumentation zählt — ist **unentgeltlich** zur Verfügung zu stellen. Die Auskunft ist gemäß Art. 12 Abs. 3 DSGVO unverzüglich, spätestens innerhalb eines Monats nach Zugang dieses Schreibens zu erteilen.
+Daneben verlange ich nach Art. 15 Abs. 1 und 3 DSGVO Auskunft und die erste Kopie der personenbezogenen Daten. Diese ist grundsätzlich kostenlos, auch zur Prüfung von Haftungsansprüchen. Sie umfasst vollständige Dokumente, soweit dies zum Verständnis der Daten erforderlich ist (Art. 12 Abs. 5 DSGVO, EuGH, Urteil vom 26.10.2023 – C-307/22). Antworten Sie unverzüglich, spätestens binnen eines Monats ab Eingang. Über eine zulässige Verlängerung und deren Gründe informieren Sie mich bitte innerhalb dieses Monats (Art. 12 Abs. 3 DSGVO).
 
 *[Alternativbaustein — nur bei Geltendmachung durch Erben: Der Anspruch wird als Erbe / Erbin des / der am Sterbedatum verstorbenen Patienten / Patientin zur Wahrnehmung vermögensrechtlicher Interessen geltend gemacht (§ 630g Abs. 3 Satz 1 BGB); die Erbenstellung weise ich durch Erbschein / eröffnetes Testament nach. Ein entgegenstehender ausdrücklicher oder mutmaßlicher Wille des Verstorbenen ist nicht bekannt; sollten Sie sich hierauf berufen wollen, bitte ich um substanziierte Darlegung.]*
 
@@ -79,7 +79,7 @@ Ich bitte um Übermittlung der Kopien
 [ ] in Papierform an meine Kanzleianschrift,
 [ ] als elektronische Abschrift (PDF; Bilddaten im DICOM-Format) an [sichere Übermittlungsart, z. B. beSt/beA-Adresse oder verschlüsselter Downloadlink].
 
-Soweit Sie für eine zweite oder weitere Kopie Kostenerstattung nach § 630g Abs. 2 Satz 2 BGB beanspruchen, bitte ich um vorherige Mitteilung der voraussichtlichen Höhe. Für die **erste Kopie** dürfen nach Art. 15 Abs. 3 DSGVO keine Kosten berechnet werden.
+Weitere Kopien sind nicht bestellt. Für etwaige zusätzliche Exemplare teilen Sie mir bitte vorab die Höhe und Grundlage eines nach Art. 15 Abs. 3 Satz 2 DSGVO angemessenen Entgelts mit.
 
 ### 4. Frist
 

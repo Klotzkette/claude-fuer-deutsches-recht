@@ -1,12 +1,12 @@
 # Schnellstartkarte
 
-## Status
+## 1. Status
 
 | Modus | Ampel | Zeitkritisch | Verantwortlich |
 | --- | --- | --- | --- |
 | Neue Sache / Klage / Replik / Vertrag / Post / Rechnung / GwG / Recherche / Simulation / Offenliste | GRÜN / GELB / ROT | ja / nein |  |
 
-## Minimaldaten
+## 2. Minimaldaten
 
 | Punkt | Wert |
 | --- | --- |
@@ -17,7 +17,7 @@
 | Unterlagen |  |
 | offener Stopper |  |
 
-## Sofortausgabe
+## 3. Sofortausgabe
 
 - Entwurf:
 - Checkliste:

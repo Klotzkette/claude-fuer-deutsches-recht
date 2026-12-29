@@ -83,7 +83,7 @@ Die nicht unerhebliche, schuldhafte Verletzung Ihrer Hauptleistungspflicht durch
 
 **Kündigungsfrist:** Das Mietverhältnis besteht seit [Datum]. Die Frist beträgt gemäß § 573c Abs. 1 BGB [3 / 6 / 9] Monate; das Mietverhältnis endet hilfsweise daher am **[Datum]**.
 
-**Widerspruchsrecht (§§ 574, 568 Abs. 2 BGB):** Sie können der ordentlichen Kündigung widersprechen und die Fortsetzung des Mietverhältnisses verlangen, wenn die Beendigung für Sie oder Ihre Haushaltsangehörigen eine nicht zu rechtfertigende Härte bedeuten würde. Der Widerspruch ist schriftlich zu erklären und muss mir spätestens zwei Monate vor Beendigung des Mietverhältnisses zugehen. *(Bei berechtigter fristloser Kündigung ist § 574 BGB unanwendbar, § 574 Abs. 1 Satz 2 BGB.)*
+**Widerspruchsrecht (§§ 574, 568 Abs. 2 BGB)** Bei einem Grund zur außerordentlichen fristlosen Kündigung ist der Härtewiderspruch ausgeschlossen (§ 574 Abs. 1 Satz 2 BGB). Andernfalls können Sie der hilfsweisen ordentlichen Kündigung widersprechen und die Fortsetzung verlangen, wenn die Beendigung für Sie, Ihre Familie oder einen anderen Angehörigen Ihres Haushalts auch unter Würdigung meiner berechtigten Interessen eine nicht zu rechtfertigende Härte bedeuten würde. Der Widerspruch ist in **Textform** zu erklären, etwa per E-Mail oder Brief. Er soll mir spätestens zwei Monate vor Beendigung des Mietverhältnisses, hier bis zum [Datum], zugehen (§ 574b Abs. 1 und 2 BGB). Bei Verspätung kann ich die Fortsetzung ablehnen. Fehlt ein rechtzeitiger Hinweis auf Möglichkeit, Form und Frist des Widerspruchs, können Sie noch im ersten Termin des Räumungsrechtsstreits widersprechen.
 
 ---
 

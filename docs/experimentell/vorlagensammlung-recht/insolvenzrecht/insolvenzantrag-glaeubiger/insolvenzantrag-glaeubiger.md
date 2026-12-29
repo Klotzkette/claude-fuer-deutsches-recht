@@ -83,6 +83,8 @@ Der Antragstellerin steht gegen die Schuldnerin eine fällige Forderung in Höhe
 
 Die Forderung wird glaubhaft gemacht durch: [Urkunden, z. B. Vertrag (Anlage 1, Position 4), Rechnung (Anlage 1, Position 5), Mahnungen (Anlage 1, Position 6)], ergänzend durch eidesstattliche Versicherung der/des [Name, Funktion] vom [Datum] (Anlage 1, Position 7) (§ 14 Abs. 1 InsO, § 4 InsO i. V. m. § 294 ZPO).
 
+Ein vollstreckbarer Titel ist keine allgemeine Antragsvoraussetzung. Ist allein eine bestrittene Antragsforderung für den Eröffnungsgrund maßgeblich, muss ihr Bestand grundsätzlich voll bewiesen werden. Drohende Zahlungsunfähigkeit nach § 18 InsO trägt nur einen Eigenantrag des Schuldners.
+
 1.4 Rechtliches Interesse.
 
 Das rechtliche Interesse an der Eröffnung (§ 14 Abs. 1 Satz 1 InsO) folgt aus der Stellung der Antragstellerin als Inhaberin einer fälligen Forderung und dem glaubhaft gemachten Eröffnungsgrund. Die Forderung ist [ungesichert / nur durch die in Anlage 1, Position 9 bezeichnete, nicht ausreichend werthaltige Sicherheit gedeckt]; ein einfacherer und gleich wirksamer Weg zur gemeinschaftlichen Haftungsverwirklichung besteht nicht. Der Antrag dient weder der bloßen Druckausübung in einem zweiseitigen Forderungsstreit noch der Ausschaltung eines Wettbewerbers. Die Antragstellerin stützt ihn auf [fruchtlose Vollstreckung / nach außen hervorgetretene Zahlungseinstellung / Mehrzahl dauerhaft nicht bedienter Verbindlichkeiten].

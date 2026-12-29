@@ -4,7 +4,7 @@
 | --- | --- | ---: | ---: | --- | --- | ---: |
 | [ ] | Anfangsbestand | [ ] | [ ] | [ ] | [ ] | [ ] |
 
-## Abgleich
+## 1. Abgleich
 
 - Kontoauszug bis: [ ]
 - Belege vollständig: [ ]

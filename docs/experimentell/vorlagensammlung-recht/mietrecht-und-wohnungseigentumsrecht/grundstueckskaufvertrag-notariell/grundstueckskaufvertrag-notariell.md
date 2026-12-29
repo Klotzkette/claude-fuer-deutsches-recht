@@ -64,13 +64,13 @@ und
 
 2.3.2 Die zur lastenfreien Übertragung erforderlichen Löschungsunterlagen für die nicht übernommenen Belastungen in Abteilung II und Abteilung III liegen der Notarin oder dem Notar vor oder sind dieser oder diesem treuhänderisch mit der Maßgabe übersandt worden, dass die Löschung nur Zug um Zug gegen Ablösung aus dem Kaufpreis erfolgt, sodass die gesicherte Lastenfreistellung gewährleistet ist.
 
-2.3.3 Das Negativzeugnis der Gemeinde über das Nichtbestehen oder die Nichtausübung eines gemeindlichen Vorkaufsrechts nach § 28 des Baugesetzbuchs (BauGB) liegt vor oder gilt als erteilt, weil die gesetzliche Frist ohne Ausübung verstrichen ist.
+2.3.3 Soweit erforderlich liegt der grundbuchgeeignete Nachweis nach § 28 Abs. 1 BauGB vor, dass ein gemeindliches Vorkaufsrecht nicht besteht oder nicht ausgeübt wird.
 
 2.3.4 Etwaige weitere zum Vollzug erforderliche behördliche Genehmigungen, insbesondere [Genehmigung nach der Grundstücksverkehrsordnung / sanierungsrechtliche Genehmigung nach § 144 BauGB / Genehmigung nach dem Grundstückverkehrsgesetz / keine], liegen vor.
 
-2.4 Der Käufer zahlt den Kaufpreis durch Überweisung auf das von der Notarin oder dem Notar im Fälligkeitsschreiben benannte Konto beziehungsweise unmittelbar an die ablösenden Gläubiger und an den Verkäufer nach Maßgabe der Verteilungsanweisung. Eine Zahlung über ein Notaranderkonto erfolgt nur, soweit hierfür ein berechtigtes Sicherungsinteresse besteht und die Beteiligten dies gesondert anweisen.
+2.4 Der Käufer zahlt den Kaufpreis durch Überweisung auf das von der Notarin oder dem Notar im Fälligkeitsschreiben benannte Konto beziehungsweise unmittelbar an die ablösenden Gläubiger und an den Verkäufer nach Maßgabe der Verteilungsanweisung. Eine Zahlung über ein Notaranderkonto setzt ein berechtigtes Sicherungsinteresse und einen notariell angenommenen Verwahrungsantrag mit ebenfalls angenommener, hinreichend bestimmter Verwahrungsanweisung voraus (§ 57 Abs. 2 BeurkG).
 
-2.5 Gerät der Käufer mit der Zahlung des Kaufpreises in Verzug, so schuldet er Verzugszinsen nach den §§ 288, 286 BGB. Der Verkäufer unterwirft sich wegen seiner etwaigen Rückzahlungspflicht und der Käufer unterwirft sich wegen der Kaufpreiszahlung der sofortigen Zwangsvollstreckung nur, soweit dies in Abschnitt 9 ausdrücklich vereinbart und notariell zulässig ist.
+2.5 Gerät der Käufer mit der Zahlung des Kaufpreises in Verzug, so schuldet er Verzugszinsen nach §§ 286, 288 BGB. Bei Verbraucherbeteiligung sind dies fünf Prozentpunkte über dem Basiszinssatz, bei Entgeltforderungen ohne Verbraucherbeteiligung neun Prozentpunkte. Der Verkäufer unterwirft sich wegen seiner etwaigen Rückzahlungspflicht und der Käufer unterwirft sich wegen der Kaufpreiszahlung der sofortigen Zwangsvollstreckung nur, soweit dies in Abschnitt 9 ausdrücklich vereinbart und notariell zulässig ist.
 
 #### 3. Auflassung
 
@@ -150,7 +150,7 @@ und
 
 #### 12. Grunderwerbsteuer und sonstige Kosten des Erwerbs
 
-12.1 Die Grunderwerbsteuer nach dem Grunderwerbsteuergesetz (GrEStG) trägt der Käufer. Die Beteiligten sind darüber belehrt, dass die Eigentumsumschreibung erst nach Vorlage der Unbedenklichkeitsbescheinigung des Finanzamts erfolgt und dass beide Beteiligte für die Steuer als Gesamtschuldner einstehen.
+12.1 Die Grunderwerbsteuer nach dem Grunderwerbsteuergesetz (GrEStG) trägt der Käufer. Die Beteiligten sind darüber belehrt, dass die Eigentumsumschreibung grundsätzlich erst nach Vorlage der Unbedenklichkeitsbescheinigung des Finanzamts erfolgt und dass beide Beteiligte für die Steuer als Gesamtschuldner einstehen. Die Bescheinigung nach § 22 GrEStG betrifft die Umschreibung und gehört nicht zu den Fälligkeitsvoraussetzungen für den Kaufpreis.
 
 12.2 Die Kosten der Beurkundung dieses Vertrags, der zur Eigentumsumschreibung erforderlichen Anträge sowie der Eintragung der Auflassungsvormerkung und des Eigentumswechsels trägt der Käufer. Die Kosten der Löschung der nicht übernommenen Belastungen trägt der Verkäufer. Jeder Beteiligte trägt die Kosten seiner eigenen steuerlichen und rechtlichen Beratung selbst.
 

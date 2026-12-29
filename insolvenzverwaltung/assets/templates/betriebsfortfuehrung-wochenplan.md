@@ -4,7 +4,7 @@
 | --- | ---: | ---: | --- | --- | ---: | --- |
 | KW [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 
-## Bedingungen der Fortführung
+## 1. Bedingungen der Fortführung
 
 - Massevorteil: [ ]
 - Liquiditätsreserve: [ ]

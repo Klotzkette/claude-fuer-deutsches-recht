@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | unstreitig / bestritten / neu / unerheblich |  |  |  |
 
-## Replik-Check
+## 1. Replik-Check
 
 - Zugestanden:
 - Substantiiert bestritten:
@@ -14,7 +14,7 @@
 - Beweislast:
 - Antrag anpassen:
 
-## Klage-Check
+## 2. Klage-Check
 
 - Zulässigkeit:
 - Zuständigkeit:

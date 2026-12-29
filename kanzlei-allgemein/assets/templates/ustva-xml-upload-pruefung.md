@@ -1,6 +1,6 @@
 # UStVA-XML-Upload-Prüfung
 
-## Datei
+## 1. Datei
 
 - XML-Datei:
 - Quelle:
@@ -10,7 +10,7 @@
 - Steuernummer:
 - Datenart:
 
-## Prüfung
+## 2. Prüfung
 
 - Schema geprüft:
 - Plausibilität geprüft:
@@ -21,13 +21,13 @@
 - Fehler:
 - Warnungen:
 
-## Ergebnis
+## 3. Ergebnis
 
 - Uploadfähig:
 - Validierung offen:
 - Nicht uploadfähig:
 - Nächster Schritt:
 
-## Hinweis
+## 4. Hinweis
 
 Keine freie XML-Datei als echte UStVA verwenden, wenn Datensatz, Schema und Plausibilität nicht geprüft sind.

@@ -1,12 +1,12 @@
 # Versicherung und öffentliche Lasten
 
-## Versicherungen
+## 1. Versicherungen
 
 | Police | Versicherer | Deckung | Prämie | Rückstand | Aktion |
 | --- | --- | --- | ---: | ---: | --- |
 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 
-## Öffentliche Lasten
+## 2. Öffentliche Lasten
 
 | Art | Behörde | Zeitraum | Betrag | Fälligkeit | Aktion |
 | --- | --- | --- | ---: | --- | --- |

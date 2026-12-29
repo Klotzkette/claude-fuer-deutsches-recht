@@ -1,6 +1,6 @@
 # Nächste Beste Aktion
 
-## Lage
+## 1. Lage
 
 - Akte:
 - letzter Eingang:
@@ -10,7 +10,7 @@
 - offener Versand:
 - offenes Dokument:
 
-## Entscheidung
+## 2. Entscheidung
 
 - wichtigste nächste Aktion:
 - warum:
@@ -18,13 +18,13 @@
 - Risiko, wenn nicht erledigt:
 - zuständig:
 
-## Mini-Plan
+## 3. Mini-Plan
 
 1. Sofort ausführen:
 2. Ergebnis prüfen:
 3. Folgeaktion terminieren:
 
-## Automationsvorschlag
+## 4. Automationsvorschlag
 
 - Reminder:
 - Zeitpunkt:

@@ -1,13 +1,13 @@
 # UStVA-Steuerberater-Paket
 
-## Zeitraum
+## 1. Zeitraum
 
 - Monat:
 - Jahr:
 - Kanzlei:
 - Ansprechpartner:
 
-## Enthalten
+## 2. Enthalten
 
 - UStVA-Vorbereitungsblatt:
 - Ausgangsrechnungen:
@@ -18,7 +18,7 @@
 - Vorsteuer-Unsicherheiten:
 - E-Rechnungen:
 
-## Rückfragen
+## 3. Rückfragen
 
 - Besteuerungsart:
 - Dauerfristverlängerung:
@@ -27,7 +27,7 @@
 - Nicht abziehbare Vorsteuer:
 - Korrekturmeldung:
 
-## Übergabe
+## 4. Übergabe
 
 - Empfänger:
 - Versandweg:

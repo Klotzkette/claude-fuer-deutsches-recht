@@ -1,6 +1,6 @@
 # Quality Gate
 
-## Harte Stopper
+## 1. Harte Stopper
 
 - Fehlende Vergleichsrechnung
 - Widersprüchliche Planrechnung
@@ -9,7 +9,7 @@
 - Fehlende Pflichtanlagen
 - Nicht geprüfte Sicherheiten oder Drittsicherheiten
 
-## Red-Team-Fragen
+## 2. Red-Team-Fragen
 
 1. Welche Information würde ein ablehnender Gläubiger als entscheidungserheblich vermissen?
 2. Welche Bewertung ist nicht hergeleitet?
@@ -17,7 +17,7 @@
 4. Welche Gruppe wirkt taktisch statt sachgerecht?
 5. Welche Planannahme scheitert bei Stress im ersten Quartal?
 
-## Freigabe
+## 3. Freigabe
 
 - Fachliche Freigabe Recht:
 - Freigabe Zahlen:

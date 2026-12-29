@@ -1,64 +1,37 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Einspruch gegen Bussgeldbescheid (Paragraf 67 OWiG)
+# Einspruch gegen einen Bußgeldbescheid
 
-An die Bussgeldstelle [Behörde] / das Amtsgericht [Ort]
+An die erlassende Verwaltungsbehörde [Bußgeldstelle und Anschrift]
 
-[Anschrift]
+Aktenzeichen [Aktenzeichen], Bußgeldbescheid vom [Datum], zugestellt am [Zustelltag]
 
-Az. [Az. der Bussgeldstelle]
+## 1. Einspruch
 
-Bussgeldbescheid vom [Datum], zugegangen am [Zugangsdatum]
+Sehr geehrte Damen und Herren,
 
-**Einspruch**
+namens und in Vollmacht von [Name, Geburtsdatum und Anschrift] lege ich gegen den bezeichneten Bußgeldbescheid gemäß § 67 Abs. 1 OWiG in vollem Umfang Einspruch ein.
 
-Namens und in Vollmacht des Betroffenen
+## 2. Akteneinsicht und weitere Erklärung
 
-[Vorname Nachname], geboren [Datum], [Anschrift]
+Ich beantrage als Verteidiger Einsicht in die Verfahrensakte gemäß § 46 Abs. 1 OWiG in Verbindung mit § 147 StPO. Bitte stellen Sie die Akte über [sicherer Zugang] bereit.
 
-lege ich gegen den genannten Bussgeldbescheid hiermit form- und fristgerecht
+Ergänzend bitte ich um Zugang zu [genau bezeichnete vorhandene Unterlage]. Für den Tatvorwurf ist sie aus [Verteidigungsbezug] erheblich. Die weitere Begründung bleibt bis nach der Einsicht vorbehalten.
 
-EINSPRUCH
+Mit freundlichen Grüßen
 
-ein (Paragraf 67 OWiG).
+[Ort und Datum] – [Name und Signatur]
 
-## Antrag
+## 3. Verwendungskontrolle
 
-1. Der Bussgeldbescheid vom [Datum] wird aufgehoben.
+Der Einspruch muss innerhalb von zwei Wochen nach Zustellung bei der Verwaltungsbehörde eingehen, die den Bußgeldbescheid erlassen hat. Er ist schriftlich oder zur Niederschrift bei dieser Behörde einzulegen. Eine Einreichung beim Amtsgericht allein wahrt die Frist nicht. Warten Sie weder die Akteneinsicht noch eine Begründung ab.
 
-2. Hilfsweise: Die Geldbuße wird auf das schuldangemessene Maß reduziert; das Fahrverbot entfällt.
+Prüfen Sie bei elektronischer Einreichung § 110c OWiG in Verbindung mit §§ 32a, 32d StPO. Sichern Sie Eingangsbestätigung und Fristberechnung. Prüfen Sie eine Beschränkung nach § 67 Abs. 2 OWiG erst nach Klärung ihrer Rechtsfolgen und des Auftrags.
 
-3. Akteneinsicht wird beantragt (Paragraf 49 OWiG i. V. m. Paragraf 147 StPO; insbesondere Einsicht in die Rohmessdaten — BVerfG 12.11.2020, 2 BvR 1616/18, live verifizieren).
-
-## Begründung
-
-Der Vorwurf [Verstoß, z. B. Geschwindigkeitsüberschreitung um X km/h] wird in tatsächlicher und rechtlicher Hinsicht bestritten.
-
-[Wenn Messverfahren betroffen: Zweifel an Eichgültigkeit, Toleranzabzug, Bauartzulassung, Anlageprotokoll, Messprotokoll, Lichtbildqualität. Bei standardisiertem Messverfahren: BGH 4 StR 24/97 v. 30.10.1997, live verifizieren.]
-
-[Wenn Fahrerermittlung streitig: Identität des Fahrers bestritten; Hinweis auf Paragraf 13 StVZO.]
-
-[Wenn Fahrverbot droht: Beruflicher Nachteil substantiiert (Schonfrist Paragraf 25 Abs. 2a StVG).]
-
-[Ort], [Datum]
-
-_______________________________
-
-[Rechtsanwalt/Rechtsanwältin]
-
-## Verwendungskontrolle
-
-- Zustellung und Zweiwochenfrist taggenau prüfen; Umschlag oder Zustellungsurkunde sichern.
-- Fahreridentität, Messgerät, Eichung, Rohmessdaten, Beschilderung und Verjährung als getrennte Prüfpunkte führen.
-- Fahrverbot, Punkte, Voreintragungen und berufliche Härte sofort abfragen.
-- Akteneinsicht und Beweismittelzugang vor materieller Begründung priorisieren.
+Trennen Sie Akteneinsicht vom Zugang zu vorhandenen Informationen außerhalb der Akte (BVerfG, Beschluss vom 12.11.2020 – 2 BvR 1616/18). Bezeichnen Sie die begehrten Informationen konkret und erläutern Sie ihre Bedeutung.
 
 ---
 
-## Ausfüllfelder
+## 4. Ausfüllfelder
 
-- `[Betroffener Name + Geburtsdatum + Anschrift]`
-- `[Az. Bussgeldbescheid]`
-- `[Datum Bescheid]`
-- `[Zugangsdatum]`
-- `[Verstoß]`
+`[Bußgeldstelle und Anschrift]` · `[Aktenzeichen]` · `[Datum]` · `[Zustelltag]` · `[Name, Geburtsdatum und Anschrift]` · `[sicherer Zugang]` · `[genau bezeichnete vorhandene Unterlage]` · `[Verteidigungsbezug]` · `[Ort und Datum]` · `[Name und Signatur]`

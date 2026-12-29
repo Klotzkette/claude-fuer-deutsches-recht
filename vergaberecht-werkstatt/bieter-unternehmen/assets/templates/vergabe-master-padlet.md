@@ -11,11 +11,11 @@
 | VK/OLG | Antragsbefugnis, Rügeobliegenheit, Akteneinsicht, Beiladung, Eilantrag, Vergleichsfenster, Beschwerdefrist, Kostenrisiko |
 | Nächste Aktion | Bieterfrage, Rüge, Nachprüfungsantrag, Eilantrag, Vergleichsvorschlag, OLG-Beschwerde, Schadensersatzprüfung |
 
-## Startbildschirm
+## 1. Startbildschirm
 
 Nutze bei Akten-Upload oder unklarem Auftrag zuerst `startbildschirm-applet-dashboard.md`. Stelle höchstens fünf Rückfragen: Was liegt vor, welche Rolle, welcher Verfahrensstand, welches Ziel, welcher Output.
 
-## Pflicht-Applets
+## 2. Pflicht-Applets
 
 | Applet | Mindestinhalt |
 |---|---|

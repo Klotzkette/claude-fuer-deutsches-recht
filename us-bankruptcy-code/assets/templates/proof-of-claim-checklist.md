@@ -1,5 +1,9 @@
 # Proof of Claim Checklist
 
+## 1. Prüfung und Nachweise
+
+Halten Sie die folgenden Angaben mit Datum und Beleg fest.
+
 - Debtor name, case number, court, chapter
 - Bar date and notice source
 - Creditor legal name and address

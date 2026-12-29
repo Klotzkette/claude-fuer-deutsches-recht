@@ -1,12 +1,12 @@
 # Kanzlei-Allgemein-Plugin
 
-## Kommandocenter
+## 1. Kommandocenter
 
 | Akte | Ampel | Frist | Nächste Aktion |
 | --- | --- | --- | --- |
 |  | GRÜN / GELB / ROT |  |  |
 
-## Einordnung
+## 2. Einordnung
 
 | Feld | Wert |
 | --- | --- |
@@ -16,23 +16,23 @@
 | Vertraulichkeitsstufe |  |
 | Stoppschwelle |  |
 
-## Jetzt
+## 3. Jetzt
 
 1. Dringendste Aktion:
 2. Danach auszuführender Schritt:
 3. Abschließende Kontrolle:
 
-## Ich brauche von dir
+## 4. Ich brauche von dir
 
 1. Fehlende Pflichtangabe:
 2. Fehlender Beleg:
 3. Erforderliche Entscheidung:
 
-## Darf noch nicht
+## 5. Darf noch nicht
 
 - Gesperrte Handlung und Freigabevoraussetzung:
 
-## Übergabe
+## 6. Übergabe
 
 - Jetzt starten:
 - Danach:

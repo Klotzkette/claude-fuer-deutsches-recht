@@ -1,72 +1,49 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Eigenbedarfskündigung Wohnraum (Paragraf 573 II Nr. 2 BGB)
+# Ordentliche Kündigung wegen Eigenbedarfs
 
-[Vermieter Name + Anschrift]
+[Vermieter und Anschrift]
 
-[Mieter Name + Anschrift]
+An [sämtliche Mieter und Anschrift]
 
-Mietverhältnis Wohnung [Adresse]
+Mietvertrag vom [Vertragsdatum] über [Wohnung mit Lage und Anschrift]
 
-Mietvertrag vom [Datum]
+Sehr geehrte [Anrede und Namen],
 
-**Ordentliche Kündigung wegen Eigenbedarfs**
+hiermit kündige ich das bezeichnete Wohnraummietverhältnis ordentlich zum [Beendigungsdatum], hilfsweise zum nächstzulässigen Termin.
 
-Sehr geehrte Frau / sehr geehrter Herr [Mietername],
+## 1. Eigenbedarf
 
-hiermit kündige(n) ich/wir das oben genannte Mietverhältnis nach Paragrafen 573, 573c BGB ordentlich zum [Beendigungsdatum].
+Ich benötige die Wohnung ab [Zeitpunkt] für [Name und konkretes Angehörigen- oder Haushaltsverhältnis] als Wohnung (§ 573 Abs. 2 Nr. 2 BGB). Der bisherige Wohnraum [gegenwärtige Wohnsituation] genügt aus [tatsächlicher Anlass] nicht mehr. Die gekündigte Wohnung eignet sich für den beabsichtigten Einzug, weil [konkrete Gründe und Nutzungsplan].
 
-## 1. Kündigungsgrund — Eigenbedarf
+## 2. Kündigungsfrist
 
-Ich/Wir benötige(n) die Mietsache für [konkreten Begünstigten Person: Vermieter selbst / Kind / Eltern / Pflegekraft / sonstige Familienangehörige] aus folgenden Gründen:
+Die Wohnung wurde am [Überlassungsdatum] überlassen. Unter Berücksichtigung des voraussichtlichen Zugangs am [Zugangstag] und der gesetzlichen Verlängerung nach § 573c Abs. 1 BGB ergibt sich der oben genannte Beendigungstermin.
 
-[Konkrete Lebenssituation: z. B. Heimkehr des Sohnes aus dem Auslandsstudium / Pflegebedürftigkeit der Mutter, die in der Nähe wohnen soll / Arbeitsplatzwechsel der Tochter / Beendigung Trennungssituation].
+## 3. Hinweis auf den Härtewiderspruch
 
-*Hinweis: Eigenbedarf muss "vernünftige, nachvollziehbare Gründe" haben (BGH VIII ZR 21/19, live verifizieren); zur Substantiierung ist konkrete Schilderung der Lebensumstände nötig.*
+Sie können der Kündigung widersprechen und die Fortsetzung des Mietverhältnisses verlangen, wenn die Beendigung für Sie, Ihre Familie oder einen anderen Angehörigen Ihres Haushalts eine Härte bedeuten würde, die auch unter Würdigung meiner berechtigten Interessen nicht zu rechtfertigen ist. Das kann auch der Fall sein, wenn angemessener Ersatzwohnraum zu zumutbaren Bedingungen fehlt (§ 574 BGB).
 
-## 2. Kündigungsfrist Paragraf 573c I BGB
+Erklären Sie den Widerspruch in Textform, etwa per Brief oder E-Mail an [Postanschrift oder E-Mail]. Er soll mir spätestens zwei Monate vor Beendigung des Mietverhältnisses, hier bis zum [konkreter Stichtag], zugehen (§ 574b Abs. 1 und 2 BGB). Bei Verspätung kann ich die Fortsetzung ablehnen. Fehlt ein rechtzeitiger Hinweis auf Möglichkeit, Form und Frist, können Sie noch im ersten Termin des Räumungsrechtsstreits widersprechen.
 
-Bei Wohndauer Mieter über 8 Jahre: 9 Monate; über 5 Jahre: 6 Monate; bis 5 Jahre: 3 Monate. Hier: Wohndauer seit [Einzugsdatum]; Frist [Monate].
+## 4. Andere Wohnung
 
-## 3. Hinweis auf Widerspruchsrecht Paragraf 574 BGB
-
-Sie haben das Recht, der Kündigung bis spätestens zwei Monate vor Beendigung des Mietverhältnisses zu widersprechen, wenn die Beendigung für Sie, Ihre Familie oder einen anderen Angehörigen Ihres Haushalts eine Härte bedeuten würde, die auch unter Würdigung der berechtigten Interessen des Vermieters nicht zu rechtfertigen ist (Sozialklausel).
-
-## 4. Anbietpflicht
-
-Eine vergleichbare Alternativwohnung im Hause / nebengelegen ist [nicht vorhanden / vorhanden — wird parallel angeboten].
+Zu einer vergleichbaren freien Wohnung im selben Haus oder in derselben Wohnanlage teile ich Ihnen Folgendes mit. [Konkretes Angebot mit Mietbedingungen oder Ergebnis der Prüfung].
 
 Mit freundlichen Grüßen
 
-[Vermieter]
+[Ort und Datum] – [Eigenhändige Unterschriften der Vermieterseite]
 
-Anlagen: ggf. Vollmacht
+## 5. Verwendungskontrolle
 
-## Wichtiger Hinweis für den Vermieter (im Mandat)
+Erklären Sie die Kündigung schriftlich (§ 568 Abs. 1 BGB). Nennen Sie Bedarfsperson und Nutzungsinteresse bereits im Schreiben (§ 573 Abs. 3 BGB). Prüfen Sie Vollmacht, Sperrfrist nach § 577a BGB und Zugang bei allen Mietern.
 
-(1) Eigenbedarf muss IM Kündigungsschreiben substantiiert begründet werden — nachschieben später ist problematisch.
+Bei Zugang spätestens am dritten Werktag endet die gesetzliche Grundfrist mit dem übernächsten Monat. Nach fünf und acht Jahren seit Überlassung verlängert sie sich für Vermieter jeweils um drei Monate. Berechnen Sie den Widerspruchstermin gesondert. § 568 Abs. 2 BGB ist eine Sollvorschrift. Ein fehlender Hinweis verschiebt die Widerspruchsmöglichkeit, macht die Kündigung für sich allein aber nicht unwirksam.
 
-(2) Bei vorgetäuschtem Eigenbedarf: Schadensersatzrisiko nach Paragraf 280 I BGB, BGH VIII ZR 232/15 (Umzugskosten, Maklerkosten, höhere Folge-Miete). Daher Eigenbedarf NUR ankündigen, wenn er tatsächlich besteht.
-
-(3) Bei Eigenbedarf einer GbR-Gesellschaft: BGH VIII ZR 271/06 (Gesellschafter-Eigenbedarf möglich, wenn GbR Vermieter ist).
-
-(4) Sozialklausel Paragraf 574 BGB: bei langjährigen Mietern / hohem Alter / Krankheit / Verwurzelung am Ort meist Abwägung; Vermieter braucht plausible Alternativ-Argumentation.
-
-## Verwendungskontrolle
-
-- Bedarfsperson, Nutzungswunsch, Wohnungseignung und Alternativwohnungen konkret und belegbar darstellen.
-- Kündigungsfrist, Zugang, Vollmacht und Vermietermehrheit formell prüfen.
-- Härtewiderspruch, Ersatzwohnraum, lange Mietdauer und besondere Schutzlagen vorab antizipieren.
-- Keine überzogenen Motive formulieren; der tatsächliche Nutzungswunsch muss später beweisbar bleiben.
+Prüfen Sie bis Fristablauf alternative Wohnungen und informieren Sie über einen rechtzeitig entfallenen Bedarf.
 
 ---
 
-## Ausfüllfelder
+## 6. Ausfüllfelder
 
-- `[Vermieter Name + Anschrift]`
-- `[Mieter Name + Anschrift]`
-- `[Wohnungsadresse]`
-- `[Mietvertrag-Datum]`
-- `[Beendigungsdatum]`
-- `[Begünstigte Person + Gründe]`
-- `[Einzugsdatum]`
+`[Vermieter und Anschrift]` · `[sämtliche Mieter und Anschrift]` · `[Vertragsdatum]` · `[Wohnung mit Lage und Anschrift]` · `[Anrede und Namen]` · `[Beendigungsdatum]` · `[Zeitpunkt]` · `[Name und konkretes Angehörigen- oder Haushaltsverhältnis]` · `[gegenwärtige Wohnsituation]` · `[tatsächlicher Anlass]` · `[konkrete Gründe und Nutzungsplan]` · `[Überlassungsdatum]` · `[Zugangstag]` · `[Postanschrift oder E-Mail]` · `[konkreter Stichtag]` · `[Konkretes Angebot mit Mietbedingungen oder Ergebnis der Prüfung]` · `[Ort und Datum]` · `[Eigenhändige Unterschriften der Vermieterseite]`

@@ -14,7 +14,7 @@
 | Vertraulichkeitsstufe | Normal / Clean Room / Insider / Privileged | offen | NDA / Insiderliste / Clean-Room-Regeln |
 | Signing / Closing |  | offen | Zeitplan / CP-Register |
 
-## Pflichtentscheidungen
+## 1. Pflichtentscheidungen
 
 - Konfliktcheck abgeschlossen: ja/nein.
 - GwG-/Sanktionscheck abgeschlossen: ja/nein.
@@ -22,7 +22,7 @@
 - KI-Einsatz gegenüber Mandant freigegeben: ja/nein.
 - Senior Owner und Review-Level festgelegt: ja/nein.
 
-## Nächste Aktionen
+## 2. Nächste Aktionen
 
 1. Fehlende Stammdaten nachfordern.
 2. Ordnerstruktur anlegen.

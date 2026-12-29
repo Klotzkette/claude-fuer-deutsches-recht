@@ -9,7 +9,7 @@
 - Tabelle angelegt: [ ]
 - Berichtstermin vorbereitet: [ ]
 
-## Offene Entscheidungen
+## 1. Offene Entscheidungen
 
 | Thema | Option | Empfehlung | Freigabe |
 | --- | --- | --- | --- |

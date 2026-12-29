@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Urlaub / Krankheit / Fortbildung / Homeoffice |  |  |  |  |  |  | offen |
 
-## Resturlaub
+## 1. Resturlaub
 
 - Person:
 - Anspruch:
@@ -12,7 +12,7 @@
 - Geplant:
 - Rest:
 
-## Vertretungscheck
+## 2. Vertretungscheck
 
 - Fristen:
 - Gerichtstermine:

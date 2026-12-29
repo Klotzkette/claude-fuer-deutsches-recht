@@ -1,6 +1,6 @@
 # Lohnabrechnung-Vorbereitung
 
-## Monat
+## 1. Monat
 
 - Abrechnungsmonat:
 - Arbeitgeber:
@@ -9,13 +9,13 @@
 - Bearbeiter:
 - Freigabe:
 
-## Mitarbeiter
+## 2. Mitarbeiter
 
 | Person | Gehalt / Stunden | Fehlzeiten | Bonus / Gratifikation | Änderung | Payroll-Status | Fachsystem |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | offen |  |
 
-## Prüfungen
+## 3. Prüfungen
 
 - ELStAM / Lohnsteuer:
 - Sozialversicherung:
@@ -26,7 +26,7 @@
 - Zahlungsdatei:
 - Entgeltabrechnung:
 
-## Protokolle nach Echtlauf
+## 4. Protokolle nach Echtlauf
 
 - Lohnabrechnung abgelegt:
 - Lohnsteuer-Übertragung:

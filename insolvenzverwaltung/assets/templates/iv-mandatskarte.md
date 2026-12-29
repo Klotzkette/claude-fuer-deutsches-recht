@@ -12,7 +12,7 @@
 | Massekonto | [Bank, IBAN, Status] |
 | nächste Frist | [ ] |
 
-## Rote Schwellen
+## 1. Rote Schwellen
 
 - Massekostendeckung: [grün/gelb/rot]
 - Masseunzulänglichkeit: [nein/unklar/ja]

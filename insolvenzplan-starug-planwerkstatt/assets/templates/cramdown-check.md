@@ -1,17 +1,17 @@
 # Cram-down-Check
 
-## Ablehnende Gruppe oder Klasse
+## 1. Ablehnende Gruppe oder Klasse
 
-## Keine Schlechterstellung
+## 2. Keine Schlechterstellung
 
-## Angemessene Beteiligung am Planwert
+## 3. Angemessene Beteiligung am Planwert
 
-## Gruppenmehrheit oder gruppenübergreifende Mehrheitsentscheidung
+## 4. Gruppenmehrheit oder gruppenübergreifende Mehrheitsentscheidung
 
-## Absolute oder relative Priorität
+## 5. Absolute oder relative Priorität
 
-## Gegenargumente
+## 6. Gegenargumente
 
-## Nachbesserung
+## 7. Nachbesserung
 
-## Ergebnis
+## 8. Ergebnis

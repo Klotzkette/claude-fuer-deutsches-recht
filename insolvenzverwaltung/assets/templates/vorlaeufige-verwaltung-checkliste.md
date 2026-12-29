@@ -1,6 +1,6 @@
 # Vorläufige Verwaltung - Sofortcheck
 
-## Beschluss
+## 1. Beschluss
 
 - Bestellungsumfang: [ ]
 - Zustimmungsvorbehalt: [ja/nein]
@@ -8,7 +8,7 @@
 - Bankmaßnahmen: [ ]
 - Drittschuldneranschreiben: [ ]
 
-## Erste 24 Stunden
+## 2. Erste 24 Stunden
 
 | Punkt | Status | Beleg | nächste Aktion |
 | --- | --- | --- | --- |

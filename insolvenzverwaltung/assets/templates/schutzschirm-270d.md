@@ -1,4 +1,6 @@
-# Schutzschirm § 270d InsO
+# Schutzschirm
+
+Prüfen Sie § 270d InsO in der maßgeblichen Fassung.
 
 - Bescheinigung liegt vor: [ ]
 - drohende Zahlungsunfähigkeit oder Überschuldung: [ ]
@@ -7,7 +9,7 @@
 - Planfrist: [ ]
 - Anzeige Zahlungsunfähigkeit überwacht: [ ]
 
-## Planarbeit
+## 1. Planarbeit
 
 | Baustein | Status | Beleg | Risiko |
 | --- | --- | --- | --- |

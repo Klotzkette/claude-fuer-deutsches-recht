@@ -1,6 +1,6 @@
 # HR-Onboarding und Offboarding
 
-## Onboarding
+## 1. Onboarding
 
 | Schritt | Verantwortlich | Fällig | Status |
 | --- | --- | --- | --- |
@@ -12,7 +12,7 @@
 | Kalender / Telefon |  |  | offen |
 | Lohnsoftware / Steuerkanzlei |  |  | offen |
 
-## Offboarding
+## 2. Offboarding
 
 | Schritt | Verantwortlich | Fällig | Status |
 | --- | --- | --- | --- |

@@ -1,71 +1,41 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Mietminderungsanzeige (Paragraf 536 i. V. m. Paragraf 536c BGB)
+# Mängelanzeige und Mietminderung bei Wohnraum
 
-An [Vermieter/Hausverwaltung]
+An [Vermieter und Anschrift]
 
-[Anschrift]
+Mietverhältnis über die Wohnung [Adresse], Mietvertrag vom [Vertragsdatum]
 
-Mietverhältnis Wohnobjekt [Adresse Wohnung]
-
-Mietvertrag vom [Datum]
-
-**Mangelanzeige und Mietminderung**
-
-## 1. Mangel
+## 1. Mangel und Anzeige
 
 Sehr geehrte Damen und Herren,
 
-hiermit zeigen wir Ihnen — namens und in Vollmacht unserer Mandantschaft, Frau/Herrn [Mietername], wohnhaft in der oben genannten Wohnung — die folgenden Mängel der Mietsache an (Paragraf 536c BGB):
+namens und in Vollmacht von [Mieter] zeige ich Ihnen gemäß § 536c BGB folgenden Mangel an. Seit [Beginn] tritt [konkreter Zustand] in [Räume] mit [Häufigkeit und Dauer] auf. Die Wohnung ist dadurch wie folgt beeinträchtigt. [Nutzungsfolgen]. Dies belegen [Fotos, Protokolle oder Zeugen].
 
-[Beschreibung des Mangels, z. B. Schimmelbildung im Schlafzimmer / Heizungsausfall / Wasserschaden in der Küche]
+## 2. Minderung und Berechnung
 
-Der Mangel besteht seit [Datum]. Beweismittel: [Fotos, Sachverständigengutachten, Zeugen]. Anlagen [Aufzählung].
+Für die Dauer der erheblichen Gebrauchsbeeinträchtigung mindert sich die Miete kraft Gesetzes (§ 536 Abs. 1 BGB). Ich lege der Berechnung die Bruttowarmmiete zugrunde. Sie umfasst die Grundmiete und die vertraglich geschuldeten Betriebskosten einschließlich der Heizkosten, ob als Pauschale oder Vorauszahlung (BGH, Urteil vom 20.07.2005 – VIII ZR 347/04, im Anschluss an das Urteil vom 06.04.2005 – XII ZR 225/03).
 
-## 2. Mietminderung
+Die monatliche Bruttowarmmiete beträgt [Summe] Euro. Aus der konkret beschriebenen Einschränkung ergibt sich eine angemessene Quote von [Prozentsatz] Prozent. Für [Tage mit Mangel] von [Kalendertage] Tagen beträgt die Minderung [Summe × Quote × Zeitanteil] Euro. Es verbleiben [Restbetrag] Euro.
 
-Aufgrund des Mangels mindert sich die Miete kraft Gesetzes nach Paragraf 536 Abs. 1 BGB. Die Mietminderung ist nicht von einer Erklärung abhängig, sondern tritt automatisch ein (BGH VIII ARZ 2/02 v. 17.07.2002, live verifizieren auf bundesgerichtshof.de).
+## 3. Abhilfe
 
-Wir setzen die Mietminderung mit Wirkung ab [Datum] auf [Prozentsatz] % der Bruttokaltmiete an. Dies entspricht einer monatlichen Minderung von [Betrag] EUR.
+Bitte beseitigen Sie den Mangel bis [angemessenes Datum] und bestätigen Sie den Termin. Für die Besichtigung und die Arbeiten bieten wir [Zutrittstermine] an. Bitte melden Sie sich bei [Kontakt].
 
-## 3. Fristsetzung zur Mangelbeseitigung
+## 4. Weitere Rechte
 
-Wir setzen Ihnen hiermit eine Frist zur Mangelbeseitigung bis zum [Datum, mindestens 14 Tage].
-
-Sollte die Mangelbeseitigung nicht fristgerecht erfolgen, behält sich unsere Mandantschaft folgende Rechte vor:
-
-- Ersatzvornahme auf Kosten des Vermieters (Paragraf 536a Abs. 2 BGB)
-
-- Schadensersatz (Paragraf 536a Abs. 1 BGB)
-
-- Außerordentliche Kündigung (Paragraf 543 Abs. 2 Nr. 1 BGB) bei nicht-Behebung wesentlicher Mängel
-
-- Klage auf Mangelbeseitigung (Paragraf 535 Abs. 1 Satz 2 BGB)
-
-## 4. Zurückbehaltungsrecht
-
-Soweit die Mangelbeseitigung weiterhin unterbleibt, behält sich die Mandantschaft die Geltendmachung eines Zurückbehaltungsrechts an der nicht durch Minderung erfassten Restmiete vor (Paragraf 320 BGB).
+Die Ansprüche auf Instandsetzung und gegebenenfalls Schadensersatz sowie auf Ersatz erforderlicher Aufwendungen nach § 536a Abs. 2 BGB bleiben vorbehalten. Ein zusätzliches Zurückbehaltungsrecht an der Restmiete wird mit dieser Berechnung nicht ausgeübt.
 
 Mit freundlichen Grüßen
 
-_______________________________
+[Name und Unterschrift]
 
-[Rechtsanwalt/Rechtsanwältin]
+## 5. Verwendungskontrolle
 
-## Verwendungskontrolle
-
-- Mangelbeginn, Anzeigezeitpunkt, Beeinträchtigung, Fotos, Zeugen und Zutrittsangebot konkretisieren.
-- Minderung, Zurückbehaltung, Vorschuss und Schadensersatz nicht vermischen.
-- Frist zur Mängelbeseitigung realistisch setzen und Zugang beweissicher gestalten.
-- Nebenkosten, Modernisierung und Eigenverschulden als Gegenargumente vorab prüfen.
+Prüfen Sie Kenntnis bei Vertragsschluss, Zeitpunkt und Zugang der Anzeige, Verantwortungsbereich und mögliche Ausschlüsse nach §§ 536 bis 536c BGB. Prüfen Sie vor einem Abzug das Rückstandsrisiko und erwägen Sie eine Zahlung unter Vorbehalt. Berücksichtigen Sie die Minderung bei der Betriebskostenabrechnung nur einmal.
 
 ---
 
-## Ausfüllfelder
+## 6. Ausfüllfelder
 
-- `[Mietername]`
-- `[Adresse Wohnung]`
-- `[Mangelbeschreibung]`
-- `[Mangel-Beginn]`
-- `[Minderungs-Prozentsatz]`
-- `[Frist Mangelbeseitigung]`
+`[Vermieter und Anschrift]` · `[Adresse]` · `[Vertragsdatum]` · `[Mieter]` · `[Beginn]` · `[konkreter Zustand]` · `[Räume]` · `[Häufigkeit und Dauer]` · `[Nutzungsfolgen]` · `[Fotos, Protokolle oder Zeugen]` · `[Summe]` · `[Prozentsatz]` · `[Tage mit Mangel]` · `[Kalendertage]` · `[Summe × Quote × Zeitanteil]` · `[Restbetrag]` · `[angemessenes Datum]` · `[Zutrittstermine]` · `[Kontakt]` · `[Name und Unterschrift]`

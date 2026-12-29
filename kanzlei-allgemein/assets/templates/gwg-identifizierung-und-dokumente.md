@@ -1,6 +1,6 @@
 # GwG-Identifizierung und Dokumente
 
-## Natürliche Person
+## 1. Natürliche Person
 
 - Name:
 - Geburtsdatum:
@@ -13,7 +13,7 @@
 - Ausweiskopie abgelegt:
 - Schutzstufe der Ablage:
 
-## Juristische Person / Personengesellschaft
+## 2. Juristische Person / Personengesellschaft
 
 - Firma:
 - Rechtsform:
@@ -26,23 +26,23 @@
 - Gesellschafterliste:
 - Transparenzregister / Strukturunterlagen:
 
-## Wirtschaftlich Berechtigte
+## 3. Wirtschaftlich Berechtigte
 
 | Name | Grundlage | Beteiligung / Kontrolle | Dokument | geprüft |
 | --- | --- | --- | --- | --- |
 |  | unmittelbar / mittelbar / Kontrolle / fiktiv |  |  |  |
 
-## Auftretende Personen
+## 4. Auftretende Personen
 
 | Name | Rolle | Vertretungsmacht | Identifizierung | Dokument |
 | --- | --- | --- | --- | --- |
 |  | Geschäftsführer / Mitarbeiter / Bevollmächtigter / Sonstiges |  |  |  |
 
-## Fehlende Unterlagen
+## 5. Fehlende Unterlagen
 
 - Unterlage, betroffene Person, Anforderungsdatum und Frist:
 
-## Ablage
+## 6. Ablage
 
 - Ordner:
 - Dateinamenstandard:

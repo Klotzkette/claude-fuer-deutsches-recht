@@ -1,5 +1,13 @@
 # Verbraucherschutzrecht Prüfer Tracker
 
+## 1. Vorgang und Nachweise
+
+Erfassen Sie für jeden Vorgang den konkreten Befund und die zugehörige Fundstelle. Kennzeichnen Sie fehlende Angaben als offen.
+
 | Vorgang | Rechtsgrundlage | Behörde/Gegner | Frist | Status | Risiko | Nächster Schritt |
 |---|---|---|---|---|---|---|
-| Beispiel | Live prüfen | offen | offen | Intake | Gelb | Akte sortieren |
+| [Vorgang] | [Norm und Fassung] | [Stelle] | [Datum] | [Stand] | [Folge] | [Maßnahme] |
+
+## 2. Entscheidung
+
+Aus [maßgeblicher Befund] folgt [konkrete Maßnahme]. [Name] übernimmt die Bearbeitung bis [Datum]. Die Frist ergibt sich aus [Quelle und Berechnung].

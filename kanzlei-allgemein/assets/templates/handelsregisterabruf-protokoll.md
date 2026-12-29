@@ -1,6 +1,6 @@
 # Handelsregisterabruf-Protokoll
 
-## Abruf
+## 1. Abruf
 
 - Quelle: handelsregister.de / unternehmensregister.de
 - Alternativquelle:
@@ -10,7 +10,7 @@
 - Zweck:
 - Modus: echt / simuliert / ungeprüft
 
-## Unternehmen
+## 2. Unternehmen
 
 - Firma:
 - Rechtsform:
@@ -20,7 +20,7 @@
 - Status:
 - Anschrift:
 
-## Trefferprüfung
+## 3. Trefferprüfung
 
 - Schreibvarianten geprüft:
 - Alte Firma geprüft:
@@ -28,7 +28,7 @@
 - Verwechslungsgefahr:
 - Konzern-/Markenname abweichend:
 
-## Vertretung
+## 4. Vertretung
 
 - Vertretungsberechtigte Personen:
 - Einzelvertretung:
@@ -36,7 +36,7 @@
 - Prokura:
 - Beschränkungen:
 
-## Dokumente
+## 5. Dokumente
 
 | Dokument | Datum | Datei | Verwendung |
 | --- | --- | --- | --- |
@@ -45,7 +45,7 @@
 | Gesellschafterliste |  |  |  |
 | Gesellschaftsvertrag |  |  |  |
 
-## Verwendung im Workflow
+## 6. Verwendung im Workflow
 
 - Klage-Parteibezeichnung:
 - Vertragsrubrum:
@@ -54,7 +54,7 @@
 - Anlage:
 - Unsicherheiten:
 
-## Warnlogik
+## 7. Warnlogik
 
 - Status: `STOPP` / `WARNUNG` / `DURCHLAUF`
 - Stopper:

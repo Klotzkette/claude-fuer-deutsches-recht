@@ -1,24 +1,24 @@
 # E-Rechnung, GoBD und Billing
 
-## Rechnungsstamm
+## 1. Rechnungsstamm
 
 | Feld | Inhalt | Status |
 | --- | --- | --- |
 | Rechnungsnummer |  | offen, vor Versand eindeutig vergeben |
 | Mandant |  | offen, mit Engagement Letter abgleichen |
-| Aktenzeichen |  | offen, Kanzleiakte pruefen |
+| Aktenzeichen |  | offen, Kanzleiakte prüfen |
 | Leistungszeitraum |  | offen, Timesheet-Schnitt abgleichen |
 | Umsatzsteuerlogik | Inland / EU / Drittland / Reverse Charge / befreit | offen, steuerliche Behandlung freigeben |
-| Format | PDF / XRechnung / ZUGFeRD | offen, Empfaengeranforderung pruefen |
+| Format | PDF / XRechnung / ZUGFeRD | offen, Empfängeranforderung prüfen |
 | Export | DATEV / CSV / manuell | offen, Buchhaltungsweg festlegen |
 
-## Leistungspositionen
+## 2. Leistungspositionen
 
 | Datum | Fee Earner | Workstream | Tätigkeit | Dauer | Satz | Betrag | Narrative | Beleg |
 | --- | --- | --- | --- | ---: | ---: | ---: | --- | --- |
 |  |  |  |  |  |  |  |  |  |
 
-## XRechnung-Datenblock
+## 3. XRechnung-Datenblock
 
 | Pflichtfeld | Wert | Quelle |
 | --- | --- | --- |
@@ -30,7 +30,7 @@
 | Line item net amount |  |  |
 | VAT category |  |  |
 
-## GoBD-Protokoll
+## 4. GoBD-Protokoll
 
 - Rechnungsnummer fortlaufend und nicht doppelt vergeben.
 - Jede Änderung protokolliert.

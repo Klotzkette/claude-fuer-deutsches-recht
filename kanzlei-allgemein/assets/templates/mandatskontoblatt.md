@@ -1,6 +1,6 @@
 # Mandatskontoblatt
 
-## Stammdaten
+## 1. Stammdaten
 
 - Akte:
 - Mandant:
@@ -12,7 +12,7 @@
 - Zahlungsweg:
 - Verwendungszweck:
 
-## Honorar
+## 2. Honorar
 
 - RVG:
 - Stundenhonorar:
@@ -24,7 +24,7 @@
 - Haftungsbegrenzung:
 - Mandatsvereinbarung unterschrieben:
 
-## Buchhaltung
+## 3. Buchhaltung
 
 - Vorschussrechnung:
 - Offener Posten:
@@ -33,7 +33,7 @@
 - E-Rechnung erforderlich:
 - GoBD-Ablage:
 
-## GwG und Annahme
+## 4. GwG und Annahme
 
 - Konfliktcheck:
 - GwG-Anwendbarkeit:

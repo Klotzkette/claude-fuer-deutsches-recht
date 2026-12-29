@@ -1,6 +1,6 @@
 # Powerdraft Rüge und Nachprüfung
 
-## Rüge
+## 1. Rüge
 
 1. Verfahren, Vergabestelle, Aktenzeichen.
 2. Betroffenheit und Interesse am Auftrag.
@@ -9,7 +9,7 @@
 5. Abhilfeverlangen.
 6. Frist- und Zuschlagswarnung.
 
-## Nachprüfungsantrag
+## 2. Nachprüfungsantrag
 
 1. Beteiligte.
 2. Anträge.

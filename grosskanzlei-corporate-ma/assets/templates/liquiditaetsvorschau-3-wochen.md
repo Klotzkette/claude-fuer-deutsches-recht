@@ -6,13 +6,13 @@
 | Woche 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | nicht beurteilbar |  |
 | Woche 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | nicht beurteilbar |  |
 
-## Annahmenbuch
+## 1. Annahmenbuch
 
 | Annahme | Betrag | Fälligkeit | Wahrscheinlichkeit | Quelle | Prüfer |
 | --- | ---: | --- | --- | --- | --- |
 |  |  |  |  |  |  |
 
-## Pflichtfragen
+## 2. Pflichtfragen
 
 - Welche Zahlungen sind bereits überfällig?
 - Gibt es gestundete, titulierte oder bestrittene Forderungen?

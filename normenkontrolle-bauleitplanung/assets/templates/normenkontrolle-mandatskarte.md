@@ -42,7 +42,7 @@
 | Plan-Typ | □ qualifiziert □ einfach □ vorhabenbezogen □ Innenentwicklung |
 | Aufstellungsbeschluss | __.__.20__ |
 | Bekanntmachung Aufstellung | __.__.20__ |
-| Förmliche Auslegung | __.__.20__ bis __.__.20__ |
+| Veröffentlichung im Internet | __.__.20__ bis __.__.20__ |
 | Satzungsbeschluss | __.__.20__ |
 | Bekanntmachung Satzung | __.__.20__ |
 | Vorhabenträger | |
@@ -82,18 +82,20 @@
 
 ## 9. Fehler-Audit Übersicht
 
-### Formell
+### 9.1. Formell
+
 - [ ] Bekanntmachung Anstoßfunktion
-- [ ] Auslegung Dauer / Identität
-- [ ] Erneute Auslegung § 4a Abs. 3 BauGB
+- [ ] Internetveröffentlichung, Dauer, Identität und ergänzende Zugangsmöglichkeit
+- [ ] Erneute Veröffentlichung und Beteiligung § 4a Abs. 3 BauGB
 - [ ] Behördenbeteiligung § 4 BauGB
-- [ ] Online-Veröffentlichung § 4a Abs. 4 BauGB
+- [ ] Zusätzlicher Zugang und Landesportal nach § 3 Abs. 2 BauGB
 - [ ] Umweltbericht Vollständigkeit
 - [ ] Beschluss / Identität Planfassung
 
-### Materiell
+### 9.2. Materiell
+
 - [ ] § 1 Abs. 3 BauGB Erforderlichkeit
-- [ ] § 8 Abs. 2 BauGB Anpassungsgebot
+- [ ] § 8 Abs. 2 BauGB Entwicklungsgebot
 - [ ] § 1 Abs. 7 BauGB Abwägungsausfall
 - [ ] § 1 Abs. 7 BauGB Abwägungsdefizit
 - [ ] § 1 Abs. 7 BauGB Fehlgewichtung
@@ -101,7 +103,7 @@
 - [ ] § 1a Abs. 3 BauGB Eingriffsregelung
 - [ ] § 44 BNatSchG Artenschutz
 - [ ] § 50 BImSchG / DIN 18005 Lärm
-- [ ] Art. 47 BayBO Stellplätze
+- [ ] Örtliche Stellplatzsatzung und einschlägiges Landesrecht
 
 ## 10. Strategische Entscheidungen
 
@@ -125,3 +127,7 @@
 ____________________
 ____________________
 ____________________
+
+## 13. Zeitlicher Maßstab
+
+Prüfen Sie die bei Verfahrensbeginn maßgebliche Gesetzesfassung und die Überleitungsvorschriften. Dokumentieren Sie Bekanntmachung, Dauer und Zugänglichkeit. Für eine erneute Beteiligung prüfen Sie, ob eine Änderung offensichtlich keine Belange erstmals oder stärker berührt. Berechnen Sie die Antragsfrist des § 47 Abs. 2 VwGO und die Rügefrist des § 215 BauGB getrennt. Prüfen Sie bei Letzterer den Hinweis und die schriftliche Darlegung gegenüber der Gemeinde.

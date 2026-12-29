@@ -11,6 +11,8 @@ import modefuchs_erhaltungsfassungen as modefuchs
 from readme_editions_500 import before_platform500
 
 FORMULARE = Path("quality/plugin-consolidation/2026-12-22-formulare")
+FORMATVORLAGEN = Path("quality/plugin-consolidation/2026-12-29-formatvorlagen")
+FORMATVORLAGEN_SHA256 = "9ccbd4443fa7cfab8bfc585a10d132091e2fa045445c9c6eb6fa9796108b4dba"
 FORMULARE_SHA256 = "1f24d47c9308702b339e5d5415b8c93eb3d1f2560ef4f4d0ef91b9fa78567894"
 ZITIERWEISE = Path("quality/plugin-consolidation/2026-12-29-zitierweise")
 ZITIERWEISE_SHA256 = "7a306858b55dfc57cc72a0e2fdd3f0c3ddeb47fc50038082edfe06f18def158e"
@@ -43,7 +45,7 @@ NEURALIS_VERWEISE = {
 }
 
 
-@lru_cache(maxsize=6)
+@lru_cache(maxsize=8)
 def _lesen(pfad, groesse, mtime, ctime, erwartet):
     data = pfad.read_bytes()
     if sha256(data).hexdigest() != erwartet:
@@ -171,8 +173,28 @@ def formular_vorfassung(ort, nachweis, name, data):
     return alt
 
 
+def formatvorlagenbeleg(root, name):
+    if not (name.startswith("testakten/formatvorlagen-paradebeispiele/") or
+            name.startswith("docs/experimentell/vorlagensammlung-recht/") and name.endswith(".zip")):
+        return None
+    ort = root / FORMATVORLAGEN
+    if ort.is_dir():
+        return geprueft(ort / "bestand.json", FORMATVORLAGEN_SHA256)["dateien"].get(name)
+    return None
+
+
+def vor_formatvorlagen(root, name, data):
+    """Vor dem Zitierleitfaden zuerst die jüngere Vorlagenausgabe zurückführen."""
+    if not formatvorlagenbeleg(root, name):
+        return data
+    ort = root / FORMATVORLAGEN
+    nachweis = geprueft(ort / "bestand.json", FORMATVORLAGEN_SHA256)
+    return formular_vorfassung(ort, nachweis, name, data)
+
+
 def vor_formularsuche(root, name, data):
     """Rekonstruiert beide Kataloge und neun Archive vor der Ausgabe v4.93.0."""
+    data = vor_formatvorlagen(root, name, data)
     beleg = formularbeleg(root, name)
     if not beleg:
         return data

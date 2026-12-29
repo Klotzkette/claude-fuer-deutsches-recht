@@ -1,10 +1,10 @@
 # Sachstandsbericht an das Vollstreckungsgericht
 
-## Berichtszeitraum
+## 1. Berichtszeitraum
 
 [Datum bis Datum]
 
-## Stand
+## 2. Stand
 
 - Besitz und Objekt: [ ]
 - Mieten und Rückstände: [ ]
@@ -13,7 +13,7 @@
 - Konto und Saldo: [ ]
 - Entscheidungsbedarf: [ ]
 
-## Anlagen
+## 3. Anlagen
 
 - Rent Roll
 - Kontoauszug

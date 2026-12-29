@@ -216,7 +216,7 @@ Rechtsanwalt / Rechtsanwältin [Name]
 
 2. Rechenweg Annahmeverzugs-Saldo als Verhandlungsdruck
 
-2.1 Erster Schritt — Monatssoll fortschreiben: Ab dem [Beendigungstermin laut Kündigung] läuft je Monat das Bruttosoll [Betrag in EUR] auf; aufgelaufen bis zum [Stichtag]: [Anzahl Monate] × [Betrag in EUR] = [Betrag in EUR] brutto.
+2.1 Prüfen Sie für jeden Zeitraum ab [Tag nach dem Kündigungstermin], ob die Beklagte bei fortbestehendem Arbeitsverhältnis in Annahmeverzug geraten ist (§§ 293 ff., 615 BGB). Belegen Sie Leistungsfähigkeit, Leistungswillen und das erforderliche oder entbehrliche Angebot. Das Bruttosoll bis [Stichtag] beträgt [Monate und Zeitanteile] × [Monatsentgelt] Euro.
 
 2.2 Zweiter Schritt — Anrechnungen absetzen: Anderweitiger Verdienst [Betrag in EUR] brutto und bezogenes Arbeitslosengeld [Betrag in EUR] netto (Anspruchsübergang nach § 115 SGB X) werden abgesetzt: Verzugssaldo [Betrag in EUR]; die Erwerbsbemühungen sind je Monat dokumentiert, um dem Einwand böswilligen Unterlassens nach § 11 Nr. 2 KSchG zu begegnen.
 

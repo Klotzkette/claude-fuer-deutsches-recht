@@ -1,6 +1,6 @@
 # Vertragsentwurf-Playbook
 
-## Deal Snapshot
+## 1. Deal Snapshot
 
 - Vertragstyp:
 - Parteien:
@@ -14,7 +14,7 @@
 - Datenschutz:
 - Anlagen:
 
-## Register- und Vertretungsprüfung
+## 2. Register- und Vertretungsprüfung
 
 - Handelsregisterquelle:
 - Abrufzeitpunkt:
@@ -25,7 +25,7 @@
 - Status:
 - Offene Registerfragen:
 
-## Klauselstruktur
+## 3. Klauselstruktur
 
 1. Parteien und Präambel.
 2. Vertragsgegenstand.
@@ -41,13 +41,13 @@
 12. Datenherausgabe und Exit.
 13. Schlussbestimmungen.
 
-## Verhandlungslogik
+## 4. Verhandlungslogik
 
 | Thema | Mandantenziel | Gegenseitige Position | Vorschlag | Ampel |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
-## Anlagenlogik
+## 5. Anlagenlogik
 
 - Leistungsbeschreibung:
 - Preisblatt:
@@ -57,7 +57,7 @@
 - Migrationsplan:
 - Exit-Plan:
 
-## Offene Verhandlungspunkte
+## 6. Offene Verhandlungspunkte
 
 | Punkt | Position Mandant | Risiko | Vorschlag |
 | --- | --- | --- | --- |

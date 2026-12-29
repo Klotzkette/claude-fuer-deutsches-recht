@@ -1,98 +1,43 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# AGB-Prüfraster nach Paragrafen 305-310 BGB (B2B / B2C)
+# Prüfung einer AGB-Klausel im Geschäfts- und Verbraucherverkehr
 
-*Diese Vorlage liefert ein strukturiertes Prüfraster für Allgemeine Geschäftsbedingungen — für juristische Sichtkontrolle und Erstdraft. Felder in [Klammern] vor Verwendung ausfüllen.*
+## 1. Vertrag und Wortlaut
 
-## Mandant / Sachverhalt
+[Mandant] ist [Verwender oder Vertragspartner]. Gegenstand ist [Vertragstyp] in der Fassung vom [Datum]. Die zu prüfende Klausel lautet „[vollständiger Wortlaut]“. Halten Sie die Fassung bei Vertragsschluss und die Begleitumstände fest.
 
-Mandant: [Name + Funktion: Verwender / Klauselgegner]
+## 2. Anwendungsbereich und Einbeziehung
 
-Vertragstyp: [Kaufvertrag, Dienstvertrag, Werkvertrag, Lizenz, etc.]
+Klären Sie, wer die Klausel gestellt hat und ob sie für mehrere Verträge vorformuliert war. Berücksichtigen Sie bei Verbraucherverträgen § 310 Abs. 3 BGB auch bei einmaliger Verwendung. Prüfen Sie Hinweis, zumutbare Kenntnisnahme und Einverständnis nach § 305 Abs. 2 BGB. Im Unternehmerverkehr gelten die Besonderheiten des § 310 Abs. 1 BGB.
 
-Adressat der AGB: [B2B / B2C / Mischklientel]
+## 3. Vorrang und Auslegung
 
-Anwendungsbereich: [Branche, Region]
+Welche Individualabrede geht nach § 305b BGB vor? Belegen Sie deren Inhalt mit [Nachweis]. Prüfen Sie Überraschung und nach Auslegung verbleibende Zweifel nach § 305c BGB. Auch eine doppelte Schriftformklausel beseitigt den Vorrang der Individualabrede nicht.
 
-## 1. Einbeziehung (Paragraf 305 II BGB)
+## 4. Inhaltskontrolle
 
-- [ ] Ausdrücklicher Hinweis bei Vertragsschluss erkennbar
+### 4.1. Prüfungsmaßstab
 
-- [ ] Zumutbare Kenntnisnahme möglich (lesbar, abrufbar)
+Grenzen Sie Leistungsbeschreibung und kontrollfähige Nebenabrede nach § 307 Abs. 3 BGB ab. Prüfen Sie das Transparenzgebot gesondert. Ordnen Sie den konkreten Klauseltyp zunächst §§ 309 und 308 BGB und anschließend § 307 BGB zu. Im Unternehmerverkehr beachten Sie § 310 Abs. 1 BGB einschließlich der Sonderregeln für Zahlungsfristen. Berücksichtigen Sie Handelsgebräuche.
 
-- [ ] Einverständnis konkludent möglich
+### 4.2. Einzelrisiken
 
-- [ ] B2B: Hinweispflichten reduziert (Paragraf 310 I BGB)
+Prüfen Sie bei Haftungsausschlüssen Personenschäden, grobes Verschulden und wesentliche Vertragspflichten getrennt. Untersuchen Sie bei Preisänderungen Anlass, Berechnung und Weitergabe von Kostensenkungen. Ein Index allein belegt keine Wirksamkeit.
 
-- [ ] Online-AGB: Click-Wrap dokumentiert; Speicherbarkeit gegeben
+Klären Sie bei Aufrechnungsverboten den Schutz unbestrittener und rechtskräftig festgestellter Forderungen sowie den Zusammenhang der Gegenansprüche. Benennen Sie für Vertragsstrafen den konkreten Auslöser und prüfen Sie, ob § 309 Nr. 6 BGB ihn erfasst. Messen Sie Änderungsvorbehalte an § 308 Nr. 4 BGB.
 
-## 2. Vorrang Individualabrede (Paragraf 305b BGB)
+## 5. Rechtsfolgen und Empfehlung
 
-- [ ] Konkurrierende Individualabreden geprüft
+Bei Nichteinbeziehung oder Unwirksamkeit bleibt der Vertrag grundsätzlich bestehen. An die Stelle der Klausel tritt im Regelfall das Gesetz (§ 306 BGB). Prüfen Sie eine unzumutbare Härte, sprachliche Teilbarkeit und das Verbot geltungserhaltender Reduktion.
 
-- [ ] Bei Widerspruch: Individualabrede setzt sich durch
+Die Bewertung lautet [Risiko mit Gründen]. Ich empfehle [Ersatztext oder Streichung]. Die verbleibenden Unsicherheiten betreffen [Streitfragen]. Prüfen Sie gesondert Unterlassungsansprüche nach dem UKlaG.
 
-## 3. Inhaltskontrolle Stufe 1 — Verbotskataloge
+## 6. Verwendungskontrolle
 
-- [ ] Paragraf 309 BGB (Klauselverbote ohne Wertung) überprüft — gilt bei B2C-AGB direkt; bei B2B Indizwirkung
-
-- [ ] Paragraf 308 BGB (Klauselverbote mit Wertungsmöglichkeit)
-
-## 4. Inhaltskontrolle Stufe 2 — Generalklausel Paragraf 307 BGB
-
-- [ ] Unangemessene Benachteiligung gegen Treu und Glauben? (Paragraf 307 I S. 1 BGB)
-
-- [ ] Transparenzgebot: Paragraf 307 I S. 2 BGB — Klausel klar und verständlich?
-
-- [ ] Abweichung vom wesentlichen Grundgedanken einer gesetzlichen Regelung? (Paragraf 307 II Nr. 1 BGB)
-
-- [ ] Beschränkung wesentlicher Rechte/Pflichten? (Paragraf 307 II Nr. 2 BGB — Kardinalpflichten)
-
-## 5. Risikoampel (Standard-Klausel-Typen)
-
-Haftungsbeschränkung: [ROT bei vollständigem Ausschluss / GRÜN bei Kardinalpflicht-Haftung erhalten]
-
-Vergütungsanpassung: [ROT bei einseitig + ohne Anlass / GRÜN bei Index gebunden]
-
-Aufrechnungsverbot B2C: [ROT generell / GRÜN bei unstreitig / rechtskräftig]
-
-Vertragsstrafe B2C: [ROT generell unzulässig / B2B Indizwirkung von Paragraf 309 Nr. 6 BGB]
-
-Schriftformklausel: [Vorsicht: doppelte Schriftform meist unwirksam, BGH-Linie]
-
-Änderungsvorbehalt: [ROT bei einseitig ohne Triftgrund / GRÜN bei zumutbaren Anpassungsgründen]
-
-## 6. Rechtsfolge bei Unwirksamkeit
-
-Paragraf 306 BGB: nicht-Einbeziehung; Vertrag im Übrigen wirksam; Rückfall auf gesetzliche Regelung. Keine geltungserhaltende Reduktion (BGH st. Rspr.).
-
-## 7. UKlaG-Risiko
-
-Bei B2C-AGB: Verbandsklage-Risiko durch Verbraucherzentralen (Paragrafen 1 ff. UKlaG); ggf. Unterlassungspflicht + Vertragsstrafenvereinbarung mit Verband.
-
-## Ergebnis und Empfehlung
-
-Gesamteinschätzung: [GRÜN / ORANGE / ROT]
-
-Konkrete Änderungsempfehlungen: [Liste]
-
-Reststreit-Punkte: [Liste]
-
-Risiko UKlaG: [hoch/mittel/niedrig]
-
-## Verwendungskontrolle
-
-- Klauseltyp, Einbeziehungsweg, Verbraucher- oder Unternehmerbezug und Überraschungsrisiko getrennt prüfen.
-- Jede rote Klausel mit konkreter Ersatzfassung und kurzer Begründung nach Paragraf 307, 308 oder 309 BGB versehen.
-- Transparenz, Kardinalpflichten, Laufzeit, Preisanpassung und Haftung nicht in einer Sammelwertung vermischen.
-- Branchenspezifische Sonderregeln und zwingendes Recht vor Freigabe gegenprüfen.
+Vergleichen Sie Angebot, Vertragsurkunde, Bestellablauf und tatsächlich verwendete AGB. Halten Sie Entscheidung, Freigabe und Zeitpunkt der Umstellung fest.
 
 ---
 
-## Ausfüllfelder
+## 7. Ausfüllfelder
 
-- `[Mandant + Funktion]`
-- `[Vertragstyp]`
-- `[B2C/B2B-Status]`
-- `[Branche]`
-- `[Konkrete Klauseltexte einsetzen]`
+`[Mandant]` · `[Verwender oder Vertragspartner]` · `[Vertragstyp]` · `[Datum]` · `[vollständiger Wortlaut]` · `[Nachweis]` · `[Risiko mit Gründen]` · `[Ersatztext oder Streichung]` · `[Streitfragen]`

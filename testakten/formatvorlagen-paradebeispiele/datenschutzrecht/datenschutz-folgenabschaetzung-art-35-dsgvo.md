@@ -2,7 +2,7 @@
 
 # Datenschutz-Folgenabschätzung (Art. 35 DSGVO)
 
-*Diese Vorlage strukturiert eine DSFA nach Art. 35 DSGVO. Pflicht bei wahrscheinlich hohem Risiko für Rechte und Freiheiten betroffener Personen (siehe Aufsichtsbehörden-Liste).*
+Führen Sie vor Beginn der Verarbeitung eine Datenschutz-Folgenabschätzung durch, wenn die Verarbeitung voraussichtlich ein hohes Risiko für die Rechte und Freiheiten natürlicher Personen mit sich bringt. Dokumentieren Sie die Schwellenprüfung nach Art. 35 DSGVO.
 
 ## 1. Beschreibung der Verarbeitung
 
@@ -12,7 +12,7 @@ Verarbeitungstätigkeit: [Name]
 
 Zweck: [konkret]
 
-Rechtsgrundlage: [Art. 6 I lit. a / b / c / e / f DSGVO; Art. 9 II lit. ? bei besonderen Kategorien]
+Die Verarbeitung stützt sich auf [Rechtsgrundlage nach Art. 6 Abs. 1 DSGVO]. Für besondere Kategorien kommt [Ausnahme nach Art. 9 Abs. 2 DSGVO] hinzu.
 
 Datenkategorien: [Bestand, Nutzungsdaten, Bewegungsprofile, Gesundheitsdaten, biometrische Daten, KI-Modelldaten...]
 
@@ -30,7 +30,7 @@ Internationale Übermittlung: [SCC, Angemessenheitsbeschluss, BCR]
 
 - Gibt es mildere Mittel (Pseudonymisierung, Aggregation, Minimierung)?
 
-- Sind die Daten dem Zweck angemessen, erheblich und auf das notwendige Maß beschränkt? (Art. 5 I c)
+- Sind die Daten dem Zweck angemessen, erheblich und auf das notwendige Maß beschränkt? (Art. 5 Abs. 1 Buchst. c DSGVO)
 
 ## 3. Risikoanalyse
 
@@ -44,7 +44,7 @@ Risiken für Betroffene (Beispiele):
 
 - Schwer messbare Folgen (insbes. besondere Datenkategorien)
 
-Skala: Eintrittswahrscheinlichkeit [niedrig/mittel/hoch] x Schadensschwere [niedrig/mittel/hoch] = Risikoampel.
+Bewerten Sie Eintrittswahrscheinlichkeit und Schadensschwere für jedes Risiko vor und nach den Maßnahmen. Begründen Sie die Einstufung [niedrig, mittel oder hoch].
 
 ## 4. Geplante Maßnahmen (Art. 32 DSGVO)
 
@@ -56,11 +56,11 @@ Verfahrensgarantien: [Betroffenenrechte: Auskunft, Berichtigung, Löschung, Wide
 
 ## 5. Konsultation
 
-- Datenschutzbeauftragter eingebunden (Paragraf 38 BDSG / Art. 35 II DSGVO)
+- Holen Sie den Rat des Datenschutzbeauftragten ein, sofern einer benannt wurde (Art. 35 Abs. 2 DSGVO).
 
-- Betroffene oder Vertreter angehört (Art. 35 IX)
+- Dokumentieren Sie gegebenenfalls die Stellungnahmen Betroffener oder ihrer Vertretung und begründen Sie einen Verzicht (Art. 35 Abs. 9 DSGVO).
 
-- Bei verbleibendem hohen Restrisiko trotz Maßnahmen: Konsultation Aufsichtsbehörde (Art. 36)
+- Konsultieren Sie bei verbleibendem hohem Risiko vor Beginn der Verarbeitung die Aufsichtsbehörde (Art. 36 DSGVO).
 
 ## 6. Restrisiko-Bewertung und Ergebnis
 
@@ -70,19 +70,12 @@ Entscheidung: [Verarbeitung zulässig / Konsultation Aufsichtsbehörde / Verarbe
 
 Folgepflicht: regelmäßige Überprüfung; Reevaluation bei Änderungen.
 
-## Verwendungskontrolle
+## 7. Verwendungskontrolle
 
-- Verarbeitungsvorgang, Zweck, Rechtsgrundlage, Datenkategorien, Betroffene und Empfänger vollständig erfassen.
-- Erforderlichkeit, Verhältnismäßigkeit, Schutzbedarf und Restrisiko nicht vermischen.
-- TOMs, Löschfristen, Rollenverteilung, Drittlandbezug und Auftragsverarbeitung gesondert dokumentieren.
-- Bei hohem Restrisiko Konsultationsbedarf der Aufsichtsbehörde ausdrücklich entscheiden.
+Halten Sie Verarbeitungszweck, Rechtsgrundlage, Datenarten und Empfänger fest. Begründen Sie Erforderlichkeit und Verhältnismäßigkeit. Dokumentieren Sie Schutzmaßnahmen, Rollen, Auftragsverarbeitung, Drittlandbezug, Löschfristen und Restrisiko getrennt. Prüfen Sie vor dem Start die Konsultationspflicht und legen Sie einen Termin zur Neubewertung fest.
 
 ---
 
-## Ausfüllfelder
+## 8. Ausfüllfelder
 
-- `[Verantwortlicher + DSB]`
-- `[Verarbeitungstätigkeit]`
-- `[Rechtsgrundlage]`
-- `[Datenkategorien]`
-- `[Empfänger]`
+`[Name + Anschrift + DSB]` · `[Name]` · `[konkret]` · `[Rechtsgrundlage nach Art. 6 Abs. 1 DSGVO]` · `[Ausnahme nach Art. 9 Abs. 2 DSGVO]` · `[Mitarbeiter, Kunden, Patienten, Minderjährige, vulnerable Personen]` · `[Innerhalb EWR, Drittland, Auftragsverarbeiter]` · `[konkret + Löschkonzept]` · `[SCC, Angemessenheitsbeschluss, BCR]` · `[niedrig, mittel oder hoch]` · `[Schulung, AVV-Pflicht-Check, Rollenkonzept, Notfallplan]` · `[niedrig/mittel/hoch]`

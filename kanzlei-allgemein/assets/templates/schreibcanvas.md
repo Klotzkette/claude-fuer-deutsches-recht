@@ -1,14 +1,14 @@
 # Schreib-Canvas
 
-## Rohtext
+## 1. Rohtext
 
 >
 
-## Verbesserter Vorschlag
+## 2. Verbesserter Vorschlag
 
 >
 
-## Substanzcheck
+## 3. Substanzcheck
 
 - Tatsachenkern:
 - Datum / Zeitraum:
@@ -22,13 +22,13 @@
 - Zeitnarrativ:
 - Rechnung oder Kostenfolge:
 
-## Freundlicher Hinweis
+## 4. Freundlicher Hinweis
 
 - Kurzbefund:
 - Vorschlag:
 - Rückfrage:
 
-## Offene Karten
+## 5. Offene Karten
 
 | Karte | Inhalt | Status |
 | --- | --- | --- |

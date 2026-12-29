@@ -4,14 +4,14 @@ An das Restrukturierungsgericht
 
 Die Schuldnerin zeigt ein Restrukturierungsvorhaben an.
 
-## Schuldnerin
+## 1. Schuldnerin
 
-## Restrukturierungsziel
+## 2. Restrukturierungsziel
 
-## Stand der Verhandlungen
+## 3. Stand der Verhandlungen
 
-## Beabsichtigte Instrumente
+## 4. Beabsichtigte Instrumente
 
-## Anlagen
+## 5. Anlagen
 
-## Offene Punkte
+## 6. Offene Punkte

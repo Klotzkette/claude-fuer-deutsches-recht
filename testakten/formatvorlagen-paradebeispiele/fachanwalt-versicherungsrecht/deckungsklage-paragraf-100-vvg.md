@@ -1,8 +1,8 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Deckungsklage Haftpflichtversicherung (Paragraf 100 VVG)
+# Deckungsklage Haftpflichtversicherung
 
-An das Landgericht [Sitz Versicherer]
+An [sachlich und örtlich zuständiges Gericht]
 
 [Anschrift]
 
@@ -24,15 +24,15 @@ wegen Versicherungsleistung aus Haftpflichtversicherung
 
 Streitwert: [Betrag] EUR
 
-## Anträge
+## 1. Anträge
 
-1. Die Beklagte wird verurteilt, an den Kläger [Betrag] EUR nebst Zinsen in Höhe von 5 Prozentpunkten über dem Basiszinssatz seit [Verzugsdatum] zu zahlen.
+Es wird festgestellt, dass die Beklagte dem Kläger wegen der von [Anspruchsteller] aus [Ereignis, Datum und Anspruchsschreiben] erhobenen Forderung Versicherungsschutz nach [Versicherungsschein und Bedingungen] zu gewähren hat.
 
-2. Es wird festgestellt, dass die Beklagte verpflichtet ist, den Kläger von der gegen ihn vom [Geschädigter Name] geltend gemachten Schadensersatzforderung aus dem Schadensereignis vom [Datum] freizustellen (Paragraf 100 VVG).
+Das Feststellungsinteresse folgt aus der Deckungsablehnung bei noch ungeklärter Haftpflicht (§ 256 Abs. 1 ZPO).
 
-3. Die Beklagte trägt die Kosten des Rechtsstreits.
+Die Beklagte trägt die Kosten des Rechtsstreits.
 
-## Sachverhalt
+## 2. Sachverhalt
 
 Der Kläger unterhält bei der Beklagten den Haftpflichtversicherungsvertrag Nr. [Pol.-Nr.] (Anlage K1).
 
@@ -40,27 +40,27 @@ Am [Schadensdatum] ereignete sich folgender versicherter Schadensfall: [Schilder
 
 Mit Schreiben vom [Meldedatum] hat der Kläger den Schadensfall der Beklagten gemeldet (Anlage K2).
 
-Die Beklagte hat die Deckung mit Schreiben vom [Ablehnungsdatum] abgelehnt (Anlage K3) mit folgender Begründung: [Ablehnungsgrund, z. B. Obliegenheitsverletzung Paragraf 28 VVG, Anzeigepflichtverletzung Paragraf 19 VVG, Ausschluss].
+Die Beklagte hat die Deckung mit Schreiben vom [Ablehnungsdatum] abgelehnt (Anlage K3) mit folgender Begründung: [Ablehnungsgrund, z. B. Obliegenheitsverletzung § 28 VVG, Anzeigepflichtverletzung § 19 VVG, Ausschluss].
 
-## Rechtliche Würdigung
+## 3. Rechtliche Würdigung
 
-### 1. Versicherungsfall liegt vor
+### 3.1. Versicherungsfall liegt vor
 
-Der Anspruch ergibt sich aus dem Versicherungsvertrag i. V. m. Paragraf 100 VVG. Der Versicherungsfall (Schadensereignis im Geltungsbereich der Police) ist eingetreten.
+Die Police erfasst [versichertes Risiko und Zeitraum]. Nach § 100 VVG schuldet die Beklagte die Abwehr unbegründeter und die Freistellung von begründeten Ansprüchen.
 
-### 2. Keine Leistungsausschlüsse
+### 3.2. Keine Leistungsausschlüsse
 
-[Wenn Obliegenheitsverletzung gerügt: Belehrungserfordernis Paragraf 28 IV VVG; Kausalitätsgegenbeweis; BGH IV. Zivilsenat-Linie, live verifizieren.]
+Der geltend gemachte Ausschluss greift aus [Tatsachen und Auslegung] nicht ein. Zur Obliegenheit, zum Verschulden und zur Kausalität nach § 28 VVG ergibt sich [Vortrag].
 
-[Wenn Anzeigepflichtverletzung gerügt: Arglist Paragraf 22 VVG; Belehrung Paragraf 19 V VVG; BGH IV ZR 104/17 v. 04.04.2018, live verifizieren.]
+Die vorvertraglichen Fragen und die Belehrung nach § 19 VVG ergeben sich aus [Anlage und Inhalt].
 
-### 3. Fälligkeit nach Paragraf 14 VVG
+### 3.3. Leistungsstadium
 
-Mit Abschluss der zur Feststellung des Versicherungsfalls und des Leistungsumfangs erforderlichen Erhebungen ist die Leistung fällig geworden. Verzug ist mit Ablauf der mit Mahnschreiben vom [Datum] gesetzten Frist eingetreten.
+Der Haftpflichtanspruch ist noch nicht bindend festgestellt. Die Abwehr ist bereits jetzt geschuldet. Die Fälligkeit einer späteren Freistellung oder Erstattung richtet sich nach § 106 VVG.
 
-## Beweismittel
+## 4. Beweismittel
 
-Anlagen K1-K3, Zeugen [Namen, Adressen], Sachverständigengutachten (Paragraf 287 ZPO), Parteivernehmung.
+Die Anlagen K1 bis K3 belegen Vertrag, Meldung und Ablehnung. Zur streitigen Tatsache [Tatsache] wird die Vernehmung von [Zeuge und Anschrift] beantragt.
 
 [Ort], [Datum]
 
@@ -68,23 +68,12 @@ _______________________________
 
 [Anwalt]
 
-## Verwendungskontrolle
+## 5. Verwendungskontrolle
 
-- Versicherungsnehmer, Risikoort, Versicherungsfall, Deckungszeitraum und Obliegenheiten aus Police und Nachträgen ableiten.
-- Ablehnungsschreiben nach Deckungsgrund, Ausschluss, Obliegenheit, Kausalität und Fristfolge zerlegen.
-- Feststellungs- oder Leistungsklage sowie Nebenforderungen bewusst wählen.
-- Schadenunterlagen, Korrespondenz, Gutachten und Fristen chronologisch in Anlagen bringen.
+Prüfen Sie Vertrag, Nachträge, Versicherungsfall, Risikoort, Obliegenheiten und Deckungszeitraum. Ordnen Sie die Einwände des Versicherers jeweils ihren Voraussetzungen zu. Wählen Sie Antrag und Nebenforderungen passend zum Stand des Haftpflichtverfahrens. Legen Sie die Belege chronologisch vor.
 
 ---
 
-## Ausfüllfelder
+## 6. Ausfüllfelder
 
-- `[Kläger Name + Anschrift]`
-- `[Versicherer]`
-- `[Sitz Versicherer]`
-- `[Pol.-Nr.]`
-- `[Schadensdatum]`
-- `[Geschädigter]`
-- `[Schadensbetrag]`
-- `[Verzugsdatum]`
-- `[Ablehnungsdatum + -grund]`
+`[sachlich und örtlich zuständiges Gericht]` · `[Anschrift]` · `[Kläger Name]` · `[Anwalt]` · `[Versicherer-Gesellschaft]` · `[Name]` · `[Betrag]` · `[Anspruchsteller]` · `[Ereignis, Datum und Anspruchsschreiben]` · `[Versicherungsschein und Bedingungen]` · `[Pol.-Nr.]` · `[Schadensdatum]` · `[Schilderung]` · `[Meldedatum]` · `[Ablehnungsdatum]` · `[versichertes Risiko und Zeitraum]` · `[Tatsachen und Auslegung]` · `[Vortrag]` · `[Anlage und Inhalt]` · `[Tatsache]` · `[Zeuge und Anschrift]` · `[Ort]` · `[Datum]`

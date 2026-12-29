@@ -1,13 +1,13 @@
 # ZVG-Portal-Rechercheprotokoll
 
-## Suchanlass
+## 1. Suchanlass
 
 - Auftrag:
 - Akte:
 - Bearbeiter:
 - Abrufdatum / Uhrzeit:
 
-## Suchparameter
+## 2. Suchparameter
 
 | Feld | Eingabe |
 | --- | --- |
@@ -22,20 +22,20 @@
 | Termin von / bis | |
 | Sortierung | |
 
-## Ergebnis
+## 3. Ergebnis
 
 | Treffer | Gericht | Aktenzeichen | Termin | Objekt | Verkehrswert | Detail-URL |
 | --- | --- | --- | --- | --- | ---: | --- |
 | 1 | | | | | | |
 
-## Downloads / Anlagen
+## 4. Downloads / Anlagen
 
 - Bekanntmachung:
 - Gutachten:
 - Exposee:
 - Fotos: nicht in Testakten übernehmen; nur Platzhalter und Fundstelle dokumentieren.
 
-## Grenzen der Recherche
+## 5. Grenzen der Recherche
 
 - Portalrecherche ersetzt nicht Gerichtsakte, Grundbuch, Versteigerungstermin und rechtliche Prüfung.
 - Trefferstatus kann sich ändern; Termin am Vortag und am Terminstag erneut prüfen.

@@ -1,5 +1,9 @@
 # Quality Gate
 
+## 1. Prüfung und Nachweise
+
+Halten Sie die folgenden Angaben mit Datum und Beleg fest.
+
 - Keine Platzhalterreste ohne Warnung.
 - Gesamtmiete stimmt mit Kaltmiete plus Nebenkosten überein.
 - Kaution passt zur vereinbarten Monatskaltmiete.

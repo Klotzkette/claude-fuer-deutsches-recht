@@ -1,6 +1,6 @@
 > *Achtung: Diese Arbeitsvorlage ist eine Prüf- und Formulierungshilfe. Keine Haftung, keine Gewähr, keine Rechtsberatung. Vor Verwendung im Mandat Sachverhalt, Fristen, Zuständigkeit, Normstand, Rechtsprechung und Anlagen eigenständig prüfen.*
 
-# Einspruch gegen Steuerbescheid (Paragraf 347 AO)
+# Einspruch gegen Steuerbescheid
 
 An das Finanzamt [Ort]
 
@@ -16,19 +16,15 @@ Bescheid vom [Datum], zugegangen am [Zugangsdatum]
 
 **Einspruch**
 
-gegen den oben bezeichneten Steuerbescheid wird hiermit form- und fristgerecht
+Gegen den genannten Steuerbescheid lege ich Einspruch gemäß § 347 AO ein.
 
-**EINSPRUCH**
-
-eingelegt (Paragraf 347 AO).
+Der Bescheid wurde am [Bekanntgabetag] bekannt gegeben. Die Einspruchsfrist nach § 355 AO beträgt grundsätzlich einen Monat. Zu Bekanntgabefiktion und Belehrung ergibt sich [Berechnung und Belege].
 
 ## 1. Anträge
 
-1. Den angefochtenen Steuerbescheid aufzuheben und die Steuer auf [Betrag] EUR festzusetzen.
+1. Ich beantrage, den Bescheid zu ändern und die Steuer auf [Betrag] Euro festzusetzen.
 
-2. Hilfsweise: Die Steuer nach Maßgabe der nachstehenden Ausführungen zu reduzieren.
-
-3. Bis zur Entscheidung Aussetzung der Vollziehung gem. Paragraf 361 II AO zu gewähren.
+2. Ich beantrage außerdem die Aussetzung der Vollziehung im nachstehend begründeten Umfang. Der Einspruch allein hemmt die Vollziehung grundsätzlich nicht (§ 361 Abs. 1 AO).
 
 ## 2. Sachverhalt
 
@@ -38,17 +34,17 @@ eingelegt (Paragraf 347 AO).
 
 Der angefochtene Bescheid ist rechtswidrig, weil [konkrete Prüfung der jeweiligen Tatbestände]:
 
-- [Punkt 1: z. B. nicht berücksichtigte Werbungskosten Paragrafen 9, 9a EStG]
+- [Punkt 1: z. B. nicht berücksichtigte Werbungskosten §§ 9, 9a EStG]
 
 - [Punkt 2: z. B. fehlerhafte Anwendung des Halbeinkünfteverfahrens]
 
-- [Punkt 3: z. B. Verfahrensfehler Paragrafen 119, 121 AO]
+- [Punkt 3: z. B. Verfahrensfehler §§ 119, 121 AO]
 
-- [Punkt 4: z. B. Schätzungsfehler Paragraf 162 AO]
+- [Punkt 4: z. B. Schätzungsfehler § 162 AO]
 
 ## 4. Aussetzung der Vollziehung
 
-Es wird beantragt, gem. Paragraf 361 II AO die Vollziehung des angefochtenen Bescheids in Höhe der streitigen Steuerschuld auszusetzen. Es bestehen ernstliche Zweifel an der Rechtmäßigkeit (BFH IV B 12/15 — Maßstab; live verifizieren auf bfh.bund.de).
+Für den streitigen Betrag von [Streitbetrag] Euro bestehen aus [konkrete rechtliche oder tatsächliche Gründe] ernstliche Zweifel an der Rechtmäßigkeit. Der Antrag auf Aussetzung der Vollziehung nach § 361 Abs. 2 AO stützt sich auf [Belege].
 
 ## 5. Anlagen
 
@@ -64,19 +60,12 @@ _______________________________
 
 [Steuerberater / Rechtsanwalt]
 
-## Verwendungskontrolle
+## 6. Verwendungskontrolle
 
-- Bekanntgabe, Einspruchsfrist, Bescheidart, Steuerart und Änderungsnorm zuerst prüfen.
-- Aussetzung der Vollziehung gesondert begründen; ernstliche Zweifel und Härtefall nicht vermischen.
-- Zahlenwerk aus Bescheid, Erklärung, Anlagen und Zahlungsstand tabellarisch abstimmen.
-- Belege und Rechtsfragen so strukturieren, dass das Finanzamt unmittelbar abhelfen kann.
+Prüfen Sie Bekanntgabe, Frist, Steuerart und Änderungsnorm. Begründen Sie die Aussetzung der Vollziehung getrennt vom Einspruch. Unterscheiden Sie ernstliche Zweifel von unbilliger Härte. Gleichen Sie Bescheid, Erklärung und Zahlungsstand tabellarisch ab und ordnen Sie jeder Abweichung einen Beleg zu.
 
 ---
 
-## Ausfüllfelder
+## 7. Ausfüllfelder
 
-- `[Steuerpflichtiger + StNr]`
-- `[Veranlagungszeitraum]`
-- `[Bescheid-Datum]`
-- `[Zugangsdatum]`
-- `[Streitpunkte konkret]`
+`[Ort]` · `[Anschrift]` · `[Nr.]` · `[Einkommen-/Umsatz-/Körperschaft-/Gewerbesteuer]` · `[Jahr]` · `[Datum]` · `[Zugangsdatum]` · `[Bekanntgabetag]` · `[Berechnung und Belege]` · `[Betrag]` · `[konkrete Prüfung der jeweiligen Tatbestände]` · `[Punkt 1: z. B. nicht berücksichtigte Werbungskosten §§ 9, 9a EStG]` · `[Punkt 2: z. B. fehlerhafte Anwendung des Halbeinkünfteverfahrens]` · `[Punkt 3: z. B. Verfahrensfehler §§ 119, 121 AO]` · `[Punkt 4: z. B. Schätzungsfehler § 162 AO]` · `[Streitbetrag]` · `[konkrete rechtliche oder tatsächliche Gründe]` · `[Belege]` · `[Belege Werbungskosten / Verträge / Bewertungs-Gutachten]` · `[Steuerberater / Rechtsanwalt]`

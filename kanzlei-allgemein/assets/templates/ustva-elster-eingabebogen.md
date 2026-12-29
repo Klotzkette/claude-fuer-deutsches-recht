@@ -1,6 +1,6 @@
 # UStVA-ELSTER-Eingabebogen
 
-## Stammdaten
+## 1. Stammdaten
 
 - Formular:
 - Jahr:
@@ -10,7 +10,7 @@
 - Besteuerungsart:
 - Dauerfristverlängerung:
 
-## Eingabewerte
+## 2. Eingabewerte
 
 | Bereich | Kennzahl / Feld | Betrag | Quelle | Unsicherheit |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@
 | Reverse Charge |  |  |  |  |
 | Korrektur |  |  |  |  |
 
-## Vor Abgabe prüfen
+## 3. Vor Abgabe prüfen
 
 - Summen stimmen mit Rechnungsregister:
 - Eingangsrechnungen geprüft:

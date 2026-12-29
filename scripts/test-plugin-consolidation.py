@@ -288,7 +288,8 @@ class ConsolidationEditionTests(unittest.TestCase):
 
     def test_zitierleitfaden_verbindet_drei_archive_mit_dem_formularbestand(self):
         from akten_erhaltungsfassungen import (ZITIERWEISE, ZITIERWEISE_SHA256,
-                                              formular_vorfassung, formularbeleg, geprueft)
+                                              formular_vorfassung, formularbeleg, geprueft,
+                                              vor_formatvorlagen)
 
         root = Path(__file__).resolve().parents[1]
         ort = root / ZITIERWEISE
@@ -299,8 +300,9 @@ class ConsolidationEditionTests(unittest.TestCase):
             with self.subTest(name=name):
                 path = root / name
                 self.assertEqual(row["vorher"], formularbeleg(root, name)["nachher"])
-                alt = formular_vorfassung(ort, beleg, name, path.read_bytes())
-                with zipfile.ZipFile(io.BytesIO(alt)) as vorher, zipfile.ZipFile(path) as jetzt:
+                zitiert = vor_formatvorlagen(root, name, path.read_bytes())
+                alt = formular_vorfassung(ort, beleg, name, zitiert)
+                with zipfile.ZipFile(io.BytesIO(alt)) as vorher, zipfile.ZipFile(io.BytesIO(zitiert)) as jetzt:
                     self.assertEqual(vorher.namelist(), jetzt.namelist())
                     self.assertEqual(jetzt.read(ref), (path.parent.parent / ref).read_bytes())
                     self.assertEqual([p for p in jetzt.namelist() if vorher.read(p) != jetzt.read(p)], [ref])

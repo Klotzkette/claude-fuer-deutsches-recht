@@ -1,5 +1,7 @@
 # Vorlage Anzeige einer öffentlichen Versammlung unter freiem Himmel
 
+## 1. Anzeige und Kontakt
+
 An: [zuständige Versammlungsbehörde / Polizei]
 Betreff: Anzeige einer öffentlichen Versammlung unter freiem Himmel nach dem anwendbaren Versammlungsrecht
 

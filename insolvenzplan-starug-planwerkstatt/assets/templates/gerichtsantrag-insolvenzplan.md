@@ -2,18 +2,16 @@
 
 An das Insolvenzgericht
 
-In dem Insolvenzverfahren über das Vermögen der Schuldnerin ...
+Im Insolvenzverfahren über das Vermögen von [Schuldnerin], Aktenzeichen [Nummer], lege ich als [Schuldnerin oder Insolvenzverwalter] gemäß § 218 InsO den beigefügten Insolvenzplan vor. Ich bitte um Prüfung nach § 231 InsO und bei Vorliegen der gesetzlichen Voraussetzungen um Bestimmung eines Erörterungs- und Abstimmungstermins.
 
-wird der beigefügte Insolvenzplan vorgelegt.
-
-## Anlagen
+## 1. Anlagen
 
 - Insolvenzplan
 - Vermögensübersicht
 - Ertrags- und Finanzplanung
 - Weitere Erklärungen
 
-## Hinweise
+## 2. Hinweise
 
 - Planvorlageberechtigung:
 - Verfahrensstand:

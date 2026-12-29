@@ -1,0 +1,1150 @@
+{
+  "schema_version": 1,
+  "tag": "qualitaetsrunde-v445.36.23",
+  "version": "445.36.23",
+  "title": "Juristische Formatvorlagen und Muster 445.36.23",
+  "plugins": [
+    {
+      "name": "aussenwirtschaft-zoll-sanktionen",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "aussenwirtschaft-zoll-sanktionen-werkstatt.md": "446d4ce42194841ec94473c726d117c5a07e2888daf6c61fa2efb6d1a9570574",
+        "aussenwirtschaft-zoll-sanktionen-schnellstart.md": "9728d461b006f5b2cf06951a54920bec57ebf238d6895cc677406b50e55daf15"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "5620774801a4488163c30eb08e67eeafe78a462a448918d12522674d19432ef5"
+        }
+      }
+    },
+    {
+      "name": "betaeubungsmittelrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "betaeubungsmittelrecht-werkstatt.md": "fb857b8a6713b25b6e5deb5511811f07aba45798b9379d2c206d28a6380ff603",
+        "betaeubungsmittelrecht-schnellstart.md": "f09b5e0c15d37e52ef6f0ec6f90f6f0bd0e1a54df749e7f0a71868bfa9db9c8c"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "0832474d818d6cb781fae38c165b0ee36d2d5def4045ff481e1f62d66f02d372"
+        }
+      }
+    },
+    {
+      "name": "bieter-unternehmen",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "bieter-unternehmen-werkstatt.md": "63b68a4fa0254f446251cac2a63cbacd9408a9c8bd2caecaca517a749b97d139",
+        "bieter-unternehmen-schnellstart.md": "dc3d6eff17d80178619490e348e14350d8a1e3120c885e8be0d36bbc44c77a85"
+      },
+      "previous_release": {
+        "tag": "qualitaetsrunde-v445.36.19",
+        "version": "445.36.19",
+        "manifests": {
+          ".claude-plugin/plugin.json": "a82286b7ff07d951bfd78a89632cf2112fa9507746f3afad8196d360fa635b33"
+        }
+      }
+    },
+    {
+      "name": "common-law-kompass",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "common-law-kompass-werkstatt.md": "2f639e85b3dfd0bd5d011444e25fb0351d16bdee605b65a5d2be4fb06a35a57d",
+        "common-law-kompass-schnellstart.md": "a8904608b2e4193ff6bbdc0305caae6bd8c3078437b94404f41e14c2ffb99774"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "69ff3f0bc8a29c57e46f35295d5e8d414915b3849a2c9209ff68b514da0c6efc"
+        }
+      }
+    },
+    {
+      "name": "corporate-kanzlei",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "corporate-kanzlei-werkstatt.md": "3b1db69a0bc7fc0a71501d914d35daf06cbb5e1e7ca10798c4a6b84dc104b0ed",
+        "corporate-kanzlei-schnellstart.md": "26c75be42376db6266b4d41153f38cf10374127b4a94314c3be8589c33feabc8"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "11cb6feb88169ccce4428a90d9697bdc7994b813dcf4f3fcb9fcc7d3e29854a8"
+        }
+      }
+    },
+    {
+      "name": "deutsche-rechtsgeschichte",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "deutsche-rechtsgeschichte-werkstatt.md": "85c550ff2b9dc5402a0f33bf00af6f5ee8f7f414c0ebfdd7770612b8155fe5f8",
+        "deutsche-rechtsgeschichte-schnellstart.md": "83f691e8085157351957597f06c37c98bb98e78f40c95fb7023408238fb1a051"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "4be1392bc5ba10247fd260bd9a8c23bb4552eb46ed3f5ea50f202901d645a5e3"
+        }
+      }
+    },
+    {
+      "name": "diesel-schadensersatz",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "diesel-schadensersatz-werkstatt.md": "e6cd6c22cb247a708c2b11394f9d850d3594bed58607db630c0e52668d0b18d6",
+        "diesel-schadensersatz-schnellstart.md": "9d83444466fc9907f51b4be432e0a3d90c1de73e63a0cbfe4a58461d7a8618e3"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "6cba0a4428b1d1d926dc00f0ec476197c35aeffe06c9f5eb0acd9da57d895181",
+          ".codex-plugin/plugin.json": "2482a35d5d2c4578776e3e09a70dcc23d8038ca5e965118ffac7262d0f37692a"
+        }
+      }
+    },
+    {
+      "name": "einigungsvertrag-vermoegensrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "einigungsvertrag-vermoegensrecht-werkstatt.md": "3424929a71435e09ed6d88adf8b656fe8d826f3c7e6b1a8da013ce7f816fb476",
+        "einigungsvertrag-vermoegensrecht-schnellstart.md": "059fa4ea9b38cb4f8012f27b182e4f000d81853a53fa5bba3f0aea320f5b2bc9"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "367c53833ef18a12127cef50a3bd12c38cb5e09d023e74c947f06707e21e677a"
+        }
+      }
+    },
+    {
+      "name": "energierecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "energierecht-werkstatt.md": "becb91407c8a4f1c214e8cb85ec492bc4049cc696968959a89c0e5dec63e2474",
+        "energierecht-schnellstart.md": "da692ea9a833c4abe376beb31c22adf4d66fa243074dd2d29274e62df238259d"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "0e0f4015f8ce4f67ffc531d703502a1a412944569907a840eb83acc179250a43"
+        }
+      }
+    },
+    {
+      "name": "erbbaurecht-praxis",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "erbbaurecht-praxis-werkstatt.md": "c7e39e781ded2816bed2701cde886492f48f4518830862d1a2efd823ae4c7259",
+        "erbbaurecht-praxis-schnellstart.md": "b69822ec4b5236c437bdeb47aca8303a05325e3a3ad0ec6d147ce7766f4dffb9"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "ae4238ed594ddfc4f6e64d0fad4e5a09243e1f441da9d614412e8fef22c74ca6"
+        }
+      }
+    },
+    {
+      "name": "europarecht-kompass",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "europarecht-kompass-werkstatt.md": "85da8050f68d3716fafab6dfdfe2841be2d8566419451510fc0aea73c70a289a",
+        "europarecht-kompass-schnellstart.md": "5b5aaab1c5b91c0f4a37d0e8c282b66699ed85619505891af9157b88cd603294"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "0e073b92dbac916ea5911e5abba119117271da2365b48b72d2d470fcd6416261"
+        }
+      }
+    },
+    {
+      "name": "fachanwalt-vergaberecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "fachanwalt-vergaberecht-werkstatt.md": "44b2c0d7d6e88101e1cd99769f5efc4322289b807dedf312e587b29e4ef8fe8a",
+        "fachanwalt-vergaberecht-schnellstart.md": "1e8dc447b0902688bf9674b72ec0ca3350ae39029b69a071a94fc3c1af848e54",
+        "fachanwalt-vergaberecht-hauptproblem.md": "12a66e3269643bed0147a945ec2987d3d053fe365fdf1ade497755b115b9b0a8"
+      },
+      "previous_release": {
+        "tag": "qualitaetsrunde-v445.36.22",
+        "version": "445.36.22",
+        "manifests": {
+          ".claude-plugin/plugin.json": "a7b2f22b3a334aaf61e32791971577aa27471837614c7f42de8008d4835ca76d"
+        }
+      }
+    },
+    {
+      "name": "festlandchina-wirtschaftsverkehr",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "festlandchina-wirtschaftsverkehr-werkstatt.md": "0b1075ef81c853401e5b3c646f5648a00a74d1f1b62c61f25644667f6444025b",
+        "festlandchina-wirtschaftsverkehr-schnellstart.md": "e4f5ae137dd921d15df8f6672d86497b69973e911f7bdd8a6a9ff8342c0157c8"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "65ee9296f18ac3f509e4bf314783e1b8045d71cf74ff4185e06653182638eb10"
+        }
+      }
+    },
+    {
+      "name": "geldwaeschepraevention-aml-kyc",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "geldwaeschepraevention-aml-kyc-werkstatt.md": "39207e96b48148950df2163cfb2809e42bb6a529639a12be506f930a9dc5e54c",
+        "geldwaeschepraevention-aml-kyc-schnellstart.md": "ee27348db43b7993dd48210bbc10cb2a889ebe2759eabba24b00991a9ffb2961"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.10",
+        "version": "445.36.10",
+        "manifests": {
+          ".claude-plugin/plugin.json": "15d1e93040be6d0b4ab7c608136cb8128eb7157e1fcc0c7816ac6522b1e5b366"
+        }
+      }
+    },
+    {
+      "name": "grosskanzlei-corporate-ma",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "grosskanzlei-corporate-ma-werkstatt.md": "7383b2bdd3ebb9b520c591085e9daafd34b202e17fe43b8eaf9b842fbeff37dc",
+        "grosskanzlei-corporate-ma-schnellstart.md": "53c6e5d7ee755ddc1adc3aac9da3924fcd68f04b0b93526cda49f16fff5a1145"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "252586c9948a1f6221ac06116bbb2474864be991973f1cc70b399961ce794f7b"
+        }
+      }
+    },
+    {
+      "name": "grundbuchamt-praxis",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "grundbuchamt-praxis-werkstatt.md": "434c380758e2be62ae2603dc944e2a808920862731828bf4a0a1a713f5eb8a3d",
+        "grundbuchamt-praxis-schnellstart.md": "8c08ffdad40bced6b0b46735767e8ffba29ad8ba8bb84d8301fdd74b45666a36"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "d90e0381bca9667c41a3f5f223d749ee580e9ba2ea92076d9ff67284c8899746"
+        }
+      }
+    },
+    {
+      "name": "handelsregister-praxis",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "handelsregister-praxis-werkstatt.md": "dfdb8b61dce05bd39c9412248e5a44d3828c492dc6099839f21f205f14362335",
+        "handelsregister-praxis-schnellstart.md": "fe24ce4082db502b945c973f03fd99f544c10609c3364f31552108e4f9457548"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "7e11a719e4c9673ebbc89f7170f26da8242906438f76b1dcd586280446fc032c"
+        }
+      }
+    },
+    {
+      "name": "handelsvertreterrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "handelsvertreterrecht-werkstatt.md": "f1104215845b4bee7c29f1a9a07d06dac9e9228e4262d06a863bd1fd3d7f79e6",
+        "handelsvertreterrecht-schnellstart.md": "a1024b66a62f1f3b29c8e4c903fe65907db7a2dd9074ff7fba5e53a92a634b70"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "597539a598f30ed648d359409b5002434b54aa0364691c3ee05de49573495623"
+        }
+      }
+    },
+    {
+      "name": "haushaltsrecht-bho-bund-laender",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "haushaltsrecht-bho-bund-laender-werkstatt.md": "8eaaa196fe8a7a4cab5790ab1320e907fe9178a29338938736301d77427d194c",
+        "haushaltsrecht-bho-bund-laender-schnellstart.md": "d0467d61dfaf022827fa1e490ebefdb75d0400c91fe6a944a826014eafed2a29"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "759394ec531858a02192c3ccc6c52b1d744c69beeaed67d36d650f6dc7da6b26"
+        }
+      }
+    },
+    {
+      "name": "hinweisgeberschutz-compliance",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "hinweisgeberschutz-compliance-werkstatt.md": "da9465e0d0d85a7d7cdc1fa4c97e94199d735e33ccf1fef01643fecbd7e11905",
+        "hinweisgeberschutz-compliance-schnellstart.md": "3f4f9fd71d3f9f09802d7fe90994447039a28fa0dea0e146c173a5bae641411f"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "6b81f37563bf1c1a03de8bf6a2024441c3472e7fbc8b6f81dfc61de13fe6047a"
+        }
+      }
+    },
+    {
+      "name": "hoai-leistungsphasen-praxis",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "hoai-leistungsphasen-praxis-werkstatt.md": "71ef4e5b84a257a2efb8ddc8dff04759de5e7d25ea52add30e57e3fa97df4fd9",
+        "hoai-leistungsphasen-praxis-schnellstart.md": "de84ddecf91af69ca7cf4cabf96c846bf39bacb56ba4fe338a2f33cf14f34881"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "77c36c73ba2485b7fad9d5d7bf16ead52664120410acab79a87a1594b251cd71"
+        }
+      }
+    },
+    {
+      "name": "informationsfreiheit-presseauskunft",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "informationsfreiheit-presseauskunft-werkstatt.md": "f2edc70c9d5dc295bbffc3df621c1fc21a9ffd64d2b045d6aa2c82a08baeddea",
+        "informationsfreiheit-presseauskunft-schnellstart.md": "dc363cbeff2899c91211b68e2fd4e33739a91412e864ecd6977ee3a194bc38f2"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "c706c8c2ca6c511f21a819a25653e14c8bdd3830c997cdd2780cee20d8ae8b1d"
+        }
+      }
+    },
+    {
+      "name": "insolvenzplan-starug-planwerkstatt",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "insolvenzplan-starug-planwerkstatt-werkstatt.md": "2e8e3eec8c77efc0f7e570b2ff31b4f65a9a2f25a344a4fdadcd95d05cfde106",
+        "insolvenzplan-starug-planwerkstatt-schnellstart.md": "3b9b803d36cada96885f9ac6a6b4d39ff6440ca71ca62e75aa1c39209035ecc1"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "ec9b91468ade816fa2a3d92f9f241583e2e5df4456427d8e258fd4bfcdbd5b7f"
+        }
+      }
+    },
+    {
+      "name": "insolvenzverwaltung",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "insolvenzverwaltung-werkstatt.md": "09dc2e3ac707cdff25c3229151e7b0fb32c578e9cc8f878fa6f508c3f88283bd",
+        "insolvenzverwaltung-schnellstart.md": "6d525ddfe679407febdf98da4513b8b1a79c140bcbf16bd135554ebc3aa6c79d"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "b344bbcf543f12bcd5b90a1ecabf59e23b946cb43bf87f18700f9b4425a023f8"
+        }
+      }
+    },
+    {
+      "name": "insolvenzverwaltung-berichtsersteller",
+      "variants": [
+        "native",
+        "portable"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "insolvenzverwaltung-berichtsersteller-werkstatt.md": "17040bd0cc2c656d119bce0a1767ed00aa0059a99285ae6f3eb8fc76414f01dd",
+        "insolvenzverwaltung-berichtsersteller-werkstatt.txt": "17040bd0cc2c656d119bce0a1767ed00aa0059a99285ae6f3eb8fc76414f01dd",
+        "insolvenzverwaltung-berichtsersteller-schnellstart.md": "6119ec119c8ffaed140ce0bc90ca532317d5e1955e492a35b04f6d832d12f3b5",
+        "insolvenzverwaltung-berichtsersteller-schnellstart.txt": "6119ec119c8ffaed140ce0bc90ca532317d5e1955e492a35b04f6d832d12f3b5"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "9572e82b38d159a3c5bd146fd874b81b7ef4e30a51852fc97d881cc08170d619",
+          ".codex-plugin/plugin.json": "3dbac3cedc6d9fa7a87364d80af6c8ff8854efc19aa0d55725e257137293cf40",
+          "plugin.json": "c38f4bcb9f891a642262d8985381bfcc015409a5b11541221ed8dd2ade06f19e"
+        }
+      }
+    },
+    {
+      "name": "internationales-handelsrecht-lex-mercatoria",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "internationales-handelsrecht-lex-mercatoria-werkstatt.md": "1113a7e8ce1736d8db4cae9a83501651bda5d966df576777f93fc71dace8b40a",
+        "internationales-handelsrecht-lex-mercatoria-schnellstart.md": "61df8a42548f63090b12cb9fbc7a80f496ea71c9bded5717376c9b16096b7f4e"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "df929c81607be2b49ac42b0bde53e1fdcc24699bb47cbc57e7c1c61153a36cf7"
+        }
+      }
+    },
+    {
+      "name": "jveg-kostenpruefer",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "jveg-kostenpruefer-werkstatt.md": "2bd94df10327dd98dcf78377dd18da02f4153537520ad461f6d43fcf9a01e677",
+        "jveg-kostenpruefer-schnellstart.md": "1086511f7c8cfe51dea491a479e2e20c45855e40d62507631c8ab78cdb33cd20"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "ef37bda2f923e27af49c6963ef9a70a94bfe73f62bcb55a807a9864251dbcf67"
+        }
+      }
+    },
+    {
+      "name": "kanzlei-allgemein",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "kanzlei-allgemein-werkstatt.md": "1c343b37749f2c97529126688b66a7813b46877d1ee070e24412d436b8ce30ad",
+        "kanzlei-allgemein-schnellstart.md": "b5a9f180b938f3c1c930ddcb5835888843e387a8e2ed1a56f8e6ac73371718ea"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "dac667ccb96e27da5b427fae9d695a48bf7cceef7fa20972543f3cb0afc71225"
+        }
+      }
+    },
+    {
+      "name": "kanzlei-management",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "kanzlei-management-werkstatt.md": "c1a7b42c22326bd45480fee4ac3170c5db3b8fc6484a4978cac5c975b707f50c",
+        "kanzlei-management-schnellstart.md": "33e1d0ade01b79b297b28dc1200326e5d41a37e319d49e5423c417caee55be54"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "7d9c7426e13714f54bfeb231c9fc77cb997d67e01a91d4b9720ef1d4ebc61de2"
+        }
+      }
+    },
+    {
+      "name": "kanzlei-mandant-lifecycle",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "kanzlei-mandant-lifecycle-werkstatt.md": "e4265eee7493266e3f105d9de27baae4258caf646ccfc9b62f277c47dcc3f17e",
+        "kanzlei-mandant-lifecycle-schnellstart.md": "478bcbb89e743aea19d272286c66edd8f5dad554c4627d5a43033da956368467"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "ddc3da07aedec8a34805836ffdbfd5b2cc92085640b229e3b13bb6fa4dd82c4d"
+        }
+      }
+    },
+    {
+      "name": "kommunalrecht-laender",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "kommunalrecht-laender-werkstatt.md": "5a921706d5cad61b63f5e4709c4f9844bf4e53d78bfb0b2d9974df56d8344904",
+        "kommunalrecht-laender-schnellstart.md": "8e515d49c33819d61c6cd2aee9a1afc187697cae421e0bba2c24c452fa071fff"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "f45250e7fa51d00868a1365fbde18c75dfbfa57654d60a37759f2cfd7f055b83"
+        }
+      }
+    },
+    {
+      "name": "konkurrenten-rechtsschutz",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "konkurrenten-rechtsschutz-werkstatt.md": "f0f838f6fcc935cf7e8e011b581572b200b836849652a3d567075797eb8c8e48",
+        "konkurrenten-rechtsschutz-schnellstart.md": "90176519964a9953ebbcce025dd59ae3cf397b7b9c002bbf2f6f760ae0820b7f"
+      },
+      "previous_release": {
+        "tag": "qualitaetsrunde-v445.36.19",
+        "version": "445.36.19",
+        "manifests": {
+          ".claude-plugin/plugin.json": "f9aad70bfd889c41747d2ea97c25727a9c7ed245d417f9a08c47f183bd41b850"
+        }
+      }
+    },
+    {
+      "name": "kriegsdienstverweigerung-wehrdienst",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "kriegsdienstverweigerung-wehrdienst-werkstatt.md": "22b4c1a363d8d929edac191efb9b70982aaae9b1b5539aa22b68785a956644ca",
+        "kriegsdienstverweigerung-wehrdienst-schnellstart.md": "602f20fb2d1846f24423a51d4eaba548655b4a332a24cb22e2161a004398b9f8"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "87559986a1131c465a7a94a408298d9a810a685cbb3051bc092dc77d7c79d40f"
+        }
+      }
+    },
+    {
+      "name": "lobbyregister-bundestag",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "lobbyregister-bundestag-werkstatt.md": "bfe81bb28b4f43bc63dfbb6f302258b5bbdccb5c1811c94e5c3c47a452bc7419",
+        "lobbyregister-bundestag-schnellstart.md": "79e7b54a3ea616458ca8f7072ee43a807c824bc22fcebe48845c28aa47df2998"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "cf67ab8477491ab40b80e59217b73e34de0eea71070bb8aa48e7b141800eea53"
+        }
+      }
+    },
+    {
+      "name": "luftrecht-flughafenrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "luftrecht-flughafenrecht-werkstatt.md": "e2513f158e8b69dde322d984f219aa2b19d8e701592c5f126821d1e94c47da4f",
+        "luftrecht-flughafenrecht-schnellstart.md": "3ad35a1ec994339dec0de637c3df83b178ae4cc5310343be8caebed0c48d5a96"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "e8624518d44aa0754a556c7be01cc255b60e86a24aeb648b804de6561bc55ebe"
+        }
+      }
+    },
+    {
+      "name": "mittelstand-corporate-ma",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "mittelstand-corporate-ma-werkstatt.md": "507797342bfad2eeacf4986ff462edda48150463dcaea81a52b303807dddb7d4",
+        "mittelstand-corporate-ma-schnellstart.md": "6f4c181222b2cf0fd61dea191af82ce548376a9edf32c230b21b64779fe41d54"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "b449b7eb81e53edb8f81425574c373aec3e4734b4c00aaa9d69abbee68d129cf"
+        }
+      }
+    },
+    {
+      "name": "nis2-cybersecurity-compliance",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "nis2-cybersecurity-compliance-werkstatt.md": "d9bacf6c0b71d23e66cdf499f3125dafb79da21fb6f22cd1e598550d44bab2e0",
+        "nis2-cybersecurity-compliance-schnellstart.md": "904a4fcc89d1d23d2a071b0f431f4ef5eeb72c21cd2acdae8762ea5f55ab10c9"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "d657722026bb1a9e3a95a27415c2aa4284cfcf5fdf59c4c0bb262c432ba92c19"
+        }
+      }
+    },
+    {
+      "name": "normenkontrolle-bauleitplanung",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "normenkontrolle-bauleitplanung-werkstatt.md": "b733d6ebfb6c95dd893f3ef5d9c66b97b641d91591d4551b852420153fafb1f9",
+        "normenkontrolle-bauleitplanung-schnellstart.md": "592896b9081692572505fdff3a91814677f392de6f0c1d2b37942bc2c2e37a67"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "88297523a716aa99d8900d065c9931f0bac95e2ebafb283325a1c349f42939fd"
+        }
+      }
+    },
+    {
+      "name": "oeffentliches-wirtschaftsrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "oeffentliches-wirtschaftsrecht-werkstatt.md": "c5f12adddfc99aa2c4e3524acacde70f08eddaa5316e92f68ed0559a80e2abcd",
+        "oeffentliches-wirtschaftsrecht-schnellstart.md": "6299cd719863513993748055898623f163eb1902738a7919f15f12713e1ba3b9"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "22af72b95e73edf53378a67baf7e7100193b405a3fd1d161b23132a228076636"
+        }
+      }
+    },
+    {
+      "name": "ordnungswidrigkeitenrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "ordnungswidrigkeitenrecht-werkstatt.md": "c8469f569f88aff5e56cb957deba0ffe56565bcafd61a22a84fef33ce6973822",
+        "ordnungswidrigkeitenrecht-schnellstart.md": "7302ea39fa63a1dbad96a7d275cb0f4c6ad6b9074ba131dcb1b14bd226e1ffe1"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "5ba21bb12f0247e31fa06d4484ac7d064d50da2ce350d86e6c1da9662e4004d3"
+        }
+      }
+    },
+    {
+      "name": "roemisches-recht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "roemisches-recht-werkstatt.md": "29a1d7b82727e77ff22ff9a1b2fc00fd3725d914d315870662dab31bf1cfaa76",
+        "roemisches-recht-schnellstart.md": "2dc92c2b95e6556d362541d045ee48956f9149d9556c1cce723988fc66fce265"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "1a8e642cedc7845681ea1c682c562675b30a86cb4e8609937aa4b22bc5f0512c"
+        }
+      }
+    },
+    {
+      "name": "seerecht-schifffahrtsrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "seerecht-schifffahrtsrecht-werkstatt.md": "ac49433adbf85a5e8215429392db17b4efa8f58b7e407b365bdd2867602f39ce",
+        "seerecht-schifffahrtsrecht-schnellstart.md": "1ee47e88ab4cf80a19de986495bddc9726b16d3f5365ecbea7378468ae3632d3"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "d5173ef2adca120e74eb0c2c92cbb2d6218fb43a6eb8f94a54d4ff5041651c8c"
+        }
+      }
+    },
+    {
+      "name": "softwarerecht-de-eu-us",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "softwarerecht-de-eu-us-werkstatt.md": "311afffdad4bd91f7841efde4f7a2d4c25cb004d26cb83572d8355d484b1feb3",
+        "softwarerecht-de-eu-us-schnellstart.md": "5b2ad5a232735f9bb8669a039e15d13869aa4f3bf901f1f91d1e71153f133901"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "73e9563b21b550030b526305d0f9223596c37cf26dc63bde80c1d1bcfc437461"
+        }
+      }
+    },
+    {
+      "name": "solo-selbststaendige-praxis",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "solo-selbststaendige-praxis-werkstatt.md": "32270f8b2af9d66464d20c9770296636a3424bf466cb0f95b1ce19be55d7e14a",
+        "solo-selbststaendige-praxis-schnellstart.md": "44428bf5152eb4f3ebc5df2aebf2ab0252dd563ef6b885c8d5ddda7ceb716c79"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "b394a836ebc6fe06e3bca361b3c36c641fd4f0f5f5d46594bd260e649f97e88a"
+        }
+      }
+    },
+    {
+      "name": "sozialversicherungspflicht-pruefer",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "sozialversicherungspflicht-pruefer-werkstatt.md": "6ab2c075012edd9915d467bcd18879c0309c94bef8ce6899fba6131e1f634e82",
+        "sozialversicherungspflicht-pruefer-schnellstart.md": "0b37b41d30394570d11c43d29ea4ab20708a9ba408db727554bec8cfc59d7ff5"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "afaf80d79d1f8232b338ef511377f1acaa25c39c7f8d7cbf2323c97c8c1eaad8",
+          ".codex-plugin/plugin.json": "f40ce48b3549d324f1eeacb387f6e3fa16d250ac0d3d0459092a1bbbab84fe95"
+        }
+      }
+    },
+    {
+      "name": "strafbefehl-verteidiger",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "strafbefehl-verteidiger-werkstatt.md": "366c30436f604bb7dc86d6326be45bbe04a0a414b015ba0cf43637fbeb50c0c6",
+        "strafbefehl-verteidiger-schnellstart.md": "f6682e73a39b454115b5f2d0b04aac60dddafdbd82f17147fc9ec46f5a0ed4a5"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "3904c96e0bc142df61904e4319bd3ab0e141a930857ff4758a4a4c63f5d669d0"
+        }
+      }
+    },
+    {
+      "name": "strassenrecht-infrastruktur",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "strassenrecht-infrastruktur-werkstatt.md": "61741890ee2174fb78a0a05ea9e2d4f84aa929e1bca405f048be21434e885488",
+        "strassenrecht-infrastruktur-schnellstart.md": "c317cc16ec781e1796e70436d8ccff5f4bb90fa0fdcf81b46448592f87a2442b"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "1e8ddd794eccf56e71f66aa9e5f00ec8815699903668fb86031a630787a6b6a8"
+        }
+      }
+    },
+    {
+      "name": "strassenverkehrsrecht-stvo",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "strassenverkehrsrecht-stvo-werkstatt.md": "7d2eeeada6ce98a60b32804baceb364ae30da49a28aa728face4eabbe67508c6",
+        "strassenverkehrsrecht-stvo-schnellstart.md": "7d6e20e09b3139c7892036aabd59a208e9552eb9cdd79bd040f034527d715c48"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "32ba5e4c41280a2dd8438e9c3bdd8a7af91ad1beb188b260b178b6b1eb1aad87"
+        }
+      }
+    },
+    {
+      "name": "tierschutzrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "tierschutzrecht-werkstatt.md": "71af0962cfcd83001f38fdc6594ef8ca2c480459ba64cc6bbe80e319b41d7a16",
+        "tierschutzrecht-schnellstart.md": "1ff15efc3bccb3823b7e20bda29289d31b734870a7c285c07de384d11afc627d"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "7ba3cac2e766e8162650b98487c699aa1053d79da0c031c411a99b1f69fb6762"
+        }
+      }
+    },
+    {
+      "name": "umweltrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "umweltrecht-werkstatt.md": "ba4b2b8af00f00a1bbd8d7710aa0ab8c7d56d48c8386e858a82e965cbf25c1b2",
+        "umweltrecht-schnellstart.md": "bb0d71342ed61dbbe6b8495438401cdb44f955b4081125a318db06dbd9db710d"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "b439c35d8574462bc8644c098c0563824c51ee3d5bac1964415d9c7949b6dd49"
+        }
+      }
+    },
+    {
+      "name": "umweltschutzverband-verbandsklage",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "umweltschutzverband-verbandsklage-werkstatt.md": "f8128357087056d836fd02583c643f24746b1710f5f1c9349b517c1e7fba998b",
+        "umweltschutzverband-verbandsklage-schnellstart.md": "75c088f79ba917210d4c54f2e7976037358f92519b7377f814d0a22b7426b515"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "7980f8629d2f9c0c2a0605bf600eb4fa6440d357a3aac0947f04db56ed753e8f"
+        }
+      }
+    },
+    {
+      "name": "urheberrecht-de-eu",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "urheberrecht-de-eu-werkstatt.md": "5cad7a3de9643c665748327a3033f743c7ff55bf88cebae3ba65acad93408d25",
+        "urheberrecht-de-eu-schnellstart.md": "a576fbf3ae7c7a07c66f424a3ca1a69ca4d2bb31e6c8af33e1822171e133f318"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "2b426a0c38a5079c734ed1678b7bcfa11b040f43a53169dffd821eda9882861b"
+        }
+      }
+    },
+    {
+      "name": "us-bankruptcy-code",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "us-bankruptcy-code-werkstatt.md": "6efe9f7b8da87ffe2d58f28856587c9075e8c3a58837f99e8edb506754c21c10",
+        "us-bankruptcy-code-schnellstart.md": "fb4cf3c05ab049073502dbe4bfcad2c229c87f53adc09291f3e463742f580742"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "3c70f9c2b96f463e90d703191ab3113ffbb1698aebc6c1e59193daafe37599eb"
+        }
+      }
+    },
+    {
+      "name": "venture-capital-geber",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "venture-capital-geber-werkstatt.md": "f90948081bf8c8aa0ddfbe3e98490b28a2303f2c071f361d3eaa0be71c912b2b",
+        "venture-capital-geber-schnellstart.md": "61f433ecec895a648d1a6a837ae74bba25804295b417c7c71b3c06b998355e14"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "821f6e4faf422ef7e87b49fe615bba7544b7a788b8f5438dff9cf93627a714f8"
+        }
+      }
+    },
+    {
+      "name": "verbraucherschutzrecht-pruefer",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "verbraucherschutzrecht-pruefer-werkstatt.md": "8351e968c29339854fb2099f379f1de4cee8b7634edabd7705083b6e31722578",
+        "verbraucherschutzrecht-pruefer-schnellstart.md": "2619b4bb4dba8b42f1f5a59b1b55f711ac167ecab48d37d544421ec1e69d9e02"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "6626acfa6198e3a1d32f49e4e8af2783cc036b354b1d74e67a924fec88e82481"
+        }
+      }
+    },
+    {
+      "name": "verbraucherschutzverband-durchsetzung",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "verbraucherschutzverband-durchsetzung-werkstatt.md": "669136dfefb339f9714496267024dd79e6b3bfb7b8c393ae7cea3b32fcbcd5ee",
+        "verbraucherschutzverband-durchsetzung-schnellstart.md": "b140ffb0dcfad506db5a6904d6e26392953358eb397e010e4dd276316a1c972e"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "9c9f68047597e6cbb784727b3c6ebca5e57fd36a89b672aebdf692343528457f"
+        }
+      }
+    },
+    {
+      "name": "vergabestelle-behoerden",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "vergabestelle-behoerden-werkstatt.md": "c1296b07d32ab66079245765e1a025a80c3c4508899b048c4927bc3bc5f3c0df",
+        "vergabestelle-behoerden-schnellstart.md": "d968fcf9a60093480cb32be239eee4cb954cee16216a8206b53101753360394d"
+      },
+      "previous_release": {
+        "tag": "qualitaetsrunde-v445.36.19",
+        "version": "445.36.19",
+        "manifests": {
+          ".claude-plugin/plugin.json": "555bde22ddd15ab57834a04abb0a6056a3d52809e0d6e43867e59656bae690e8"
+        }
+      }
+    },
+    {
+      "name": "verkehr-infrastrukturrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "verkehr-infrastrukturrecht-werkstatt.md": "dfe5cf444da4bfff91bce6b2df2793e9af37c930a2b0c4f316b0c7311f5cd70a",
+        "verkehr-infrastrukturrecht-schnellstart.md": "95fd6f30a0f2a22aa84b9dd20fddcf55921af95c7ee24d5f4a9460baeffd867c"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "ec2ec468c808babfbdd3c465d4203ac4c47fb39fe4b2baf27c6da14edf707afb"
+        }
+      }
+    },
+    {
+      "name": "verkehrsowi-verteidiger",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "verkehrsowi-verteidiger-werkstatt.md": "9bb2e81cf39fcd7accf356bc441c2d13569f583076bc4a962ea1f14aa4a3a387",
+        "verkehrsowi-verteidiger-schnellstart.md": "725057d0d79a2b3c623d53c655cc24719884c044e90ee55278ea5b34690f8557"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "956962eb40cd5761a4d32fa60cd440dd089cf7773c8da5e9be14307698e43beb"
+        }
+      }
+    },
+    {
+      "name": "versammlungsrecht",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "versammlungsrecht-werkstatt.md": "42c8ba97979d76c7af295ce5c4a5d614bbf0a6af3da320894d5bc8e6b5b92742",
+        "versammlungsrecht-schnellstart.md": "267ac1a895a284ec07fadd530bbb1a44583cd7fc48b9ca411fc968c34a7b4076"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "09f72cd157a884b368642457963dafdc36d08a3a41ae11458facf9370ca292bf"
+        }
+      }
+    },
+    {
+      "name": "vertragsausfueller",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "vertragsausfueller-werkstatt.md": "b80bee518d8bd41c898d5ef880989b7b513ad2ae37ad6f748f37e2f2c317bf38",
+        "vertragsausfueller-schnellstart.md": "c9a47f91f2ae6206abee04fbdf1917cafb712bd9c64b242753d0b2ef58622017"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "19d263dc678815778a4be151c388e81445baf2900628cd619bdacca3d5fb2415"
+        }
+      }
+    },
+    {
+      "name": "wahlkampfrecht-praxis",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "wahlkampfrecht-praxis-werkstatt.md": "6263261b6daee8a52b7a63c15686a69b15599703959f2bc1e61b135de049baaf",
+        "wahlkampfrecht-praxis-schnellstart.md": "970ffd6785dc818f76ecba40e9893de5124055e3c7d0a71bb9c2f16ea8ff9c64"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "093c61791507d44d2590202a9c32599f06b9c8fb8ffeb863ab1906726232e233"
+        }
+      }
+    },
+    {
+      "name": "zwangsverwaltung-zvg",
+      "variants": [
+        "native"
+      ],
+      "prompts": [],
+      "preserved_prompts": {
+        "zwangsverwaltung-zvg-werkstatt.md": "422d35e5802a576fef29766656b2d08e3555bb740e6aa5413bebbd9ed9916134",
+        "zwangsverwaltung-zvg-schnellstart.md": "dd99af4b645987962e6454a4a9fbfa85828c6c1c3fa669d0d3bd8dbadcfa93c3"
+      },
+      "previous_release": {
+        "tag": "paketpflege-20261122-v445.36.9",
+        "version": "445.36.9",
+        "manifests": {
+          ".claude-plugin/plugin.json": "d7cf413e12df6ac43b0ef941cc4dcc21668d560b7f0168977d243d7f92ab92e7"
+        }
+      }
+    }
+  ]
+}

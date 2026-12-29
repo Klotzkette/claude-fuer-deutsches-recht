@@ -1,6 +1,6 @@
 # Buchhaltungsübergabe-Simulation
 
-## Export
+## 1. Export
 
 - Ziel: DATEV / Steuerkanzlei / Buchhaltungssoftware / Simulation
 - Zeitraum:
@@ -8,7 +8,7 @@
 - Erzeugt am:
 - Bearbeiter:
 
-## Enthalten
+## 2. Enthalten
 
 - Ausgangsrechnungen:
 - Zahlungseingänge:
@@ -18,14 +18,14 @@
 - Klärfälle:
 - UStVA-Summen:
 
-## Nicht enthalten
+## 3. Nicht enthalten
 
 - Endgültige Buchung:
 - Bankauftrag:
 - Steuerliche Freigabe:
 - DATEV-Übertragung:
 
-## Prüfpunkte
+## 4. Prüfpunkte
 
 - Beleglink:
 - Rechnungsnummer:

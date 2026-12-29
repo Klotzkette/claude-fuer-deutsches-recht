@@ -9,7 +9,7 @@ from pathlib import Path
 import subprocess
 
 from akten_erhaltungsfassungen import (
-    aktenkorrektur, eml_kalender, fallnachtrag, formularbeleg, modefuchs_belegt,
+    aktenkorrektur, eml_kalender, fallnachtrag, formatvorlagenbeleg, formularbeleg, modefuchs_belegt,
     register as aktenregister, vorher as vor_aktenausgabe,
 )
 from akteneingang.verweise import central_row
@@ -90,7 +90,8 @@ def same_stored_blob(path: Path, expected: str, root: Path, name: str, baseline:
             or aktenfassung or name in fallnachtrag(root).get("dateien", {})
             or name in aktenkorrektur(root).get("dateien", {})
             or (name.endswith(".eml") and name in eml_kalender(root))
-            or formularbeleg(root, name) or modefuchs_belegt(root, name) or kursreadme_slug(name)):
+            or formatvorlagenbeleg(root, name) or formularbeleg(root, name)
+            or modefuchs_belegt(root, name) or kursreadme_slug(name)):
         try:
             data = path.read_bytes()
             if case_update:

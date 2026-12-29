@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Frist / Termin / Mandatsannahme / GwG / KYC / Urlaub / Krankheit / Postlauf / beA / Payroll / UStVA / Jour fixe |  |  |  |  | offen |
 
-## Tagesblick
+## 1. Tagesblick
 
 - Fristen:
 - Termine:
@@ -18,7 +18,7 @@
 - UStVA:
 - Interne Abstimmung:
 
-## Konflikte
+## 2. Konflikte
 
 - Konflikt:
 - Risiko:

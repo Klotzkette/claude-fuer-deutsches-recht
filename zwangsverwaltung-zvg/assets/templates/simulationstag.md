@@ -1,6 +1,6 @@
 # ZVG-Simulationstag
 
-## Ereignisse
+## 1. Ereignisse
 
 | Uhrzeit | Ereignis | Nutzerentscheidung | Feedback |
 | --- | --- | --- | --- |
@@ -9,7 +9,7 @@
 | 12:00 | Gericht fragt Sachstand ab | [ ] | [ ] |
 | 15:00 | Wasserrohrbruch im Keller | [ ] | [ ] |
 
-## Auswertung
+## 2. Auswertung
 
 - gut gelöst: [ ]
 - nächstes Mal besser: [ ]

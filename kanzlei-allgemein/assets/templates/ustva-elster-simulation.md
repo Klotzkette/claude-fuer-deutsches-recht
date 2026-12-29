@@ -1,6 +1,6 @@
 # UStVA-ELSTER-Simulation
 
-## Simulationsvermerk
+## 1. Simulationsvermerk
 
 - Modus: Simulation
 - Keine echte Übermittlung:
@@ -9,7 +9,7 @@
 - Bearbeiter:
 - Datenquelle:
 
-## Simulierter Ablauf
+## 2. Simulierter Ablauf
 
 | Schritt | ELSTER-Situation | Eingabe / Entscheidung | Ergebnis | Halt |
 | --- | --- | --- | --- | --- |
@@ -22,14 +22,14 @@
 | 7 | Plausibilitätsprüfung |  |  |  |
 | 8 | Abgabe-Haltepunkt | Nicht absenden | Simulation beendet | ja |
 
-## Simulierte Fehler
+## 3. Simulierte Fehler
 
 - Fehler:
 - Ursache:
 - Lösungsvorschlag:
 - Steuerberater-Rückfrage:
 
-## Nach Echtabgabe Nachziehen
+## 4. Nach Echtabgabe Nachziehen
 
 - Übertragungsprotokoll abgelegt:
 - Abgabedatum:

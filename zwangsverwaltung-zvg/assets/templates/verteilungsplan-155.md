@@ -1,4 +1,6 @@
-# Verteilungsplan § 155 ZVG
+# Verteilungsplan
+
+Prüfen Sie § 155 ZVG in der maßgeblichen Fassung.
 
 | Position | Betrag | Beleg |
 | --- | ---: | --- |
@@ -8,7 +10,7 @@
 | Verwaltervergütung | [ ] | [ ] |
 | auszukehrender Betrag | [ ] | [ ] |
 
-## Gläubigerzahlungen
+## 1. Gläubigerzahlungen
 
 | Gläubiger | Rang | Betrag | Zahlung |
 | --- | --- | ---: | --- |

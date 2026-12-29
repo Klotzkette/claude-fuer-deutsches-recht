@@ -1,6 +1,6 @@
 # Geschäftskonto-Auszug
 
-## Konto
+## 1. Konto
 
 - Bank:
 - IBAN:
@@ -9,13 +9,13 @@
 - Importiert am:
 - Bearbeiter:
 
-## Buchungen
+## 2. Buchungen
 
 | Datum | Valuta | Betrag | Währung | Auftraggeber / Empfänger | Verwendungszweck | Typ | Match-Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | EUR |  |  | Eingang / Ausgang | offen |
 
-## Prüfpunkte
+## 3. Prüfpunkte
 
 - Anfangssaldo:
 - Endsaldo:

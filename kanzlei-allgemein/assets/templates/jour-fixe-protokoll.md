@@ -1,13 +1,13 @@
 # Jour-fixe-Protokoll
 
-## Termin
+## 1. Termin
 
 - Datum:
 - Teilnehmende:
 - Moderation:
 - Protokoll:
 
-## Agenda
+## 2. Agenda
 
 - Fristen und Post:
 - beA und Versand:
@@ -16,13 +16,13 @@
 - Payroll / UStVA / Rechnungen:
 - IT / DMS / Integrationen:
 
-## Entscheidungen
+## 3. Entscheidungen
 
 | Thema | Entscheidung | Verantwortlich | Frist |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## Aufgaben
+## 4. Aufgaben
 
 | Aufgabe | Person | Fällig | Status |
 | --- | --- | --- | --- |
