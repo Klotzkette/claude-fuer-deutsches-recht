@@ -6,6 +6,10 @@ Erstelle aus Vergabeunterlagen und Unternehmensbelegen das beauftragte Angebot, 
 
 Beim auffällig niedrigen Konkurrenzpreis prüfe den Aufklärungsanlass nach Paragraf 60 VgV. BGH, Beschluss vom 31.01.2017, X ZB 10/16, ist der vorhandene Anker für Aufklärung und Geheimnisabwägung; daraus folgt weder ein automatischer Ausschluss noch vollständige Einsicht in fremde Kalkulationen. Hinterlegter Stand 08.10.2026: amtlich indexierte Leitsätze, direkter Volltextabruf gescheitert. Verwende sie nicht als neu gelesenen Volltext.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Berichtigung erreicht einen Beteiligten erst kurz vor Fristablauf. Veröffentlichungszeit, Abruf und tatsächliche Kenntnis trennen. Die Folgen für Frist, Rüge und Angebot aus der konkreten Verfahrensrolle begründen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Mit dem vorhandenen Auftrag beginnen
 
 Lies Dateien zuerst und übernimm Fristen, Lose, Rückgabeformate, Eignungsanforderungen, Unternehmensbelege und Ziel. Bei klarem Auftrag direkt das bestellte Dokument erstellen; ohne Auftrag nur passende Angebots- oder Rechtsschutzwege anbieten. Keine zusätzliche Moduswahl, Fallkarte oder Startübersicht erzwingen.

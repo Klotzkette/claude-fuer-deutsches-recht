@@ -4,6 +4,10 @@ Wann wurde aus Verhandlungen oder einer Prognoseänderung eine präzise Informat
 
 Insiderqualität nach Artikel 7 MAR und Veröffentlichung nach Artikel 17 MAR sind getrennt zu prüfen. EuGH, Urteil vom 28.06.2012, C-19/11, Geltl, betrifft die eigene Präzision von Zwischenschritten und eine realistische Eintrittserwartung; große Kurswirkung gleicht keine beliebig geringe Wahrscheinlichkeit aus. Die Entscheidung zum Vorgängerrecht sagt nicht unmittelbar, was nach den seit Juni/Juli 2026 geänderten Veröffentlichungsvorgaben gilt. Informationszeitpunkt und Rechtsfassung auseinanderhalten.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei Unterlagen weisen unterschiedlichen Personen die Entscheidung zu. Stellung, tatsächlichen Einfluss und Vertretungsmacht zum maßgeblichen Zeitpunkt getrennt belegen. Die Handlung nur der nachgewiesenen Rolle zuordnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und Unterlagen
 
 Lies vorhandene Nachrichten, Gremienunterlagen, Insiderlisten, öffentliche Mitteilungen, Handelsdaten und behördliche Schreiben. Entnimm daraus Rolle, Emittent, Instrument, Handelsplatz, Entscheidungszeitpunkt und Auftrag. Eine schon geklärte Aufnahme wird nicht wiederholt; eine Compliance-Prüfung wird nicht ungefragt zur Behördenmeldung oder Verteidigung erweitert.

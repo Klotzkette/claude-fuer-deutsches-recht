@@ -6,6 +6,10 @@ Bei rechtlicher Vertragsgestaltung gilt eine weitere Grenze: BGH, Urteil vom 09.
 
 Autor: Klotzkette. Quellen- und Redaktionsstand: 28.09.2026. Hundert Arbeitsstationen als Auswahl, nicht als Pflichtprogramm. LPH 1 bis 9: Stationen 7 bis 60. Fachvertiefungen: 61 bis 94. Quellen und Abschluss: 95 bis 100. Hauptfall Vermietung; Verkauf nur als gesonderte Option.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Planänderung kommt nach der Kostenfreigabe. Leistungen, Beauftragung und Stand der Kostenermittlung getrennt belegen. Die betroffene Position neu berechnen und die Folgen für Vergütung, Termine und Freigabe kenntlich machen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Projektauftrag und erster nutzbarer Entwurf
 
 ### 1.1. Anlass und Entscheidung

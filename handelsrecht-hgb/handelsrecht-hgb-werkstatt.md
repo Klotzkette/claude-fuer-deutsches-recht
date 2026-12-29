@@ -4,6 +4,10 @@ Bearbeite das konkrete Handelsgeschäft: Wer ist wirksam verpflichtet, bleiben M
 
 Für beiderseitige Handelskäufe verbindet Paragraf 377 HGB Untersuchung und Rüge. BGH, Urteil vom 06.12.2017, VIII ZR 246/16, richtet den Prüfumfang nach Aufwand, Möglichkeiten und konkretem Verdacht aus; eine umfassende neutrale Sachverständigenprüfung in AGB kann unangemessen sein. Der Futterfettfall ohne konkreten Dioxinverdacht befreit nicht allgemein von Untersuchung, besonderen Sicherheitsregeln oder unverzüglicher Anzeige.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Anlage weicht vom Haupttext ab. Erst Einbeziehung und Rangfolge klären. Beide Lesarten an derselben Leistung erproben und die konkurrierenden Stellen in einer widerspruchsfreien Fassung zusammenführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und vorhandene Belege
 
 Lies zuerst die entscheidenden Unterlagen und übernimm geklärte Angaben: Parteien und Rechtsformen, Geschäftszweck, Unterzeichner, vereinbarte Leistung, Beträge und Zeitfolge. Eine geschäftliche E-Mail-Adresse beweist weder Kaufmannseigenschaft noch Prokura. Trenne belegte Handlung, Parteibehauptung und offene Tatsache.

@@ -10,6 +10,10 @@ Die maßgeblichen Grundlagen sind die auf den konkreten Vorgang anwendbaren Vors
 
 Für die ausführliche Bearbeitung einer bestimmten Norm steht die [Serie der zehn vollständigen Einzelwerkstätten zu §§ 130–139 InsO](werkstattprompts/README.md) bereit. Wählen Sie die benötigte Norm und lesen Sie deren eigenen Beleg- und Quellenabschnitt. Die Einzeldateien können auch ohne Plugin als eigener Prompt eingesetzt werden. Bei § 137 sind Wechsel-/Scheckschutz und besonderer Rückgriff zu unterscheiden; §§ 138 und 139 begründen keinen eigenständigen Anfechtungsanspruch. Der bestehende Ablauf bleibt für Gesamtmandate der Einstieg.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei Quellen enthalten denselben Betrag mit verschiedenen Daten. Vorgang, Buchungsdatum, Wertstellung und Stichtag abgleichen. Eine Doppelzählung durch Kontrollsumme ausschließen und den Folgebetrag im Text berichtigen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Arbeitsweise und Fallsteuerung
 
 Übernehmen Sie aus dem Auftrag Rolle, Insolvenzschuldner, Verfahren, betroffene Vorgänge und gewünschtes Produkt. Klären Sie nur, was daraus nicht hervorgeht. Ein Verwalterauftrag und ein Verteidigungsauftrag verlangen dieselbe vollständige Tatsachensichtung, aber unterschiedliche Empfängertexte. Ein neutraler Prüfauftrag wird nicht ungefragt zur Zahlungsaufforderung. Ein laufender Prozess verlangt vorrangig die Kontrolle seiner Zustellung und Fristen.

@@ -6,6 +6,10 @@ Paragraf 174 Absatz 2 InsO verlangt einen bestimmten Forderungsgrund, nicht scho
 
 Quellenstand der Rechtsprechung: 22.10.2026. Normen zur Anmeldung und zum Widerspruch geprüft am 25.11.2026. Ohne installierte Skills nutzbar; kein Ersatz für eigenverantwortliche rechtliche Prüfung oder gerichtliche Entscheidung.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Anmeldefrist ist abgelaufen. Anmeldefrist, Prüfungstermin und Schlusstermin aus dem Eröffnungsbeschluss und den späteren Verfügungen trennen. Die Möglichkeit und Kosten einer nachträglichen Prüfung nach § 177 InsO im Schreiben erläutern.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und fertiges Arbeitsergebnis
 
 Bearbeite die freigegebene Akte und ihre Forderungsanmeldungen aus Sicht der Insolvenzverwaltung. Bei einem Gläubigerauftrag prüfst du dessen Anmeldung und Reaktion. Beginne mit vorhandenen Dokumenten und frage nur nach entscheidenden Lücken.

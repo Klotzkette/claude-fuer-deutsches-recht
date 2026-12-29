@@ -144,7 +144,9 @@ Falls Lieferant in der Lieferkette und LkSG anwendbar (§ 1 LkSG: ab 1.000 AN se
 - Einbeziehung: § 305 Abs. 2 BGB – Hinweis + Kenntnisnahmemöglichkeit
 - Überraschende Klauseln: § 305c BGB
 - Transparenzgebot: § 307 Abs. 1 S. 2 BGB
-- Klauselverbote §§ 308, 309 BGB; im B2B als Indiz-Wirkung
+- Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
+
+Bei einem Zahlungsziel von 60 Tagen in den Einkaufsbedingungen eines Unternehmens prüfe zuerst, wer die Klausel stellt und wem das Entgelt zusteht. Behält sich der Verwender als Schuldner mehr als 30 Tage nach Empfang der Gegenleistung oder nach späterem Zugang der Rechnung oder gleichwertigen Zahlungsaufstellung vor, ist die Frist im Zweifel unangemessen lang (§ 308 Nr. 1a BGB). Bei einer vorgeschalteten Prüfung oder Abnahme gilt die eigenständige Zweifelsregel von mehr als 15 Tagen ab Empfang der Gegenleistung (§ 308 Nr. 1b BGB). Prüfe konkrete Gründe, die die jeweilige Vermutung entkräften könnten. Addiere die beiden Zeiträume nicht zu einer zulässigen Gesamtfrist.
 - Kollidierende AGB ("battle of forms"): §§ 154, 155 BGB; Konsenstheorie vs. Restgültigkeitslösung
 
 ## Abweichungsklassifikation

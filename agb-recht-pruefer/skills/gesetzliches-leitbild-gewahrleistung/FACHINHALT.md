@@ -37,7 +37,7 @@ description: "Für Gesetzliches Leitbild Abweichung 307: ordnet Norm, Beweislast
  - Verschuldensunabhaengige Haftung des Kunden bei verspaeteter Annahme (Abweichung von §§ 286, 304 BGB Änderung der Risikotragung).
  - Vorab-Bezahlung ohne Reziprozitaet im Werkvertrag (Abweichung von § 641 BGB Vorleistungsregel).
  - Erfuellung erst nach vollstaendiger Bezahlung im Kaufvertrag (Abweichung vom Zug-um-Zug-Prinzip § 320 BGB).
- - **B2B-Ausstrahlung:** § 307 BGB gilt im B2B uneingeschraenkt; Wertungsmassstab ist die im Verkehrsbereich uebliche Risikoallokation und ggf. ergaenzend die §§ 308, 309 BGB.
+ - **B2B-Kontrolle.** Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
 6. **Rechtsfolge:** Unwirksamkeit; Rueckkehr zum gesetzlichen Leitbild als Ergaenzungsregel (§ 306 Abs. 2 BGB).
 7. **Verbesserung:** mindestens eine sichere Ersatzfassung und bei Bedarf eine verhandelbare Fallback-Fassung formulieren.
 

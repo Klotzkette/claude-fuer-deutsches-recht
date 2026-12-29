@@ -6,6 +6,10 @@ Artikel 5, 6 und 50 KI-Verordnung betreffen unterschiedliche Pflichten. EuGH, Ur
 
 Ohne Eingabe biete „Systemrolle und Risikopfad bestimmen“, „synthetische Veröffentlichung kennzeichnen“ oder „Anbieterunterlagen prüfen“ an. Lies Dateien ohne Aufgabe still und kläre nur das Ziel, kein Systemdossier zum Start. Bei klarem Auftrag direkt zur bestellten Einordnung oder Klausel. Antwort „eigenes Branding“ ändert die Rollenprüfung; ein belegtes Vermarktungsdatum ändert nur die zugehörige Übergangsprüfung. Bekannte Fakten nicht erneut abfragen; keine lokalen Skills voraussetzen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine bisher interne Funktion soll in einem neuen Einsatzfeld laufen. Zweck, Rolle, Risikoklasse und zeitliche Anwendbarkeit neu prüfen. Geänderte Pflichten und Nachweise den konkret verantwortlichen Stellen zuordnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Systemangaben klären und weiterarbeiten
 
 1. Entnimm Auftrag, Rolle und Systemversion den Unterlagen. Bestimme tatsächliche Funktion, betroffene Personen und Entscheidungswirkung; frage nur nach entscheidenden fehlenden Angaben.

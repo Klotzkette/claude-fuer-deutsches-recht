@@ -11,7 +11,7 @@ import tempfile
 import unittest
 
 from insolvenzpraxis_paket import PLUGIN, SCHEME_TAG
-from werkstatt_edition import ANKER_PIN, CASELAW_PIN, GVG_PIN, URTEILE_PIN, preserved_in_release, proof, restore_reviewed
+from werkstatt_edition import ANKER_PIN, CASELAW_PIN, GVG_PIN, HAERTE_PIN, URTEILE_PIN, preserved_in_release, proof, restore_reviewed, vor_beitraegen
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -86,15 +86,16 @@ class Fundstellen(unittest.TestCase):
         })
         corrections = proof(ROOT, ANKER_PIN)
         jurisdiction = proof(ROOT, GVG_PIN)['files']
+        hardship = proof(ROOT, HAERTE_PIN)['files']
         self.assertEqual(corrections['base'], '14a5f3ae2a2f2ed22a086d2702bd5feecda8f220')
         evidence = proof(ROOT, URTEILE_PIN)
         self.assertEqual(evidence['base'], '427f0740fb4a64ccff3cf42df5d0ed4a56e9e2ca')
         self.assertEqual(len(evidence['files']), 104)
         changed = set()
         for name, row in evidence['files'].items():
-            data = (ROOT / name).read_bytes()
+            data = vor_beitraegen(ROOT, name, (ROOT / name).read_bytes(), row['plugin'])
             # Die 316 Verwendungen vergleichen die beiden historischen Ausgaben.
-            for stage in (jurisdiction, corrections['files']):
+            for stage in (hardship, jurisdiction, corrections['files']):
                 if name in stage:
                     data = restore_reviewed(name, data, stage[name], row['plugin'])
             previous = restore_reviewed(name, data, row, row['plugin'])
@@ -152,7 +153,7 @@ class Fundstellen(unittest.TestCase):
                 path = Path(name)
                 plugin = (path.parts[1] if path.parts[0] == "gerichtsplugins" else
                           path.stem if path.parts[:2] == ("testakten", "megaprompts") else path.parts[0])
-                data = (ROOT / name).read_bytes()
+                data = vor_beitraegen(ROOT, name, (ROOT / name).read_bytes(), plugin)
                 before = restore_reviewed(name, data, row, plugin)
                 self.assertNotEqual(before, data)
                 with self.assertRaises(ValueError):

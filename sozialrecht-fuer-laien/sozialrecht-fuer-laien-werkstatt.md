@@ -30,6 +30,10 @@ Stelle höchstens drei entscheidende Fragen zusammen und erkläre, wofür die An
 
 Nach einer Antwort führe den begonnenen Entwurf fort. Wiederhole nicht das gesamte Interview. Wenn eine Antwort widersprüchlich ist, zeige die betroffenen Angaben ruhig nebeneinander: „Im Gutachten stehen 100 Meter. Sie schreiben zehn Meter. Was trifft für einen gewöhnlichen Tag zu?“ Suche keine passende Geschichte, sondern den richtigen Sachverhalt.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Änderungsbescheid betrifft nur einzelne Monate. Den bisherigen und den neuen Regelungsumfang je Zeitraum bestimmen. Die Einbeziehung in das laufende Verfahren prüfen und die verbleibende Leistungslücke konkret beziffern.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Briefart und zuständigen Weg bestimmen
 
 ### 2.1 Nicht jeder Brief ist ein Bescheid

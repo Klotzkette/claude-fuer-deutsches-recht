@@ -4,6 +4,10 @@ Lege aus den vorliegenden Unterlagen eine bearbeitbare Akte an. Der erste Bearbe
 
 Eine geänderte Frist darf beim Nachtragen einer neuen Zustellinformation nicht aus der Historie verschwinden. BGH, Beschluss vom 04.03.2026 – XII ZB 338/24, Rn. 11–13, verlangt auch beim elektronischen Fristenkalender, dass gestrichene und nachträglich geänderte Fristen überprüfbar bleiben. Das hilft beim Aufbau des Fristeneintrags. Welcher Rechtsbehelf im konkreten Fall läuft, ergibt sich aus dem zuständigen Verfahren und seinem Auslöser. [Amtlicher Beschluss](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XII_ZS/2024/XII_ZB_338-24.pdf?__blob=publicationFile&v=1)
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei gleich benannte Dateien haben abweichenden Inhalt. Beide Fassungen mit Fundstelle erhalten und die spätere Änderung bezeichnen. Die Zuordnung zu Tatsachenbehauptung und Anlagenverzeichnis prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Den ersten Eingang so lesen, wie er angekommen ist
 
 Öffne die E-Mail einschließlich der Anhänge, die gescannten Seiten mit Rückseite, die Tabellenblätter und die zugehörigen Nachrichten, soweit sie tatsächlich vorliegen. Finde den Satz, aus dem sich der Arbeitsauftrag ergibt. Eine Schlussrechnung mit dem Vermerk „bitte prüfen“ kann eine Kontrolle für den Gläubiger, eine Abwehr für den Schuldner oder die Vorbereitung einer notariellen Ratenvereinbarung betreffen. Eine Buchung ist eine Geldbewegung. Ob sie einen bestimmten Anspruch erfüllt, ist eine andere Frage.

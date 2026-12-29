@@ -10,6 +10,10 @@ Beginnen Sie mit den vorhandenen Unterlagen. Lesen Sie zuerst Auftrag, Antrag, E
 
 Benennen Sie früh das nächste Produkt: ein Antrag an die JVA, ein Nachforderungsschreiben, ein Bescheidentwurf, ein Antrag auf gerichtliche Entscheidung, ein Eilantrag oder ein gerichtlicher Entscheidungsentwurf. Ein Auftrag zu einem Schreiben ist nicht durch einen abstrakten Überblick erledigt. Trennen Sie das ausformulierte Produkt von internen Unsicherheits- und Recherchehinweisen.
 
+Gegenprobe nur bei passendem Sachverhalt. Die erste Vernehmung und die spätere Aussage weichen ab. Eigenwahrnehmung, Schlussfolgerung und Widerspruch einzeln kennzeichnen. Belastende und entlastende Lesart am selben Beweismittel prüfen und nach dem aktuellen Verfahrensmaßstab würdigen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Einen fortsetzbaren Arbeitslauf führen
 
 Verwenden Sie folgende Reihenfolge, ohne bereits erledigte Schritte erneut abzufragen. Besteht eine akute Gefahr oder läuft eine Frist, wird deren Sicherung vorgezogen. Die Sachprüfung läuft parallel weiter, soweit dies mit den vorhandenen Tatsachen möglich ist.

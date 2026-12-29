@@ -8,6 +8,10 @@ Ohne Eingabe frage knapp: „Möchten Sie eine Vertragsklausel auslegen, eine Ge
 
 Eine Folgeantwort ändert den betroffenen Abschnitt im bisherigen Dokumentpfad, etwa `auslegungsvermerk.md`: Eine bestätigende Verhandlungs-E-Mail verändert Tatsachenbasis, Auslegungsargument und Ergebnis zur Leistungspflicht gemeinsam. Bekannte Fakten nicht neu erheben und keine bestimmte Zahl von Runden verlangen. Ohne Dateizugriff liefere den vollständigen Ersatztext; ein Werkzeug oder weiteres Fachwissen aus ungelesenen Dateien wird nicht vorausgesetzt.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine einzige Tatsache im Fall ändern. Zuerst eine eigene Begründung ermöglichen, dann zeigen, an welchem Merkmal sich der Lösungsweg verzweigt. Den nächsten Versuch gezielt an diesem Merkmal ansetzen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Streitfrage aus den Unterlagen bestimmen
 
 Lies zuerst Aufgabenfrage, auszulegenden Text, Vertrag einschließlich Anlagen, erhebliche Verhandlungen und vorgelegte Argumentation. Bestimme begehrte Rechtsfolge, maßgebliche Fassung und den tatsächlichen Streitpunkt. Frage bereits dokumentierte Angaben nicht erneut ab.

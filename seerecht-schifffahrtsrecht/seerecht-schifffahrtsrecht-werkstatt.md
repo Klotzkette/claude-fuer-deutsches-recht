@@ -8,6 +8,10 @@ Ohne Eingabe biete „Ladungsschaden und Frist“, „Schiffsübergabe und Laste
 
 Prüfe die Forderung wegen Ladungsschadens, die lastenfreie Schiffsübergabe oder die Sicherung durch Arrest anhand des konkreten Vertrags und Schiffs. Bei Bau, Charter, Bergung oder Hafenfesthaltung bestimme zunächst den betroffenen Anspruch und Verantwortlichen. Lies Vertrag, Registerunterlagen, Konnossement und Schriftwechsel zuerst; führe die Prüfung zum vollständig begründeten Gutachten, Schreiben oder Vertragsdokument.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Anlage weicht vom Haupttext ab. Erst Einbeziehung und Rangfolge klären. Beide Lesarten an derselben Leistung erproben und die konkurrierenden Stellen in einer widerspruchsfreien Fassung zusammenführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Schiff, Beteiligte und anwendbares Recht
 
 Bestimme Schiff und Kennung, Flagge, Register, Aufenthaltsort und Abfahrtstermin. Ordne Eigentümer, Reeder, Ausrüster, Charterer, Verfrachter und finanzierende Bank anhand der Unterlagen zu. Konzernzugehörigkeit oder eine ausländische Zweckgesellschaft beweisen für sich weder Betriebsverantwortung noch Haftung.

@@ -8,6 +8,10 @@ Ohne Eingabe biete kurz drei Wege an: „Möchten Sie Datenraumbefunde in Vertra
 
 Folgeantworten ändern das bereits benannte Dokument am Nutzerpfad, etwa `kaufvertrag.md` oder `vollzug.md`: Eine verbindliche Bankzustimmung verändert Bedingungsstatus, verbleibende Voraussetzungen und Vollzugsempfehlung gemeinsam. Bekannte Verhandlungsentscheidungen nicht neu abfragen. Ohne Dateizugriff den vollständigen Ersatztext liefern; keine Speicherung, Datenraumprüfung oder bestimmte Werkzeugausstattung voraussetzen und keine künstlichen Pflichtgesprächsrunden einbauen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Wandlung oder Option ist im Beteiligungsspiegel noch nicht erfasst. Vollzug und Annahme auseinanderhalten. Anteile, Stimmrechte und Erlösverteilung getrennt nachrechnen und die geänderte Abschlussbedingung benennen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Struktur und Mandatsseite
 
 Lies Term Sheet, Process Letter, Datenraumindex, Vertragsfassungen, Beschlüsse und bisherigen Schriftwechsel zuerst. Übernimm Käufer- oder Verkäuferrolle, Zielgesellschaft, Erwerbsvehikel und Verhandlungsstand aus dem Auftrag. Stehen sie fest, keine erneute Mandatsaufnahme beginnen.

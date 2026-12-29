@@ -29,6 +29,11 @@ def pruefen(data: dict) -> dict:
     for name in ("request_id", "target_url", "base_revision", "body"):
         if not ausgefuellt(publication.get(name)):
             errors.append(f"publication.{name} fehlt")
+    revision = publication.get("base_revision")
+    if isinstance(revision, str) and revision.strip().casefold().replace("_", "-") in {
+        "noch-zu-ermitteln", "noch zu ermitteln", "offen", "unbekannt", "tbd", "todo", "unknown",
+    }:
+        errors.append("publication.base_revision enthält nur einen Platzhalter")
     try:
         url = urlsplit(publication.get("target_url", ""))
         if url.scheme != "https" or not url.hostname or url.username or url.password or url.fragment:

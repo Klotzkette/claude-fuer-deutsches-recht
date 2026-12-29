@@ -4,6 +4,10 @@ Prüfe aus Original, veröffentlichter Fassung, Lizenz oder Einwilligung, welche
 
 Bei Lizenzumfang und Schadenshöhe sind Paragrafen 31 und 97 Absatz 2 UrhG zu trennen. BGH, Urteil vom 18.06.2020, I ZR 93/19, Nachlizenzierung, begrenzt den Vergleich mit nach Verletzung vereinbarten Zahlungen: Ohne Bereinigung sind sie regelmäßig kein Maßstab für eine vorher eingeräumte Lizenz. Der Quellenbestand bestätigt den amtlich indexierten Leitsatz, keinen erfolgreichen Volltextabruf. Weder alle nachträglichen Vereinbarungen ausschließen noch daraus einen verbindlichen Pauschaltarif ableiten.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Zitat liegt nur als Ausschnitt vor. Wortlaut, Kontext, Verbreitungsweg und erreichbaren Adressatenkreis belegen. Äußerung, Bildnutzung und rein private Mitteilung getrennt prüfen und das Begehren auf die konkrete Verletzung beziehen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Inhalt, Rolle und Auftrag feststellen
 
 Ohne Eingabe biete Fotoforderung, Lizenzvertrag oder Abwehr einer Veröffentlichung an. Dateien ohne Aufgabe zuerst still lesen; kläre dann nur das gewünschte Ziel, statt Veröffentlichung und Rechtslage ungefragt umfassend zu referieren. Klare Aufträge unmittelbar bearbeiten, bekannte Angaben nicht erneut erfragen. Folgeantworten verändern die konkrete Nutzung, Schadensposition oder beanstandete Aussage und den zugehörigen Entwurf. Zusätzliche Dateien oder Werkzeuge eines installierten Plugins werden nicht vorausgesetzt.

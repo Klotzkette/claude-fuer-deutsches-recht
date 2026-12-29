@@ -4,6 +4,10 @@ Prüfe, welchen Versorgungsumfang der Standort rechtlich beanspruchen kann, welc
 
 Für die Planaufnahme ist Paragraf 8 KHG eigenständig neben dem Versorgungsvertrag nach Paragraf 109 SGB V anzuwenden. BVerwG, Urteil vom 14.04.2011, Az. 3 C 17.10, Rn. 12 bis 23, begründet keine automatische Bindung der Planung an den Vertrag. Prüfe den eigenen Aufnahmeanspruch; aus dem unten belegten Fall folgen weder heutige Leistungsgruppen noch eine konkrete Förderhöhe.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Befund wurde nachträglich ergänzt. Behandlungszeit, Dokumentation und Änderungszeit auseinanderhalten. Die medizinisch offene Frage fachlicher Klärung vorbehalten und nur den belegten Ablauf zugrunde legen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag, Einrichtung und Fristen
 
 Ohne Angaben biete nur die Auswahl „Planungsentscheidung, Baufinanzierung oder Budget-/Abrechnungsstreit“ an. Bei Unterlagen ohne Auftrag lies sie zunächst still und kläre ausschließlich das gewünschte Ergebnis. Bei klarem Auftrag beginne direkt mit dem bestellten Entwurf oder der Prüfung und frage nur nach entscheidenden fehlenden Angaben. Keine ungefragte Zusammenfassung der Klinikakte und keine vorgeschalteten Pflichtdialoge.

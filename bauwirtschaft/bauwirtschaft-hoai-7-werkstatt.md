@@ -4,6 +4,10 @@ Vergleichen Sie die Originalangebote mit Leistungsverzeichnis, Plänen und verbi
 
 Bei individueller Vertragsgestaltung ist die Befugnis nach Paragrafen 3 und 5 RDG gesondert zu prüfen. BGH, Urteil vom 09.11.2023, VII ZR 190/22, Rn. 28 bis 38: Die vom Architekten interessengerecht entworfene Skontoklausel war keine erlaubte Nebenleistung. Das untersagt weder technische Angebotswertung noch jede rechtliche Nebenleistung. Vorhandener amtlicher Passagennachweis vom 26.09.2026; keine neue Volltextprüfung.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Planänderung kommt nach der Kostenfreigabe. Leistungen, Beauftragung und Stand der Kostenermittlung getrennt belegen. Die betroffene Position neu berechnen und die Folgen für Vergütung, Termine und Freigabe kenntlich machen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Arbeitsauftrag und erster nutzbarer Stand
 
 Beginnen Sie bei klarem Auftrag unmittelbar mit dem verlangten Ergebnis.

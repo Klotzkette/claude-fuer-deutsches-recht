@@ -26,7 +26,7 @@ description: "Für Mandant hat Sozialleistungsbescheid erhalten und Anwalt formu
 
 ## Triage — kläre zuerst
 1. Widerspruchsfrist 1 Monat (§ 84 SGG) ab Bekanntgabe (Vier-Tage-Fiktion § 37 Abs. 2 SGB X n.F.) — läuft sie noch?
-2. Aufschiebende Wirkung (§ 86a SGG) oder sofortige Vollziehung (SGB II § 39, SGB V § 86a Abs. 2)? Bei Wegfall: Eilantrag § 86b SGG.
+2. Aufschiebende Wirkung (§ 86a SGG) oder sofortige Vollziehung (SGB II § 39, § 86a Abs. 2 SGG)? Bei Wegfall: Eilantrag § 86b SGG.
 3. Verfahrensmangel (§ 24 SGB X Anhörung, § 35 SGB X Begründung) — führt zur Aufhebung unabhängig von materieller Rechtslage.
 4. Bei bestandskräftigem Bescheid: Überprüfungsantrag § 44 SGB X möglich (4 Jahre rückwirkend)?
 5. Folgeantrag oder Widerspruch? Einige Leistungen müssen neu beantragt werden.
@@ -36,7 +36,7 @@ description: "Für Mandant hat Sozialleistungsbescheid erhalten und Anwalt formu
 1. Welche Behörde hat den Bescheid erlassen (Jobcenter, Deutsche Rentenversicherung, Krankenkasse, Versorgungsamt, Pflegekasse, Sozialamt)?
 2. Wann wurde der Bescheid zugestellt — und wann läuft die Widerspruchsfrist ab (Vier-Tage-Fiktion § 37 Abs. 2 SGB X seit 01.01.2025)?
 3. Welche konkrete Leistung wird abgelehnt, gekürzt oder zurückgefordert (Bürgergeld, EM-Rente, GdB, Pflegegrad, Krankengeld, Verletztengeld)?
-4. Hat der Bescheid keine oder beschränkte aufschiebende Wirkung (z.B. SGB II § 39, SGB V § 86a Abs. 2) — ist Eilantrag § 86b SGG nötig?
+4. Hat der Bescheid keine oder beschränkte aufschiebende Wirkung (z.B. SGB II § 39, § 86a Abs. 2 SGG) — ist Eilantrag § 86b SGG nötig?
 5. Wurden alle relevanten Unterlagen (Atteste, Gutachten, Einkommensnachweise) der Behörde bereits vorgelegt?
 6. Liegt ein Verfahrensmangel vor (fehlende Anhörung § 24 SGB X, unzureichende Begründung § 35 SGB X)?
 7. Für bestandskräftige Bescheide: Rücknahme nach § 44 SGB X möglich (Vierjahresfrist)?
@@ -105,7 +105,7 @@ Bevor das Template eins-zu-eins gefuellt wird, ist zu prüfen welche Variante zu
 | Konstellation | Empfohlener Weg |
 |---|---|
 | Standard — Widerspruch gegen Sozialleistungsbescheid | Widerspruchsschreiben mit Begruendungsankuendigung; Template unten |
-| Variante A — Mandant will sofortige Zahlung (kein langer Widerspruch) | Eilantrag § 86b SGG statt oder neben Widerspruch |
+| Variante A — Mandant will sofortige Zahlung (kein langer Widerspruch) | Widerspruchsfrist eigenständig wahren. Zur Abwehr der Vollziehung § 86b Abs. 1 SGG prüfen, für eine vorläufige Leistung außerhalb von Absatz 1 den Anspruch und Eilgrund nach Absatz 2 glaubhaft machen. |
 | Variante B — Bestandskraeftiger Bescheid | § 44 SGB X Rücknahmeantrag statt Widerspruch |
 | Variante C — Verfahrensmangel (Anhörung fehlte) | Formeller Widerspruch wegen § 24 SGB X; materiell prüfen |
 
@@ -158,9 +158,7 @@ innerhalb von vier Wochen nachgereicht.
 Wir beantragen:
 a) Den Bescheid aufzuheben / abzuändern.
 b) Akteneinsicht in die vollständige Verwaltungsakte (§ 25 SGB X).
-c) [Bei fehlendem Suspensiveffekt:] Zugleich stellen wir beim
- zuständigen Sozialgericht [Ort] Antrag nach § 86b SGG auf
- [Anordnung der aufschiebenden Wirkung / einstweilige Anordnung].
+[Den folgenden internen Hinweis vor dem Versand entfernen. Ein Eilantrag gehört in einen eigenen Schriftsatz an das Sozialgericht. Bei fehlender aufschiebender Wirkung deren Anordnung nach § 86b Abs. 1 Satz 1 Nr. 2 SGG beantragen. Geht es um eine vorläufige Leistung und greift Absatz 1 nicht, kommt eine einstweilige Anordnung nach Absatz 2 in Betracht.]
 
 Anlagen:
 - Vollmacht
@@ -295,7 +293,7 @@ Mit freundlichen Grüßen
 |---|---|---|
 | Widerspruchsfrist verpasst | Bestandskraft des Bescheids | § 44 SGB X-Rücknahme; Wiedereinsetzung in vorigen Stand § 27 SGB X |
 | Widerspruch ohne Begründung | Wird möglicherweise ohne Sachprüfung abgewiesen | Begründung binnen vier Wochen nachliefern; Akteneinsicht beantragen |
-| Kein Eilantrag bei § 39 SGB II | Leistungen laufen aus | Sofortige § 86b SGG-Klage beim SG |
+| Kein Eilantrag bei § 39 SGB II | Leistungen laufen aus | Gesonderter Eilantrag beim Sozialgericht |
 | § 48 SGB X statt § 45 SGB X | Vertrauensschutz wird umgangen | Rechtsgrundlage im Bescheid prüfen; Jahresfrist § 45 Abs. 4 |
 | Widerspruch zu Klage verwechselt | Falsche Behörde | Widerspruch an Ausgangsbehörde; Klage erst nach Widerspruchsbescheid |
 | § 44 SGB X-Antrag zu spät | Nur letzte vier Jahre erstattbar | Frühzeitig berechnen; Antrag stellen |

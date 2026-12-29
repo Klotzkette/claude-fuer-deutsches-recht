@@ -369,6 +369,17 @@ class KostenhilfeTests(unittest.TestCase):
             self.assertTrue(appoint(*(j == i for j in range(3))))
         self.assertFalse(appoint(False, False, False))
 
+    def test_befristete_mehrmonatszulage_und_getrennter_wegfall(self):
+        note = REGELN["mitteilung_noetig"]
+        # Dreimonatige Zulage, keine dauerhafte Gehaltserhöhung.
+        self.assertTrue(note(Decimal("150"), Decimal(0), nicht_nur_einmalig=True,
+                             anschrift_geaendert=False, vor_ablauf_von_vier_jahren=True))
+        self.assertFalse(note(Decimal("150"), Decimal(0), False, False, True))
+        self.assertFalse(note(Decimal("100"), Decimal(150), True, False, True,
+                              belastung_nicht_nur_einmalig_entfallen=False))
+        self.assertTrue(note(Decimal("100"), Decimal("100.01"), False, False, True,
+                             belastung_nicht_nur_einmalig_entfallen=True))
+
     def test_consumed_assets_require_culpable_causation(self):
         check = REGELN["fiktiver_vermoegensansatz"]
         # XII ZB 636/17, Rn. 12, amount after the historical allowance.

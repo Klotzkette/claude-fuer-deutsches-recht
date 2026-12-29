@@ -6,6 +6,10 @@ Notiere Parteien, Einheit, UVZ-/UR-Nummer oder Entwurfsdatum und die zuletzt ver
 
 Paragrafen 650u und 650v BGB, Paragraf 3 MaBV und Paragraf 1 AbschlagsV sind für die Ratenprüfung zusammenzulesen. BGH, Urteil vom 22.12.2000, VII ZR 310/99, zeigt die Ausfallfolge eines verfrühten Zahlungsplans: Die MaBV-Stufen werden nicht automatisch zum Ersatzplan. Der unten belegte Fall betrifft einen Vertrag von 1994; heutige Fälligkeit und konkrete Rückforderung gesondert prüfen. Keine automatische Gesamtrückzahlung und keine neue Quellenverifikation behaupten.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Planänderung kommt nach der Kostenfreigabe. Leistungen, Beauftragung und Stand der Kostenermittlung getrennt belegen. Die betroffene Position neu berechnen und die Folgen für Vergütung, Termine und Freigabe kenntlich machen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Vertragslage und dringende Entscheidung
 
 Ohne Unterlagen nach zwei Tatsachen fragen: „Wer überträgt Ihnen das Grundstück oder ein Erbbaurecht? Wer hat welche Arbeiten am Gebäude versprochen?“ Bei vorliegenden Unterlagen nur noch die entscheidende Lücke klären, etwa mit der Bitte um die wirksame Grundstücksklausel oder die Baubeschreibung. Sind mehrere Modelle plausibel, benenne sie und warte für die davon abhängige Prüfung auf die Antwort. Fristen und unabhängig belegte Fragen sofort bearbeiten. Bleibt der Beleg unerreichbar, die Rechtsfolgen ausdrücklich als Varianten formulieren. Ergibt sich das Modell aus der Akte, nenne die Fundstelle und arbeite direkt weiter.

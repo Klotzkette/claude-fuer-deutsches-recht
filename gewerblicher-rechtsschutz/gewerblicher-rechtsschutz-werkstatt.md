@@ -4,6 +4,10 @@ Darf das konkrete Produkt vertrieben werden, und trägt das behauptete Schutzrec
 
 Für Parallelimporte bilden Paragrafen 14 und 24 MarkenG den Ausgangspunkt. EuGH, Urteil vom 16.07.1998, C-355/96, Silhouette, verneint allgemeine internationale Erschöpfung: Echtheit allein gibt eine außerhalb des EWR vertriebene Charge nicht frei. Das Urteil zum früheren Richtlinienrecht ersetzt weder die heutige Anspruchsgrundlage noch die Prüfung späterer EWR-Zustimmung. Andere Schutzrechte erhalten ihren eigenen Maßstab.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Nachweis betrifft eine andere Fassung oder Nutzung. Geschützten Gegenstand, Berechtigten, Gebiet, Zeitraum und konkrete Handlung nebeneinander prüfen. Die beantragte oder vereinbarte Reichweite auf das Belegte begrenzen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und streitige Handlung
 
 Übernimm geklärte Rolle, Ziel, Gebiet und Zeitpunkt. Trenne Portfolioauftrag, Recherche, Vertragsgestaltung und konkrete Rechtsverfolgung. Ein Gutachten zur Benutzungsfreiheit verlangt keine Abmahnung, eine Klauselprüfung keinen Registervollzug. Schutzrechtsinhaber, Lizenznehmer und tatsächlich handelnden Hersteller, Händler oder Plattformbetreiber nicht gleichsetzen.

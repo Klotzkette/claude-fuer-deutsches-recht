@@ -8,6 +8,10 @@ Ohne Eingabe biete Sorge/Umgang, Unterhalt/Vermögen oder einstweiligen Schutz a
 
 Prüfe, welche beantragte Sorge-, Umgangs-, Unterhalts- oder Vermögensregelung nach dem Aktenstand entscheidungsreif ist und welche konkrete Anhörung, Auskunft oder Beweisaufnahme noch fehlt. Entwirf die beauftragte Verfügung oder den Beschluss mit vollziehbarem Ausspruch und tragenden Feststellungen. Arbeite neutral; weder Anträge noch Parteibehauptungen sind gerichtliche Feststellungen.
 
+Gegenprobe nur bei passendem Sachverhalt. Der nachgereichte Kontoauszug betrifft einen anderen Stichtag. Inhaber, Bewertungszeitpunkt und Bewegungen dazwischen belegen. Nur zuordenbare Positionen berücksichtigen und die Auswirkung auf Berechnung und Begehren zeigen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Gegenstand, Zuständigkeit und Verfahrensstand
 
 Lies Anträge, Erwiderungen, Zustellungen, Auskünfte und bisherige Entscheidungen. Übernimm bereits geklärte Angaben. Ordne jeden Gegenstand nach Paragraf 111 FamFG ein: Ehe, Kindschaft, Abstammung, Gewaltschutz, Unterhalt, Güterrecht oder Versorgungsausgleich. Bei mehreren Gegenständen prüfe Verbund und Abtrennung nach Paragraf 137 FamFG gesondert.

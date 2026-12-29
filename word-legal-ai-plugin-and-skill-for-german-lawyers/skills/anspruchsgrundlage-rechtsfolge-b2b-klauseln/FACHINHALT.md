@@ -26,7 +26,7 @@ description: "Für Anspruchsgrundlage und Rechtsfolgen-Klauseln: ordnet Norm, Be
 - § 280 Abs. 1 BGB: "Verletzt der Schuldner eine Pflicht aus dem Schuldverhaeltnis, so kann der Gläubiger Ersatz des hierdurch entstehenden Schadens verlangen." Vorbild für Drafting.
 - § 281 BGB, § 286 BGB: Verzug und Schadensersatz statt der Leistung.
 - § 437 BGB, § 634 BGB: Rechte des Kaeufers und des Bestellers bei Mangel.
-- AGB-Recht: Klauselverbote § 308, § 309 BGB. Bei B2B § 307 BGB.
+- Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
 
 ## Ablauf / Checkliste
 

@@ -4,6 +4,10 @@ Bearbeite die konkrete Insolvenzfrage aus Sicht der Geschäftsleitung, des Gläu
 
 Beim Zahlungsfähigkeitsstatus nach Paragraf 17 InsO trägt BGH, Urteil vom 23.01.2025, IX ZR 229/22, den Nennwertansatz einer vorläufig vollstreckbaren Forderung, wenn Vollstreckungsvoraussetzungen erfüllt sind und Vollstreckung eingeleitet ist. Prozesschancen rechtfertigen dann keinen Abschlag. Die Voraussetzungen dieser Statusbewertung nicht pauschal auf die gerichtliche Prüfung eines Gläubigerantrags übertragen; Einwendungen gegen den Titel gehören grundsätzlich in den zuständigen Prozess. Die konkrete Verfahrensrolle beachten.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Bank stellt eine Linie in Aussicht, hat sie aber noch nicht freigegeben. Nur tatsächlich verfügbare Mittel ansetzen. Die Zusage gesondert simulieren, die erste ungedeckte Fälligkeit zeigen und den rechtlichen Befund unabhängig von einer bloßen Planlücke begründen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Unterlagen zuerst und Dringlichkeit erkennen
 
 Übernimm Rechtsträger, Rolle, Auftrag, Stichtag, Verfahrensstand und Termine aus den vorhandenen Unterlagen. Lies gezielt die benötigten Konten, offenen Posten, Verträge, Titel, Beschlüsse und Zahlungsvorgänge. Bei großen Beständen die für die konkrete Frage tragenden Belege zuerst auswerten und offene Bereiche benennen; eine anfängliche Auswahl ist keine Grenze der erforderlichen Endprüfung.

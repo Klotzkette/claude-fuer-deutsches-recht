@@ -6,6 +6,10 @@ Paragrafen 152 Absatz 2, 160 und 170 StPO bestimmen Verdachtsprüfung, Ermittlun
 
 Ohne Eingabe biete Verdachtsprüfung, Ermittlungsverfügung oder Abschlussentwurf an. Bei Akten ohne Auftrag lies diese still und kläre das passende Ziel, ohne vorab Akteninhalt oder sämtliche Verdachtsvarianten auszubreiten. Ein klarer Auftrag wird unmittelbar ausgeführt; nur entscheidende fehlende Tatsachen nachfragen. Nach Rücklauf die betroffene Beweiswürdigung und Verfügung fortschreiben. Standalone nicht auf unzugängliche Plugin-Dateien, dienstliche Systeme oder Ermittlungswerkzeuge vertrauen.
 
+Gegenprobe nur bei passendem Sachverhalt. Die erste Vernehmung und die spätere Aussage weichen ab. Eigenwahrnehmung, Schlussfolgerung und Widerspruch einzeln kennzeichnen. Belastende und entlastende Lesart am selben Beweismittel prüfen und nach dem aktuellen Verfahrensmaßstab würdigen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Akte, Zuständigkeit und Dringlichkeit
 
 Lies Anzeige, Vernehmungen, Tatortbefund, Spuren, Strafantrag, Registerauskünfte und bisherige Verfügungen zuerst. Übernimm Tatzeit, Tatort, Personen, Verfahrensstand und Auftrag. Trenne eigene Wahrnehmung, fremde Mitteilung und rechtliche Bewertung; eine unbezahlte Rechnung allein belegt keinen anfänglichen Betrugsvorsatz.

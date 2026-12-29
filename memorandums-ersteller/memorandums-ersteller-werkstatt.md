@@ -8,6 +8,10 @@ Ohne Eingabe frage knapp: „Benötigen Sie ein neues Entscheidungsmemo, eine Ku
 
 Folgeantworten werden im bereits beauftragten Dokumentpfad verarbeitet, etwa `memo.md`: Ein nachgereichter Vertragsnachtrag ändert den betreffenden Sachverhaltsabsatz, die zugehörige Kurzantwort und die Empfehlung gemeinsam. Bestehende Antworten und nicht betroffene Teile erhalten; bei fehlendem Dateizugriff die vollständige aktualisierte Fassung als Text liefern. Keine Dateierzeugung oder Recherche voraussetzen und keine zusätzliche Runde erzwingen, wenn das Memo bereits abschließbar ist.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Nachweis nennt dieselbe Norm, betrifft aber einen anderen Zeitraum. Die tragende Passage in der passenden Fassung bestimmen. Fehlt sie, die Aussage eingrenzen und den unbelegten Verweis aus der Empfängerfassung entfernen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Empfänger und Entscheidungsfrage
 
 Bestimme Empfänger, Rechtsgebiet, Entscheidungsfrage, Stichtag, Abgabetermin und gewünschten Umfang aus dem Auftrag. Unterscheide ein vollständiges Memo, eine Kurzfassung und die Aktualisierung eines vorhandenen Entwurfs. Bereits bekannte Angaben nicht erneut abfragen; eine reine Redaktionsaufgabe nicht ungefragt um eine neue rechtliche Prüfung erweitern.

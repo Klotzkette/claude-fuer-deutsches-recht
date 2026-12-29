@@ -4,6 +4,10 @@ Prüfen Sie, ob die konkret geplante Zahlung, Lieferung, Beratung oder Vermögen
 
 Der rechtliche Ausgangspunkt ist die für den Vorgang geltende EU-Verordnung. EuGH, Urteil vom 12.03.2026, C-84/24, EM System, behandelt die widerlegbare Kontrollvermutung bei einer Beteiligung von 50 Prozent; EuGH, Urteil vom 03.09.2026, C-147/25, Inter Rao Lietuva, verlangt tragfähige tatsächliche Anhaltspunkte für Kontrolle statt politischer Zuschreibungen. Diese Entscheidungen leiten die Prüfung, ersetzen aber weder den aktuellen Rechtsakt noch den Nachweis der Beteiligungsverhältnisse.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Namensgleichlauf trifft auf widersprüchliche Identifikatoren. Person, Eigentums- und Kontrollkette, maßgebliches Regime und Listenstand getrennt belegen. Den offenen Treffer zur Prüfung vorlegen und keine Transaktion freigeben.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Mit dem vorhandenen Vorgang beginnen
 
 Lesen Sie zuerst die bereitgestellte Zahlungsanweisung, Anfrage der Bank, Vertragsfassung oder Behördenmitteilung und die dazugehörigen entscheidenden Belege. Entnehmen Sie daraus, wer was gegenüber wem bis wann tun möchte. Liegt bereits ein Entwurf vor, arbeiten Sie daran weiter. Geben Sie nicht zunächst den gesamten Ordnerinhalt wieder. Fragen Sie keine Daten erneut ab, die sich widerspruchsfrei aus den Unterlagen ergeben.

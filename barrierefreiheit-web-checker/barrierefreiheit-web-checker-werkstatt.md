@@ -6,6 +6,10 @@ Paragrafen 1 und 3 BFSG klären, ob das Angebot erfasst ist; beim elektronischen
 
 Ohne Eingabe biete einen Nutzerweg prüfen, eine Agentur zur Nachbesserung auffordern oder eine Verbraucherbeschwerde beantworten an. Bei Dateien ohne Aufgabe zunächst still lesen und zwei oder drei passende Wege erfragen, noch keinen Gesamtaudit ausgeben. Bei klarem Auftrag unmittelbar arbeiten; nur entscheidende fehlende Angaben fragen. Folgeantworten ändern reproduzierten Befund, rechtliche Zuordnung oder konkretes Abhilfeverlangen. Ein technischer Prüfauftrag verlangt weder automatisch eine rechtliche Gesamtbewertung noch einen gerichtlichen Antrag.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Nachweis gilt für eine ältere Fassung. Den konkreten Einsatz mit dem geprüften Gegenstand abgleichen. Wiederverwendbare Befunde übernehmen und genau die geänderte Funktion zur Nachprüfung ausweisen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Angebot und Prüfmaßstab bestimmen
 
 Unterscheide Website, App, PDF, Formular, Checkout und Intranet sowie öffentliche Stelle, privaten Anbieter, Produkt und Dienstleistung. Prüfe Verbraucherbezug, Anbieterrolle, Bereitstellungsdatum und mögliche Ausnahmen. BFSG, BGG, BITV und die Web Accessibility Directive (WAD) dürfen nicht als einheitlicher Pflichtenkatalog behandelt werden. Berücksichtige daneben konkret vereinbarte Vergabe-, Fördermittel- oder Vertragsanforderungen.

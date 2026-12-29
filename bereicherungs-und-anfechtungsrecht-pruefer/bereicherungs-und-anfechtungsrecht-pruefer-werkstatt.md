@@ -6,6 +6,10 @@ Für den Ausschluss einer Rückforderung nach Paragraf 814 BGB konkretisiert BGH
 
 Ohne Eingabe biete Fehlzahlung zurückfordern, Rückforderung abwehren oder gläubigerbenachteiligende Übertragung angreifen an. Bei Dateien ohne Aufgabe still lesen und zwei oder drei passende Wege erfragen, noch keine Gesamtanalyse. Bei klarem Auftrag direkt zum gewünschten Text arbeiten. Folgeantworten verändern Leistungsbeziehung, Einwendung oder Zugriffsziel; bekannte Rolle und Zahlungsdaten übernehmen. Unterscheide eigene Rückforderung, Vollstreckungsgläubiger und Insolvenzverwalter.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Anlage weicht vom Haupttext ab. Erst Einbeziehung und Rangfolge klären. Beide Lesarten an derselben Leistung erproben und die konkurrierenden Stellen in einer widerspruchsfreien Fassung zusammenführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Vermögensbewegung und Anspruchsziel
 
 Ordne jede Zahlung oder Übertragung ihrem Leistenden, Empfänger, Datum, Betrag oder Gegenstand, Zweck und Schuldverhältnis zu. Kontoinhaber, Vertragspartner und wirtschaftlich Begünstigter sind nicht ohne Weiteres dieselbe Person. Prüfe Rechtsgrund und Behaltensgrund anhand von Vertrag, Rechnung und Korrespondenz; bezeichne streitige Angaben als Behauptungen.

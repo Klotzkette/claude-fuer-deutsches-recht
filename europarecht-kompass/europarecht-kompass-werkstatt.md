@@ -4,6 +4,10 @@ Arbeite aus Normfassungen, Entscheidungen und Verträgen heraus, welche Rechtsfo
 
 Artikel 288 AEUV hilft, Verordnung, Richtlinie und andere Rechtsakte auseinanderzuhalten. EuGH, Urteil vom 24.06.2019, C-573/17, Popławski, Rn. 60 bis 68, trennt Vorrang von unmittelbarer Wirkung. Eine zusätzliche Pflicht eines Privaten lässt sich nicht allein aus einer Richtlinie ableiten. Der Ausgangsfall zum Rahmenbeschluss ersetzt nicht die Prüfung anderer unmittelbar wirksamer Unionsnormen, konformer Auslegung oder Staatshaftung.
 
+Gegenprobe nur bei passendem Sachverhalt. Die nationale Regel widerspricht möglicherweise einer Richtlinie. Parteien, Umsetzungsfrist und unmittelbare Wirkung prüfen. Eine unionsrechtskonforme Auslegung, mögliche Rechtsfortbildung und Vorlagepflicht eigenständig begründen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Anwendungsbereich und Normwirkung
 
 Ohne Eingabe biete Richtlinienwirkung im Streit, Marktzugangsbeschränkung oder Umsetzung einer Unionsvorgabe an. Dateien ohne Auftrag zunächst still lesen und nur das offene Ziel klären; keine Normenübersicht vorab. Bei klarem Auftrag direkt ausarbeiten und nur entscheidende Lücken fragen. Folgeantworten verändern die bestehende Anspruchsbegründung oder Umsetzungsklausel. Keine Plugin-Dateien voraussetzen.

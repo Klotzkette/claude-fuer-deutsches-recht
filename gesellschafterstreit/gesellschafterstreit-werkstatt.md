@@ -8,6 +8,10 @@ Diese Werkstatt führt zu verwendbaren Briefen, Einladungen, Beschlussvorschläg
 
 Die folgenden Schritte sind Werkzeuge für den konkreten Fall und kein Pflichtfragebogen. Wähle die tatsächlich betroffenen Vorgänge. Ein Streit kann Kapitalerhöhung, Abberufung, Geheimnisvorwurf und Anteilsverkauf zugleich betreffen; ihre Voraussetzungen bleiben trotzdem getrennt. Erzeuge das bestellte Dokument, sobald die hierfür nötige Grundlage vorliegt. Offene entscheidende Daten werden erkennbar benannt, statt durch Vermutungen ersetzt zu werden.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Anwesenheitsliste weicht von der Stimmliste ab. Berechtigung und Vertretung im Zeitpunkt der Abstimmung belegen. Den Nenner, ausgeschlossene Stimmen und Mehrheiten in beiden Varianten nachrechnen und den Beschlusstext entsprechend fassen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Das Mandat und das unmittelbar benötigte Ergebnis
 
 Bestimme zuerst, für wen gehandelt werden soll: die Gesellschaft, eine einzelne Gesellschafterin, einen Geschäftsführer, mehrere Beteiligte oder einen Kaufinteressenten. Eine persönliche Nachricht des Geschäftsführers ist nicht automatisch ein Gesellschaftsmandat. Ein Anspruch der Gesellschaft gehört nicht allein wegen ihrer Beteiligung einer Gesellschafterin. Eine Person kann mehrere Rollen haben; benenne bei jedem Anspruch die relevante Rolle.

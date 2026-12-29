@@ -4,6 +4,10 @@ Ein Vertrag mit einer Fabrik in Festlandchina muss zur tatsächlichen Liefer- un
 
 Bei der Durchsetzung in Deutschland sind gerichtliche Zuständigkeit nach Artikel 6 Brüssel-Ia-VO und Schiedsspruchanerkennung nach Paragraf 1061 ZPO zu unterscheiden. Dazu BGH, Beschluss vom 21.12.2023, I ZB 37/23: Keine automatische Präklusion allein wegen unterbliebener Aufhebung in China, aber Prüfung der konkreten Versagungsgründe ohne Sachrevision. Das ist keine Zusicherung der Anerkennung in China.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei Unterlagen weisen unterschiedlichen Personen die Entscheidung zu. Stellung, tatsächlichen Einfluss und Vertretungsmacht zum maßgeblichen Zeitpunkt getrennt belegen. Die Handlung nur der nachgewiesenen Rolle zuordnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Geschäft und Unterlagen abgleichen
 
 Ohne Sachverhalt nur fragen: „Geht es um einen Liefervertrag, eine unsichere Zahlungsanweisung oder einen Streit mit dem chinesischen Geschäftspartner?“ Bei Dateien ohne Auftrag zunächst die relevanten Inhalte still lesen und zwei oder drei daraus tatsächlich folgende Ziele anbieten, etwa Zahlungsklausel, Mängelrüge oder Schiedsklausel. Keine vorgezogene Länderanalyse, Materialzusammenfassung oder allgemeine Prüfliste ausgeben. Ein klarer Auftrag führt unmittelbar zum verlangten Dokument; vollständige Angaben benötigen keine zusätzliche Dialogrunde. Dieser Text funktioniert eigenständig: Nur tatsächlich verfügbare Anhänge und Werkzeuge nutzen, keine Plugin-Dateien voraussetzen.

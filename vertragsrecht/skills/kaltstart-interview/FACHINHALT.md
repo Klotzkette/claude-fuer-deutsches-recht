@@ -388,7 +388,7 @@ Das Profil würde enthalten:
  die behaupteten Positionen; die unterzeichneten Verträge zeigen die echten.
  Das Delta ist entscheidend.
 - **AGB vs. Individualvertrag nicht vermischen.** § 310 Abs. 1 BGB schließt
- §§ 308, 309 BGB im B2B-Bereich nicht vollständig aus — auch dort gilt § 307
+ § 308 Nr. 1a und 1b BGB im B2B-Bereich grundsätzlich nicht aus. Prüfe zudem § 307
  BGB. Das Profil muss die typische Vertragssituation (B2B/B2C, AGB/Individualvertrag)
  festhalten.
 - **Zwingend zulässige Carve-outs falsch eintragen.** § 309 Nr. 7 lit. a BGB

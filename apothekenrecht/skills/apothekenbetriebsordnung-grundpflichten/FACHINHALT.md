@@ -43,30 +43,31 @@ Eingaben:
 - **§ 2a ApBetrO:** Qualitätsmanagementsystem (QMS) — Pflicht zur SOP-Dokumentation, Selbstinspektion.
 - **§ 3 ApBetrO:** Apothekenpersonal (Apotheker, PTA, PKA; Vertretung; Schulungen).
 - **§ 4 ApBetrO:** Beschaffenheit, Größe und Einrichtung der Apothekenbetriebsräume; Mindestgrundfläche.
-- **§ 5 ApBetrO:** Hygienemaßnahmen.
+- **§ 4a ApBetrO** regelt die Hygienemaßnahmen.
+- **§ 5 ApBetrO** betrifft wissenschaftliche und sonstige Hilfsmittel.
 - **§ 6 ApBetrO:** Allgemeine Vorschriften über die Herstellung und Prüfung.
 - **§§ 7–8 ApBetrO:** Rezeptur und Defektur.
-- **§ 11 ApBetrO:** Sonderregelungen für die Abgabe (z.B. Notfall, Versand).
-- **§ 12 ApBetrO:** Verschreibung und Abgabe (Form, Plausibilitätsprüfung am Rezept).
+- **§ 11 ApBetrO** regelt die Prüfung der Ausgangsstoffe.
+- **§ 12 ApBetrO** betrifft die Prüfung von Fertigarzneimitteln und apothekenpflichtigen Medizinprodukten, die außerhalb der Apotheke hergestellt wurden.
 - **§ 16 ApBetrO:** Lagerung — Ordnung, Trennung, Temperaturkontrolle, Kühlkette.
 - **§ 17 ApBetrO:** Erwerb und Abgabe von Arzneimitteln.
-- **§ 18 ApBetrO:** Dokumentationspflichten Rezeptur, Defektur, BtM.
+- **§ 18 ApBetrO** betrifft die Einfuhr von Arzneimitteln.
 - **§ 20 ApBetrO:** Information und Beratung beim Abgabevorgang.
-- **§ 21 ApBetrO:** Apothekenübliche Dienstleistungen (z.B. pharmazeutische Dienstleistungen).
-- **§ 25 ApBetrO:** Apothekenübliche Waren (Abgrenzungskatalog).
-- **§§ 34 ff. ApBetrO:** Krankenhausapotheken (Personal § 28, Räume § 29).
+- **§ 21 ApBetrO** regelt den Umgang mit Arzneimittelrisiken und nicht verkehrsfähigen Arzneimitteln.
+- **§ 1a Abs. 10 und 11 ApBetrO** definiert apothekenübliche Waren und Dienstleistungen. § 25 ApBetrO ist aufgehoben.
+- **§§ 26 ff. ApBetrO** enthalten die Vorschriften zum Betrieb von Krankenhausapotheken.
 
 ## / Schritt für Schritt
 
 1. **Räume (§ 4 ApBetrO):** Offizin, Laboratorium, ausreichender Lagerraum und Nachtdienstzimmer; Gesamt-Grundfläche der Betriebsräume mindestens 110 Quadratmeter (§ 4 Abs. 2 Satz 3 ApBetrO). Keine fixe Einzelflächenvorgabe pro Raum; Laboratorium mit Abzug/Absaugvorrichtung. Behindertenzugang; abschliessbarer BtM-Schrank.
 2. **Personal (§ 3 ApBetrO, § 7 ApoG):** Apothekerleitung anwesend oder vertretungsbefugt. PTA-Tätigkeit unter Apothekeraufsicht; Vertretungsregelung dokumentiert.
 3. **QMS (§ 2a ApBetrO):** Schriftliches QM-Handbuch, SOPs für alle relevanten Prozesse (Annahme, Lagerung, Abgabe, Beratung, Notfall, Defektur, Rezeptur, Reklamation, Rückruf); regelmäßige Selbstinspektion.
-4. **Beratung (§ 20 ApBetrO):** Pflicht zur Information und Beratung bei jeder Abgabe. Bei Rx zusätzlich Plausibilitätsprüfung nach § 12 ApBetrO (Vollständigkeit der Verschreibung, Dosierung, Wechselwirkungen).
-5. **Dokumentation (§ 18 ApBetrO):** Prüfprotokoll für jede Rezeptur und jede Defektur. BtM-Buchführung (siehe Skill `btm-rezept-betaeubungsmittel-dokumentation`).
+4. **Abgabe und Beratung.** Bei erkennbaren Irrtümern, Unleserlichkeit oder sonstigen Bedenken bleiben diese vor Abgabe zu klären (§ 17 Abs. 5 ApBetrO). Nach § 20 ApBetrO ermitteln Sie den Beratungsbedarf und bieten Beratung an.
+5. **Herstellung.** Vor der Herstellung einer Rezeptur beurteilt ein Apotheker die Anforderung und dokumentiert die Plausibilitätsprüfung (§ 7 Abs. 1b ApBetrO). Trennen Sie das Herstellungsprotokoll nach § 7 Abs. 1c von Herstellungs- und Prüfunterlagen für Defekturen nach § 8 ApBetrO.
 6. **Lagerhaltung (§ 16 ApBetrO):** Trennung, FIFO, Temperaturkontrolle dokumentiert; Kühlkette nachweisbar (siehe Skill `kuehlkette-temperaturmonitoring-gdp`).
-7. **Sortiment (§ 25 ApBetrO):** Trennung Rx, OTC, apothekenpflichtig, apothekenüblich. Keine Drogeriewaren über apothekenüblichen Katalog hinaus.
-8. **Hygiene (§ 5 ApBetrO):** Reinigung dokumentiert, Hygieneplan nach RKI-Empfehlung.
-9. **Revisionsfähigkeit:** Alle Dokumente an einem Ort, drei Jahre Aufbewahrung (BtM zehn Jahre, § 13 BtMVV).
+7. **Sortiment.** Prüfen Sie Waren und Dienstleistungen getrennt nach § 1a Abs. 10 und 11 ApBetrO.
+8. **Hygiene.** Prüfen Sie den schriftlichen Hygieneplan, seine Umsetzung und die Aufzeichnungen anhand von § 4a ApBetrO.
+9. **Aufbewahrung.** Für Aufzeichnungen nach § 22 Abs. 1 ApBetrO gilt mindestens ein Jahr nach Ablauf des Verfalldatums, mindestens aber eine Dauer von fünf Jahren. Prüfen Sie Sondervorschriften je Unterlage. Für Teil I der BtM-Verschreibung und die Nachweise nach § 13 Abs. 3 BtMVV gelten jeweils drei Jahre (§ 12 Abs. 4 und § 13 Abs. 3 BtMVV). Bei den Nachweisen zählt die letzte Eintragung.
 
 ## Trade-off-Matrix
 
@@ -88,7 +89,7 @@ Eingaben:
 ## Mustertexte
 
 ### Stellungnahme zur Revisionsfeststellung "Plausibilitätsprüfung unzureichend" (Auszug)
-"Die in der Beanstandung vom [Datum] angesprochene Plausibilitätsprüfung bei der Abgabe vom [Datum] ist im System unter [Vorgangsnummer] dokumentiert. Geprüft wurden gemäss § 7 ApBetrO Indikation, Dosierung, Kontraindikation und Interaktion. Eine Sichtdokumentation als PDF-Export liegt als Anlage [Nr.] bei. Die Apothekenleitung hat zusätzlich am [Datum] eine SOP-Aktualisierung veranlasst (Anlage [Nr.])."
+„Sie beanstanden die Prüfung der Rezeptur vom [Datum]. Die Dokumentation nach § 7 Abs. 1b ApBetrO unter [Fundstelle] belegt [Prüfung und Befund zu Dosierung, Applikation, Ausgangsstoffen und Haltbarkeit]. Offen bleibt [konkrete Frage]. Wir reichen [Nachweis] bis [Datum] nach.“
 
 ### SOP-Kopfzeile (Vorlage)
 "SOP-Nr. [XX], Titel: [Prozess], Version: [n.n], Stand: [Datum], gültig ab: [Datum], Verantwortlich: [Name], freigegeben durch: [Apothekenleitung], Revisionszyklus: jährlich."
@@ -97,7 +98,7 @@ Eingaben:
 
 - QM-Handbuch ist alt, SOPs verweisen auf Software, die nicht mehr genutzt wird.
 - Plausibilitätsprüfung wird mündlich erledigt, aber nicht dokumentiert; Behörde sieht keinen Nachweis.
-- Apothekenübliche Waren werden über § 25 ApBetrO hinaus angeboten (z. B. Tee, Lebensmittel ohne Indikation).
+- Das Sortiment wird ungeprüft über einen aufgehobenen Katalog begründet. Legen Sie die geltende Begriffsbestimmung auf das konkrete Produkt an.
 - Temperaturlücke in der Kühlkette wird nicht dokumentiert; bei Audit als nicht GDP-konform beanstandet.
 - Personalengpass führt zu kurzfristiger Schliessung ohne Dienstbereitschaftsmeldung an die Aufsicht.
 

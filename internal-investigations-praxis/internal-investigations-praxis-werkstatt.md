@@ -4,6 +4,10 @@ Tragen Rechnungen, Zahlungen oder Nachrichten den gemeldeten Pflichtverstoß, od
 
 Für Beschäftigtendaten ist die konkrete Erhebung unter anderem an Paragraf 26 BDSG zu messen. BAG, Urteil vom 27.07.2017, 2 AZR 681/16, betrifft eingriffsintensive Vollüberwachung ohne hinreichende Verdachtstatsachen; mildere Mittel wie Rechnungs- und Zahlungsabgleich zuerst prüfen. Schweigen ist keine Einwilligung. Die Entscheidung zum früheren Paragrafen 32 BDSG verbietet nicht pauschal offene, weniger intensive Kontrollen und beantwortet heutige Rechtsgrundlage sowie Verwertbarkeit nicht automatisch.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwischen Ereignis, erster Meldung und gesicherter Kenntnis liegen mehrere Tage. Die Uhrzeiten mit Quelle und Zeitzone sichern. Für jede einschlägige Pflicht den eigenen Auslöser, Empfänger und spätesten Handlungstermin benennen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag, Leitung und Unabhängigkeit
 
 Entnimm Auftrag, Hinweis und bisheriger Korrespondenz Mandant, Auftraggeber, Anlass, Untersuchungsfragen, Zeitraum, Einheiten und Empfänger. Bestimme, wer über Erweiterungen, Datenzugriff, Interviews und Weitergabe entscheidet. Beginne bei einer laufenden Untersuchung nicht erneut mit der Aufnahme bereits geklärter Angaben.

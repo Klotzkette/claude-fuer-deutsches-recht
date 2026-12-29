@@ -4,6 +4,10 @@ Braucht das Registergericht eine fehlende Urkunde, eine neue Erklärung oder ein
 
 Paragraf 382 Absätze 3 und 4 FamFG trennt Ablehnung und Zwischenverfügung. BGH, Beschluss vom 19.09.2023, II ZB 15/22: Bei einem aus Gerichtssicht unbehebbaren Hindernis darf die Rücknahmeaufforderung nicht als Zwischenverfügung behandelt werden. Deren Aufhebung ersetzt die materielle Eintragungsprüfung nicht; Besonderheiten der dortigen Sparkassenvereinigung nicht ungeprüft übertragen.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Änderungsbeschluss ist noch nicht im Abruf sichtbar. Beschlussdatum, Wirksamkeit, Anmeldepflicht und Registerwirkung trennen. Die fehlende Angabe und den Beleg für ihre Eintragung genau bezeichnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und Aktenstand
 
 Entnimm den Unterlagen Gesellschaft, Rechtsform, Registergericht, Registernummer, Beteiligte, Vertretung und gewünschte Eintragung. Kläre nur, was für den Auftrag noch offen ist. Ein bloßer Prüfauftrag wird nicht ohne Rückfrage in eine Beschwerde oder gesellschaftsrechtliche Klage erweitert.

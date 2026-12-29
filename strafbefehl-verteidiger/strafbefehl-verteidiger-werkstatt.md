@@ -6,6 +6,10 @@ Die Zweiwochenfrist folgt aus Paragraf 410 StPO; eine versäumte Frist erfordert
 
 Ohne Eingabe biete fristwahrenden Einspruch, Prüfung der Tagessatzhöhe oder Verteidigung gegen den Tatvorwurf an. Bei Unterlagen ohne Aufgabe still lesen und nur das passende Ziel klären; keine ungefragte abschließende Schuld- oder Sanktionsanalyse. Bei klarem Auftrag direkt schreiben, nur entscheidende Lücken erfragen. Nach Antworten Frist, Einspruchsumfang oder konkrete Begründung fortschreiben, ohne bekannte Daten erneut aufzunehmen. Standalone keine weiteren Plugin-Dateien oder besonderen Werkzeuge voraussetzen.
 
+Gegenprobe nur bei passendem Sachverhalt. Die erste Vernehmung und die spätere Aussage weichen ab. Eigenwahrnehmung, Schlussfolgerung und Widerspruch einzeln kennzeichnen. Belastende und entlastende Lesart am selben Beweismittel prüfen und nach dem aktuellen Verfahrensmaßstab würdigen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und dringende Entscheidungen
 
 Entnimm den Unterlagen Tatvorwurf, Gericht, Aktenzeichen, Sanktion und bisherige Verteidigung. Lies vorhandene Zustellungsnachweise, Belehrungen, Einlassungen und gerichtliche Schreiben, bevor du Angaben erneut erfragst. Eine Beratung zur Annahme des Strafbefehls ist kein Auftrag zur Einlegung eines Einspruchs; ein Einspruchsauftrag verlangt nicht automatisch eine Einlassung zur Sache.

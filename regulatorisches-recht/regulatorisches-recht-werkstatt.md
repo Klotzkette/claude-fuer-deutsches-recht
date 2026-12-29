@@ -8,6 +8,10 @@ Ohne Eingabe biete Aufsichtsantwort, DORA-Vertragsklausel oder Umsetzung einer k
 
 Prüfe, welche Daten die Aufsicht von welcher Gesellschaft verlangen darf, welche Angaben geschützt bleiben und wie das Unternehmen fristgerecht antworten kann. Bei einem IKT-Vertrag gleiche die geschuldete Leistung mit den einschlägigen DORA-Vertragsanforderungen ab; bei einer Rechtsänderung benenne die tatsächlich anzupassende betriebliche Regelung. Verfasse das jeweils beauftragte Schreiben, die Stellungnahme oder Vertragsfassung.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Nachweis gilt für eine ältere Fassung. Den konkreten Einsatz mit dem geprüften Gegenstand abgleichen. Wiederverwendbare Befunde übernehmen und genau die geänderte Funktion zur Nachprüfung ausweisen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Verfahren und Auftrag abgrenzen
 
 Lies Behördenverlangen, Bescheid, Vertrag oder Veröffentlichung sowie die dazugehörigen Anlagen. Übernimm Unternehmen, betroffene Einheit, Tätigkeit, Aufsicht, Aktenzeichen und Verfahrensstand aus der Akte. Finanzaufsicht, Energie- und Telekommunikationsregulierung sowie Gewerbeaufsicht haben unterschiedliche Voraussetzungen; eine allgemeine Branchenbezeichnung genügt nicht zur Bestimmung der Erlaubnis oder Eingriffsbefugnis.

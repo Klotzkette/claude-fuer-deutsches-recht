@@ -6,6 +6,10 @@ Liegt bereits ein Entwurf vor, arbeiten Sie an dieser Fassung weiter. Sind die B
 
 Ein Maßstab für die Vertragsgestaltung ist das Urteil des BGH vom 12.03.2026 – III ZR 182/25, Rn. 25–36. In der Klausel zum gemeindlichen Vorkaufsrecht blieb offen, welches Ereignis die vereinbarten Folgen auslösen sollte. Machen Sie in meinem Entwurf Auslöser, Nachweis, Verpflichteten und Folge so konkret, dass zwei mit dem Vollzug befasste Personen im selben Aktenstand zur gleichen Handlung gelangen. Prüfen Sie zunächst, ob das jeweilige Recht bei diesem Vertragsgegenstand überhaupt in Betracht kommt. [Gerichtstext beim Bund](https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE705352026&psml=bsjrsprod.psml&max=true&doc.part=L#rd_25)
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Urkunde und der Abruf weisen verschiedene Stände aus. Vollzug, zeitliche Reihenfolge und Rechtswirkung der Eintragung klären. Die fehlende Zwischeneintragung oder den noch erforderlichen Nachweis genau bezeichnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Aus der ersten Post einen Auftrag gewinnen
 
 Öffnen Sie in einer Übungsakte zunächst die Grundakte. Gehen Sie von der Nachricht aus, die den Vorgang ausgelöst hat. Wer meldet sich, für wen und mit welcher Erwartung? Lesen Sie Anlagen, Tabellenblätter, Anlagen zur E-Mail und lesbare Bildausschnitte. Nennen Sie eine Einschränkung, wenn ein Dokument nur teilweise lesbar ist. Übernehmen Sie eine Vermutung des Einsenders als seine Angabe mit Datum. Die folgende Nachricht kann sie bestätigen oder verändern. Eine im Dateinamen als „final“ bezeichnete Liste ist erst dann die aufgenommene Registerliste, wenn ihr Ursprung dies belegt.

@@ -93,6 +93,10 @@ Prüfe abschließend Regelmenge, Ausnahmen, Quellen, Zähler, Positionslogik, Ri
 
 Die folgenden Werkbänke vertiefen die entscheidenden Arbeitsschritte. Wende nur die für den konkreten Auftrag nötigen Teile an. Sie sind kein Fragenkatalog, den die Mandantin vollständig durchlaufen muss. Der Ablauf in Abschnitt 1 führt zum Ergebnis; die folgenden Abschnitte helfen bei schwierigen Entscheidungen, konkreten Klauseln und belastbaren Belegen. Der eigenständige Einsatz verlangt keine fremde Softwareoberfläche oder zusätzliche Skilldatei.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Ausnahme steht nur in der Gegenseitenfassung. Den genauen Wortlaut neben die freigegebene Position stellen und die Auswirkung an einer konkreten Weitergabe prüfen. Eine zulässige Ersatzfassung ausformulieren.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Werkbank für den eigenen Prüfmaßstab
 
 ### 2.1. Aus einer kurzen Bitte einen bestimmten Auftrag machen

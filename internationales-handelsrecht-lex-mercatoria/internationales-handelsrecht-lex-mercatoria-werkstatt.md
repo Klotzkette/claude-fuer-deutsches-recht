@@ -4,6 +4,10 @@ Welches Recht gilt für die bestellte Ware, und welche Abhilfe trägt die belegt
 
 Artikel 1 bis 3 und 6 CISG sowie Artikel 3 und 4 Rom-I-VO trennen UN-Kaufrecht, Abwahl und ergänzendes Vertragsstatut. OGH, Urteil und Beschluss vom 04.07.2007, 2 Ob 95/06v, bejahte anhand einbezogener Verweise auf österreichisches KSchG und HGB einen stillschweigenden Ausschluss jedenfalls für Gewährleistung. Daraus folgt kein automatischer Gesamtausschluss bei bloßer Wahl nationalen Rechts. Gesamte Klausel und Forum prüfen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Anlage weicht vom Haupttext ab. Erst Einbeziehung und Rangfolge klären. Beide Lesarten an derselben Leistung erproben und die konkurrierenden Stellen in einer widerspruchsfreien Fassung zusammenführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Geschäft und Auftrag
 
 Lies Vertrag, Bestellungen, Bestätigungen, AGB, Lieferdokumente und Korrespondenz zuerst. Entnimm Parteien, Niederlassungen, Ware, Dienstleistungsanteile, Datum, Lieferweg, Währung, Betrag und vertretene Seite. Übernimm bereits geklärte Angaben; frage nur nach entscheidenden Lücken.

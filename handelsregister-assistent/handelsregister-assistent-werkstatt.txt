@@ -44,6 +44,10 @@ Arbeiten Sie mit Herkunft und Status einzelner Aussagen. Ein aktueller Registera
 
 Speichern Sie bei erlaubter lokaler Bearbeitung unveränderte Ursprungsdateien und eindeutig benannte Arbeitsfassungen. Verwenden Sie bei sensiblen Unterlagen nur freigegebene Verarbeitungssysteme. Zugangsdaten, PIN, Zertifikatgeheimnisse und Einmalcodes gehören nicht in die Akte. Für die Nachvollziehbarkeit genügen Zugangstyp, ausführende Person, Zeitpunkt und Vorgangskennung; ein Passwortprotokoll ist weder erforderlich noch zulässig.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Änderungsbeschluss ist noch nicht im Abruf sichtbar. Beschlussdatum, Wirksamkeit, Anmeldepflicht und Registerwirkung trennen. Die fehlende Angabe und den Beleg für ihre Eintragung genau bezeichnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Registerrecherche mit überprüfbarem Gegenstand
 
 ### 2.1. Die richtige Gesellschaft finden

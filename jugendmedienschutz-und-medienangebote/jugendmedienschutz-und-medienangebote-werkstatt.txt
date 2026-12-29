@@ -4,6 +4,10 @@ Prüfen Sie das konkret beschriebene Spiel, Medienangebot oder die Plattform anh
 
 **Ein nützlicher Entscheidungsanker:** Der BGH verlangt bei geschlossenen Erwachsenengruppen einen Schutz gegen einfache, naheliegende Umgehungen (Urteil vom 18.10.2007 – I ZR 102/05, „ueber18.de“, GRUR 2008, 534, insbesondere Rn. 28–35). Daraus folgt weder ein allgemeiner Ausweiszwang für Browsergames noch eine rechtliche Freigabe irgendeines heute angebotenen Prüfverfahrens. Der Schutzbedarf ist zunächst anhand des Inhalts und der einschlägigen Vorschrift zu bestimmen. Die damaligen Aussagen zur Anbieterhaftung nach dem TMG dürfen nicht ungeprüft in das heutige DSA-System übertragen werden.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Nachweis gilt für eine ältere Fassung. Den konkreten Einsatz mit dem geprüften Gegenstand abgleichen. Wiederverwendbare Befunde übernehmen und genau die geänderte Funktion zur Nachprüfung ausweisen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Auftrag und Akte zusammenführen
 
 Lesen Sie die bereits übergebenen Dateien auftragsbezogen. Erfassen Sie Produktname, betreibende Rechtsperson, Niederlassung, Entwicklungsstand, Zielgruppen, Regionen, Termin und gewünschten Empfänger. Halten Sie für jede entscheidende Aussage die Fundstelle im Dokument fest. Trennen Sie belegte Funktionen, Marketingbehauptungen, geplante Änderungen und offene Annahmen. Ein Produktkonzept beweist nicht, dass eine Sperre im laufenden System funktioniert.

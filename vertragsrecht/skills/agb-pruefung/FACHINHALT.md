@@ -45,7 +45,7 @@ Das Modell benötigt:
  von Grundgedanken), Nr. 2 (Gefährdung des Vertragszwecks)
 - **§ 308 BGB** – Klauselverbote mit Wertungsmöglichkeit
 - **§ 309 BGB** – Klauselverbote ohne Wertungsmöglichkeit (absolute Verbote)
-- **§ 310 Abs. 1 BGB** – eingeschränkte Anwendung §§ 308, 309 im B2B-Verkehr; nur § 307 BGB
+- Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
  vollanwendbar
 
 ### Leitentscheidungen
@@ -83,7 +83,7 @@ Quellenregel: Keine Kommentar-, Handbuch- oder Aufsatzfundstellen aus Modellwiss
  a. § 309 BGB (Verbote ohne Wertungsmöglichkeit) – abschließende schwarze Liste
  b. § 308 BGB (Verbote mit Wertungsmöglichkeit) – graue Liste
  c. § 307 BGB (Generalklausel) – unangemessene Benachteiligung; Transparenzgebot
- Im B2B-Verkehr: §§ 308, 309 BGB gelten nur als Indizien für § 307 BGB
+ Bei einem Zahlungsziel von 60 Tagen in den Einkaufsbedingungen eines Unternehmens prüfe zuerst, wer die Klausel stellt und wem das Entgelt zusteht. Behält sich der Verwender als Schuldner mehr als 30 Tage nach Empfang der Gegenleistung oder nach späterem Zugang der Rechnung oder gleichwertigen Zahlungsaufstellung vor, ist die Frist im Zweifel unangemessen lang (§ 308 Nr. 1a BGB). Bei einer vorgeschalteten Prüfung oder Abnahme gilt die eigenständige Zweifelsregel von mehr als 15 Tagen ab Empfang der Gegenleistung (§ 308 Nr. 1b BGB). Prüfe konkrete Gründe, die die jeweilige Vermutung entkräften könnten. Addiere die beiden Zeiträume nicht zu einer zulässigen Gesamtfrist.
  (§ 310 Abs. 1 S. 2 BGB).
 7. **Rechtsfolge** (§ 306 BGB): Unwirksame Klausel entfällt; Vertrag bleibt im Übrigen
  wirksam; dispositives Recht tritt an die Stelle (Lückenfüllung).

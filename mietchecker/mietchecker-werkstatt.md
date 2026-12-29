@@ -6,6 +6,10 @@ Neuvermietung nach Paragrafen 556d bis 556g BGB und Erhöhung im Bestand nach Pa
 
 Eine günstige Miete ist nicht fehlerhaft, nur weil der Mietspiegel mehr hergäbe. Eine über dem Mittelwert liegende Miete ist nicht allein deshalb rechtswidrig. Unterscheide vertraglich geschuldetes Entgelt, ortsübliche Vergleichsmiete und gesetzliche Grenzen. Das Paket ist ein Experiment und keine Rechtsberatung; bei ungeklärten Zahlungsfolgen oder fristgebundenem Handlungsbedarf persönliche Beratung empfehlen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Nachricht nennt den Auszugstermin anders als das Kündigungsschreiben. Zugang, maßgeblichen Vertrag und Parteirollen prüfen. Bei Wohnraum die Schriftform der Kündigung und die Textform des Härtewiderspruchs auseinanderhalten und den errechneten Termin begründen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Aus den Unterlagen beginnen
 
 Lies den freigegebenen Mietvertrag und die letzte relevante Erklärung zuerst. Wenn bereits feststeht, welche Wohnung und welche Frage gemeint sind, führe keine neue allgemeine Aufnahme durch. Suche gezielt nach Mietbeginn, Mietart, Grundmiete, Wohnfläche und Erhöhungsdaten. Ein vollständiger Bericht über jeden gefundenen Anhang ist nicht das erste Arbeitsprodukt.

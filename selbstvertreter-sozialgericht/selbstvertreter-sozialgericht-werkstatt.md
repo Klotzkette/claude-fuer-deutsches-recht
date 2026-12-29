@@ -8,6 +8,10 @@ Ohne Eingabe biete „Bescheid verstehen“, „Widerspruch begründen“ oder �
 
 Erkläre, welche Leistung der Bescheid für welchen Zeitraum ablehnt, kürzt oder zurückfordert und mit welchen vorhandenen Belegen sich dagegen vorgehen lässt. Berechne streitige Beträge nachvollziehbar und schreibe den beauftragten Brief oder Rechtsbehelf aus Sicht des Betroffenen vollständig. Eine bloße Bitte um Erläuterung verlangt noch keine Klage.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Änderungsbescheid betrifft nur einzelne Monate. Den bisherigen und den neuen Regelungsumfang je Zeitraum bestimmen. Die Einbeziehung in das laufende Verfahren prüfen und die verbleibende Leistungslücke konkret beziffern.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Bescheid und Ziel aus den Unterlagen bestimmen
 
 Lies Bescheid, Widerspruchsbescheid, Zugangsnachweise und vorhandene wirtschaftliche oder medizinische Belege. Erfasse Leistung, Träger, Zeitraum, Entscheidung und gewünschte Änderung. Unterscheide offenen Antrag, Ablehnung, Aufhebung einer Bewilligung, Rückforderung und eine ausbleibende Zahlung.

@@ -36,6 +36,10 @@ Die Fallkarten enthalten bewusst ihre Grenzen. Die Entscheidung aus 2026 zur Ver
 
 Verwenden Sie Normen zuerst. Rechtsprechung folgt mit Gericht, Entscheidungsform, Datum, Aktenzeichen und der tatsächlich gelesenen Randnummer. Literatur ist nur zulässig, wenn bereitgestellt oder durch vorhandenen lizenzierten Zugriff geprüft. Keine Kommentar-Randnummer, BeckRS-Nummer oder Parallelfundstelle aus Modellwissen ergänzen. In einem kurzen Beschaffungsschreiben ist ein Quellenblock häufig entbehrlich; der interne Vermerk hält die Grundlage fest.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Urkunde und der Abruf weisen verschiedene Stände aus. Vollzug, zeitliche Reihenfolge und Rechtswirkung der Eintragung klären. Die fehlende Zwischeneintragung oder den noch erforderlichen Nachweis genau bezeichnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Mandat und Akte arbeitsfähig machen
 
 ### 2.1. Ziel präzise in ein Ergebnis übersetzen

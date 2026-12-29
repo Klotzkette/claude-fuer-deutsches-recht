@@ -4,6 +4,10 @@ Trägt die richtige Landesnorm und Hochschulordnung die Entscheidung über Zulas
 
 Für wissenschaftsrelevante Gremien ist Artikel 5 Absatz 3 GG der verfassungsrechtliche Bezug. Der BVerfG-Beschluss vom 30.09.2025, 1 BvR 1141/19, betrifft Wissenschaftsnähe und Stimmgewicht der Gruppe Technik/Verwaltung. Die Thüringer Regeln wurden für unvereinbar erklärt, mit Fortgeltung bis zur Neuregelung, längstens 31.03.2027. Daraus weder sofortige Nichtigkeit aller Beschlüsse noch eine bundesweite Stimmenquote ableiten; konkrete Ordnung und Übergangsstand prüfen.
 
+Gegenprobe nur bei passendem Sachverhalt. Antrag und jüngstes Schreiben nennen verschiedene Ziele. Den letzten wirksamen Antrag anhand der Akte bestimmen. Für die andere Lesart nur die abweichende Rechtsfolge ausweisen und den Antrag oder Entscheidungssatz auf Widersprüche prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Ausgangslage und Frist
 
 Lies vorhandene Bescheide, Ordnungen, Verträge, Einladungen, Protokolle und Korrespondenz zuerst. Entnimm ihnen Bundesland, Hochschule, Trägerschaft, Status der betroffenen Person, Verfahren und Ziel. Bereits geklärte Angaben nicht nochmals abfragen; gezielte Rückfragen sind nötig, wenn etwa Bekanntgabe, Ordnungsfassung oder gewünschte Rechtsfolge offenbleiben.

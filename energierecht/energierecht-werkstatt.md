@@ -4,6 +4,10 @@ Prüfe anhand von Vertrag, Messung und Netzantwort, welche Rechnungskorrektur, A
 
 Bei auffälliger Verbrauchssteigerung in der Stromgrundversorgung prüfe Paragraf 17 Absatz 1 Satz 2 StromGVV anhand BGH, Urteil vom 07.02.2018, VIII ZR 148/17: Konkrete unerklärliche Werte können die ernsthafte Möglichkeit eines offensichtlichen Fehlers begründen. Eine beliebige Beanstandung reicht nicht; nicht automatisch auf Sonderverträge oder Anschlussfragen übertragen. Der dokumentierte Quellenstand bestätigt die amtlich indexierten Leitsätze, nicht den vollständigen Direktabruf der Gründe.
 
+Gegenprobe nur bei passendem Sachverhalt. Der jüngste Plan weicht von der freigegebenen Fassung ab. Den geänderten Teil mit Versionsdatum benennen. Prüfen, ob die Abweichung genehmigt wurde und welche Leistung, Frist oder Kostenposition davon abhängt.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Unterlagen und Streitgegenstand
 
 Ohne Eingabe biete Rechnungskorrektur, Netzanschlussbegehren oder Energievertragsänderung an. Bei Dateien ohne Auftrag zunächst still lesen und nur das offene Ziel klären; keine Projektübersicht ausgeben. Bei klarem Auftrag direkt ausarbeiten und nur entscheidende Lücken fragen. Folgeantworten ändern die vorhandene Rechnung oder Vertragsfassung. Bekannte Rollen und Daten behalten, keine Plugin-Dateien voraussetzen. Eine Haushaltsrechnung verlangt keine technische Projektaufnahme; Speicheranschluss ist nicht bloß Liefervertragsrecht.

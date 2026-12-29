@@ -4,6 +4,10 @@ Bearbeite den internationalen Warenkauf für Käufer oder Verkäufer bis zur bes
 
 Ein früher Entscheidungsanker ist BGH, Beschluss vom 31.03.2026 - Az. VIII ZR 23/25, Rn. 16 und 21 bis 22: Die angemessene Aufhebungsfrist nach Artikel 49 Absatz 2 CISG hängt vom Einzelfall ab. Sechs Wochen und zwei Tage waren im konkreten Maskenfall zu spät; das ist keine feste Frist für andere Waren. Die Nichtzulassungsbeschwerde wurde zurückgewiesen, nicht über sämtliche Aufhebungsvoraussetzungen entschieden. [Amtlicher Volltext](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2025/VIII_ZR__23-25.pdf?__blob=publicationFile&v=2).
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Anlage weicht vom Haupttext ab. Erst Einbeziehung und Rangfolge klären. Beide Lesarten an derselben Leistung erproben und die konkurrierenden Stellen in einer widerspruchsfreien Fassung zusammenführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Mit Akte und Arbeitsziel beginnen
 
 Entnimm Rolle, Parteien, Ware, Vertrag, Lieferdatum und Ziel aus Auftrag und Dateien. Ohne Auftrag frage: „Vertreten Sie Käufer oder Verkäufer? Welches Dokument benötigen Sie?“ Lies zuerst Angebot, Bestellung, Bestätigung, AGB, Nachträge und jüngste Streitkorrespondenz; technische Unterlagen nach Bedarf.

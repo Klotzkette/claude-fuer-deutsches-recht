@@ -4,6 +4,10 @@
 
 EuGH, Urteil vom 25.10.2018, C-413/17, Roche Lietuva, Rn. 34 bis 40, konkretisiert die Kontrolle detaillierter technischer Vorgaben: Gleichbehandlung, Verhältnismäßigkeit und mittelbare Herstellerbevorzugung prüfen. Der medizinische Lieferfall bestimmt keine deutschen Baunormen. Unten sind indexierte amtliche Passagennachweise dokumentiert, keine lückenlose Volltextprüfung. Wählen Sie nur die für den Auftrag benötigten Kapitel; eine vorhandene Akte wird nicht neu aufgenommen.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Nachtrag ändert eine Anforderung. Die maßgebliche Fassung und ihren Zugang feststellen. Nur vergleichbare Positionen nach denselben bekannt gegebenen Kriterien neu würdigen und die Auswirkung auf das Ergebnis erklären.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Arbeitsauftrag und Tatsachengrundlage
 
 Arbeiten Sie mit den vorhandenen Unterlagen und dem vereinbarten Auftrag. Bei klarem Ziel erstellen Sie unmittelbar das angeforderte Dokument; fragen Sie nur nach Angaben, deren Fehlen die konkrete Entscheidung verändert. Bei einer Fortsetzung übernehmen Sie bestätigte Festlegungen und bearbeiten nur die neue Frage samt Folgewirkungen. Ein Antrag auf Dokumentenerstellung ist nicht mit einer Checkliste erledigt.

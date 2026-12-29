@@ -32,6 +32,7 @@ from main_skill_revisions import historical_bytes, previous_bytes
 from werkstatt_edition import previous as before_workshop
 
 ROOT = Path(__file__).resolve().parents[1]
+VISUAL_BASES = json.loads((ROOT / "scripts/data/visual-followups-20261116.json").read_bytes())
 MAX_FILE = 8 * 1024 * 1024
 MAX_CONTEXT = 96000
 MODES = {"plugin", "werkstatt", "schnellstart", "hauptproblem", "baseline"}
@@ -356,8 +357,15 @@ def checked_visual_followup(plugin, row, followup, data):
         iso_day(followup.get("date"))
         source = data.decode("utf-8")
         body = visual.remove_block(source)
+        body_hash = digest(body.encode("utf-8"))
+        # Drei historische Werkstätten enthielten bereits eine andere Visualisierung.
+        # Diese Paare bleiben unabhängig vom bearbeitbaren Einzelprofil gebunden.
+        if body_hash != row["reviewed_sha256"] and VISUAL_BASES.get(row["path"]) != {
+            "previous_sha256": row["reviewed_sha256"], "body_sha256": body_hash
+        }:
+            return False
         kind = "skill" if row["path"].endswith("/SKILL.md") else "workshop"
-        return (visual.BEGIN in source and digest(body.encode("utf-8")) == followup.get("body_sha256")
+        return (visual.BEGIN in source and body_hash == followup.get("body_sha256")
                 and visual.block(body, plugin, kind=kind) == source)
     except (ValueError, UnicodeError):
         return False

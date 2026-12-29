@@ -68,6 +68,8 @@ def expected_role_prompt(role: str, kind: str) -> str:
         key = "workshop_review" if kind == "werkstatt" else "mini_review"
         target = ROOT / role / f"{role}-{kind}.md"
         return reviewed_prompt(target, review.get(key))
+    if (ROOT.parent / ".claude-plugin/marketplace.json").exists() or profile.parent.exists():
+        raise ValueError(f"{role}: Prüfprofil im Gesamtbestand fehlt")
     source = (
         ROOT / f"vergaberecht-arbeitsprompt-{PROMPT_SUFFIXES[role]}.md"
         if kind == "werkstatt" else ROOT / "unified-mini-prompts" / f"{role}.md"

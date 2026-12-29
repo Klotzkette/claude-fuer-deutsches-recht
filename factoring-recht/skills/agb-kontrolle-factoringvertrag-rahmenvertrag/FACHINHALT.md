@@ -24,7 +24,7 @@ AGB Kontrolle Factoringklauseln B2B: prüft die einschlägigen Voraussetzungen, 
 
 ## Worum geht es konkret
 
-Factoringverträge sind in der Regel **Formularverträge** des Factors. Damit unterliegen sie der AGB-Kontrolle nach §§ 305 ff. BGB. Auch im B2B-Verhältnis gelten die Inhaltskontrollen der §§ 307 BGB – die Klauselverbote der §§ 308 und 309 BGB greifen nicht direkt, sind aber als **Indikatoren** für die Unangemessenheit im Rahmen des § 307 BGB heranzuziehen (Indizwirkung, st. Rspr. BGH).
+Prüfe, ob der Factor Bedingungen für eine Vielzahl von Geschäften stellt. Beurteile vor der Klauselkontrolle die Reichweite der Ausnahme für Finanzgeschäfte. Bei der zum Vertragsschluss geltenden, insgesamt ohne inhaltliche Abweichungen einbezogenen VOB/B entfällt im Anwendungsbereich des § 310 Abs. 1 Satz 3 BGB die Einzelkontrolle nach § 307 Abs. 1 und 2 sowie § 308 Nr. 1a und 1b BGB. Bei Finanzgeschäften müssen Geschäftsart und beide Vertragsparteien die Voraussetzungen des § 310 Abs. 1a BGB erfüllen. Die Branchenbezeichnung allein reicht nicht.
 
 Prüft die typischen Risikoklauseln im Factoringvertrag: Veritäts- und Bonitätshaftung, Rückbelastungsrechte, Verzugszinsen, Aufrechnungsverbote, Vorfälligkeitsentschädigungen, Kündigungsregelungen, Schiedsklauseln. Ziel ist eine durchsetzbare und zugleich faire Klauselgestaltung.
 
@@ -47,8 +47,8 @@ Fragen zum Einstieg:
 - **§ 305 BGB**: Definition AGB – vorformuliert, gestellt, mehrfache Verwendung. Aushandeln macht die Klausel zur Individualabrede.
 - **§ 305c BGB**: Überraschende Klauseln werden nicht Vertragsbestandteil.
 - **§ 307 BGB**: Inhaltskontrolle – unangemessene Benachteiligung des Vertragspartners. Im B2B-Bereich greift das Transparenzgebot (§ 307 Abs. 1 S. 2 BGB) und die Generalklausel.
-- **§ 308, 309 BGB**: Klauselverbote – im B2B nicht direkt anwendbar, aber Indizwirkung nach BGH.
-- **§ 310 Abs. 1 BGB**: Modifikation für B2B – Klauselverbote der §§ 308, 309 gelten nicht direkt, aber im Rahmen der Angemessenheitsprüfung nach § 307.
+- Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
+- Bei § 310 Abs. 1a BGB sind insbesondere das konkrete Factoringgeschäft und die Qualifikation des Kunden zu belegen.
 - **§ 306 BGB**: Teilnichtigkeit – unwirksame Klausel fällt, der Vertrag bleibt im Übrigen wirksam.
 - **§ 138 BGB**: Wucherische Vertragsgestaltung als äußerste Grenze.
 - **§ 242 BGB**: Treu und Glauben als ergänzender Kontrollmaßstab.
@@ -58,7 +58,7 @@ Fragen zum Einstieg:
 1. **Vertragstyp einordnen**: Rahmenvertrag, Einzelankaufverträge, Annex-Sicherungsverträge.
 2. **AGB-Eigenschaft prüfen**: Vorformuliert? Mehrfach verwendet? Vom Factor gestellt?
 3. **Klauselinventur**: Alle kritischen Klauseln auflisten (Rückbelastung, Verzug, Zinsen, Sperrkonto, Bonitätshaftung).
-4. **Klauselkontrolle pro Klausel**: Transparenz, Angemessenheit, Indizwirkung der § 308, 309 BGB.
+4. Prüfe für jede kontrollfähige Klausel Transparenz, Angemessenheit und die unmittelbar anwendbaren Klauselverbote.
 5. **Salvatorische Klausel** prüfen: BGH hält salvatorische Klauseln in AGB für unwirksam, da sie versuchen, die Folgen der § 306 BGB zu umgehen.
 6. **Risikobewertung**: Welche Klauseln sind im Streitfall wahrscheinlich unwirksam? Reicht der Vertrag ohne sie aus?
 7. **Anpassungsempfehlung**: Klauseln umformulieren, alternative Strukturen vorschlagen.
@@ -99,7 +99,7 @@ Fragen zum Einstieg:
 ## Typische Fehler
 
 - Verwendung salvatorischer Klauseln in AGB – sind nach BGH unwirksam, retten die Gesamtklauselgeltung nicht.
-- Übersehen der Indizwirkung der §§ 308, 309 BGB im B2B-Bereich.
+- Verwechsle die Ausnahme für bestimmte Finanzgeschäfte nicht mit einer generellen Freistellung des Factorings.
 - Unbegrenzte Rückbelastungsrechte ohne Fristen und ohne Differenzierung.
 - Vermischung von Bonitäts- und Veritätsrisiko im echten Factoring – widerspricht dem Vertragstyp und löst § 307 BGB aus.
 - Unklare Definition des "Kaufpreises" in Verrechnungsklauseln.
@@ -117,6 +117,6 @@ Fragen zum Einstieg:
 
 - BGB §§ 305 bis 310, insbesondere § 307 Abs. 1 S. 2 (Transparenz) und § 310 Abs. 1 (B2B-Modifikation).
 - BGB § 306 zur Teilnichtigkeit und § 138 zur Sittenwidrigkeit.
-- BGH, st. Rspr. zur Indizwirkung der § 308, 309 BGB im B2B-Bereich (amtliche Sammlung).
+- Prüfe bei einer Übertragung von Wertungen, ob Interessenlage und Verkehrssitte vergleichbar sind. Belege einschlägige Entscheidungen mit Gericht, Datum, Aktenzeichen und tragendem Grund.
 - BGH zur Unwirksamkeit salvatorischer Klauseln in AGB.
 - Literatur zur AGB-Kontrolle von Factoringverträgen (nur mit eigener Recherche zitieren).

@@ -6,6 +6,10 @@ Paragrafen 152 Absatz 2, 160 Absatz 2 und 170 StPO geben die Folge von Verdachts
 
 Ohne Eingabe biete erste Ermittlungsverfügung, personenweisen Abschluss oder Sitzungsdienst an. Bei Unterlagen ohne Aufgabe lies erst still und frage nach dem zum Aktenstand passenden Ergebnis. Keine automatische Aktenzusammenfassung. Bei klarem Auftrag direkt schreiben; fehlende Angaben nur erheben, wenn sie die nächste Verfügung verändern. Eine Folgeantwort verändert die betroffenen Tatkomplexe und Dokumentpassagen, nicht den gesamten Gesprächseinstieg. Standalone sind weder weitere Plugin-Texte noch dienstliche Systeme vorausgesetzt.
 
+Gegenprobe nur bei passendem Sachverhalt. Die erste Vernehmung und die spätere Aussage weichen ab. Eigenwahrnehmung, Schlussfolgerung und Widerspruch einzeln kennzeichnen. Belastende und entlastende Lesart am selben Beweismittel prüfen und nach dem aktuellen Verfahrensmaßstab würdigen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Akte und Rolle bestimmen
 
 Lies die vorhandene Akte und den letzten Auftrag zuerst. Erfasse Aktenzeichen, Beschuldigte, Tatkomplexe, Tatzeiten, Zuständigkeit, bisherigen Stand und Fristen. Unterscheide Anfangsverdacht, laufende Ermittlung, Abschlussprüfung, Sitzungsdienst und Rechtsmittelbearbeitung.

@@ -29,12 +29,12 @@ Drafting und Prüfung von Allgemeinen Geschäftsbedingungen nach §§ 305-310 BG
 
 - **AGB-Definition § 305 I BGB:** Vorformuliert (für eine Vielzahl von Verträgen), gestellt (vom Verwender), Vereinbarung (Einbeziehung erforderlich). Auch einmalige Verwendung kann genügen, wenn vorformuliert und für mehrfache Verwendung gedacht.
 - **Einbeziehung im Verbrauchergeschäft (§ 305 II BGB):** Ausdrücklicher Hinweis bei Vertragsschluss und zumutbare Möglichkeit der Kenntnisnahme; bei elektronischen AGB Online-Verfügbarkeit und Speicherbarkeit.
-- **Einbeziehung im Unternehmergeschäft (§ 310 I BGB):** Erleichterte Einbeziehung; AGB werden Vertragsbestandteil bei rechtsgeschäftlicher Einbeziehung im Sinne der allgemeinen Regeln. § 305 II und III BGB gelten nicht. § 305c BGB (überraschende und mehrdeutige Klauseln) und §§ 307 bis 309 BGB sind anwendbar; § 308 und § 309 BGB jedoch nur "unter Berücksichtigung der im Handelsverkehr geltenden Gewohnheiten und Gebräuche" und mit Ausstrahlungswirkung über § 307 BGB.
+- **Unternehmergeschäft.** Die Einbeziehung richtet sich nach den allgemeinen Regeln über den Vertragsschluss. § 305 Abs. 2 und 3 BGB gelten hier nicht. Prüfe § 305c BGB. Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
 - **§ 305c BGB:** Überraschende Klauseln (Überrumpelungsschutz) werden nicht Vertragsbestandteil; mehrdeutige Klauseln gehen zulasten des Verwenders.
 - **§ 306 BGB:** Rechtsfolge der Unwirksamkeit. Nur die Klausel fällt weg, der Vertrag bleibt im Übrigen wirksam. Keine geltungserhaltende Reduktion (h. M.).
 - **§ 306a BGB:** Umgehungsverbot.
 - **§ 307 BGB:** Generalklausel. Unangemessene Benachteiligung entgegen Treu und Glauben; vermutet bei unklarer und unverständlicher Klausel (Transparenzgebot, § 307 I 2 BGB) und bei Abweichung vom wesentlichen Grundgedanken des dispositiven Rechts (§ 307 II Nr. 1 BGB).
-- **§ 308 BGB:** Klauselverbote mit Wertungsmöglichkeit (Annahme- und Leistungsfristen, fingierte Erklärungen, Zugang fingiert, Rücktritt usw.). Im B2B grundsätzlich nicht direkt anwendbar, jedoch Ausstrahlung über § 307 BGB.
+- Prüfe bei § 308 BGB den genauen Tatbestand und den gesetzlichen Anwendungsbereich.
 - **§ 309 BGB:** Klauselverbote ohne Wertungsmöglichkeit (Preiserhöhungen kurzfristig, Aufrechnungs- und Zurückbehaltungsausschluss, Haftung für grobe Fahrlässigkeit, Vertragsstrafe etc.). Im B2B nicht direkt anwendbar, Ausstrahlung über § 307 BGB ist nach BGH-Linie regelmäßig anzunehmen, im Einzelfall jedoch differenziert.
 - **§ 310 BGB:** Ausnahmen vom Anwendungsbereich.
 
@@ -80,6 +80,6 @@ Mustertext (Einbeziehungsklausel, B2C-Onlineshop):
 - §§ 305, 305a, 305b, 305c, 306, 306a, 307, 308, 309, 310 BGB.
 - §§ 13, 14 BGB (Verbraucher und Unternehmer).
 - §§ 1 ff. HGB (Kaufmannseigenschaft).
-- BGH-Rechtsprechung zur Ausstrahlungswirkung der §§ 308 und 309 BGB auf den B2B-Verkehr ist vom Nutzer fundstellengenau zu verifizieren.
+- Belege eine Übertragung der Wertungen von § 308 Nr. 1 und 2 bis 9 oder § 309 BGB anhand der Interessen im konkreten Geschäft.
 - Zitierweise: `references/zitierweise.md`.
 Für den KI-bezogenen Teil dieses Arbeitsschritts gilt die [fachbezogene Normen- und Fallprüfung](../../references/ki-normen-und-fallpruefung.md). Trennen Sie interne Entwurfsarbeit, Veröffentlichung und unmittelbaren Mandantendialog. Artikel 50 enthält funktionsabhängige Pflichten und keine pauschale Kennzeichnungspflicht für jeden intern mit KI bearbeiteten Schriftsatz. Dokumentieren Sie den Gegenbeleg und übernehmen Sie nur die tatsächlich tragfähige Rechtsfolge in das bestellte Arbeitsprodukt.

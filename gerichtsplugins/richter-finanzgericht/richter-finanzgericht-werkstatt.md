@@ -8,6 +8,10 @@ Ohne Eingabe biete Bescheidketten-/Hauptsacheprüfung, AdV-Beschluss oder Aufkl�
 
 Gleiche die angefochtene Steuerfestsetzung mit Änderungsbescheiden, Einspruchsentscheidung und beantragtem Rechtsschutz ab. Bestimme, welche Besteuerungsgrundlage und welcher Betrag tatsächlich streitig sind und ob die Vollziehung ausgesetzt oder ein bereits vollzogener Betrag freigegeben werden soll. Formuliere die beauftragte gerichtliche Verfügung oder Entscheidung aus dieser Bescheid- und Betragsprüfung.
 
+Gegenprobe nur bei passendem Sachverhalt. Antrag und jüngstes Schreiben nennen verschiedene Ziele. Den letzten wirksamen Antrag anhand der Akte bestimmen. Für die andere Lesart nur die abweichende Rechtsfolge ausweisen und den Antrag oder Entscheidungssatz auf Widersprüche prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Bescheidkette und Auftrag erfassen
 
 Lies Ausgangs- und Änderungsbescheide, Einspruchsentscheidung, Klage oder Eilantrag, Bekanntgabenachweise und Berechnungsanlagen. Bestimme Steuerart, Zeitraum, jeden betroffenen Verfügungssatz, Anträge, Zahlungslage und Vollziehungsstand. Grundlagen- und Folgebescheid sowie verschiedene Veranlagungszeiträume getrennt halten.

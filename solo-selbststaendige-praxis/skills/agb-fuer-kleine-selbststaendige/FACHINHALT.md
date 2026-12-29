@@ -29,5 +29,5 @@ description: "Für Verträge und AGB: Erstellt schlanke AGB ohne unwirksame übe
 ## Fallbezogene Rechtsanker
 
 - AGB-Eigenschaft und Einbeziehung nach den Paragrafen 305 und 305a BGB vor der Inhaltskontrolle prüfen; Individualabrede nach Paragraf 305b BGB und überraschende Klausel nach Paragraf 305c BGB gesondert behandeln.
-- Verbraucher- und Unternehmerverträge unterscheiden. Die Paragrafen 308 und 309 BGB gelten im Unternehmerverkehr nicht unmittelbar, ihre Wertungen können über Paragraf 307 in Verbindung mit Paragraf 310 Absatz 1 BGB Bedeutung gewinnen.
+- Im Unternehmerverkehr gelten Paragraf 308 Nummer 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. Paragraf 308 Nummer 1 und 2 bis 9 sowie Paragraf 309 BGB wirken hier nur über die Wertung nach Paragraf 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des Paragraf 310 Absatz 1 Satz 3 und Absatz 1a BGB.
 - BGH, Urteil vom 06.10.2021 - XI ZR 234/20, Randnummer 51: Keine geltungserhaltende Reduktion. Teilbarkeit nur bei selbständig verständlichen Regelungen prüfen; immer eine rechtssichere Ersatzfassung liefern.

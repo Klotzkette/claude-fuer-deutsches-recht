@@ -319,6 +319,13 @@ def pruefe_pdf(quelle: Path, anzeigename: str) -> tuple[PdfReader, int, int, lis
 
 def anlage_stempeln(quelle: Path, ziel: Path, bezeichnung: str, alle_seiten: bool) -> tuple[int, int, list[Befund]]:
     reader, seiten, textzeichen, befunde = pruefe_pdf(quelle, quelle.name)
+    # Ein neuer Seiteninhalt würde die signierten Bytes verändern. Auch frühere
+    # signierte Revisionen bleiben relevant, wenn das aktuelle Formular leer ist.
+    if pdf_markers(quelle, (b"/ByteRange",)) or any(
+        field.get("/FT") == "/Sig" and field.get("/V") is not None
+        for field in (reader.get_fields() or {}).values()
+    ):
+        raise RuntimeError("Signaturhinweis im PDF. Original unverändert separat prüfen und zuordnen.")
     writer = PdfWriter()
     for index, page in enumerate(reader.pages):
         if alle_seiten or index == 0:

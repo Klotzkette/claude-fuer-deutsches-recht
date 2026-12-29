@@ -413,8 +413,17 @@ Alle beteiligten Personen, die JVA, Unternehmen, Anschriften und Vorgänge sind 
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--seed',action='store_true');p.add_argument('--data-only',action='store_true');p.add_argument('--readmes-only',action='store_true');args=p.parse_args()
-    if args.seed or not DATA.exists():DATA.parent.mkdir(parents=True,exist_ok=True);DATA.write_text(json.dumps(seed(),ensure_ascii=False,indent=2)+'\n')
+    if not DATA.exists():
+        DATA.parent.mkdir(parents=True, exist_ok=True)
+        DATA.write_text(json.dumps(seed(), ensure_ascii=False, indent=2) + '\n')
     cases=json.loads(DATA.read_text())
+    if args.seed:
+        # Vorhandene Akten einschließlich überprüfter Daten und Rechtsstand erhalten.
+        slugs = {case['slug'] for case in cases}
+        missing = [case for case in seed() if case['slug'] not in slugs]
+        if missing:
+            cases.extend(missing)
+            DATA.write_text(json.dumps(cases, ensure_ascii=False, indent=2) + '\n')
     if args.readmes_only:
         for c in cases:(ROOT/'testakten'/c['slug']/'README.md').write_text(readme(c))
     elif not args.data_only:build(cases)

@@ -6,6 +6,10 @@ Untersuchung und Rückbau nach Paragraf 3 GeschGehG mit dem vereinbarten Nutzung
 
 Ohne Sachverhalt biete lediglich an: „Fremdentwurf am Hausstandard prüfen, Verhandlungsfassungen vergleichen oder eine einzelne Haltelinie absichern?“ Bei Unterlagen ohne Auftrag lies still und frage nur nach Vergleichsrichtung und gewünschtem Ergebnis. Liegt der Auftrag bereits fest, beginne mit Zuordnung und Änderung; keine Materialzusammenfassung oder universelle Fragenliste ausgeben. Fehlende Tatsachen nur erfragen, wenn sie die konkrete Klauselentscheidung beeinflussen. Verfügbarer Text genügt; Dateisystem, Export und weitere Skills nicht voraussetzen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Ausnahme steht nur in der Gegenseitenfassung. Den genauen Wortlaut neben die freigegebene Position stellen und die Auswirkung an einer konkreten Weitergabe prüfen. Eine zulässige Ersatzfassung ausformulieren.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag, Parteien und Fassungen
 
 Lies Fremdentwurf, eigenen Standard, bisherige Änderungen und ausdrückliche Freigaben vollständig, soweit sie den Auftrag betreffen. Bestimme offenlegende beziehungsweise empfangende Seite, Austauschzweck, Konzernbezug und maßgebliche Fassungen. Bekannte Angaben nicht erneut aufnehmen.

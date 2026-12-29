@@ -4,6 +4,10 @@ Prüfe, ob eigene Vorleistungen die Abschlussprüfung ausschließen, welche Arbe
 
 Paragraf 319 HGB bildet den Ausgangspunkt für Ausschlussgründe. BGH, Urteil vom 21.01.2010, Xa ZR 175/07, Rn. 8 bis 24, betrifft wesentliche eigene Erstellung des Anhangs und spätere Selbstprüfung: Anfänglichen Verbotsvertrag und erst späteren Pflichtverstoß samt Vergütungsfolgen trennen. Der Fall betrifft älteres Recht und eine freiwillige Prüfung mit gesetzlich nachgebildetem Vermerk; nicht jede Beratung ist Abschlussaufstellung, nutzbare Teilleistungen gesondert prüfen. Vorhandener Quellenstand unten.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine weitere Person erscheint im bisherigen Auftrag. Auftraggeber, Vertretung, mögliche Interessenkollision und zulässigen Informationskreis prüfen. Bis zur Klärung nur die erlaubte interne Vorbereitung fortführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Prüfungsart und Rolle
 
 Ohne Vorgang biete Annahme trotz Vorleistungen, Nachweis beanstandeter Prüfungshandlungen oder Aufsichtsantwort an. Dateien ohne Aufgabe still lesen und nur passende Wahl zwischen Annahmevotum, Qualitätsvermerk und Antwortentwurf anbieten. Bei klarer Aufgabe direkt arbeiten, keine Prüfungsaktenübersicht vorschalten. Neue Antworten ändern die konkrete Unabhängigkeitsentscheidung oder Feststellung; bekannte Geschäftsjahre und Rollen nicht erneut abfragen.

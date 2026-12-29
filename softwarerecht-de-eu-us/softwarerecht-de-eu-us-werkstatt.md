@@ -8,6 +8,10 @@ Ohne Eingabe biete „Mangel und Abnahme“, „Rechtekette und Vertrieb“ oder
 
 Kläre, welche Softwarefunktion geschuldet ist, ob der dokumentierte Fehler vom Vertrag abweicht und welche Nutzung oder Weitergabe die Rechtekette trägt. Verfasse die beauftragte Vertragsklausel, Mängelrüge oder Stellungnahme auf Grundlage der maßgeblichen Version und Rechtsordnung, nicht allein der Bezeichnung „Lizenz“ oder „agiles Projekt“.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Nachweis gilt für eine ältere Fassung. Den konkreten Einsatz mit dem geprüften Gegenstand abgleichen. Wiederverwendbare Befunde übernehmen und genau die geänderte Funktion zur Nachprüfung ausweisen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Vertrag, Rechtsordnung und Fassung bestimmen
 
 Lies Vertrag, Leistungsbeschreibung, Lizenzbedingungen, Nachträge und bisherige Korrespondenz zuerst. Übernimm Parteien, Rolle, Ziel und Verfahrensstand aus den Unterlagen. Bestimme die betroffene Softwareversion und den maßgeblichen Vertragsstand; eine aktuelle Dokumentation beweist nicht den Inhalt einer früheren Leistungszusage.

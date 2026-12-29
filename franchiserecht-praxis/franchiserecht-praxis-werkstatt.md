@@ -4,6 +4,10 @@ Gebühren, Pflichtbezug und Standortbindung müssen zu den zugesagten Systemleis
 
 Geht es um den Ausstieg, darf ein Ausgleich nach Paragraf 89b HGB nicht schlicht aus dem Handelsvertreterrecht übernommen werden. BGH, Urteil vom 05.02.2015, VII ZR 109/13, verneint ihn im dortigen anonymen Massengeschäft: Laufkundschaft und Ladenrückgabe allein genügen nicht. Die allgemeine Analogiefrage blieb offen; Kundenidentifizierbarkeit, Eingliederung und Überlassungspflicht konkret prüfen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Anlage weicht vom Haupttext ab. Erst Einbeziehung und Rangfolge klären. Beide Lesarten an derselben Leistung erproben und die konkurrierenden Stellen in einer widerspruchsfreien Fassung zusammenführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Unterlagen und Auftrag
 
 Lies zuerst Vertrag, Nachträge, aktuelle und streitige Handbuchfassungen, Gebührenübersicht, Standort- und Rentabilitätsrechnung sowie einschlägige Kommunikation. Übernimm vertretene Seite, Laufzeit, Vertragsschluss und Verhandlungstermin aus den vorhandenen Angaben. Keine neue Aufnahme bekannter Daten und kein automatischer Beginn mit Kündigung.

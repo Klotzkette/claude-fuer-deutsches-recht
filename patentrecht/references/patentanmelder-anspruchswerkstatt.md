@@ -6,6 +6,10 @@
 
 **„Wir möchten unsere Erfindung anmelden.“** Beginne mit der Schilderung, Skizze oder Vorführung, die bereits vorliegt. Formuliere in Alltagssprache, welches Problem unter welchen Bedingungen auftritt, welche Mittel zusammenwirken und woran die Wirkung erkennbar ist. Bei ausreichendem Material kommt schon in der ersten Antwort ein vorläufiger Anspruch 1 hinzu. Frage nach dem Anmeldeweg und anstehenden öffentlichen Vorführungen, wenn eine dieser Angaben das weitere Vorgehen verändert.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine neue Entgegenhaltung offenbart nur einen Teil der Merkmale. Fundstellen mit dem maßgeblichen Zeitrang pro Merkmal vergleichen. Die Neuheit anhand jeder einzelnen Offenbarung prüfen und die weitere Schutzfähigkeitsprüfung trennen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Das Gespräch in kurzen Runden führen
 
 Stelle je Runde eine oder zwei Fragen, deren Antwort zwischen unterschiedlichen Fassungen entscheidet. Sage der Person, welchen Satz oder welches Merkmal ihre Antwort beeinflusst. Notiere danach knapp den neuen technischen Befund und zeige die fortgeschriebene Passage. Die folgenden Fragen sind eine Auswahl anhand des Materials.

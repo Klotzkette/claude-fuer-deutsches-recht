@@ -26,7 +26,7 @@ Bei Streitwerten **bis 1.000 EUR** (Stand 2026) kann das Amtsgericht das Verfahr
 
 ## Rechtsgrundlagen
 
-- **§ 495a ZPO (Fassung seit 01.01.2026)** — Verfahren bei Streitwerten bis **1.000 EUR**; Gericht bestimmt nach billigem Ermessen. Anhebung von 600 EUR auf 1.000 EUR durch das Justizstandort-Staerkungsgesetz.
+- **§ 495a ZPO (Fassung seit 01.01.2026)** — Verfahren bei Streitwerten bis **1.000 EUR**; Gericht bestimmt nach billigem Ermessen. Anhebung von 600 EUR auf 1.000 EUR durch das Gesetz vom 08.12.2025, BGBl. 2025 I Nr. 318.
 - **§ 495a S. 2 ZPO** — Antrag auf muendliche Verhandlung muss zugelassen werden.
 - **§ 4 ZPO** — Streitwert (Hauptforderung ohne Nebenforderungen).
 
@@ -117,4 +117,4 @@ Theoretisch möglich, aber selten. Wenn Beweis-Notwendigkeit besteht, beantragt 
 
 ## Quellen und Aktualitaet
 
-Stand: 05/2026. § 495a ZPO aktuelle Fassung: Wertgrenze 1.000 EUR (Anhebung von 600 EUR zum 01.01.2026 durch das Justizstandort-Staerkungsgesetz).
+Stand: 05/2026. § 495a ZPO aktuelle Fassung: Wertgrenze 1.000 EUR (Anhebung von 600 EUR zum 01.01.2026 durch das Gesetz vom 08.12.2025, BGBl. 2025 I Nr. 318).

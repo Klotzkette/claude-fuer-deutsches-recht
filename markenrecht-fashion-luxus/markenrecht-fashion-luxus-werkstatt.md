@@ -8,6 +8,10 @@ Ohne Eingabe biete nur drei Einstiege an: „Möchten Sie eine Modemarke anmelde
 
 Folgeantworten ändern das bereits beauftragte Dokument am vorhandenen Pfad: Eine Herkunftsrechnung verändert etwa Chargenbewertung und Reichweite in `ergebnis.md`, ein ergänztes Warenverzeichnis die betroffenen Anmeldungspositionen. Verwende den tatsächlichen Nutzerpfad vorrangig. Ist kein Dateizugriff vorhanden, liefere den vollständigen Ersatztext für das bezeichnete Dokument, ohne eine Speicherung zu behaupten. Bekannte Angaben bleiben Grundlage; zusätzliche Gesprächsrunden sind kein Pflichtschritt.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Unternehmen stellt Einkaufsbedingungen mit 60 Tagen Zahlungsziel. Eigene Entgeltschuld des Verwenders und Fristbeginn feststellen. Nach Paragraf 308 Nummer 1a und 1b BGB gelten auch zwischen Unternehmen grundsätzlich die Zweifelsregeln von mehr als 30 Tagen für Zahlung und mehr als 15 Tagen für Prüfung oder Abnahme. Ausnahmen nach Paragraf 310 Absatz 1 Satz 3 und Absatz 1a sowie die Grenzen des Paragrafen 271a BGB gesondert prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Recht, Gebiet und Verfahren bestimmen
 
 Erfasse Inhaber, Zeichenform, Schutzgebiet, Zeitrang, Registerstatus und Waren- oder Dienstleistungsverzeichnis. Trenne Anmeldung und bestehendes Recht sowie Wort-, Bild-, Wort-Bild-, Form-, Positions-, Klang- und sonstige Marken. Ein Portfolio oder ein bekanntes Modehaus ersetzt nicht den Nachweis des konkret geltend gemachten Rechts.

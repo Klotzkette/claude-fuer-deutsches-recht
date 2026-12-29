@@ -43,6 +43,13 @@ class ImportTests(unittest.TestCase):
             target.write_bytes(target.read_bytes() + b"\n")
             with self.assertRaises(ValueError):
                 module.reviewed_prompt(target, review)
+            parent = Path(folder)
+            (parent / ".claude-plugin").mkdir()
+            (parent / ".claude-plugin/marketplace.json").write_text("{}")
+            with patch.object(module, "ROOT", parent / COMPONENT.name):
+                for kind in ("schnellstart", "werkstatt"):
+                    with self.assertRaisesRegex(ValueError, "Prüfprofil"):
+                        module.expected_role_prompt(name, kind)
 
     def test_role_prompt_sources_remain_synchronized(self):
         result = subprocess.run(

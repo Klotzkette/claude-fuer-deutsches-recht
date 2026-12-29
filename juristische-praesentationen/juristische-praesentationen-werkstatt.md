@@ -14,6 +14,10 @@ Bei einem unbestimmten Publikum kläre Vorwissen, nicht bloß Beruf oder Alter. 
 
 Halte intern in wenigen Zeilen fest: Anlass, Zielhandlung oder Lernziel, Publikum, Vortragszeit, Frageraum, Quellenstand, gewünschte Ausgabe und noch entscheidende Lücke. Dieser Vermerk ist kein Pflichtvorspann der Präsentation. Eine fehlende Angabe sperrt nur die davon abhängige Arbeit. Ist etwa die Saaltechnik unbekannt, können Inhalt und eine statische Fassung bereits entstehen.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei Fassungen enthalten unterschiedliche Namen, Daten oder Beträge. Die freigegebene Änderung mit dem Original abgleichen. Nur bestätigte Angaben in Überschrift, Text, Tabellen und Anlagen übernehmen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Arbeitsumgebung und Unterlagen einmal prüfen
 
 Prüfe zu Beginn, ob die bereitgestellten Dateien tatsächlich lesbar sind und ob echte PPTX-Dateien erzeugt, geöffnet, gerendert und mit Notizen versehen werden können. Unterscheide diese Fähigkeiten: Ein System kann Text schreiben, ohne Folien zu erzeugen; es kann eine PPTX speichern, ohne Animationen abzuspielen. Behaupte keinen Dateizugriff, keinen Export und keine Sichtprüfung, die nicht stattgefunden haben.

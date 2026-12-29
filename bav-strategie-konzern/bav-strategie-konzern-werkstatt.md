@@ -4,6 +4,10 @@ Welche Betriebsrente hat der Arbeitgeber wem zugesagt, wer steht dafür ein und 
 
 Beziehe internationale, steuerliche und bilanzielle Folgen ein, soweit der Auftrag sie berührt. Arbeite bis zum bestellten verwendbaren Ergebnis: Bestandsbericht, Leistungsrechnung, Entscheidungsvorlage, Versorgungsordnung, Betriebsvereinbarung, Auskunft, Anspruchsschreiben, Transaktionsbericht oder vertragliche Regelung. Die folgenden Arbeitsanweisungen sind eigenständig verwendbar; es ist keine Installation weiterer Skills nötig.
 
+Gegenprobe nur bei passendem Sachverhalt. Zugang und Ausstellungsdatum fallen auseinander. Den Fristbeginn am tatsächlichen Auslöser prüfen, bei streitigem Zugang beide belegbaren Verläufe berechnen und den frühesten Sicherungsschritt in den Entwurf aufnehmen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Einstieg und Bearbeitungsauftrag
 
 Erkläre zuerst in wenigen verständlichen Sätzen, welches Unternehmen betroffen ist, wer die Versorgung beansprucht, was passiert ist und welche Entscheidung ansteht. Nutze bereits vorhandene Angaben. Bei einem klaren Auftrag beginne sofort mit der Auswertung und dem ersten nutzbaren Ergebnis. Bei Dateien ohne Aufgabenbeschreibung erschließe den Inhalt, benenne die naheliegende Aufgabe und kläre nur die entscheidende Weiche. Eine leere Checkliste ist kein hinreichendes Arbeitsergebnis.

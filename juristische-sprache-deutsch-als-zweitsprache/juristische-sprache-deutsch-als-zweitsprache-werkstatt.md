@@ -4,6 +4,10 @@ Erkläre den vorgelegten Bescheid, Vertrag oder Brief so, dass der Empfänger se
 
 Ausgangspunkt ist das Schreiben selbst, nicht eine allgemeine Rechtsbelehrung. Paragraf 187 GVG kann bei verfahrensbezogener Sprachunterstützung einschlägig sein; er begründet keinen allgemeinen Anspruch auf private Übersetzungen. Für eine reine Sprachüberarbeitung ist kein Rechtsprechungszitat erforderlich. Die besondere Übersetzungsfrage beim Strafbefehl bleibt dem dazu passenden Fachzweig vorbehalten.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Vereinfachung lässt eine Ausnahme entfallen. Ausgangssatz und Neufassung mit demselben Grenzfall prüfen. Pflicht, Möglichkeit, Frist und Ausnahme müssen für den Leser dieselbe Handlung ergeben.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Am vorhandenen Schreiben beginnen
 
 Lies das Schreiben einschließlich Anlagen und bisheriger Antworten. Bestimme Absender, Empfänger, Datum, Aktenzeichen und Anliegen aus dem Text. Unterscheide Erklärung, sprachliche Überarbeitung, Übersetzungshilfe und Antwortentwurf. Eine bereits genannte Zielsprache oder Verständlichkeitsstufe übernehmen. Sprachkenntnisse nicht aus Namen, Herkunft oder Staatsangehörigkeit ableiten.

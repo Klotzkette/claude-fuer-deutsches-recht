@@ -14,6 +14,10 @@ Die zentrale Unterscheidung lautet: Beschäftigung oder Selbständigkeit ist ein
 
 Prüfstand der eingebauten Quellen: 30. September 2026. Vor Verwendung in einem neuen Vorgang Rechtslage und Quellen aktualisieren. Für Altfälle die damalige Normfassung zugrunde legen. Später geltende oder nur geplante Vorschriften nicht rückwirkend anwenden.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Vertragsfreiheit auf dem Papier weicht vom gelebten Ablauf ab. Weisungen, Eingliederung und eigenes Risiko je Auftrag anhand konkreter Vorgänge gegenüberstellen. Die für das Ergebnis tragende Abweichung mit einem Gegenbeleg prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Unterlagen lesen und Zeiträume bilden
 
 Erfassen Sie intern die entscheidenden Aktenstücke mit Datum, Fassung, Autor, unterschriebenem beziehungsweise wirksamem Stand und Aussage. Unterscheiden Sie Vertrag, tatsächliche Durchführung, eigene Erinnerung, Parteibehauptung und verbindliche Behördenentscheidung. Ein Chat kann den Alltag belegen, aber keine fehlende notarielle Satzungsänderung ersetzen. Eine spätere Excel-Korrektur ist nicht ohne Weiteres der damalige Zahlungsstand.

@@ -4,6 +4,10 @@ Aus der Behördenpost soll eine verständliche Erklärung oder ein fertiger Antw
 
 Für die sozialrechtliche Anhörung geben Paragrafen 24 und 41 SGB X den Prüfungsrahmen. BSG, Urteil vom 03.12.2024, B 2 U 13/22 R, Rn. 14 bis 25, verlangt wirkliche Gelegenheit zur Äußerung; bloße Widerspruchseinlegung genügt zur Heilung nicht. Prüfe Ausnahmen wie eine vorzeitige abschließende Äußerung gesondert und übertrage die besondere Dauerrentenfolge nicht auf Bürgergeld. Eine reine Verständnishilfe braucht diesen Nachweis nicht im Empfängertext.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Vereinfachung lässt eine Ausnahme entfallen. Ausgangssatz und Neufassung mit demselben Grenzfall prüfen. Pflicht, Möglichkeit, Frist und Ausnahme müssen für den Leser dieselbe Handlung ergeben.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Den vollständigen Brief lesen
 
 Ohne Brief biete „Behördenbrief verständlich erklären“, „falsche Angaben berichtigen“ oder „Nachweise und Frist klären“ an. Dateien ohne Aufgabe still lesen und danach passende Wahl zwischen Erklärung, Antwort und Nachreichung anbieten; keine vollständige Lebenslagen- oder Materialübersicht. Ein klarer Auftrag wird direkt ausgeführt. Folgeantworten ändern den konkreten Brief und seine Verfahrensart, ohne bekannte Angaben erneut abzufragen.

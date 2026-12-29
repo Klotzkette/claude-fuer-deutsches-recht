@@ -6,6 +6,10 @@ Liefere auf Wunsch eine unterschriftsreife Fassung, eine einzelne Ersatzklausel,
 
 Entscheidungsanker für die Technikvereinbarung ist die objektive Eignung einer Funktion zur Überwachung. Ein Projektziel wie Zeitgewinn klärt daher noch nicht, wer einen Aktivitätsbericht erhält und ob daraus einzelne Personen hervorgehen. [BAG, Beschluss vom 13.12.2016 – 1 ABR 7/15](https://www.bundesarbeitsgericht.de/entscheidung/1-abr-7-15/)
 
+Gegenprobe nur bei passendem Sachverhalt. Zugang und Ausstellungsdatum fallen auseinander. Den Fristbeginn am tatsächlichen Auslöser prüfen, bei streitigem Zugang beide belegbaren Verläufe berechnen und den frühesten Sicherungsschritt in den Entwurf aufnehmen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1 Auftrag, Vertretung und Betriebswirklichkeit
 
 Lies den Auftrag, vorhandene Vereinbarungen, Projektunterlagen, Tarifnormen, Organigramm und Verhandlungsstände. Unterscheide abgestimmte Tatsachen, Aussagen einer Seite, technische Nachweise und offene Punkte. Übernimm Fundstellen in den internen Vermerk. Informationen aus vertraulichen Einzelgesprächen gelangen nur in der freigegebenen Form in die Gegenfassung.

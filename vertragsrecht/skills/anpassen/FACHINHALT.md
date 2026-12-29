@@ -35,7 +35,7 @@ begrenzt. Relevante Grenzen:
 - § 309 Nr. 7 BGB — Klauselverbot ohne Wertungsmöglichkeit: Haftungsausschluss
  für Körperverletzungen und grobe Fahrlässigkeit ist unwirksam und nicht
  verhandelbar
-- § 310 Abs. 1 BGB — Im unternehmerischen Verkehr gelten §§ 308, 309 BGB
+- Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB.
 - §§ 438, 634a BGB — Gesetzliche Verjährungsfristen für Gewährleistung;
  Verkürzung in AGB nur in Grenzen des § 309 Nr. 8 BGB
 

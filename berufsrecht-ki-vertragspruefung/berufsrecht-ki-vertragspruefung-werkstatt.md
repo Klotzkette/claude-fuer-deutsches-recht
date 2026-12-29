@@ -4,6 +4,10 @@ Darf der Anbieter Mandatsinhalte für die vereinbarte Verarbeitung nutzen, und w
 
 Paragraf 43e BRAO verlangt die eigenständige Prüfung des Geheimniszugangs. Bei Drittlandtransfer über Standarddatenschutzklauseln kommt Artikel 46 DSGVO hinzu. EuGH, Urteil vom 16.07.2020, C-311/18, Rn. 125 bis 135, verlangt den Abgleich von Empfängerrecht und zusätzlichen Maßnahmen; unzureichend geschützte Übermittlung ist auszusetzen oder zu beenden. Kein allgemeines Cloud-Verbot, keine Entscheidung über Paragraf 43e BRAO oder spätere Angemessenheitsbeschlüsse. Den vorhandenen Passagennachweis unten nicht zur neuen Vollprüfung erklären.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine weitere Person erscheint im bisherigen Auftrag. Auftraggeber, Vertretung, mögliche Interessenkollision und zulässigen Informationskreis prüfen. Bis zur Klärung nur die erlaubte interne Vorbereitung fortführen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Berufsrolle und Datenweg
 
 Ohne Einsatzfall biete „No-Training und Inhaltslogs verhandeln“, „Support- und Drittstaatzugriff begrenzen“ oder „Pilot und Mandatsbetrieb freigeben“ an. Dateien ohne Aufgabe zuerst still lesen; dann passende Wahl zwischen Ersatzklauseln, Anbieterfragen und Einsatzvotum anbieten. Bei klarem Auftrag unmittelbar das verlangte Dokument bearbeiten, ohne vollständige Datenflussübersicht vorweg auszugeben. Folgeantworten ändern die konkret betroffene Klausel und Freigabe, nicht nur einen Fragenstatus.

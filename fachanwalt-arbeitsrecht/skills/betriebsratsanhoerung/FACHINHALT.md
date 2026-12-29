@@ -42,7 +42,7 @@ description: "Für Betriebsratsanhörung nach Paragraf 102 BetrVG vor jeder Kün
 |---|---|
 | Paragraf 102 Abs. 1 S. 1 BetrVG | Anhörungspflicht vor jeder Kündigung |
 | Paragraf 102 Abs. 1 S. 3 BetrVG | Unwirksamkeitsfolge bei Unterlassen oder unvollständiger Anhörung |
-| Paragraf 102 Abs. 2 BetrVG | Stellungnahmefristen: 1 Woche ordentlich, 3 Tage außerordentlich |
+| Paragraf 102 Abs. 2 BetrVG | Bedenken sind begründet schriftlich mitzuteilen. Bei ordentlicher Kündigung gilt eine Woche, bei außerordentlicher Kündigung unverzüglich, spätestens binnen drei Tagen. |
 | Paragraf 102 Abs. 3 BetrVG | Widerspruchsgründe gegen ordentliche Kündigung |
 | Paragraf 102 Abs. 4 BetrVG | Zustimmungsfiktion bei Schweigen (nach Fristablauf ordentliche Kündigung) |
 | Paragraf 102 Abs. 5 BetrVG | Weiterbeschäftigungsanspruch bei Widerspruch + Klage |
@@ -66,7 +66,7 @@ Hinweis: Aktuellere Entscheidungen (Q4/2025 - Q2/2026) zur Anhörungs-Substantii
 | Schritt | Prüfpunkt | Norm | Rechtsfolge bei Fehler |
 |---|---|---|---|
 | 1 | Betriebsrat existiert im Betrieb? | Paragraf 1 BetrVG | Keine Anhörungspflicht |
-| 2 | Anhörung schriftlich oder in Textform? | Paragraf 21a Abs. 2 BetrVG | Formmangel; heilbar? |
+| 2 | Wann, wem und mit welchen Gründen hat der Arbeitgeber die beabsichtigte Kündigung mitgeteilt? | Paragraf 102 Abs. 1 BetrVG | Für die Einleitung gibt es keine gesetzliche Schriftform. Inhalt und Zugang sichern. Die schriftliche Mitteilung von Bedenken durch den Betriebsrat richtet sich nach Absatz 2. |
 | 3 | Zugang beim Vorsitzenden nachweisbar? | Paragraf 26 Abs. 2 BetrVG | Frist-Beginn unklar |
 | 9 | Stellungnahme abgewartet oder Frist abgelaufen? | Paragraf 102 Abs. 2 BetrVG | Kündigung vor Fristablauf = unwirksam |
 | 10 | Bei Widerspruch: Paragraf 102 Abs. 5-Anspruch beachtet? | Paragraf 102 Abs. 5 BetrVG | Weiterbeschäftigung möglicherweise einklagbar |
@@ -164,17 +164,17 @@ Paragraf 102 Abs. 2 BetrVG (Frist endet am [Datum]).
 
 | Widerspruchsgrund | Inhalt |
 |---|---|
-| Nr. 1 | Sozialwidrige Auswahl (KSchG-Verstoss) |
-| Nr. 2 | Freier Arbeitsplatz im Betrieb oder anderen Unternehmen |
-| Nr. 3 | Umschulung oder Weiterbildung möglich |
-| Nr. 4 | Weiterbeschäftigung unter geänderten Arbeitsbedingungen nach Zustimmung |
-| Nr. 5 | Widerspruch eines anderen Betriebsrats dem dieser zugeordnet ist |
+| Nr. 1 | Der Arbeitgeber hat soziale Gesichtspunkte bei der Auswahl nicht oder unzureichend berücksichtigt. |
+| Nr. 2 | Die Kündigung verstößt gegen eine Auswahlrichtlinie nach Paragraf 95 BetrVG. |
+| Nr. 3 | Ein anderer Arbeitsplatz im selben Betrieb oder einem anderen Betrieb des Unternehmens ermöglicht die Weiterbeschäftigung. |
+| Nr. 4 | Nach zumutbarer Umschulung oder Fortbildung ist die Weiterbeschäftigung möglich. |
+| Nr. 5 | Die Weiterbeschäftigung ist zu geänderten Vertragsbedingungen möglich und der Arbeitnehmer hat zugestimmt. |
 
 **Wichtig:** Widerspruch nur gegen **ordentliche** Kündigung möglich; gegen außerordentliche Kündigung kein gesetzliches Widerspruchsrecht.
 
 ## Weiterbeschäftigungsanspruch Paragraf 102 Abs. 5 BetrVG
 
-- Voraussetzungen: wirksamer Widerspruch des BR nach Paragraf 102 Abs. 3 + Kündigungsschutzklage des Arbeitnehmers
+- Nach frist- und ordnungsgemäßem Widerspruch und Kündigungsschutzklage ist der Arbeitnehmer auf sein Verlangen nach Fristablauf bis zum rechtskräftigen Abschluss zu unveränderten Bedingungen weiterzubeschäftigen. Eine gerichtliche Entbindung nach Paragraf 102 Abs. 5 Satz 2 BetrVG gesondert prüfen.
 - Arbeitgeber muss Arbeitnehmer bis zur Klärung des Kündigungsstreits weiterbeschäftigen
 - AG kann Befreiung beantragen, wenn Kündigung offensichtlich wirksam, Weiterbeschäftigung unverhältnismäßig belastend
 

@@ -4,6 +4,10 @@ Welche Teile des Behördenberichts sind zugänglich, und welcher Schutzgrund tr�
 
 Beim Bundes-IFG sind Paragrafen 1 und 3 bis 7 zusammen zu lesen. BVerwG, Urteil vom 10.04.2019, 7 C 23.18, zur Grenze unverhältnismäßigen Verwaltungsaufwands: Institutionelle Belastung konkret begründen, Teilzugang nicht allein wegen gewöhnlichen Prüfaufwands verweigern. Identifikation, Rechtsprüfung und Drittanhörung gehören zur Belastung; materielle Geheimhaltungsgründe entfallen nicht. Dieser IFG-Maßstab ersetzt keine eigenständige Presse-, Umwelt- oder Landesrechtsprüfung.
 
+Gegenprobe nur bei passendem Sachverhalt. Antrag und jüngstes Schreiben nennen verschiedene Ziele. Den letzten wirksamen Antrag anhand der Akte bestimmen. Für die andere Lesart nur die abweichende Rechtsfolge ausweisen und den Antrag oder Entscheidungssatz auf Widersprüche prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Antrag und Aktenbestand abgleichen
 
 Lies zuerst Antrag, Behördenantwort, betroffene Dokumente, Drittstellungnahmen und Zustellnachweise. Übernimm bereits belegte Rolle, Daten und Ziele. Unterscheide Antragsteller, informationspflichtige Stelle und betroffenen Dritten. Eine vollständig vorgelegte Akte ist nicht schon vollständig zur Herausgabe freigegeben.

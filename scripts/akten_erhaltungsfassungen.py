@@ -10,6 +10,8 @@ from pathlib import Path
 import modefuchs_erhaltungsfassungen as modefuchs
 from readme_editions_500 import before_platform500
 
+FREIGABE = Path("quality/plugin-consolidation/2026-12-29-freigabe")
+FREIGABE_SHA256 = "edc61552640860952eb9c6b610673ffd3d45e3f66e025cd61e715de76af577c1"
 FORMULARE = Path("quality/plugin-consolidation/2026-12-22-formulare")
 FORMATVORLAGEN = Path("quality/plugin-consolidation/2026-12-29-formatvorlagen")
 FORMATVORLAGEN_SHA256 = "9ccbd4443fa7cfab8bfc585a10d132091e2fa045445c9c6eb6fa9796108b4dba"
@@ -185,6 +187,9 @@ def formatvorlagenbeleg(root, name):
 
 def vor_formatvorlagen(root, name, data):
     """Vor dem Zitierleitfaden zuerst die jüngere Vorlagenausgabe zurückführen."""
+    nachweis = freigabebeleg(root, name)
+    if nachweis:
+        data = formular_vorfassung(root / FREIGABE, nachweis, name, data)
     if not formatvorlagenbeleg(root, name):
         return data
     ort = root / FORMATVORLAGEN
@@ -208,6 +213,19 @@ def vor_formularsuche(root, name, data):
             data = formular_vorfassung(root / ZITIERWEISE, korrektur, name, data)
     nachweis = geprueft(root / FORMULARE / "bestand.json", FORMULARE_SHA256)
     return formular_vorfassung(root / FORMULARE, nachweis, name, data)
+
+
+def freigabebeleg(root, name):
+    if not name.startswith(("testakten/kurpfalz-taxware-software-ip-insolvenz/",
+                            "docs/experimentell/vorlagensammlung-recht/tests/testakten/",
+                            "docs/experimentell/vorlagensammlung-recht/dist/")):
+        return None
+    ort = root / FREIGABE
+    if ort.is_dir():
+        nachweis = geprueft(ort / "bestand.json", FREIGABE_SHA256)
+        if name in nachweis["dateien"]:
+            return nachweis
+    return None
 
 
 def vorher(root, name, data):

@@ -8,6 +8,10 @@ Für die Gegenkalkulation bei einer Schätzung nach Paragraf 162 AO ist BFH, Urt
 
 Ohne Eingabe biete Steuererklärung, Bescheideinspruch, Finanzgerichtsklage oder Gegenkalkulation zur Außenprüfung an. Bei Dateien ohne Auftrag lies erst still und kläre das passende Arbeitsziel; keine ungefragte Bescheid- oder Materialübersicht. Bei klarem Auftrag direkt bearbeiten und nur entscheidende fehlende Angaben erheben. Folgeantworten verändern konkrete Berechnungen, Anträge und Textstellen, nicht den Gesprächseinstieg. Der Text funktioniert ohne Zugriff auf weitere Plugin-Dateien oder besondere Werkzeuge.
 
+Gegenprobe nur bei passendem Sachverhalt. Bescheid, Erklärung und Buchung betreffen verschiedene Zeiträume. Veranlagungszeitraum, Rechtsstand und Bekanntgabe getrennt feststellen. Den abweichenden Steueransatz bis zur Einzelposition zurückrechnen und den Rechtsbehelf auf den richtigen Bescheid beziehen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Akte und Ziel bestimmen
 
 Lies zuerst die vorhandenen Bescheide, Erklärungen, Rechenanlagen, Prüfungsberichte und Buchführungsunterlagen. Erfasse Steuerpflichtigen, Vertretung, Steuerart, Zeitraum und tatsächlichen Verfahrensstand. Ordne Beträge ihren Belegen, Jahren und Berechnungsgrundlagen zu; trenne gesicherte Tatsachen von streitigen Behauptungen.

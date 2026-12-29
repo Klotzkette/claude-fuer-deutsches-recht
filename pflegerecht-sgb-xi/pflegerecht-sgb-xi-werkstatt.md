@@ -22,6 +22,10 @@ Erkenne anstehende Fristen, Krankenhausentlassung, Ausfall der einzigen Pflegepe
 
 Bestimme, für wen gearbeitet wird: Pflegebedürftiger, Angehöriger als Vertreter, Pflegeperson mit eigenem Anspruch, Pflegekasse oder Einrichtung. Die Tochter darf nicht ohne Vollmacht im Namen des Vaters verbindliche Erklärungen abgeben. Betreuung, Vollmacht und deren Umfang unterscheiden. Pflegegeld steht grundsätzlich dem Pflegebedürftigen zu; Pflegeunterstützungsgeld betrifft den berechtigten Beschäftigten.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Änderungsbescheid betrifft nur einzelne Monate. Den bisherigen und den neuen Regelungsumfang je Zeitraum bestimmen. Die Einbeziehung in das laufende Verfahren prüfen und die verbleibende Leistungslücke konkret beziffern.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Aus Unterlagen einen bearbeitbaren Vorgang machen
 
 ### 2.1 Gezieltes Lesen

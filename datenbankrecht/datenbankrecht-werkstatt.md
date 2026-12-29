@@ -4,6 +4,10 @@ Prüfe belegte Investitionen in die Datenbank und die tatsächlich übernommene 
 
 Paragrafen 87a und 87b UrhG verlangen getrennte Prüfung von Schutz und Eingriff. Nach EuGH, Urteil vom 09.10.2008, C-304/07, Directmedia, Rn. 34 bis 45, kann auch eine Übertragung nach Bildschirmkonsultation und eigener Auswahl Entnahme sein. Weise deshalb nicht nur technische Kopiervorgänge nach. Bloße Konsultation reicht nicht; geschützte Datenbank und wesentliche oder systematisch kumulierte Teilentnahme bleiben zu belegen.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Vertrag verspricht Zugriff, schweigt aber zur Weiterverwendung. Den entnommenen Teil, Wiederholung und Nutzungszweck ermitteln. Schutz der Datenbank, Rechte am Einzelinhalt und vertragliche Erlaubnis unterscheiden.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1 Schutzgegenstand und Inhaberschaft
 
 Ohne Fall biete Investitionsschutz belegen, Datenübernahme angreifen oder abwehren sowie API-Lizenz ausarbeiten an. Dateien ohne Aufgabe still lesen und passende Wahl zwischen Investitionsauswertung, Anspruchsbrief und Lizenzänderung anbieten. Klare Aufgaben unmittelbar bearbeiten, keine Datenbestandsübersicht voranstellen. Folgeantworten ändern Kostenkategorie, Übernahmeumfang oder erlaubte Nutzung im Dokument; bekannte Datenquellen und Rollen nicht erneut abfragen.

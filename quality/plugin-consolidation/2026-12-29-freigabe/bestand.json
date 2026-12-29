@@ -1,0 +1,97 @@
+{
+  "dateien": {
+    "docs/experimentell/vorlagensammlung-recht/tests/testakten/README.md": {
+      "vorher": "f1b64d84aea3c47433f509067daa46d7f6af557c6a9b8248c4bc74960044e0e4",
+      "nachher": "17b92f5362b998ce57371c0d9af289f54b56ccc9ad5ff7364a443044ca85a761",
+      "teile": [
+        [
+          "archiv",
+          0,
+          914
+        ]
+      ]
+    },
+    "docs/experimentell/vorlagensammlung-recht/tests/testakten/eval-harness/README.md": {
+      "vorher": "a8e5149ebce791daacc3d2369ab8df043b5a73889202219e1e4b10164e9bc76f",
+      "nachher": "57ba6e3fc47f6c5b12c5ccd9b34b7fa0faad4026fd210278a1f961add02d49d3",
+      "teile": [
+        [
+          "archiv",
+          914,
+          519
+        ]
+      ]
+    },
+    "testakten/kurpfalz-taxware-software-ip-insolvenz/03_Personal_Rechtekette/02_Arbeitsvertrag_Jonas_Eberle.docx": {
+      "vorher": "0a911e15d8430f5becc5ccef0a1ad577fcc60a18a1b91be840025edd048cdfde",
+      "nachher": "d546372fe42125b4ab5f863e4a13beac45931100a90dc2398259753eb210407d",
+      "teile": [
+        [
+          "archiv",
+          1433,
+          42385
+        ]
+      ]
+    },
+    "testakten/kurpfalz-taxware-software-ip-insolvenz/03_Personal_Rechtekette/04_Arbeitsvertrag_Marek_Nowak.docx": {
+      "vorher": "6fd08fdaca717d768891c3d73598b54c781391b1616e2c472171a421ee916c72",
+      "nachher": "94224b2aa7ceeffb113bfd3b0aa73eee4e1e6375ca527128b18ad17ceec7d9b7",
+      "teile": [
+        [
+          "archiv",
+          43818,
+          42486
+        ]
+      ]
+    },
+    "testakten/kurpfalz-taxware-software-ip-insolvenz/05_Finanzierung_Sicherheiten/12_Anlage_1_Auszahlungsvoraussetzungen.xlsx": {
+      "vorher": "9aa8a3ecc95277431d2c9a2051dc3149554b1956733310f438d13bb18264dd90",
+      "nachher": "cde599384ab9d1c35b2a957c6e2d08487a2e0de5eb50115a983b49184925c973",
+      "teile": [
+        [
+          "archiv",
+          86304,
+          9280
+        ]
+      ]
+    },
+    "testakten/kurpfalz-taxware-software-ip-insolvenz/gesamt-pdf/kurpfalz-taxware-software-ip-insolvenz_gesamt.pdf": {
+      "vorher": "4f084c2b1ec60ee54bbfe604acfd1e97ddf35f8e28c122b74b5b817ba951ce6e",
+      "nachher": "7af03170b2721915b8df18285991363fc31acd87ec8e95c1afd7bacaf2ae9836",
+      "teile": [
+        [
+          "archiv",
+          95584,
+          3404668
+        ]
+      ]
+    },
+    "docs/experimentell/vorlagensammlung-recht/dist/vorlagensammlung-recht-gesamt.zip": {
+      "vorher": "ccaa3f542b94a764797ed009acf0dd2b9cc753b00f8ea1f967f1ce6507ed11b8",
+      "nachher": "535b09d7848262c910e69a8ab9de121e17538a04320fcafc4ffa2bcd5acb687d",
+      "teile": [
+        [
+          "datei",
+          0,
+          22026972
+        ],
+        [
+          "archiv",
+          3500252,
+          1008
+        ],
+        [
+          "datei",
+          22028230,
+          7555748
+        ],
+        [
+          "archiv",
+          3501260,
+          690827
+        ]
+      ]
+    }
+  },
+  "archiv_sha256": "fda5e54f1e261f6d5d832897ffc56a586383c97685072dcbead6ae9d5259f076"
+}

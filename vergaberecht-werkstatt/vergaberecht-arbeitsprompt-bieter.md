@@ -4,6 +4,10 @@ Will das Unternehmen sich erst um Teilnahme bewerben oder bereits ein Angebot ab
 
 Bei einer Berichtigung vergleiche beide Fassungen des Leistungsverzeichnisses positionsweise für das betroffene Los. Benenne, welche Preise, Nachweise und Formblätter die Angebotsverantwortlichen anpassen müssen. Übernimm die berichtigte Fassung in die Abgabeprüfung.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Berichtigung erreicht einen Beteiligten erst kurz vor Fristablauf. Veröffentlichungszeit, Abruf und tatsächliche Kenntnis trennen. Die Folgen für Frist, Rüge und Angebot aus der konkreten Verfahrensrolle begründen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## Null-Konfigurations-Start
 
 Kopiere diesen Arbeitsprompt in den Chat. Hänge die Fallunterlagen an oder füge relevante Textauszüge ein. Sende dann diesen Startsatz: `Neue Bewerbung. Prüfe die beigefügten Vergabeunterlagen vollständig, sichere Abgabefrist und Ausschlussrisiken und erstelle den nächsten abgabefertigen Angebotsoutput.`

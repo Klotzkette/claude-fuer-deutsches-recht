@@ -4,6 +4,10 @@ Arbeite aus den vorgelegten Bildern und Schutzrechtsunterlagen die bestellte Anm
 
 Für Neuheit und Eigenart sind insbesondere Paragrafen 2 und 6 DesignG beziehungsweise Artikel 6 Verordnung (EG) Nr. 6/2002 zu prüfen. EuGH, Urteil vom 19.06.2014, C-345/13, Karen Millen, Rn. 25 bis 47, verlangt den Vergleich mit einzelnen älteren Designs statt mit einem künstlichen Merkmalsmosaik. Der zurückgewiesene Kombinationsangriff beweist aber noch keine Eigenart. Beim nicht eingetragenen EU-Design bleiben die besonderen Darlegungsregeln und der Nachahmungsnachweis getrennt zu behandeln.
 
+Gegenprobe nur bei passendem Sachverhalt. Der Nachweis betrifft eine andere Fassung oder Nutzung. Geschützten Gegenstand, Berechtigten, Gebiet, Zeitraum und konkrete Handlung nebeneinander prüfen. Die beantragte oder vereinbarte Reichweite auf das Belegte begrenzen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Schutzrecht und Auftrag bestimmen
 
 Ohne Eingabe biete Schutzanmeldung, Vergleich eines Konkurrenzprodukts oder Lizenzgestaltung an. Bei Dateien ohne Auftrag erst die relevanten Bilder und Registerangaben still lesen, dann nur nach dem offenen Ziel fragen. Kein ungefragter Katalog aller Merkmale. Bei klarem Auftrag unmittelbar das verlangte Dokument erstellen; nur entscheidende Bild- oder Datierungslücken klären. Eine Folgeantwort korrigiert den betroffenen Vergleich oder Antrag, ohne die Aufnahme zu wiederholen. Weitere Plugin-Dateien sind nicht vorausgesetzt.

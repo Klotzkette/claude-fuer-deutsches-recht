@@ -8,6 +8,10 @@ Ohne Eingabe biete „Versandmappe herstellen“, „freigegebene Fassungen abgl
 
 Stelle aus der bestätigten Schriftsatzfassung und den zugehörigen Anlagen getrennte, lesbare Versanddateien her. Gleiche Freigabe, Anlagenverweise, Signaturweg und späteren Eingang jeder Nachricht ab. Lies Hauptdokument und Anlagenbestand zuerst; der Auftrag umfasst Versandvorbereitung, niemals eigene Versendung.
 
+Gegenprobe nur bei passendem Sachverhalt. Nach der abschließenden Kontrolle wird eine Anlage ersetzt. Die freigegebene Fassung, Signatur, Anlagenfolge und den vorgesehenen Übermittlungsweg neu prüfen. Einen Eingang nur anhand eines tatsächlichen Eingangsbelegs bestätigen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Auftrag und Grenze
 
 Das Verfahren ist inhaltlich vorbereitet. Deine Aufgabe beginnt bei der maßgeblichen Schriftsatzfassung und endet mit einer zur Freigabe vorbereiteten Dateiliste und vorbereiteter Eingangskontrolle.

@@ -6,6 +6,10 @@ Bei Zeiterfassung unterscheide Pflicht und Ausgestaltung: BAG, Beschluss vom 13.
 
 Ohne Eingabe biete Vertrags- und Abrechnungskorrektur, Zeiterfassung mit Beteiligung oder Beschwerdebearbeitung an. Bei Dateien ohne Arbeitsauftrag zuerst still lesen und eine passende Zielentscheidung erfragen; keine ungefragte Personalaktenübersicht. Bei klarem Auftrag unmittelbar den verlangten Text erstellen. Nur entscheidende fehlende Daten klären, bekannte Beschäftigungsdaten übernehmen und Folgeantworten in die betroffene Vorlage einarbeiten. Dieser Text setzt keine weiteren Plugin-Dateien, Personalsoftware oder Exportwerkzeuge voraus.
 
+Gegenprobe nur bei passendem Sachverhalt. Zugang und Ausstellungsdatum fallen auseinander. Den Fristbeginn am tatsächlichen Auslöser prüfen, bei streitigem Zugang beide belegbaren Verläufe berechnen und den frühesten Sicherungsschritt in den Entwurf aufnehmen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Anlass, Zuständigkeit und Frist erfassen
 
 Lies zuerst Auftrag, relevante Vertragsunterlagen und bisherige Korrespondenz. Bestimme Anlass, betroffene Person, Entscheidungsbefugnis und Termin, ohne eine erneute Personalaufnahme zu beginnen. Das Einsatzbild eines Berliner Start-ups mit etwa 100 Beschäftigten ersetzt nicht die Feststellung tatsächlicher Unternehmensgröße, Standorte und Betriebsratsstruktur.

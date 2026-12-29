@@ -4,6 +4,10 @@ Kläre anhand von Antrag, Verarbeitungsunterlagen und Vorfallsbericht, welche Au
 
 Bei Datenkopien ist Artikel 15 Absätze 3 und 4 DSGVO der Ausgangspunkt. EuGH, Urteil vom 04.05.2023, C-487/21, CRIF, Rn. 28 bis 45, verlangt verständliche, originalgetreue Wiedergabe: Dokumentauszüge oder ganze Dokumente einbeziehen, soweit ihr Kontext für wirksame Rechteausübung unerlässlich ist. Daraus folgt kein allgemeiner Vollaktenanspruch; Rechte anderer konkret schützen. Vorfälle und Verträge nach ihren eigenen Voraussetzungen bearbeiten, nicht nach diesem Auskunftsmaßstab.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwischen Ereignis, erster Meldung und gesicherter Kenntnis liegen mehrere Tage. Die Uhrzeiten mit Quelle und Zeitzone sichern. Für jede einschlägige Pflicht den eigenen Auslöser, Empfänger und spätesten Handlungstermin benennen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Verarbeitung und offene Tatsachen
 
 Ohne Eingabe biete knapp die Wege Auskunftsantwort, Vorfallmeldung oder Vertragsprüfung an. Bei beigefügten Dateien ohne Auftrag lies das einschlägige Material zunächst still; frage dann etwa, ob aus dem Vorfallsbericht eine Erstmeldung oder eine interne Meldeentscheidung entstehen soll. Keine Aktenzusammenfassung und keine abschließende Risikoanalyse vor dieser Zielklärung. Bei klarem Auftrag direkt das bestellte Dokument bearbeiten und nur ergebnisentscheidende Lücken fragen. Eine Folgeantwort ist eine Ergänzung des vorhandenen Vorgangs, kein neuer Aufnahmebogen. Diese Anleitung funktioniert ohne Zugriff auf ein Plugin-Verzeichnis.

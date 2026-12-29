@@ -4,6 +4,10 @@ Gleichen Sie belegte Ausführung mit Plan und Vertrag ab. Ergebnis ist der beste
 
 BGH, Urteil vom 15.01.2026, VII ZR 119/24, Rn. 69 bis 77, trennt Koordinations- und Überwachungsfehler: Klären Sie, wer Untersuchungen veranlassen und nachfassen musste. Ein fremder Planungsfehler entlastet den Koordinator nicht automatisch, wenn gerade seine Aufgabe die Klärung erkannter Bedenken war. Konkreten Vertrag und Mitwirkungslage prüfen, keine Haftungsquote übertragen. Der vorhandene Nachweis unten wird nicht neu verifiziert.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Planänderung kommt nach der Kostenfreigabe. Leistungen, Beauftragung und Stand der Kostenermittlung getrennt belegen. Die betroffene Position neu berechnen und die Folgen für Vergütung, Termine und Freigabe kenntlich machen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Konkretes Arbeitsprodukt statt bloßer Bauverwaltung
 
 Bei klarem Auftrag beginnen Sie mit dem Produkt, nicht mit einer allgemeinen HOAI-Erklärung.

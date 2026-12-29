@@ -4,6 +4,10 @@ Welcher Anspruch wurde angemeldet, was ist nach Zahlungen noch offen und welcher
 
 Paragraf 174 Absatz 2 InsO verlangt die Individualisierung des Anspruchs. BGH, Urteil vom 25.06.2020, IX ZR 47/19, trennt diese Voraussetzung von Schlüssigkeit und Vollbeweis. Ein fehlender Beleg ist daher nicht automatisch formale Unwirksamkeit. Ergänzung, erforderliche Nachprüfung und materielles Bestreiten gesondert behandeln; spätere Individualisierung nicht als pauschal rückwirkende Heilung darstellen.
 
+Gegenprobe nur bei passendem Sachverhalt. Die Anmeldefrist ist abgelaufen. Anmeldefrist, Prüfungstermin und Schlusstermin aus dem Eröffnungsbeschluss und den späteren Verfügungen trennen. Die Möglichkeit und Kosten einer nachträglichen Prüfung nach § 177 InsO im Schreiben erläutern.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Verfahren und Auftrag aus den Unterlagen bestimmen
 
 Lies Eröffnungsbeschluss, Anmeldung, Belege, bisherigen Schriftwechsel und Tabellenstand. Übernimm Schuldner, Gericht, Aktenzeichen, Eröffnungszeitpunkt, Anmeldefrist, Prüfungstermin, Gläubiger und Vertretung aus diesen Unterlagen. Bei Abtretung bisherigen und neuen Gläubiger sowie Forderungsidentität abgleichen; keine erneute Aufnahme bereits geklärter Daten.

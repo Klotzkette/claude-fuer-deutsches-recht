@@ -14,7 +14,7 @@ description: "Für AGB im Bauvertrag VOB B 2024: ordnet Norm, Beweislast und Geg
 
 ## Norm
 
-- § 310 Abs. 1 BGB: AGB im B2B nicht direkt § 308/309-pflichtig.
+- Im Unternehmerverkehr gelten § 308 Nr. 1a und 1b BGB für Zahlungsfristen sowie Überprüfungs- oder Abnahmefristen grundsätzlich unmittelbar. § 308 Nr. 1 und 2 bis 9 sowie § 309 BGB wirken hier nur über die Wertung nach § 307 BGB. Prüfe Handelsbräuche und die Ausnahmen des § 310 Abs. 1 Satz 3 und Abs. 1a BGB. Bei der zum Vertragsschluss geltenden, insgesamt ohne inhaltliche Abweichungen einbezogenen VOB/B entfällt im Anwendungsbereich des § 310 Abs. 1 Satz 3 BGB die Einzelkontrolle nach § 307 Abs. 1 und 2 sowie § 308 Nr. 1a und 1b BGB. Bei Finanzgeschäften müssen Geschäftsart und beide Vertragsparteien die Voraussetzungen des § 310 Abs. 1a BGB erfüllen. Die Branchenbezeichnung allein reicht nicht.
 - § 310 Abs. 1 Satz 3 BGB (eingefuehrt 2009): VOB-B unterliegt bei vollstaendiger und unveraenderter Einbeziehung einer privilegierten AGB-Kontrolle — keine Klauselpruefung unter § 308/309 BGB.
 
 ## VOB-B Privileg

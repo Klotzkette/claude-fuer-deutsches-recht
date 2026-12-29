@@ -60,7 +60,7 @@ class CodexManifestAbgleich(unittest.TestCase):
 
     def assert_reviewed_workshop(self, slug, proof):
         import hashlib
-        from werkstatt_edition import previous
+        from werkstatt_edition import BEITRAEGE_PIN, previous
         for file in self.root.rglob('*'):
             if file.is_file():
                 file.write_text(file.read_text().replace(SLUG, slug))
@@ -74,6 +74,9 @@ class CodexManifestAbgleich(unittest.TestCase):
         archived = self.root / proof
         archived.parent.mkdir(parents=True)
         shutil.copyfile(ROOT / proof, archived)
+        recent = self.root / BEITRAEGE_PIN["path"]
+        recent.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(ROOT / BEITRAEGE_PIN["path"], recent)
         profile = json.loads((ROOT / 'quality/evals' / f'{slug}.json').read_text())
         self.schreiben(self.root / 'quality/evals' / f'{slug}.json', json.dumps(profile))
         result = self.pruefen()

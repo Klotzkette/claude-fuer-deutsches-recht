@@ -45,6 +45,11 @@ check('5-Prozent-Lücke führt nicht zu automatischer Entwarnung',()=>{
  const x=base();x.bank=95;x.passivaI=100;const r=context.calculateLiquidity(x);
  assert.equal(r.quote,0.05);assert.notEqual(r.result[0],'ok');assert.match(r.result[1],/rechtlich prüfen/);
 });
+check('ein Indiz darf die Unterdeckung nicht verdecken',()=>{
+ const x=base();x.indizien=[true];x.passivaI=100;
+ const r=context.calculateLiquidity(x);
+ assert.equal(r.result[0],'err');assert.match(r.result[1],/UNTERDECKUNG.*Indizien/);
+});
 check('ein einziges Indiz erhält dieselbe offene Gesamtwürdigung wie mehrere',()=>{
  const x=base();x.indizien=[true,false];const one=context.calculateLiquidity(x);
  x.indizien=[true,true];const two=context.calculateLiquidity(x);

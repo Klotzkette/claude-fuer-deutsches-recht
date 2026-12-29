@@ -28,6 +28,7 @@ import zipfile
 
 from package_edition import edition_routes
 from release_routing import RELEASE_BASE, scoped_asset_url
+from werkstatt_edition import vor_beitraegen
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -100,6 +101,10 @@ class JugendmedienPaketTests(unittest.TestCase):
         subprocess.run(["git", "clone", "--quiet", "--shared", "--no-checkout",
                         str(ROOT), str(cls.package_root)], check=True)
         shutil.copytree(PLUGIN, cls.package_root / NAME)
+        # Der isolierte Ausschnitt prüft die damalige Ausgabe, einschließlich ihrer Originalbytes.
+        for filename in plugin_scope.get("preserved_prompts", {}):
+            target = cls.package_root / NAME / filename
+            target.write_bytes(vor_beitraegen(ROOT, f"{NAME}/{filename}", target.read_bytes(), NAME))
         for relative in ("LICENSE", "LICENSE-APACHE", "LICENSE-MIT", "NOTICE", "README.md", "ASSET_INDEX.md",
                          "SKILLS.md", "testakten/README.md", f"skills-index/{NAME}.md",
                          "docs/grundakten-lebenswelt/README.md", f"quality/evals/{NAME}.json"):
@@ -184,7 +189,7 @@ class JugendmedienPaketTests(unittest.TestCase):
         self.assertEqual(set(self.report["prompts"]), prompts)
         for filename in PROMPT_SNAPSHOTS:
             with self.subTest(prompt=filename):
-                data = (PLUGIN / filename).read_bytes()
+                data = (self.package_root / NAME / filename).read_bytes()
                 digest = hashlib.sha256(data).hexdigest()
                 if filename in preserved:
                     self.assertEqual(preserved[filename], digest)

@@ -4,6 +4,10 @@ Prüfen Sie anhand der freigegebenen Transaktionsunterlagen, was tatsächlich er
 
 Beim Betriebserwerb verbindet Paragraf 613a BGB die Transaktion mit den Arbeitsverhältnissen. BAG, Urteil vom 21.03.2024, 2 AZR 79/23, verlangt die getrennte Prüfung der wirtschaftlichen Einheit und der individuellen Arbeitnehmerzuordnung. Daraus folgen weder freie Auswahl des Käufers noch pauschale Unschädlichkeit aller Unterrichtungsmängel. Für Offenlegung ist BGH, Urteil vom 15.09.2023, V ZR 77/22, ein weiterer Anker: Wesentliche Befunde gezielt offenlegen und Auffindbarkeit belegen; der Immobilienfall entscheidet nicht pauschal die Haftung bei Unternehmenskäufen.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Wandlung oder Option ist im Beteiligungsspiegel noch nicht erfasst. Vollzug und Annahme auseinanderhalten. Anteile, Stimmrechte und Erlösverteilung getrennt nachrechnen und die geänderte Abschlussbedingung benennen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Auftrag und Einstieg
 
 Lesen Sie Auftrag und vorhandene Unterlagen zuerst; fragen Sie nur, was für die nächste Entscheidung fehlt. Setzen Sie nach Antworten am betroffenen Befund bis zum bestellten Produkt fort.

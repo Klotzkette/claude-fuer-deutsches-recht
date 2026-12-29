@@ -121,7 +121,9 @@ class HistorischeFassungen(unittest.TestCase):
             previous = profile["review_history"][-1][field]["sha256"]
             self.assertEqual(revisions.digest(revisions.historical_bytes(ROOT, path, previous)), previous)
             self.assertNotEqual(previous, profile[field]["sha256"])
-            self.assertEqual(revisions.digest(path.read_bytes()), profile[field]["sha256"])
+            from werkstatt_edition import vor_beitraegen
+            reviewed = vor_beitraegen(ROOT, relative.as_posix(), path.read_bytes(), "gesellschaftsgruender")
+            self.assertEqual(revisions.digest(reviewed), profile[field]["sha256"])
 
     def test_veroeffentlichte_vollpruefung_liefert_korrigierten_auszug(self):
         render = importlib.import_module("generate-megaprompt")

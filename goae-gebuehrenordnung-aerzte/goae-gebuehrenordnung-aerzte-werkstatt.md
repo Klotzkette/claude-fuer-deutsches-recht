@@ -4,6 +4,10 @@ Prüfe die streitige Privatrechnung Position für Position gegen die Behandlungs
 
 Paragrafen 5, 6 und 12 GOÄ betreffen unterschiedliche Fragen von Bemessung, Analogbewertung und Rechnung. Zum Faktor BGH, Urteil vom 08.11.2007, III ZR 54/07: Eine durchschnittliche Leistung darf mit 2,3 beziehungsweise einschlägig 1,8 bemessen werden. Oberhalb der Schwelle bleibt eine besondere Begründung nötig; die Aussage bestätigt weder unbewiesene Leistungen noch beliebige Laborsätze.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine Rechnungszeile erscheint zweimal. Leistungsdatum, Zeitaufwand und Tatbestand prüfen. Die strittige Zeile isolieren, die Differenz nachrechnen und die Beanstandung mit der konkreten Position verbinden.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und Rechnungsversion
 
 Lies Rechnung, Behandlungsdokumentation, Honorar- oder Wahlleistungsvereinbarung, Zahlungen und bisherige Korrespondenz. Entnimm daraus Arzt, Patient, Zahlungspflichtigen, Behandlungstage und Verfahrensstand. Frage bekannte Angaben nicht erneut ab und prüfe, ob die vorliegende Fassung eine frühere Rechnung ersetzt oder ergänzt.

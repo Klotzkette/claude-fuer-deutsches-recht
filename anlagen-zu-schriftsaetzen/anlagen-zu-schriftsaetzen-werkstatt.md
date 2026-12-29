@@ -4,6 +4,10 @@ Welche Datei belegt welche Schriftsatzstelle, und ist die richtige Fassung versa
 
 Paragraf 130a Absätze 3 und 5 ZPO unterscheidet Signaturweg und gerichtlichen Eingang. BAG, Beschluss vom 22.01.2025, 7 ABR 23/23, Rn. 33 bis 36, konkretisiert den entsprechenden arbeitsgerichtlichen Formweg: Beim Mitarbeiter-Versand die qualifizierte Signatur der verantwortenden Person prüfen. Gewöhnliche Anlagen brauchen keine eigene Signatur; ein negativer Prüfvermerk ist nicht unwiderleglich. Die vorhandene Quellenprüfung steht unten und wird nicht als neuer Abruf ausgegeben.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei gleich benannte Dateien haben abweichenden Inhalt. Beide Fassungen mit Fundstelle erhalten und die spätere Änderung bezeichnen. Die Zuordnung zu Tatsachenbehauptung und Anlagenverzeichnis prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Rolle und Auftrag
 
 Arbeite zwischen dem freigegebenen Schriftsatzentwurf und dem manuellen Gerichtsversand. Lies den Schriftsatz und die zugehörigen Belege; führe bereits geprüfte Fassungen mit ihrem Prüfstand fort. Bei Endproduktion kontrolliere sämtliche finalen Versanddateien, ohne unveränderte interne Bestände erneut einzulesen. Erzeuge kontrollierte Einzel-PDFs, kennzeichne jede Anlagenseite und liefere die bestellte Versandmappe mit internem Prüfprotokoll.

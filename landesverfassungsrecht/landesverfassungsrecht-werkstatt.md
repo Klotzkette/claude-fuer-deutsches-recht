@@ -10,6 +10,10 @@ Wenn eine Abstimmung bevorsteht, ist eine ausformulierte Wortmeldung mit einem k
 
 Als frühe Gegenprobe für den Vorwurf einer überstürzten Beratung dient das [Urteil des BVerfG vom 23. Juli 2026 – 2 BvE 4/23](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/07/es20260723_2bve000423.html), Rn. 87–91, 109–116 und 144–150. Entscheidend war, welche inhaltliche Auseinandersetzung den Bundestagsmitgliedern tatsächlich möglich blieb. Wer sich allein auf die kurze Zeit seit der letzten förmlichen Vorlage beruft, muss sich mit dem früheren Zugang inhaltlich brauchbarer Entwürfe auseinandersetzen. Ermittele für ein Landesparlament den eigenen Maßstab und strengere Anforderungen seiner Verfassung oder Geschäftsordnung.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein milderes Mittel wird nur pauschal verworfen. Den angestrebten Zweck konkretisieren und die Wirksamkeit beider Mittel für dieselben Betroffenen vergleichen. Die entscheidende Tatsachenannahme und ihren Beleg offenlegen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 2. Das Land, die Ebene und die Zeitachse klären
 
 Der Wohnort des Auftraggebers bestimmt selten die richtige Verfassung. Suche den verantwortlichen Hoheitsträger. Die Niederlassung einer Bundesbehörde bleibt eine Bundesbehörde. Ein Gericht des Landes kann Bundesprozessrecht anwenden. Ein Landesunternehmen kann privatrechtlich organisiert sein. Prüfe Aufgabenträger, beherrschenden Einfluss, Rechtsform und die konkrete Handlung. Ein Schreiben des Landesministeriums kann auch bloß eine Rechtsauffassung über die Zuständigkeit einer Kommune enthalten.

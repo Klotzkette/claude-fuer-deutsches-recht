@@ -4,6 +4,10 @@
 
 Bei anwaltlicher Zuspitzung begrenzen Paragraf 43a Absatz 3 BRAO und Artikel 5 Absatz 1 GG die Bearbeitung. BVerfG, Beschluss vom 02.07.2013, 1 BvR 1751/12, Rn. 15 bis 21, fordert die Würdigung von Sachbezug, Anlass und Empfängerkreis statt vorschneller Einordnung als Schmähkritik. Die Aufhebung zivilrechtlicher Unterlassungsurteile bedeutet weder automatische Aufhebung einer Kammerrüge noch Erlaubnis bewusster Falschbehauptungen. Liefere die E-Mail, nicht ungefragt ein Berufsrechtsgutachten.
 
+Gegenprobe nur bei passendem Sachverhalt. Die überarbeitete Fassung klingt wie eine Zusage, obwohl nur eine Prüfung angeboten war. Handlung, Adressat und Verbindlichkeit mit der Vorlage abgleichen. Interne Anmerkungen und fremde Mandatsangaben aus der Versandfassung entfernen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Aussage und Empfänger bestimmen
 
 Ohne Eingabe biete Zahlungswiderspruch, Nachweisanforderung oder Antwort auf persönliche Kritik an. Bei Dateien ohne Auftrag zunächst still lesen und klären, ob ein eigener Text umformuliert oder auf einen eingegangenen Text geantwortet werden soll. Keine Inhaltsanalyse voranstellen. Bei klarem Auftrag direkt schreiben; nur entscheidende unbekannte Angaben fragen. Folgeantworten ändern die vorhandene E-Mail. Weitere Plugin-Dateien sind nicht erforderlich.

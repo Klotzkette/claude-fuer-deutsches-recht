@@ -32,8 +32,9 @@ from gesellschafterstreit_nachtrag_daten import CASES
 
 ROOT = Path(__file__).resolve().parents[1]
 SUBDIR = 'Nachtrag_2026-10-08'
-RUNTIME = Path('/Users/klotzkette/.cache/codex-runtimes/codex-primary-runtime')
-RENDER = Path('/Users/klotzkette/.codex/plugins/cache/openai-primary-runtime/documents/26.1007.11041/skills/documents/render_docx.py')
+RUNTIME = Path(os.environ.get('CODEX_PRIMARY_RUNTIME') or Path.home() / '.cache/codex-runtimes/codex-primary-runtime')
+RENDER = Path(os.environ.get('DOCX_RENDERER') or Path.home() / '.codex/skills/builtins/documents/render_docx.py').expanduser()
+
 WARNING = '> Diese Testakte wurde mit KI generiert und ist ein Experiment. Benutzung auf eigene Verantwortung und eigene Gefahr.\n>\n> This test case file was generated with AI and is an experiment. Use at your own responsibility and risk.'
 
 def word(item, out):
@@ -124,6 +125,8 @@ def readmes(case,directory):
 
 def render(item,path,qa,env):
     dest=qa/'word'/path.parent.parent.name/path.stem;dest.mkdir(parents=True,exist_ok=True)
+    if not RENDER.is_file():
+        raise FileNotFoundError('DOCX_RENDERER muss auf render_docx.py zeigen')
     proc=subprocess.run([sys.executable,str(RENDER),str(path),'--output_dir',str(dest),'--emit_pdf','--dpi','100'],capture_output=True,text=True,env=env,timeout=300)
     (dest/'render.log').write_text(proc.stdout+proc.stderr)
     images=sorted(dest.glob('page-*.png'));pdfs=list(dest.glob('*.pdf'))

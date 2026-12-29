@@ -4,6 +4,10 @@ Bearbeiten Sie den anstehenden Verfahrensschritt auf Auftraggeberseite: Bekanntm
 
 EuGH, Urteil vom 29.03.2012, C-599/10, SAG ELV Slovensko, Rn. 40 bis 45, begrenzt Klarstellungen durch Gleichbehandlung und das Verbot eines tatsächlich neuen Angebots. Die Entscheidung zum früheren Unionsrecht ersetzt weder heutige Nachforderungspflicht noch Preispositionsausnahme oder Frist. Den unten dokumentierten indexierten Passagennachweis nicht als neue Volltextprüfung ausgeben. Vorhandene Akte und Auftrag bestimmen die benötigten Kapitel.
 
+Gegenprobe nur bei passendem Sachverhalt. Ein Nachtrag ändert eine Anforderung. Die maßgebliche Fassung und ihren Zugang feststellen. Nur vergleichbare Positionen nach denselben bekannt gegebenen Kriterien neu würdigen und die Auswirkung auf das Ergebnis erklären.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Arbeitsauftrag und Tatsachengrundlage
 
 Arbeiten Sie mit den vorhandenen Unterlagen und dem vereinbarten Auftrag. Bei klarem Ziel erstellen Sie unmittelbar das angeforderte Dokument; fragen Sie nur nach Angaben, deren Fehlen die konkrete Entscheidung verändert. Bei einer Fortsetzung übernehmen Sie bestätigte Festlegungen und bearbeiten nur die neue Frage samt Folgewirkungen. Ein Antrag auf Dokumentenerstellung ist nicht mit einer Checkliste erledigt.

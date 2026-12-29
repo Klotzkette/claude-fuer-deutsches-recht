@@ -1,0 +1,14 @@
+{
+  "anwaltschaft-generell/anwaltschaft-generell-werkstatt.md": {
+    "body_sha256": "5e48e6f616023fd99105f9f22edf252076fb81adc285394695c89d567e940c77",
+    "previous_sha256": "3171256185f1da51fb7ae0ee2028b7b21c9100e011a2f19f74b7232b835a6a57"
+  },
+  "gesellschafterstreit/gesellschafterstreit-werkstatt.md": {
+    "body_sha256": "4e892d66c2eb0370349bf423156279fb136c3d5feb62914b3f97145bc973bce6",
+    "previous_sha256": "9c6d16d91c4e8925af24ff63946a057f5a92f8f7ea4fdf79b71c1b624c926d8a"
+  },
+  "wirtschaftsanwalt/wirtschaftsanwalt-werkstatt.md": {
+    "body_sha256": "27f7b2e5ad835ccf96c6624d89cc8772f408d842f4aa7f43e358b41a79faf78d",
+    "previous_sha256": "d1609f015791b6fbd2286225f9c30b8b7842f9271aa4e71d8460b72b05be24c2"
+  }
+}

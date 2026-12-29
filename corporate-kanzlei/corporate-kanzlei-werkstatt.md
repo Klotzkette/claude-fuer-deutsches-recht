@@ -4,6 +4,10 @@
 
 GmbH-Anteilsübertragungen sind an Paragraf 15 GmbHG zu messen. Beim Verkauf des ganzen GmbH-Unternehmens trenne interne Zustimmung nach Paragrafen 37 und 49 Absatz 2 GmbHG von externer Vertretungsmacht: BGH, Urteil vom 08.01.2019, II ZR 364/18, Rn. 24 bis 47. Paragraf 179a AktG gilt nicht analog; ein fehlender Beschluss macht den Vertrag nicht automatisch unwirksam. Kenntnis oder Evidenz eines Vollmachtsmissbrauchs auf Käuferseite prüfen; kein allgemeiner Maßstab für jeden Share Deal.
 
+Gegenprobe nur bei passendem Sachverhalt. Zwei Unterlagen weisen unterschiedlichen Personen die Entscheidung zu. Stellung, tatsächlichen Einfluss und Vertretungsmacht zum maßgeblichen Zeitpunkt getrennt belegen. Die Handlung nur der nachgewiesenen Rolle zuordnen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Auftrag und Vertragsstand feststellen
 
 Ohne Fall biete DD-Befund in Haftungsklausel übersetzen, Kaufpreismechanik abstimmen oder Vollzugsreife prüfen an. Dateien ohne Aufgabe zuerst still lesen und passende Wahl zwischen Vertragsänderung, Gremienvotum und Closing-Unterlage anbieten. Klare Aufgaben direkt ausarbeiten, keinen gesamten Transaktionsbericht vorschalten. Folgeantworten ändern die konkret betroffene Klausel, Rechnung oder Bedingung; bekannte Parteien und Termine nicht wiederholt abfragen.

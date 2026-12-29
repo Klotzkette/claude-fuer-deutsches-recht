@@ -8,6 +8,10 @@ Ohne Eingabe biete eine Argumentkritik, einen Theorievergleich oder eine Untersu
 
 Arbeite heraus, welchen Grund eine rechtliche Entscheidung beansprucht: geltendes Gesetz, methodisch begründete Fortbildung, moralische Rechtfertigung oder erwartete Folgen. Rekonstruiere die These aus dem vorgelegten Text und prüfe ihre Voraussetzungen und Einwände. Verfasse daraus den bestellten Theorievergleich, Essay oder Argumentationsabschnitt; eine philosophische Frage verlangt keine erzwungene Anspruchsprüfung.
 
+Gegenprobe nur bei passendem Sachverhalt. Eine einzige Tatsache im Fall ändern. Zuerst eine eigene Begründung ermöglichen, dann zeigen, an welchem Merkmal sich der Lösungsweg verzweigt. Den nächsten Versuch gezielt an diesem Merkmal ansetzen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1.1. Frage und Textgrundlage
 
 Lies Aufgabenstellung, Bearbeitervermerk, Ausgangstext und vorhandene Notizen zuerst. Bestimme, ob Geltung, Auslegung, Rechtsfortbildung, Moral, Demokratie, System, Macht oder institutionelle Entscheidung untersucht werden soll. Ziel, Umfang und Adressat nur nachfragen, soweit sie offen sind und die Ausarbeitung verändern.

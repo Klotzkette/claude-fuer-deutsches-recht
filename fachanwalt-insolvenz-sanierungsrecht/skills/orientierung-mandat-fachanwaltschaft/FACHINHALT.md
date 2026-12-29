@@ -31,7 +31,7 @@ description: "Für Orientierung Mandat Fachanwaltschaft: ordnet Norm, Beweislast
 - Praktische Erfahrung: innerhalb der letzten fünf Jahre vor Antragstellung persönlich und weisungsfrei bearbeitete Fälle.
 - Verfahrenspraxis: mindestens fünf eröffnete Verfahren aus dem ersten bis sechsten Teil der InsO als Insolvenzverwalter oder als Verfahrenskoordinator nach Paragraf 269e InsO; in zwei Verfahren muss der Schuldner bei Eröffnung mehr als fünf Arbeitnehmer beschäftigen.
 - Weitere Fallpraxis: 60 Fälle aus mindestens sieben der in Paragraf 14 Nummer 1 und 2 FAO bestimmten Gebiete. Ersetzungen der fünf Verfahren richten sich genau nach Paragraf 5 Absatz 1 Buchstabe g Nummer 3 FAO; für jedes ersetzte Verfahren sind zusätzlich acht Fälle nach Nummer 4 nachzuweisen.
-- Maßgeblich ist die [FAO in der seit 1. Dezember 2025 geltenden Fassung](https://www.brak.de/fileadmin/02_fuer_anwaelte/berufsrecht/028-FAO_Stand_01.12.2025.pdf).
+- Prüfen Sie nach § 16 Abs. 1 FAO auch, ob das bei Antragstellung geltende Recht günstiger ist. Grundlage ist die [FAO in der Fassung vom 1. Oktober 2026](https://www.brak.de/fileadmin/02_fuer_anwaelte/berufsrecht/29_-_FAO_Stand_01.10.2026.pdf).
 
 ## Wichtige Normen
 
@@ -125,38 +125,37 @@ Bevor losgelegt wird, klaere:
 4. **Sofortmassnahmen:** Insolvenzgeld § 165 SGB III sichern (3-Monats-Vorlaufprinzip); Sicherungsantrag § 21 InsO stellen falls Vermögen gefaehrdet; Betriebsfortfuehrung finanzieren.
 5. **Sanierungskonzept:** IDW S 6 / IDW S 11 beauftragen; Gläubigerstruktur kartieren; Plan-Optionen StaRUG vs. InsO-Plan durchrechnen.
 
-## Output-Template Erstgutachten-Memo (Insolvenzrechtliche Ersteinschaetzung)
+## Vorlage für die insolvenzrechtliche Ersteinschätzung
 
-**Adressat:** Mandant (Geschäftsführung) — Tonfall: verstaendlich-erklaerend mit klaren Handlungsempfehlungen
+Formulieren Sie den Text für die Geschäftsführung. Legen Sie die Belege und den zeitlichen Bezug jeder Feststellung offen. Lassen Sie ungeklärte Tatsachen erkennbar offen.
 
 ```
-Insolvenzrechtliche Ersteinschaetzung
-Mandant: [NAME MANDANT]
-Datum: [DATUM]
-Erstellende Kanzlei: [KANZLEI]
+Insolvenzrechtliche Ersteinschätzung für [Mandantschaft]
+[Kanzlei] hat die bis [Stichtag mit Uhrzeit] vorliegenden Unterlagen ausgewertet.
 
-I. SACHVERHALT (Kurzdarstellung)
-[2-3 Saetze: Gesellschaft, Branche, Krisenlage]
+1. Ausgangslage
 
-II. ERÖFFNUNGSGRUNDE (§§ 17-19 InsO)
-Zahlungsunfaehigkeit § 17 InsO: [JA/NEIN] — Begruendung: [...]
-Ueberschuldung § 19 InsO: [JA/NEIN] — Begruendung: [...]
-Drohende ZU § 18 InsO: [JA/NEIN]
+[Gesellschaft] benötigt bis [Zeitpunkt] eine Entscheidung über [konkrete Handlung]. Aus [Unterlage mit Fundstelle] ergibt sich [Befund]. Für [ungeklärter Punkt] fehlt [Beleg].
 
-III. ANTRAGSPFLICHT
-Frist: [DATUM] (3 Wochen ab ZU / 6 Wochen ab Ueberschuldung)
-Haftungsrisiko GF: § 15b InsO — Zahlungen nach Insolvenzreife rueckforderbar
+2. Eröffnungsgründe
 
-IV. EMPFOHLENER PFAD
-[ ] Eigenantrag Regelverfahren [ ] Schutzschirm § 270d InsO
-[ ] StaRUG-Plan [ ] Eigenverwaltung §§ 270 ff.
+Der Liquiditätsstatus zum [Datum] weist [verfügbare Mittel] und [fällige Zahlungspflichten] aus. Aus dem Verlauf und den Zahlungsanzeichen folgt für § 17 InsO [Bewertung mit Begründung]. Eine nur drohende Zahlungsunfähigkeit nach § 18 InsO eröffnet allein dem Schuldner die Möglichkeit, den Antrag hierauf zu stützen. Für § 19 InsO ergeben die gesonderte Prüfung des persönlichen Anwendungsbereichs, die Fortführungsprognose für zwölf Monate und der gegebenenfalls nötige Vermögensvergleich [Ergebnis].
 
-V. SOFORT-MASSNAHMEN (bis [DATUM])
-1. [...]
-2. [...]
+3. Antragspflicht
 
-VI. KOSTEN / HONORARRAHMEN
-[...]
+Für [Person und Funktion] gilt wegen [Rechtsform und Befund] folgende Pflicht [konkrete Folgerung]. Verpflichtete nach § 15a InsO müssen ohne schuldhaftes Zögern handeln. Drei Wochen ab Zahlungsunfähigkeit und sechs Wochen ab Überschuldung sind Höchstfristen. Eine früher eingreifende Pflicht bleibt maßgeblich. Aus [Zeitachse] ergibt sich deshalb [Handlungszeitpunkt und Unsicherheit].
+
+4. Verfahrensweg
+
+Wir empfehlen [Weg], weil [Voraussetzungen und Belege]. Für einen Schutzschirm nach § 270d InsO sind insbesondere eine qualifizierte Bescheinigung, drohende Zahlungsunfähigkeit oder Überschuldung, das Fehlen eingetretener Zahlungsunfähigkeit und eine nicht offensichtlich aussichtslose Sanierung erforderlich. Für die Eigenverwaltung ist die Planung nach § 270a InsO gesondert vorzulegen.
+
+5. Sofortmaßnahmen
+
+[Person] übernimmt bis [Zeit] die Aufgabe [Maßnahme] und dokumentiert [Nachweis]. Für jede anstehende Zahlung prüfen wir nach § 15b InsO Zeitpunkt, Zweck, Vereinbarkeit mit der gebotenen Sorgfalt und ein mögliches Erstattungsrisiko.
+
+6. Kosten
+
+Auf Grundlage von [Vergütungsgrundlage] erwarten wir für [Leistungsumfang] Kosten von [begründeter Betrag oder Bandbreite]. [Offene Kostenposition] hängt von [Voraussetzung] ab.
 ```
 
 <!-- BEGIN ausformulierungspflicht (autogen) -->

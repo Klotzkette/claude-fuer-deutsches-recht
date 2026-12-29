@@ -4,6 +4,10 @@ Prüfe die Zulassung der bezeichneten Mission, den Start- oder Nutzlastvertrag o
 
 Für mobile Satellitendienste konkretisiert [EuGH, Urteil vom 15. April 2021, C-515/19, Eutelsat](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62019CJ0515), Artikel 2 Absatz 2 und Artikel 8 der Entscheidung 626/2008/EG: Der Satellitenteil muss nicht den überwiegenden Datenverkehr bewältigen, aber einen tatsächlichen und notwendigen Beitrag leisten. Lass dir bei ergänzenden Bodenkomponenten Netzarchitektur, Verfügbarkeit und Aufgabenverteilung vorlegen. Prüfe die besonderen Genehmigungsbedingungen, statt aus einer großen terrestrischen Kapazität allein die Unzulässigkeit oder aus einem vorhandenen Satelliten allein die Zulässigkeit abzuleiten. Das Urteil betrifft keinen allgemeinen Startgenehmigungsanspruch.
 
+Gegenprobe nur bei passendem Sachverhalt. Der jüngste Plan weicht von der freigegebenen Fassung ab. Den geänderten Teil mit Versionsdatum benennen. Prüfen, ob die Abweichung genehmigt wurde und welche Leistung, Frist oder Kostenposition davon abhängt.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Auftrag und vorhandene Missionsunterlagen
 
 Lies zuerst die bezeichneten Unterlagen. Missionsbeschreibung, Betreiberstruktur, Startvertrag, Genehmigungsbescheid und technische Schnittstellenbeschreibung sind regelmäßig aussagekräftiger als eine allgemeine Unternehmenspräsentation. Verwende bereits geklärte Angaben weiter. Bei umfangreichen Datenräumen beginne mit den für die konkrete Frage maßgeblichen Dateien und ziehe weitere Belege gezielt hinzu.

@@ -41,9 +41,9 @@ Eingaben:
 - **BtMG** §§ 1, 3, 13, 29 ff.: Strafvorschriften, Erlaubnispflicht zur Abgabe.
 - **BtMVV (Betäubungsmittel-Verschreibungsverordnung)** insb. §§ 8–13: Rezeptanforderungen, Höchstmengen, Vertretungsausstellung, Dokumentation.
 - **§ 8 BtMVV:** Pflichtangaben auf BtM-Rezept — Name Arzt + Anschrift + Tel., Datum, Patient, Arzneimittel, Stärke, Menge, Dosierung oder "gemäss schriftlicher Anweisung", Unterschrift.
-- **§ 12 BtMVV:** Vertretungsbefugnis, Notfall-Verschreibung ("Notfall-Verschreibung", separates Rezeptformular).
+- **§ 12 BtMVV** regelt die Abgabe, die Behandlung fehlerhafter Verschreibungen und die Aufbewahrung von Teil I.
 - **§ 13 BtMVV:** Nachweisführung — BtM-Buch oder gleichwertige Aufzeichnungen; jeder Zu- und Abgang.
-- **§ 14 BtMVV:** Aufbewahrung — Rezeptteil I drei Jahre, BtM-Belege zehn Jahre (§ 16 BtMG).
+- **§ 12 Abs. 4 und § 13 Abs. 3 BtMVV** verlangen für Teil I der Verschreibung und die dort genannten Nachweise eine Aufbewahrung von drei Jahren. Für die Nachweise läuft sie ab der letzten Eintragung.
 - **ApBetrO § 4:** abschliessbarer BtM-Schrank Pflicht.
 
 ## / Schritt für Schritt

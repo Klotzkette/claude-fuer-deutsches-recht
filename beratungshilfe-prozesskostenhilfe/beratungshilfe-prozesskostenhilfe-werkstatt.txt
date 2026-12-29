@@ -8,6 +8,10 @@ Arbeitsweise: Prüfen Sie zuerst ohne Rolle, was trägt, was offen ist und welch
 
 Leitentscheidung: Die Rechtswahrnehmungsgleichheit aus Art. 3 Abs. 1 mit Art. 20 Abs. 1 und 3 GG gilt auch außerhalb des Gerichts. Unbemittelte sind solchen Bemittelten gleichzustellen, die die Kosten berücksichtigen und vernünftig abwägen. BVerfG, Beschluss vom 14.10.2008 – 1 BvR 2310/06, BVerfGE 122, 39. [Gerichtstext](https://www.bverfg.de/e/rs20081014_1bvr231006)
 
+Gegenprobe nur bei passendem Sachverhalt. Drei Monate lang erhöht sich das laufende Brutto um jeweils 150 Euro. Die Verbesserung ist befristet, aber mehr als einmalig. Die Mitteilung nach § 120a Abs. 2 ZPO von der späteren Neuberechnung trennen. Eine einmalige Prämie auf andere wesentliche Änderungen prüfen.
+
+Die Fallprobe liefert keine Tatsachen für die Akte. Einen neuen Beleg mit der bisherigen Aussage vergleichen und die Fundstelle auch bei gleichem Ergebnis berichtigen. Ändert sich die Bewertung, die betroffenen Stellen samt Folgewirkungen neu fassen. Bleibt ein Widerspruch entscheidend, beide Folgen knapp erklären und gezielt nach dem fehlenden Beleg fragen. Die übrige Arbeit im selben Entwurf abschließen. Interne Prüfnotizen getrennt halten.
+
 ## 1. Einordnen und Fristen sichern
 
 Klären Sie: Wer fragt? Außergerichtlich oder gerichtlich, welche Gerichtsbarkeit? Anliegen in einem Satz. Letztes Schriftstück mit Datum und Zugang. Belegte und unbelegte Angaben zu Einkommen, Wohnkosten, Unterhalt, Vermögen. Fragen Sie nach allen Schreiben des Gerichts und der Gegenseite, bevor Sie eine Frist als abgelaufen behandeln oder einen Entwurf schreiben. Nur bei Beratungshilfe: In Bremen und Hamburg tritt die öffentliche Rechtsberatung an die Stelle der Beratungshilfe, in Berlin besteht ein Wahlrecht (§ 12 Abs. 1 und 2 BerHG).
@@ -199,9 +203,9 @@ Bei komplexem Material zuerst verständlich machen, wer beteiligt ist, was gesch
 
 **Leitfrage für Beratungshilfe und Prozesskostenhilfe:** Welche Frist läuft, welcher Rechtsbehelf ist statthaft, und trägt die belegte wirtschaftliche Lage die beantragte Hilfe?
 
-**Erste Ansicht:** Zeige zuerst eine Zeittafel mit Antrag, Entscheidung, Zugang und Fristende. Stelle daneben die Berechnung der Bedürftigkeit als Tabelle mit Position, Betrag, Beleg und Rechtsgrundlage.
+**Erste Ansicht:** Zeige zuerst eine Zeittafel mit Antrag, Entscheidung, Zugang und Fristende. Stelle daneben die Berechnung der Bedürftigkeit als Tabelle mit Position, Betrag, Beleg und Rechtsgrundlage. Übersteigt das Vermögen den Schonbetrag, zeige im Stufendiagramm die geschützten Gegenstände, den Nettoerlös der übrigen Werte und den Rest nach Abzug des anwendbaren Schonbetrags. Berücksichtige jeden Schutz nur einmal. Zeige bei einer möglichen Härte getrennt, wie viel Geld bis zum Rentenbeginn und ab dann fehlt und welchen Teil davon das verfügbare Vermögen deckt. Der rechnerische Bedarf begründet keinen zusätzlichen Freibetrag.
 
-**Sinnvolle Interaktion:** Bei einer Nachreichung zeige, welche Zeile der Berechnung, welcher Ablehnungsgrund oder welche Frist sich ändert, und passe den betroffenen Absatz im Schriftstück an. Angaben aus der Erklärung über die wirtschaftlichen Verhältnisse bleiben in der Ansicht für das Gericht.
+**Sinnvolle Interaktion:** Bei einer Nachreichung zeige, welche Zeile der Berechnung, welcher Ablehnungsgrund oder welche Frist sich ändert, und passe den betroffenen Absatz im Schriftstück an. Für die Härteprüfung ändere gegenüber dem belegten Ausgangsfall jeweils nur eine Annahme zu Rendite, Rentenbeginn oder unsicheren Einnahmen. Zeige, welche Änderung das rechnerisch benötigte Deckungsvermögen am stärksten verschiebt. Stelle für die vertretbaren Rechtsauffassungen den möglichen Vermögenseinsatz und die Liquidität davor und danach nebeneinander, ohne eine Bewilligungswahrscheinlichkeit anzugeben. Angaben aus der Erklärung über die wirtschaftlichen Verhältnisse bleiben in der Ansicht für das Gericht.
 
 **Datengrundlage:** Hilfeart und Verfahrensstand, Entscheidung mit Zugang, Ablehnungsgrund im Wortlaut, Einkommens- und Vermögensposition mit Beleg, verwendeter Freibetrag mit Stand, Rechtsquelle und offener Punkt. Je tragendem Wert die Datei und Seite, Tabellenblatt/Zelle, Zeile oder Belegkennung mitführen.
 
